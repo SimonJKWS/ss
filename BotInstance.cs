@@ -1,0 +1,1245 @@
+﻿using Newtonsoft.Json;
+using System.Diagnostics;
+using System.Runtime.InteropServices;
+
+namespace ssbot_6_cs {
+    internal class BotInstance {
+        #region ===== Imports
+        [System.Runtime.InteropServices.DllImport("kernel32.dll", SetLastError = true)]
+        public static extern IntPtr OpenProcess(ProcessAccessFlags processAccess, bool bInheritHandle, int processId);
+
+        [System.Runtime.InteropServices.DllImport("kernel32.dll", SetLastError = true)]
+        public static extern bool CloseHandle(IntPtr hObject);
+        [DllImport("user32.dll", CharSet = CharSet.Auto)]
+        public static extern bool SetWindowText(IntPtr hWnd, string lpString);
+
+        // Constants for Windows messages
+        private const int WM_KEYDOWN = 0x0100;
+        private const int WM_KEYUP = 0x0101;
+        private const int WM_SYSKEYDOWN = 0x0104;
+        private const int WM_SYSKEYUP = 0x0105;
+        private const int VK_MENU = 0x12;
+
+        private const int WM_LBUTTONDOWN = 0x0201;
+        private const int WM_LBUTTONUP = 0x0202;
+        private const int WM_RBUTTONDOWN = 0x0204;
+        private const int WM_RBUTTONUP = 0x0205;
+        private const int WM_MOUSEMOVE = 0x0200;
+
+        // Import the PostMessage function from user32.dll
+        [DllImport("user32.dll", SetLastError = true)]
+        private static extern bool PostMessage(IntPtr hWnd, int Msg, IntPtr wParam, uint lParam);
+
+        [System.Flags]
+        public enum ProcessAccessFlags: uint {
+            All = 0x1F0FFF, // Equivalent to PROCESS_ALL_ACCESS
+            Terminate = 0x0001,
+            CreateThread = 0x0002,
+            VMOperation = 0x0008,
+            VMRead = 0x0010,
+            VMWrite = 0x0020,
+            DupHandle = 0x0040,
+            SetInformation = 0x0200,
+            QueryInformation = 0x0400,
+            Synchronize = 0x100000
+        }
+        #endregion
+        #region ===== Instance core
+        public string? name { get; private set; }
+        public string? windowName { get; private set; }
+        public IntPtr hProcess { get; private set; }
+        public uint processID { get; private set; }
+        public IntPtr hWindow { get; private set; }
+
+        // ===== Thread
+        public bool running = true;
+        public bool hasExited { get; private set; } = false;
+        public Thread? thread { get; private set; }
+        // ===== GUI
+        public Label? statusLabel { get; private set; }
+        #endregion
+        #region ===== Bot data
+        public Memory memory { get; private set; } = new();
+        public Entity playerEntity { get; private set; } = new();
+        public EntityList entityList { get; private set; } = new();
+        public GameChat gameChat { get; private set; } = new();
+        public List<Weapon> weapons { get; private set; } = new();
+        public AI? ai { get; private set; }
+        public CombatAI? combatai { get; private set; }
+        private System.Type? nextAIType;
+
+        public bool isMapping { get; private set; }
+        public bool isCurrentSystemLoaded { get; private set; }
+        public string? lastLocationName;
+        public Galaxy? currentLocation = null;
+        public string? currentLocationOwnedBy { get; private set; }
+        public Galaxy? previousLocation = null;
+        public bool isShipStopped { get; private set; }
+        public bool isShooting { get; private set; }
+        public int shootAtTargetID { get; private set; }
+        public bool isScooping { get; set; }
+
+        public List<string> inaccessibleGalaxies = new();
+        public Lockouts lockouts = new();
+        public string insideDungeon = "";
+        public bool tractorUsedThisFrame;
+        public bool weaponUsedThisFrame;
+
+        public Inventory inventory = new();
+
+        public GalaxyPath? currentPath;
+        public bool hasWarp4 = true;
+        public bool isp2p = true;
+        public string lastTargetWormhole = "";
+        public bool paused { get; private set; }
+
+        private bool wasDockedLastFrame;
+        public bool dumpLoots;
+        public bool needRepair;
+        #endregion
+        #region ===== Bot settings
+        public bool doUniverseMapping = true;
+        public string homeSystem = "Fortress";
+        public float prospectorTractorRange = 1180;
+        public float surfaceScannerRange = 500;
+        #endregion
+        #region ===== Bot core stuff
+        public void CreateBot() {
+            thread = new Thread(Update);
+            statusLabel = BotWindow.instance?.AddStatusLabel(this);
+            thread.Start();
+            name = new string(Enumerable.Repeat("ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789", 6).Select(s => s[new Random().Next(s.Length)]).ToArray());
+            inventory.bot = this;
+            thread.Name = "BotInstance" + name;
+        }
+        public void DeleteBot() {
+            running = false;
+            CloseHandle(hProcess);
+            thread?.Join();
+        }
+
+        public void Attach(uint processID) {
+            this.processID = processID;
+            hProcess = OpenProcess(ProcessAccessFlags.All, false, (int)processID);
+            hWindow = Program.GetProcessWindow(processID);
+            memory.Attach(hProcess, processID);
+            gameChat.Initialize(memory);
+            gameChat.onNewChatMessage += ProcessNewChatMessage;
+
+            Program.Log($"Attached to process {processID} with handle {hProcess} and window handle {hWindow}");
+            SetWindowText(hWindow, name);
+        }
+
+        public int Random(int min, int max) {
+            return new Random().Next(min, max);
+        }
+        public float Random(float min, float max) {
+            return (float)(new Random().NextDouble() * (max - min) + min);
+        }
+        public void Pause() {
+            paused = true;
+            statusLabel.ForeColor = Color.Orange;
+        }
+
+        public void Unpause(Color color) {
+            paused = false;
+            statusLabel.ForeColor = color;
+        }
+
+        public T SetCombatAI<T>() where T : CombatAI {
+            combatai = (CombatAI)Activator.CreateInstance(typeof(T));
+            combatai.Start(this);
+            return (T)combatai;
+        }
+
+        public T SetAI<T>(bool forceImmediateChange = false) where T : AI {
+            if(ai != null) {
+                var result = UnsetAI();
+                if(!result && !forceImmediateChange) {
+                    nextAIType = typeof(T);
+                    return default;
+                }
+            }
+            ai = (AI)Activator.CreateInstance(typeof(T));
+            ai.Start(this);
+            return (T)ai;
+        }
+
+        /// <summary>
+        /// Returns true if AI was unset immediately
+        /// </summary>
+        public bool UnsetAI() {
+            if(ai == null) return true;
+            return ai.End();
+        }
+
+        internal void AIReadyForCleanup() {
+            ai = (AI)Activator.CreateInstance(nextAIType);
+            ai.Start(this);
+        }
+
+        public void Log(string msg) => Program.Log($"[{name}] {msg}");
+        public void LogError(string msg, bool stackTrace = true) => Program.LogError($"[{name}] {msg}", stackTrace);
+        public void LogSpecial(string msg) => Program.LogSpecial($"[{name}] {msg}");
+        #endregion
+        #region ===== Events
+        public event System.Action? onSystemChanged;
+        public event System.Action? onSystemChangedAndLoaded;
+        public event System.Action<Lockouts.Lockout>? onLockoutAdded;
+        public event System.Action<string, string>? onCannotJump;
+        public event System.Action<string>? onWormholeLinkFixed;
+        public event System.Action? onUndock, onDock;
+        public event System.Action<List<Inventory.Item>>? onLootDumped;
+        public event System.Action? onRepaired;
+        #endregion
+
+        #region ===== Data grabbers
+        public void UpdatePlayerData() {
+            var playerAddress = memory.Read<int>(memory.playerData.finalAddress);
+            playerEntity.Update(playerAddress, memory);
+        }
+        public void UpdateWeaponData() {
+            weapons.Clear();
+            long start = Environment.TickCount64;
+            Weapon firstWeapon = new Weapon();
+            bool isPastFirstWeapon = false;
+            bool exitLoop = false;
+            firstWeapon.Update(this.memory);
+            weapons.Add(firstWeapon);
+
+            do {
+                Weapon thisWeapon = new Weapon();
+                long loopStart = Environment.TickCount64;
+                exitLoop = true;
+                while(Environment.TickCount64 - loopStart < 1000) {
+                    PostMessage(hWindow, WM_KEYDOWN, 0x45, 0);
+                    Thread.Sleep(100);
+                    PostMessage(hWindow, WM_KEYUP, 0x45, 0);
+                    Thread.Sleep(100);
+                    thisWeapon.Update(this.memory);
+                    if(isPastFirstWeapon && thisWeapon.id == firstWeapon.id) {
+                        exitLoop = true;
+                        break;
+                    } else if(thisWeapon.id != firstWeapon.id) {
+                        isPastFirstWeapon = true;
+                        exitLoop = false;
+                        break;
+                    }
+                }
+                if(exitLoop)
+                    break;
+                weapons.Add(thisWeapon);
+            } while(Environment.TickCount64 - start < 5000);
+            Program.Log(this.name + ": " + "Found " + weapons.Count + " weapons");
+        }
+        public int GetSelectedTargetID() {
+            return memory.Read<int>(memory.selectedTarget1.finalAddress);
+        }
+        public Entity? GetSelectedTargetEntity() {
+            int id = GetSelectedTargetID();
+            if(id == 0xFFFF) return null;
+            return entityList.GetEntityByID(id);
+        }
+        public int GetCurrentSystemID() {
+            return memory.Read<int>(memory.currentSystemID.finalAddress);
+        }
+        public string GetCurrentSystemName() {
+            return memory.ReadString(memory.currentSystemName.finalAddress);
+        }
+        public float GetCurrentSystemDF() {
+            return (float)memory.Read<double>(memory.currentSystemDF.finalAddress);
+        }
+        public string GetCurrentSystemLayer() {
+            return memory.ReadWString(memory.currentSystemLayer.finalAddress);
+        }
+        public long GetCredits() {
+            return memory.Read<long>(memory.credits);
+        }
+        public float shieldPercent => (float)(playerEntity.shield / playerEntity.shieldMax);
+        public string DockedAt() {
+            return memory.ReadWString(memory.dockedAt);
+        }
+        // ===== Geometric
+        public Entity Raycast(Vector2 position, Vector2 pos2, List<int> typeMask, int ignore) {
+            Entity closestEntity = null;
+            float closestDist = float.PositiveInfinity;
+
+            foreach(Entity entity in entityList.allEntities) {
+                if(!entity.isValid) continue;
+                if(entity.id == ignore) continue;
+                // If typeMask is not null, only search for entities with the specified types
+                if(typeMask != null && !typeMask.Contains(entity.type)) {
+                    continue;
+                }
+
+                float dist = entity.DistanceToLine(position, pos2);
+                bool isBetween = entity.IsBetweenPoints(position, pos2);
+                bool distCheck = dist <= entity.size * 2;
+
+                if(dist <= entity.size * 2 && entity.IsBetweenPoints(position, pos2)) {
+                    // Check if the entity is the closest so far
+                    if(entity.Distance(position) < closestDist) {
+                        closestEntity = entity;
+                        closestDist = entity.Distance(position);
+                    }
+                }
+            }
+
+            return closestEntity;
+        }
+        public static float AngleBetween(Vector2 v1, Vector2 v2) {
+            float dot = Vector2.Dot(v1, v2);
+            float mag1 = v1.magnitude;
+            float mag2 = v2.magnitude;
+            float angle = (float)Math.Acos(dot / (mag1 * mag2));
+            return angle;
+        }
+        public float AngleTo(Vector2 pos) {
+            float dy = pos.x - playerEntity.position.x;
+            float dx = pos.y - playerEntity.position.y;
+            return (float)Math.Atan2(dx, -dy);
+        }
+
+        public float AngleTo(Entity entity) {
+            return AngleTo(entity.position);
+        }
+
+        public bool IsDead => playerEntity.shipname.Contains("Spirit") || playerEntity.shipname.Contains("Escape") || playerEntity.shipname == "Pod" || playerEntity.hullMax == 0;
+        public bool IsDocked() {
+            return memory.Read<bool>(memory.isDocked.finalAddress);
+        }
+        #endregion
+        #region ===== Data processing
+        private void ProcessNewChatMessage(GameChat.ChatMessage msg) {
+            if(msg.tab == "Event" && msg.message.Contains("The owners of") && msg.message.Contains("prevent you from entering")) {
+                string startMarker = "owners of";
+                string endMarker = "have set up";
+
+                int startIndex = msg.message.IndexOf(startMarker) + startMarker.Length;
+                int endIndex = msg.message.IndexOf(endMarker, startIndex);
+
+                string extractedLocation = msg.message.Substring(startIndex, endIndex - startIndex).Trim();
+
+                int duration = ExtractDurationFromString(msg.message);
+
+                var lockout = SetLockout(extractedLocation, duration);
+                onLockoutAdded?.Invoke(lockout);
+            } else if(msg.tab == "Event" && msg.message.Contains("You are now locked out")) {
+                string startMarker = "You are now locked out of";
+                string endMarker = "for";
+
+                int startIndex = msg.message.IndexOf(startMarker) + startMarker.Length;
+                int endIndex = msg.message.IndexOf(endMarker, startIndex);
+
+                string extractedLocation = msg.message.Substring(startIndex, endIndex - startIndex).Trim();
+
+                int duration = ExtractDurationFromString(msg.message);
+
+                var lockout = SetLockout(extractedLocation, duration);
+                onLockoutAdded?.Invoke(lockout);
+            } else if(msg.tab == "Event" && msg.message.Contains("Entering ")) {
+                var isOwned = msg.message.Contains("Galaxy owned by");
+                if(!isOwned) currentLocationOwnedBy = "";
+                else {
+                    string startMarker = "Galaxy owned by ";
+                    string endMarker = ".";
+
+                    int startIndex = msg.message.IndexOf(startMarker) + startMarker.Length;
+                    int endIndex = msg.message.IndexOf(endMarker, startIndex);
+
+                    string extractedString = msg.message.Substring(startIndex, endIndex - startIndex).Trim();
+                    currentLocationOwnedBy = extractedString;
+                }
+            } else if(msg.tab == "Event" &&
+                (msg.message.Contains("Insufficient skill in Warp Navigation") || msg.message.Contains("cannot be entered"))
+                || msg.message.Contains("You must upgrade your account") || msg.message.Contains("This wormhole requires a key")
+                || msg.message.Contains("will remain locked until nearby enemies") || msg.message.Contains("This wormhole has no gate")) {
+                var w4 = msg.message.Contains("Insufficient skill in Warp Navigation");
+                if(hasWarp4 && w4) hasWarp4 = false;
+                var p2p = msg.message.Contains("You must upgrade your account");
+                if(isp2p && p2p) isp2p = false;
+                var targetEntity = GetSelectedTargetEntity();
+                if(targetEntity != null && targetEntity.type == Entity.EntityTypes.wormhole && Vector2.Distance(playerEntity.position, targetEntity.position) < 300) {
+                    var galName = UniverseMap.GetGalaxyNameFromWormhole(targetEntity.name);
+                    if(!inaccessibleGalaxies.Contains(galName)) {
+                        inaccessibleGalaxies.Add(galName);
+                    } else {
+                        LogError("Possible error with pathing");
+                    }
+                    var targetGal = UniverseMap.GetGalaxyByName(galName);
+                    if(targetGal != null && !w4 && targetGal.requirements == "") {
+                        targetGal.requirements = msg.message;
+                        UniverseMap.Save();
+                    }
+                    // Repath
+                    if(currentPath!.isValid) {
+                        currentPath = UniverseMap.GetPath(currentLocation, currentPath.GetLastNode(), inaccessibleGalaxies);
+                    }
+                    onCannotJump?.Invoke(targetEntity?.name ?? "", msg.message);
+                }
+            }
+        }
+
+        public int ExtractDurationFromString(string str) {
+            string[] words = str.Split(' ', StringSplitOptions.RemoveEmptyEntries);
+            int days = 0;
+            int hours = 0;
+            int minutes = 0;
+            int seconds = 0;
+
+            for(int i = 0; i < words.Length - 1; i++) {
+                if(int.TryParse(words[i], out int value)) {
+                    if(i + 1 < words.Length) {
+                        string unit = words[i + 1].ToLower();
+                        if(unit.Contains("day"))
+                            days = value;
+                        else if(unit.Contains("hour"))
+                            hours = value;
+                        else if(unit.Contains("minute"))
+                            minutes = value;
+                        else if(unit.Contains("second"))
+                            seconds = value;
+                    }
+                }
+            }
+
+            int totalSeconds = days * 24 * 60 * 60 + hours * 60 * 60 + minutes * 60 + seconds;
+            return totalSeconds;
+        }
+
+        public bool isInDungeon => GetCurrentSystemName().StartsWith("DG ");
+        public bool IsLockedOut(string galaxy) => lockouts.IsLockedOut(galaxy) || Program.globalLockouts.IsLockedOut(galaxy);
+        public Lockouts.Lockout SetLockout(string galaxy, long time, bool _override = false) {
+            var ret = lockouts.SetLockout(galaxy, time, _override);
+            SaveData();
+            return ret;
+        }
+
+        public void TryUseSpeedUp(Vector2 target, float maxTorchDist = 50) {
+            if(maxTorchDist == 0) maxTorchDist = playerEntity.size;
+            var dist = playerEntity.Distance(target);
+            bool useVelocity = playerEntity.velocity.magnitude > 10f;
+            Vector2 forward = playerEntity.Forward();
+
+            var direction = (target - playerEntity.position).normalized;
+            var forwardDot = Vector2.Dot(forward, direction);
+            var velocityDot = (!useVelocity) ? 1 : Vector2.Dot(direction, playerEntity.velocity.normalized);
+            // If very far from wormhole, use OBA
+            //if(dist > 1500) {
+            //    if(forwardDot > 0.999f && velocityDot > 0.99f) {
+            //        var item = inventory.GetItem(Program.AfterburnerTweakGenNames);
+            //        if(item != null) inventory.UseItem(item);
+            //    }
+            //} else
+            // If far from wormhole, use radish torches
+            if(!weaponUsedThisFrame && dist > maxTorchDist && playerEntity.energyPercent > 0.9f) {
+                bool useTorches = false;
+                var aboveMaxSpeed = playerEntity.speed > playerEntity.speedMax * 1.5f;
+                if(!aboveMaxSpeed && forwardDot > 0f) useTorches = true;
+
+                if(useTorches) {
+                    var radishTorches = inventory.GetItem(Program.TorchNames);
+                    if(radishTorches != null) {
+                        inventory.UseItem(radishTorches);
+                        SelectTarget(0);
+                        Shoot(true);
+                    }
+                }
+            }
+        }
+        public void TryUseSpeedUp(Entity target) => TryUseSpeedUp(target.position);
+
+        public bool TraversePath() {
+            if(currentPath == null) return false;
+            currentPath.UpdateCurrentNode(currentLocation);
+            // If path is completed or invalid, or the length is 0, or next node is null, return true
+            if(currentPath.isCompleted || !currentPath.isValid || currentPath.Length() == 0 || currentPath.GetNextNode() == null)
+                return true;
+
+            // Else, find the wormhole to the next node
+            Entity wormhole = entityList.FindWormhole(currentPath.GetNextNode().name);
+            if(wormhole == null && currentLocation != null) {
+                // Find special wormholes
+                var currentGalaxy = UniverseMap.GetGalaxyByName(currentLocation.name);
+                if(currentGalaxy == null) {
+                    ai.LogError("Failed to find current galaxy in TraversePath");
+                    return false;
+                } else {
+                    // Search through wormholes and find one that leads to next node
+                    foreach(var w in currentGalaxy.wormholes) {
+                        if(w.leadsTo == currentPath.GetNextNode().name) {
+                            wormhole = entityList.FindByName(w);
+                            break;
+                        }
+                    }
+                }
+            }
+            if(wormhole == null) {
+                ai!.LogAction("Can't find wormhole to " + currentPath.GetNextNode().name);
+
+                // Try to update current node
+                if(!currentPath.UpdateCurrentNode(currentLocation)) {
+                    ai!.LogAction("Can't update current node");
+
+                    // Try to repath
+                    currentPath = UniverseMap.GetPath(currentLocation, currentPath.GetLastNode());
+                    if(!currentPath.isValid) {
+                        ai!.LogAction("Can't repath");
+                        Thread.Sleep(1000);
+                        return false;
+                    }
+                    return false;
+                }
+                return false;
+            }
+            TryUseSpeedUp(wormhole);
+            WarpThrough(wormhole);
+
+            return false;
+        }
+        public void SetPathTo(Galaxy galaxy) {
+            if(currentPath == null || currentPath.Length() == 0 || currentPath.GetLastNode() != galaxy) {
+                currentPath = UniverseMap.GetPath(currentLocation, galaxy, inaccessibleGalaxies);
+            }
+        }
+        public void SetPathTo(string destination) {
+            var targetGal = UniverseMap.GetGalaxyByName(destination);
+            if(targetGal == null) {
+                LogError("Can't find galaxy " + destination);
+                return;
+            }
+            SetPathTo(targetGal);
+        }
+        #endregion
+        #region ===== Client interactions
+        public void RefreshRenderState() {
+            memory.Write<byte>(0, memory.renderState.finalAddress);
+        }
+        private HashSet<char> mtxKeys = new();
+        public async Task SendKey(char key) {
+            if(mtxKeys.Contains(key)) return;
+
+            mtxKeys.Add(key);
+            PostMessage(hWindow, WM_KEYDOWN, key, 0);
+            await Task.Delay(100);
+            PostMessage(hWindow, WM_KEYUP, key, 0);
+            mtxKeys.Remove(key);
+        }
+        public void SendKeyWithAlt(char key) {
+            PostMessage(hWindow, WM_SYSKEYDOWN, VK_MENU, 0x20380001);
+            Thread.Sleep(100);
+            PostMessage(hWindow, WM_SYSKEYDOWN, key, 0x200B0001);
+            Thread.Sleep(100);
+            PostMessage(hWindow, WM_SYSKEYUP, key, 0xE00B0001);
+            Thread.Sleep(100);
+            PostMessage(hWindow, WM_KEYUP, VK_MENU, 0xC0380001);
+        }
+
+        private bool mtxLeftClick;
+        public async Task LeftClick(Vector2 pos) {
+            if(mtxLeftClick) return;
+            mtxLeftClick = true;
+            uint lParam = (uint)(((int)pos.y << 16) | ((int)pos.x & 0xFFFF));
+
+            PostMessage(hWindow, WM_LBUTTONDOWN, 0x01, lParam);
+
+            await Task.Delay(200);
+
+            PostMessage(hWindow, WM_LBUTTONUP, IntPtr.Zero, lParam);
+
+            mtxLeftClick = false;
+        }
+        private bool mtxRightClick;
+        public async Task RightClick(Vector2 pos) {
+            if(mtxRightClick) return;
+            mtxRightClick = true;
+
+            uint lParam = (uint)(((int)pos.y << 16) | ((int)pos.x & 0xFFFF));
+
+            PostMessage(hWindow, WM_RBUTTONDOWN, 0x01, lParam);
+
+            await Task.Delay(200);
+
+            //PostMessage(hWindow, WM_RBUTTONUP, IntPtr.Zero, lParam);
+
+            mtxRightClick = false;
+        }
+        public void MouseMove(Vector2 pos) {
+            uint lParam = (uint)(((int)pos.y << 16) | (int)pos.x);
+            PostMessage(hWindow, WM_MOUSEMOVE, IntPtr.Zero, lParam);
+        }
+
+        public void SlowDown(float maxSpeed) {
+            if(playerEntity.velocity.magnitude > maxSpeed) {
+                PostMessage(hWindow, WM_KEYDOWN, 0x53, 0);
+            } else {
+                PostMessage(hWindow, WM_KEYUP, 0x53, 0);
+            }
+        }
+
+        public void StopShip() {
+            isShipStopped = true;
+            PostMessage(hWindow, WM_KEYDOWN, 0x53, 0);
+        }
+        public void Unstop() {
+            isShipStopped = false;
+            memory.Write<bool>(false, memory.input_shipStopped.finalAddress);
+            PostMessage(hWindow, WM_KEYUP, 0x53, 0);
+        }
+        public void Shoot(bool state) {
+            if(hWindow == IntPtr.Zero)
+                return;
+
+            const int VK_SPACE = 0x20;
+            if(state) {
+                weaponUsedThisFrame = true;
+                if(isShooting && GetSelectedTargetID() != shootAtTargetID) {
+                    PostMessage(hWindow, WM_KEYUP, VK_SPACE, 0);
+                    Thread.Sleep(500);
+                    isShooting = false;
+                }
+                PostMessage(hWindow, WM_KEYDOWN, VK_SPACE, 0);
+                Thread.Sleep(200);
+                PostMessage(hWindow, WM_KEYUP, VK_SPACE, 0);
+                isShooting = true;
+                shootAtTargetID = GetSelectedTargetID();
+            } else {
+                PostMessage(hWindow, WM_KEYUP, VK_SPACE, 0);
+                isShooting = false;
+            }
+        }
+        public void Autopilot(bool state) {
+            memory.Write<bool>(state, memory.autopilotOn.finalAddress);
+            Unstop();
+            ReleaseRotation();
+        }
+        public void Autopilot(Vector2 position) {
+            memory.Write<int>((int)position.x, memory.autopilotPosX.finalAddress);
+            memory.Write<int>((int)position.y, memory.autopilotPosY.finalAddress);
+            Autopilot(true);
+            var direction = (position - playerEntity.position).normalized;
+            var dot = Vector2.Dot(direction, playerEntity.velocity.normalized);
+            if(playerEntity.speed > playerEntity.speedMax) {
+                if(dot <= 0) StopShip();
+                else Unstop();
+            }
+        }
+        public void Autopilot(ref Entity entity) {
+            Autopilot(entity.position);
+        }
+        public void SetRotation(float rotation) {
+            memory.Write<float>(rotation, playerEntity.baseAddress + Memory.Offsets.entity_rotation);
+            // Hold S
+            PostMessage(hWindow, WM_KEYDOWN, 0x53, 0);
+            Thread.Sleep(100);
+            // Release S
+            PostMessage(hWindow, WM_KEYUP, 0x53, 0);
+        }
+        public void RotateTowards(Vector2 position) {
+            float targetAngle = AngleTo(position);
+
+            // Calculate the angle difference between current rotation and target angle
+            float angleDiff = targetAngle - playerEntity.RealRotation();
+
+            // Normalize the angle difference to be within -pi to pi range
+            if(angleDiff > Math.PI) {
+                angleDiff -= 2 * (float)Math.PI;
+            } else if(angleDiff < -Math.PI) {
+                angleDiff += 2 * (float)Math.PI;
+            }
+
+            if(Math.Abs(angleDiff) < 0.3f) // Stop rotating if angle is ok
+            {
+                PostMessage(hWindow, WM_KEYUP, 0x44, 0); // Release D
+                PostMessage(hWindow, WM_KEYUP, 0x41, 0); // Release A
+                if(Math.Abs(angleDiff) > 0.2f) {
+                    Autopilot(position);
+                    Thread.Sleep(50);
+                    Autopilot(false);
+                }
+                return;
+            }
+
+            // Rotate to the left
+            if(angleDiff > 0) {
+                PostMessage(hWindow, WM_KEYDOWN, 0x41, 0); // Press and hold A
+            } else {
+                PostMessage(hWindow, WM_KEYUP, 0x41, 0); // Release A
+            }
+
+            // Rotate to the right
+            if(angleDiff < 0) {
+                PostMessage(hWindow, WM_KEYDOWN, 0x44, 0); // Press and hold D
+            } else {
+                PostMessage(hWindow, WM_KEYUP, 0x44, 0); // Release D
+            }
+        }
+        public void RotateTowards(ref Entity entity) {
+            RotateTowards(entity.position);
+        }
+        void ReleaseRotation() {
+            PostMessage(hWindow, WM_KEYUP, 0x44, 0); // Release D
+            PostMessage(hWindow, WM_KEYUP, 0x41, 0); // Release A
+        }
+        public void SelectTarget(int id) {
+            memory.Write<int>(id, memory.selectedTarget1.finalAddress);
+            memory.Write<int>(id, memory.selectedTarget2.finalAddress);
+        }
+        private float lastJump;
+        public void Jump() {
+            if(Program.time < lastJump + 1f) return;
+            PostMessage(hWindow, WM_KEYDOWN, 0x46, 0); // Press F
+            Thread.Sleep(100);
+            PostMessage(hWindow, WM_KEYUP, 0x46, 0); // Release F
+            lastJump = Program.time;
+        }
+        public void SelectTarget(ref Entity entity) {
+            SelectTarget(entity.id);
+        }
+
+        public void ScoopHold() {
+            PostMessage(hWindow, WM_KEYDOWN, 0x43, 0);
+        }
+
+        public void ScoopUnhold() {
+            PostMessage(hWindow, WM_KEYUP, 0x43, 0);
+        }
+
+        public void Tractor(Entity target) {
+            tractorUsedThisFrame = true;
+            SelectTarget(target.id);
+            if(!target.isTractored || !playerEntity.isTractored) {
+                SendKey((char)0x47); // G
+            }
+        }
+
+        public void WarpThrough(Entity wormhole, bool slowDown = false) {
+            var dist = playerEntity.Distance(wormhole);
+            if(dist > playerEntity.size * 0.9f + wormhole.size * 0.75f) {
+                if(!slowDown) {
+                    var direction = (wormhole.position - playerEntity.position).normalized;
+                    var dot = Vector2.Dot(direction, playerEntity.velocity.normalized);
+                    if(dot >= 0.99f && playerEntity.speed > playerEntity.speedMax * 0.99f) {
+                        Autopilot(false);
+                    } else {
+                        Autopilot(ref wormhole);
+                    }
+                } else {
+                    Autopilot(ref wormhole);
+                }
+            } else {
+                Autopilot(false);
+            }
+            if(dist < playerEntity.size * 0.9f + wormhole.size * 0.75f) {
+                lastTargetWormhole = wormhole.name;
+                SelectTarget(ref wormhole);
+                Jump();
+                Thread.Sleep(500);
+                UpdatePlayerData();
+                entityList.Update(memory, playerEntity);
+            }
+        }
+        public void MarkAsEnemy() {
+            SendKey((char)0x54);
+        }
+
+        public void DockAt(Entity e) {
+            if(IsDocked()) return;
+            var dist = Vector2.Distance(playerEntity.position, e.position);
+            if(dist > playerEntity.size) {
+                Autopilot(ref e);
+            } else {
+                SelectTarget(ref e);
+                SendKey((char)0x52);
+                StopShip();
+            }
+        }
+
+        private bool mtxDock;
+        public async Task Undock() {
+            if(mtxDock) return;
+            mtxDock = true;
+            if(IsDocked()) {
+                var undockPos = memory.ReadGUIPos(memory.undockButtonPos);
+                if(undockPos == Vector2.zero) {
+                    ai?.LogAction("Undock button not found");
+                    mtxDock = false;
+                    return;
+                }
+                ai?.LogAction(undockPos.ToString());
+                await LeftClick(undockPos + new Vector2(5, 5));
+                if(IsDocked()) await Task.Delay(200);
+            }
+            mtxDock = false;
+        }
+
+        private bool mtxDumpLoots;
+        public async Task<bool> BringLootsHome() {
+            if(mtxDumpLoots) return false;
+            mtxDumpLoots = true;
+
+            memory.UpdateAddresses();
+            var targetGal = UniverseMap.GetGalaxyByName(Program.homeGalaxy);
+            if(targetGal == null) {
+                ai?.LogAction("Home galaxy not found");
+                mtxDumpLoots = false;
+                return false;
+            }
+            // Check location
+            if(currentLocation != targetGal) {
+                ai?.LogAction("Going home to dump loots");
+                SetPathTo(targetGal);
+                TraversePath();
+                mtxDumpLoots = false;
+                return false;
+            }
+            Vector2 pos;
+            // Check docked station
+            if(IsDocked()) {
+                if(DockedAt() != Program.dumpBase) {
+                    ai?.LogAction("Docked at wrong station, undocking");
+                    Undock();
+                    mtxDumpLoots = false;
+                    return false;
+                } else {
+                    ai?.LogAction("Transferring items");
+                    // At correct station
+                    // Toggle inventory window on
+                    if(!memory.Read<bool>(memory.inventoryToggle)) {
+                        memory.Write(true, memory.inventoryToggle);
+                        await Task.Delay(100);
+                    }
+                    // Check if itemoptions is open
+                    bool v = memory.Read<bool>(memory.itemOptionsToggle);
+                    long timer = 0;
+                    if(!v) {
+                        pos = memory.ReadVector2Int(memory.inventoryWindowPosition);
+                        pos += new Vector2(50, Random(50, 150));
+                        pos *= Program.GetDPIScaling();
+                        MouseMove(new Vector2(0, 0));
+                        await RightClick(pos);
+                        timer = Program.time + 1000;
+                        while(!memory.Read<bool>(memory.itemOptionsToggle) && Program.time < timer) {
+                            await Task.Delay(100);
+                        }
+                        if(!memory.Read<bool>(memory.itemOptionsToggle)) {
+                            ai?.LogAction("Failed to open inventory window");
+                            mtxDumpLoots = false;
+                            await Task.Delay(500);
+                            return false;
+                        }
+                    }
+                    var itemOptions = memory.ReadWString(memory.itemOptionsList).Split("|");
+                    var indexOfAll = Array.FindIndex(itemOptions, x => x.Contains("Transfer all"));
+                    if(indexOfAll == -1) {
+                        ai?.LogAction("Failed to find 'Transfer all' option");
+                        await Task.Delay(1000);
+                        mtxDumpLoots = false;
+                        return false;
+                    }
+                    var posY = indexOfAll * 13 + 5;
+                    pos = memory.ReadVector2Int(memory.itemOptionsPosition);
+                    pos += new Vector2(10, posY);
+                    pos *= Program.GetDPIScaling();
+                    v = memory.Read<bool>(memory.itemTransferAllOptionsToggle);
+                    // Check if transfer options are open
+                    if(!v) {
+                        MouseMove(pos);
+                        timer = Program.time + 1000;
+                        while(!memory.Read<bool>(memory.itemTransferAllOptionsToggle) && Program.time < timer) {
+                            await Task.Delay(100);
+                        }
+                        if(!memory.Read<bool>(memory.itemTransferAllOptionsToggle)) {
+                            ai?.LogAction("Failed to open inventory options toggle");
+                            await Task.Delay(500);
+                            mtxDumpLoots = false;
+                            return false;
+                        }
+                        await Task.Delay(1000);
+                    }
+                    pos = memory.ReadVector2Int(memory.itemTransferAllOptionsPosition);
+                    // Click on transfer all to base
+                    pos += new Vector2(25, 10);
+                    pos *= Program.GetDPIScaling();
+                    MouseMove(pos);
+                    await Task.Delay(1000);
+
+                    List<Inventory.Item> itemsBefore;
+                    // Copy current items from inventory
+                    itemsBefore = new List<Inventory.Item>(inventory.items);
+                    // Click
+                    await LeftClick(pos);
+                    var timeMax = Program.time + 5000;
+                    while(inventory.items.Count == itemsBefore.Count && Program.time < timeMax) {
+                        await Task.Delay(100);
+                        inventory.Update();
+                    }
+                    await Task.Delay(100);
+                    inventory.Update();
+                    mtxDumpLoots = false;
+
+                    var dumped = itemsBefore.Count != inventory.items.Count;
+                    if(dumped) {
+                        List<Inventory.Item> delta = new();
+                        lock(inventory.mtx) {
+                            foreach(var item in itemsBefore) {
+                                if(inventory.items.Find(e => e.id2 == item.id2) == null) {
+                                    delta.Add(item);
+                                }
+                            }
+                        }
+
+                        Log("unloaded loots into dump base");
+                        onLootDumped?.Invoke(delta);
+                    }
+                    memory.Write(false, memory.inventoryToggle);
+                    dumpLoots = false;
+
+                    return dumped;
+                }
+            }
+
+            // Dock at dump station
+            var targetBase = entityList.FindByName(Program.dumpBase, ref entityList.aibases);
+            if(targetBase == null) {
+                ai?.LogAction("Dump base not found");
+                mtxDumpLoots = false;
+                return false;
+            }
+            ai?.LogAction("Docking at dump base");
+            DockAt(targetBase);
+            mtxDumpLoots = false;
+            return false;
+        }
+        private string repairAt = "";
+        public void Repair() {
+            onRepaired?.Invoke();
+            needRepair = false;
+            // TODO
+            return;
+            if(repairAt == "") {
+                UniverseMap.AstarSearch(currentLocation, gal => {
+                    if(gal.aistations > 0) {
+                        repairAt = gal.name;
+                        return false;
+                    }
+                    return true;
+                }, inaccessibleGalaxies);
+            }
+
+            if(currentLocation.name != repairAt) {
+                SetPathTo(repairAt);
+                TraversePath();
+                return;
+            } else {
+                if(!IsDocked()) {
+                    var targetBase = entityList.GetNearest(entityList.aibases, playerEntity.position, 99999999);
+                    if(targetBase == null) {
+                        ai?.LogAction("Target AI base not found");
+                        return;
+                    }
+                    ai?.LogAction("Docking at AI base for repair");
+                    DockAt(targetBase);
+                    return;
+                } else {
+
+                }
+
+            }
+        }
+        #endregion
+        #region ===== Data dumps
+        public delegate bool DumpEntitiesCallback(Entity entity);
+        public void DumpEntities(DumpEntitiesCallback callback = null) {
+            if(callback == null) {
+                entityList.DumpListToFile("entityDump");
+                return;
+            }
+            string filePath = $"entityDump_{(playerEntity?.name ?? "")}.txt";
+
+            using(StreamWriter writer = new StreamWriter(filePath)) {
+                foreach(Entity entity in entityList.allEntities) {
+                    if(!callback(entity)) continue;
+                    writer.WriteLine(entityList.Dump(entity));
+                }
+                writer.Close();
+            }
+        }
+        public void DumpInventory() {
+            string filePath = $"inventoryDump_{(playerEntity?.name ?? "")}.txt";
+
+            using(StreamWriter writer = new StreamWriter(filePath)) {
+                foreach(var item in inventory.items) {
+                    writer.WriteLine(item.ToString());
+                }
+                writer.Close();
+            }
+        }
+        #endregion
+        // ===== Update
+        public void Update() {
+            while(running) {
+                if(!memory.isReady || Program.allBotsPaused || paused) {
+                    Thread.Sleep(50);
+                    continue;
+                }
+                tractorUsedThisFrame = false;
+                weaponUsedThisFrame = false;
+                RefreshRenderState();
+                Stopwatch stopwatch = new Stopwatch();
+                stopwatch.Start();
+                var docked = IsDocked();
+                if(wasDockedLastFrame && !docked) {
+                    onUndock?.Invoke();
+                    memory.UpdateAddresses();
+                } else if(!wasDockedLastFrame && docked) {
+                    onDock?.Invoke();
+                    memory.UpdateAddresses();
+                }
+
+                UpdatePlayerData();
+                entityList.Update(memory, playerEntity);
+                gameChat.Update();
+                inventory.Update();
+
+                var sysName = GetCurrentSystemName();
+                if(sysName != lastLocationName) {
+                    SystemChanged();
+                    lastLocationName = sysName;
+                }
+
+                try {
+                    if(ai != null) {
+                        ai.Update();
+                    }
+                } catch(System.Exception e) {
+                    LogError(e.Message);
+                }
+
+                stopwatch.Stop();
+                var text = $"{name} ({playerEntity.name}) {stopwatch.ElapsedMilliseconds}ms";
+                if(ai != null) text += $", {ai.ReadActionStack()}";
+                ThreadHelperClass.SetText(BotWindow.instance, statusLabel, text);
+                Thread.Sleep(5);
+            }
+            hasExited = true;
+        }
+
+        private async Task MappingTask(int systemID) {
+            await Task.Delay(100);
+            entityList.Update(memory, playerEntity);
+            Galaxy gal = new Galaxy();
+            gal.id = systemID;
+            gal.name = GetCurrentSystemName();
+            gal.dangerFactor = GetCurrentSystemDF();
+            gal.layer = GetCurrentSystemLayer();
+            gal.isDungeon = isInDungeon;
+            // Get entities
+            gal.aistations = entityList.CountByType(Entity.EntityTypes.aibase);
+            gal.playerstations = entityList.CountByType(Entity.EntityTypes.playerbase);
+            gal.asteroids = entityList.CountByType(Entity.EntityTypes.asteroid);
+            gal.moons = entityList.CountByType(Entity.EntityTypes.moon);
+            gal.planets = entityList.CountByType(Entity.EntityTypes.planet);
+            gal.stars = entityList.CountByType(Entity.EntityTypes.star);
+            gal.ownedBy = currentLocationOwnedBy;
+            gal.wormholes = new();
+
+            lock(entityList.entityListLock) {
+                for(int i = 0; i < entityList.wormholes.Count; i++) {
+                    var entity = entityList.wormholes[i];
+                    if(entity.name == "") {
+                        Log("Wormhole with no name in system " + gal.name);
+                        continue;
+                    }
+                    gal.wormholes.Add(new Wormhole(entity.name));
+                    if(UniverseMap.IsDungeon(entity.name)) {
+                        gal.dungeons++;
+                    }
+                }
+            }
+
+            if(previousLocation != null && lastTargetWormhole != "") {
+                var wh = previousLocation.wormholes.Find(e => e.name == lastTargetWormhole);
+                if(wh != null && wh.leadsTo != gal.name) {
+                    var previousLead = wh.leadsTo;
+                    wh.leadsTo = gal.name;
+                    LogSpecial($"Fixed wormhole {lastTargetWormhole} link from {previousLead} to {gal.name}");
+
+                    var expectedGalaxyName = UniverseMap.GetGalaxyNameFromWormhole(lastTargetWormhole);
+                    var galaxy = UniverseMap.GetGalaxyByName(expectedGalaxyName);
+                    if(galaxy != null && !galaxy.explored) {
+                        UniverseMap.RemoveGalaxy(galaxy);
+                        UniverseMap.Save();
+                        LogSpecial("Removed non existing galaxy \"" + galaxy.name + "\" from map");
+                    }
+                    UniverseMap.AddSpecialWormhole(wh);
+                    onWormholeLinkFixed?.Invoke(lastTargetWormhole);
+                }
+
+                if(lastTargetWormhole.StartsWith("Rift to ")) gal.isInstance = true;
+            }
+
+            Log("Mapping " + gal.name + " (" + systemID.ToString("X") + ")");
+            // Add to map
+            UniverseMap.AddGalaxy(gal);
+            DungeonMapping(gal);
+            isMapping = false;
+            if(this.currentLocation == null) this.currentLocation = UniverseMap.GetGalaxyByID(systemID);
+        }
+
+        private async Task DungeonMapping(Galaxy gal) {
+            await Task.Delay(100);
+            if(isInDungeon && insideDungeon != "") {
+                var rootDungeon = UniverseMap.GetDungeonByName(insideDungeon);
+                if(rootDungeon == null) {
+                    LogError("Could not find dungeon " + insideDungeon);
+                } else {
+                    Dungeon.DungeonLevel dungeonLevel = UniverseMap.GetDungeonLevelByName(gal.name);
+                    bool overwrite = dungeonLevel != null;
+                    if(dungeonLevel == null) {
+                        dungeonLevel = new();
+                    }
+                    // Count mobs
+                    int totalMobs = 0;
+                    Dictionary<string, Dungeon.Mob> mobs = new();
+                    foreach(var entity in entityList.allShips) {
+                        if(!entity.teamname.StartsWith("DX")) continue;
+                        totalMobs++;
+                        if(!mobs.ContainsKey(entity.shipname)) {
+                            mobs.Add(entity.shipname, new Dungeon.Mob(entity.name, entity.shipname, entity.level, 1));
+                        } else {
+                            mobs[entity.shipname].amount++;
+                        }
+                    }
+                    // Check if should update dungeon data
+                    if(overwrite) {
+                        var oldMobs = 0;
+                        foreach(var mob in dungeonLevel.mobs) {
+                            oldMobs += mob.amount;
+                        }
+                        if(oldMobs < totalMobs) {
+                            dungeonLevel.mobs = mobs.Values.ToList();
+                            Log("Updated dungeon mobs for " + gal.name + " from " + oldMobs + " to " + totalMobs);
+                            UniverseMap.Save();
+                        }
+                    } else {
+                        // Set dungeon data
+                        dungeonLevel.galaxy = gal.name;
+                        dungeonLevel.mobs = mobs.Values.ToList();
+                        //if(UniverseMap.GetDungeonDepthLevel(gal.name) == 0) {
+                        //    // Find a mob that has only one of amount
+                        //    var mob = mobs.Values.Where(x => x.amount == 1).FirstOrDefault();
+                        //    if(mob == null) {
+                        //        LogError("Failed to find dungeon boss?");
+                        //    } else {
+                        //        rootDungeon.bosses.Add(mob);
+                        //    }
+                        //}
+                        rootDungeon.levels.Add(dungeonLevel);
+                        Log("Added dungeon level " + gal.name + " to " + rootDungeon.name + " with " + totalMobs + " mobs");
+                        UniverseMap.Save();
+                    }
+                }
+            }
+        }
+
+        private async Task SystemChangedTask() {
+            previousLocation = currentLocation;
+            DateTime startTime = DateTime.Now;
+            int systemIDWhenEntered = GetCurrentSystemID();
+            while(entityList.CountByType(Entity.EntityTypes.wormhole) == 0 && (DateTime.Now - startTime).TotalMilliseconds < 10000) {
+                await Task.Delay(100);
+            }
+            int systemID = GetCurrentSystemID();
+            if(systemID != 0 && systemID == systemIDWhenEntered && !isMapping) {
+                isMapping = true;
+                // Check if can map and system is not mapped
+                Galaxy galaxy = UniverseMap.GetGalaxyByID(systemID);
+                if(galaxy != null) DungeonMapping(galaxy);
+                if(doUniverseMapping && (galaxy == null || galaxy.scheduledForRemap || !galaxy.explored)) {
+                    // Create new thread
+                    //Thread mappingThread = new Thread(() => MappingTask(systemID));
+                    //mappingThread.Start(); // Start the thread
+                    await MappingTask(systemID);
+                } else {
+                    isMapping = false;
+                    //Program.Log($"system {galaxy.name}({systemID:X}) is already mapped");
+                }
+            } // End mapping
+            this.currentLocation = UniverseMap.GetGalaxyByName(GetCurrentSystemName());
+            if(this.currentLocation == null) {
+                Program.LogError(this.name + ": could not find current location");
+            }
+            this.isCurrentSystemLoaded = true;
+            entityList.Update(memory, playerEntity);
+            onSystemChangedAndLoaded?.Invoke();
+        }
+
+        public void SystemChanged() {
+            isCurrentSystemLoaded = false;
+            if(isInDungeon) {
+                // If this is level 0 then not valid entrance
+                var thisDgLevel = UniverseMap.GetDungeonDepthLevel(GetCurrentSystemName());
+                // Or if there's no gate to root galaxy then not valid entrance
+                var foundRootGate = false;
+                foreach(var item in entityList.wormholes) {
+                    var thisGateLevel = UniverseMap.GetDungeonDepthLevel(item.name);
+                    if(thisGateLevel == -1) {
+                        foundRootGate = true;
+                        break;
+                    }
+                }
+                if(foundRootGate && thisDgLevel != 0 && insideDungeon == "") {
+                    insideDungeon = GetCurrentSystemName();
+                    Log("Entering dungeon " + insideDungeon);
+                }
+            } else {
+                insideDungeon = "";
+            }
+            //Thread systemChangedThread = new Thread(SystemChangedThread);
+            //systemChangedThread.Start();
+            SystemChangedTask();
+            onSystemChanged?.Invoke();
+        }
+
+        public void SaveData(string characterName = "") {
+            if(characterName == "") {
+                if(playerEntity != null && playerEntity.name != "") characterName = playerEntity.name;
+            }
+            if(characterName == "") {
+                LogError("Could not save data, character name is empty");
+                return;
+            }
+            var filePath = Path.Combine(Program.SAVES_FOLDER, characterName + "_lockouts.json");
+            if(!Directory.Exists(Program.SAVES_FOLDER)) {
+                Directory.CreateDirectory(Program.SAVES_FOLDER);
+            }
+
+            lockouts.ClearOld();
+
+            using(StreamWriter file = File.CreateText(filePath)) {
+                var j = JsonConvert.SerializeObject(lockouts, Formatting.Indented);
+                file.Write(j.ToString());
+                file.Close();
+            }
+        }
+        public void LoadData(string characterName = "") {
+            if(characterName == "") {
+                if(playerEntity != null && playerEntity.name != "") characterName = playerEntity.name;
+            }
+            if(characterName == "") {
+                LogError("Could not load data, character name is empty");
+                return;
+            }
+            var filePath = Path.Combine(Program.SAVES_FOLDER, characterName + "_lockouts.json");
+            if(!File.Exists(filePath)) {
+                return;
+            }
+            using(StreamReader file = File.OpenText(filePath)) {
+                var j = file.ReadToEnd();
+                lockouts = JsonConvert.DeserializeObject<Lockouts>(j);
+                file.Close();
+            }
+        }
+    }
+}

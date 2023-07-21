@@ -1,0 +1,226 @@
+﻿namespace ssbot_6_cs {
+    partial class BotWindow {
+        /// <summary>
+        ///  Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        ///  Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing) {
+            lock(Program.bots) {
+                foreach(var item in Program.bots) {
+                    item.running = false;
+                }
+                Program.bots.Clear();
+            }
+            System.Threading.Thread.Sleep(500);
+            if(disposing && (components != null)) {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        ///  Required method for Designer support - do not modify
+        ///  the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent() {
+            consoleText = new RichTextBox();
+            label1 = new Label();
+            botStatusPanel = new Panel();
+            panel1 = new Panel();
+            button1 = new Button();
+            button3 = new Button();
+            button4 = new Button();
+            button5 = new Button();
+            button6 = new Button();
+            button7 = new Button();
+            button8 = new Button();
+            panel1.SuspendLayout();
+            SuspendLayout();
+            // 
+            // consoleText
+            // 
+            consoleText.AccessibleName = "ConsoleText";
+            consoleText.BackColor = Color.FromArgb(64, 64, 64);
+            consoleText.ForeColor = Color.GreenYellow;
+            consoleText.Location = new Point(12, 12);
+            consoleText.Name = "consoleText";
+            consoleText.ReadOnly = true;
+            consoleText.Size = new Size(428, 654);
+            consoleText.TabIndex = 0;
+            consoleText.Text = "";
+            // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.Location = new Point(171, 0);
+            label1.Name = "label1";
+            label1.Size = new Size(62, 20);
+            label1.TabIndex = 1;
+            label1.Text = "Console";
+            // 
+            // botStatusPanel
+            // 
+            botStatusPanel.BackColor = Color.FromArgb(64, 64, 64);
+            botStatusPanel.Location = new Point(3, 3);
+            botStatusPanel.Name = "botStatusPanel";
+            botStatusPanel.Padding = new Padding(1);
+            botStatusPanel.Size = new Size(723, 647);
+            botStatusPanel.TabIndex = 2;
+            // 
+            // panel1
+            // 
+            panel1.BackColor = SystemColors.Desktop;
+            panel1.Controls.Add(botStatusPanel);
+            panel1.Location = new Point(458, 9);
+            panel1.Name = "panel1";
+            panel1.Size = new Size(728, 653);
+            panel1.TabIndex = 3;
+            // 
+            // button1
+            // 
+            button1.BackColor = Color.DimGray;
+            button1.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            button1.FlatAppearance.CheckedBackColor = Color.White;
+            button1.ForeColor = Color.White;
+            button1.Location = new Point(1201, 9);
+            button1.Name = "button1";
+            button1.Size = new Size(94, 29);
+            button1.TabIndex = 4;
+            button1.Text = "Test";
+            button1.UseVisualStyleBackColor = false;
+            button1.Click += button_test_Click;
+            // 
+            // button3
+            // 
+            button3.BackColor = Color.DimGray;
+            button3.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            button3.FlatAppearance.CheckedBackColor = Color.White;
+            button3.ForeColor = Color.White;
+            button3.Location = new Point(1301, 9);
+            button3.Name = "button3";
+            button3.Size = new Size(120, 29);
+            button3.TabIndex = 5;
+            button3.Text = "Pause all bots";
+            button3.UseVisualStyleBackColor = false;
+            button3.Click += button_pauseAll_Click;
+            // 
+            // button4
+            // 
+            button4.BackColor = Color.DimGray;
+            button4.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            button4.FlatAppearance.CheckedBackColor = Color.White;
+            button4.ForeColor = Color.White;
+            button4.Location = new Point(1440, 79);
+            button4.Name = "button4";
+            button4.Size = new Size(106, 29);
+            button4.TabIndex = 6;
+            button4.Text = "Clear console";
+            button4.UseVisualStyleBackColor = false;
+            button4.Click += button4_clearConsole_Click;
+            // 
+            // button5
+            // 
+            button5.BackColor = Color.DimGray;
+            button5.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            button5.FlatAppearance.CheckedBackColor = Color.White;
+            button5.ForeColor = Color.White;
+            button5.Location = new Point(1201, 44);
+            button5.Name = "button5";
+            button5.Size = new Size(180, 29);
+            button5.TabIndex = 7;
+            button5.Text = "Unexplored gals left";
+            button5.UseVisualStyleBackColor = false;
+            button5.Click += button5_unexploredGalaxiesLeft_Click;
+            // 
+            // button6
+            // 
+            button6.BackColor = Color.DimGray;
+            button6.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            button6.FlatAppearance.CheckedBackColor = Color.White;
+            button6.ForeColor = Color.White;
+            button6.Location = new Point(1201, 79);
+            button6.Name = "button6";
+            button6.Size = new Size(233, 29);
+            button6.TabIndex = 8;
+            button6.Text = "Reset prospecting cooldowns";
+            button6.UseVisualStyleBackColor = false;
+            button6.Click += button6_resetProspectingCooldowns_Click;
+            // 
+            // button7
+            // 
+            button7.BackColor = Color.DimGray;
+            button7.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            button7.FlatAppearance.CheckedBackColor = Color.White;
+            button7.ForeColor = Color.White;
+            button7.Location = new Point(1387, 44);
+            button7.Name = "button7";
+            button7.Size = new Size(174, 29);
+            button7.TabIndex = 9;
+            button7.Text = "Prospectable gals left";
+            button7.UseVisualStyleBackColor = false;
+            button7.Click += button7_prospectableGalsLeft_Click;
+            // 
+            // button8
+            // 
+            button8.BackColor = Color.DimGray;
+            button8.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            button8.FlatAppearance.CheckedBackColor = Color.White;
+            button8.ForeColor = Color.White;
+            button8.Location = new Point(1427, 9);
+            button8.Name = "button8";
+            button8.Size = new Size(94, 29);
+            button8.TabIndex = 10;
+            button8.Text = "Resume all";
+            button8.UseVisualStyleBackColor = false;
+            // 
+            // BotWindow
+            // 
+            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleMode = AutoScaleMode.Font;
+            AutoScroll = true;
+            BackColor = SystemColors.InactiveCaptionText;
+            ClientSize = new Size(1604, 678);
+            Controls.Add(button8);
+            Controls.Add(button7);
+            Controls.Add(button6);
+            Controls.Add(button5);
+            Controls.Add(button4);
+            Controls.Add(button3);
+            Controls.Add(button1);
+            Controls.Add(label1);
+            Controls.Add(consoleText);
+            Controls.Add(panel1);
+            ForeColor = Color.Lime;
+            Name = "BotWindow";
+            Text = "SS bot";
+            FormClosing += BotWindow_FormClosing;
+            Load += Form1_Load;
+            panel1.ResumeLayout(false);
+            ResumeLayout(false);
+            PerformLayout();
+        }
+
+        #endregion
+
+        public RichTextBox consoleText;
+        private Label label1;
+        public Panel botStatusPanel;
+        private Label label2;
+        private Panel panel1;
+        private Button button1;
+        private Button button2;
+        private Button button3;
+        private Button button4;
+        private Button button5;
+        private Button button6;
+        private Button button7;
+        private Button button8;
+    }
+}

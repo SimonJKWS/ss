@@ -1,0 +1,92 @@
+﻿namespace ssbot_6_cs {
+    internal class Inventory {
+        private const long updateInterval = 1000;
+        public BotInstance? bot;
+        public List<Item> items = new();
+        public object mtx { get; private set; } = new();
+        public nint inventoryAddress { get; private set; }
+
+        private long updateCooldown = -updateInterval;
+
+        public void Update() {
+            if(Program.time < updateCooldown) return;
+            lock(mtx) {
+                updateCooldown = Program.time + updateInterval;
+
+                inventoryAddress = bot!.memory.Read<int>(bot.playerEntity.baseAddress + Memory.Offsets.entity_inventory);
+                var allItems = bot.memory.ReadList1(inventoryAddress);
+                items.Clear();
+                foreach(var item in allItems) {
+                    var newItem = new Item();
+                    newItem.Read(item, bot);
+                    items.Add(newItem);
+                }
+            }
+        }
+
+        public Item GetItem(string name) {
+            return items.FirstOrDefault(x => x.name == name);
+        }
+        public Item GetItem(string[] names) {
+            return items.FirstOrDefault(x => names.Contains(x.name));
+        }
+
+        public Item GetItem(nint id1) {
+            return items.FirstOrDefault(x => x.id1 == id1);
+        }
+
+        public void UpdateItem(Item item) {
+            item.Read(item.address, bot);
+        }
+
+        public void UseItem(Item? item) {
+            if(item == null) {
+                bot!.LogError("Tried to use null item");
+                return;
+            }
+            item.Read(item.address, bot);
+            if(item.charge < 1) return;
+            bot!.memory.Write<nint>(item.id2, bot.memory.hotkey0item);
+            bot!.SendKey('0');
+        }
+
+        public class Item {
+            public nint address;
+            public string? name;
+            public nint id1;
+            public short id2;
+            public bool isEquipped;
+            public int size;
+            public int quantity;
+            public short tech;
+            public double chargeRequired;
+            public double chargeProgress;
+
+            public float charge => (chargeRequired == -1) ? 1 : (float)chargeProgress / (float)chargeRequired;
+
+            public void Read(nint address, BotInstance? bot) {
+                this.address = address;
+                name = bot!.memory.ReadString(address + 0x10);
+                id1 = bot!.memory.Read<int>(address + 0x68);
+                id2 = bot!.memory.Read<short>(address + 0x6C);
+                int bitset = bot!.memory.Read<int>(address + 0x78);
+                isEquipped = (bitset & 0x1) != 0;
+                size = bot!.memory.Read<int>(address + 0x50);
+                quantity = bot!.memory.Read<int>(address + 0x7C);
+                tech = bot!.memory.Read<short>(address + 0x48);
+                chargeRequired = bot!.memory.Read<double>(address + 0xC0);
+                chargeProgress = bot!.memory.Read<double>(address + 0xD0);
+            }
+
+            public override string ToString() {
+                var str = $"{name} - {address:X}, {id1:X}, {id2:X}\r\n";
+                str += $"Equipped: {isEquipped}\r\n";
+                str += $"Size: {size}\r\n";
+                str += $"Quantity: {quantity}\r\n";
+                str += $"Tech: {tech}\r\n";
+                str += $"Charge: {chargeProgress}/{chargeRequired} ({charge.ToString("F2")})\r\n";
+                return str;
+            }
+        }
+    }
+}

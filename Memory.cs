@@ -1,0 +1,361 @@
+﻿using System.Diagnostics;
+using System.Runtime.InteropServices;
+using System.Text;
+
+
+namespace ssbot_6_cs {
+    internal class Memory {
+        [DllImport("kernel32.dll", SetLastError = true)]
+        public static extern bool ReadProcessMemory(IntPtr hProcess, IntPtr lpBaseAddress, [Out] byte[] lpBuffer, uint nSize, out int lpNumberOfBytesRead);
+        [DllImport("kernel32.dll", SetLastError = true)]
+        public static extern bool WriteProcessMemory(IntPtr hProcess, IntPtr lpBaseAddress, byte[] lpBuffer, uint nSize, out int lpNumberOfBytesWritten);
+
+        // Handles whether memory has been initialized
+        public bool isReady { get; private set; }
+
+        public int processBaseAddress;
+        public IntPtr hProcess { get; private set; }
+        public uint processId { get; private set; }
+
+        public void Attach(IntPtr hProcess, uint processId) {
+            isReady = false;
+            this.hProcess = hProcess;
+            this.processId = processId;
+            ResolveModuleBaseAddress();
+            UpdateAddresses();
+            isReady = true;
+        }
+
+        #region POINTERS and OFFSETS
+        public const int GUI_BASE = 0x00699CFC;
+        public const int INVENTORY_WINDOW_BASE = 0x006EE074;
+        // == Main ==
+        public MemoryAddress playerData = new(0x699DF8, 0x0);
+        public MemoryAddress credits = new(0x699E50, 0x0);
+        public MemoryAddress renderState = new(0x699C80, 0x0);
+        public MemoryAddress isDocked = new(0x6EDFBC, 0x0);
+        public MemoryAddress dockedAt = new(0x0066C7F4, new List<int> { 0x0, 0x8, 0x4, 0x9C }, 0x0);
+        // == Objects ==
+        public MemoryAddress object_list_first = new(0x75E794, 0x0);
+        public MemoryAddress object_list_last = new(0x75E794 + 0x4, 0x0);
+        // == Target ==
+        public MemoryAddress selectedTarget1 = new(0x699E64, 0x0);
+        public MemoryAddress selectedTarget2 = new(0x699E64, 0x0);
+        // == Weapon ==
+        public MemoryAddress selectedWeaponRange = new(GUI_BASE, new List<int> { 0x38, 0x4, 0x0, 0x4, 0x20, 0xC, 0xC, 0x640 }, 0x0);
+        public MemoryAddress selectedWeaponID = new(0x66C344, 0x0);
+        // == Autopilot ==
+        public MemoryAddress autopilotOn = new(0x699DE8, 0x0);
+        public MemoryAddress autopilotPosX = new(0x7738F0 + 0x0, 0x0);
+        public MemoryAddress autopilotPosY = new(0x7738F0 + 0x4, 0x0);
+        public MemoryAddress autopilotTargetEntityID = new(0x7738E4, 0x0);
+        // == Input ==
+        public MemoryAddress hotkey0item = new(0x006EE0D4, new List<int> { 0x4, 0, 0x8, 0, 0x14 }, 0x0);
+        public MemoryAddress input_spacebar = new(0x699E80, 0x0);
+        public MemoryAddress input_shipStopped = new(0x77383A, 0x0);
+        // == Chat ==
+        public MemoryAddress chatMessageListBegin = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x8, 0xC, 0, 0x570, 0x10 }, 0);
+        public MemoryAddress chatMessageListEnd = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x8, 0xC, 0, 0x570, 0x14 }, 0);
+        // == Location ==
+        public MemoryAddress currentSystemID = new(0x6EDFE0, 0x0);
+        public MemoryAddress currentSystemName = new(0x6EDFE4, 0x0);
+        public MemoryAddress currentSystemDF = new(0x6EE010, 0x0);
+        public MemoryAddress currentSystemLayer = new(GUI_BASE, new List<int> { 0x38, 0x0, 0x20, 0x24, 0xC, 0x8, 0xC, 0x28, 0x608, 0x0 }, 0x9C);
+        // == GUI ==
+        public MemoryAddress inventoryWindowPosition = new(INVENTORY_WINDOW_BASE, new List<int> { 0x48, 0x0, 0x8, 0xC, 0x38 }, 0x0);
+        public MemoryAddress itemOptionsPosition = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x20, 0xC, 0x10, 0x38 }, 0x0);
+        public MemoryAddress itemOptionsList = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x20, 0xC, 0x10, 0x9C }, 0x0);
+        public MemoryAddress itemTransferOptionsList = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x20, 0xC, 0x10, 0xC, 0xC, 0x9C }, 0x0);
+        public MemoryAddress itemTransferAllOptionsPosition = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x20, 0xC, 0x10, 0xC, 0xC, 0x38 }, 0x0);
+        public MemoryAddress undockButtonPos = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x4, 0xC, 0x8, 0xC, 0x2C, 0x38 }, 0x0);
+
+        public MemoryAddress inventoryToggle = new(INVENTORY_WINDOW_BASE, new List<int> { 0x48, 0x0, 0x8, 0xC, 0x98 }, 0x0);
+        public MemoryAddress itemOptionsToggle = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x20, 0xC, 0x10, 0x98 }, 0x0);
+        public MemoryAddress itemTransferAllOptionsToggle = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x20, 0xC, 0x10, 0xC, 0xC, 0x98 }, 0x0);
+
+        public static class Offsets {
+            // === Entity
+            public const int entity_type = 0x8;
+            public const int entity_id = 0x1C;
+            public const int entity_name = 0x25C;
+            public const int entity_teamname = 0x480;
+            public const int entity_shipname = 0x884;
+            public const int entity_shiptype = 0x89C;
+
+            public const int entity_posx = 0x280;
+            public const int entity_posx2 = 0x2C8;
+            public const int entity_posy = 0x288;
+            public const int entity_posy2 = 0x2D0;
+            public const int entity_velocityx = 0x2D8;
+            public const int entity_velocityy = 0x2D8 + 0x8;
+            public const int entity_rotation = 0x2F0;
+            public const int entity_rotation2 = 0x110;
+            public const int entity_speed = 0x2E8;
+            public const int entity_speedMax = 0x908;
+
+            public const int entity_isVisible = 0xE8;
+            public const int entity_isTractored = 0x190;
+            public const int entity_stasisType = 0x4D3;
+
+            public const int entity_inventory = 0x448;
+            public const int entity_size = 0x302;
+            public const int entity_hullUsed = 0x450;
+            public const int entity_hullMax = 0x580;
+
+            public const int entity_level = 0x874;
+            public const int entity_droneLevel = 0x8F8;
+            public const int entity_owner = 0x8FC;
+
+            public const int entity_shield = 0x530;
+            public const int entity_shieldRegen = 0x478;
+            public const int entity_shieldMax = 0x578;
+
+            public const int entity_energy = 0x538;
+            public const int entity_energyRegen = 0x470;
+            public const int entity_energyMax = 0x584;
+            // === Chat
+            public const int chat_tab = 0x0;
+            public const int chat_message = 0x18;
+            public const int chat_messageSize = 0x28;
+
+        }
+        #endregion
+        public void UpdateAddresses() {
+            playerData.ResolveAddress(this);
+            credits.ResolveAddress(this);
+            renderState.ResolveAddress(this);
+            isDocked.ResolveAddress(this);
+            dockedAt.ResolveAddress(this);
+
+            object_list_first.ResolveAddress(this);
+            object_list_last.ResolveAddress(this);
+            selectedTarget1.ResolveAddress(this);
+            selectedTarget2.ResolveAddress(this);
+            selectedWeaponRange.ResolveAddress(this);
+            selectedWeaponID.ResolveAddress(this);
+            autopilotOn.ResolveAddress(this);
+            autopilotPosX.ResolveAddress(this);
+            autopilotPosY.ResolveAddress(this);
+            autopilotTargetEntityID.ResolveAddress(this);
+            hotkey0item.ResolveAddress(this);
+            input_spacebar.ResolveAddress(this);
+            input_shipStopped.ResolveAddress(this);
+            chatMessageListBegin.ResolveAddress(this);
+            chatMessageListEnd.ResolveAddress(this);
+            currentSystemID.ResolveAddress(this);
+            currentSystemName.ResolveAddress(this);
+            currentSystemDF.ResolveAddress(this);
+            currentSystemLayer.ResolveAddress(this);
+
+            inventoryWindowPosition.ResolveAddress(this);
+            itemOptionsPosition.ResolveAddress(this);
+            itemOptionsList.ResolveAddress(this);
+            itemTransferOptionsList.ResolveAddress(this);
+            itemTransferAllOptionsPosition.ResolveAddress(this);
+            undockButtonPos.ResolveAddress(this);
+
+            inventoryToggle.ResolveAddress(this);
+            itemOptionsToggle.ResolveAddress(this);
+            itemTransferAllOptionsToggle.ResolveAddress(this);
+        }
+
+        private void ResolveModuleBaseAddress() {
+            // Get the process modules
+            Process process = Process.GetProcessById((int)processId);
+            ProcessModuleCollection modules = process.Modules;
+
+            // Iterate through the modules
+            foreach(ProcessModule module in modules) {
+                if(module.ModuleName == "Star Sonata.exe") {
+                    processBaseAddress = (int)module.BaseAddress.ToInt64();
+                    //Program.Log($"Base Address: 0x{module.BaseAddress.ToInt64()}");
+                }
+            }
+        }
+        public void ReadMemoryChunk(nint address, ref byte[] receiver, out int bytesRead) {
+            ReadProcessMemory(hProcess, address, receiver, (uint)receiver.Length, out bytesRead);
+        }
+        public string ReadString(nint address) {
+            byte[] buffer = new byte[256];
+            int stringLength;
+            int maxStringLength;
+
+            // String size offset is +10 from address
+            ReadProcessMemory(hProcess, (IntPtr)(address + 0x10), buffer, sizeof(int), out _);
+            stringLength = BitConverter.ToInt32(buffer, 0);
+            ReadProcessMemory(hProcess, (IntPtr)(address + 0x14), buffer, sizeof(int), out _);
+            maxStringLength = BitConverter.ToInt32(buffer, 0);
+
+            if(maxStringLength == 0) return "";
+
+            if(maxStringLength < 0) {
+                //Program.Log($"FAILED TO READ STRING, returned length: {stringLength} at address: 0x{address:X}");
+                return "";
+            }
+
+            if(maxStringLength > 4096) {
+                //Program.Log($"FAILED TO READ STRING (above 4096), returned length: {stringLength} at address: 0x{address:X}");
+                return "";
+            }
+
+            if(maxStringLength > 15) {
+                byte[] addressBuffer = new byte[sizeof(int)];
+                ReadProcessMemory(hProcess, (IntPtr)address, addressBuffer, sizeof(int), out _);
+                ReadProcessMemory(hProcess, new IntPtr(BitConverter.ToInt32(addressBuffer, 0)), buffer, (uint)stringLength, out _);
+            } else {
+                ReadProcessMemory(hProcess, (IntPtr)address, buffer, (uint)stringLength, out _);
+            }
+
+            // Convert byte array to string
+            string result = Encoding.ASCII.GetString(buffer, 0, stringLength);
+            return result;
+        }
+        public string ReadWString(nint address) {
+            byte[] buffer = new byte[512];
+            int stringLength = 0;
+            ReadProcessMemory(hProcess, address + 0x8, buffer, sizeof(int), out var _);
+            stringLength = BitConverter.ToInt32(buffer, 0);
+            if(stringLength == 0) return "";
+            if(stringLength < 0) {
+                Program.Log($"FAILED TO READ STRING , returned length: {stringLength} at address: {address:X}");
+                return string.Empty;
+            }
+            if(stringLength > 1e4) {
+                Program.LogError($"Unusually long string: {stringLength} at address: {address:X}");
+                return string.Empty;
+            }
+            stringLength *= 2;
+            nint addressBuffer;
+            ReadProcessMemory(hProcess, address, buffer, sizeof(uint), out var _);
+            addressBuffer = BitConverter.ToInt32(buffer, 0);
+            ReadProcessMemory(hProcess, addressBuffer, buffer, (uint)stringLength, out var _);
+            //if(stringLength < 15) {
+            //    stringLength = stringLength;
+            //} else {
+            //    stringLength = stringLength * 2 - 2;
+            //}
+            //buffer[stringLength] = (byte)'\0';
+            string ret = Encoding.Unicode.GetString(buffer, 0, stringLength - 2);
+            return ret;
+        }
+
+        public T Read<T>(nint address) {
+            byte[] buffer;
+            if(typeof(T) == typeof(bool)) buffer = new byte[1];
+            else buffer = new byte[Marshal.SizeOf<T>()];
+            int bytesRead;
+
+            ReadProcessMemory(hProcess, (IntPtr)address, buffer, (uint)buffer.Length, out bytesRead);
+
+            GCHandle handle = GCHandle.Alloc(buffer, GCHandleType.Pinned);
+            T value = (T)Marshal.PtrToStructure(handle.AddrOfPinnedObject(), typeof(T));
+            handle.Free();
+
+            return value;
+        }
+        public void Write<T>(T value, nint address) {
+            byte[] buffer = new byte[Marshal.SizeOf<T>()];
+            GCHandle handle = GCHandle.Alloc(buffer, GCHandleType.Pinned);
+            Marshal.StructureToPtr(value, handle.AddrOfPinnedObject(), false);
+            handle.Free();
+
+            WriteProcessMemory(hProcess, (IntPtr)address, buffer, (uint)buffer.Length, out _);
+        }
+
+        public Vector2 ReadVector2Float(nint address) {
+            var yAddr = address + 0x4;
+            var ret = new Vector2();
+            ret.x = Read<float>(address);
+            ret.y = Read<float>(yAddr);
+            return ret;
+        }
+        public Vector2 ReadVector2Int(nint address) {
+            var yAddr = address + 0x4;
+            var ret = new Vector2();
+            ret.x = Read<int>(address);
+            ret.y = Read<int>(yAddr);
+            return ret;
+        }
+        public Vector2 ReadGUIPos(nint address) {
+            var x = (float)Read<int>(address);
+            var y = (float)Read<int>(address + 0x4);
+            return new Vector2(x, y) * Program.GetDPIScaling();
+        }
+        /// <summary>
+        /// This assumes that listAddress address containing pointer to the first item, and 0x4 from that address is the last item in list<br/>
+        /// It also assumes that the desired value is at offset 0x8 from the pointer<br/>
+        /// Returns list of "desired value"
+        /// </summary>
+        /// <param name="listAddress"></param>
+        /// <returns></returns>
+        public List<nint> ReadList1(nint listAddress) {
+            nint listStart = Read<int>(listAddress);
+            nint listEnd = Read<int>(listAddress + 0x4);
+            nint endingItem = Read<int>(listAddress + 0x8);
+            if(listStart == 0 || listEnd == 0) {
+                Program.LogError("Invalid list address: " + listAddress.ToString("X"));
+                return new();
+            }
+            List<nint> ret = new();
+
+            var currentItem = listStart;
+            while(currentItem != 0) {
+                var item = Read<int>(currentItem + 0x8);
+                if(item == endingItem) break;
+                ret.Add(item);
+                currentItem = Read<int>(currentItem + 0x0);
+                if(currentItem == listStart) break;
+            }
+
+            return ret;
+        }
+
+        public struct MemoryAddress {
+            public int baseAddress;
+            public List<int> pointers;
+            public int finalOffset;
+            public int finalAddress { get; private set; }
+
+            public MemoryAddress(int baseAddress, int finalOffset) {
+                this.baseAddress = baseAddress;
+                this.pointers = new();
+                this.finalOffset = finalOffset;
+                finalAddress = 0;
+            }
+            public MemoryAddress(int baseAddress, List<int> pointers, int finalOffset) {
+                this.baseAddress = baseAddress;
+                this.pointers = pointers;
+                this.finalOffset = finalOffset;
+                finalAddress = 0;
+            }
+
+            public static implicit operator int(MemoryAddress memoryAddress) {
+                return memoryAddress.finalAddress;
+            }
+
+            public void ResolveAddress(Memory memory) {
+                if(baseAddress == 0) {
+                    Program.Log("Base address is 0");
+                    return;
+                }
+
+                finalAddress = memory.processBaseAddress + baseAddress;
+
+                if(pointers.Count > 0) {
+                    foreach(int pointer in pointers) {
+                        byte[] buffer = new byte[sizeof(int)];
+                        ReadProcessMemory(memory.hProcess, (IntPtr)finalAddress, buffer, (uint)buffer.Length, out _);
+                        finalAddress = BitConverter.ToInt32(buffer, 0);
+                        finalAddress += pointer;
+                    }
+                }
+
+                finalAddress += finalOffset;
+            }
+
+            public override string ToString() {
+                return finalAddress.ToString("X");
+            }
+        }
+    }
+}

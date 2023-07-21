@@ -1,0 +1,535 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ssbot_6_cs {
+    internal class Entity {
+        public static class EntityTypes {
+            public const ushort ship = 0x5f84;
+            public const ushort planet = 0x90a0;
+            public const ushort star = 0xb34c;
+            public const ushort moon = 0x462c;
+            public const ushort asteroid = 0x322C;
+            public const ushort wormhole = 0x4a28;
+            public const ushort credits = 0x3540;
+            public const ushort drone = 0x4680;
+            public const ushort debris = 0x3538;
+            public const ushort augmenter = 0x3530;
+            public const ushort playerbase = 0x63d4;
+            public const ushort aibase = 0x5224;
+        }
+        public bool isValid;
+        public nint baseAddress;
+        public string? name;
+        public string? teamname;
+        public ushort type;
+        public int id;
+        public string? shipname;
+        public string? shiptype;
+        public byte stasisType;
+        public int level;
+        public int droneLevel;
+
+        public int hullUsed;
+        public int hullMax;
+
+        public double shield;
+        public double shieldRegen;
+        public double shieldMax;
+
+        public double energy;
+        public double energyRegen;
+        public double energyMax;
+        public float energyPercent => (float)(energy / energyMax);
+
+        public Vector2 position;
+        public Vector2 position2;
+        public Vector2 velocity;
+
+        public double rotation;
+        public double rotation2;
+        public double speed;
+        public double speedMax;
+
+        public bool isVisible;
+        public bool isTractored;
+
+        public short size;
+
+        public int offset300;
+
+        public void Update(nint entityAddress, Memory memory) {
+            this.baseAddress = entityAddress;
+            if(entityAddress == 0) {
+                isValid = false;
+                return;
+            }
+            byte[] buffer = new byte[0x2000];
+
+            memory.ReadMemoryChunk(entityAddress, ref buffer, out var bytesRead);
+            if(bytesRead == 0) {
+                type = (ushort)memory.Read<short>(entityAddress + Memory.Offsets.entity_type);
+                id = memory.Read<int>(entityAddress + Memory.Offsets.entity_id);
+                name = memory.ReadString(entityAddress + Memory.Offsets.entity_name);
+                if(type == EntityTypes.ship || type == EntityTypes.drone || type == EntityTypes.playerbase || type == EntityTypes.aibase) {
+                    teamname = memory.ReadString(entityAddress + Memory.Offsets.entity_teamname);
+                    if(type == EntityTypes.ship) {
+                        shipname = memory.ReadString(entityAddress + Memory.Offsets.entity_shipname);
+                        shiptype = memory.ReadString(entityAddress + Memory.Offsets.entity_shiptype);
+
+                        stasisType = memory.Read<byte>(entityAddress + Memory.Offsets.entity_stasisType);
+                    }
+                    level = memory.Read<int>(entityAddress + Memory.Offsets.entity_level);
+                    droneLevel = memory.Read<int>(entityAddress + Memory.Offsets.entity_droneLevel);
+
+                    hullUsed = memory.Read<int>(entityAddress + Memory.Offsets.entity_hullUsed);
+                    hullMax = memory.Read<int>(entityAddress + Memory.Offsets.entity_hullMax);
+
+                    shield = memory.Read<double>(entityAddress + Memory.Offsets.entity_shield);
+                    shieldRegen = memory.Read<double>(entityAddress + Memory.Offsets.entity_shieldRegen);
+                    shieldMax = memory.Read<double>(entityAddress + Memory.Offsets.entity_shieldMax);
+
+                    energy = memory.Read<double>(entityAddress + Memory.Offsets.entity_energy);
+                    energyRegen = memory.Read<double>(entityAddress + Memory.Offsets.entity_energyRegen);
+                    energyMax = memory.Read<int>(entityAddress + Memory.Offsets.entity_energyMax);
+                }
+
+                position.x = (float)memory.Read<double>(entityAddress + Memory.Offsets.entity_posx2);
+                position.y = (float)memory.Read<double>(entityAddress + Memory.Offsets.entity_posy2);
+                position2.x = (float)memory.Read<double>(entityAddress + Memory.Offsets.entity_posx);
+                position2.y = (float)memory.Read<double>(entityAddress + Memory.Offsets.entity_posy);
+                velocity.x = (float)memory.Read<double>(entityAddress + Memory.Offsets.entity_velocityx);
+                velocity.y = (float)memory.Read<double>(entityAddress + Memory.Offsets.entity_velocityy);
+
+                rotation = memory.Read<double>(entityAddress + Memory.Offsets.entity_rotation);
+                rotation2 = memory.Read<double>(entityAddress + Memory.Offsets.entity_rotation2);
+                speed = memory.Read<double>(entityAddress + Memory.Offsets.entity_speed);
+                speedMax = memory.Read<double>(entityAddress + Memory.Offsets.entity_speedMax);
+
+                var isVisibleFloat2 = memory.Read<int>(entityAddress + Memory.Offsets.entity_isVisible);
+                isVisible = isVisibleFloat2 > 0;
+
+                int bitset2 = memory.Read<int>(entityAddress + Memory.Offsets.entity_isTractored);
+                isTractored = (bitset2 & (1 << 2)) != 0;
+
+                offset300 = memory.Read<int>(entityAddress + 0x300);
+
+                size = memory.Read<short>(entityAddress + Memory.Offsets.entity_size);
+
+                isValid = true;
+                return;
+            }
+
+            type = (ushort)BitConverter.ToInt16(buffer, Memory.Offsets.entity_type);
+            id = BitConverter.ToInt32(buffer, Memory.Offsets.entity_id);
+            name = memory.ReadString(entityAddress + Memory.Offsets.entity_name);
+            if(type == EntityTypes.ship || type == EntityTypes.drone || type == EntityTypes.playerbase || type == EntityTypes.aibase) {
+                teamname = memory.ReadString(entityAddress + Memory.Offsets.entity_teamname);
+                if(type == EntityTypes.ship) {
+                    shipname = memory.ReadString(entityAddress + Memory.Offsets.entity_shipname);
+                    shiptype = memory.ReadString(entityAddress + Memory.Offsets.entity_shiptype);
+
+                    stasisType = buffer[Memory.Offsets.entity_stasisType];
+                }
+                level = BitConverter.ToInt32(buffer, Memory.Offsets.entity_level);
+                droneLevel = BitConverter.ToInt32(buffer, Memory.Offsets.entity_droneLevel);
+
+                hullUsed = BitConverter.ToInt32(buffer, Memory.Offsets.entity_hullUsed);
+                hullMax = BitConverter.ToInt32(buffer, Memory.Offsets.entity_hullMax);
+
+                shield = BitConverter.ToDouble(buffer, Memory.Offsets.entity_shield);
+                shieldRegen = BitConverter.ToDouble(buffer, Memory.Offsets.entity_shieldRegen);
+                shieldMax = BitConverter.ToDouble(buffer, Memory.Offsets.entity_shieldMax);
+
+                energy = BitConverter.ToDouble(buffer, Memory.Offsets.entity_energy);
+                energyRegen = BitConverter.ToDouble(buffer, Memory.Offsets.entity_energyRegen);
+                energyMax = BitConverter.ToInt32(buffer, Memory.Offsets.entity_energyMax);
+            }
+
+            position.x = (float)BitConverter.ToDouble(buffer, Memory.Offsets.entity_posx2);
+            position.y = (float)BitConverter.ToDouble(buffer, Memory.Offsets.entity_posy2);
+            position2.x = (float)BitConverter.ToDouble(buffer, Memory.Offsets.entity_posx);
+            position2.y = (float)BitConverter.ToDouble(buffer, Memory.Offsets.entity_posy);
+            velocity.x = (float)BitConverter.ToDouble(buffer, Memory.Offsets.entity_velocityx) * 1000;
+            velocity.y = (float)BitConverter.ToDouble(buffer, Memory.Offsets.entity_velocityy) * 1000;
+            rotation = BitConverter.ToDouble(buffer, Memory.Offsets.entity_rotation);
+            rotation2 = BitConverter.ToDouble(buffer, Memory.Offsets.entity_rotation2);
+            speed = BitConverter.ToDouble(buffer, Memory.Offsets.entity_speed) * 1000;
+            speedMax = BitConverter.ToDouble(buffer, Memory.Offsets.entity_speedMax) * 1000;
+
+            var isVisibleFloat = BitConverter.ToSingle(buffer, Memory.Offsets.entity_isVisible);
+            isVisible = isVisibleFloat > 0;
+            var bitset = BitConverter.ToInt32(buffer, Memory.Offsets.entity_isTractored);
+            // Extract first bit from bitset
+            isTractored = (bitset & (1 << 2)) != 0;
+
+            offset300 = BitConverter.ToInt32(buffer, 0x300);
+
+            size = (short)(BitConverter.ToInt16(buffer, Memory.Offsets.entity_size) / 2);
+
+            isValid = true;
+        }
+
+        public float Distance(Entity to) {
+            return Vector2.Distance(position, to.position);
+        }
+        public float Distance(Vector2 to) {
+            return Vector2.Distance(position, to);
+        }
+
+
+        public float DistanceToLine(Vector2 position, Vector2 pos2) {
+            Vector2 dir = pos2 - position;
+            float len = dir.magnitude;
+            dir.Normalize();
+
+            Vector2 posToEntity = position - this.position;
+            float distToLine = (float)Math.Abs(Vector2.Cross(posToEntity, dir));
+
+            return distToLine - size * 2;
+        }
+
+        public bool IsBetweenPoints(Vector2 position, Vector2 pos2) {
+            Vector2 dir = pos2 - position;
+            float len = dir.magnitude;
+            dir.Normalize();
+
+            Vector2 posToEntity = this.position - position;
+
+            // Compute normal of the line
+            Vector2 normal = new Vector2(-dir.y, dir.x);
+
+            float projection = (float)Vector2.Dot(posToEntity, dir);
+            float perpProjection = (float)Vector2.Dot(posToEntity, normal);
+            if(projection < -size * 2 || projection > len + size * 2 ||
+                Math.Abs(perpProjection) > size * 2) {
+                return false;
+            }
+
+            return true;
+        }
+
+        public Vector2 Forward() {
+            float angle = (float)((rotation - Math.PI) * (2 * Math.PI / 6.28)); // convert rotation to radians
+            angle += (float)Math.PI / 2; // add 90 degrees
+            Vector2 dir = new Vector2(-(float)Math.Sin(angle), -(float)Math.Cos(angle));
+            return dir;
+        }
+
+        public float RealRotation() {
+            return (float)((rotation - Math.PI) * (2 * Math.PI / 6.28));
+        }
+
+        public bool IsGateLocked => (offset300 & (1 << 6)) == 0;
+
+        public override string ToString() {
+            return $"{name} ({baseAddress.ToString("X")})";
+        }
+    }
+
+    internal class EntityList {
+        private List<Entity> allRawEntities = new();
+        public List<Entity> allEntities = new();
+        public List<Entity> allShips = new();
+        public List<Entity> irradiatedShips = new();
+        public List<Entity> hostile = new();
+        public List<Entity> friendly = new();
+        public List<Entity> viableTargets = new();
+
+        public List<Entity> augmenters = new();
+        public List<Entity> debris = new();
+
+        public List<Entity> solarbodies = new();
+        public List<Entity> asteroids = new();
+        public List<Entity> moons = new();
+        public List<Entity> planets = new();
+        public List<Entity> stars = new();
+        public List<Entity> wormholes = new();
+        public List<Entity> bases = new();
+        public List<Entity> aibases = new();
+        public List<Entity> playerbases = new();
+
+        public List<Entity> drones = new();
+
+        public object entityListLock = new();
+        private Entity? playerEntity;
+
+        public delegate bool EntityFilter(Entity entity);
+
+        public void Update(Memory fromMemory, Entity playerEntity) {
+            lock(entityListLock) {
+                this.playerEntity = playerEntity;
+                nint first = fromMemory.Read<int>(fromMemory.object_list_first.finalAddress);
+                nint last = fromMemory.Read<int>(fromMemory.object_list_last.finalAddress);
+
+                nint size = last - first;
+                if(size > 0x100000) {
+                    Program.Log("Entity list size is too big, aborting update");
+                    return;
+                }
+                int totalEntities = (int)(size / sizeof(uint));
+
+                allRawEntities.Clear();
+                allEntities.Clear();
+                allShips.Clear();
+                irradiatedShips.Clear();
+                viableTargets.Clear();
+                solarbodies.Clear();
+
+                friendly.Clear();
+                hostile.Clear();
+
+                augmenters.Clear();
+                debris.Clear();
+                stars.Clear();
+                planets.Clear();
+                moons.Clear();
+                asteroids.Clear();
+                wormholes.Clear();
+                bases.Clear();
+                aibases.Clear();
+                playerbases.Clear();
+
+                int i = 0;
+                nint current = first;
+                do {
+                    nint entityAddress = fromMemory.Read<int>(current);
+                    allRawEntities.Add(new Entity());
+                    if(entityAddress == 0 || entityAddress == playerEntity.baseAddress) {
+                        allRawEntities[i].isValid = false;
+                        current += sizeof(uint);
+                        i++;
+                        continue;
+                    }
+                    allRawEntities[i].Update(entityAddress, fromMemory);
+                    if(allRawEntities[i].isValid) {
+                        allEntities.Add(allRawEntities[i]);
+                    } else continue;
+                    switch(allRawEntities[i].type) {
+                        case Entity.EntityTypes.ship:
+                        case Entity.EntityTypes.drone:
+                            allShips.Add(allRawEntities[i]);
+                            // Handle irradiated ships
+                            bool ok = false;
+                            if(allRawEntities[i].teamname.StartsWith("DX")) ok = true;
+                            if(ok) viableTargets.Add(allRawEntities[i]);
+                            ok = false;
+                            if(allRawEntities[i].name == "SpaceShip" || allRawEntities[i].level == 0 || allRawEntities[i].shield == 0) ok = true;
+                            if(ok) irradiatedShips.Add(allRawEntities[i]);
+                            break;
+
+                        case Entity.EntityTypes.playerbase:
+                            bases.Add(allRawEntities[i]);
+                            playerbases.Add(allRawEntities[i]);
+                            break;
+                        case Entity.EntityTypes.aibase:
+                            bases.Add(allRawEntities[i]);
+                            aibases.Add(allRawEntities[i]);
+                            break;
+
+                        case Entity.EntityTypes.asteroid:
+                            asteroids.Add(allRawEntities[i]);
+                            solarbodies.Add(allRawEntities[i]);
+                            break;
+                        case Entity.EntityTypes.moon:
+                        case Entity.EntityTypes.planet:
+                        case Entity.EntityTypes.star:
+                            solarbodies.Add(allRawEntities[i]);
+                            if(allRawEntities[i].type == Entity.EntityTypes.star) {
+                                stars.Add(allRawEntities[i]);
+                            }
+                            if(allRawEntities[i].type == Entity.EntityTypes.planet) {
+                                planets.Add(allRawEntities[i]);
+                            }
+                            if(allRawEntities[i].type == Entity.EntityTypes.moon) {
+                                moons.Add(allRawEntities[i]);
+                            }
+                            break;
+                        case Entity.EntityTypes.wormhole:
+                            wormholes.Add(allRawEntities[i]);
+                            break;
+                        case Entity.EntityTypes.augmenter:
+                            augmenters.Add(allRawEntities[i]);
+                            break;
+                        case Entity.EntityTypes.debris:
+                            debris.Add(allRawEntities[i]);
+                            break;
+                    }
+
+                    current += sizeof(uint);
+                    i++;
+                } while(current < last && i < totalEntities);
+            }
+        }
+
+        public Entity GetWeakest(List<Entity> fromList, float maxDistance, EntityFilter filter = null) {
+            lock(entityListLock) {
+                Entity weakest = null;
+                foreach(Entity entity in fromList) {
+                    if(!entity.isValid)
+                        continue;
+                    if(!filter?.Invoke(entity) ?? false) continue;
+                    if(playerEntity?.Distance(entity) > maxDistance)
+                        continue;
+                    if(weakest == null) {
+                        weakest = entity;
+                    } else {
+                        if(entity.shield < weakest.shield) {
+                            weakest = entity;
+                        }
+                    }
+                }
+                return weakest;
+            }
+        }
+
+        public Entity FindByName(string name) {
+            lock(entityListLock) {
+                return allEntities.FirstOrDefault(e => e.name == name);
+            }
+        }
+        public Entity FindByName(string name, ref List<Entity> fromList) {
+            lock(entityListLock) {
+                return fromList.FirstOrDefault(e => e.name == name);
+            }
+        }
+        public Entity FindByPartialName(string name) {
+            lock(entityListLock) {
+                return allEntities.FirstOrDefault(e => e.name.Contains(name));
+            }
+        }
+        public Entity FindByPartialName(string name, ref List<Entity> fromList) {
+            lock(entityListLock) {
+                return fromList.FirstOrDefault(e => e.name.Contains(name));
+            }
+        }
+        public Entity FindWormhole(string name) {
+            lock(entityListLock) {
+                var ret = wormholes.FirstOrDefault(e => e.name == "Gate to " + name);
+                if(ret == null) ret = wormholes.FirstOrDefault(e => e.name == "Wormhole to " + name);
+                if(ret == null) ret = wormholes.FirstOrDefault(e => e.name == "Rift to " + name);
+                if(ret == null) ret = wormholes.FirstOrDefault(e => e.name == "Gateway to " + name);
+                if(ret == null) ret = wormholes.FirstOrDefault(e => e.name == name);
+                return ret;
+            }
+        }
+        public Entity GetEntityByID(int id) {
+            lock(entityListLock) {
+                return allEntities.FirstOrDefault(e => e.id == id);
+            }
+        }
+        public Entity GetNearestEntityByType(ushort type, Vector2 position) {
+            lock(entityListLock) {
+                Entity nearest = null;
+                double nearestDistance = double.MaxValue;
+                foreach(Entity entity in allEntities) {
+                    if(entity.type == type) {
+                        double distance = entity.Distance(position);
+                        if(distance < nearestDistance) {
+                            nearest = entity;
+                            nearestDistance = distance;
+                        }
+                    }
+                }
+                return nearest;
+            }
+        }
+        public Entity GetNearest(List<Entity> list, Vector2 position, double maxDistance) {
+            lock(entityListLock) {
+                Entity nearest = null;
+                double nearestDistance = double.MaxValue;
+                foreach(Entity entity in list) {
+                    double distance = entity.Distance(position);
+                    if(distance > maxDistance) continue;
+                    if(distance < nearestDistance) {
+                        nearest = entity;
+                        nearestDistance = distance;
+                    }
+                }
+                return nearest;
+            }
+        }
+        public Entity GetNearestLoot(Vector2 position) {
+            lock(entityListLock) {
+                Entity nearest = null;
+                double nearestDistance = double.MaxValue;
+                foreach(Entity entity in allEntities) {
+                    if(entity.type == Entity.EntityTypes.debris || entity.type == Entity.EntityTypes.augmenter) {
+                        double distance = entity.Distance(position);
+                        if(distance < nearestDistance) {
+                            nearest = entity;
+                            nearestDistance = distance;
+                        }
+                    }
+                }
+                return nearest;
+            }
+        }
+        public List<Entity> GetLootInRange(Vector2 position, float range) {
+            lock(entityListLock) {
+                var ret = new List<Entity>();
+                foreach(Entity entity in allEntities) {
+                    if(entity.type == Entity.EntityTypes.debris || entity.type == Entity.EntityTypes.augmenter) {
+                        double distance = entity.Distance(position);
+                        if(distance < range) {
+                            ret.Add(entity);
+                        }
+                    }
+                }
+                return ret;
+            }
+        }
+        public void FilterByRange(ref List<Entity> fromList, Vector2 position, double maxDistance) {
+            lock(entityListLock) {
+                fromList = fromList.Where(e => e.Distance(position) <= maxDistance).ToList();
+            }
+        }
+        public int CountByType(ushort type) {
+            lock(entityListLock) {
+                return allEntities.Count(e => e.type == type);
+            }
+        }
+
+        public int CountDebrisInRange(float range) {
+            lock(entityListLock) {
+                return allEntities.Count(e => (e.type == Entity.EntityTypes.debris || e.type == Entity.EntityTypes.augmenter) && e.Distance(playerEntity) <= range);
+            }
+        }
+
+        public string Dump(Entity entity) {
+            // Convert the entity to a string representation
+            return $"===== {entity.baseAddress:X} =====\n" +
+                $"Name: {entity.name}\n" +
+                $"Type: {entity.type:X}\n" +
+                $"ID: {entity.id:X}\n" +
+                $"Position: {entity.position}\n" +
+                $"Distance: {entity.Distance(playerEntity)}\n" +
+                $"Visible: {entity.isVisible}\n" +
+                $"Tractored: {entity.isTractored}";
+        }
+
+        public void DumpListToFile(string fileName) {
+            string filePath = fileName+".txt";
+
+            using(StreamWriter writer = new StreamWriter(filePath)) {
+                foreach(Entity entity in allEntities) {
+                    writer.WriteLine(Dump(entity));
+                }
+            }
+        }
+
+        public delegate bool EnumerateCallback(Entity entity);
+        public void Enumerate(EnumerateCallback callback, params List<Entity>[] lists) {
+            lock(entityListLock) {
+                foreach(var list in lists) {
+                    foreach(var entity in list) {
+                        if(!callback(entity)) return;
+                    }
+                }
+            }
+        }
+    }
+}
