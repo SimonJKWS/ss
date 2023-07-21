@@ -252,6 +252,11 @@ namespace ssbot_6_cs {
                 }
             }
 
+            if(bot.IsDocked()) {
+                bot.Undock();
+                return;
+            }
+
             if(targetDG == "" && Program.time > dgScanCooldown) {
                 dgScanCooldown = Program.time + 60000;
                 targetDG = UniverseMap.GetNearestDungeon(currentLocation, new Vector2(0, 230), bot);
