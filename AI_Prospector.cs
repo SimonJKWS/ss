@@ -170,7 +170,7 @@ namespace ssbot_6_cs {
             foreach(var item in obj) {
                 str += $"{item.name} x{item.quantity}\r\n";
             }
-            Program.LogProspectorLootDump(str);
+            Program.LogToFile(str, "prospector_loot_dump");
         }
 
 

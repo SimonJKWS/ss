@@ -78,13 +78,13 @@ namespace ssbot_6_cs {
             ThreadHelperClass.ScrollToCaret(BotWindow.instance, BotWindow.instance?.consoleText);
         }
 
-        public static void LogProspectorLootDump(string str) {
+        public static void LogToFile(string str, string filename) {
             lock(STATS_FOLDER) {
                 if(!Directory.Exists(STATS_FOLDER)) {
                     Directory.CreateDirectory(STATS_FOLDER);
                 }
 
-                var path = $"{STATS_FOLDER}prospector_loot_dump.txt";
+                var path = $"{STATS_FOLDER}{filename}.txt";
                 if(!File.Exists(path)) {
                     File.Create(path).Close();
                 }

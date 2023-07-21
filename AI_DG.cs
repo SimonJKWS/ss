@@ -34,6 +34,7 @@ namespace ssbot_6_cs {
             bot.onLockoutAdded += Bot_onLockoutAdded;
             bot.onCannotJump += Bot_onCannotJump;
             bot.onRepaired += Bot_onRepaired;
+            bot.onLootDumped += Bot_onLootDumped;
             Bot_onSystemChangedAndLoaded();
             try {
                 // If inside a dungeon then find which split we're in and which dungeon it is
@@ -111,10 +112,20 @@ namespace ssbot_6_cs {
             bot.onLockoutAdded -= Bot_onLockoutAdded;
             bot.onCannotJump -= Bot_onCannotJump;
             bot.onRepaired -= Bot_onRepaired;
+            bot.onLootDumped -= Bot_onLootDumped;
             return base.End();
         }
 
 
+        private void Bot_onLootDumped(List<Inventory.Item> obj) {
+            if(obj.Count == 0) return;
+            // Create dump string
+            string str = $"===== {DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss")} - {player.name} =====\r\n";
+            foreach(var item in obj) {
+                str += $"{item.name} x{item.quantity}\r\n";
+            }
+            Program.LogToFile(str, "dg_loot_dump");
+        }
         private void Bot_onRepaired() {
             doRepair = false;
         }
