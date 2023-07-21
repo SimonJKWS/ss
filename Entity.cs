@@ -225,6 +225,8 @@ namespace ssbot_6_cs {
 
         public bool IsGateLocked => (offset300 & (1 << 6)) == 0;
 
+        public bool IsIrradiated => name == "SpaceShip" || level == 0 ||shield == 0;
+
         public override string ToString() {
             return $"{name} ({baseAddress.ToString("X")})";
         }
@@ -317,7 +319,7 @@ namespace ssbot_6_cs {
                             if(allRawEntities[i].teamname.StartsWith("DX")) ok = true;
                             if(ok) viableTargets.Add(allRawEntities[i]);
                             ok = false;
-                            if(allRawEntities[i].name == "SpaceShip" || allRawEntities[i].level == 0 || allRawEntities[i].shield == 0) ok = true;
+                            if(allRawEntities[i].IsIrradiated) ok = true;
                             if(ok) irradiatedShips.Add(allRawEntities[i]);
                             break;
 
@@ -352,9 +354,11 @@ namespace ssbot_6_cs {
                             wormholes.Add(allRawEntities[i]);
                             break;
                         case Entity.EntityTypes.augmenter:
+                            if(!allRawEntities[i].isVisible) continue;
                             augmenters.Add(allRawEntities[i]);
                             break;
                         case Entity.EntityTypes.debris:
+                            if(!allRawEntities[i].isVisible) continue;
                             debris.Add(allRawEntities[i]);
                             break;
                     }
@@ -508,7 +512,8 @@ namespace ssbot_6_cs {
                 $"Position: {entity.position}\n" +
                 $"Distance: {entity.Distance(playerEntity)}\n" +
                 $"Visible: {entity.isVisible}\n" +
-                $"Tractored: {entity.isTractored}";
+                $"Tractored: {entity.isTractored}\n" +
+                $"Irradiated: {entity.IsIrradiated}";
         }
 
         public void DumpListToFile(string fileName) {

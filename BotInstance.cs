@@ -900,7 +900,7 @@ namespace ssbot_6_cs {
             }
 
             // Dock at dump station
-            var targetBase = entityList.FindByName(Program.dumpBase, ref entityList.aibases);
+            var targetBase = entityList.FindByName(Program.dumpBase, ref entityList.bases);
             if(targetBase == null) {
                 ai?.LogAction("Dump base not found");
                 mtxDumpLoots = false;

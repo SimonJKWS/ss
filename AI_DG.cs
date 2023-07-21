@@ -220,7 +220,7 @@ namespace ssbot_6_cs {
             // Check shieldpercent, if low then wait and regen
             if(!bot.isCurrentSystemLoaded) return;
             claim?.RefreshClaim();
-            if(bot.shieldPercent < 0.5f) {
+            if(bot.isInDungeon && bot.shieldPercent < 0.5f) {
                 LogAction("Waiting for shield regen");
                 bot.StopShip();
                 return;
