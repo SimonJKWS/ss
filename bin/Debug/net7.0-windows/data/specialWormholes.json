@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Purple Anomaly",
+    "leadsTo": "Purple Heart"
+  },
+  {
+    "name": "Gateway to Forrest Run ",
+    "leadsTo": "Forrest Run"
+  },
+  {
+    "name": "Gateway to Emerald City ",
+    "leadsTo": "Emerald City"
+  },
+  {
+    "name": "Gate to Eastern Warren",
+    "leadsTo": "Easter Warren"
+  },
+  {
+    "name": "Rift to Bunny Hideout Occupied",
+    "leadsTo": "Easter Bunny's Hideout"
+  },
+  {
+    "name": "Rift to Egg Hunting Grounds",
+    "leadsTo": "Easter Egg Hunting Grounds"
+  },
+  {
+    "name": "Rift to Broodmother's Lair",
+    "leadsTo": "Broodmother's Nest"
+  },
+  {
+    "name": "Interdimensional Rift",
+    "leadsTo": "Juxtaposition"
+  },
+  {
+    "name": "Rift to Emphatic Mother Peak",
+    "leadsTo": "Emphatic Mother"
+  },
+  {
+    "name": "Rift to Broodmother's Lair",
+    "leadsTo": "Broodmother's Nest"
+  }
+]
