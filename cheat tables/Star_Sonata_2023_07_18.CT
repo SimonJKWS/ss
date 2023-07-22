@@ -7,7 +7,6 @@
     <CheatEntry>
       <ID>30</ID>
       <Description>"===== Assemble ====="</Description>
-      <LastState Activated="1"/>
       <VariableType>Auto Assembler Script</VariableType>
       <AssemblerScript>[ENABLE]
 // ===== Pointers =====
@@ -316,7 +315,6 @@ unregistersymbol(_playerBase)
       <ID>4809</ID>
       <Description>"== Auto pointers"</Description>
       <Options moHideChildren="1" moAllowManualCollapseAndExpand="1"/>
-      <LastState Value="" RealAddress="00000000"/>
       <GroupHeader>1</GroupHeader>
       <CheatEntries>
         <CheatEntry>
@@ -433,7 +431,6 @@ unregistersymbol(_playerBase)
       <ID>4989</ID>
       <Description>"== Player data"</Description>
       <Options moHideChildren="1"/>
-      <LastState Value="" RealAddress="00000000"/>
       <GroupHeader>1</GroupHeader>
       <CheatEntries>
         <CheatEntry>
@@ -449,7 +446,6 @@ unregistersymbol(_playerBase)
       <ID>32</ID>
       <Description>"== Player"</Description>
       <Options moHideChildren="1" moAllowManualCollapseAndExpand="1"/>
-      <LastState Value="" RealAddress="00000000"/>
       <ShowAsHex>1</ShowAsHex>
       <ShowAsSigned>0</ShowAsSigned>
       <GroupHeader>1</GroupHeader>
@@ -828,7 +824,6 @@ unregistersymbol(_playerBase)
       <ID>39</ID>
       <Description>"== Object list"</Description>
       <Options moHideChildren="1" moAllowManualCollapseAndExpand="1"/>
-      <LastState Value="" RealAddress="00F3E794"/>
       <ShowAsHex>1</ShowAsHex>
       <ShowAsSigned>0</ShowAsSigned>
       <GroupHeader>1</GroupHeader>
@@ -890,7 +885,6 @@ unregistersymbol(_playerBase)
       <ID>55</ID>
       <Description>"== Selected target"</Description>
       <Options moHideChildren="1" moAllowManualCollapseAndExpand="1"/>
-      <LastState Value="" RealAddress="00F3E794"/>
       <ShowAsHex>1</ShowAsHex>
       <ShowAsSigned>0</ShowAsSigned>
       <GroupHeader>1</GroupHeader>
@@ -916,7 +910,6 @@ unregistersymbol(_playerBase)
           <ID>61</ID>
           <Description>"Selected target data?"</Description>
           <Options moHideChildren="1"/>
-          <LastState Value="" RealAddress="00000000"/>
           <ShowAsHex>1</ShowAsHex>
           <ShowAsSigned>0</ShowAsSigned>
           <GroupHeader>1</GroupHeader>
@@ -1119,7 +1112,6 @@ unregistersymbol(_playerBase)
       <ID>83</ID>
       <Description>"== Autopilot"</Description>
       <Options moHideChildren="1"/>
-      <LastState Value="" RealAddress="00000000"/>
       <GroupHeader>1</GroupHeader>
       <CheatEntries>
         <CheatEntry>
@@ -1181,7 +1173,6 @@ unregistersymbol(_playerBase)
       <ID>4972</ID>
       <Description>"== Inventory &amp; GUI"</Description>
       <Options moHideChildren="1"/>
-      <LastState Value="" RealAddress="00000000"/>
       <GroupHeader>1</GroupHeader>
       <CheatEntries>
         <CheatEntry>
@@ -1734,7 +1725,6 @@ unregistersymbol(_playerBase)
       <ID>147</ID>
       <Description>"== Input"</Description>
       <Options moHideChildren="1" moAllowManualCollapseAndExpand="1"/>
-      <LastState Value="" RealAddress="00F3E794"/>
       <ShowAsHex>1</ShowAsHex>
       <ShowAsSigned>0</ShowAsSigned>
       <GroupHeader>1</GroupHeader>
@@ -1759,7 +1749,6 @@ unregistersymbol(_playerBase)
       <ID>139</ID>
       <Description>"== Weapon"</Description>
       <Options moHideChildren="1" moAllowManualCollapseAndExpand="1"/>
-      <LastState Value="" RealAddress="00F3E794"/>
       <ShowAsHex>1</ShowAsHex>
       <ShowAsSigned>0</ShowAsSigned>
       <GroupHeader>1</GroupHeader>
@@ -1817,7 +1806,6 @@ unregistersymbol(_playerBase)
       <ID>4789</ID>
       <Description>"== Location"</Description>
       <Options moHideChildren="1" moAllowManualCollapseAndExpand="1"/>
-      <LastState Value="" RealAddress="00F3E794"/>
       <ShowAsHex>1</ShowAsHex>
       <ShowAsSigned>0</ShowAsSigned>
       <GroupHeader>1</GroupHeader>
@@ -1893,7 +1881,6 @@ unregistersymbol(_playerBase)
       <ID>203</ID>
       <Description>"== Chat"</Description>
       <Options moHideChildren="1"/>
-      <LastState Value="" RealAddress="00000000"/>
       <GroupHeader>1</GroupHeader>
       <CheatEntries>
         <CheatEntry>
@@ -2105,7 +2092,6 @@ unregistersymbol(_playerBase)
       <ID>4862</ID>
       <Description>"== Useful for Bot"</Description>
       <Options moHideChildren="1" moAllowManualCollapseAndExpand="1"/>
-      <LastState Value="" RealAddress="00F3E794"/>
       <ShowAsHex>1</ShowAsHex>
       <ShowAsSigned>0</ShowAsSigned>
       <GroupHeader>1</GroupHeader>
@@ -2135,7 +2121,7 @@ unregistersymbol(_playerBase)
         </CheatEntry>
         <CheatEntry>
           <ID>17</ID>
-          <Description>"Hotkey 0 assigned item (OLD, uses id1)"</Description>
+          <Description>"Hotkey 0 assigned item (id1)"</Description>
           <ShowAsHex>1</ShowAsHex>
           <VariableType>4 Bytes</VariableType>
           <Address>"Star Sonata.exe"+006EE0D4</Address>
@@ -2149,7 +2135,7 @@ unregistersymbol(_playerBase)
         </CheatEntry>
         <CheatEntry>
           <ID>5046</ID>
-          <Description>"Hotkey 0 assigned item (new, uses id2)"</Description>
+          <Description>"Hotkey 0 assigned item (id2)"</Description>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>2 Bytes</VariableType>
           <Address>"Star Sonata.exe"+006EE0D4</Address>
@@ -2197,7 +2183,6 @@ unregistersymbol(_playerBase)
       <ID>4753</ID>
       <Description>"== Misc"</Description>
       <Options moHideChildren="1" moAllowManualCollapseAndExpand="1"/>
-      <LastState Value="" RealAddress="00F3E794"/>
       <ShowAsHex>1</ShowAsHex>
       <ShowAsSigned>0</ShowAsSigned>
       <GroupHeader>1</GroupHeader>
