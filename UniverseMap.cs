@@ -363,73 +363,82 @@ namespace ssbot_6_cs {
                 return null;
             }
         }
-        public static string GetNearestDungeon(Galaxy fromPoint, Vector2 dfRange, BotInstance forBot, List<string> exclude = null) {
-            string ret = "";
-            AstarSearch(fromPoint, (Galaxy gal) => {
-                if(gal.name == "Sol") return true;
-                if(gal.dangerFactor < dfRange.x || gal.dangerFactor > dfRange.y) {
-                    return true;
-                }
-                // Get all dungeons that have this gal as root
-                List<Dungeon> dgs = dungeons.Where(dg => dg.rootGalaxy == gal.name).ToList();
-                List<string> bossLevels = new();
-                foreach(var dg in dgs) {
-                    //foreach(var dgLevel in dg.levels) {
-                    //    if(GetDungeonDepthLevel(dgLevel.galaxy) == 0) bossLevels.Add(dgLevel.galaxy);
-                    //}
-                    var dgGal = GetGalaxyByNameInternal(dg.rootGalaxy);
-                    if(dgGal != null && GalaxyClaim.IsClaimed(dgGal, ref GalaxyClaim.dungeons)) continue;
-                    if(forBot.IsLockedOut(dg.name)) continue;
-
-                    // If there are no boss levels then the dungeon is unexplored and thus available
-                    if(!dg.isFullyExplored) {
-                        ret = dg.name;
-                        return false;
+        private static object mtxDgLock = new();
+        public static string GetNearestDungeon(Galaxy fromPoint, Vector2 dfRange, BotInstance forBot, out GalaxyClaim claim, List<string> exclude = null) {
+            lock(mtxDgLock) {
+                string ret = "";
+                Galaxy dgGal = null;
+                AstarSearch(fromPoint, (Galaxy gal) => {
+                    if(gal.name == "Sol") return true;
+                    if(gal.layer != "EarthForce") return true;
+                    if(gal.dangerFactor < dfRange.x || gal.dangerFactor > dfRange.y) {
+                        return true;
                     }
-                    // Remove lockouts and excludes from bossLevels
-                    //bossLevels.RemoveAll(bossLevel => {
-                    //    if(exclude != null && exclude.Contains(bossLevel)) {
-                    //        return true;
-                    //    }
-                    //    if(bot.IsLockedOut(bossLevel)) {
-                    //        return true;
-                    //    }
-                    //    return false;
-                    //});
-                    var allSplits = ResolveDungeonSplits(dg, out var bosses);
+                    // Get all dungeons that have this gal as root
+                    List<Dungeon> dgs = dungeons.Where(dg => dg.rootGalaxy == gal.name).ToList();
+                    List<string> bossLevels = new();
+                    foreach(var dg in dgs) {
+                        //foreach(var dgLevel in dg.levels) {
+                        //    if(GetDungeonDepthLevel(dgLevel.galaxy) == 0) bossLevels.Add(dgLevel.galaxy);
+                        //}
+                        dgGal = GetGalaxyByNameInternal(dg.name);
+                        if(dgGal != null && GalaxyClaim.IsClaimed(dgGal, ref GalaxyClaim.dungeons)) continue;
+                        if(forBot.IsLockedOut(dg.name)) continue;
 
-                    if(bosses.Count == 0) {
-                        ret = dg.name;
-                        return false;
-                    } else {
-                        // Iterate over bosses, check if key or value are locked out and if yes then remove it
-                        foreach(var boss in bosses) {
-                            if(exclude != null && exclude.Contains(boss.Key)) {
-                                bosses.Remove(boss.Key);
-                                continue;
+                        // If there are no boss levels then the dungeon is unexplored and thus available
+                        if(!dg.isFullyExplored) {
+                            ret = dg.name;
+                            return false;
+                        }
+                        // Remove lockouts and excludes from bossLevels
+                        //bossLevels.RemoveAll(bossLevel => {
+                        //    if(exclude != null && exclude.Contains(bossLevel)) {
+                        //        return true;
+                        //    }
+                        //    if(bot.IsLockedOut(bossLevel)) {
+                        //        return true;
+                        //    }
+                        //    return false;
+                        //});
+                        var allSplits = ResolveDungeonSplits(dg, out var bosses);
+
+                        if(bosses.Count == 0) {
+                            ret = dg.name;
+                            return false;
+                        } else {
+                            // Iterate over bosses, check if key or value are locked out and if yes then remove it
+                            foreach(var boss in bosses) {
+                                if(exclude != null && exclude.Contains(boss.Key)) {
+                                    bosses.Remove(boss.Key);
+                                    continue;
+                                }
+                                if(forBot.IsLockedOut(boss.Value) || forBot.IsLockedOut(boss.Key)) {
+                                    bosses.Remove(boss.Key);
+                                    continue;
+                                }
                             }
-                            if(forBot.IsLockedOut(boss.Value) || forBot.IsLockedOut(boss.Key)) {
-                                bosses.Remove(boss.Key);
-                                continue;
-                            }
+                        }
+
+                        // If there are any boss levels after filter then this dungeon is available at least partially
+                        if(bosses.Count > 0) {
+                            ret = dg.name;
+                            return false;
+                        } else {
+                            continue;
                         }
                     }
 
-                    // If there are any boss levels after filter then this dungeon is available at least partially
-                    if(bosses.Count > 0) {
-                        ret = dg.name;
-                        var claim = GalaxyClaim.Claim(dgGal, forBot, ref GalaxyClaim.dungeons);
-                        claim?.RefreshClaim(10);
-                        return false;
-                    } else {
-                        continue;
-                    }
+                    // Continue searching
+                    return true;
+                }, exclude);
+                if(ret != null && dgGal != null) {
+                    claim = GalaxyClaim.Claim(dgGal, forBot, ref GalaxyClaim.dungeons);
+                    claim?.RefreshClaim(30);
+                } else {
+                    claim = null;
                 }
-
-                // Continue searching
-                return true;
-            }, exclude);
-            return ret;
+                return ret;
+            }
         }
         public static int GetDungeonDepthLevel(string levelName) {
             const string pattern = @"\d+(?=\.[^.]+$)";

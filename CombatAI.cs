@@ -94,6 +94,11 @@ namespace ssbot_6_cs {
                 bot.SelectTarget(ref target);
                 bot.inventory.UseItem(fighterItem);
             }
+            // If target not visible then move to it
+            if(!target.isVisible && allowMovement) {
+                bot.Autopilot(ref target);
+            }
+
             // Firing on irradiated ships
             if(targetIsIrradiated && !bot.weaponUsedThisFrame) {
                 var weaponItem = bot.inventory.GetItem(Program.MainWeapons);

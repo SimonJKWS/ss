@@ -24,8 +24,9 @@ namespace ssbot_6_cs {
         private long dgStartTime;
         private long creditsOnStart;
         private int bossesKilled;
-        private GalaxyClaim? claim;
         private bool doRepair;
+
+        private static object mtxDgStart;
 
         public override void Start(BotInstance bot) {
             base.Start(bot);
@@ -39,66 +40,78 @@ namespace ssbot_6_cs {
             try {
                 // If inside a dungeon then find which split we're in and which dungeon it is
                 if(bot.isInDungeon) {
-                    var targetDungeon = UniverseMap.ResolveCurrentDungeon(currentLocation);
-                    if(targetDungeon == null) {
-                        LogError("DG start: failed to resolve current dungeon");
-                        return;
-                    }
-                    Log("Resolved current dungeon to: " + targetDungeon.name);
-                    bot.insideDungeon = targetDungeon.name;
-                    targetDG = bot.insideDungeon;
-                    hasEnteredDungeon = true;
-
-                    var currentGalaxy = UniverseMap.GetGalaxyByName(currentLocation.name);
-                    while(currentGalaxy != null) {
-                        // Count wormholes in this galaxy
-                        var wormholes = currentGalaxy.wormholeNames;
-                        if(wormholes.Count > 2) {
-                            TryQueueSplits(wormholes, currentGalaxy);
+                    lock(mtxDgStart) {
+                        var targetDungeon = UniverseMap.ResolveCurrentDungeon(currentLocation);
+                        if(targetDungeon == null) {
+                            LogError("DG start: failed to resolve current dungeon");
+                            return;
                         }
-                        currentGalaxy = UniverseMap.GoUpInDungeon(currentGalaxy);
-                    }
-                    // Get bosses of this dungeon
-                    var allSplits = UniverseMap.ResolveDungeonSplits(targetDungeon, out var bosses);
-                    // Iterate over bosses to remove locked out bosses
-                    List<string> lockedBosses = new();
-                    var enumerator = bosses.GetEnumerator();
-                    while(enumerator.MoveNext()) {
-                        var boss = enumerator.Current;
-                        if(bot.IsLockedOut(boss.Key) || bot.IsLockedOut(boss.Value)) {
-                            Log("Locked out of boss " + boss);
-                            queuedSplits.Remove(boss.Key);
-                            completedSplits.Add(boss.Key);
-                            lockedBosses.Add(boss.Value);
+                        var targetDungeonGalaxy = UniverseMap.GetGalaxyByName(targetDungeon.name);
+                        if(targetDungeonGalaxy != null) {
+                            if(GalaxyClaim.IsClaimed(targetDungeonGalaxy, ref GalaxyClaim.dungeons)) {
+                                return;
+                            }
                         }
-                    }
-                    if(bosses.Count != 0 && lockedBosses.Count == bosses.Count) {
-                        Log("Locked out of all bosses, leaving this DG");
-                        targetDG = "";
-                        targetSplit = "";
-                        queuedSplits.Clear();
-                        completedSplits.Clear();
-                        hasEnteredDungeon = false;
-                        return;
-                    }
+                        Log("Resolved current dungeon to: " + targetDungeon.name);
+                        bot.insideDungeon = targetDungeon.name;
+                        targetDG = bot.insideDungeon;
+                        hasEnteredDungeon = true;
 
-                    Log("Resolved split queue to: " + string.Join(", ", queuedSplits));
-                    if(targetDG == "" && targetSplit == "") {
-                        targetDG = "";
-                        targetSplit = "";
-                        queuedSplits.Clear();
-                        completedSplits.Clear();
-                        hasEnteredDungeon = false;
-                        return;
-                    }
-                    if(targetDG == "") {
-                        //Log("Failed to resolve current dungeon");
-                    } else if(bot.entityList.viableTargets.Count == 0) {
-                        var currentLevel = UniverseMap.GetDungeonDepthLevel(currentLocation.name);
-                        if(currentLevel == 0) CheckSplitCompletion();
-                    }
-                    if(targetSplit != "") {
-                        Log("Target split set to " + targetSplit);
+                        var currentGalaxy = UniverseMap.GetGalaxyByName(currentLocation.name);
+                            while(currentGalaxy != null) {
+                            // Count wormholes in this galaxy
+                            var wormholes = currentGalaxy.wormholeNames;
+                            if(wormholes.Count > 2) {
+                                TryQueueSplits(wormholes, currentGalaxy);
+                            }
+                            currentGalaxy = UniverseMap.GoUpInDungeon(currentGalaxy);
+                        }
+                        // Get bosses of this dungeon
+                        var allSplits = UniverseMap.ResolveDungeonSplits(targetDungeon, out var bosses);
+                        // Iterate over bosses to remove locked out bosses
+                        List<string> lockedBosses = new();
+                        var enumerator = bosses.GetEnumerator();
+                        while(enumerator.MoveNext()) {
+                            var boss = enumerator.Current;
+                            if(bot.IsLockedOut(boss.Key) || bot.IsLockedOut(boss.Value)) {
+                                Log("Locked out of boss " + boss);
+                                queuedSplits.Remove(boss.Key);
+                                completedSplits.Add(boss.Key);
+                                lockedBosses.Add(boss.Value);
+                            }
+                        }
+                        if(bosses.Count != 0 && lockedBosses.Count == bosses.Count) {
+                            Log("Locked out of all bosses, leaving this DG");
+                            targetDG = "";
+                            targetSplit = "";
+                            queuedSplits.Clear();
+                            completedSplits.Clear();
+                            hasEnteredDungeon = false;
+                            return;
+                        }
+
+                        Log("Resolved split queue to: " + string.Join(", ", queuedSplits));
+                        if(targetDG == "" && targetSplit == "") {
+                            targetDG = "";
+                            targetSplit = "";
+                            queuedSplits.Clear();
+                            completedSplits.Clear();
+                            hasEnteredDungeon = false;
+                            return;
+                        }
+                        if(targetDG == "") {
+                            //Log("Failed to resolve current dungeon");
+                        } else if(bot.entityList.viableTargets.Count == 0) {
+                            var currentLevel = UniverseMap.GetDungeonDepthLevel(currentLocation.name);
+                            if(currentLevel == 0) CheckSplitCompletion();
+                        }
+                        if(targetSplit != "") {
+                            Log("Target split set to " + targetSplit);
+                        }
+                        if(targetDG != "") {
+                            var dgGal = UniverseMap.GetGalaxyByName(targetDG);
+                            claim = GalaxyClaim.Claim(dgGal, bot, ref GalaxyClaim.dungeons);
+                        }
                     }
                 }
             }catch(Exception e) {
@@ -259,11 +272,8 @@ namespace ssbot_6_cs {
 
             if(targetDG == "" && Program.time > dgScanCooldown) {
                 dgScanCooldown = Program.time + 60000;
-                targetDG = UniverseMap.GetNearestDungeon(currentLocation, new Vector2(0, 230), bot);
+                targetDG = UniverseMap.GetNearestDungeon(currentLocation, new Vector2(0, 230), bot, out bot.galaxyClaim);
                 if(targetDG != "") Log("Target DG set to " + targetDG);
-                var gal = UniverseMap.GetGalaxyByName(targetDG);
-                claim = GalaxyClaim.FindClaim(gal, ref GalaxyClaim.dungeons);
-                claim?.RefreshClaim();
             }
             if(targetDG == "") {
                 LogAction("No available dungeons");
@@ -373,7 +383,7 @@ namespace ssbot_6_cs {
                 var a = ScoopLoot(1500, out var moved, true);
                 bot.combatai.Update(false);
                 bot.TryUseSpeedUp(targetWormhole);
-                if(!a && !moved) bot.Autopilot(ref targetWormhole);
+                if(!moved) bot.Autopilot(ref targetWormhole);
                 if(Vector2.Distance(player.position, targetWormhole.position) < 200) hasReachedNextGate = true;
                 return;
             } else {
@@ -429,11 +439,11 @@ namespace ssbot_6_cs {
                     }
                 } else {
                     LogAction("Killing and pillaging");
-                    var a = ScoopLoot(2000, out var _, true);
+                    var a = ScoopLoot(2000, out var moved, true);
                     var b = false;
-                    if(a) b = bot.combatai.Update(false);
+                    if(moved) b = bot.combatai.Update(false);
                     else {
-                        if(totalMobs <= 2 && Vector2.Distance(player.position, targetWormhole.position) > 200) {
+                        if(viableTargets.Count != 0 && viableTargets.Count <= 2 && Vector2.Distance(player.position, targetWormhole.position) > 200) {
                             b = true;
                             bot.combatai.Update(false);
                             bot.Autopilot(ref targetWormhole);
@@ -441,10 +451,10 @@ namespace ssbot_6_cs {
                         }else
                             b = bot.combatai.Update(true);
                     }
-                    if(!a && !b) bot.StopShip();
+                    if(!moved && !b) bot.StopShip();
                 }
             }
-            ScoopLoot(1500, out var _, true);
+            //ScoopLoot(1500, out var _, true);
         }
 
         private void CheckSplitCompletion() {
@@ -494,6 +504,7 @@ namespace ssbot_6_cs {
             traverseToNextSplit = false;
             isInTargetSplit = false;
             if(bot.needRepair) doRepair = true;
+            if(claim != null) GalaxyClaim.Unclaim(claim.galaxy, ref GalaxyClaim.dungeons);
         }
     }
 }

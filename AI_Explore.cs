@@ -7,7 +7,6 @@ namespace ssbot_6_cs {
         public string? targetGalaxyName;
         public Galaxy? targetGalaxy;
 
-        private GalaxyClaim? claim;
         private long repathCooldown;
         private short interdictionFails;
 

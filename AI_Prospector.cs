@@ -19,7 +19,6 @@ namespace ssbot_6_cs {
         private List<string> extractedResources = new();
         private bool ok;
         private Galaxy? targetGalaxy;
-        private GalaxyClaim? claim;
 
         private List<string> resourcesOnTarget = new();
         private int targetSolarbodyId;

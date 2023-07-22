@@ -456,11 +456,12 @@ namespace ssbot_6_cs {
                 return nearest;
             }
         }
-        public Entity GetNearestLoot(Vector2 position) {
+        public Entity GetNearestLoot(Vector2 position, Dictionary<int, long> ignoredDebris) {
             lock(entityListLock) {
                 Entity nearest = null;
                 double nearestDistance = double.MaxValue;
                 foreach(Entity entity in allEntities) {
+                    if(ignoredDebris.ContainsKey(entity.id)) continue;
                     if(entity.type == Entity.EntityTypes.debris || entity.type == Entity.EntityTypes.augmenter) {
                         double distance = entity.Distance(position);
                         if(distance < nearestDistance) {

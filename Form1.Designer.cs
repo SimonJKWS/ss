@@ -41,6 +41,10 @@
             button6 = new Button();
             button7 = new Button();
             button8 = new Button();
+            debugLabel = new Label();
+            button9 = new Button();
+            button10 = new Button();
+            button11 = new Button();
             panel1.SuspendLayout();
             SuspendLayout();
             // 
@@ -71,7 +75,7 @@
             botStatusPanel.Location = new Point(3, 3);
             botStatusPanel.Name = "botStatusPanel";
             botStatusPanel.Padding = new Padding(1);
-            botStatusPanel.Size = new Size(723, 647);
+            botStatusPanel.Size = new Size(1115, 647);
             botStatusPanel.TabIndex = 2;
             // 
             // panel1
@@ -80,7 +84,7 @@
             panel1.Controls.Add(botStatusPanel);
             panel1.Location = new Point(458, 9);
             panel1.Name = "panel1";
-            panel1.Size = new Size(728, 653);
+            panel1.Size = new Size(1121, 653);
             panel1.TabIndex = 3;
             // 
             // button1
@@ -89,7 +93,7 @@
             button1.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
             button1.FlatAppearance.CheckedBackColor = Color.White;
             button1.ForeColor = Color.White;
-            button1.Location = new Point(1201, 9);
+            button1.Location = new Point(1610, 96);
             button1.Name = "button1";
             button1.Size = new Size(94, 29);
             button1.TabIndex = 4;
@@ -103,7 +107,7 @@
             button3.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
             button3.FlatAppearance.CheckedBackColor = Color.White;
             button3.ForeColor = Color.White;
-            button3.Location = new Point(1301, 9);
+            button3.Location = new Point(1710, 96);
             button3.Name = "button3";
             button3.Size = new Size(120, 29);
             button3.TabIndex = 5;
@@ -117,7 +121,7 @@
             button4.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
             button4.FlatAppearance.CheckedBackColor = Color.White;
             button4.ForeColor = Color.White;
-            button4.Location = new Point(1440, 79);
+            button4.Location = new Point(1724, 133);
             button4.Name = "button4";
             button4.Size = new Size(106, 29);
             button4.TabIndex = 6;
@@ -131,7 +135,7 @@
             button5.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
             button5.FlatAppearance.CheckedBackColor = Color.White;
             button5.ForeColor = Color.White;
-            button5.Location = new Point(1201, 44);
+            button5.Location = new Point(1610, 168);
             button5.Name = "button5";
             button5.Size = new Size(180, 29);
             button5.TabIndex = 7;
@@ -145,7 +149,7 @@
             button6.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
             button6.FlatAppearance.CheckedBackColor = Color.White;
             button6.ForeColor = Color.White;
-            button6.Location = new Point(1201, 79);
+            button6.Location = new Point(1610, 203);
             button6.Name = "button6";
             button6.Size = new Size(233, 29);
             button6.TabIndex = 8;
@@ -159,7 +163,7 @@
             button7.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
             button7.FlatAppearance.CheckedBackColor = Color.White;
             button7.ForeColor = Color.White;
-            button7.Location = new Point(1387, 44);
+            button7.Location = new Point(1795, 168);
             button7.Name = "button7";
             button7.Size = new Size(174, 29);
             button7.TabIndex = 9;
@@ -173,12 +177,63 @@
             button8.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
             button8.FlatAppearance.CheckedBackColor = Color.White;
             button8.ForeColor = Color.White;
-            button8.Location = new Point(1427, 9);
+            button8.Location = new Point(1836, 96);
             button8.Name = "button8";
             button8.Size = new Size(94, 29);
             button8.TabIndex = 10;
             button8.Text = "Resume all";
             button8.UseVisualStyleBackColor = false;
+            // 
+            // debugLabel
+            // 
+            debugLabel.AutoSize = true;
+            debugLabel.Location = new Point(1610, 313);
+            debugLabel.Name = "debugLabel";
+            debugLabel.Size = new Size(89, 20);
+            debugLabel.TabIndex = 11;
+            debugLabel.Text = "debug label";
+            // 
+            // button9
+            // 
+            button9.BackColor = Color.DimGray;
+            button9.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            button9.FlatAppearance.CheckedBackColor = Color.White;
+            button9.ForeColor = Color.White;
+            button9.Location = new Point(1610, 133);
+            button9.Name = "button9";
+            button9.Size = new Size(106, 29);
+            button9.TabIndex = 12;
+            button9.Text = "Stop all ships";
+            button9.UseVisualStyleBackColor = false;
+            button9.Click += button9_stopAllShips_Click;
+            // 
+            // button10
+            // 
+            button10.BackColor = Color.DimGray;
+            button10.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            button10.FlatAppearance.CheckedBackColor = Color.White;
+            button10.ForeColor = Color.White;
+            button10.Location = new Point(1610, 12);
+            button10.Name = "button10";
+            button10.Size = new Size(391, 29);
+            button10.TabIndex = 13;
+            button10.Text = "Create bot instances for unlinked processes";
+            button10.UseVisualStyleBackColor = false;
+            button10.Click += button10_Click;
+            // 
+            // button11
+            // 
+            button11.BackColor = Color.DimGray;
+            button11.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            button11.FlatAppearance.CheckedBackColor = Color.White;
+            button11.ForeColor = Color.White;
+            button11.Location = new Point(1610, 47);
+            button11.Name = "button11";
+            button11.Size = new Size(391, 29);
+            button11.TabIndex = 14;
+            button11.Text = "Add a bot instance";
+            button11.UseVisualStyleBackColor = false;
+            button11.Click += button11_Click;
             // 
             // BotWindow
             // 
@@ -186,7 +241,11 @@
             AutoScaleMode = AutoScaleMode.Font;
             AutoScroll = true;
             BackColor = SystemColors.InactiveCaptionText;
-            ClientSize = new Size(1604, 678);
+            ClientSize = new Size(2013, 678);
+            Controls.Add(button11);
+            Controls.Add(button10);
+            Controls.Add(button9);
+            Controls.Add(debugLabel);
             Controls.Add(button8);
             Controls.Add(button7);
             Controls.Add(button6);
@@ -222,5 +281,9 @@
         private Button button6;
         private Button button7;
         private Button button8;
+        public Label debugLabel;
+        private Button button9;
+        private Button button10;
+        private Button button11;
     }
 }

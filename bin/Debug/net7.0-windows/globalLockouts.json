@@ -1,29 +1,3 @@
 {
-  "list": [
-    {
-      "lockoutGalaxy": "DG Elad II 7.307",
-      "lockoutStart": 1689977364483,
-      "lockoutTime": 1800000
-    },
-    {
-      "lockoutGalaxy": "DG Destova Maxis 3.442B",
-      "lockoutStart": 1689977561123,
-      "lockoutTime": 1800000
-    },
-    {
-      "lockoutGalaxy": "DG Destova Maxis 3.442A",
-      "lockoutStart": 1689977722500,
-      "lockoutTime": 1800000
-    },
-    {
-      "lockoutGalaxy": "DG Destova Maxis 10.442",
-      "lockoutStart": 1689977722512,
-      "lockoutTime": 1800000
-    },
-    {
-      "lockoutGalaxy": "DG Destova Maxis 6.458",
-      "lockoutStart": 1689977934072,
-      "lockoutTime": 1800000
-    }
-  ]
+  "list": []
 }

@@ -4,6 +4,10 @@ using System.Runtime.InteropServices;
 
 namespace ssbot_6_cs {
     internal class BotInstance {
+        public override string ToString() {
+            return name;
+        }
+
         #region ===== Imports
         [System.Runtime.InteropServices.DllImport("kernel32.dll", SetLastError = true)]
         public static extern IntPtr OpenProcess(ProcessAccessFlags processAccess, bool bInheritHandle, int processId);
@@ -64,6 +68,11 @@ namespace ssbot_6_cs {
         public EntityList entityList { get; private set; } = new();
         public GameChat gameChat { get; private set; } = new();
         public List<Weapon> weapons { get; private set; } = new();
+        public List<string> actionStack { get; private set; } = new();
+        public string ReadActionStack() => string.Join(", ", actionStack);
+        public void LogAction(string action) {
+            actionStack?.Add(action);
+        }
         public AI? ai { get; private set; }
         public CombatAI? combatai { get; private set; }
         private System.Type? nextAIType;
@@ -96,6 +105,7 @@ namespace ssbot_6_cs {
         private bool wasDockedLastFrame;
         public bool dumpLoots;
         public bool needRepair;
+        public GalaxyClaim? galaxyClaim;
         #endregion
         #region ===== Bot settings
         public bool doUniverseMapping = true;
@@ -105,28 +115,39 @@ namespace ssbot_6_cs {
         #endregion
         #region ===== Bot core stuff
         public void CreateBot() {
-            thread = new Thread(Update);
-            statusLabel = BotWindow.instance?.AddStatusLabel(this);
-            thread.Start();
-            name = new string(Enumerable.Repeat("ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789", 6).Select(s => s[new Random().Next(s.Length)]).ToArray());
-            inventory.bot = this;
-            thread.Name = "BotInstance" + name;
-        }
-        public void DeleteBot() {
-            running = false;
-            CloseHandle(hProcess);
-            thread?.Join();
+            try {
+                running = true;
+                statusLabel = BotWindow.instance?.AddStatusLabel(this);
+                name = new string(Enumerable.Repeat("ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789", 6).Select(s => s[new Random().Next(s.Length)]).ToArray());
+                inventory.bot = this;
+                gameChat.onNewChatMessage += ProcessNewChatMessage;
+
+                thread = new Thread(Update);
+                thread.Name = "BotInstance - " + name;
+            } catch(System.Exception e) {
+                LogError(e.Message);
+            }
         }
 
-        public void Attach(uint processID) {
-            this.processID = processID;
-            hProcess = OpenProcess(ProcessAccessFlags.All, false, (int)processID);
-            hWindow = Program.GetProcessWindow(processID);
-            memory.Attach(hProcess, processID);
-            gameChat.Initialize(memory);
-            gameChat.onNewChatMessage += ProcessNewChatMessage;
+        public void Attach(uint processID, bool silent = false) {
+            try {
+                this.processID = processID;
+                hProcess = OpenProcess(ProcessAccessFlags.All, false, (int)processID);
+                hWindow = Program.GetProcessWindow(processID);
+                memory.Attach(hProcess, processID);
+                gameChat.Initialize(memory);
 
-            Program.Log($"Attached to process {processID} with handle {hProcess} and window handle {hWindow}");
+                if(!silent) {
+                    Program.Log($"Attached {name} to process {processID:X}");
+                    UpdateWindowText();
+                }
+                if(thread != null && thread.ThreadState == System.Threading.ThreadState.Unstarted)
+                    thread.Start();
+            } catch(System.Exception e) {
+                LogError(e.Message);
+            }
+        }
+        public void UpdateWindowText() {
             SetWindowText(hWindow, name);
         }
 
@@ -170,7 +191,8 @@ namespace ssbot_6_cs {
         /// </summary>
         public bool UnsetAI() {
             if(ai == null) return true;
-            return ai.End();
+            ai = null;
+            return true;
         }
 
         internal void AIReadyForCleanup() {
@@ -977,54 +999,77 @@ namespace ssbot_6_cs {
         }
         #endregion
         // ===== Update
-        public void Update() {
-            while(running) {
-                if(!memory.isReady || Program.allBotsPaused || paused) {
-                    Thread.Sleep(50);
-                    continue;
-                }
-                tractorUsedThisFrame = false;
-                weaponUsedThisFrame = false;
-                RefreshRenderState();
-                Stopwatch stopwatch = new Stopwatch();
-                stopwatch.Start();
-                var docked = IsDocked();
-                if(wasDockedLastFrame && !docked) {
-                    onUndock?.Invoke();
-                    memory.UpdateAddresses();
-                } else if(!wasDockedLastFrame && docked) {
-                    onDock?.Invoke();
-                    memory.UpdateAddresses();
-                }
-
-                UpdatePlayerData();
-                entityList.Update(memory, playerEntity);
-                gameChat.Update();
-                inventory.Update();
-
-                var sysName = GetCurrentSystemName();
-                if(sysName != lastLocationName) {
-                    SystemChanged();
-                    lastLocationName = sysName;
-                }
-
-                try {
-                    if(ai != null) {
-                        ai.Update();
-                    }
-                } catch(System.Exception e) {
-                    LogError(e.Message);
-                }
-
-                stopwatch.Stop();
-                var text = $"{name} ({playerEntity.name}) {stopwatch.ElapsedMilliseconds}ms";
-                if(ai != null) text += $", {ai.ReadActionStack()}";
-                ThreadHelperClass.SetText(BotWindow.instance, statusLabel, text);
-                Thread.Sleep(5);
-            }
-            hasExited = true;
+        private void UpdateLabel() {
+            if(statusLabel != null) ThreadHelperClass.SetText(BotWindow.instance, statusLabel, $"{name} ({playerEntity?.name}) paused");
         }
+        public void Update() {
+            try {
+                while(running) {
+                    actionStack.Clear();
+                    galaxyClaim?.RefreshClaim();
+                    if(processID == 0) {
+                        LogAction("No client process attached");
+                        UpdateLabel();
+                        Thread.Sleep(50);
+                        return;
+                    }
+                    if(hWindow == 0) {
+                        LogAction("No client window attached");
+                        //UpdateLabel();
+                        Thread.Sleep(50);
+                        return;
+                    }
+                    if(!memory.isReady || Program.allBotsPaused || paused) {
+                        Thread.Sleep(50);
+                        UpdateLabel();
+                        continue;
+                    }
+                    tractorUsedThisFrame = false;
+                    weaponUsedThisFrame = false;
+                    RefreshRenderState();
+                    Stopwatch stopwatch = new Stopwatch();
+                    stopwatch.Start();
+                    var docked = IsDocked();
+                    if(wasDockedLastFrame && !docked) {
+                        onUndock?.Invoke();
+                        memory.UpdateAddresses();
+                    } else if(!wasDockedLastFrame && docked) {
+                        onDock?.Invoke();
+                        memory.UpdateAddresses();
+                    }
 
+                    UpdatePlayerData();
+                    entityList.Update(memory, playerEntity);
+                    gameChat.Update();
+                    inventory.Update();
+
+                    var sysName = GetCurrentSystemName();
+                    if(sysName != lastLocationName) {
+                        SystemChanged();
+                        lastLocationName = sysName;
+                    }
+
+                    try {
+                        if(ai != null) {
+                            ai.Update();
+                        }
+                    } catch(System.Exception e) {
+                        LogError(e.Message);
+                    }
+
+                    stopwatch.Stop();
+                    var text = $"{name} ({playerEntity.name}) {stopwatch.ElapsedMilliseconds}ms";
+                    text += $"| {ReadActionStack()}";
+                    ThreadHelperClass.SetText(BotWindow.instance, statusLabel, text);
+                    Thread.Sleep(5);
+                }
+                hasExited = true;
+                CloseHandle(hProcess);
+            } catch(System.Exception e) {
+                Program.LogError(name + ": " + e.Message);
+            }
+        }
+        #region == mapping
         private async Task MappingTask(int systemID) {
             await Task.Delay(100);
             entityList.Update(memory, playerEntity);
@@ -1103,6 +1148,7 @@ namespace ssbot_6_cs {
                     int totalMobs = 0;
                     Dictionary<string, Dungeon.Mob> mobs = new();
                     foreach(var entity in entityList.allShips) {
+                        if(entity == null) continue;
                         if(!entity.teamname.StartsWith("DX")) continue;
                         totalMobs++;
                         if(!mobs.ContainsKey(entity.shipname)) {
@@ -1201,7 +1247,7 @@ namespace ssbot_6_cs {
             SystemChangedTask();
             onSystemChanged?.Invoke();
         }
-
+        #endregion
         public void SaveData(string characterName = "") {
             if(characterName == "") {
                 if(playerEntity != null && playerEntity.name != "") characterName = playerEntity.name;

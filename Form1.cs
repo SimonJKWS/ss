@@ -5,6 +5,8 @@ namespace ssbot_6_cs {
         public static BotWindow? instance { get; private set; }
         public static bool exiting { get; private set; }
         private List<Label> statusLabels = new();
+        private AddBotInstance? addBotInstance;
+        private SetAiForm? setAiForm;
 
         private List<uint> processList = new();
         public BotWindow() {
@@ -27,6 +29,7 @@ namespace ssbot_6_cs {
                 }
             };
 
+            debugLabel.Text = "";
             Program.LoadData();
 
             Application.ApplicationExit += Application_ApplicationExit;
@@ -42,20 +45,19 @@ namespace ssbot_6_cs {
         }
 
         private void Tick(object? sender, EventArgs e) {
-            Program.GetProcessList("Star Sonata.exe", ref processList);
-            // Iterate through the list and see if any of the processes don't belong to any bot
-            lock(Program.bots) {
-                foreach(var process in processList) {
-                    if(!Program.bots.Any(bot => bot.processID == process)) {
-                        var newBot = new BotInstance();
-                        newBot.CreateBot();
-                        Program.bots.Add(newBot);
-                        newBot.Attach(process);
-                    }
-                }
-            }
-
             GalaxyClaim.UpdateClaims();
+
+            //string allClaims = "";
+            //foreach(var item in GalaxyClaim.dungeons) {
+            //    allClaims += item.galaxy.name + " " + item.autoExpireAt + "\n";
+            //}
+            //debugLabel.Text = allClaims;
+
+            //string botStatus = "";
+            //foreach(var bot in Program.bots) {
+            //    botStatus += $"{bot.thread.Name} - {bot.thread.ThreadState}, {bot.thread.IsAlive}, {bot.hasExited}\n";
+            //}
+            //debugLabel.Text = botStatus;
         }
 
         private void Form1_Load(object sender, EventArgs e) {
@@ -70,14 +72,40 @@ namespace ssbot_6_cs {
                 newLabel.Text = "New bot label";
                 newLabel.Location = new Point(0, 10 + statusLabels.Count * 20);
                 newLabel.Width = botStatusPanel.Width;
-                statusLabels.Add(newLabel);
+                SetLabelBackColor(newLabel);
+                lock(statusLabels) statusLabels.Add(newLabel);
                 botStatusPanel.Controls.Add(newLabel);
                 var color = new Color();
-                newLabel.BackColor = (statusLabels.Count() % 2 == 0) ? Color.FromArgb(50, 50, 50) : Color.FromArgb(35, 35, 35);
                 newLabel.ForeColor = Color.LightGreen;
                 var unpauseColor = Color.LightGreen;
 
                 ContextMenuStrip contextMenu = new ContextMenuStrip();
+                contextMenu.Items.Add("Remove bot instance").Click += (sender, args) => {
+                    lock(Program.bots) lock(statusLabels) {
+                            forBot.running = false;
+                            statusLabels.Remove(newLabel);
+                            newLabel.Parent.Controls.Remove(newLabel);
+                            newLabel.Dispose();
+                            Program.bots.Remove(forBot);
+                        }
+                    Program.Log("Removed bot instance " + forBot.name);
+                    // Reposition all labels
+                    lock(statusLabels) {
+                        for(int i = 0; i < statusLabels.Count; i++) {
+                            statusLabels[i].Location = new Point(0, 10 + i * 20);
+                            SetLabelBackColor(statusLabels[i]);
+                        }
+                    }
+                };
+                contextMenu.Items.Add("Set AI").Click += (sender, args) => {
+                    if(setAiForm == null || setAiForm.IsDisposed) {
+                        setAiForm = new SetAiForm();
+                        setAiForm.SetBot(forBot);
+                        setAiForm.Show();
+                    } else {
+                        setAiForm.Focus();
+                    }
+                };
                 contextMenu.Items.Add("Pause/Unpause").Click += (sender, args) => {
                     if(forBot.paused) forBot.Unpause(unpauseColor);
                     else forBot.Pause();
@@ -104,7 +132,7 @@ namespace ssbot_6_cs {
                 };
 
                 contextMenu.ForeColor = Color.Lime;
-                contextMenu.BackColor = Color.DarkGray;
+                contextMenu.BackColor = Color.FromArgb(20, 20, 20);
 
                 // Attach the context menu to the label
                 newLabel.ContextMenuStrip = contextMenu;
@@ -118,6 +146,13 @@ namespace ssbot_6_cs {
                 return newLabel;
             }
         }
+        private void SetLabelBackColor(Label label) {
+            int index = statusLabels.IndexOf(label);
+            if(index == -1) label.BackColor = (statusLabels.Count() % 2 == 0) ? Color.FromArgb(50, 50, 50) : Color.FromArgb(35, 35, 35);
+            else {
+                label.BackColor = (index % 2 == 0) ? Color.FromArgb(50, 50, 50) : Color.FromArgb(35, 35, 35);
+            }
+        }
 
         private void button_test_Click(object sender, EventArgs e) {
             lock(Program.bots) {
@@ -129,9 +164,11 @@ namespace ssbot_6_cs {
                 //    bot.SetAI<AI_Prospector>();
                 //}
 
-                var ai = Program.bots[0].SetAI<AI_DG>();
-                ai.dgClearMode = AI_DG.DgClearMode.Fast;
-                Program.bots[0].SetCombatAI<CombatAI_FC>();
+                foreach(var bot in Program.bots) {
+                    var ai = bot.SetAI<AI_DG>();
+                    ai.dgClearMode = AI_DG.DgClearMode.Fast;
+                    bot.SetCombatAI<CombatAI_FC>();
+                }
 
                 //var ai = Program.bots[0].SetAI<AI_Prospector>();
 
@@ -258,6 +295,41 @@ namespace ssbot_6_cs {
                     $"Doing {perHour:F1}/h, estimated completion at {estimatedCompletionStr} (in {estimatedCompletionTimeRemainingStr})", "Prospectable galaxies", MessageBoxButtons.OK);
             } catch(System.Exception exc) {
                 Program.LogError(exc.Message);
+            }
+        }
+
+        private void button9_stopAllShips_Click(object sender, EventArgs e) {
+            lock(Program.bots) {
+                foreach(var bot in Program.bots) {
+                    bot.StopShip();
+                }
+            }
+        }
+
+        private void button10_Click(object sender, EventArgs e) {
+            Program.GetProcessList("Star Sonata.exe", ref processList);
+            // Iterate through the list and see if any of the processes don't belong to any bot
+            lock(processList) {
+                foreach(var process in processList) {
+                    bool attached = false;
+                    lock(Program.bots) {
+                        attached = Program.bots.Any(bot => bot.processID == process);
+                    }
+
+                    if(!attached) {
+                        var instance = Program.CreateNewBotInstance(process);
+                    }
+                }
+            }
+        }
+
+        private void button11_Click(object sender, EventArgs e) {
+            if(addBotInstance == null || addBotInstance.IsDisposed) {
+                // Show addBotInstance
+                var addBotInstance = new AddBotInstance();
+                addBotInstance.Show();
+            } else {
+                addBotInstance.Focus();
             }
         }
     }

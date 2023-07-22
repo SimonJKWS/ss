@@ -22,7 +22,9 @@ namespace ssbot_6_cs {
         public static readonly string[] MainWeapons = new string[] {
             "Capital Armageddon Laser Core", "Capital Armageddon Laser Prototype"
         };
-        public static readonly string[] FighterNames = new string[] { "Qokuji'qii", "Panther Kitten Fighter", "Cerberus Fighter" };
+        public static readonly string[] FighterNames = new string[] { 
+            "Qokuji'qii", "Panther Kitten Fighter", "Cerberus Fighter", "Honey Striker", "Twisted Striker"
+        };
         public static readonly string[] TorchNames = new string[] { "Radish Torch" };
         public static readonly string[] DPEAuraNames = new string[] { "Commander's Enlightenment" };
         public static readonly string[] TravelAuraNames = new string[] { "Capital Ship Traveling Field 6" };
@@ -139,29 +141,32 @@ namespace ssbot_6_cs {
         public static extern bool CloseHandle(IntPtr hObject);
 
         public static void GetProcessList(string processName, ref List<uint> processList) {
-            IntPtr hSnapshot = CreateToolhelp32Snapshot(0x2, 0); // TH32CS_SNAPPROCESS = 0x2
-            if(hSnapshot == IntPtr.Zero) {
-                Console.WriteLine("CreateToolhelp32Snapshot: invalid handle");
-                return;
-            }
-
-            PROCESSENTRY32 pe32 = new PROCESSENTRY32();
-            pe32.dwSize = (uint)Marshal.SizeOf(typeof(PROCESSENTRY32));
-
-            if(!Process32First(hSnapshot, ref pe32)) {
-                Console.WriteLine("Process32First");
-                CloseHandle(hSnapshot);
-                return;
-            }
-
-            do {
-                string processNameW = pe32.szExeFile;
-                if(string.Equals(processNameW, processName, StringComparison.OrdinalIgnoreCase)) {
-                    processList.Add(pe32.th32ProcessID);
+            lock(processList) {
+                processList.Clear();
+                IntPtr hSnapshot = CreateToolhelp32Snapshot(0x2, 0); // TH32CS_SNAPPROCESS = 0x2
+                if(hSnapshot == IntPtr.Zero) {
+                    Console.WriteLine("CreateToolhelp32Snapshot: invalid handle");
+                    return;
                 }
-            } while(Process32Next(hSnapshot, ref pe32));
 
-            CloseHandle(hSnapshot);
+                PROCESSENTRY32 pe32 = new PROCESSENTRY32();
+                pe32.dwSize = (uint)Marshal.SizeOf(typeof(PROCESSENTRY32));
+
+                if(!Process32First(hSnapshot, ref pe32)) {
+                    Console.WriteLine("Process32First");
+                    CloseHandle(hSnapshot);
+                    return;
+                }
+
+                do {
+                    string processNameW = pe32.szExeFile;
+                    if(string.Equals(processNameW, processName, StringComparison.OrdinalIgnoreCase)) {
+                        processList.Add(pe32.th32ProcessID);
+                    }
+                } while(Process32Next(hSnapshot, ref pe32));
+
+                CloseHandle(hSnapshot);
+            }
         }
         #endregion
         #region GetProcessWindow    
@@ -189,6 +194,14 @@ namespace ssbot_6_cs {
             return result;
         }
         #endregion
+
+        public static BotInstance CreateNewBotInstance(uint processId = 0) {
+            var newBot = new BotInstance();
+            newBot.CreateBot();
+            Program.bots.Add(newBot);
+            if(processId != 0) newBot.Attach(processId);
+            return newBot;
+        }
 
         public static void SaveData() {
             var lockoutsPath = "globalLockouts.json";
