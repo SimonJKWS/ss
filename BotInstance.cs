@@ -1070,7 +1070,7 @@ namespace ssbot_6_cs {
                 hasExited = true;
                 CloseHandle(hProcess);
             } catch(System.Exception e) {
-                Program.LogException(name + ": " + e.Message);
+                Program.LogException(e);
             }
         }
         #region == mapping

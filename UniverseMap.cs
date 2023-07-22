@@ -366,6 +366,8 @@ namespace ssbot_6_cs {
         private static object mtxDgLock = new();
         public static string GetNearestDungeon(Galaxy fromPoint, Vector2 dfRange, BotInstance forBot, out GalaxyClaim claim, List<string> exclude = null) {
             lock(mtxDgLock) {
+                dfRange.x /= 100;
+                dfRange.y /= 100;
                 string ret = "";
                 Galaxy dgGal = null;
                 AstarSearch(fromPoint, (Galaxy gal) => {

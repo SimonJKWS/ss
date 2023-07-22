@@ -26,7 +26,7 @@ namespace ssbot_6_cs {
         private int bossesKilled;
         private bool doRepair;
 
-        private static object mtxDgStart;
+        private static object mtxDgStart = new();
 
         public override void Start(BotInstance bot) {
             base.Start(bot);
@@ -115,7 +115,7 @@ namespace ssbot_6_cs {
                     }
                 }
             }catch(Exception e) {
-                LogError("Exception: " + e.Message);
+                Program.LogException(e);
             }
         }
 

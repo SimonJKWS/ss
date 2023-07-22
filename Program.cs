@@ -79,10 +79,21 @@ namespace ssbot_6_cs {
             ThreadHelperClass.AppendText(BotWindow.instance, BotWindow.instance?.consoleText, $"{str}\r\n", Color.LightBlue);
             ThreadHelperClass.ScrollToCaret(BotWindow.instance, BotWindow.instance?.consoleText);
         }
-        public static void LogException(string str) {
-            var text = $"{str}\r\n";
+        public static void LogException(Exception e) {
+            var text = $"{e.Message}\r\n";
+            var stackTrace = e.StackTrace;
+            text += stackTrace+"\r\n";
             // Get stack trace
-            text += new StackTrace().ToString();
+            //StackFrame frame = stackTrace.GetFrame(0);
+
+            //// Extract information from the frame
+            //string fileName = frame.GetFileName();
+            //int lineNumber = frame.GetFileLineNumber();
+            //string methodName = frame.GetMethod().Name;
+            //text += $"{fileName} l{lineNumber} {methodName}\r\n";
+            //text += new StackTrace().ToString();
+
+
             ThreadHelperClass.AppendText(BotWindow.instance, BotWindow.instance?.consoleText, text, Color.Red);
             ThreadHelperClass.ScrollToCaret(BotWindow.instance, BotWindow.instance?.consoleText);
         }

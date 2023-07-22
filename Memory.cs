@@ -138,6 +138,7 @@ namespace ssbot_6_cs {
             autopilotPosX.ResolveAddress(this);
             autopilotPosY.ResolveAddress(this);
             autopilotTargetEntityID.ResolveAddress(this);
+            hotkey0itemID1.ResolveAddress(this);
             hotkey0itemID2.ResolveAddress(this);
             input_spacebar.ResolveAddress(this);
             input_shipStopped.ResolveAddress(this);
