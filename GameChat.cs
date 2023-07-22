@@ -67,6 +67,7 @@
                     // For loop, read each message
                     for(int i = 0; i < totalToRead; i++) {
                         ChatMessage message = new ChatMessage(start + (i * Memory.Offsets.chat_messageSize), memory);
+                        if(message.message == null) continue;
                         this.newMessages.Add(message);
                         // Call callbacks
                         if(!discard) {

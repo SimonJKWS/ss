@@ -6,6 +6,7 @@ using System.Threading.Tasks;
 
 namespace ssbot_6_cs {
     internal abstract class CombatAI {
+        public abstract string name { get; }
         public BotInstance bot;
         public int targetId;
         public int lastTargetId;
@@ -14,6 +15,7 @@ namespace ssbot_6_cs {
     }
 
     internal class CombatAI_Gunner : CombatAI {
+        public override string name => "Gunner";
         public override void Start(BotInstance bot) {
             base.Start(bot);
         }
@@ -77,6 +79,7 @@ namespace ssbot_6_cs {
         }
     }
     internal class CombatAI_FC : CombatAI {
+        public override string name => "FC";
         private long fighterCooldown;
         private bool hasFighters;
         private Dictionary<string, int> fighters = new();

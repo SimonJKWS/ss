@@ -79,6 +79,13 @@ namespace ssbot_6_cs {
             ThreadHelperClass.AppendText(BotWindow.instance, BotWindow.instance?.consoleText, $"{str}\r\n", Color.LightBlue);
             ThreadHelperClass.ScrollToCaret(BotWindow.instance, BotWindow.instance?.consoleText);
         }
+        public static void LogException(string str) {
+            var text = $"{str}\r\n";
+            // Get stack trace
+            text += new StackTrace().ToString();
+            ThreadHelperClass.AppendText(BotWindow.instance, BotWindow.instance?.consoleText, text, Color.Red);
+            ThreadHelperClass.ScrollToCaret(BotWindow.instance, BotWindow.instance?.consoleText);
+        }
 
         public static void LogToFile(string str, string filename) {
             lock(STATS_FOLDER) {

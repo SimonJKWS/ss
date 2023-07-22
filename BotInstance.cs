@@ -999,8 +999,12 @@ namespace ssbot_6_cs {
         }
         #endregion
         // ===== Update
-        private void UpdateLabel() {
-            if(statusLabel != null) ThreadHelperClass.SetText(BotWindow.instance, statusLabel, $"{name} ({playerEntity?.name}) paused");
+        private void UpdateLabel(string str = "") {
+            if(statusLabel != null) {
+                if(ai != null) str += ai.name;
+                if(combatai != null) str += "/" + combatai;
+                ThreadHelperClass.SetText(BotWindow.instance, statusLabel, $"{name} ({playerEntity?.name}) {str} paused");
+            }
         }
         public void Update() {
             try {
@@ -1015,7 +1019,7 @@ namespace ssbot_6_cs {
                     }
                     if(hWindow == 0) {
                         LogAction("No client window attached");
-                        //UpdateLabel();
+                        UpdateLabel();
                         Thread.Sleep(50);
                         return;
                     }
@@ -1058,15 +1062,13 @@ namespace ssbot_6_cs {
                     }
 
                     stopwatch.Stop();
-                    var text = $"{name} ({playerEntity.name}) {stopwatch.ElapsedMilliseconds}ms";
-                    text += $"| {ReadActionStack()}";
-                    ThreadHelperClass.SetText(BotWindow.instance, statusLabel, text);
+                    UpdateLabel($"{stopwatch.ElapsedMilliseconds}ms");
                     Thread.Sleep(5);
                 }
                 hasExited = true;
                 CloseHandle(hProcess);
             } catch(System.Exception e) {
-                Program.LogError(name + ": " + e.Message);
+                Program.LogException(name + ": " + e.Message);
             }
         }
         #region == mapping

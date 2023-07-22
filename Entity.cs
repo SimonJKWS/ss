@@ -309,7 +309,11 @@ namespace ssbot_6_cs {
                     allRawEntities[i].Update(entityAddress, fromMemory);
                     if(allRawEntities[i].isValid) {
                         allEntities.Add(allRawEntities[i]);
-                    } else continue;
+                    } else {
+                        current += sizeof(uint);
+                        i++;
+                        continue;
+                    }
                     switch(allRawEntities[i].type) {
                         case Entity.EntityTypes.ship:
                         case Entity.EntityTypes.drone:
@@ -354,11 +358,11 @@ namespace ssbot_6_cs {
                             wormholes.Add(allRawEntities[i]);
                             break;
                         case Entity.EntityTypes.augmenter:
-                            if(!allRawEntities[i].isVisible) continue;
+                            if(!allRawEntities[i].isVisible) break;
                             augmenters.Add(allRawEntities[i]);
                             break;
                         case Entity.EntityTypes.debris:
-                            if(!allRawEntities[i].isVisible) continue;
+                            if(!allRawEntities[i].isVisible) break;
                             debris.Add(allRawEntities[i]);
                             break;
                     }
