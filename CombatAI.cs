@@ -13,6 +13,69 @@ namespace ssbot_6_cs {
         public abstract bool Update(bool allowMovement);
     }
 
+    internal class CombatAI_Gunner : CombatAI {
+        public override void Start(BotInstance bot) {
+            base.Start(bot);
+        }
+
+        public override bool Update(bool allowMovement) {
+            Entity target = null;
+            if(targetId != 0) {
+                target = bot.entityList.GetEntityByID(targetId);
+                if(target == null) targetId = 0;
+                else {
+                    if(target.Distance(bot.playerEntity) > 2000) targetId = 0;
+                }
+            }
+            if(targetId == 0 || target == null) {
+                target = bot.entityList.GetWeakest(bot.entityList.viableTargets, 2000);
+                if(target == null) target = bot.entityList.GetNearest(bot.entityList.irradiatedShips, bot.playerEntity.position, 2000);
+                if(target != null) targetId = target.id;
+            }
+            // Unshoot
+            if(target == null) {
+                bot.Shoot(false);
+                lastTargetId = targetId;
+                return false;
+            }
+            // If target not visible then move to it
+            if(!target.isVisible && allowMovement) {
+                bot.Autopilot(ref target);
+            }
+
+            // Firing on ships
+            if(!bot.weaponUsedThisFrame) {
+                var weaponItem = bot.inventory.GetItem(Program.MainWeapons);
+                if(weaponItem == null) {
+                    lastTargetId = targetId;
+                    return false;
+                } else {
+                    bot.inventory.UseItem(weaponItem);
+                }
+                var mask = new List<int>() { Entity.EntityTypes.star, Entity.EntityTypes.planet, Entity.EntityTypes.wormhole };
+                if(allowMovement && bot.Raycast(bot.playerEntity.position, target.position, mask, 0) != null) {
+                    bot.Autopilot(ref target);
+                    bot.Shoot(true);
+                } else {
+                    bot.SelectTarget(ref target);
+                    bot.Shoot(true);
+                    if(allowMovement) {
+                        if(bot.playerEntity.Distance(target) > 1200) { // Replace with weapon range
+                            bot.TryUseSpeedUp(target);
+                            bot.Autopilot(ref target);
+                        } else {
+                            bot.StopShip();
+                            bot.RotateTowards(ref target);
+                        }
+                    }
+                }
+            } else if(allowMovement) {
+                bot.StopShip();
+            }
+            lastTargetId = targetId;
+            return true;
+        }
+    }
     internal class CombatAI_FC : CombatAI {
         private long fighterCooldown;
         private bool hasFighters;

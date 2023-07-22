@@ -7,6 +7,7 @@ namespace ssbot_6_cs {
         private List<Label> statusLabels = new();
         private AddBotInstance? addBotInstance;
         private SetAiForm? setAiForm;
+        private SetCombatAiForm? setCombatAiForm;
 
         private List<uint> processList = new();
         public BotWindow() {
@@ -104,6 +105,15 @@ namespace ssbot_6_cs {
                         setAiForm.Show();
                     } else {
                         setAiForm.Focus();
+                    }
+                };
+                contextMenu.Items.Add("Set combat AI").Click += (sender, args) => {
+                    if(setCombatAiForm == null || setCombatAiForm.IsDisposed) {
+                        setCombatAiForm = new SetCombatAiForm();
+                        setCombatAiForm.SetBot(forBot);
+                        setCombatAiForm.Show();
+                    } else {
+                        setCombatAiForm.Focus();
                     }
                 };
                 contextMenu.Items.Add("Pause/Unpause").Click += (sender, args) => {

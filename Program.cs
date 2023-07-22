@@ -20,7 +20,7 @@ namespace ssbot_6_cs {
 
         #region ===== Semi constants
         public static readonly string[] MainWeapons = new string[] {
-            "Capital Armageddon Laser Core", "Capital Armageddon Laser Prototype"
+            "Advanced Red Photon Asteroid Drill", "Capital Armageddon Laser Core", "Capital Armageddon Laser Prototype"
         };
         public static readonly string[] FighterNames = new string[] { 
             "Qokuji'qii", "Panther Kitten Fighter", "Cerberus Fighter", "Honey Striker", "Twisted Striker"

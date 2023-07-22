@@ -34,11 +34,10 @@ namespace ssbot_6_cs {
                     MessageBox.Show("Please select an AI type");
                     return;
                 }
-                // use targetBot.SetAI<T>()
                 var method = typeof(BotInstance).GetMethod("SetAI");
                 var generic = method.MakeGenericMethod(aiType);
                 generic.Invoke(targetBot, new object[] { false });
-                targetBot.LogAction("Set AI to " + aiType.Name);
+                targetBot.Log("Set AI to " + aiType.Name);
             }
             this.Close();
         }
