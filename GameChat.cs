@@ -46,7 +46,6 @@
 
         public void Initialize(Memory memory) {
             this.memory = memory;
-            onNewChatMessage = null;
             Update(true);
         }
 

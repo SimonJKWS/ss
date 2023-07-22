@@ -273,7 +273,7 @@ namespace ssbot_6_cs {
             if(targetDG == "" && Program.time > dgScanCooldown) {
                 LogAction("Searching for DG");
                 dgScanCooldown = Program.time + 60000;
-                targetDG = UniverseMap.GetNearestDungeon(currentLocation, new Vector2(0, 230), bot, out bot.galaxyClaim);
+                targetDG = UniverseMap.GetNearestDungeon(currentLocation, new Vector2(150, 230), bot, out bot.galaxyClaim);
                 if(targetDG != "") Log("Target DG set to " + targetDG);
             }
             if(targetDG == "") {
