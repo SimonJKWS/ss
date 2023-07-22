@@ -81,6 +81,7 @@
             Controls.Add(comboBox1);
             Name = "SetAiForm";
             Text = "SetAiForm";
+            Load += SetAiForm_Load;
             ResumeLayout(false);
             PerformLayout();
         }

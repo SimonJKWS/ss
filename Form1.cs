@@ -105,6 +105,8 @@ namespace ssbot_6_cs {
                         setAiForm.Show();
                     } else {
                         setAiForm.Focus();
+                        setAiForm.SetBot(forBot);
+                        setAiForm.Show();
                     }
                 };
                 contextMenu.Items.Add("Set combat AI").Click += (sender, args) => {
@@ -114,6 +116,8 @@ namespace ssbot_6_cs {
                         setCombatAiForm.Show();
                     } else {
                         setCombatAiForm.Focus();
+                        setAiForm.SetBot(forBot);
+                        setCombatAiForm.Show();
                     }
                 };
                 contextMenu.Items.Add("Pause/Unpause").Click += (sender, args) => {

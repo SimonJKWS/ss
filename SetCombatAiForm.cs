@@ -38,12 +38,12 @@ namespace ssbot_6_cs {
                 generic.Invoke(targetBot, null);
                 targetBot.Log("Set combat AI to " + aiType.Name);
             }
-            this.Close();
+            this.Hide();
         }
 
         private void button2_Click(object sender, EventArgs e) {
             targetBot?.UnsetAI();
-            this.Close();
+            this.Hide();
         }
     }
 }

@@ -456,7 +456,7 @@ namespace ssbot_6_cs {
             // If far from wormhole, use radish torches
             if(!weaponUsedThisFrame && dist > maxTorchDist && playerEntity.energyPercent > 0.9f) {
                 bool useTorches = false;
-                var aboveMaxSpeed = playerEntity.speed > playerEntity.speedMax * 1.5f;
+                var aboveMaxSpeed = playerEntity.speed > playerEntity.speedMax * 1.99f;
                 if(!aboveMaxSpeed && forwardDot > 0f) useTorches = true;
 
                 if(useTorches) {
@@ -1001,9 +1001,11 @@ namespace ssbot_6_cs {
         // ===== Update
         private void UpdateLabel(string str = "") {
             if(statusLabel != null) {
-                if(ai != null) str += ai.name;
-                if(combatai != null) str += "/" + combatai;
-                ThreadHelperClass.SetText(BotWindow.instance, statusLabel, $"{name} ({playerEntity?.name}) {str} paused");
+                if(ai != null) str += " " + ai.name + "/";
+                if(combatai != null) str += combatai.name+"/";
+                if(paused || Program.allBotsPaused) str += " (paused)";
+                str += " " + ReadActionStack();
+                ThreadHelperClass.SetText(BotWindow.instance, statusLabel, $"{name} ({playerEntity?.name}) {str}");
             }
         }
         public void Update() {

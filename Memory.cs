@@ -50,7 +50,8 @@ namespace ssbot_6_cs {
         public MemoryAddress autopilotPosY = new(0x7738F0 + 0x4, 0x0);
         public MemoryAddress autopilotTargetEntityID = new(0x7738E4, 0x0);
         // == Input ==
-        public MemoryAddress hotkey0item = new(0x006EE0D4, new List<int> { 0x4, 0, 0x8, 0, 0x14 }, 0x0);
+        public MemoryAddress hotkey0itemID1 = new(0x006EE0D4, new List<int> { 0x4, 0, 0x8, 0, 0x18 }, 0x0);
+        public MemoryAddress hotkey0itemID2 = new(0x006EE0D4, new List<int> { 0x4, 0, 0x8, 0, 0x14 }, 0x0);
         public MemoryAddress input_spacebar = new(0x699E80, 0x0);
         public MemoryAddress input_shipStopped = new(0x77383A, 0x0);
         // == Chat ==
@@ -137,7 +138,7 @@ namespace ssbot_6_cs {
             autopilotPosX.ResolveAddress(this);
             autopilotPosY.ResolveAddress(this);
             autopilotTargetEntityID.ResolveAddress(this);
-            hotkey0item.ResolveAddress(this);
+            hotkey0itemID2.ResolveAddress(this);
             input_spacebar.ResolveAddress(this);
             input_shipStopped.ResolveAddress(this);
             chatMessageListBegin.ResolveAddress(this);

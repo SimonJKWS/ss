@@ -39,13 +39,16 @@ namespace ssbot_6_cs {
                 generic.Invoke(targetBot, new object[] { false });
                 targetBot.Log("Set AI to " + aiType.Name);
             }
-            this.Close();
+            this.Hide();
         }
 
         private void button2_Click(object sender, EventArgs e) {
             targetBot?.UnsetAI();
-            this.Close();
+            this.Hide();
         }
 
+        private void SetAiForm_Load(object sender, EventArgs e) {
+
+        }
     }
 }

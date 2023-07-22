@@ -98,7 +98,7 @@ namespace ssbot_6_cs {
                 }
                 // Remove ignored resources from available resources
                 foreach(var ignoredResource in Program.IgnoredProspectableNodes) {
-                    availableResources.Remove(ignoredResource);
+                    availableResources.RemoveAll(e => e.Contains(ignoredResource));
                 }
                 availableResources.Remove(".");
                 isSystemScanned = true;
@@ -369,6 +369,7 @@ namespace ssbot_6_cs {
             var targetSolarbody = bot.entityList.GetEntityByID(targetSolarbodyId);
             if(targetSolarbody == null) {
                 LogError("Target solarbody not found");
+                targetSolarbodyId = 0;
                 return;
             }
             var dist = Vector2.Distance(player.position, targetSolarbody.position);

@@ -1,3 +1,74 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "DG Rotanev 6.110",
+      "lockoutStart": 1690052996591,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Rotanev 2.303A",
+      "lockoutStart": 1690053150502,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Rotanev 2.303B",
+      "lockoutStart": 1690053225282,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Rotanev 7.303",
+      "lockoutStart": 1690053225285,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Rotanev 4.377A",
+      "lockoutStart": 1690053403122,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Rotanev 2.377B",
+      "lockoutStart": 1690053925354,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Rotanev 8.377",
+      "lockoutStart": 1690053925358,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Rotanev 4.479",
+      "lockoutStart": 1690054052599,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Bustalo 2.449A",
+      "lockoutStart": 1690054188353,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Bustalo 2.449B",
+      "lockoutStart": 1690054268490,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Bustalo 7.449",
+      "lockoutStart": 1690054268494,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Feather Duster 5.545",
+      "lockoutStart": 1690054400099,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Antediluvia 7.4",
+      "lockoutStart": 1690054601422,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Swingarm 2.326A",
+      "lockoutStart": 1690054794165,
+      "lockoutTime": 1800000
+    }
+  ]
 }

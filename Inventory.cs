@@ -46,7 +46,8 @@
             }
             item.Read(item.address, bot);
             if(item.charge < 1) return;
-            bot!.memory.Write<nint>(item.id2, bot.memory.hotkey0item);
+            bot!.memory.Write<nint>(item.id2, bot.memory.hotkey0itemID2);
+            bot!.memory.Write<nint>(item.id1, bot.memory.hotkey0itemID1);
             bot!.SendKey('0');
         }
 
