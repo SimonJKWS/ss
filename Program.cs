@@ -45,7 +45,7 @@ namespace ssbot_6_cs {
 
         public static List<string> forbiddenSystems = new();
         public static List<string> bossSystems = new();
-        public const long ProspectingCooldown = 24 * 60 * 60 * 1000; // 24 hours
+        public const long ProspectingCooldown = 48 * 60 * 60 * 1000; // 48 hours
         #endregion
         /// <summary>
         ///  The main entry point for the application.

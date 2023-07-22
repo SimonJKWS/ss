@@ -365,10 +365,12 @@ namespace ssbot_6_cs {
         }
         private static object mtxDgLock = new();
         public static string GetNearestDungeon(Galaxy fromPoint, Vector2 dfRange, BotInstance forBot, out GalaxyClaim claim, List<string> exclude = null) {
-            lock(mtxDgLock) {
+            if(dfRange.x > 10) {
                 dfRange.x /= 100;
                 dfRange.y /= 100;
-                string ret = "";
+            }
+            string ret = "";
+            lock(mtxDgLock) {
                 Galaxy dgGal = null;
                 AstarSearch(fromPoint, (Galaxy gal) => {
                     if(gal.name == "Sol") return true;
@@ -439,8 +441,12 @@ namespace ssbot_6_cs {
                 } else {
                     claim = null;
                 }
-                return ret;
             }
+            if(ret == "" && dfRange.x > 0) {
+                dfRange.x -= 0.3f;
+                ret = GetNearestDungeon(fromPoint, dfRange, forBot, out claim, exclude);
+            }
+            return ret;
         }
         public static int GetDungeonDepthLevel(string levelName) {
             const string pattern = @"\d+(?=\.[^.]+$)";

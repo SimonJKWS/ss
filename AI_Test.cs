@@ -11,6 +11,13 @@ namespace ssbot_6_cs {
         private GalaxyClaim? claim;
         private string initialdg;
         private string targetDg;
+        private bool a;
+
+        public override void Start(BotInstance bot) {
+            base.Start(bot);
+            a = false;
+        }
+
         public override void Update() {
             base.Update();
             //ScoopLoot(1000, true);
@@ -38,15 +45,41 @@ namespace ssbot_6_cs {
             //LogAction(cursorPos.ToString());
             //LogAction(Program.GetDPIScaling().ToString());
 
-            if(claim == null) {
-                initialdg = UniverseMap.GetNearestDungeon(currentLocation, new Vector2(0, 500), bot, out claim, null);
-                targetDg = UniverseMap.GetNearestDungeon(currentLocation, new Vector2(0, 500), bot, out var _);
-            } else {
-                claim.RefreshClaim();
-            }
+            //if(claim == null) {
+            //    initialdg = UniverseMap.GetNearestDungeon(currentLocation, new Vector2(0, 500), bot, out claim, null);
+            //    targetDg = UniverseMap.GetNearestDungeon(currentLocation, new Vector2(0, 500), bot, out var _);
+            //} else {
+            //    claim.RefreshClaim();
+            //}
 
-            if(claim != null) {
-                LogAction($"got claim on {claim.galaxy}, target dg is set to {targetDg} with initial dg {initialdg}");
+            //if(claim != null) {
+            //    LogAction($"got claim on {claim.galaxy}, target dg is set to {targetDg} with initial dg {initialdg}");
+            //}
+            if(!a) {
+                var address = 0x156fa2c8;
+                var start = bot.memory.Read<int>(address);
+                var list = bot.memory.ReadList1(start);
+
+                string str = "";
+                foreach(var item in list) {
+                    string owned = bot.memory.ReadWString(item + 0x0);
+                    string name = bot.memory.ReadWString(item + 0x80);
+                    string tech = bot.memory.ReadWString(item + 0x90);
+                    string size = bot.memory.ReadWString(item + 0x100);
+                    string buy = bot.memory.ReadWString(item + 0x140);
+                    string sell = bot.memory.ReadWString(item + 0x180);
+                    // Trim whitespaces from all strings
+                    owned = owned.Trim();
+                    name = name.Trim();
+                    tech = tech.Trim();
+                    size = size.Trim();
+                    buy = buy.Trim();
+                    sell = sell.Trim();
+                    str += $"owned[{owned}] name[{name}] tech[{tech}] size[{size}] buy[{buy}] sell[{sell}]\r\n";
+                }
+                // Create file "dump.txt"
+                System.IO.File.WriteAllText("dump.txt", str);
+                a = true;
             }
         }
     }
