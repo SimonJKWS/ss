@@ -1,3 +1,29 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "DG Oracle 12.298",
+      "lockoutStart": 1690123341613,
+      "lockoutTime": 3600000000
+    },
+    {
+      "lockoutGalaxy": "DG Orson 0.22",
+      "lockoutStart": 1690125082173,
+      "lockoutTime": 395318000
+    },
+    {
+      "lockoutGalaxy": "DG Bohr 0.12",
+      "lockoutStart": 1690125720183,
+      "lockoutTime": 394680000
+    },
+    {
+      "lockoutGalaxy": "DG Mandy 0.54",
+      "lockoutStart": 1690127648852,
+      "lockoutTime": 392751000
+    },
+    {
+      "lockoutGalaxy": "DG Wismer 0.5",
+      "lockoutStart": 1690136476159,
+      "lockoutTime": 3600000
+    }
+  ]
 }

@@ -1,3 +1,29 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "DG Xibalba 0.44A",
+      "lockoutStart": 1690132854477,
+      "lockoutTime": 387546000
+    },
+    {
+      "lockoutGalaxy": "DG Oracle 12.298",
+      "lockoutStart": 1690127273451,
+      "lockoutTime": 3600000000
+    },
+    {
+      "lockoutGalaxy": "DG Orson 0.22",
+      "lockoutStart": 1690129444327,
+      "lockoutTime": 390955000
+    },
+    {
+      "lockoutGalaxy": "DG Bohr 0.12",
+      "lockoutStart": 1690130208358,
+      "lockoutTime": 390191000
+    },
+    {
+      "lockoutGalaxy": "DG Xibalba 4.44A",
+      "lockoutStart": 1690136378703,
+      "lockoutTime": 387546000000
+    }
+  ]
 }

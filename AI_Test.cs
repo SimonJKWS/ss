@@ -56,29 +56,48 @@ namespace ssbot_6_cs {
             //    LogAction($"got claim on {claim.galaxy}, target dg is set to {targetDg} with initial dg {initialdg}");
             //}
             if(!a) {
-                var address = 0x156fa2c8;
+                var address = 0x16C56E58;
                 var start = bot.memory.Read<int>(address);
                 var list = bot.memory.ReadList1(start);
 
                 string str = "";
+                string str2 = "";
+                string str3 = "";
                 foreach(var item in list) {
-                    string owned = bot.memory.ReadWString(item + 0x0);
-                    string name = bot.memory.ReadWString(item + 0x80);
-                    string tech = bot.memory.ReadWString(item + 0x90);
-                    string size = bot.memory.ReadWString(item + 0x100);
-                    string buy = bot.memory.ReadWString(item + 0x140);
-                    string sell = bot.memory.ReadWString(item + 0x180);
-                    // Trim whitespaces from all strings
-                    owned = owned.Trim();
-                    name = name.Trim();
-                    tech = tech.Trim();
-                    size = size.Trim();
-                    buy = buy.Trim();
-                    sell = sell.Trim();
-                    str += $"owned[{owned}] name[{name}] tech[{tech}] size[{size}] buy[{buy}] sell[{sell}]\r\n";
+                    try {
+                        string owned = bot.memory.ReadWString(item + 0x0);
+                        string name = bot.memory.ReadWString(item + 0x80);
+                        string tech = bot.memory.ReadWString(item + 0x90);
+                        string size = bot.memory.ReadWString(item + 0x100);
+                        string buy = bot.memory.ReadWString(item + 0x140);
+                        string sell = bot.memory.ReadWString(item + 0x180);
+                        // Trim whitespaces from all strings
+                        owned = owned.Trim();
+                        name = name.Trim();
+                        tech = tech.Trim();
+                        size = size.Trim();
+                        buy = buy.Trim();
+                        sell = sell.Trim();
+                        str += $"owned[{owned}] name[{name}] tech[{tech}] size[{size}] buy[{buy}] sell[{sell}]\r\n";
+                        if(buy == "" || sell == "") continue;
+                        var buyParsed = buy.Replace(",", "");
+                        var sellParsed = sell.Replace(",", "");
+                        long lbuy = buy != "-" ? long.Parse(buyParsed) : 0;
+                        long lsell = sell != "-" ? long.Parse(sellParsed) : 0;
+                        if(lbuy == 0 || lsell == 0) {
+                            str3 += "Skipped " + name + " due to 0 buy or sell\r\n";
+                            continue;
+                        }
+                        if(name == "Rations" || name == "Space Oats") continue;
+                        str2 += Utils.GenerateTradeImport(lbuy - 1, lsell + 1, 2147483646, 0, 9999999, name) + "\r\n";
+                    }catch(System.Exception e) {
+                        Program.LogException(e);
+                    }
                 }
                 // Create file "dump.txt"
                 System.IO.File.WriteAllText("dump.txt", str);
+                System.IO.File.WriteAllText("dump2.txt", str2);
+                System.IO.File.WriteAllText("dump3.txt", str3);
                 a = true;
             }
         }

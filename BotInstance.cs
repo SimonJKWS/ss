@@ -524,13 +524,14 @@ namespace ssbot_6_cs {
                 currentPath = UniverseMap.GetPath(currentLocation, galaxy, inaccessibleGalaxies);
             }
         }
-        public void SetPathTo(string destination) {
+        public bool SetPathTo(string destination) {
             var targetGal = UniverseMap.GetGalaxyByName(destination);
             if(targetGal == null) {
                 LogError("Can't find galaxy " + destination);
-                return;
+                return false;
             }
             SetPathTo(targetGal);
+            return true;
         }
         #endregion
         #region ===== Client interactions
@@ -799,139 +800,142 @@ namespace ssbot_6_cs {
         public async Task<bool> BringLootsHome() {
             if(mtxDumpLoots) return false;
             mtxDumpLoots = true;
-
-            memory.UpdateAddresses();
-            var targetGal = UniverseMap.GetGalaxyByName(Program.homeGalaxy);
-            if(targetGal == null) {
-                ai?.LogAction("Home galaxy not found");
-                mtxDumpLoots = false;
-                return false;
-            }
-            // Check location
-            if(currentLocation != targetGal) {
-                ai?.LogAction("Going home to dump loots");
-                SetPathTo(targetGal);
-                TraversePath();
-                mtxDumpLoots = false;
-                return false;
-            }
-            Vector2 pos;
-            // Check docked station
-            if(IsDocked()) {
-                if(DockedAt() != Program.dumpBase) {
-                    ai?.LogAction("Docked at wrong station, undocking");
-                    Undock();
+            try {
+                memory.UpdateAddresses();
+                var targetGal = UniverseMap.GetGalaxyByName(Program.homeGalaxy);
+                if(targetGal == null) {
+                    ai?.LogAction("Home galaxy not found");
                     mtxDumpLoots = false;
                     return false;
-                } else {
-                    ai?.LogAction("Transferring items");
-                    // At correct station
-                    // Toggle inventory window on
-                    if(!memory.Read<bool>(memory.inventoryToggle)) {
-                        memory.Write(true, memory.inventoryToggle);
-                        await Task.Delay(100);
-                    }
-                    // Check if itemoptions is open
-                    bool v = memory.Read<bool>(memory.itemOptionsToggle);
-                    long timer = 0;
-                    if(!v) {
-                        pos = memory.ReadVector2Int(memory.inventoryWindowPosition);
-                        pos += new Vector2(50, Random(50, 150));
-                        pos *= Program.GetDPIScaling();
-                        MouseMove(new Vector2(0, 0));
-                        await RightClick(pos);
-                        timer = Program.time + 1000;
-                        while(!memory.Read<bool>(memory.itemOptionsToggle) && Program.time < timer) {
-                            await Task.Delay(100);
-                        }
-                        if(!memory.Read<bool>(memory.itemOptionsToggle)) {
-                            ai?.LogAction("Failed to open inventory window");
-                            mtxDumpLoots = false;
-                            await Task.Delay(500);
-                            return false;
-                        }
-                    }
-                    var itemOptions = memory.ReadWString(memory.itemOptionsList).Split("|");
-                    var indexOfAll = Array.FindIndex(itemOptions, x => x.Contains("Transfer all"));
-                    if(indexOfAll == -1) {
-                        ai?.LogAction("Failed to find 'Transfer all' option");
-                        await Task.Delay(1000);
+                }
+                // Check location
+                if(currentLocation != targetGal) {
+                    ai?.LogAction("Going home to dump loots");
+                    SetPathTo(targetGal);
+                    TraversePath();
+                    mtxDumpLoots = false;
+                    return false;
+                }
+                Vector2 pos;
+                // Check docked station
+                if(IsDocked()) {
+                    if(DockedAt() != Program.dumpBase) {
+                        ai?.LogAction("Docked at wrong station, undocking");
+                        Undock();
                         mtxDumpLoots = false;
                         return false;
-                    }
-                    var posY = indexOfAll * 13 + 5;
-                    pos = memory.ReadVector2Int(memory.itemOptionsPosition);
-                    pos += new Vector2(10, posY);
-                    pos *= Program.GetDPIScaling();
-                    v = memory.Read<bool>(memory.itemTransferAllOptionsToggle);
-                    // Check if transfer options are open
-                    if(!v) {
-                        MouseMove(pos);
-                        timer = Program.time + 1000;
-                        while(!memory.Read<bool>(memory.itemTransferAllOptionsToggle) && Program.time < timer) {
+                    } else {
+                        ai?.LogAction("Transferring items");
+                        // At correct station
+                        // Toggle inventory window on
+                        if(!memory.Read<bool>(memory.inventoryToggle)) {
+                            memory.Write(true, memory.inventoryToggle);
                             await Task.Delay(100);
                         }
-                        if(!memory.Read<bool>(memory.itemTransferAllOptionsToggle)) {
-                            ai?.LogAction("Failed to open inventory options toggle");
-                            await Task.Delay(500);
+                        // Check if itemoptions is open
+                        bool v = memory.Read<bool>(memory.itemOptionsToggle);
+                        long timer = 0;
+                        if(!v) {
+                            pos = memory.ReadVector2Int(memory.inventoryWindowPosition);
+                            pos += new Vector2(50, Random(50, 150));
+                            pos *= Program.GetDPIScaling();
+                            MouseMove(new Vector2(0, 0));
+                            await RightClick(pos);
+                            timer = Program.time + 1000;
+                            while(!memory.Read<bool>(memory.itemOptionsToggle) && Program.time < timer) {
+                                await Task.Delay(100);
+                            }
+                            if(!memory.Read<bool>(memory.itemOptionsToggle)) {
+                                ai?.LogAction("Failed to open inventory window");
+                                mtxDumpLoots = false;
+                                await Task.Delay(500);
+                                return false;
+                            }
+                        }
+                        var itemOptions = memory.ReadWString(memory.itemOptionsList).Split("|");
+                        var indexOfAll = Array.FindIndex(itemOptions, x => x.Contains("Transfer all"));
+                        if(indexOfAll == -1) {
+                            ai?.LogAction("Failed to find 'Transfer all' option");
+                            await Task.Delay(1000);
                             mtxDumpLoots = false;
                             return false;
                         }
+                        var posY = indexOfAll * 13 + 5;
+                        pos = memory.ReadVector2Int(memory.itemOptionsPosition);
+                        pos += new Vector2(10, posY);
+                        pos *= Program.GetDPIScaling();
+                        v = memory.Read<bool>(memory.itemTransferAllOptionsToggle);
+                        // Check if transfer options are open
+                        if(!v) {
+                            MouseMove(pos);
+                            timer = Program.time + 1000;
+                            while(!memory.Read<bool>(memory.itemTransferAllOptionsToggle) && Program.time < timer) {
+                                await Task.Delay(100);
+                            }
+                            if(!memory.Read<bool>(memory.itemTransferAllOptionsToggle)) {
+                                ai?.LogAction("Failed to open inventory options toggle");
+                                await Task.Delay(500);
+                                mtxDumpLoots = false;
+                                return false;
+                            }
+                            await Task.Delay(1000);
+                        }
+                        pos = memory.ReadVector2Int(memory.itemTransferAllOptionsPosition);
+                        // Click on transfer all to base
+                        pos += new Vector2(25, 10);
+                        pos *= Program.GetDPIScaling();
+                        MouseMove(pos);
                         await Task.Delay(1000);
-                    }
-                    pos = memory.ReadVector2Int(memory.itemTransferAllOptionsPosition);
-                    // Click on transfer all to base
-                    pos += new Vector2(25, 10);
-                    pos *= Program.GetDPIScaling();
-                    MouseMove(pos);
-                    await Task.Delay(1000);
 
-                    List<Inventory.Item> itemsBefore;
-                    // Copy current items from inventory
-                    itemsBefore = new List<Inventory.Item>(inventory.items);
-                    // Click
-                    await LeftClick(pos);
-                    var timeMax = Program.time + 5000;
-                    while(inventory.items.Count == itemsBefore.Count && Program.time < timeMax) {
+                        List<Inventory.Item> itemsBefore;
+                        // Copy current items from inventory
+                        itemsBefore = new List<Inventory.Item>(inventory.items);
+                        // Click
+                        await LeftClick(pos);
+                        var timeMax = Program.time + 5000;
+                        while(inventory.items.Count == itemsBefore.Count && Program.time < timeMax) {
+                            await Task.Delay(100);
+                            inventory.Update();
+                        }
                         await Task.Delay(100);
                         inventory.Update();
-                    }
-                    await Task.Delay(100);
-                    inventory.Update();
-                    mtxDumpLoots = false;
+                        mtxDumpLoots = false;
 
-                    var dumped = itemsBefore.Count != inventory.items.Count;
-                    if(dumped) {
-                        List<Inventory.Item> delta = new();
-                        lock(inventory.mtx) {
-                            foreach(var item in itemsBefore) {
-                                if(inventory.items.Find(e => e.id2 == item.id2) == null) {
-                                    delta.Add(item);
+                        var dumped = itemsBefore.Count != inventory.items.Count;
+                        if(dumped) {
+                            List<Inventory.Item> delta = new();
+                            lock(inventory.mtx) {
+                                foreach(var item in itemsBefore) {
+                                    if(inventory.items.Find(e => e.id2 == item.id2) == null) {
+                                        delta.Add(item);
+                                    }
                                 }
                             }
+
+                            Log("unloaded loots into dump base");
+                            onLootDumped?.Invoke(delta);
                         }
+                        memory.Write(false, memory.inventoryToggle);
+                        dumpLoots = false;
 
-                        Log("unloaded loots into dump base");
-                        onLootDumped?.Invoke(delta);
+                        return dumped;
                     }
-                    memory.Write(false, memory.inventoryToggle);
-                    dumpLoots = false;
-
-                    return dumped;
                 }
-            }
 
-            // Dock at dump station
-            var targetBase = entityList.FindByName(Program.dumpBase, ref entityList.bases);
-            if(targetBase == null) {
-                ai?.LogAction("Dump base not found");
+                // Dock at dump station
+                var targetBase = entityList.FindByName(Program.dumpBase, ref entityList.bases);
+                if(targetBase == null) {
+                    ai?.LogAction("Dump base not found");
+                    mtxDumpLoots = false;
+                    return false;
+                }
+                ai?.LogAction("Docking at dump base");
+                DockAt(targetBase);
                 mtxDumpLoots = false;
                 return false;
+            } finally {
+                mtxDumpLoots = false;
             }
-            ai?.LogAction("Docking at dump base");
-            DockAt(targetBase);
-            mtxDumpLoots = false;
-            return false;
         }
         private string repairAt = "";
         public void Repair() {
@@ -1053,6 +1057,13 @@ namespace ssbot_6_cs {
                     if(sysName != lastLocationName) {
                         SystemChanged();
                         lastLocationName = sysName;
+                    }
+
+                    if(!IsDocked()) {
+                        if(shieldPercent < 0.8f) {
+                            var regenTweak = inventory.GetItem(Program.ShieldRegenTweakGenNames);
+                            if(regenTweak != null) inventory.UseItem(regenTweak);
+                        }
                     }
 
                     try {

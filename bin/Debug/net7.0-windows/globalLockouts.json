@@ -1,33 +1,28 @@
 {
   "list": [
     {
-      "lockoutGalaxy": "DG Morosk 3.359",
-      "lockoutStart": 1690066498873,
-      "lockoutTime": 1800000
-    },
-    {
-      "lockoutGalaxy": "DG Brotherland 5.398",
-      "lockoutStart": 1690066721925,
-      "lockoutTime": 1800000
-    },
-    {
-      "lockoutGalaxy": "DG Scutum 4.209",
-      "lockoutStart": 1690066961266,
-      "lockoutTime": 1800000
-    },
-    {
-      "lockoutGalaxy": "DG Scutum 2.279A",
-      "lockoutStart": 1690067077913,
+      "lockoutGalaxy": "DG Conrad 2.526B",
+      "lockoutStart": 1690134896275,
       "lockoutTime": 1800000
     },
     {
       "lockoutGalaxy": "DG Scutum 2.279B",
-      "lockoutStart": 1690067199855,
+      "lockoutStart": 1690134969567,
       "lockoutTime": 1800000
     },
     {
       "lockoutGalaxy": "DG Scutum 7.279",
-      "lockoutStart": 1690067199882,
+      "lockoutStart": 1690134969572,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Hamilton 3.48",
+      "lockoutStart": 1690135569507,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Conrad 7.526A",
+      "lockoutStart": 1690136168363,
       "lockoutTime": 1800000
     }
   ]

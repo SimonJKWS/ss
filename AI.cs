@@ -49,7 +49,7 @@ namespace ssbot_6_cs {
         public void LogAction(string action) => bot.LogAction(action);
 
         public bool TraversePath() => bot!.TraversePath();
-        public void SetPathTo(string destination) => bot!.SetPathTo(destination);
+        public bool SetPathTo(string destination) => bot!.SetPathTo(destination);
 
         public bool ScoopLoot(float maxDistance, out bool moved, bool allowMovement = false) {
             moved = false;

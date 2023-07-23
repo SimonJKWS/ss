@@ -512,10 +512,11 @@ namespace ssbot_6_cs {
             // Convert the entity to a string representation
             return $"===== {entity.baseAddress:X} =====\n" +
                 $"Name: {entity.name}\n" +
+                $"Team: {entity.teamname}\n" +
                 $"Type: {entity.type:X}\n" +
                 $"ID: {entity.id:X}\n" +
                 $"Position: {entity.position}\n" +
-                $"Distance: {entity.Distance(playerEntity)}\n" +
+                $"Distance: {entity.Distance(playerEntity!)}\n" +
                 $"Visible: {entity.isVisible}\n" +
                 $"Tractored: {entity.isTractored}\n" +
                 $"Irradiated: {entity.IsIrradiated}";
@@ -524,9 +525,11 @@ namespace ssbot_6_cs {
         public void DumpListToFile(string fileName) {
             string filePath = fileName+".txt";
 
-            using(StreamWriter writer = new StreamWriter(filePath)) {
-                foreach(Entity entity in allEntities) {
-                    writer.WriteLine(Dump(entity));
+            lock(entityListLock) {
+                using(StreamWriter writer = new StreamWriter(filePath)) {
+                    foreach(Entity entity in allEntities) {
+                        writer.WriteLine(Dump(entity));
+                    }
                 }
             }
         }

@@ -1,3 +1,24 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "DG Mandy 0.54",
+      "lockoutStart": 1690122811080,
+      "lockoutTime": 397589000
+    },
+    {
+      "lockoutGalaxy": "DG Porrerus 2.66B",
+      "lockoutStart": 1690124555091,
+      "lockoutTime": 3271000000
+    },
+    {
+      "lockoutGalaxy": "DG Orson 0.22",
+      "lockoutStart": 1690127137940,
+      "lockoutTime": 393262000
+    },
+    {
+      "lockoutGalaxy": "DG Broderick 0.31",
+      "lockoutStart": 1690136265170,
+      "lockoutTime": 3600000
+    }
+  ]
 }

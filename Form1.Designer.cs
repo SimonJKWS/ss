@@ -45,6 +45,7 @@
             button9 = new Button();
             button10 = new Button();
             button11 = new Button();
+            button12 = new Button();
             panel1.SuspendLayout();
             SuspendLayout();
             // 
@@ -235,6 +236,20 @@
             button11.UseVisualStyleBackColor = false;
             button11.Click += button11_Click;
             // 
+            // button12
+            // 
+            button12.BackColor = Color.DimGray;
+            button12.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            button12.FlatAppearance.CheckedBackColor = Color.White;
+            button12.ForeColor = Color.White;
+            button12.Location = new Point(1836, 131);
+            button12.Name = "button12";
+            button12.Size = new Size(106, 29);
+            button12.TabIndex = 15;
+            button12.Text = "Set AI for all";
+            button12.UseVisualStyleBackColor = false;
+            button12.Click += button12_Click;
+            // 
             // BotWindow
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
@@ -242,6 +257,7 @@
             AutoScroll = true;
             BackColor = SystemColors.InactiveCaptionText;
             ClientSize = new Size(2013, 678);
+            Controls.Add(button12);
             Controls.Add(button11);
             Controls.Add(button10);
             Controls.Add(button9);
@@ -285,5 +301,6 @@
         private Button button9;
         private Button button10;
         private Button button11;
+        private Button button12;
     }
 }

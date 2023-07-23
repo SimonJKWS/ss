@@ -1,3 +1,79 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "DG Orson 0.22",
+      "lockoutStart": 1690104638388,
+      "lockoutTime": 415762000
+    },
+    {
+      "lockoutGalaxy": "DG Bohr 0.12",
+      "lockoutStart": 1690104834252,
+      "lockoutTime": 415566000
+    },
+    {
+      "lockoutGalaxy": "DG Oracle 12.298",
+      "lockoutStart": 1690122666361,
+      "lockoutTime": 3600000000
+    },
+    {
+      "lockoutGalaxy": "DG Mandy 0.54",
+      "lockoutStart": 1690125188127,
+      "lockoutTime": 395212000
+    },
+    {
+      "lockoutGalaxy": "DG Nesvadba 3.423",
+      "lockoutStart": 1690132837331,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Conrad 0.183B",
+      "lockoutStart": 1690132966118,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Conrad 3.183B",
+      "lockoutStart": 1690132982707,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Conrad 0.183A",
+      "lockoutStart": 1690133065943,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Conrad 2.183A",
+      "lockoutStart": 1690133082220,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Conrad 0.526B",
+      "lockoutStart": 1690134885726,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Conrad 2.526B",
+      "lockoutStart": 1690134896275,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Conrad 0.526A",
+      "lockoutStart": 1690136149511,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Conrad 7.526A",
+      "lockoutStart": 1690136168362,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Conrad 11.526",
+      "lockoutStart": 1690136168373,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Conrad 0.212",
+      "lockoutStart": 1690136392159,
+      "lockoutTime": 3600000
+    }
+  ]
 }

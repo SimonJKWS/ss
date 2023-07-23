@@ -25,6 +25,7 @@ namespace ssbot_6_cs {
         private long creditsOnStart;
         private int bossesKilled;
         private bool doRepair;
+        private bool waitingForRegen;
 
         private static object mtxDgStart = new();
 
@@ -36,6 +37,7 @@ namespace ssbot_6_cs {
             bot.onCannotJump += Bot_onCannotJump;
             bot.onRepaired += Bot_onRepaired;
             bot.onLootDumped += Bot_onLootDumped;
+            bot.onWormholeLinkFixed += Bot_onWormholeLinkFixed;
             Bot_onSystemChangedAndLoaded();
             try {
                 // If inside a dungeon then find which split we're in and which dungeon it is
@@ -126,9 +128,30 @@ namespace ssbot_6_cs {
             bot.onCannotJump -= Bot_onCannotJump;
             bot.onRepaired -= Bot_onRepaired;
             bot.onLootDumped -= Bot_onLootDumped;
+            bot.onWormholeLinkFixed -= Bot_onWormholeLinkFixed;
             return base.End();
         }
 
+        public override void CancelCurrentTarget() {
+            bot.SetLockout(targetDG, 60 * 60 * 1000);
+            targetDG = "";
+            targetSplit = "";
+            queuedSplits.Clear();
+            completedSplits.Clear();
+            hasEnteredDungeon = false;
+        }
+
+        private void Bot_onWormholeLinkFixed(string obj) {
+            if(obj.Contains(targetDG)) {
+                var dungeon = UniverseMap.GetDungeonByName(targetDG);
+                var rootGalaxy = UniverseMap.GetGalaxyByName(dungeon.rootGalaxy);
+                var dungeonGalaxy = UniverseMap.GetGalaxyByName(dungeon.name);
+                UniverseMap.RemoveGalaxy(dungeonGalaxy);
+                dungeonGalaxy.name = currentLocation.name;
+                targetDG = "";
+                UniverseMap.Save();
+            }
+        }
 
         private void Bot_onLootDumped(List<Inventory.Item> obj) {
             if(obj.Count == 0) return;
@@ -233,11 +256,55 @@ namespace ssbot_6_cs {
             // Check shieldpercent, if low then wait and regen
             if(!bot.isCurrentSystemLoaded) return;
             claim?.RefreshClaim();
-            if(bot.isInDungeon && bot.shieldPercent < 0.5f) {
-                LogAction("Waiting for shield regen");
+            if(bot.IsDead) {
+                LogAction("Dead");
                 bot.StopShip();
                 return;
             }
+            if(bot.isInDungeon && bot.shieldPercent < 0.2f && 
+                (bot.previousLocation == null ||
+                UniverseMap.GetDungeonDepthLevel(currentLocation?.name!) < UniverseMap.GetDungeonDepthLevel(bot.previousLocation?.name!))) {
+                // Retreat
+                waitingForRegen = true;
+                LogAction("Retreating");
+                // Find previous level
+                string highestName = "";
+                int highestLevel = 0;
+                foreach(var item in bot.entityList.wormholes) {
+                    var thisLevel = UniverseMap.GetDungeonDepthLevel(item.name);
+                    if(thisLevel == -1) {
+                        highestName = item.name;
+                        break;
+                    }
+                    if(thisLevel > highestLevel) {
+                        highestLevel = thisLevel;
+                        highestName = item.name;
+                    }
+                }
+                if(highestName == "") {
+                    LogAction("Unable to find previous wormhole");
+                } else {
+                    Entity wormhole = bot.entityList.FindWormhole(highestName);
+                    if(wormhole == null) wormhole = bot.entityList.FindWormhole(UniverseMap.GetGalaxyNameFromWormhole(highestName));
+                    if(wormhole == null) {
+                        LogAction("Unable to find previous wormhole");
+                    } else {
+                        bot.Unstop();
+                        bot.WarpThrough(wormhole);
+                        return;
+                    }
+                }
+            }else if(bot.isInDungeon && bot.shieldPercent < 0.5f) {
+                LogAction("Waiting for shield regen");
+                waitingForRegen = true;
+            }
+            if(waitingForRegen) {
+                if(bot.shieldPercent > 0.9f) waitingForRegen = false;
+                ScoopLoot(5000, out var moved, true);
+                bot.combatai.Update(!moved);
+                return;
+            }
+
             if(bot.dumpLoots) {
                 LogAction("Asked to dump loots");
                 bot.BringLootsHome();
@@ -286,7 +353,12 @@ namespace ssbot_6_cs {
             if(bot.insideDungeon == "" || bot.insideDungeon != targetDG || !hasEnteredDungeon) {
                 LogAction("Moving to " + targetDG);
                 if(!bot.isInDungeon) {
-                    SetPathTo(targetDG);
+                    if(!SetPathTo(targetDG)) {
+                        bot.inaccessibleGalaxies.Add(targetDG);
+                        targetDG = "";
+                        dgScanCooldown = 0;
+                        return;
+                    }
                     TraversePath();
                     ScoopLoot(1000, out var _, false);
                 } else {

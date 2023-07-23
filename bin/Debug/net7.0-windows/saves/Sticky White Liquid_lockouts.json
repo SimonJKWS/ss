@@ -1,3 +1,39 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "DG Kared 0.484",
+      "lockoutStart": 1690132280816,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Blackened Garnet 0.372A",
+      "lockoutStart": 1690132494444,
+      "lockoutTime": 1480000
+    },
+    {
+      "lockoutGalaxy": "DG Blackened Garnet 4.372A",
+      "lockoutStart": 1690132494445,
+      "lockoutTime": 1480000000
+    },
+    {
+      "lockoutGalaxy": "DG Blackened Garnet 0.372B",
+      "lockoutStart": 1690132627193,
+      "lockoutTime": 1171000
+    },
+    {
+      "lockoutGalaxy": "DG Blackened Garnet 2.372B",
+      "lockoutStart": 1690132627194,
+      "lockoutTime": 1171000000
+    },
+    {
+      "lockoutGalaxy": "DG Blackened Garnet 9.372",
+      "lockoutStart": 1690132627837,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Bohr 0.12",
+      "lockoutStart": 1690133010963,
+      "lockoutTime": 387389000
+    }
+  ]
 }

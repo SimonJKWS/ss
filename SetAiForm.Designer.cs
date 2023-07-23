@@ -27,6 +27,8 @@
             button1 = new Button();
             button2 = new Button();
             label1 = new Label();
+            comboBox2 = new ComboBox();
+            label2 = new Label();
             SuspendLayout();
             // 
             // comboBox1
@@ -41,7 +43,7 @@
             // 
             // button1
             // 
-            button1.Location = new Point(12, 76);
+            button1.Location = new Point(12, 148);
             button1.Name = "button1";
             button1.Size = new Size(244, 29);
             button1.TabIndex = 1;
@@ -51,7 +53,7 @@
             // 
             // button2
             // 
-            button2.Location = new Point(12, 111);
+            button2.Location = new Point(12, 183);
             button2.Name = "button2";
             button2.Size = new Size(244, 29);
             button2.TabIndex = 2;
@@ -69,12 +71,34 @@
             label1.Text = "label1";
             label1.TextAlign = ContentAlignment.TopCenter;
             // 
+            // comboBox2
+            // 
+            comboBox2.BackColor = SystemColors.WindowFrame;
+            comboBox2.ForeColor = Color.YellowGreen;
+            comboBox2.FormattingEnabled = true;
+            comboBox2.Location = new Point(12, 114);
+            comboBox2.Name = "comboBox2";
+            comboBox2.Size = new Size(244, 28);
+            comboBox2.TabIndex = 4;
+            // 
+            // label2
+            // 
+            label2.AutoSize = true;
+            label2.Location = new Point(12, 85);
+            label2.Name = "label2";
+            label2.Size = new Size(80, 20);
+            label2.TabIndex = 5;
+            label2.Text = "Combat AI";
+            label2.TextAlign = ContentAlignment.TopCenter;
+            // 
             // SetAiForm
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = SystemColors.AppWorkspace;
-            ClientSize = new Size(265, 147);
+            ClientSize = new Size(265, 221);
+            Controls.Add(label2);
+            Controls.Add(comboBox2);
             Controls.Add(label1);
             Controls.Add(button2);
             Controls.Add(button1);
@@ -92,5 +116,7 @@
         private Button button1;
         private Button button2;
         private Label label1;
+        private ComboBox comboBox2;
+        private Label label2;
     }
 }

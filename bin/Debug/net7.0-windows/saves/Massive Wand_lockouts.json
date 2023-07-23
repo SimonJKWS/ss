@@ -1,3 +1,79 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "DG Xibalba 0.44A",
+      "lockoutStart": 1690123174138,
+      "lockoutTime": 397226000
+    },
+    {
+      "lockoutGalaxy": "DG Xibalba 4.44A",
+      "lockoutStart": 1690123174139,
+      "lockoutTime": 397226000000
+    },
+    {
+      "lockoutGalaxy": "DG Orson 0.22",
+      "lockoutStart": 1690131844974,
+      "lockoutTime": 388555000
+    },
+    {
+      "lockoutGalaxy": "DG Kared 0.9C",
+      "lockoutStart": 1690132115898,
+      "lockoutTime": 388284000
+    },
+    {
+      "lockoutGalaxy": "DG Kared 2.9C",
+      "lockoutStart": 1690132119235,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kared 12.9",
+      "lockoutStart": 1690132119240,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Risha 0.120B",
+      "lockoutStart": 1690132353917,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Risha 2.120B",
+      "lockoutStart": 1690132360503,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Risha 0.120A",
+      "lockoutStart": 1690132432810,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Risha 2.120A",
+      "lockoutStart": 1690132449576,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Risha 6.120",
+      "lockoutStart": 1690132449583,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Mandy 0.54",
+      "lockoutStart": 1690132702052,
+      "lockoutTime": 387698000
+    },
+    {
+      "lockoutGalaxy": "DG Mandy 5.54",
+      "lockoutStart": 1690132718826,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Conrad 0.212",
+      "lockoutStart": 1690133058201,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Hamilton 0.48",
+      "lockoutStart": 1690135569497,
+      "lockoutTime": 3600000
+    }
+  ]
 }

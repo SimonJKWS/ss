@@ -346,6 +346,17 @@ namespace ssbot_6_cs {
                 addBotInstance.Focus();
             }
         }
+
+        private void button12_Click(object sender, EventArgs e) { // Set AI for all
+            if(setAiForm == null || setAiForm.IsDisposed) {
+                setAiForm = new();
+                setAiForm.SetForAll();
+                setAiForm.Show();
+            } else {
+                setAiForm.SetForAll();
+                setAiForm.Show();
+            }
+        }
     }
 
     public static class ThreadHelperClass {
