@@ -15809,7 +15809,38 @@
     "rootGalaxy": "Wismer",
     "depth": 8,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Wismer 8.5",
+        "mobs": [
+          {
+            "name": "Uzu Qokujii",
+            "ship": "Jujuso'qi",
+            "level": 765,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Wismer 7.5",
+        "mobs": []
+      },
+      {
+        "galaxy": "DG Wismer 6.5",
+        "mobs": [
+          {
+            "name": "Bucket Method",
+            "ship": "Prog Rosemaries",
+            "level": 1413,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Wismer 5.5",
+        "mobs": []
+      }
+    ]
   },
   {
     "name": "DG Wismer 8.53",

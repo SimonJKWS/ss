@@ -1,36 +1,6 @@
 {
   "list": [
     {
-      "lockoutGalaxy": "DG Conrad 3.183B",
-      "lockoutStart": 1690065518776,
-      "lockoutTime": 1800000
-    },
-    {
-      "lockoutGalaxy": "DG Conrad 8.183",
-      "lockoutStart": 1690065518823,
-      "lockoutTime": 1800000
-    },
-    {
-      "lockoutGalaxy": "DG Conrad 6.212",
-      "lockoutStart": 1690065734555,
-      "lockoutTime": 1800000
-    },
-    {
-      "lockoutGalaxy": "DG Conrad 11.526",
-      "lockoutStart": 1690065917738,
-      "lockoutTime": 1800000
-    },
-    {
-      "lockoutGalaxy": "DG Nesvadba 3.423",
-      "lockoutStart": 1690066045972,
-      "lockoutTime": 1800000
-    },
-    {
-      "lockoutGalaxy": "DG Leonardo 7.107",
-      "lockoutStart": 1690066311370,
-      "lockoutTime": 1800000
-    },
-    {
       "lockoutGalaxy": "DG Morosk 3.359",
       "lockoutStart": 1690066498873,
       "lockoutTime": 1800000
@@ -53,6 +23,11 @@
     {
       "lockoutGalaxy": "DG Scutum 2.279B",
       "lockoutStart": 1690067199855,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Scutum 7.279",
+      "lockoutStart": 1690067199882,
       "lockoutTime": 1800000
     }
   ]

@@ -62297,16 +62297,25 @@
     "wormholeNames": []
   },
   {
-    "id": 0,
+    "id": 61957,
     "name": "DG Wismer 8.5",
-    "layer": null,
+    "layer": "EarthForce",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 21.622602,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Wismer",
+        "leadsTo": "Wismer"
+      },
+      {
+        "name": "Wormhole to DG Wismer 7.5",
+        "leadsTo": "DG Wismer 7.5"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
     "planets": 0,
     "moons": 0,
     "asteroids": 0,
@@ -62314,9 +62323,12 @@
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Wismer",
+      "Wormhole to DG Wismer 7.5"
+    ]
   },
   {
     "id": 0,
@@ -98297,5 +98309,129 @@
       "Wormhole to DG Scutum 1.279B",
       "Wormhole to Scutum"
     ]
+  },
+  {
+    "id": 61965,
+    "name": "DG Wismer 7.5",
+    "layer": "EarthForce",
+    "ownedBy": null,
+    "dangerFactor": 22.055054,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Wismer 8.5",
+        "leadsTo": "DG Wismer 8.5"
+      },
+      {
+        "name": "Wormhole to DG Wismer 6.5",
+        "leadsTo": "DG Wismer 6.5"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 3,
+    "moons": 1,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Wismer 8.5",
+      "Wormhole to DG Wismer 6.5"
+    ]
+  },
+  {
+    "id": 61978,
+    "name": "DG Wismer 6.5",
+    "layer": "EarthForce",
+    "ownedBy": null,
+    "dangerFactor": 22.496155,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Wismer 7.5",
+        "leadsTo": "DG Wismer 7.5"
+      },
+      {
+        "name": "Wormhole to DG Wismer 5.5",
+        "leadsTo": "DG Wismer 5.5"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Wismer 7.5",
+      "Wormhole to DG Wismer 5.5"
+    ]
+  },
+  {
+    "id": 61989,
+    "name": "DG Wismer 5.5",
+    "layer": "EarthForce",
+    "ownedBy": null,
+    "dangerFactor": 22.946077,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Wismer 6.5",
+        "leadsTo": "DG Wismer 6.5"
+      },
+      {
+        "name": "Wormhole to DG Wismer 4.5",
+        "leadsTo": "DG Wismer 4.5"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Wismer 6.5",
+      "Wormhole to DG Wismer 4.5"
+    ]
+  },
+  {
+    "id": 0,
+    "name": "DG Wismer 4.5",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
   }
 ]

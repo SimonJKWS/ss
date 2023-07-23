@@ -116,7 +116,7 @@ namespace ssbot_6_cs {
                         setCombatAiForm.Show();
                     } else {
                         setCombatAiForm.Focus();
-                        setAiForm.SetBot(forBot);
+                        setCombatAiForm.SetBot(forBot);
                         setCombatAiForm.Show();
                     }
                 };
