@@ -312,6 +312,25 @@ namespace ssbot_6_cs {
             return ret;
         }
 
+        /// <summary>
+        /// Assumes the length of vector is at 0x4 of address
+        /// </summary>
+        /// <param name="vectorAddress"></param>
+        /// <returns></returns>
+        public List<nint> ReadVector(nint vectorAddress) {
+            int size = Read<int>(vectorAddress + 0x8);
+            if(size > 100000) {
+                return new();
+            }
+            byte[] buffer = new byte[size * 4];
+            ReadMemoryChunk(vectorAddress, ref buffer, out var _);
+            List<nint> ret = new();
+            for(int i = 0; i < size; i++) {
+                ret.Add(BitConverter.ToInt32(buffer, i * 4));
+            }
+            return ret;
+        }
+
         public struct MemoryAddress {
             public int baseAddress;
             public List<int> pointers;

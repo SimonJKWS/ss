@@ -21,31 +21,6 @@
       "lockoutTime": 395212000
     },
     {
-      "lockoutGalaxy": "DG Nesvadba 3.423",
-      "lockoutStart": 1690132837331,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Conrad 0.183B",
-      "lockoutStart": 1690132966118,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Conrad 3.183B",
-      "lockoutStart": 1690132982707,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Conrad 0.183A",
-      "lockoutStart": 1690133065943,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Conrad 2.183A",
-      "lockoutStart": 1690133082220,
-      "lockoutTime": 3600000
-    },
-    {
       "lockoutGalaxy": "DG Conrad 0.526B",
       "lockoutStart": 1690134885726,
       "lockoutTime": 3600000
@@ -73,6 +48,11 @@
     {
       "lockoutGalaxy": "DG Conrad 0.212",
       "lockoutStart": 1690136392159,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Conrad 6.212",
+      "lockoutStart": 1690136411210,
       "lockoutTime": 3600000
     }
   ]

@@ -1071,7 +1071,7 @@ namespace ssbot_6_cs {
                             ai.Update();
                         }
                     } catch(System.Exception e) {
-                        LogError(e.Message);
+                        Program.LogException(e);
                     }
 
                     stopwatch.Stop();

@@ -1,29 +1,3 @@
 {
-  "list": [
-    {
-      "lockoutGalaxy": "DG Conrad 2.526B",
-      "lockoutStart": 1690134896275,
-      "lockoutTime": 1800000
-    },
-    {
-      "lockoutGalaxy": "DG Scutum 2.279B",
-      "lockoutStart": 1690134969567,
-      "lockoutTime": 1800000
-    },
-    {
-      "lockoutGalaxy": "DG Scutum 7.279",
-      "lockoutStart": 1690134969572,
-      "lockoutTime": 1800000
-    },
-    {
-      "lockoutGalaxy": "DG Hamilton 3.48",
-      "lockoutStart": 1690135569507,
-      "lockoutTime": 1800000
-    },
-    {
-      "lockoutGalaxy": "DG Conrad 7.526A",
-      "lockoutStart": 1690136168363,
-      "lockoutTime": 1800000
-    }
-  ]
+  "list": []
 }

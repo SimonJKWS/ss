@@ -261,7 +261,8 @@ namespace ssbot_6_cs {
                 bot.StopShip();
                 return;
             }
-            if(bot.isInDungeon && bot.shieldPercent < 0.2f && 
+
+            if(bot.isInDungeon && bot.shieldPercent < 0.3f && 
                 (bot.previousLocation == null ||
                 UniverseMap.GetDungeonDepthLevel(currentLocation?.name!) < UniverseMap.GetDungeonDepthLevel(bot.previousLocation?.name!))) {
                 // Retreat
@@ -294,11 +295,11 @@ namespace ssbot_6_cs {
                         return;
                     }
                 }
-            }else if(bot.isInDungeon && bot.shieldPercent < 0.5f) {
-                LogAction("Waiting for shield regen");
+            }else if(bot.isInDungeon && bot.shieldPercent < 0.7f) {
                 waitingForRegen = true;
             }
             if(waitingForRegen) {
+                LogAction("Waiting for shield regen");
                 if(bot.shieldPercent > 0.9f) waitingForRegen = false;
                 ScoopLoot(5000, out var moved, true);
                 bot.combatai.Update(!moved);

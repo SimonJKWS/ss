@@ -26,28 +26,13 @@
       "lockoutTime": 389780000
     },
     {
-      "lockoutGalaxy": "DG Brotherland 0.398",
-      "lockoutStart": 1690132864063,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Brotherland 5.398",
-      "lockoutStart": 1690132875926,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Scutum 0.279A",
-      "lockoutStart": 1690133059048,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Scutum 2.279A",
-      "lockoutStart": 1690133073275,
-      "lockoutTime": 3600000
-    },
-    {
       "lockoutGalaxy": "DG Leonardo 0.107",
       "lockoutStart": 1690136431249,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Leonardo 7.107",
+      "lockoutStart": 1690136436991,
       "lockoutTime": 3600000
     }
   ]
