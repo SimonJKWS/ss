@@ -1,0 +1,164 @@
+{
+  "list": [
+    {
+      "lockoutGalaxy": "DG Zavijava 0.242A",
+      "lockoutStart": 1690225660177,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zavijava 3.242A",
+      "lockoutStart": 1690225674462,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zavijava 0.242B",
+      "lockoutStart": 1690225834740,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zavijava 5.242B",
+      "lockoutStart": 1690225842869,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zavijava 10.242",
+      "lockoutStart": 1690225842878,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Cillar 0.85C",
+      "lockoutStart": 1690226114582,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Cillar 4.85C",
+      "lockoutStart": 1690226126332,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Cillar 12.85",
+      "lockoutStart": 1690226126354,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zag 0.408",
+      "lockoutStart": 1690226562971,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zag 4.408",
+      "lockoutStart": 1690226769251,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Forte 0.71",
+      "lockoutStart": 1690227058465,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Forte 5.71",
+      "lockoutStart": 1690227066751,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Halfoat 0.293",
+      "lockoutStart": 1690227250834,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Halfoat 5.293",
+      "lockoutStart": 1690227275416,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Straub 0.163A",
+      "lockoutStart": 1690227445538,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Straub 3.163A",
+      "lockoutStart": 1690227450350,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Straub 0.163B",
+      "lockoutStart": 1690227642112,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Straub 6.163B",
+      "lockoutStart": 1690227657758,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Straub 11.163",
+      "lockoutStart": 1690227657794,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Benda 0.392A",
+      "lockoutStart": 1690227762401,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Benda 2.392A",
+      "lockoutStart": 1690227779649,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Benda 0.392B",
+      "lockoutStart": 1690228058302,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Benda 9.392B",
+      "lockoutStart": 1690228069592,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Benda 13.392",
+      "lockoutStart": 1690228069614,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zavijava 0.80A",
+      "lockoutStart": 1690228325706,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zavijava 3.80A",
+      "lockoutStart": 1690228331294,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zavijava 0.80B",
+      "lockoutStart": 1690228442995,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zavijava 3.80B",
+      "lockoutStart": 1690228463578,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zavijava 9.80",
+      "lockoutStart": 1690228463593,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Khmunu 0.17",
+      "lockoutStart": 1690228795612,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Khmunu 7.17",
+      "lockoutStart": 1690228808424,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Fermi 0.432A",
+      "lockoutStart": 1690229176386,
+      "lockoutTime": 3600000
+    }
+  ]
+}
