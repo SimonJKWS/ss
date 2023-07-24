@@ -1,88 +1,133 @@
 {
   "list": [
     {
-      "lockoutGalaxy": "DG Wivenhoe 0.68A",
-      "lockoutStart": 1690215749551,
+      "lockoutGalaxy": "DG Erutio 0.308",
+      "lockoutStart": 1690225822128,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Wivenhoe 3.68A",
-      "lockoutStart": 1690215757234,
+      "lockoutGalaxy": "DG Erutio 6.308",
+      "lockoutStart": 1690225830029,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Wivenhoe 0.68B",
-      "lockoutStart": 1690215933413,
+      "lockoutGalaxy": "DG Groombridge 43 0.208A",
+      "lockoutStart": 1690226208683,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Wivenhoe 3.68B",
-      "lockoutStart": 1690215940070,
+      "lockoutGalaxy": "DG Groombridge 43 4.208A",
+      "lockoutStart": 1690226236098,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Wivenhoe 10.68",
-      "lockoutStart": 1690215940079,
+      "lockoutGalaxy": "DG Groombridge 43 12.208",
+      "lockoutStart": 1690226236119,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Sturgeon 0.496",
-      "lockoutStart": 1690216084206,
+      "lockoutGalaxy": "DG Loes 0.472B",
+      "lockoutStart": 1690226976797,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Sturgeon 5.496",
-      "lockoutStart": 1690216100896,
+      "lockoutGalaxy": "DG Loes 3.472B",
+      "lockoutStart": 1690227009528,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Golfer's Guile 0.70A",
-      "lockoutStart": 1690216411128,
+      "lockoutGalaxy": "DG Loes 0.472A",
+      "lockoutStart": 1690227191053,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Golfer's Guile 2.70A",
-      "lockoutStart": 1690216445610,
+      "lockoutGalaxy": "DG Loes 7.472A",
+      "lockoutStart": 1690227207344,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Golfer's Guile 0.70B",
-      "lockoutStart": 1690216654984,
+      "lockoutGalaxy": "DG Loes 12.472",
+      "lockoutStart": 1690227207373,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Golfer's Guile 3.70B",
-      "lockoutStart": 1690216835252,
+      "lockoutGalaxy": "DG Destova Maxis 0.442B",
+      "lockoutStart": 1690227361933,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Golfer's Guile 10.70",
-      "lockoutStart": 1690216835276,
+      "lockoutGalaxy": "DG Destova Maxis 3.442B",
+      "lockoutStart": 1690227369396,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Forte 0.71",
-      "lockoutStart": 1690217742124,
+      "lockoutGalaxy": "DG Destova Maxis 0.442A",
+      "lockoutStart": 1690227486255,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Forte 5.71",
-      "lockoutStart": 1690217808253,
+      "lockoutGalaxy": "DG Destova Maxis 3.442A",
+      "lockoutStart": 1690227492192,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Cillar 0.286",
-      "lockoutStart": 1690218013761,
+      "lockoutGalaxy": "DG Destova Maxis 10.442",
+      "lockoutStart": 1690227492203,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Cillar 7.286",
-      "lockoutStart": 1690218025767,
+      "lockoutGalaxy": "DG Nelles 0.493A",
+      "lockoutStart": 1690227700067,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Obbler 0.296A",
-      "lockoutStart": 1690218286882,
+      "lockoutGalaxy": "DG Nelles 2.493A",
+      "lockoutStart": 1690227711776,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Nelles 0.493B",
+      "lockoutStart": 1690227845250,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Nelles 2.493B",
+      "lockoutStart": 1690227865960,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Nelles 7.493",
+      "lockoutStart": 1690227865972,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Menchib 0.469A",
+      "lockoutStart": 1690228215198,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Menchib 5.469A",
+      "lockoutStart": 1690228250503,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Menchib 0.469B",
+      "lockoutStart": 1690228497884,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Menchib 5.469B",
+      "lockoutStart": 1690228507737,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Menchib 12.469",
+      "lockoutStart": 1690228507757,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Nelro 0.61C",
+      "lockoutStart": 1690229188022,
       "lockoutTime": 3600000
     }
   ]

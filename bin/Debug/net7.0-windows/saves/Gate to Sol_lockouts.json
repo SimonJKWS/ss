@@ -1,54 +1,9 @@
 {
   "list": [
     {
-      "lockoutGalaxy": "DG Conrad 0.183B",
-      "lockoutStart": 1690215403412,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Conrad 3.183B",
-      "lockoutStart": 1690215414729,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Conrad 0.183A",
-      "lockoutStart": 1690215477344,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Conrad 2.183A",
-      "lockoutStart": 1690215484412,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Conrad 8.183",
-      "lockoutStart": 1690215484420,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Conrad 0.526B",
-      "lockoutStart": 1690215751412,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Conrad 2.526B",
-      "lockoutStart": 1690215755639,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Conrad 11.526",
-      "lockoutStart": 1690215755651,
-      "lockoutTime": 3600000
-    },
-    {
       "lockoutGalaxy": "DG Orson 0.22",
       "lockoutStart": 1690215858430,
       "lockoutTime": 304544000
-    },
-    {
-      "lockoutGalaxy": "DG Orson 3.22",
-      "lockoutStart": 1690215858437,
-      "lockoutTime": 3600000
     },
     {
       "lockoutGalaxy": "DG Bohr 0.12",
@@ -56,93 +11,173 @@
       "lockoutTime": 304346000
     },
     {
-      "lockoutGalaxy": "DG Bohr 6.12",
-      "lockoutStart": 1690216056732,
+      "lockoutGalaxy": "DG Obbler 2.282B",
+      "lockoutStart": 1690222088042,
+      "lockoutTime": 3436000000
+    },
+    {
+      "lockoutGalaxy": "DG Mohican 4.339",
+      "lockoutStart": 1690225510043,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Pollux 0.78B",
-      "lockoutStart": 1690216356666,
+      "lockoutGalaxy": "DG Khmunu 0.17",
+      "lockoutStart": 1690225849665,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Pollux 3.78B",
-      "lockoutStart": 1690216374431,
+      "lockoutGalaxy": "DG Khmunu 7.17",
+      "lockoutStart": 1690225859927,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Pollux 0.78A",
-      "lockoutStart": 1690216489104,
+      "lockoutGalaxy": "DG Obbler 0.296A",
+      "lockoutStart": 1690226003143,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Pollux 2.78A",
-      "lockoutStart": 1690216502639,
+      "lockoutGalaxy": "DG Obbler 2.296A",
+      "lockoutStart": 1690226019899,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Pollux 10.78",
-      "lockoutStart": 1690216502649,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Sarin 0.193",
-      "lockoutStart": 1690217284197,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Sarin 5.193",
-      "lockoutStart": 1690217293775,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Dabih 0.124",
-      "lockoutStart": 1690217495879,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Dabih 4.124",
-      "lockoutStart": 1690217507499,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Biham 0.316A",
-      "lockoutStart": 1690217678333,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Biham 12.316",
-      "lockoutStart": 1690217701823,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Mohican 0.301B",
-      "lockoutStart": 1690217958358,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Mohican 3.301B",
-      "lockoutStart": 1690217980849,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Mohican 0.301A",
-      "lockoutStart": 1690218059481,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Mohican 2.301A",
-      "lockoutStart": 1690218086526,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Mohican 8.301",
-      "lockoutStart": 1690218086615,
+      "lockoutGalaxy": "DG Obbler 11.296",
+      "lockoutStart": 1690226019910,
       "lockoutTime": 3600000
     },
     {
       "lockoutGalaxy": "DG Sharina 0.240A",
-      "lockoutStart": 1690218378388,
+      "lockoutStart": 1690226192517,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Sharina 3.240A",
+      "lockoutStart": 1690226206394,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Sharina 13.240",
+      "lockoutStart": 1690226206421,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Cillar 0.102B",
+      "lockoutStart": 1690226458498,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Cillar 4.102B",
+      "lockoutStart": 1690226485832,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Cillar 0.102A",
+      "lockoutStart": 1690226559912,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Cillar 3.102A",
+      "lockoutStart": 1690226697340,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Cillar 9.102",
+      "lockoutStart": 1690226697369,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Straub 0.267",
+      "lockoutStart": 1690226813486,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Straub 5.267",
+      "lockoutStart": 1690226855510,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Vapouris 0.238",
+      "lockoutStart": 1690226994754,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Vapouris 3.238",
+      "lockoutStart": 1690227024967,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Vapouris 0.431",
+      "lockoutStart": 1690227154336,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Vapouris 3.431",
+      "lockoutStart": 1690227726025,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Sarin 0.193",
+      "lockoutStart": 1690227972095,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Sarin 5.193",
+      "lockoutStart": 1690227987385,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Sarin 0.389",
+      "lockoutStart": 1690228191824,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Sarin 6.389",
+      "lockoutStart": 1690228201323,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Cillar 0.85C",
+      "lockoutStart": 1690228521776,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Cillar 4.85C",
+      "lockoutStart": 1690228529148,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Cillar 12.85",
+      "lockoutStart": 1690228529165,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Starfish 0.381",
+      "lockoutStart": 1690228721119,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Starfish 7.381",
+      "lockoutStart": 1690228749864,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tchaka 0.302B",
+      "lockoutStart": 1690228982089,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tchaka 9.302B",
+      "lockoutStart": 1690228997997,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tchaka 0.302A",
+      "lockoutStart": 1690229050862,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tchaka 2.302A",
+      "lockoutStart": 1690229051964,
       "lockoutTime": 3600000
     }
   ]

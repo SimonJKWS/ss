@@ -1,98 +1,168 @@
 {
   "list": [
     {
-      "lockoutGalaxy": "DG Broderick 0.31",
-      "lockoutStart": 1690215416529,
+      "lockoutGalaxy": "DG Kared 0.9C",
+      "lockoutStart": 1690222940255,
+      "lockoutTime": 297463000
+    },
+    {
+      "lockoutGalaxy": "DG Kared 2.9C",
+      "lockoutStart": 1690222939601,
+      "lockoutTime": 297463000000
+    },
+    {
+      "lockoutGalaxy": "DG Orson 0.22",
+      "lockoutStart": 1690223189394,
+      "lockoutTime": 297213000
+    },
+    {
+      "lockoutGalaxy": "DG Sarin 5.193",
+      "lockoutStart": 1690225281728,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Broderick 6.31",
-      "lockoutStart": 1690215420982,
+      "lockoutGalaxy": "DG Nelro 0.61C",
+      "lockoutStart": 1690225584998,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Kared 0.484",
-      "lockoutStart": 1690215947086,
+      "lockoutGalaxy": "DG Nelro 2.61C",
+      "lockoutStart": 1690225591436,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Kared 6.484",
-      "lockoutStart": 1690215959924,
+      "lockoutGalaxy": "DG Nelro 10.61",
+      "lockoutStart": 1690225591450,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Thornbury 0.157A",
-      "lockoutStart": 1690216114597,
+      "lockoutGalaxy": "DG Tchaka 0.302A",
+      "lockoutStart": 1690225709599,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Thornbury 3.157A",
-      "lockoutStart": 1690216129418,
+      "lockoutGalaxy": "DG Tchaka 2.302A",
+      "lockoutStart": 1690225713174,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Thornbury 0.157B",
-      "lockoutStart": 1690216336383,
+      "lockoutGalaxy": "DG Tchaka 0.302B",
+      "lockoutStart": 1690226018598,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Thornbury 7.157B",
-      "lockoutStart": 1690216389201,
+      "lockoutGalaxy": "DG Tchaka 9.302B",
+      "lockoutStart": 1690226052924,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Thornbury 12.157",
-      "lockoutStart": 1690216389213,
+      "lockoutGalaxy": "DG Tchaka 13.302",
+      "lockoutStart": 1690226052935,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Zandra 0.156B",
-      "lockoutStart": 1690216728593,
+      "lockoutGalaxy": "DG Alfheim 0.523",
+      "lockoutStart": 1690226291110,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Zandra 2.156B",
-      "lockoutStart": 1690216769865,
+      "lockoutGalaxy": "DG Alfheim 3.523",
+      "lockoutStart": 1690226311815,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Zandra 0.156A",
-      "lockoutStart": 1690216908661,
+      "lockoutGalaxy": "DG Loes 0.544",
+      "lockoutStart": 1690226946527,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Zandra 2.156A",
-      "lockoutStart": 1690216926919,
+      "lockoutGalaxy": "DG Loes 3.544",
+      "lockoutStart": 1690226952634,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Zandra 7.156",
-      "lockoutStart": 1690216926965,
+      "lockoutGalaxy": "DG Loes 0.482B",
+      "lockoutStart": 1690227205014,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Vapouris 0.431",
-      "lockoutStart": 1690217793870,
+      "lockoutGalaxy": "DG Loes 2.482B",
+      "lockoutStart": 1690227216835,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Vapouris 3.431",
-      "lockoutStart": 1690217803324,
+      "lockoutGalaxy": "DG Loes 0.482A",
+      "lockoutStart": 1690227352759,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Cillar 0.102A",
-      "lockoutStart": 1690218006563,
+      "lockoutGalaxy": "DG Loes 2.482A",
+      "lockoutStart": 1690227353801,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Cillar 9.102",
-      "lockoutStart": 1690218046285,
+      "lockoutGalaxy": "DG Loes 9.482",
+      "lockoutStart": 1690227353817,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Polyxena 0.179A",
-      "lockoutStart": 1690218509662,
+      "lockoutGalaxy": "DG Elad II 0.307A",
+      "lockoutStart": 1690227476079,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Elad II 2.307A",
+      "lockoutStart": 1690227484972,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Elad II 0.307B",
+      "lockoutStart": 1690227589969,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Elad II 3.307B",
+      "lockoutStart": 1690227599132,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Elad II 7.307",
+      "lockoutStart": 1690227599144,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Danzig 0.294",
+      "lockoutStart": 1690227787681,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Danzig 3.294",
+      "lockoutStart": 1690227793193,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Sernine 0.393",
+      "lockoutStart": 1690228106581,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Sernine 4.393",
+      "lockoutStart": 1690228126928,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Conrad 0.212",
+      "lockoutStart": 1690228599371,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Conrad 6.212",
+      "lockoutStart": 1690228606530,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Cebalrai 0.260",
+      "lockoutStart": 1690228879414,
       "lockoutTime": 3600000
     }
   ]

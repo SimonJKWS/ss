@@ -1,103 +1,128 @@
 {
   "list": [
     {
-      "lockoutGalaxy": "DG Mussid 0.64A",
-      "lockoutStart": 1690215838391,
+      "lockoutGalaxy": "DG Mandy 0.54",
+      "lockoutStart": 1690219555104,
+      "lockoutTime": 300848000
+    },
+    {
+      "lockoutGalaxy": "DG Xibalba 0.44A",
+      "lockoutStart": 1690219974779,
+      "lockoutTime": 300428000
+    },
+    {
+      "lockoutGalaxy": "DG Xibalba 0.44B",
+      "lockoutStart": 1690220367472,
+      "lockoutTime": 300035000
+    },
+    {
+      "lockoutGalaxy": "DG Mohican 0.301A",
+      "lockoutStart": 1690225609164,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Mussid 4.64A",
-      "lockoutStart": 1690215866703,
+      "lockoutGalaxy": "DG Mohican 2.301A",
+      "lockoutStart": 1690225632634,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Mussid 0.64B",
-      "lockoutStart": 1690215961931,
+      "lockoutGalaxy": "DG Mohican 0.301B",
+      "lockoutStart": 1690225738364,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Mussid 3.64B",
-      "lockoutStart": 1690215979632,
+      "lockoutGalaxy": "DG Mohican 3.301B",
+      "lockoutStart": 1690225890147,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Mussid 9.64",
-      "lockoutStart": 1690215979664,
+      "lockoutGalaxy": "DG Mohican 8.301",
+      "lockoutStart": 1690225890157,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Xibalba 0.249",
-      "lockoutStart": 1690216102358,
+      "lockoutGalaxy": "DG Starfish 0.381",
+      "lockoutStart": 1690226268989,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Xibalba 3.249",
-      "lockoutStart": 1690216109241,
+      "lockoutGalaxy": "DG Starfish 7.381",
+      "lockoutStart": 1690226292506,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Brotherland 0.398",
+      "lockoutStart": 1690227075219,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Brotherland 5.398",
+      "lockoutStart": 1690227096727,
       "lockoutTime": 3600000
     },
     {
       "lockoutGalaxy": "DG Wismer 0.5",
-      "lockoutStart": 1690216514012,
+      "lockoutStart": 1690227610660,
       "lockoutTime": 3600000
     },
     {
       "lockoutGalaxy": "DG Wismer 8.5",
-      "lockoutStart": 1690216541222,
+      "lockoutStart": 1690227640024,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Sarin 0.389",
-      "lockoutStart": 1690217505025,
+      "lockoutGalaxy": "DG Zandra 0.156A",
+      "lockoutStart": 1690227928358,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Sarin 6.389",
-      "lockoutStart": 1690217533127,
+      "lockoutGalaxy": "DG Zandra 2.156A",
+      "lockoutStart": 1690227940246,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Baade's Galaxy A 0.203B",
-      "lockoutStart": 1690217879509,
+      "lockoutGalaxy": "DG Zandra 0.156B",
+      "lockoutStart": 1690228007676,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Baade's Galaxy A 3.203B",
-      "lockoutStart": 1690217884813,
+      "lockoutGalaxy": "DG Zandra 2.156B",
+      "lockoutStart": 1690228050533,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Baade's Galaxy A 0.203A",
-      "lockoutStart": 1690217962825,
+      "lockoutGalaxy": "DG Zandra 7.156",
+      "lockoutStart": 1690228050548,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Baade's Galaxy A 3.203A",
-      "lockoutStart": 1690217970767,
+      "lockoutGalaxy": "DG Corona Australis 0.162C",
+      "lockoutStart": 1690228825297,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Baade's Galaxy A 9.203",
-      "lockoutStart": 1690217970848,
+      "lockoutGalaxy": "DG Corona Australis 2.162C",
+      "lockoutStart": 1690228842604,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Dynamo 0.509",
-      "lockoutStart": 1690218258452,
+      "lockoutGalaxy": "DG Corona Australis 11.162",
+      "lockoutStart": 1690228842617,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Dynamo 5.509",
-      "lockoutStart": 1690218261227,
+      "lockoutGalaxy": "DG Vapouris 0.238",
+      "lockoutStart": 1690229050662,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Elad II 0.104A",
-      "lockoutStart": 1690219129418,
+      "lockoutGalaxy": "DG Vapouris 3.238",
+      "lockoutStart": 1690229070026,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Elad II 5.104A",
-      "lockoutStart": 1690219165192,
+      "lockoutGalaxy": "DG Dvorak 0.149A",
+      "lockoutStart": 1690229194059,
       "lockoutTime": 3600000
     }
   ]
