@@ -9577,14 +9577,23 @@
     ]
   },
   {
-    "id": 0,
+    "id": 121268,
     "name": "Concourse M15P15-U",
-    "layer": null,
+    "layer": "EarthForce",
     "ownedBy": null,
     "dangerFactor": 0.0,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
+    "wormholes": [
+      {
+        "name": "Wormhole to Melpomene",
+        "leadsTo": "Melpomene"
+      },
+      {
+        "name": "Wormhole to Popkes",
+        "leadsTo": "Popkes"
+      }
+    ],
     "dungeons": 0,
     "stars": 0,
     "planets": 0,
@@ -9594,9 +9603,12 @@
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Melpomene",
+      "Wormhole to Popkes"
+    ]
   },
   {
     "id": 33882,
@@ -60851,26 +60863,38 @@
     "wormholeNames": []
   },
   {
-    "id": 0,
+    "id": 81657,
     "name": "DG Adon 8.189",
-    "layer": null,
+    "layer": "EarthForce",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 30.6468,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Adon",
+        "leadsTo": "Adon"
+      },
+      {
+        "name": "Wormhole to DG Adon 7.189",
+        "leadsTo": "DG Adon 7.189"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 2,
     "moons": 0,
     "asteroids": 0,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Adon",
+      "Wormhole to DG Adon 7.189"
+    ]
   },
   {
     "id": 0,
@@ -65215,16 +65239,25 @@
     "wormholeNames": []
   },
   {
-    "id": 0,
+    "id": 101305,
     "name": "DG Le Guin 9.373",
-    "layer": null,
+    "layer": "EarthForce",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 26.947891,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Le Guin",
+        "leadsTo": "Le Guin"
+      },
+      {
+        "name": "Wormhole to DG Le Guin 8.373",
+        "leadsTo": "DG Le Guin 8.373"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 5,
     "planets": 0,
     "moons": 0,
     "asteroids": 0,
@@ -65232,9 +65265,12 @@
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Le Guin",
+      "Wormhole to DG Le Guin 8.373"
+    ]
   },
   {
     "id": 0,
@@ -105737,5 +105773,117 @@
       "Wormhole to DG Outrush 1.178B",
       "Wormhole to Outrush"
     ]
+  },
+  {
+    "id": 0,
+    "name": "DG Adon 7.189",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 101318,
+    "name": "DG Le Guin 8.373",
+    "layer": "EarthForce",
+    "ownedBy": null,
+    "dangerFactor": 27.486849,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Le Guin 9.373",
+        "leadsTo": "DG Le Guin 9.373"
+      },
+      {
+        "name": "Wormhole to DG Le Guin 7.373",
+        "leadsTo": "DG Le Guin 7.373"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Le Guin 9.373",
+      "Wormhole to DG Le Guin 7.373"
+    ]
+  },
+  {
+    "id": 101329,
+    "name": "DG Le Guin 7.373",
+    "layer": "EarthForce",
+    "ownedBy": null,
+    "dangerFactor": 28.036585,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Le Guin 8.373",
+        "leadsTo": "DG Le Guin 8.373"
+      },
+      {
+        "name": "Wormhole to DG Le Guin 6.373",
+        "leadsTo": "DG Le Guin 6.373"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Le Guin 8.373",
+      "Wormhole to DG Le Guin 6.373"
+    ]
+  },
+  {
+    "id": 0,
+    "name": "DG Le Guin 6.373",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 2 enemies remain.",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
   }
 ]

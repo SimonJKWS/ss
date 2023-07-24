@@ -35,6 +35,7 @@ namespace ssbot_6_cs {
         public MemoryAddress renderState = new(0x699C80, 0x0);
         public MemoryAddress isDocked = new(0x77383B, 0x0);
         public MemoryAddress dockedAt = new(0x0066C7F4, new List<int> { 0x0, 0x8, 0x4, 0x9C }, 0x0);
+        public MemoryAddress guiStart = new(GUI_BASE, new List<int> { 0x38, 0x20 }, 0x0);
         // == Objects ==
         public MemoryAddress object_list_first = new(0x75E794, 0x0);
         public MemoryAddress object_list_last = new(0x75E794 + 0x4, 0x0);
@@ -73,6 +74,8 @@ namespace ssbot_6_cs {
         public MemoryAddress inventoryToggle = new(INVENTORY_WINDOW_BASE, new List<int> { 0x48, 0x0, 0x8, 0xC, 0x98 }, 0x0);
         public MemoryAddress itemOptionsToggle = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x20, 0xC, 0x10, 0x98 }, 0x0);
         public MemoryAddress itemTransferAllOptionsToggle = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x20, 0xC, 0x10, 0xC, 0xC, 0x98 }, 0x0);
+
+        public MemoryAddress tradeTableTradeItems = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0xC, 0xC, 0x3C, 0xC, 0x4C, 0xC, 0x18 }, 0x0);
 
         public static class Offsets {
             // === Entity
@@ -127,6 +130,7 @@ namespace ssbot_6_cs {
             renderState.ResolveAddress(this);
             isDocked.ResolveAddress(this);
             dockedAt.ResolveAddress(this);
+            guiStart.ResolveAddress(this);
 
             object_list_first.ResolveAddress(this);
             object_list_last.ResolveAddress(this);
@@ -159,6 +163,8 @@ namespace ssbot_6_cs {
             inventoryToggle.ResolveAddress(this);
             itemOptionsToggle.ResolveAddress(this);
             itemTransferAllOptionsToggle.ResolveAddress(this);
+
+            tradeTableTradeItems.ResolveAddress(this);
         }
 
         private void ResolveModuleBaseAddress() {
@@ -213,6 +219,32 @@ namespace ssbot_6_cs {
             return result;
         }
         public string ReadWString(nint address) {
+            int stringLength = Read<int>(address + 0x8);
+            if(stringLength == 0) return "";
+            if(stringLength < 0) {
+                Program.Log($"FAILED TO READ STRING , returned length: {stringLength} at address: {address:X}");
+                return string.Empty;
+            }
+            if(stringLength > 1e4) {
+                Program.LogError($"Unusually long string: {stringLength} at address: {address:X}");
+                return string.Empty;
+            }
+            stringLength *= 2;
+            byte[] buffer = new byte[(int)MathF.Max(4, stringLength)];
+            nint addressBuffer;
+            ReadProcessMemory(hProcess, address, buffer, sizeof(uint), out var _);
+            addressBuffer = BitConverter.ToInt32(buffer, 0);
+            ReadProcessMemory(hProcess, addressBuffer, buffer, (uint)stringLength, out var _);
+            //if(stringLength < 15) {
+            //    stringLength = stringLength;
+            //} else {
+            //    stringLength = stringLength * 2 - 2;
+            //}
+            //buffer[stringLength] = (byte)'\0';
+            string ret = Encoding.Unicode.GetString(buffer, 0, stringLength - 2);
+            return ret;
+        }
+        public string ReadControlName(nint address) {
             byte[] buffer = new byte[512];
             int stringLength = 0;
             ReadProcessMemory(hProcess, address + 0x8, buffer, sizeof(int), out var _);
@@ -226,18 +258,11 @@ namespace ssbot_6_cs {
                 Program.LogError($"Unusually long string: {stringLength} at address: {address:X}");
                 return string.Empty;
             }
-            stringLength *= 2;
             nint addressBuffer;
             ReadProcessMemory(hProcess, address, buffer, sizeof(uint), out var _);
             addressBuffer = BitConverter.ToInt32(buffer, 0);
             ReadProcessMemory(hProcess, addressBuffer, buffer, (uint)stringLength, out var _);
-            //if(stringLength < 15) {
-            //    stringLength = stringLength;
-            //} else {
-            //    stringLength = stringLength * 2 - 2;
-            //}
-            //buffer[stringLength] = (byte)'\0';
-            string ret = Encoding.Unicode.GetString(buffer, 0, stringLength - 2);
+            string ret = Encoding.ASCII.GetString(buffer, 0, stringLength-1);
             return ret;
         }
 
@@ -323,7 +348,8 @@ namespace ssbot_6_cs {
                 return new();
             }
             byte[] buffer = new byte[size * 4];
-            ReadMemoryChunk(vectorAddress, ref buffer, out var _);
+            nint address = Read<int>(vectorAddress);
+            ReadMemoryChunk(address, ref buffer, out var _);
             List<nint> ret = new();
             for(int i = 0; i < size; i++) {
                 ret.Add(BitConverter.ToInt32(buffer, i * 4));

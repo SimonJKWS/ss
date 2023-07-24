@@ -18230,7 +18230,19 @@
     "rootGalaxy": "Adon",
     "depth": 8,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Adon 8.189",
+        "mobs": [
+          {
+            "name": "Whim Worshipping Streeter the Corrupt",
+            "ship": "Bigger Green",
+            "level": 1705,
+            "amount": 2
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Adon 11.314",
@@ -20213,7 +20225,20 @@
     "rootGalaxy": "Le Guin",
     "depth": 9,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Le Guin 9.373",
+        "mobs": []
+      },
+      {
+        "galaxy": "DG Le Guin 8.373",
+        "mobs": []
+      },
+      {
+        "galaxy": "DG Le Guin 7.373",
+        "mobs": []
+      }
+    ]
   },
   {
     "name": "DG Le Guin 4.540",

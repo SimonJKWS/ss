@@ -71,11 +71,16 @@ namespace ssbot_6_cs {
             //    System.IO.File.WriteAllText("dump2.txt", str2);
             //    System.IO.File.WriteAllText("dump3.txt", str3);
             //    a = true;
+
             if(!a) {
+                var start = bot.memory.Read<int>(bot.memory.guiStart.finalAddress);
                 a = true;
                 SSGuiElement b = new();
-                b.Read(bot.memory, 0x175DF7D8);
-                b.MapBelow(bot.memory, 4);
+                b.Read(bot.memory, start);
+                string dumpStr = "";
+                b.MapBelow(bot.memory, 4, "0x38, 0x20", ref dumpStr);
+
+                File.WriteAllText("dump.txt", dumpStr);
             }
         }
     }

@@ -269,6 +269,9 @@ namespace ssbot_6_cs {
             } else {
                 Program.LogError("Did not find [boss systems.txt] file");
             }
+
+            // Item price data
+            Utils.LoadItemPriceData();
         }
     }
 }

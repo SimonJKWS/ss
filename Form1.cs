@@ -1,3 +1,4 @@
+using Newtonsoft.Json;
 using Timer = System.Windows.Forms.Timer;
 
 namespace ssbot_6_cs {
@@ -143,6 +144,54 @@ namespace ssbot_6_cs {
                 };
                 contextMenu.Items.Add("Go dump loots to base").Click += (sender, args) => {
                     forBot.dumpLoots = true;
+                };
+                contextMenu.Items.Add("Grab base sale data").Click += (sender, args) => {
+                    lock(Utils.itemPriceData) Utils.itemPriceData.Clear();
+                    var address = forBot.memory.Read<int>(forBot.memory.tradeTableTradeItems);
+                    var start = forBot.memory.Read<int>(address + 0x890);
+                    var list = forBot.memory.ReadList1(start);
+
+                    string str = "";
+                    string str2 = "";
+                    string str3 = "";
+                    lock(Utils.itemPriceData) {
+                        foreach(var item in list) {
+                            try {
+                                string owned = forBot.memory.ReadWString(item + 0x0);
+                                string name = forBot.memory.ReadWString(item + 0x80);
+                                string tech = forBot.memory.ReadWString(item + 0x90);
+                                string size = forBot.memory.ReadWString(item + 0x100);
+                                string buy = forBot.memory.ReadWString(item + 0x140);
+                                string sell = forBot.memory.ReadWString(item + 0x180);
+                                // Trim whitespaces from all strings
+                                owned = owned.Trim();
+                                name = name.Trim();
+                                tech = tech.Trim();
+                                size = size.Trim();
+                                buy = buy.Trim();
+                                sell = sell.Trim();
+                                str += $"owned[{owned}] name[{name}] tech[{tech}] size[{size}] buy[{buy}] sell[{sell}]\r\n";
+                                if(buy == "" || sell == "") continue;
+                                var buyParsed = buy.Replace(",", "");
+                                var sellParsed = sell.Replace(",", "");
+                                long lbuy = buy != "-" ? long.Parse(buyParsed) : 0;
+                                long lsell = sell != "-" ? long.Parse(sellParsed) : 0;
+                                if(lbuy == 0 || lsell == 0) {
+                                    str3 += "Skipped " + name + " due to 0 buy or sell\r\n";
+                                    continue;
+                                }
+                                if(name == "Rations" || name == "Space Oats") continue;
+                                str2 += Utils.GenerateTradeImport(lbuy - 1, lsell + 1, 2147483646, 0, 9999999, name) + "\r\n";
+                                Utils.itemPriceData.Add(name, lbuy);
+                            } catch(System.Exception e) {
+                                Program.LogException(e);
+                            }
+                        }
+                    }
+                    File.WriteAllText("extracted_tradeImport.txt", str2);
+                    File.WriteAllText("extracted_failedorskipped.txt", str3);
+                    // 
+                    Utils.SaveItemPriceData();
                 };
 
                 contextMenu.ForeColor = Color.Lime;

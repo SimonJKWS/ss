@@ -163,12 +163,7 @@ namespace ssbot_6_cs {
         }
 
         private void Bot_onLootDumped(List<Inventory.Item> obj) {
-            if(obj.Count == 0) return;
-            // Create dump string
-            string str = $"===== {DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss")} - {player.name} =====\r\n";
-            foreach(var item in obj) {
-                str += $"{item.name} x{item.quantity}\r\n";
-            }
+            string str = Utils.GenerateLootDumpString(ref obj, bot);
             Program.LogToFile(str, "prospector_loot_dump");
         }
 

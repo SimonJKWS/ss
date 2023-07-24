@@ -394,7 +394,7 @@ namespace ssbot_6_cs {
                         UniverseMap.Save();
                     }
                     // Repath
-                    if(currentPath!.isValid) {
+                    if(currentPath?.isValid ?? false) {
                         currentPath = UniverseMap.GetPath(currentLocation, currentPath.GetLastNode(), inaccessibleGalaxies);
                     }
                     onCannotJump?.Invoke(targetEntity?.name ?? "", msg.message);
@@ -1076,7 +1076,7 @@ namespace ssbot_6_cs {
 
                     stopwatch.Stop();
                     UpdateLabel($"{stopwatch.ElapsedMilliseconds}ms");
-                    Thread.Sleep(5);
+                    Thread.Sleep(20);
                 }
                 hasExited = true;
                 CloseHandle(hProcess);
