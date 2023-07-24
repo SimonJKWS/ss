@@ -1,14 +1,104 @@
 {
   "list": [
     {
-      "lockoutGalaxy": "DG Bohr 0.12",
-      "lockoutStart": 1690123518687,
-      "lockoutTime": 396881000
+      "lockoutGalaxy": "DG Mussid 0.64A",
+      "lockoutStart": 1690215838391,
+      "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Oracle 12.298",
-      "lockoutStart": 1690125642699,
-      "lockoutTime": 3600000000
+      "lockoutGalaxy": "DG Mussid 4.64A",
+      "lockoutStart": 1690215866703,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Mussid 0.64B",
+      "lockoutStart": 1690215961931,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Mussid 3.64B",
+      "lockoutStart": 1690215979632,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Mussid 9.64",
+      "lockoutStart": 1690215979664,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Xibalba 0.249",
+      "lockoutStart": 1690216102358,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Xibalba 3.249",
+      "lockoutStart": 1690216109241,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Wismer 0.5",
+      "lockoutStart": 1690216514012,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Wismer 8.5",
+      "lockoutStart": 1690216541222,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Sarin 0.389",
+      "lockoutStart": 1690217505025,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Sarin 6.389",
+      "lockoutStart": 1690217533127,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Baade's Galaxy A 0.203B",
+      "lockoutStart": 1690217879509,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Baade's Galaxy A 3.203B",
+      "lockoutStart": 1690217884813,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Baade's Galaxy A 0.203A",
+      "lockoutStart": 1690217962825,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Baade's Galaxy A 3.203A",
+      "lockoutStart": 1690217970767,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Baade's Galaxy A 9.203",
+      "lockoutStart": 1690217970848,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Dynamo 0.509",
+      "lockoutStart": 1690218258452,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Dynamo 5.509",
+      "lockoutStart": 1690218261227,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Elad II 0.104A",
+      "lockoutStart": 1690219129418,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Elad II 5.104A",
+      "lockoutStart": 1690219165192,
+      "lockoutTime": 3600000
     }
   ]
 }

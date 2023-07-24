@@ -1,0 +1,89 @@
+{
+  "list": [
+    {
+      "lockoutGalaxy": "DG Nelles 0.493A",
+      "lockoutStart": 1690215387091,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Nelles 2.493A",
+      "lockoutStart": 1690215398951,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Nelles 0.493B",
+      "lockoutStart": 1690215774961,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Nelles 2.493B",
+      "lockoutStart": 1690215794032,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Nelles 7.493",
+      "lockoutStart": 1690215794044,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Danzig 0.294",
+      "lockoutStart": 1690215951682,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Danzig 3.294",
+      "lockoutStart": 1690215964274,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Danzig 0.383",
+      "lockoutStart": 1690216089057,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Danzig 4.383",
+      "lockoutStart": 1690216102332,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Golfer's Guile 0.150B",
+      "lockoutStart": 1690216796259,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Golfer's Guile 5.150B",
+      "lockoutStart": 1690216804036,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Golfer's Guile 0.150A",
+      "lockoutStart": 1690216917889,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Golfer's Guile 2.150A",
+      "lockoutStart": 1690216923561,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Golfer's Guile 9.150",
+      "lockoutStart": 1690216923576,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Vapouris 0.238",
+      "lockoutStart": 1690217863950,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Vapouris 3.238",
+      "lockoutStart": 1690217900805,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Erutio 0.308",
+      "lockoutStart": 1690218258916,
+      "lockoutTime": 3600000
+    }
+  ]
+}

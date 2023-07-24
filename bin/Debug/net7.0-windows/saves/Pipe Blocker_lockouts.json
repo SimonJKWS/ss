@@ -1,3 +1,109 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "DG Orson 0.22",
+      "lockoutStart": 1690211220016,
+      "lockoutTime": 309182000
+    },
+    {
+      "lockoutGalaxy": "DG Elad II 0.104B",
+      "lockoutStart": 1690215833107,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Elad II 2.104B",
+      "lockoutStart": 1690215855048,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Elad II 10.104",
+      "lockoutStart": 1690215855058,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Loes 0.544",
+      "lockoutStart": 1690215955084,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Loes 3.544",
+      "lockoutStart": 1690215975514,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Domand 0.52A",
+      "lockoutStart": 1690216379563,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Domand 2.52A",
+      "lockoutStart": 1690216548492,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Domand 0.52B",
+      "lockoutStart": 1690216618611,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Domand 2.52B",
+      "lockoutStart": 1690216659121,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Domand 7.52",
+      "lockoutStart": 1690216659156,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Spinrad 0.537A",
+      "lockoutStart": 1690217597615,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Spinrad 12.537",
+      "lockoutStart": 1690217606508,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Straub 0.163A",
+      "lockoutStart": 1690217855082,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Straub 11.163",
+      "lockoutStart": 1690217866465,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Khmunu 0.17",
+      "lockoutStart": 1690218174839,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Khmunu 7.17",
+      "lockoutStart": 1690218182383,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Elad II 0.307A",
+      "lockoutStart": 1690218984022,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Elad II 2.307A",
+      "lockoutStart": 1690219010658,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Elad II 0.307B",
+      "lockoutStart": 1690219091955,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Elad II 3.307B",
+      "lockoutStart": 1690219100153,
+      "lockoutTime": 3600000
+    }
+  ]
 }

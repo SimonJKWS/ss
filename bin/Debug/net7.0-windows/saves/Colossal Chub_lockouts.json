@@ -1,0 +1,104 @@
+{
+  "list": [
+    {
+      "lockoutGalaxy": "DG Menchib 0.259",
+      "lockoutStart": 1690215724422,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Menchib 6.259",
+      "lockoutStart": 1690215731348,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Risha 0.120A",
+      "lockoutStart": 1690216003430,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Risha 2.120A",
+      "lockoutStart": 1690216009134,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Risha 0.120B",
+      "lockoutStart": 1690216053089,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Risha 2.120B",
+      "lockoutStart": 1690216066334,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Risha 6.120",
+      "lockoutStart": 1690216066342,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Pollux 0.495",
+      "lockoutStart": 1690216470712,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Pollux 6.495",
+      "lockoutStart": 1690216502404,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Corona Australis 0.162C",
+      "lockoutStart": 1690217329152,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Corona Australis 2.162C",
+      "lockoutStart": 1690217339690,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Corona Australis 11.162",
+      "lockoutStart": 1690217339751,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Rerender 0.96A",
+      "lockoutStart": 1690217616283,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Rerender 6.96",
+      "lockoutStart": 1690217618404,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Phrixus 0.140B",
+      "lockoutStart": 1690217818066,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Phrixus 2.140B",
+      "lockoutStart": 1690217840348,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Phrixus 0.140A",
+      "lockoutStart": 1690218076938,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Phrixus 5.140A",
+      "lockoutStart": 1690218094648,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Phrixus 11.140",
+      "lockoutStart": 1690218094716,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zag 0.408",
+      "lockoutStart": 1690218369043,
+      "lockoutTime": 3600000
+    }
+  ]
+}

@@ -1,24 +1,99 @@
 {
   "list": [
     {
-      "lockoutGalaxy": "DG Mandy 0.54",
-      "lockoutStart": 1690104658965,
-      "lockoutTime": 415741000
+      "lockoutGalaxy": "DG Broderick 0.31",
+      "lockoutStart": 1690215416529,
+      "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Kared 0.9C",
-      "lockoutStart": 1690104879423,
-      "lockoutTime": 415521000
+      "lockoutGalaxy": "DG Broderick 6.31",
+      "lockoutStart": 1690215420982,
+      "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Kared 2.9C",
-      "lockoutStart": 1690122855942,
-      "lockoutTime": 415521000000
+      "lockoutGalaxy": "DG Kared 0.484",
+      "lockoutStart": 1690215947086,
+      "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Oracle 12.298",
-      "lockoutStart": 1690126703811,
-      "lockoutTime": 3600000000
+      "lockoutGalaxy": "DG Kared 6.484",
+      "lockoutStart": 1690215959924,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Thornbury 0.157A",
+      "lockoutStart": 1690216114597,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Thornbury 3.157A",
+      "lockoutStart": 1690216129418,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Thornbury 0.157B",
+      "lockoutStart": 1690216336383,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Thornbury 7.157B",
+      "lockoutStart": 1690216389201,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Thornbury 12.157",
+      "lockoutStart": 1690216389213,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zandra 0.156B",
+      "lockoutStart": 1690216728593,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zandra 2.156B",
+      "lockoutStart": 1690216769865,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zandra 0.156A",
+      "lockoutStart": 1690216908661,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zandra 2.156A",
+      "lockoutStart": 1690216926919,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zandra 7.156",
+      "lockoutStart": 1690216926965,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Vapouris 0.431",
+      "lockoutStart": 1690217793870,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Vapouris 3.431",
+      "lockoutStart": 1690217803324,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Cillar 0.102A",
+      "lockoutStart": 1690218006563,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Cillar 9.102",
+      "lockoutStart": 1690218046285,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Polyxena 0.179A",
+      "lockoutStart": 1690218509662,
+      "lockoutTime": 3600000
     }
   ]
 }

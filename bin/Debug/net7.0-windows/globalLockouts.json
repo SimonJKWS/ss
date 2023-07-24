@@ -1,3 +1,439 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "DG Proposition 3.182B",
+      "lockoutStart": 1690217424379,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Proposition 10.182",
+      "lockoutStart": 1690217424391,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Grandell's Paradise 3.403A",
+      "lockoutStart": 1690217447195,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Nesvadba 3.423",
+      "lockoutStart": 1690217475322,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Dabih 4.124",
+      "lockoutStart": 1690217507499,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Spinrad 6.425",
+      "lockoutStart": 1690217511845,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Sarin 6.389",
+      "lockoutStart": 1690217533127,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Alfheim 3.523",
+      "lockoutStart": 1690217548835,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Nelro 2.61A",
+      "lockoutStart": 1690217598580,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Grandell's Paradise 2.403B",
+      "lockoutStart": 1690217604181,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Grandell's Paradise 11.403",
+      "lockoutStart": 1690217604248,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Tchaka 13.302",
+      "lockoutStart": 1690217605548,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Spinrad 12.537",
+      "lockoutStart": 1690217606508,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Rerender 6.96",
+      "lockoutStart": 1690217618404,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Conrad 2.183A",
+      "lockoutStart": 1690217635935,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Dvorak 6.149",
+      "lockoutStart": 1690217666621,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Biham 12.316",
+      "lockoutStart": 1690217701823,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Nelro 2.61B",
+      "lockoutStart": 1690217702453,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Nelro 10.61",
+      "lockoutStart": 1690217702523,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Dvorak 6.368",
+      "lockoutStart": 1690217712632,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Halfoat 5.293",
+      "lockoutStart": 1690217734355,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Conrad 3.183B",
+      "lockoutStart": 1690217756785,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Conrad 8.183",
+      "lockoutStart": 1690217756795,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Rerender 10.297",
+      "lockoutStart": 1690217763506,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Grandioso 7.196",
+      "lockoutStart": 1690217798730,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Vapouris 3.431",
+      "lockoutStart": 1690217803324,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Forte 5.71",
+      "lockoutStart": 1690217808253,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Starfish 7.381",
+      "lockoutStart": 1690217816079,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Phrixus 2.140B",
+      "lockoutStart": 1690217840352,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Straub 5.267",
+      "lockoutStart": 1690217859736,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Straub 11.163",
+      "lockoutStart": 1690217866465,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Baade's Galaxy A 3.203B",
+      "lockoutStart": 1690217884813,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Tiarra 5.528",
+      "lockoutStart": 1690217884936,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Vapouris 3.238",
+      "lockoutStart": 1690217900805,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Benda 13.392",
+      "lockoutStart": 1690217931788,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Cillar 2.85B",
+      "lockoutStart": 1690217949929,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Mohican 4.339",
+      "lockoutStart": 1690217965418,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Baade's Galaxy A 3.203A",
+      "lockoutStart": 1690217970771,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Baade's Galaxy A 9.203",
+      "lockoutStart": 1690217970848,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Conrad 6.212",
+      "lockoutStart": 1690217976876,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Benda 2.173B",
+      "lockoutStart": 1690217980495,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Mohican 3.301B",
+      "lockoutStart": 1690217980852,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Grandell's Paradise 9.158",
+      "lockoutStart": 1690218003151,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Cillar 7.286",
+      "lockoutStart": 1690218025767,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Etamin 3.266",
+      "lockoutStart": 1690218044400,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Cillar 9.102",
+      "lockoutStart": 1690218046285,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Cillar 2.85A",
+      "lockoutStart": 1690218064820,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Cillar 12.85",
+      "lockoutStart": 1690218064888,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Conrad 2.526B",
+      "lockoutStart": 1690218085089,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Conrad 11.526",
+      "lockoutStart": 1690218085110,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Mohican 2.301A",
+      "lockoutStart": 1690218086526,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Mohican 8.301",
+      "lockoutStart": 1690218086615,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Phrixus 5.140A",
+      "lockoutStart": 1690218094649,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Phrixus 11.140",
+      "lockoutStart": 1690218094716,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Zavijava 10.242",
+      "lockoutStart": 1690218107502,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Zavijava 3.80A",
+      "lockoutStart": 1690218121059,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Erutio 6.483",
+      "lockoutStart": 1690218133007,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Benda 3.173A",
+      "lockoutStart": 1690218139769,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Benda 9.173",
+      "lockoutStart": 1690218139851,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Etamin 2.122A",
+      "lockoutStart": 1690218160275,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Khmunu 7.17",
+      "lockoutStart": 1690218182383,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Hamilton 3.48",
+      "lockoutStart": 1690218217183,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Dynamo 5.509",
+      "lockoutStart": 1690218261227,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Etamin 2.122B",
+      "lockoutStart": 1690218264884,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Etamin 13.122",
+      "lockoutStart": 1690218264954,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Zavijava 3.80B",
+      "lockoutStart": 1690218266107,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Zavijava 9.80",
+      "lockoutStart": 1690218266201,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Erutio 6.308",
+      "lockoutStart": 1690218273115,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Zag 3.461",
+      "lockoutStart": 1690218296002,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Obbler 11.296",
+      "lockoutStart": 1690218321362,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Fermi 11.432",
+      "lockoutStart": 1690218333788,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Groombridge 43 12.208",
+      "lockoutStart": 1690218335919,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Zag 4.408",
+      "lockoutStart": 1690218392108,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Hamilton 3.113B",
+      "lockoutStart": 1690218397042,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Sharina 13.240",
+      "lockoutStart": 1690218423528,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Polyxena 6.186",
+      "lockoutStart": 1690218449459,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Polyxena 14.179",
+      "lockoutStart": 1690218714371,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Obbler 12.282",
+      "lockoutStart": 1690218720335,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Hamilton 9.113",
+      "lockoutStart": 1690218800657,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Elad II 2.307A",
+      "lockoutStart": 1690219010659,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Sernine 4.393",
+      "lockoutStart": 1690219019347,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Sernine 5.74",
+      "lockoutStart": 1690219042880,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Mussid 4.64A",
+      "lockoutStart": 1690219071835,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Elad II 3.307B",
+      "lockoutStart": 1690219100154,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Elad II 7.307",
+      "lockoutStart": 1690219100184,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Indigent 5.261",
+      "lockoutStart": 1690219103261,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Elad II 5.104A",
+      "lockoutStart": 1690219165192,
+      "lockoutTime": 1800000
+    }
+  ]
 }

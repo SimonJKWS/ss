@@ -1,3 +1,114 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "DG Mandy 0.54",
+      "lockoutStart": 1690209753388,
+      "lockoutTime": 310649000
+    },
+    {
+      "lockoutGalaxy": "DG Kared 0.9C",
+      "lockoutStart": 1690209909361,
+      "lockoutTime": 310493000
+    },
+    {
+      "lockoutGalaxy": "DG Xibalba 0.44A",
+      "lockoutStart": 1690211933757,
+      "lockoutTime": 308469000
+    },
+    {
+      "lockoutGalaxy": "DG Elad II 0.104A",
+      "lockoutStart": 1690215459882,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Elad II 5.104A",
+      "lockoutStart": 1690215485959,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Destova Maxis 0.442B",
+      "lockoutStart": 1690215883191,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Destova Maxis 3.442B",
+      "lockoutStart": 1690215892581,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Destova Maxis 0.442A",
+      "lockoutStart": 1690216013234,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Destova Maxis 3.442A",
+      "lockoutStart": 1690216024738,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Destova Maxis 10.442",
+      "lockoutStart": 1690216024748,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Concord 0.101B",
+      "lockoutStart": 1690216399370,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Concord 3.101B",
+      "lockoutStart": 1690216460840,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Concord 0.101A",
+      "lockoutStart": 1690216637539,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Concord 4.101A",
+      "lockoutStart": 1690216729152,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Concord 11.101",
+      "lockoutStart": 1690216729182,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Dvorak 0.149A",
+      "lockoutStart": 1690217636819,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Dvorak 6.149",
+      "lockoutStart": 1690217666621,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Straub 0.267",
+      "lockoutStart": 1690217832043,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Straub 5.267",
+      "lockoutStart": 1690217859736,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zavijava 0.242A",
+      "lockoutStart": 1690218100521,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zavijava 10.242",
+      "lockoutStart": 1690218107502,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zag 0.461",
+      "lockoutStart": 1690218234327,
+      "lockoutTime": 3600000
+    }
+  ]
 }

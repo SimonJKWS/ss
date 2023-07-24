@@ -1,28 +1,88 @@
 {
   "list": [
     {
-      "lockoutGalaxy": "DG Mandy 0.54",
-      "lockoutStart": 1690122811080,
-      "lockoutTime": 397589000
-    },
-    {
-      "lockoutGalaxy": "DG Porrerus 2.66B",
-      "lockoutStart": 1690124555091,
-      "lockoutTime": 3271000000
-    },
-    {
-      "lockoutGalaxy": "DG Orson 0.22",
-      "lockoutStart": 1690127137940,
-      "lockoutTime": 393262000
-    },
-    {
-      "lockoutGalaxy": "DG Broderick 0.31",
-      "lockoutStart": 1690136265170,
+      "lockoutGalaxy": "DG Wivenhoe 0.68A",
+      "lockoutStart": 1690215749551,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Broderick 6.31",
-      "lockoutStart": 1690136271139,
+      "lockoutGalaxy": "DG Wivenhoe 3.68A",
+      "lockoutStart": 1690215757234,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Wivenhoe 0.68B",
+      "lockoutStart": 1690215933413,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Wivenhoe 3.68B",
+      "lockoutStart": 1690215940070,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Wivenhoe 10.68",
+      "lockoutStart": 1690215940079,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Sturgeon 0.496",
+      "lockoutStart": 1690216084206,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Sturgeon 5.496",
+      "lockoutStart": 1690216100896,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Golfer's Guile 0.70A",
+      "lockoutStart": 1690216411128,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Golfer's Guile 2.70A",
+      "lockoutStart": 1690216445610,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Golfer's Guile 0.70B",
+      "lockoutStart": 1690216654984,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Golfer's Guile 3.70B",
+      "lockoutStart": 1690216835252,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Golfer's Guile 10.70",
+      "lockoutStart": 1690216835276,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Forte 0.71",
+      "lockoutStart": 1690217742124,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Forte 5.71",
+      "lockoutStart": 1690217808253,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Cillar 0.286",
+      "lockoutStart": 1690218013761,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Cillar 7.286",
+      "lockoutStart": 1690218025767,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Obbler 0.296A",
+      "lockoutStart": 1690218286882,
       "lockoutTime": 3600000
     }
   ]

@@ -26,13 +26,128 @@
       "lockoutTime": 389780000
     },
     {
+      "lockoutGalaxy": "DG Nesvadba 0.423",
+      "lockoutStart": 1690215349457,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Nesvadba 3.423",
+      "lockoutStart": 1690215357482,
+      "lockoutTime": 3600000
+    },
+    {
       "lockoutGalaxy": "DG Leonardo 0.107",
-      "lockoutStart": 1690136431249,
+      "lockoutStart": 1690215736172,
       "lockoutTime": 3600000
     },
     {
       "lockoutGalaxy": "DG Leonardo 7.107",
-      "lockoutStart": 1690136436991,
+      "lockoutStart": 1690215747328,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Morosk 0.359",
+      "lockoutStart": 1690215876203,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Morosk 3.359",
+      "lockoutStart": 1690215883942,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Brotherland 0.398",
+      "lockoutStart": 1690216074478,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Brotherland 5.398",
+      "lockoutStart": 1690216081716,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Scutum 0.279B",
+      "lockoutStart": 1690216304185,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Scutum 2.279B",
+      "lockoutStart": 1690216309750,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Scutum 0.279A",
+      "lockoutStart": 1690216410135,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Scutum 2.279A",
+      "lockoutStart": 1690216430386,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Scutum 7.279",
+      "lockoutStart": 1690216430393,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Proposition 0.148",
+      "lockoutStart": 1690217211712,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Proposition 6.148",
+      "lockoutStart": 1690217218621,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Grandell's Paradise 0.403A",
+      "lockoutStart": 1690217440184,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Grandell's Paradise 3.403A",
+      "lockoutStart": 1690217447195,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Grandell's Paradise 0.403B",
+      "lockoutStart": 1690217595015,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Grandell's Paradise 2.403B",
+      "lockoutStart": 1690217604180,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Grandell's Paradise 11.403",
+      "lockoutStart": 1690217604248,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tiarra 0.528",
+      "lockoutStart": 1690217875908,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tiarra 5.528",
+      "lockoutStart": 1690217884936,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Etamin 0.266",
+      "lockoutStart": 1690218017076,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Etamin 3.266",
+      "lockoutStart": 1690218044400,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Groombridge 43 0.208A",
+      "lockoutStart": 1690218329546,
       "lockoutTime": 3600000
     }
   ]

@@ -1,3 +1,94 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "DG Kared 0.9C",
+      "lockoutStart": 1690215681952,
+      "lockoutTime": 304720000
+    },
+    {
+      "lockoutGalaxy": "DG Kared 2.9C",
+      "lockoutStart": 1690215699353,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kared 12.9",
+      "lockoutStart": 1690215712032,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Blackened Garnet 0.372A",
+      "lockoutStart": 1690215976553,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Blackened Garnet 4.372A",
+      "lockoutStart": 1690215999517,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Blackened Garnet 0.372B",
+      "lockoutStart": 1690216102667,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Blackened Garnet 2.372B",
+      "lockoutStart": 1690216110010,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Blackened Garnet 9.372",
+      "lockoutStart": 1690216110020,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Wismer 0.53",
+      "lockoutStart": 1690216663573,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Wismer 8.53",
+      "lockoutStart": 1690216698104,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Alfheim 0.523",
+      "lockoutStart": 1690217521134,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Alfheim 3.523",
+      "lockoutStart": 1690217548835,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Grandioso 0.196A",
+      "lockoutStart": 1690217778965,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Grandioso 7.196",
+      "lockoutStart": 1690217798730,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Etamin 0.122A",
+      "lockoutStart": 1690218149834,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Etamin 2.122A",
+      "lockoutStart": 1690218160275,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Etamin 0.122B",
+      "lockoutStart": 1690218251416,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Etamin 2.122B",
+      "lockoutStart": 1690218264883,
+      "lockoutTime": 3600000
+    }
+  ]
 }

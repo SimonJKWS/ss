@@ -1,0 +1,69 @@
+{
+  "list": [
+    {
+      "lockoutGalaxy": "DG Hamilton 0.48",
+      "lockoutStart": 1690215441291,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Hamilton 3.48",
+      "lockoutStart": 1690215463111,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Mussid 0.480B",
+      "lockoutStart": 1690215822871,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Mussid 2.480B",
+      "lockoutStart": 1690215838189,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Mussid 0.480A",
+      "lockoutStart": 1690216034150,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Mussid 5.480A",
+      "lockoutStart": 1690216051588,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Mussid 9.480",
+      "lockoutStart": 1690216051599,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Cebalrai 0.260",
+      "lockoutStart": 1690216275228,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Plunderbird 0.75",
+      "lockoutStart": 1690217126881,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Plunderbird 3.75",
+      "lockoutStart": 1690217131744,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Grandell's Paradise 0.158A",
+      "lockoutStart": 1690217984300,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Grandell's Paradise 9.158",
+      "lockoutStart": 1690218003151,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Obbler 0.282A",
+      "lockoutStart": 1690218688465,
+      "lockoutTime": 3600000
+    }
+  ]
+}

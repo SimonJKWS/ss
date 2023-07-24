@@ -1,39 +1,109 @@
 {
   "list": [
     {
-      "lockoutGalaxy": "DG Kared 0.484",
-      "lockoutStart": 1690132280816,
+      "lockoutGalaxy": "DG Sernine 0.74",
+      "lockoutStart": 1690215380023,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Blackened Garnet 0.372A",
-      "lockoutStart": 1690132494444,
-      "lockoutTime": 1480000
-    },
-    {
-      "lockoutGalaxy": "DG Blackened Garnet 4.372A",
-      "lockoutStart": 1690132494445,
-      "lockoutTime": 1480000000
-    },
-    {
-      "lockoutGalaxy": "DG Blackened Garnet 0.372B",
-      "lockoutStart": 1690132627193,
-      "lockoutTime": 1171000
-    },
-    {
-      "lockoutGalaxy": "DG Blackened Garnet 2.372B",
-      "lockoutStart": 1690132627194,
-      "lockoutTime": 1171000000
-    },
-    {
-      "lockoutGalaxy": "DG Blackened Garnet 9.372",
-      "lockoutStart": 1690132627837,
+      "lockoutGalaxy": "DG Sernine 5.74",
+      "lockoutStart": 1690215396467,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Bohr 0.12",
-      "lockoutStart": 1690133010963,
-      "lockoutTime": 387389000
+      "lockoutGalaxy": "DG Menchib 0.469B",
+      "lockoutStart": 1690215832614,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Menchib 5.469B",
+      "lockoutStart": 1690215849152,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Menchib 0.469A",
+      "lockoutStart": 1690216006366,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Menchib 5.469A",
+      "lockoutStart": 1690216186585,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Menchib 12.469",
+      "lockoutStart": 1690216186600,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Porrerus 0.66A",
+      "lockoutStart": 1690216679772,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Porrerus 2.66A",
+      "lockoutStart": 1690216684124,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Porrerus 13.66",
+      "lockoutStart": 1690216684130,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Nelro 0.61A",
+      "lockoutStart": 1690217594690,
+      "lockoutTime": 43608000
+    },
+    {
+      "lockoutGalaxy": "DG Nelro 2.61A",
+      "lockoutStart": 1690217598579,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Nelro 0.61B",
+      "lockoutStart": 1690217699369,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Nelro 2.61B",
+      "lockoutStart": 1690217702450,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Nelro 10.61",
+      "lockoutStart": 1690217702523,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Cillar 0.85B",
+      "lockoutStart": 1690217919350,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Cillar 2.85B",
+      "lockoutStart": 1690217949928,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Cillar 0.85A",
+      "lockoutStart": 1690218039741,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Cillar 2.85A",
+      "lockoutStart": 1690218064820,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Cillar 12.85",
+      "lockoutStart": 1690218064888,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Polyxena 0.186",
+      "lockoutStart": 1690218441194,
+      "lockoutTime": 3600000
     }
   ]
 }
