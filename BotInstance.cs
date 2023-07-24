@@ -104,6 +104,7 @@ namespace ssbot_6_cs {
 
         private bool wasDockedLastFrame;
         public bool dumpLoots;
+        public bool pauseAfterDumpingLoots;
         public bool needRepair;
         public GalaxyClaim? galaxyClaim;
         #endregion
@@ -912,11 +913,16 @@ namespace ssbot_6_cs {
                                 }
                             }
 
+
                             Log("unloaded loots into dump base");
+                            string str = Utils.GenerateLootDumpString(ref delta, this);
+                            Program.LogToFile(str, "dg_loot_dump");
+
                             onLootDumped?.Invoke(delta);
                         }
                         memory.Write(false, memory.inventoryToggle);
                         dumpLoots = false;
+                        if(pauseAfterDumpingLoots) paused = true;
 
                         return dumped;
                     }
@@ -1069,6 +1075,8 @@ namespace ssbot_6_cs {
                     try {
                         if(ai != null) {
                             ai.Update();
+                        } else {
+                            if(dumpLoots) BringLootsHome();
                         }
                     } catch(System.Exception e) {
                         Program.LogException(e);

@@ -36,7 +36,6 @@ namespace ssbot_6_cs {
             bot.onLockoutAdded += Bot_onLockoutAdded;
             bot.onCannotJump += Bot_onCannotJump;
             bot.onRepaired += Bot_onRepaired;
-            bot.onLootDumped += Bot_onLootDumped;
             bot.onWormholeLinkFixed += Bot_onWormholeLinkFixed;
             Bot_onSystemChangedAndLoaded();
             try {
@@ -127,7 +126,6 @@ namespace ssbot_6_cs {
             bot.onLockoutAdded -= Bot_onLockoutAdded;
             bot.onCannotJump -= Bot_onCannotJump;
             bot.onRepaired -= Bot_onRepaired;
-            bot.onLootDumped -= Bot_onLootDumped;
             bot.onWormholeLinkFixed -= Bot_onWormholeLinkFixed;
             return base.End();
         }
@@ -151,11 +149,6 @@ namespace ssbot_6_cs {
                 targetDG = "";
                 UniverseMap.Save();
             }
-        }
-
-        private void Bot_onLootDumped(List<Inventory.Item> obj) {
-            string str = Utils.GenerateLootDumpString(ref obj, bot);
-            Program.LogToFile(str, "dg_loot_dump");
         }
         private void Bot_onRepaired() {
             doRepair = false;

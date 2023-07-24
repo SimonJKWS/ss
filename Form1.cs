@@ -145,6 +145,10 @@ namespace ssbot_6_cs {
                 contextMenu.Items.Add("Go dump loots to base").Click += (sender, args) => {
                     forBot.dumpLoots = true;
                 };
+                contextMenu.Items.Add("Go dump loots to base and pause").Click += (sender, args) => {
+                    forBot.dumpLoots = true;
+                    forBot.pauseAfterDumpingLoots = true;
+                };
                 contextMenu.Items.Add("Grab base sale data").Click += (sender, args) => {
                     lock(Utils.itemPriceData) Utils.itemPriceData.Clear();
                     var address = forBot.memory.Read<int>(forBot.memory.tradeTableTradeItems);

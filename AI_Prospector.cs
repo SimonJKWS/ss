@@ -62,7 +62,6 @@ namespace ssbot_6_cs {
             bot.gameChat.onNewChatMessage += OnNewChatMessage;
             bot.onSystemChanged += Bot_onSystemChanged;
             bot.onSystemChangedAndLoaded += Bot_onSystemChangedAndLoaded;
-            bot.onLootDumped += Bot_onLootDumped;
             bot.onCannotJump += Bot_onCannotJump;
 
             Bot_onSystemChangedAndLoaded();
@@ -71,7 +70,6 @@ namespace ssbot_6_cs {
             bot.gameChat.onNewChatMessage -= OnNewChatMessage;
             bot.onSystemChanged -= Bot_onSystemChanged;
             bot.onSystemChangedAndLoaded -= Bot_onSystemChangedAndLoaded;
-            bot.onLootDumped -= Bot_onLootDumped;
             bot.onCannotJump -= Bot_onCannotJump;
             return base.End();
         }
@@ -160,11 +158,6 @@ namespace ssbot_6_cs {
                 unscannedSolarbodies.Add(e.id);
                 return true;
             }, bot.entityList.stars, bot.entityList.planets, bot.entityList.moons);
-        }
-
-        private void Bot_onLootDumped(List<Inventory.Item> obj) {
-            string str = Utils.GenerateLootDumpString(ref obj, bot);
-            Program.LogToFile(str, "prospector_loot_dump");
         }
 
 
