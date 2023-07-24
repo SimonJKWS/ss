@@ -1,3 +1,164 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "DG Orson 0.22",
+      "lockoutStart": 1690211220016,
+      "lockoutTime": 309182000
+    },
+    {
+      "lockoutGalaxy": "DG Kared 0.9C",
+      "lockoutStart": 1690219329082,
+      "lockoutTime": 301073000
+    },
+    {
+      "lockoutGalaxy": "DG Blackened Garnet 0.372A",
+      "lockoutStart": 1690225688617,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Blackened Garnet 4.372A",
+      "lockoutStart": 1690225714349,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Blackened Garnet 9.372",
+      "lockoutStart": 1690225714360,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Hamilton 0.113B",
+      "lockoutStart": 1690226017156,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Hamilton 3.113B",
+      "lockoutStart": 1690226031479,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Hamilton 0.113A",
+      "lockoutStart": 1690226142808,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Hamilton 3.113A",
+      "lockoutStart": 1690226167211,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Hamilton 9.113",
+      "lockoutStart": 1690226167225,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Nesvadba 0.423",
+      "lockoutStart": 1690226269226,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Nesvadba 3.423",
+      "lockoutStart": 1690226276904,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Morosk 0.359",
+      "lockoutStart": 1690226507146,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Morosk 3.359",
+      "lockoutStart": 1690226514721,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Outrush 0.178B",
+      "lockoutStart": 1690226769769,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Outrush 5.178B",
+      "lockoutStart": 1690226788712,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Outrush 0.178A",
+      "lockoutStart": 1690226891620,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Outrush 4.178A",
+      "lockoutStart": 1690226922635,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Outrush 11.178",
+      "lockoutStart": 1690226922650,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Porrerus 0.66A",
+      "lockoutStart": 1690227080917,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Porrerus 2.66A",
+      "lockoutStart": 1690227123016,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Porrerus 13.66",
+      "lockoutStart": 1690227123029,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Al Niyat 0.18C",
+      "lockoutStart": 1690227407716,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Al Niyat 3.18C",
+      "lockoutStart": 1690227431900,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Al Niyat 13.18",
+      "lockoutStart": 1690227431929,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Plunderbird 0.415",
+      "lockoutStart": 1690227871590,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Plunderbird 8.415",
+      "lockoutStart": 1690227877679,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Proposition 0.148",
+      "lockoutStart": 1690228679405,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Proposition 6.148",
+      "lockoutStart": 1690228694006,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Straub 0.267",
+      "lockoutStart": 1690229015189,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Straub 5.267",
+      "lockoutStart": 1690229029453,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Forte 0.71",
+      "lockoutStart": 1690229164829,
+      "lockoutTime": 3600000
+    }
+  ]
 }
