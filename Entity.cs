@@ -479,7 +479,7 @@ namespace ssbot_6_cs {
                 double nearestDistance = double.MaxValue;
                 foreach(Entity entity in allEntities) {
                     if(ignoredDebris.ContainsKey(entity.id)) continue;
-                    if(!lootFilter?.Invoke(entity) ?? true) continue;
+                    if(!lootFilter?.Invoke(entity) ?? false) continue;
                     if(entity.type == Entity.EntityTypes.debris || entity.type == Entity.EntityTypes.augmenter) {
                         double distance = entity.Distance(position);
                         if(distance < nearestDistance) {

@@ -55791,16 +55791,25 @@
     "wormholeNames": []
   },
   {
-    "id": 0,
+    "id": 77083,
     "name": "DG Proposition 6.148",
-    "layer": null,
+    "layer": "EarthForce",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 15.453139,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Proposition",
+        "leadsTo": "Proposition"
+      },
+      {
+        "name": "Wormhole to DG Proposition 5.148",
+        "leadsTo": "DG Proposition 5.148"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
     "planets": 0,
     "moons": 0,
     "asteroids": 0,
@@ -55808,21 +55817,37 @@
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Proposition",
+      "Wormhole to DG Proposition 5.148"
+    ]
   },
   {
-    "id": 0,
+    "id": 80979,
     "name": "DG Proposition 10.182",
-    "layer": null,
+    "layer": "EarthForce",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 15.552721,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Proposition",
+        "leadsTo": "Proposition"
+      },
+      {
+        "name": "Wormhole to DG Proposition 5.182A",
+        "leadsTo": "DG Proposition 5.182A"
+      },
+      {
+        "name": "Wormhole to DG Proposition 3.182B",
+        "leadsTo": "DG Proposition 3.182B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 5,
     "planets": 0,
     "moons": 0,
     "asteroids": 0,
@@ -55830,9 +55855,13 @@
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Proposition",
+      "Wormhole to DG Proposition 5.182A",
+      "Wormhole to DG Proposition 3.182B"
+    ]
   },
   {
     "id": 0,
@@ -105882,6 +105911,140 @@
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "This wormhole will remain locked until nearby enemies are defeated. 2 enemies remain.",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 77091,
+    "name": "DG Proposition 5.148",
+    "layer": "EarthForce",
+    "ownedBy": null,
+    "dangerFactor": 15.762202,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Proposition 6.148",
+        "leadsTo": "DG Proposition 6.148"
+      },
+      {
+        "name": "Wormhole to DG Proposition 4.148",
+        "leadsTo": "DG Proposition 4.148"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 6,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Proposition 6.148",
+      "Wormhole to DG Proposition 4.148"
+    ]
+  },
+  {
+    "id": 80992,
+    "name": "DG Proposition 5.182A",
+    "layer": "EarthForce",
+    "ownedBy": null,
+    "dangerFactor": 15.863776,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Proposition 10.182",
+        "leadsTo": "DG Proposition 10.182"
+      },
+      {
+        "name": "Wormhole to DG Proposition 4.182A",
+        "leadsTo": "DG Proposition 4.182A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 2,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Proposition 10.182",
+      "Wormhole to DG Proposition 4.182A"
+    ]
+  },
+  {
+    "id": 0,
+    "name": "DG Proposition 3.182B",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "DG Proposition 4.182A",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "DG Proposition 4.148",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
     "explored": false,
     "scheduledForRemap": false,
     "wormholeNames": []
