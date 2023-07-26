@@ -538,7 +538,7 @@ namespace ssbot_6_cs {
             }
         }
         public bool SetPathTo(string destination) {
-            if(currentPath != null && currentPath.isValid && currentPath.Length() > 0 && currentPath.GetLastNode().name == destination) return false;
+            if(currentPath != null && currentPath.isValid && currentPath.Length() > 0 && currentPath.GetLastNode().name == destination) return true;
             var targetGal = UniverseMap.GetGalaxyByName(destination);
             if(targetGal == null) {
                 LogError("Can't find galaxy " + destination);
