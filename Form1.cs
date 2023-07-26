@@ -242,7 +242,7 @@ namespace ssbot_6_cs {
                         var start = forBot.memory.Read<int>(forBot.memory.guiStart.finalAddress);
                         SSGuiElement b = new();
                         b.Read(forBot.memory, start);
-                        var e = b.Find(forBot.memory, "itemsTableBaseItems", 4);
+                        var e = b.FindChildByName(forBot.memory, "itemsTableBaseItems", 4);
 
 
                         nint listAddress = forBot.memory.Read<int>(e.address + 0x890);
@@ -435,6 +435,14 @@ namespace ssbot_6_cs {
                     $"Doing {perHour:F1}/h, estimated completion at {estimatedCompletionStr} (in {estimatedCompletionTimeRemainingStr})", "Prospectable galaxies", MessageBoxButtons.OK);
             } catch(System.Exception exc) {
                 Program.LogError(exc.Message);
+            }
+        }
+
+        private void button8_Click(object sender, EventArgs e) { // Resume all
+            lock(Program.bots) {
+                foreach(var bot in Program.bots) {
+                    bot.Unpause(Color.LightGreen);
+                }
             }
         }
 

@@ -1,19 +1,24 @@
 {
   "list": [
     {
-      "lockoutGalaxy": "Monochrome Slumber Chamber",
-      "lockoutStart": 1690317179101,
-      "lockoutTime": 30421000
+      "lockoutGalaxy": "DG Xibalba 0.44A",
+      "lockoutStart": 1690379328986,
+      "lockoutTime": 141072000
     },
     {
-      "lockoutGalaxy": "Monochrome Tint Blanc Chamber",
-      "lockoutStart": 1690317190656,
-      "lockoutTime": 30409000
+      "lockoutGalaxy": "DG Xibalba 0.44B",
+      "lockoutStart": 1690379525222,
+      "lockoutTime": 140875000
     },
     {
-      "lockoutGalaxy": "Monochrome Station Chamber",
-      "lockoutStart": 1690317208003,
-      "lockoutTime": 30391000
+      "lockoutGalaxy": "DG Orson 0.22",
+      "lockoutStart": 1690381873454,
+      "lockoutTime": 138528000
+    },
+    {
+      "lockoutGalaxy": "DG Nelro 0.61A",
+      "lockoutStart": 1690385068924,
+      "lockoutTime": 48932000
     }
   ]
 }

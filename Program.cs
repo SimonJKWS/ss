@@ -19,11 +19,18 @@ namespace ssbot_6_cs {
         public static bool allBotsPaused;
 
         #region ===== Semi constants
+        public struct DPSSuperitem {
+            public string name;
+            public bool mustFaceTarget;
+        }
         public static readonly string[] MainWeapons = new string[] {
             "Advanced Red Photon Asteroid Drill", "Capital Armageddon Laser Core", "Capital Armageddon Laser Prototype"
         };
         public static readonly string[] FighterNames = new string[] { 
             "Qokuji'qii", "Panther Kitten Fighter", "Cerberus Fighter", "Honey Striker", "Twisted Striker"
+        };
+        public static readonly DPSSuperitem[] DPSSuperitems = new DPSSuperitem[] {
+            new(){ name = "Mini Mass Driver Device", mustFaceTarget = true },
         };
         public static readonly string[] TorchNames = new string[] { "Radish Torch" };
         public static readonly string[] DPEAuraNames = new string[] { "Commander's Enlightenment" };
@@ -31,7 +38,7 @@ namespace ssbot_6_cs {
         public static readonly string[] FieldAmplifierNames = new string[] { "Amplified Field Amplification Device" };
         public static readonly string[] GroupTranswarpNames = new string[] { "Blue Photon Armada Transwarp" };
         public static readonly string[] SelfTranswarpNames = new string[] { "?" };
-        public static readonly string[] ShieldRegenTweakGenNames = new string[] { "Super Shield Service" };
+        public static readonly string[] ShieldRegenTweakGenNames = new string[] { "Super Shield Service", "Shield Salvation Device" };
         public static readonly string[] AfterburnerTweakGenNames = new string[] { "Oilheart's Best Supersonic Afterburner" };
 
         public static readonly string[] SystemScanners = new string[] { "EDVAC Intensive Prospecting Scanner" };

@@ -28,7 +28,11 @@
             return items.FirstOrDefault(x => x.name == name);
         }
         public Item GetItem(string[] names) {
-            return items.FirstOrDefault(x => names.Contains(x.name));
+            foreach(var name in names) {
+                var item = GetItem(name);
+                if(item != null) return item;
+            }
+            return null;
         }
 
         public Item GetItem(nint id1) {

@@ -7,11 +7,45 @@ using System.Threading.Tasks;
 namespace ssbot_6_cs {
     internal abstract class CombatAI {
         public abstract string name { get; }
-        public BotInstance bot;
+        public BotInstance? bot;
         public int targetId;
         public int lastTargetId;
+
+        public int priorityTargetId { get; private set; }
+        protected Entity? target;
         public virtual void Start(BotInstance bot) { this.bot = bot; }
         public abstract bool Update(bool allowMovement, float maxTargetRange = 2000);
+
+        protected void GetPriorityTarget() {
+            var targetEntity = bot!.entityList.GetEntityByID(priorityTargetId);
+            if(targetEntity != null) target = targetEntity;
+        }
+        protected virtual void GetTarget(float maxTargetRange) {
+            if(targetId != 0) {
+                target = bot!.entityList.GetEntityByID(targetId);
+                if(target == null) targetId = 0;
+                else {
+                    if(target.Distance(bot.playerEntity) > maxTargetRange) targetId = 0;
+                }
+            }
+            if(targetId == 0 || target == null) {
+                target = bot!.entityList.GetWeakest(bot.entityList.viableTargets, maxTargetRange);
+                if(target == null) target = bot.entityList.GetNearest(bot.entityList.irradiatedShips, bot.playerEntity.position, maxTargetRange);
+                if(target != null) targetId = target.id;
+            }
+        }
+
+        public void SetPriorityTarget(int targetId) {
+            priorityTargetId = targetId;
+        }
+
+        public Weapon GetHighestDpsWeapon() {
+            return bot.weapons.OrderByDescending(e => e.dps).FirstOrDefault();
+        }
+
+        public Weapon GetOptimalWeapon(float range) {
+            return bot.weapons.Where(e => e.range > range).OrderByDescending(e => e.dps).FirstOrDefault();
+        }
     }
 
     internal class CombatAI_Gunner : CombatAI {
@@ -21,19 +55,11 @@ namespace ssbot_6_cs {
         }
 
         public override bool Update(bool allowMovement, float maxTargetRange = 2000) {
-            Entity target = null;
-            if(targetId != 0) {
-                target = bot.entityList.GetEntityByID(targetId);
-                if(target == null) targetId = 0;
-                else {
-                    if(target.Distance(bot.playerEntity) > maxTargetRange) targetId = 0;
-                }
-            }
-            if(targetId == 0 || target == null) {
-                target = bot.entityList.GetWeakest(bot.entityList.viableTargets, maxTargetRange);
-                if(target == null) target = bot.entityList.GetNearest(bot.entityList.irradiatedShips, bot.playerEntity.position, maxTargetRange);
-                if(target != null) targetId = target.id;
-            }
+            target = null;
+            // Priority target
+            GetPriorityTarget();
+            // Normal target
+            if(target == null) GetTarget(maxTargetRange);
             // Unshoot
             if(target == null) {
                 bot.Shoot(false);
@@ -121,19 +147,12 @@ namespace ssbot_6_cs {
         }
 
         public override bool Update(bool allowMovement, float maxTargetRange = 2000) {
-            Entity target = null;
-            if(targetId != 0) {
-                target = bot.entityList.GetEntityByID(targetId);
-                if(target == null) targetId = 0;
-                else {
-                    if(target.Distance(bot.playerEntity) > maxTargetRange) targetId = 0;
-                }
-            }
-            if(targetId == 0 || target == null) {
-                target = bot.entityList.GetWeakest(bot.entityList.viableTargets, maxTargetRange);
-                if(target == null) target = bot.entityList.GetNearest(bot.entityList.irradiatedShips, bot.playerEntity.position, maxTargetRange);
-                if(target != null) targetId = target.id;
-            }
+            target = null;
+            // Priority target
+            GetPriorityTarget();
+            // Normal target
+            if(target == null) GetTarget(maxTargetRange);
+
             bool targetIsIrradiated = false;
             if(target != null) {
                 targetIsIrradiated = bot.entityList.irradiatedShips.Contains(target);
@@ -196,6 +215,26 @@ namespace ssbot_6_cs {
                 else bot.StopShip();
             }
             lastTargetId = targetId;
+            return true;
+        }
+    }
+
+    internal class CombatAI_Sniper: CombatAI {
+        public override string name => "Sniper";
+
+        public override bool Update(bool allowMovement, float maxTargetRange = 2000) {
+            target = null;
+            // Priority target
+            GetPriorityTarget();
+            // Normal target
+            if(target == null) GetTarget(maxTargetRange);
+
+            if(target == null) return false;
+
+            // Rotate towards target
+            bot!.RotateTowards(ref target);
+
+
             return true;
         }
     }

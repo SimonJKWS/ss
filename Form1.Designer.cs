@@ -184,6 +184,7 @@
             button8.TabIndex = 10;
             button8.Text = "Resume all";
             button8.UseVisualStyleBackColor = false;
+            button8.Click += button8_Click;
             // 
             // debugLabel
             // 

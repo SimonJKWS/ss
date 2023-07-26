@@ -3,11 +3,19 @@
         public int id;
         public string? name;
         public float range;
+        public float dps;
 
         public void Update(Memory memory) {
             id = memory.Read<int>(memory.selectedWeaponID.finalAddress);
             name = "UNDEFINED NAME";
             range = memory.Read<float>(memory.selectedWeaponRange.finalAddress);
+        }
+        public void ReadFromGUI(Memory memory, nint address) {
+            name = memory.ReadWString(address + 0x40);
+            var weaponDps = memory.ReadWString(address + 0x80);
+            dps = float.Parse(weaponDps);
+            var weaponRange = memory.ReadWString(address + 0x180);
+            range = float.Parse(weaponRange);
         }
     }
 }

@@ -52,17 +52,44 @@ namespace ssbot_6_cs {
 
         }
 
-        public SSGuiElement Find(Memory memory, string dialogName, int depth) {
+        public SSGuiElement FindChildByName(Memory memory, string dialogName, int depth) {
             if(depth == 0) return null;
             GetChildren(memory);
             int a = 0;
             foreach(var item in children) {
                 if(item.dialogName == dialogName) return item;
-                var found = item.Find(memory, dialogName, depth - 1);
+                var found = item.FindChildByName(memory, dialogName, depth - 1);
                 if(found != null) return found;
                 a++;
             }
             return null;
+        }
+        public SSGuiElement FindChildByText(Memory memory, string text, int depth) {
+            if(depth == 0) return null;
+            GetChildren(memory);
+            int a = 0;
+            foreach(var item in children) {
+                if(item.text == text) return item;
+                var found = item.FindChildByText(memory, text, depth - 1);
+                if(found != null) return found;
+                a++;
+            }
+            return null;
+        }
+
+        public static SSGuiElement FindByName(Memory memory, string dialogName, int depth) {
+            var start = memory.Read<int>(memory.guiStart.finalAddress);
+            SSGuiElement b = new();
+            b.Read(memory, start);
+
+            return b.FindChildByName(memory, dialogName, depth);
+        }
+        public static SSGuiElement FindByText(Memory memory, string text, int depth) {
+            var start = memory.Read<int>(memory.guiStart.finalAddress);
+            SSGuiElement b = new();
+            b.Read(memory, start);
+
+            return b.FindChildByText(memory, text, depth);
         }
     }
 }

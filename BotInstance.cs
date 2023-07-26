@@ -154,6 +154,9 @@ namespace ssbot_6_cs {
                     Program.Log($"Attached {name} to process {processID:X}");
                     UpdateWindowText();
                 }
+
+                UpdateWeaponData();
+
                 if(thread != null && thread.ThreadState == System.Threading.ThreadState.Unstarted)
                     thread.Start();
             } catch(System.Exception e) {
@@ -233,39 +236,26 @@ namespace ssbot_6_cs {
             var playerAddress = memory.Read<int>(memory.playerData.finalAddress);
             playerEntity.Update(playerAddress, memory);
         }
-        public void UpdateWeaponData() {
+        public async void UpdateWeaponData() {
             weapons.Clear();
-            long start = Environment.TickCount64;
-            Weapon firstWeapon = new Weapon();
-            bool isPastFirstWeapon = false;
-            bool exitLoop = false;
-            firstWeapon.Update(this.memory);
-            weapons.Add(firstWeapon);
 
-            do {
-                Weapon thisWeapon = new Weapon();
-                long loopStart = Environment.TickCount64;
-                exitLoop = true;
-                while(Environment.TickCount64 - loopStart < 1000) {
-                    PostMessage(hWindow, WM_KEYDOWN, 0x45, 0);
-                    Thread.Sleep(100);
-                    PostMessage(hWindow, WM_KEYUP, 0x45, 0);
-                    Thread.Sleep(100);
-                    thisWeapon.Update(this.memory);
-                    if(isPastFirstWeapon && thisWeapon.id == firstWeapon.id) {
-                        exitLoop = true;
-                        break;
-                    } else if(thisWeapon.id != firstWeapon.id) {
-                        isPastFirstWeapon = true;
-                        exitLoop = false;
-                        break;
-                    }
-                }
-                if(exitLoop)
-                    break;
-                weapons.Add(thisWeapon);
-            } while(Environment.TickCount64 - start < 5000);
-            Program.Log(this.name + ": " + "Found " + weapons.Count + " weapons");
+            bool b = memory.Read<bool>(memory.shipInfoToggle.finalAddress);
+            // Send F10 key
+            if(!b) await SendKey((char)0x79);
+            nint weaponListAddress = memory.Read<int>(memory.weaponStatList.finalAddress);
+            nint listAddress = memory.Read<int>(weaponListAddress + 0x890);
+            var weaponList = memory.ReadList1(listAddress);
+            foreach(var weapon in weaponList) {
+                if(weapon == 0) continue;
+                var newWeapon = new Weapon();
+                newWeapon.ReadFromGUI(memory, weapon);
+                weapons.Add(newWeapon);
+            }
+
+            b = memory.Read<bool>(memory.shipInfoToggle.finalAddress);
+            if(b) {
+                SendKey((char)0x79);
+            }
         }
         public int GetSelectedTargetID() {
             return memory.Read<int>(memory.selectedTarget1.finalAddress);
@@ -673,43 +663,57 @@ namespace ssbot_6_cs {
             PostMessage(hWindow, WM_KEYUP, 0x53, 0);
         }
         public void RotateTowards(Vector2 position) {
-            float targetAngle = AngleTo(position);
+            float targetAngle = (float)(AngleTo(position) + Math.PI);
 
-            // Calculate the angle difference between current rotation and target angle
-            float angleDiff = targetAngle - playerEntity.RealRotation();
+            var playerRotation = memory.Read<double>(playerEntity.baseAddress + Memory.Offsets.entity_rotation);
+            float angleDiff = MathF.Abs(targetAngle - (float)playerRotation);
 
-            // Normalize the angle difference to be within -pi to pi range
-            if(angleDiff > Math.PI) {
-                angleDiff -= 2 * (float)Math.PI;
-            } else if(angleDiff < -Math.PI) {
-                angleDiff += 2 * (float)Math.PI;
-            }
+            if(angleDiff > 0.01f) {
+                nint addr = playerEntity.baseAddress + Memory.Offsets.entity_rotation2;
+                memory.Write((double)targetAngle, addr);
 
-            if(Math.Abs(angleDiff) < 0.3f) // Stop rotating if angle is ok
-            {
                 PostMessage(hWindow, WM_KEYUP, 0x44, 0); // Release D
                 PostMessage(hWindow, WM_KEYUP, 0x41, 0); // Release A
-                if(Math.Abs(angleDiff) > 0.2f) {
-                    Autopilot(position);
-                    Thread.Sleep(50);
-                    Autopilot(false);
-                }
-                return;
+                PostMessage(hWindow, WM_KEYDOWN, 0x53, 0); // Hold S
+                Thread.Sleep(5);
+                PostMessage(hWindow, WM_KEYUP, 0x53, 0);
             }
 
-            // Rotate to the left
-            if(angleDiff > 0) {
-                PostMessage(hWindow, WM_KEYDOWN, 0x41, 0); // Press and hold A
-            } else {
-                PostMessage(hWindow, WM_KEYUP, 0x41, 0); // Release A
-            }
+            //// Calculate the angle difference between current rotation and target angle
+            //float angleDiff = targetAngle - playerEntity.RealRotation();
 
-            // Rotate to the right
-            if(angleDiff < 0) {
-                PostMessage(hWindow, WM_KEYDOWN, 0x44, 0); // Press and hold D
-            } else {
-                PostMessage(hWindow, WM_KEYUP, 0x44, 0); // Release D
-            }
+            //// Normalize the angle difference to be within -pi to pi range
+            //if(angleDiff > Math.PI) {
+            //    angleDiff -= 2 * (float)Math.PI;
+            //} else if(angleDiff < -Math.PI) {
+            //    angleDiff += 2 * (float)Math.PI;
+            //}
+
+            //if(Math.Abs(angleDiff) < 0.3f) // Stop rotating if angle is ok
+            //{
+            //    PostMessage(hWindow, WM_KEYUP, 0x44, 0); // Release D
+            //    PostMessage(hWindow, WM_KEYUP, 0x41, 0); // Release A
+            //    if(Math.Abs(angleDiff) > 0.2f) {
+            //        Autopilot(position);
+            //        Thread.Sleep(50);
+            //        Autopilot(false);
+            //    }
+            //    return;
+            //}
+
+            //// Rotate to the left
+            //if(angleDiff > 0) {
+            //    PostMessage(hWindow, WM_KEYDOWN, 0x41, 0); // Press and hold A
+            //} else {
+            //    PostMessage(hWindow, WM_KEYUP, 0x41, 0); // Release A
+            //}
+
+            //// Rotate to the right
+            //if(angleDiff < 0) {
+            //    PostMessage(hWindow, WM_KEYDOWN, 0x44, 0); // Press and hold D
+            //} else {
+            //    PostMessage(hWindow, WM_KEYUP, 0x44, 0); // Release D
+            //}
         }
         public void RotateTowards(ref Entity entity) {
             RotateTowards(entity.position);

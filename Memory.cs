@@ -76,6 +76,8 @@ namespace ssbot_6_cs {
         public MemoryAddress itemTransferAllOptionsToggle = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x20, 0xC, 0x10, 0xC, 0xC, 0x98 }, 0x0);
 
         public MemoryAddress tradeTableTradeItems = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0xC, 0xC, 0x3C, 0xC, 0x4C, 0xC, 0x18 }, 0x0);
+        public MemoryAddress weaponStatList = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0xC, 0xC, 0x3C, 0xC, 0xAC }, 0x0);
+        public MemoryAddress shipInfoToggle = new(GUI_BASE, new List<int> { 0x38, 0x4, 0x20, 0x0 }, 0x98);
 
         public static class Offsets {
             // === Entity
@@ -165,6 +167,8 @@ namespace ssbot_6_cs {
             itemTransferAllOptionsToggle.ResolveAddress(this);
 
             tradeTableTradeItems.ResolveAddress(this);
+            weaponStatList.ResolveAddress(this);
+            shipInfoToggle.ResolveAddress(this);
         }
 
         private void ResolveModuleBaseAddress() {

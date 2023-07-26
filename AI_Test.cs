@@ -86,13 +86,22 @@ namespace ssbot_6_cs {
             if(!a) {
                 a = true;
 
-                var start = bot.memory.Read<int>(bot.memory.guiStart.finalAddress);
-                a = true;
-                SSGuiElement b = new();
-                b.Read(bot.memory, start);
-                var e = b.Find(bot.memory, "itemsTableBaseItems", 4);
-                if(e != null) Program.Log("found at " + e.address.ToString("X"));
-                else Program.Log("not found");
+                // open ship stats window and then read this
+                //var weaponStatsGui = SSGuiElement.FindByName(bot.memory, "weaponStatList", 5);
+                //nint listAddress = bot.memory.Read<int>(weaponStatsGui.address + 0x890);
+                //var statsList = bot.memory.ReadList1(listAddress);
+
+                //foreach(var item in statsList) {
+                //    var weaponName = bot.memory.ReadWString(item + 0x40);
+                //    var weaponDps = bot.memory.ReadWString(item + 0x80);
+                //    var weaponRange = bot.memory.ReadWString(item + 0x180);
+
+                //    Program.Log($"Weapon: {weaponName} DPS: {weaponDps} Range: {weaponRange}");
+                //}
+
+                foreach(var item in bot.weapons) {
+                    Program.Log($"Weapon: {item.name} DPS: {item.dps} Range: {item.range}");
+                }
             }
         }
     }

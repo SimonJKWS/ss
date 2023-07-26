@@ -290,7 +290,8 @@ namespace ssbot_6_cs {
                 LogAction("Waiting for shield regen");
                 if(bot.shieldPercent > 0.9f) waitingForRegen = false;
                 ScoopLoot(5000, out var moved, true);
-                bot.combatai.Update(!moved);
+                var a = bot.combatai.Update(!moved);
+                if(!a) bot.StopShip();
                 return;
             }
 
@@ -501,9 +502,9 @@ namespace ssbot_6_cs {
                     }
                 } else {
                     LogAction("Killing and pillaging");
-                    var a = ScoopLoot(2000, out var moved, true);
+                    var a = ScoopLoot(maxRange, out var moved, true);
                     var b = false;
-                    if(moved) b = bot.combatai.Update(false);
+                    if(moved) b = bot.combatai.Update(false, maxRange);
                     else {
                         if(viableTargets.Count != 0 && viableTargets.Count <= 2 && Vector2.Distance(player.position, targetWormhole.position) > 200) {
                             b = true;
@@ -511,7 +512,7 @@ namespace ssbot_6_cs {
                             bot.Autopilot(ref targetWormhole);
                             bot.TryUseSpeedUp(targetWormhole);
                         }else
-                            b = bot.combatai.Update(true);
+                            b = bot.combatai.Update(true, maxRange);
                     }
                     if(!moved && !b) bot.StopShip();
                 }
