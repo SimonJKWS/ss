@@ -72,15 +72,27 @@ namespace ssbot_6_cs {
             //    System.IO.File.WriteAllText("dump3.txt", str3);
             //    a = true;
 
+            //if(!a) {
+            //    var start = bot.memory.Read<int>(bot.memory.guiStart.finalAddress);
+            //    a = true;
+            //    SSGuiElement b = new();
+            //    b.Read(bot.memory, start);
+            //    string dumpStr = "";
+            //    b.MapBelow(bot.memory, 4, "0x38, 0x20", ref dumpStr);
+
+            //    File.WriteAllText("dump.txt", dumpStr);
+            //}
+
             if(!a) {
+                a = true;
+
                 var start = bot.memory.Read<int>(bot.memory.guiStart.finalAddress);
                 a = true;
                 SSGuiElement b = new();
                 b.Read(bot.memory, start);
-                string dumpStr = "";
-                b.MapBelow(bot.memory, 4, "0x38, 0x20", ref dumpStr);
-
-                File.WriteAllText("dump.txt", dumpStr);
+                var e = b.Find(bot.memory, "itemsTableBaseItems", 4);
+                if(e != null) Program.Log("found at " + e.address.ToString("X"));
+                else Program.Log("not found");
             }
         }
     }

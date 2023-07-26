@@ -1,4 +1,5 @@
 using Newtonsoft.Json;
+using System.Security.Cryptography.X509Certificates;
 using Timer = System.Windows.Forms.Timer;
 
 namespace ssbot_6_cs {
@@ -142,6 +143,15 @@ namespace ssbot_6_cs {
                 contextMenu.Items.Add("Cancel target").Click += (sender, args) => {
                     forBot.ai?.CancelCurrentTarget();
                 };
+                contextMenu.Items.Add("Toggle boss running").Click += (sender, args) => {
+                    if(forBot.canRunBosses) {
+                        forBot.canRunBosses = false;
+                        forBot.Log("Disabled boss running");
+                    } else {
+                        forBot.canRunBosses = true;
+                        forBot.Log("Enabled boss running");
+                    }
+                };
                 contextMenu.Items.Add("Go dump loots to base").Click += (sender, args) => {
                     forBot.dumpLoots = true;
                 };
@@ -196,6 +206,69 @@ namespace ssbot_6_cs {
                     File.WriteAllText("extracted_failedorskipped.txt", str3);
                     // 
                     Utils.SaveItemPriceData();
+                };
+                contextMenu.Items.Add("Map GUI").Click += (sender, args) => {
+                    var start = forBot.memory.Read<int>(forBot.memory.guiStart.finalAddress);
+                    SSGuiElement b = new();
+                    b.Read(forBot.memory, start);
+                    string dumpStr = "";
+                    b.MapBelow(forBot.memory, 4, "0x38, 0x20", ref dumpStr);
+
+                    File.WriteAllText("dump.txt", dumpStr);
+                };
+                contextMenu.Items.Add("Get trade items list").Click += (sender, args) => {
+                    var address = forBot.memory.Read<int>(forBot.memory.tradeTableTradeItems);
+                    var start = forBot.memory.Read<int>(address + 0x890);
+                    var list = forBot.memory.ReadList1(start);
+
+                    string str = "";
+                    lock(Utils.itemPriceData) {
+                        foreach(var item in list) {
+                            try {
+                                string name = forBot.memory.ReadWString(item + 0x80);
+                                name = name.Trim();
+                                if(name == "Rations" || name == "Space Oats") continue;
+                                str += $"{name}\r\n";
+                            } catch(System.Exception e) {
+                                Program.LogException(e);
+                            }
+                        }
+                    }
+                    File.WriteAllText("extracted_allTradeItems.txt", str);
+                };
+                contextMenu.Items.Add("Get station items list").Click += (sender, args) => {
+                    BotInstance.SuspendThread(forBot.hProcess);
+                    try {
+                        var start = forBot.memory.Read<int>(forBot.memory.guiStart.finalAddress);
+                        SSGuiElement b = new();
+                        b.Read(forBot.memory, start);
+                        var e = b.Find(forBot.memory, "itemsTableBaseItems", 4);
+
+
+                        nint listAddress = forBot.memory.Read<int>(e.address + 0x890);
+                        var list = forBot.memory.ReadList1(listAddress);
+                        var baseItems = new List<string>();
+                        string dumpStr = "";
+                        foreach(var item in list) {
+                            var name = forBot.memory.ReadWString(item + 0xC0);
+                            name = name.Trim('*');
+                            baseItems.Add(name);
+                            dumpStr += name + "\r\n";
+                        }
+                        File.WriteAllText("extracted_stationItemsList.txt", dumpStr);
+
+                        var lines = File.ReadAllLines("extracted_allTradeItems.txt");
+
+                        // Get strings that are in baseItems but are not in tradeItems
+                        var missingItems = baseItems.Except(lines).ToList();
+                        string missingStr = "";
+                        foreach(var item in missingItems) {
+                            missingStr += item + "\r\n";
+                        }
+                        File.WriteAllText("extracted_itemsNotInTradeBay.txt", missingStr);
+                    } finally {
+                        BotInstance.ResumeThread(forBot.hProcess);
+                    }
                 };
 
                 contextMenu.ForeColor = Color.Lime;

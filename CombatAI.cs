@@ -11,7 +11,7 @@ namespace ssbot_6_cs {
         public int targetId;
         public int lastTargetId;
         public virtual void Start(BotInstance bot) { this.bot = bot; }
-        public abstract bool Update(bool allowMovement);
+        public abstract bool Update(bool allowMovement, float maxTargetRange = 2000);
     }
 
     internal class CombatAI_Gunner : CombatAI {
@@ -20,18 +20,18 @@ namespace ssbot_6_cs {
             base.Start(bot);
         }
 
-        public override bool Update(bool allowMovement) {
+        public override bool Update(bool allowMovement, float maxTargetRange = 2000) {
             Entity target = null;
             if(targetId != 0) {
                 target = bot.entityList.GetEntityByID(targetId);
                 if(target == null) targetId = 0;
                 else {
-                    if(target.Distance(bot.playerEntity) > 2000) targetId = 0;
+                    if(target.Distance(bot.playerEntity) > maxTargetRange) targetId = 0;
                 }
             }
             if(targetId == 0 || target == null) {
-                target = bot.entityList.GetWeakest(bot.entityList.viableTargets, 2000);
-                if(target == null) target = bot.entityList.GetNearest(bot.entityList.irradiatedShips, bot.playerEntity.position, 2000);
+                target = bot.entityList.GetWeakest(bot.entityList.viableTargets, maxTargetRange);
+                if(target == null) target = bot.entityList.GetNearest(bot.entityList.irradiatedShips, bot.playerEntity.position, maxTargetRange);
                 if(target != null) targetId = target.id;
             }
             // Unshoot
@@ -120,18 +120,18 @@ namespace ssbot_6_cs {
             }
         }
 
-        public override bool Update(bool allowMovement) {
+        public override bool Update(bool allowMovement, float maxTargetRange = 2000) {
             Entity target = null;
             if(targetId != 0) {
                 target = bot.entityList.GetEntityByID(targetId);
                 if(target == null) targetId = 0;
                 else {
-                    if(target.Distance(bot.playerEntity) > 2000) targetId = 0;
+                    if(target.Distance(bot.playerEntity) > maxTargetRange) targetId = 0;
                 }
             }
             if(targetId == 0 || target == null) {
-                target = bot.entityList.GetWeakest(bot.entityList.viableTargets, 2000);
-                if(target == null) target = bot.entityList.GetNearest(bot.entityList.irradiatedShips, bot.playerEntity.position, 2000);
+                target = bot.entityList.GetWeakest(bot.entityList.viableTargets, maxTargetRange);
+                if(target == null) target = bot.entityList.GetNearest(bot.entityList.irradiatedShips, bot.playerEntity.position, maxTargetRange);
                 if(target != null) targetId = target.id;
             }
             bool targetIsIrradiated = false;
@@ -192,7 +192,8 @@ namespace ssbot_6_cs {
                     }
                 }
             } else if(allowMovement) {
-                bot.StopShip();
+                if(target != null && Vector2.Distance(bot.playerEntity.position, target.position) > 500) bot.Autopilot(ref target);
+                else bot.StopShip();
             }
             lastTargetId = targetId;
             return true;

@@ -51,6 +51,27 @@
             bot!.SendKey('0');
         }
 
+        public List<Item> GetRemovedItems(List<Item> snapshot) {
+            var ret = new List<Item>();
+            // Get items by id that exist in snapshot but not in inventory
+            foreach(var item in items) {
+                if(snapshot.FirstOrDefault(x => x.id1 == item.id1) == null) {
+                    ret.Add(item);
+                }
+            }
+            return ret;
+        }
+        public List<Item> GetAddedItems(List<Item> snapshot) {
+            var ret = new List<Item>();
+            // Get items by id that exist in snapshot but not in inventory
+            foreach(var item in snapshot) {
+                if(items.FirstOrDefault(x => x.id1 == item.id1) == null) {
+                    ret.Add(item);
+                }
+            }
+            return ret;
+        }
+
         public class Item {
             public nint address;
             public string? name;

@@ -243,6 +243,7 @@ namespace ssbot_6_cs {
 
         public List<Entity> augmenters = new();
         public List<Entity> debris = new();
+        public List<Entity> loot = new();
 
         public List<Entity> solarbodies = new();
         public List<Entity> asteroids = new();
@@ -261,9 +262,9 @@ namespace ssbot_6_cs {
 
         public delegate bool EntityFilter(Entity entity);
 
-        public void Update(Memory fromMemory, Entity playerEntity) {
+        public void Update(Memory fromMemory, BotInstance bot) {
             lock(entityListLock) {
-                this.playerEntity = playerEntity;
+                this.playerEntity = bot.playerEntity;
                 nint first = fromMemory.Read<int>(fromMemory.object_list_first.finalAddress);
                 nint last = fromMemory.Read<int>(fromMemory.object_list_last.finalAddress);
 
@@ -277,6 +278,7 @@ namespace ssbot_6_cs {
                 allRawEntities.Clear();
                 allEntities.Clear();
                 allShips.Clear();
+                drones.Clear();
                 irradiatedShips.Clear();
                 viableTargets.Clear();
                 solarbodies.Clear();
@@ -286,6 +288,8 @@ namespace ssbot_6_cs {
 
                 augmenters.Clear();
                 debris.Clear();
+                loot.Clear();
+
                 stars.Clear();
                 planets.Clear();
                 moons.Clear();
@@ -316,17 +320,23 @@ namespace ssbot_6_cs {
                     }
                     switch(allRawEntities[i].type) {
                         case Entity.EntityTypes.ship:
-                        case Entity.EntityTypes.drone:
                             allShips.Add(allRawEntities[i]);
+                            if(bot.isInDungeon) {
+                                if(allRawEntities[i].teamname.StartsWith("DX")) viableTargets.Add(allRawEntities[i]);
+                            } else {
+                                bool ok = true;
+                                if(allRawEntities[i].teamname == playerEntity.teamname) ok = false;
+
+                                if(ok) viableTargets.Add(allRawEntities[i]);
+                            }
+
                             // Handle irradiated ships
-                            bool ok = false;
-                            if(allRawEntities[i].teamname.StartsWith("DX")) ok = true;
-                            if(ok) viableTargets.Add(allRawEntities[i]);
-                            ok = false;
-                            if(allRawEntities[i].IsIrradiated) ok = true;
-                            if(ok) irradiatedShips.Add(allRawEntities[i]);
+                            if(allRawEntities[i].IsIrradiated) irradiatedShips.Add(allRawEntities[i]);
                             break;
 
+                        case Entity.EntityTypes.drone:
+                            drones.Add(allRawEntities[i]);
+                            break;
                         case Entity.EntityTypes.playerbase:
                             bases.Add(allRawEntities[i]);
                             playerbases.Add(allRawEntities[i]);
@@ -360,10 +370,12 @@ namespace ssbot_6_cs {
                         case Entity.EntityTypes.augmenter:
                             if(!allRawEntities[i].isVisible) break;
                             augmenters.Add(allRawEntities[i]);
+                            loot.Add(allRawEntities[i]);
                             break;
                         case Entity.EntityTypes.debris:
                             if(!allRawEntities[i].isVisible) break;
                             debris.Add(allRawEntities[i]);
+                            loot.Add(allRawEntities[i]);
                             break;
                     }
 
@@ -460,12 +472,14 @@ namespace ssbot_6_cs {
                 return nearest;
             }
         }
-        public Entity GetNearestLoot(Vector2 position, Dictionary<int, long> ignoredDebris) {
+        public delegate bool LootFilterCallback(Entity e);
+        public Entity GetNearestLoot(Vector2 position, Dictionary<int, long> ignoredDebris, LootFilterCallback lootFilter = null) {
             lock(entityListLock) {
                 Entity nearest = null;
                 double nearestDistance = double.MaxValue;
                 foreach(Entity entity in allEntities) {
                     if(ignoredDebris.ContainsKey(entity.id)) continue;
+                    if(!lootFilter?.Invoke(entity) ?? true) continue;
                     if(entity.type == Entity.EntityTypes.debris || entity.type == Entity.EntityTypes.augmenter) {
                         double distance = entity.Distance(position);
                         if(distance < nearestDistance) {

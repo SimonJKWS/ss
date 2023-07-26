@@ -31275,7 +31275,7 @@
     ]
   },
   {
-    "id": 75286791,
+    "id": 72399216,
     "name": "Monochrome Tint Blanc Chamber",
     "layer": "EarthForce",
     "ownedBy": null,
@@ -31304,7 +31304,7 @@
     ]
   },
   {
-    "id": 74598053,
+    "id": 11559909,
     "name": "Monochrome Station Chamber",
     "layer": "EarthForce",
     "ownedBy": null,
@@ -31333,7 +31333,7 @@
     ]
   },
   {
-    "id": 85588334,
+    "id": 73743143,
     "name": "Monochrome Slumber Chamber",
     "layer": "EarthForce",
     "ownedBy": null,
@@ -33829,7 +33829,7 @@
     ]
   },
   {
-    "id": 75064434,
+    "id": 72309660,
     "name": "Infernal Tempest",
     "layer": "EarthForce",
     "ownedBy": null,
@@ -33838,8 +33838,8 @@
     "isDungeon": false,
     "wormholes": [
       {
-        "name": "Wormhole to Lavanite",
-        "leadsTo": "Lavanite"
+        "name": "Wormhole to Infernal Confinement",
+        "leadsTo": "Infernal Confinement"
       },
       {
         "name": "Wormhole to Scorch",
@@ -33850,8 +33850,8 @@
         "leadsTo": "Maelstrom"
       },
       {
-        "name": "Wormhole to Infernal Confinement",
-        "leadsTo": "Infernal Confinement"
+        "name": "Wormhole to Lavanite",
+        "leadsTo": "Lavanite"
       },
       {
         "name": "Wormhole to Kobaldstein's Lair",
@@ -33870,10 +33870,10 @@
     "explored": true,
     "scheduledForRemap": false,
     "wormholeNames": [
-      "Wormhole to Lavanite",
+      "Wormhole to Infernal Confinement",
       "Wormhole to Scorch",
       "Wormhole to Maelstrom",
-      "Wormhole to Infernal Confinement",
+      "Wormhole to Lavanite",
       "Wormhole to Kobaldstein's Lair"
     ]
   },

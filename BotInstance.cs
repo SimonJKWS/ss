@@ -12,6 +12,11 @@ namespace ssbot_6_cs {
         [System.Runtime.InteropServices.DllImport("kernel32.dll", SetLastError = true)]
         public static extern IntPtr OpenProcess(ProcessAccessFlags processAccess, bool bInheritHandle, int processId);
 
+        [DllImport("kernel32.dll")]
+        public static extern uint SuspendThread(IntPtr hThread);
+        [DllImport("kernel32.dll")]
+        public static extern int ResumeThread(IntPtr hThread);
+
         [System.Runtime.InteropServices.DllImport("kernel32.dll", SetLastError = true)]
         public static extern bool CloseHandle(IntPtr hObject);
         [DllImport("user32.dll", CharSet = CharSet.Auto)]
@@ -107,6 +112,11 @@ namespace ssbot_6_cs {
         public bool pauseAfterDumpingLoots;
         public bool needRepair;
         public GalaxyClaim? galaxyClaim;
+
+        public bool canRunBosses;
+        public List<BossScript> bossScripts = new();
+        public BossScript? currentBossScript;
+        private long bossScriptRescanCooldown;
         #endregion
         #region ===== Bot settings
         public bool doUniverseMapping = true;
@@ -125,6 +135,8 @@ namespace ssbot_6_cs {
 
                 thread = new Thread(Update);
                 thread.Name = "BotInstance - " + name;
+
+                BossScript.FillList(ref bossScripts, this);
             } catch(System.Exception e) {
                 LogError(e.Message);
             }
@@ -485,7 +497,7 @@ namespace ssbot_6_cs {
                 // Find special wormholes
                 var currentGalaxy = UniverseMap.GetGalaxyByName(currentLocation.name);
                 if(currentGalaxy == null) {
-                    ai.LogError("Failed to find current galaxy in TraversePath");
+                    LogError("Failed to find current galaxy in TraversePath");
                     return false;
                 } else {
                     // Search through wormholes and find one that leads to next node
@@ -498,16 +510,16 @@ namespace ssbot_6_cs {
                 }
             }
             if(wormhole == null) {
-                ai!.LogAction("Can't find wormhole to " + currentPath.GetNextNode().name);
+                LogAction("Can't find wormhole to " + currentPath.GetNextNode().name);
 
                 // Try to update current node
                 if(!currentPath.UpdateCurrentNode(currentLocation)) {
-                    ai!.LogAction("Can't update current node");
+                    LogAction("Can't update current node");
 
                     // Try to repath
                     currentPath = UniverseMap.GetPath(currentLocation, currentPath.GetLastNode());
                     if(!currentPath.isValid) {
-                        ai!.LogAction("Can't repath");
+                        LogAction("Can't repath");
                         Thread.Sleep(1000);
                         return false;
                     }
@@ -526,6 +538,7 @@ namespace ssbot_6_cs {
             }
         }
         public bool SetPathTo(string destination) {
+            if(currentPath != null && currentPath.isValid && currentPath.Length() > 0 && currentPath.GetLastNode().name == destination) return false;
             var targetGal = UniverseMap.GetGalaxyByName(destination);
             if(targetGal == null) {
                 LogError("Can't find galaxy " + destination);
@@ -760,7 +773,7 @@ namespace ssbot_6_cs {
                 Jump();
                 Thread.Sleep(500);
                 UpdatePlayerData();
-                entityList.Update(memory, playerEntity);
+                entityList.Update(memory, this);
             }
         }
         public void MarkAsEnemy() {
@@ -1008,11 +1021,71 @@ namespace ssbot_6_cs {
             }
         }
         #endregion
+        #region ===== Scooping
+        protected Entity targetDebris;
+        private int targetDebrisId;
+        protected long lastTargetDebrisSetAt;
+        protected long lastScoopHoldStartTime;
+
+        protected Dictionary<int, long> ignoredDebris = new();
+
+
+        public bool ScoopLoot(float maxDistance, out bool moved, bool allowMovement = false, EntityList.LootFilterCallback lootFilter = null) {
+            moved = false;
+            if(targetDebris == null) targetDebris = null;
+            if(this.targetDebris != null) {
+                this.targetDebris = entityList.GetEntityByID(targetDebris.id);
+                if(this.targetDebris == null) {
+                    this.targetDebris = null;
+                }
+            }
+            // See if can get new target debris
+            if(targetDebris == null || Program.time > lastTargetDebrisSetAt + 2000) {
+                var nearestDebris = entityList.GetNearestLoot(playerEntity.position, ignoredDebris, lootFilter);
+                if(nearestDebris != null && Vector2.Distance(nearestDebris.position, playerEntity.position) < maxDistance) {
+                    targetDebris = nearestDebris;
+                    if(targetDebris.id != targetDebrisId) lastTargetDebrisSetAt = Program.time;
+                    targetDebrisId = targetDebris.id;
+                }
+            }
+            if(targetDebris == null) targetDebrisId = 0;
+            if(targetDebrisId != 0 && Program.time > lastTargetDebrisSetAt + 30000) {
+                if(!ignoredDebris.ContainsKey(targetDebrisId))
+                    ignoredDebris.Add(targetDebrisId, Program.time + 5 * 60 * 1000);
+            }
+            // Scoop target debris
+            if(targetDebris == null) return false;
+
+            var filtered = entityList.GetLootInRange(targetDebris.position, 2000);
+            if(allowMovement && (filtered.Count > 1 || Program.time > lastTargetDebrisSetAt + 10000 || (targetDebris.speed < 10 && Program.time > lastTargetDebrisSetAt + 1000))
+                || Vector2.Distance(targetDebris.position, playerEntity.position) > 1000) { // Replace 1000 with tractor range
+                moved = true;
+                TryUseSpeedUp(targetDebris);
+                Autopilot(ref targetDebris);
+            }
+            if(Program.time > lastScoopHoldStartTime + 500 && isScooping) {
+                ScoopUnhold();
+                Thread.Sleep(50);
+            }
+            if(!tractorUsedThisFrame) {
+                SelectTarget(ref targetDebris);
+                Tractor(targetDebris);
+            }
+            //bot.SelectTarget(0);
+            isScooping = true;
+            if(Program.time > lastScoopHoldStartTime + 800) {
+                ScoopHold();
+                lastScoopHoldStartTime = Program.time;
+            }
+            LogAction("Scooping loot");
+            return true;
+        }
+        #endregion
         // ===== Update
         private void UpdateLabel(string str = "") {
             if(statusLabel != null) {
                 if(ai != null) str += " " + ai.name + "/";
-                if(combatai != null) str += combatai.name+"/";
+                if(combatai != null) str += combatai.name + "/";
                 if(paused || Program.allBotsPaused) str += " (paused)";
                 str += " " + ReadActionStack();
                 ThreadHelperClass.SetText(BotWindow.instance, statusLabel, $"{name} ({playerEntity?.name}) {str}");
@@ -1055,7 +1128,7 @@ namespace ssbot_6_cs {
                     }
 
                     UpdatePlayerData();
-                    entityList.Update(memory, playerEntity);
+                    entityList.Update(memory, this);
                     gameChat.Update();
                     inventory.Update();
 
@@ -1072,11 +1145,43 @@ namespace ssbot_6_cs {
                         }
                     }
 
+                    // Handle scooping/debris
+                    var toRemove = new List<int>();
+                    foreach(var item in ignoredDebris) {
+                        if(item.Value < Program.time) toRemove.Add(item.Key);
+                    }
+                    foreach(var item in toRemove) {
+                        ignoredDebris.Remove(item);
+                    }
+
+                    void GetAvailableBossScript() {
+                        foreach(var bossScript in bossScripts) {
+                            if(bossScript.IsAvailable()) {
+                                currentBossScript = bossScript;
+                                currentBossScript.Start();
+                                LogSpecial("Target boss script set to " + currentBossScript.name);
+                                break;
+                            }
+                        }
+                    }
+
+                    if(canRunBosses && bossScriptRescanCooldown < Program.time) {
+                        bossScriptRescanCooldown = Program.time + 2 * 60 * 1000;
+                        GetAvailableBossScript();
+                    }
+
                     try {
-                        if(ai != null) {
+                        if(dumpLoots) {
+                            BringLootsHome();
+                        } else if(combatai != null && canRunBosses && currentBossScript != null) {
+                            LogAction("Doing boss [" + currentBossScript.name + "]");
+                            if(currentBossScript.Update()) {
+                                GetAvailableBossScript();
+                                LogSpecial("Finished boss script " + currentBossScript.name);
+                                currentBossScript = null;
+                            }
+                        } else if(ai != null) {
                             ai.Update();
-                        } else {
-                            if(dumpLoots) BringLootsHome();
                         }
                     } catch(System.Exception e) {
                         Program.LogException(e);
@@ -1095,7 +1200,7 @@ namespace ssbot_6_cs {
         #region == mapping
         private async Task MappingTask(int systemID) {
             await Task.Delay(100);
-            entityList.Update(memory, playerEntity);
+            entityList.Update(memory, this);
             Galaxy gal = new Galaxy();
             gal.id = systemID;
             gal.name = GetCurrentSystemName();
@@ -1240,7 +1345,7 @@ namespace ssbot_6_cs {
                 Program.LogError(this.name + ": could not find current location");
             }
             this.isCurrentSystemLoaded = true;
-            entityList.Update(memory, playerEntity);
+            entityList.Update(memory, this);
             onSystemChangedAndLoaded?.Invoke();
         }
 
