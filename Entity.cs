@@ -410,7 +410,7 @@ namespace ssbot_6_cs {
             var ret = new List<Entity>();
             foreach(var ship in allShips) {
                 if(ship!.shipname!.Contains("Developer") || ship.shipname.Contains("Admin") || ship.shipname.Contains("developer") || ship.shipname.Contains("admin")
-                    || ship.name == "JeffL" || ship.name == "Blue Dwarf" || ship.teamname == "admins" || ship.teamname == "Admins") {
+                    || ship.name == "JeffL" || ship.name == "Blue Dwarf") {
                     ret.Add(ship);
                 }
             }
