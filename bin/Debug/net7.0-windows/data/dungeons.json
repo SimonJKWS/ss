@@ -9426,21 +9426,15 @@
         "galaxy": "DG Kared 0.484",
         "mobs": [
           {
-            "name": "Reality Joe",
-            "ship": "Diamond Carrier",
-            "level": 326,
-            "amount": 2
-          },
-          {
-            "name": "Wonder",
+            "name": "Resonance",
             "ship": "Scruple",
-            "level": 1002,
+            "level": 1015,
             "amount": 1
           },
           {
-            "name": "AI Medium Armor Piercing Missile",
-            "ship": "Medium Armor Piercing Missile Hull",
-            "level": 1002,
+            "name": "Swoon Over Me",
+            "ship": "Diamond Carrier",
+            "level": 343,
             "amount": 2
           }
         ]
@@ -10534,16 +10528,16 @@
         "galaxy": "DG Sernine 1.74",
         "mobs": [
           {
-            "name": "S.B. Water",
+            "name": "S.B. Bleu Lagun",
             "ship": "Space Blue Gamma",
-            "level": 533,
+            "level": 525,
             "amount": 7
           },
           {
             "name": "Space Blue Alpha Prototype Fighter",
             "ship": "Space Blue Alpha Fighter Hull",
-            "level": 530,
-            "amount": 3
+            "level": 520,
+            "amount": 2
           }
         ]
       },
@@ -10662,16 +10656,16 @@
         "galaxy": "DG Menchib 5.259",
         "mobs": [
           {
-            "name": "S.B. Midnight Express",
+            "name": "S.B. Bluebird",
             "ship": "Space Blue Gamma",
-            "level": 538,
+            "level": 533,
             "amount": 8
           },
           {
             "name": "Space Blue Alpha Prototype Fighter",
             "ship": "Space Blue Alpha Fighter Hull",
-            "level": 515,
-            "amount": 3
+            "level": 538,
+            "amount": 2
           }
         ]
       },
@@ -16263,22 +16257,16 @@
         "galaxy": "DG Spinrad 0.425A",
         "mobs": [
           {
-            "name": "Alphorkashae",
+            "name": "Phimandronaught",
             "ship": "Icepick",
-            "level": 1329,
+            "level": 1313,
             "amount": 1
           },
           {
-            "name": "S.B. Azure Sheen",
+            "name": "S.B. Blue Bane",
             "ship": "Space Blue Gamma",
-            "level": 525,
+            "level": 540,
             "amount": 2
-          },
-          {
-            "name": "Space Blue Alpha Prototype Fighter",
-            "ship": "Space Blue Alpha Fighter Hull",
-            "level": 525,
-            "amount": 1
           }
         ]
       },
@@ -16917,7 +16905,7 @@
         "galaxy": "DG Forte 1.71",
         "mobs": [
           {
-            "name": "S.B. Obsidian",
+            "name": "S.B. Bleu Lagun",
             "ship": "Space Blue Gamma",
             "level": 528,
             "amount": 8
@@ -16925,8 +16913,8 @@
           {
             "name": "Space Blue Alpha Prototype Fighter",
             "ship": "Space Blue Alpha Fighter Hull",
-            "level": 528,
-            "amount": 4
+            "level": 530,
+            "amount": 3
           }
         ]
       },
@@ -17800,16 +17788,10 @@
         "galaxy": "DG Nelro 10.61",
         "mobs": [
           {
-            "name": "S.B. Electric",
+            "name": "S.B. Sapphire",
             "ship": "Space Blue Gamma",
             "level": 525,
             "amount": 4
-          },
-          {
-            "name": "Space Blue Alpha Prototype Fighter",
-            "ship": "Space Blue Alpha Fighter Hull",
-            "level": 530,
-            "amount": 1
           }
         ]
       },
@@ -19449,22 +19431,16 @@
         "galaxy": "DG Biham 0.316B",
         "mobs": [
           {
-            "name": "ICanPlay2",
+            "name": "Maul Rat",
             "ship": "Cleft Claw",
-            "level": 1219,
+            "level": 1214,
             "amount": 1
           },
           {
-            "name": "S.B. Ice 9",
+            "name": "S.B. Stringhamite",
             "ship": "Space Blue Gamma",
-            "level": 541,
+            "level": 530,
             "amount": 8
-          },
-          {
-            "name": "Space Blue Alpha Prototype Fighter",
-            "ship": "Space Blue Alpha Fighter Hull",
-            "level": 535,
-            "amount": 2
           }
         ]
       },
@@ -22576,16 +22552,16 @@
         "galaxy": "DG Golfer's Guile 7.70",
         "mobs": [
           {
-            "name": "Sleep",
+            "name": "Chakra",
             "ship": "Scruple",
-            "level": 999,
+            "level": 1010,
             "amount": 8
           },
           {
             "name": "AI Medium Armor Piercing Missile",
             "ship": "Medium Armor Piercing Missile Hull",
-            "level": 1004,
-            "amount": 4
+            "level": 1007,
+            "amount": 3
           }
         ]
       },
@@ -24567,22 +24543,22 @@
         "galaxy": "DG Erutio 0.483B",
         "mobs": [
           {
-            "name": "S.B. Navyblu",
+            "name": "S.B. Cordon Bleu",
             "ship": "Space Blue Gamma",
-            "level": 535,
+            "level": 525,
             "amount": 6
           },
           {
-            "name": "PlsBQuietPls",
+            "name": "nyuknyuknyuk",
             "ship": "Cleft Claw",
-            "level": 1219,
+            "level": 1229,
             "amount": 1
           },
           {
             "name": "Space Blue Alpha Prototype Fighter",
             "ship": "Space Blue Alpha Fighter Hull",
-            "level": 533,
-            "amount": 5
+            "level": 538,
+            "amount": 4
           }
         ]
       }
@@ -25521,16 +25497,10 @@
         "galaxy": "DG Polyxena 6.179B",
         "mobs": [
           {
-            "name": "Time",
+            "name": "Deep Tought",
             "ship": "Scruple",
-            "level": 984,
+            "level": 1004,
             "amount": 7
-          },
-          {
-            "name": "AI Medium Armor Piercing Missile",
-            "ship": "Medium Armor Piercing Missile Hull",
-            "level": 1018,
-            "amount": 2
           }
         ]
       },
@@ -26578,5 +26548,103 @@
         ]
       }
     ]
+  },
+  {
+    "name": "DG Bechtel 11.675",
+    "rootGalaxy": "Bechtel",
+    "depth": 11,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Bechtel 9.711",
+    "rootGalaxy": "Bechtel",
+    "depth": 9,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Achird 11.911",
+    "rootGalaxy": "Achird",
+    "depth": 11,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Sac 8.697",
+    "rootGalaxy": "Sac",
+    "depth": 8,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Sac 13.831",
+    "rootGalaxy": "Sac",
+    "depth": 13,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Schenck 16.682",
+    "rootGalaxy": "Schenck",
+    "depth": 16,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Schenck 11.830",
+    "rootGalaxy": "Schenck",
+    "depth": 11,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Schenck 9.857",
+    "rootGalaxy": "Schenck",
+    "depth": 9,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Schenck 10.926",
+    "rootGalaxy": "Schenck",
+    "depth": 10,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Persiflage 12.773",
+    "rootGalaxy": "Persiflage",
+    "depth": 12,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Persiflage 7.925",
+    "rootGalaxy": "Persiflage",
+    "depth": 7,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Maia 11.765",
+    "rootGalaxy": "Maia",
+    "depth": 11,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Maia 12.914",
+    "rootGalaxy": "Maia",
+    "depth": 12,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Czerneda 16.930",
+    "rootGalaxy": "Czerneda",
+    "depth": 16,
+    "isFullyExplored": false,
+    "levels": []
   }
 ]
