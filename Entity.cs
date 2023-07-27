@@ -409,8 +409,8 @@ namespace ssbot_6_cs {
         public List<Entity> FindAdmins() {
             var ret = new List<Entity>();
             foreach(var ship in allShips) {
-                if(ship!.shipname!.Contains("Developer") || ship.shipname.Contains("Admin") || ship.shipname.Contains("developer") || ship.shipname.Contains("admin")
-                    || ship.name == "JeffL" || ship.name == "Blue Dwarf") {
+                if(ship!.shipname!.Contains("Developer") || ship.shipname.Contains("Admin") || ship.shipname.Contains("developer") || ship.shipname.Contains("admin") || ship.shipname.Contains("Admins")
+                    || ship.name == "JeffL" || ship.name == "Blue Dwarf" || ship.name == "The SI" || ship.name == "Kilando" || ship.name == "The Voomy One" || ship.name == "yclept" || ship.name == "AdminPip" || ship.name == "Anaconda" || ship.name == "MissBageese" || ship.name == "Shirokodama" || ship.name == "MicroCapacitor" || ship.name == "MrDNA" || ship.name == "s m w" || ship.name == "tcPoet" || ship.name == "urza") {
                     ret.Add(ship);
                 }
             }
