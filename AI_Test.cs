@@ -99,9 +99,17 @@ namespace ssbot_6_cs {
                 //    Program.Log($"Weapon: {weaponName} DPS: {weaponDps} Range: {weaponRange}");
                 //}
 
-                foreach(var item in bot.weapons) {
-                    Program.Log($"Weapon: {item.name} DPS: {item.dps} Range: {item.range}");
-                }
+                //foreach(var item in bot.weapons) {
+                //    Program.Log($"Weapon: {item.name} DPS: {item.dps} Range: {item.range}");
+                //}
+
+                ShipPlanner.score_dps = 1000;
+                ShipPlanner.score_shield = 0.01f;
+                ShipPlanner.score_resist = 0.01f;
+
+                var test = ShipPlanner.GetBestBuilds();
+
+                Program.Log("finished");
             }
         }
     }
