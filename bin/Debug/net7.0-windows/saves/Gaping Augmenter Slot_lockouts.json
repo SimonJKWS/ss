@@ -44,6 +44,26 @@
       "lockoutGalaxy": "DG Bohr 0.12",
       "lockoutStart": 1690393356149,
       "lockoutTime": 127044000
+    },
+    {
+      "lockoutGalaxy": "DG Wivenhoe 0.250B",
+      "lockoutStart": 1690452451538,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Wivenhoe 2.250B",
+      "lockoutStart": 1690452466930,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Wivenhoe 0.250A",
+      "lockoutStart": 1690452600388,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Wivenhoe 5.250A",
+      "lockoutStart": 1690452605298,
+      "lockoutTime": 3600000
     }
   ]
 }

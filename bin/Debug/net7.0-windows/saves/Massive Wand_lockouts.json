@@ -1,3 +1,24 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "DG Hamilton 0.113A",
+      "lockoutStart": 1690452575343,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Hamilton 3.113A",
+      "lockoutStart": 1690452585701,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Hamilton 0.113B",
+      "lockoutStart": 1690452678524,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Hamilton 3.113B",
+      "lockoutStart": 1690452693281,
+      "lockoutTime": 3600000
+    }
+  ]
 }

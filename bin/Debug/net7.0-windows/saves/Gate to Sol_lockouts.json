@@ -16,9 +16,19 @@
       "lockoutTime": 138528000
     },
     {
-      "lockoutGalaxy": "DG Nelro 0.61A",
-      "lockoutStart": 1690385068924,
-      "lockoutTime": 48932000
+      "lockoutGalaxy": "DG Broderick 0.31",
+      "lockoutStart": 1690452503770,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Broderick 6.31",
+      "lockoutStart": 1690452505871,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Mandy 0.54",
+      "lockoutStart": 1690452686439,
+      "lockoutTime": 67715000
     }
   ]
 }

@@ -29,6 +29,36 @@
       "lockoutGalaxy": "DG Xibalba 0.44A",
       "lockoutStart": 1690393566882,
       "lockoutTime": 126834000
+    },
+    {
+      "lockoutGalaxy": "DG Hamilton 0.48",
+      "lockoutStart": 1690452452066,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Hamilton 3.48",
+      "lockoutStart": 1690452460023,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Dandelion 0.477B",
+      "lockoutStart": 1690452599531,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Dandelion 2.477B",
+      "lockoutStart": 1690452607342,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Dandelion 0.477A",
+      "lockoutStart": 1690452671174,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Dandelion 2.477A",
+      "lockoutStart": 1690452676138,
+      "lockoutTime": 3600000
     }
   ]
 }

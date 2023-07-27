@@ -39,6 +39,26 @@
       "lockoutGalaxy": "DG Xibalba 6.44B",
       "lockoutStart": 1690382437003,
       "lockoutTime": 137964000000
+    },
+    {
+      "lockoutGalaxy": "DG Conrad 0.212",
+      "lockoutStart": 1690452487759,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Conrad 6.212",
+      "lockoutStart": 1690452498019,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Mussid 0.64A",
+      "lockoutStart": 1690452686379,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Mussid 4.64A",
+      "lockoutStart": 1690452707656,
+      "lockoutTime": 3600000
     }
   ]
 }

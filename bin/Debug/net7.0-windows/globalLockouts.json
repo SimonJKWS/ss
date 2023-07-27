@@ -1,3 +1,134 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "DG Nesvadba 3.423",
+      "lockoutStart": 1690452432901,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Conrad 2.183A",
+      "lockoutStart": 1690452453130,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Hamilton 3.48",
+      "lockoutStart": 1690452460023,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Wivenhoe 2.250B",
+      "lockoutStart": 1690452466931,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Indigent 5.261",
+      "lockoutStart": 1690452490459,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Conrad 6.212",
+      "lockoutStart": 1690452498019,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Conrad 7.526A",
+      "lockoutStart": 1690452499398,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Broderick 6.31",
+      "lockoutStart": 1690452505871,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Wivenhoe 3.68B",
+      "lockoutStart": 1690452555474,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Sernine 5.74",
+      "lockoutStart": 1690452561583,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Conrad 3.183B",
+      "lockoutStart": 1690452567042,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Conrad 8.183",
+      "lockoutStart": 1690452567045,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Hamilton 3.113A",
+      "lockoutStart": 1690452585702,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Wivenhoe 5.250A",
+      "lockoutStart": 1690452605298,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Wivenhoe 9.250",
+      "lockoutStart": 1690452605304,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Dandelion 2.477B",
+      "lockoutStart": 1690452607343,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Conrad 2.526B",
+      "lockoutStart": 1690452632707,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Conrad 11.526",
+      "lockoutStart": 1690452632712,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Cassius Dio 5.151",
+      "lockoutStart": 1690452636053,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Dandelion 2.477A",
+      "lockoutStart": 1690452676139,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Dandelion 6.477",
+      "lockoutStart": 1690452676142,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Mandy 5.54",
+      "lockoutStart": 1690452686441,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Sernine 4.393",
+      "lockoutStart": 1690452691960,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Hamilton 3.113B",
+      "lockoutStart": 1690452693282,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Hamilton 9.113",
+      "lockoutStart": 1690452693285,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Mussid 4.64A",
+      "lockoutStart": 1690452707657,
+      "lockoutTime": 1800000
+    }
+  ]
 }

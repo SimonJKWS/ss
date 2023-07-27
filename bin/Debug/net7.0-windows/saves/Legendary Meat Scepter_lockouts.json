@@ -59,6 +59,26 @@
       "lockoutGalaxy": "DG Sturgeon 4.304B",
       "lockoutStart": 1690395582097,
       "lockoutTime": 2992000000
+    },
+    {
+      "lockoutGalaxy": "DG Conrad 0.526A",
+      "lockoutStart": 1690452482872,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Conrad 7.526A",
+      "lockoutStart": 1690452499398,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Conrad 0.526B",
+      "lockoutStart": 1690452578738,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Conrad 2.526B",
+      "lockoutStart": 1690452632707,
+      "lockoutTime": 3600000
     }
   ]
 }

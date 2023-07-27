@@ -34,6 +34,21 @@
       "lockoutGalaxy": "DG Mandy 0.54",
       "lockoutStart": 1690387402554,
       "lockoutTime": 132998000
+    },
+    {
+      "lockoutGalaxy": "DG Indigent 0.261",
+      "lockoutStart": 1690452481521,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Indigent 5.261",
+      "lockoutStart": 1690452490459,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Cassius Dio 0.151",
+      "lockoutStart": 1690452631073,
+      "lockoutTime": 3600000
     }
   ]
 }

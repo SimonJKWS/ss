@@ -406,6 +406,16 @@ namespace ssbot_6_cs {
             }
         }
 
+        public List<Entity> FindAdmins() {
+            var ret = new List<Entity>();
+            foreach(var ship in allShips) {
+                if(ship!.shipname!.Contains("Developer") || ship.shipname.Contains("Admin") || ship.shipname.Contains("developer") || ship.shipname.Contains("admin")
+                    || ship.name == "JeffL" || ship.name == "Blue Dwarf") {
+                    ret.Add(ship);
+                }
+            }
+            return ret;
+        }
         public Entity FindByName(string name) {
             lock(entityListLock) {
                 return allEntities.FirstOrDefault(e => e.name == name);

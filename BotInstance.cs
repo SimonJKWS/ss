@@ -117,6 +117,7 @@ namespace ssbot_6_cs {
         public List<BossScript> bossScripts = new();
         public BossScript? currentBossScript;
         private long bossScriptRescanCooldown;
+        private long adminScanCooldown;
         #endregion
         #region ===== Bot settings
         public bool doUniverseMapping = true;
@@ -1117,11 +1118,14 @@ namespace ssbot_6_cs {
                         UpdateLabel();
                         continue;
                     }
+                    // Reset frame states
                     tractorUsedThisFrame = false;
                     weaponUsedThisFrame = false;
+                    // Start update stuff
                     RefreshRenderState();
                     Stopwatch stopwatch = new Stopwatch();
                     stopwatch.Start();
+                    // Handle docking
                     var docked = IsDocked();
                     if(wasDockedLastFrame && !docked) {
                         onUndock?.Invoke();
@@ -1130,18 +1134,32 @@ namespace ssbot_6_cs {
                         onDock?.Invoke();
                         memory.UpdateAddresses();
                     }
-
+                    // Update data
                     UpdatePlayerData();
                     entityList.Update(memory, this);
                     gameChat.Update();
                     inventory.Update();
 
+                    // Scan for admins
+                    if(Program.time > adminScanCooldown) {
+                        adminScanCooldown = Program.time + 10000;
+                        var admins = entityList.FindAdmins();
+                        if(admins.Count > 0) {
+                            LogSpecial("!!! Detected an admin, pausing this bot !!!");
+                            paused = true;
+                            StopShip();
+                            LogSpecial("Detected admins: " + string.Join(", ", admins.Select(a => a.name)));
+                        }
+                    }
+
+                    // Handle system change
                     var sysName = GetCurrentSystemName();
                     if(sysName != lastLocationName) {
                         SystemChanged();
                         lastLocationName = sysName;
                     }
 
+                    // Shield tweak
                     if(!IsDocked()) {
                         if(shieldPercent < 0.8f) {
                             var regenTweak = inventory.GetItem(Program.ShieldRegenTweakGenNames);
@@ -1158,6 +1176,7 @@ namespace ssbot_6_cs {
                         ignoredDebris.Remove(item);
                     }
 
+                    // Handle bosses
                     void GetAvailableBossScript() {
                         foreach(var bossScript in bossScripts) {
                             if(bossScript.IsAvailable()) {
@@ -1174,6 +1193,7 @@ namespace ssbot_6_cs {
                         GetAvailableBossScript();
                     }
 
+                    // Do tasks/AI
                     try {
                         if(dumpLoots) {
                             BringLootsHome();
@@ -1191,6 +1211,7 @@ namespace ssbot_6_cs {
                         Program.LogException(e);
                     }
 
+                    // End
                     stopwatch.Stop();
                     UpdateLabel($"{stopwatch.ElapsedMilliseconds}ms");
                     Thread.Sleep(20);

@@ -29,6 +29,16 @@
       "lockoutGalaxy": "DG Mussid 5.480A",
       "lockoutStart": 1690386358877,
       "lockoutTime": 3529000000
+    },
+    {
+      "lockoutGalaxy": "DG Wivenhoe 0.68B",
+      "lockoutStart": 1690452549802,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Wivenhoe 3.68B",
+      "lockoutStart": 1690452555473,
+      "lockoutTime": 3600000
     }
   ]
 }
