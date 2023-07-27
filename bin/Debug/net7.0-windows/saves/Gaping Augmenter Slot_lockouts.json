@@ -46,23 +46,28 @@
       "lockoutTime": 127044000
     },
     {
-      "lockoutGalaxy": "DG Wivenhoe 0.250B",
-      "lockoutStart": 1690452451538,
+      "lockoutGalaxy": "DG Zavijava 0.242A",
+      "lockoutStart": 1690466449804,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Wivenhoe 2.250B",
-      "lockoutStart": 1690452466930,
+      "lockoutGalaxy": "DG Zavijava 3.242A",
+      "lockoutStart": 1690466505217,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Wivenhoe 0.250A",
-      "lockoutStart": 1690452600388,
+      "lockoutGalaxy": "DG Zavijava 0.242B",
+      "lockoutStart": 1690466997883,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Wivenhoe 5.250A",
-      "lockoutStart": 1690452605298,
+      "lockoutGalaxy": "DG Zavijava 5.242B",
+      "lockoutStart": 1690467006633,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zavijava 10.242",
+      "lockoutStart": 1690467006641,
       "lockoutTime": 3600000
     }
   ]

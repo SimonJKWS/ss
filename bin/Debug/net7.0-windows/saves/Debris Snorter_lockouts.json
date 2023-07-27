@@ -27,37 +27,52 @@
     },
     {
       "lockoutGalaxy": "DG Xibalba 0.44A",
-      "lockoutStart": 1690393566882,
-      "lockoutTime": 126834000
+      "lockoutStart": 1690452863297,
+      "lockoutTime": 67538000
     },
     {
-      "lockoutGalaxy": "DG Hamilton 0.48",
-      "lockoutStart": 1690452452066,
+      "lockoutGalaxy": "DG Xibalba 4.44A",
+      "lockoutStart": 1690452863954,
+      "lockoutTime": 67538000000
+    },
+    {
+      "lockoutGalaxy": "DG Xibalba 0.44B",
+      "lockoutStart": 1690453251618,
+      "lockoutTime": 67149000
+    },
+    {
+      "lockoutGalaxy": "DG Wismer 0.5",
+      "lockoutStart": 1690466390263,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Hamilton 3.48",
-      "lockoutStart": 1690452460023,
+      "lockoutGalaxy": "DG Wismer 8.5",
+      "lockoutStart": 1690467043232,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Dandelion 0.477B",
-      "lockoutStart": 1690452599531,
+      "lockoutGalaxy": "DG Golfer's Guile 0.70A",
+      "lockoutStart": 1690467298551,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Dandelion 2.477B",
-      "lockoutStart": 1690452607342,
+      "lockoutGalaxy": "DG Golfer's Guile 2.70A",
+      "lockoutStart": 1690467320682,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Dandelion 0.477A",
-      "lockoutStart": 1690452671174,
+      "lockoutGalaxy": "DG Golfer's Guile 0.70B",
+      "lockoutStart": 1690467523821,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Dandelion 2.477A",
-      "lockoutStart": 1690452676138,
+      "lockoutGalaxy": "DG Golfer's Guile 3.70B",
+      "lockoutStart": 1690467604888,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Golfer's Guile 10.70",
+      "lockoutStart": 1690467604896,
       "lockoutTime": 3600000
     }
   ]

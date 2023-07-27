@@ -410,7 +410,7 @@ namespace ssbot_6_cs {
             var ret = new List<Entity>();
             foreach(var ship in allShips) {
                 if(ship!.shipname!.Contains("Developer") || ship.shipname.Contains("Admin") || ship.shipname.Contains("developer") || ship.shipname.Contains("admin")
-                    || ship.name == "JeffL" || ship.name == "Blue Dwarf") {
+                    || ship.name == "JeffL" || ship.name == "Blue Dwarf" || ship.teamname == "admins" || ship.teamname == "Admins") {
                     ret.Add(ship);
                 }
             }
@@ -418,12 +418,12 @@ namespace ssbot_6_cs {
         }
         public Entity FindByName(string name) {
             lock(entityListLock) {
-                return allEntities.FirstOrDefault(e => e.name == name);
+                return allEntities!.FirstOrDefault(e => e.name == name)!;
             }
         }
         public Entity FindByName(string name, ref List<Entity> fromList) {
             lock(entityListLock) {
-                return fromList.FirstOrDefault(e => e.name == name);
+                return fromList!.FirstOrDefault(e => e.name == name)!;
             }
         }
         public Entity FindByPartialName(string name) {
@@ -538,6 +538,7 @@ namespace ssbot_6_cs {
                 $"Name: {entity.name}\n" +
                 $"Team: {entity.teamname}\n" +
                 $"Type: {entity.type:X}\n" +
+                $"Ship: {entity.shipname:X}\n" +
                 $"ID: {entity.id:X}\n" +
                 $"Position: {entity.position}\n" +
                 $"Distance: {entity.Distance(playerEntity!)}\n" +

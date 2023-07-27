@@ -16,23 +16,118 @@
       "lockoutTime": 297213000
     },
     {
-      "lockoutGalaxy": "DG Conrad 0.183A",
-      "lockoutStart": 1690452443098,
+      "lockoutGalaxy": "DG Etamin 3.266",
+      "lockoutStart": 1690465904981,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Conrad 2.183A",
-      "lockoutStart": 1690452453130,
+      "lockoutGalaxy": "DG Benda 0.173B",
+      "lockoutStart": 1690466151094,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Conrad 0.183B",
-      "lockoutStart": 1690452554741,
+      "lockoutGalaxy": "DG Benda 2.173B",
+      "lockoutStart": 1690466180817,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Conrad 3.183B",
-      "lockoutStart": 1690452567041,
+      "lockoutGalaxy": "DG Benda 0.173A",
+      "lockoutStart": 1690466362725,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Benda 3.173A",
+      "lockoutStart": 1690466368069,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Benda 9.173",
+      "lockoutStart": 1690466368075,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Straub 0.267",
+      "lockoutStart": 1690466551808,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Straub 5.267",
+      "lockoutStart": 1690466567927,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Forte 0.71",
+      "lockoutStart": 1690466747320,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Forte 5.71",
+      "lockoutStart": 1690466762118,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Halfoat 0.293",
+      "lockoutStart": 1690466986988,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Halfoat 5.293",
+      "lockoutStart": 1690467015270,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Dvorak 0.149A",
+      "lockoutStart": 1690467196413,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Dvorak 2.149A",
+      "lockoutStart": 1690467217207,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Dvorak 0.149B",
+      "lockoutStart": 1690467283388,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Dvorak 2.149B",
+      "lockoutStart": 1690467293806,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Dvorak 6.149",
+      "lockoutStart": 1690467293814,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Vapouris 0.238",
+      "lockoutStart": 1690467481751,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Vapouris 3.238",
+      "lockoutStart": 1690467485504,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Vapouris 0.431",
+      "lockoutStart": 1690467657026,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Vapouris 3.431",
+      "lockoutStart": 1690467672155,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Alfheim 0.523",
+      "lockoutStart": 1690467823126,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Alfheim 3.523",
+      "lockoutStart": 1690467826930,
       "lockoutTime": 3600000
     }
   ]

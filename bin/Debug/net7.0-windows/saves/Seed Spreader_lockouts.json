@@ -36,18 +36,98 @@
       "lockoutTime": 132998000
     },
     {
-      "lockoutGalaxy": "DG Indigent 0.261",
-      "lockoutStart": 1690452481521,
+      "lockoutGalaxy": "DG Biham 3.316B",
+      "lockoutStart": 1690456542522,
+      "lockoutTime": 3415000000
+    },
+    {
+      "lockoutGalaxy": "DG Tchaka 0.302B",
+      "lockoutStart": 1690465980534,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Indigent 5.261",
-      "lockoutStart": 1690452490459,
+      "lockoutGalaxy": "DG Tchaka 9.302B",
+      "lockoutStart": 1690465986492,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Cassius Dio 0.151",
-      "lockoutStart": 1690452631073,
+      "lockoutGalaxy": "DG Tchaka 0.302A",
+      "lockoutStart": 1690466130180,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tchaka 2.302A",
+      "lockoutStart": 1690466133632,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tchaka 13.302",
+      "lockoutStart": 1690466133640,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Nelro 0.61C",
+      "lockoutStart": 1690466279700,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Nelro 2.61C",
+      "lockoutStart": 1690466287222,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Nelro 10.61",
+      "lockoutStart": 1690466287231,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Straub 0.163A",
+      "lockoutStart": 1690466663001,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Straub 3.163A",
+      "lockoutStart": 1690466680140,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Straub 0.163B",
+      "lockoutStart": 1690467005519,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Straub 6.163B",
+      "lockoutStart": 1690467009149,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Straub 11.163",
+      "lockoutStart": 1690467009157,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Baade's Galaxy A 0.203A",
+      "lockoutStart": 1690467442807,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Baade's Galaxy A 3.203A",
+      "lockoutStart": 1690467479149,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Baade's Galaxy A 0.203B",
+      "lockoutStart": 1690467865228,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Baade's Galaxy A 3.203B",
+      "lockoutStart": 1690467892353,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Baade's Galaxy A 9.203",
+      "lockoutStart": 1690467892362,
       "lockoutTime": 3600000
     }
   ]

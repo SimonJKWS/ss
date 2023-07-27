@@ -41,23 +41,178 @@
       "lockoutTime": 137964000000
     },
     {
-      "lockoutGalaxy": "DG Conrad 0.212",
-      "lockoutStart": 1690452487759,
+      "lockoutGalaxy": "DG Kared 0.9C",
+      "lockoutStart": 1690456438350,
+      "lockoutTime": 63963000
+    },
+    {
+      "lockoutGalaxy": "DG Kared 2.9C",
+      "lockoutStart": 1690456438351,
+      "lockoutTime": 63963000000
+    },
+    {
+      "lockoutGalaxy": "DG Mandy 0.54",
+      "lockoutStart": 1690458897550,
+      "lockoutTime": 61504000
+    },
+    {
+      "lockoutGalaxy": "DG Kared 0.9A",
+      "lockoutStart": 1690461372542,
+      "lockoutTime": 59029000
+    },
+    {
+      "lockoutGalaxy": "DG Kared 4.9A",
+      "lockoutStart": 1690461372543,
+      "lockoutTime": 59029000000
+    },
+    {
+      "lockoutGalaxy": "DG Kared 0.9B",
+      "lockoutStart": 1690461437638,
+      "lockoutTime": 58964000
+    },
+    {
+      "lockoutGalaxy": "DG Kared 2.9B",
+      "lockoutStart": 1690461437639,
+      "lockoutTime": 58964000000
+    },
+    {
+      "lockoutGalaxy": "DG Risha 0.120A",
+      "lockoutStart": 1690466038124,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Conrad 6.212",
-      "lockoutStart": 1690452498019,
+      "lockoutGalaxy": "DG Risha 2.120A",
+      "lockoutStart": 1690466056143,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Mussid 0.64A",
-      "lockoutStart": 1690452686379,
+      "lockoutGalaxy": "DG Risha 0.120B",
+      "lockoutStart": 1690466124234,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Mussid 4.64A",
-      "lockoutStart": 1690452707656,
+      "lockoutGalaxy": "DG Risha 2.120B",
+      "lockoutStart": 1690466130527,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Risha 6.120",
+      "lockoutStart": 1690466130535,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Broderick 0.31",
+      "lockoutStart": 1690466427581,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Broderick 6.31",
+      "lockoutStart": 1690466440931,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Wivenhoe 0.250B",
+      "lockoutStart": 1690466598848,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Wivenhoe 2.250B",
+      "lockoutStart": 1690466602532,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Wivenhoe 0.250A",
+      "lockoutStart": 1690466767594,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Wivenhoe 5.250A",
+      "lockoutStart": 1690466778185,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Wivenhoe 9.250",
+      "lockoutStart": 1690466778193,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Sturgeon 0.496",
+      "lockoutStart": 1690466945853,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Sturgeon 5.496",
+      "lockoutStart": 1690466954523,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Dandelion 0.477B",
+      "lockoutStart": 1690467097122,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Dandelion 2.477B",
+      "lockoutStart": 1690467113310,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Dandelion 0.477A",
+      "lockoutStart": 1690467193178,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Dandelion 2.477A",
+      "lockoutStart": 1690467203010,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Dandelion 6.477",
+      "lockoutStart": 1690467203018,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Hamilton 0.48",
+      "lockoutStart": 1690467350142,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Hamilton 3.48",
+      "lockoutStart": 1690467379136,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Hamilton 0.113B",
+      "lockoutStart": 1690467563059,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Hamilton 3.113B",
+      "lockoutStart": 1690467563247,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Hamilton 0.113A",
+      "lockoutStart": 1690467700148,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Hamilton 3.113A",
+      "lockoutStart": 1690467715048,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Hamilton 9.113",
+      "lockoutStart": 1690467715055,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Conrad 0.183B",
+      "lockoutStart": 1690467845521,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Conrad 3.183B",
+      "lockoutStart": 1690467857326,
       "lockoutTime": 3600000
     }
   ]

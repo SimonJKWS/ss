@@ -16,19 +16,134 @@
       "lockoutTime": 138528000
     },
     {
-      "lockoutGalaxy": "DG Broderick 0.31",
-      "lockoutStart": 1690452503770,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Broderick 6.31",
-      "lockoutStart": 1690452505871,
-      "lockoutTime": 3600000
-    },
-    {
       "lockoutGalaxy": "DG Mandy 0.54",
       "lockoutStart": 1690452686439,
       "lockoutTime": 67715000
+    },
+    {
+      "lockoutGalaxy": "DG Kared 0.9C",
+      "lockoutStart": 1690452846989,
+      "lockoutTime": 67554000
+    },
+    {
+      "lockoutGalaxy": "DG Tchaka 9.302B",
+      "lockoutStart": 1690462249340,
+      "lockoutTime": 3600000000
+    },
+    {
+      "lockoutGalaxy": "DG Phrixus 5.140A",
+      "lockoutStart": 1690465908983,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Phrixus 11.140",
+      "lockoutStart": 1690465908990,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Khmunu 0.17",
+      "lockoutStart": 1690466222713,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Khmunu 7.17",
+      "lockoutStart": 1690466240621,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Erutio 0.308",
+      "lockoutStart": 1690466512091,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Erutio 6.308",
+      "lockoutStart": 1690466522118,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Erutio 0.483A",
+      "lockoutStart": 1690466633434,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Erutio 2.483A",
+      "lockoutStart": 1690466649327,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Erutio 0.483B",
+      "lockoutStart": 1690466744738,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Erutio 2.483B",
+      "lockoutStart": 1690466769417,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Erutio 6.483",
+      "lockoutStart": 1690466769423,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Groombridge 43 0.208A",
+      "lockoutStart": 1690467109615,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Groombridge 43 4.208A",
+      "lockoutStart": 1690467128202,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Groombridge 43 12.208",
+      "lockoutStart": 1690467128209,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Sharina 0.240A",
+      "lockoutStart": 1690467278903,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Sharina 3.240A",
+      "lockoutStart": 1690467315137,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Sharina 13.240",
+      "lockoutStart": 1690467315146,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Obbler 0.282A",
+      "lockoutStart": 1690467546070,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Obbler 4.282A",
+      "lockoutStart": 1690467568605,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Obbler 12.282",
+      "lockoutStart": 1690467568614,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Obbler 0.296A",
+      "lockoutStart": 1690467685160,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Obbler 2.296A",
+      "lockoutStart": 1690467703633,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Obbler 11.296",
+      "lockoutStart": 1690467703642,
+      "lockoutTime": 3600000
     }
   ]
 }
