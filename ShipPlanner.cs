@@ -1,4 +1,6 @@
-﻿namespace ssbot_6_cs {
+﻿using System.Text.RegularExpressions;
+
+namespace ssbot_6_cs {
     internal static class ShipPlanner {
         public struct StatGroup {
             public double shield;
@@ -57,6 +59,7 @@
             }
 
             public static MultiplierGroup operator +(MultiplierGroup a, MultiplierGroup b) {
+                if(b == null) return a;
                 return new MultiplierGroup {
                     shield = a.shield + b.shield,
                     energy = a.energy + b.energy,
@@ -82,6 +85,31 @@
                 };
             }
 
+            public static MultiplierGroup Parse(string modifiers) {
+                MultiplierGroup ret = new();
+                const string regex = @"([A-Za-z\s]+)([+-]?\d+)%";
+                var matches = Regex.Matches(modifiers, regex);
+                foreach(Match match in matches) {
+                    string text = match.Groups[1].Value.Trim();
+                    float number = float.Parse(match.Groups[2].Value) / 100;
+
+                    if(text == "Shield Max") ret.shield = number;
+                    else if(text == "Energy Max") ret.energy = number;
+                    else if(text == "Electric Tempering") ret.energyCostMultiplier = number;
+                    else if(text == "Rate of Fire") ret.rateOfFire = number;
+                    else if(text == "Range") ret.range = number;
+                    else if(text == "Hostility") ret.hostility = number;
+                    else if(text == "Resistance to Damage") ret.resistances = number;
+                    else if(text == "Shield Recovery") ret.shieldRegen = number;
+                    else if(text == "Energy Charge") ret.energyRegen = number;
+                    else if(text == "Damage") ret.damage = number;
+                    else if(text == "Critical Chance") ret.critChance = number;
+                    else if(text == "Critical Damage") ret.critDamage = number;
+                    //else
+                    //    Program.Log(text + "/" + number);
+                }
+                return ret;
+            }
         }
 
 
@@ -142,9 +170,9 @@
                 stats.energyRegen = energy.regen;
                 stats.passiveEnergyDrain = shield.elec + charger!.elec;
                 stats.energyCostMultiplier = 1;
-                stats.weapon1 = weapon1!.weaponStats;
-                stats.weapon2 = weapon2!.weaponStats;
-                stats.weapon3 = weapon3!.weaponStats;
+                //stats.weapon1 = weapon1!.weaponStats;
+                //stats.weapon2 = weapon2!.weaponStats;
+                //stats.weapon3 = weapon3!.weaponStats;
             }
             public void ApplyMultipliers() {
                 totalMultipliers.Apply(this);
@@ -238,7 +266,7 @@
 
                                                                     double score = build.GetBuildScore();
 
-                                                                    if(ret.Count == 0 && score > ret.Last().score) {
+                                                                    if(ret.Count == 0 || score > ret.Last().score) {
                                                                         ret.Add(new BuildScore { build = build, score = score });
                                                                     }
                                                                 }
@@ -359,13 +387,195 @@
                 }
             }
         };
-        public static List<ShieldData> shields = new();
-        public static List<EnergyData> energies = new();
-        public static List<EngineData> engines = new();
-        public static List<CapacitorData> capacitors = new();
-        public static List<ChargerData> chargers = new();
-        public static List<RadarData> radars = new();
-        public static List<CloakData> cloaks = new();
-        public static List<AugmenterData> augmenters = new();
+        public static List<ShieldData> shields = new() {
+            new() {
+                name = "Lunarian Destructor Shield",
+                bank = 95100,
+                regen = 1004,
+                size = 156,
+                elec = 87,
+                multiplierGroup = new() {
+                    damage = 0.1f
+                }
+            },
+            new() {
+                name = "Mini Moe Mail",
+                bank = 85300,
+                regen = 1355,
+                size = 275,
+                elec = 19,
+                multiplierGroup = new() {
+                    damage = 0.05f,
+                    rateOfFire = 0.15f
+                }
+            },
+            new() {
+                name = "UrQa Qa'Uka Juju",
+                bank = 118000,
+                regen = 1244,
+                size = 306,
+                elec = 117,
+                multiplierGroup = new() {
+                    rateOfFire = 0.3f
+                }
+            },
+            new() {
+                name = "Wondrous Fortified Discrete Matrix",
+                bank = 101000,
+                regen = 1593,
+                size = 266,
+                elec = 132,
+                multiplierGroup = new() {
+                    energyCostMultiplier = 0.1f,
+                    damage = 0.1f,
+                    rateOfFire = 0.25f
+                }
+            }
+        };
+        public static List<EnergyData> energies = new() {
+            new() {
+                name = "Amped Zeus Olympios Energy",
+                bank = 14800,
+                regen = 1043,
+                size = 1071,
+                multiplierGroup = new() {
+                    energyCostMultiplier = -0.12f
+                }
+            }
+        };
+        public static List<EngineData> engines = new() {
+            new() {
+                name = "Placeholder"
+            }
+        };
+        public static List<CapacitorData> capacitors = new() {
+            new() {
+                name = "Placeholder"
+            }
+        };
+        public static List<ChargerData> chargers = new() { new() { name = "Placeholder" } };
+        public static List<RadarData> radars = new() { new() { name = "Placeholder" } };
+        public static List<CloakData> cloaks = new() { new() { name = "Placeholder" } };
+        public static List<AugmenterData> augmenters = new() {
+            new() {
+                name = "Selenite Augmenter",
+                tech = 22,
+                multiplierGroup = new() {
+                    shield = 1,
+                    energyCostMultiplier = -0.38f,
+                    rateOfFire = 1.3f,
+                    range = 0.7f,
+                }
+            },
+            new() {
+                name = "Rhea+ Augmenter",
+                tech = 22,
+                multiplierGroup = new() {
+                    shield = 0.74f,
+                    energyCostMultiplier = -0.48f
+                }
+            },
+            new() {
+                name = "Qa'ik Vazuk Akk'oj",
+                tech = 22,
+                multiplierGroup = new() {
+                    shield = 1.5f,
+                    energyCostMultiplier = 0.2f,
+                    rateOfFire = 1.3f
+                }
+            },
+            new() {
+                name = "Qa'ik Urk'qii Akk'oj",
+                tech = 22,
+                multiplierGroup = new() {
+                    shieldRegen = 0.55f,
+                    damage = 1.55f,
+                    resistances = 0.35f,
+                    critChance = 0.2f,
+                    critDamage = 1.6f
+                }
+            },
+            new() {
+                name = "Qa'ik Banu Akk'oj",
+                tech = 22,
+                multiplierGroup = new() {
+                    shield = 1.6f,
+                    shieldRegen = 1.6f,
+                    damage = 1.35f,
+                    rateOfFire = 1.35f,
+                    range = 2f
+                }
+            },
+            new() {
+                name = "Perilous Augmenter",
+                tech = 22,
+                multiplierGroup = new() {
+                    shield = 2.3f,
+                    energyCostMultiplier = 0.45f,
+                    rateOfFire = 1.7f,
+                    range = 1.4f,
+                    resistances = 0.27f
+                }
+            },
+            new() {
+                name = "Ohm Augmenter",
+                tech = 22,
+                multiplierGroup = new() {
+                    energy = 1.6f,
+                    energyCostMultiplier = 0.6f,
+                    range = 0.8f,
+                    resistances = 0.4f,
+                }
+            },
+            new() {
+                name = "Lunarian Augmenter",
+                tech = 22,
+                multiplierGroup = new() {
+                    shield = 1.65f,
+                    energyCostMultiplier = 0.5f,
+                    range = 0.6f,
+                    rateOfFire = 1.8f
+                }
+            },
+            new() {
+                name = "Grand Navigator's Offensive Augmenter",
+                tech = 22,
+                multiplierGroup = new() {
+                    shield = 1.65f,
+                    energy = 2f,
+                    energyCostMultiplier = -0.16f,
+                    range = 0.3f,
+                    rateOfFire = 1.7f,
+                    resistances = 0.1f
+                }
+            },
+            new() {
+                name = "Grand Moff Augmenter",
+                tech = 22,
+                multiplierGroup = new() {
+                    shield = 1.7f,
+                    energyCostMultiplier = 0.5f,
+                    rateOfFire = 1.7f,
+                    range = 0.4f,
+                    resistances = 0.32f,
+                    hostility = 2f,
+                }
+            },
+            new() {
+                name = "Faded Delquadrikamdon Augmenter",
+                tech = 22,
+                multiplierGroup = new() {
+                    shield = 0.45f,
+                    energyRegen = 0.5f,
+                    damage = 0.7f,
+                    range = 0.5f
+                }
+            },
+            new() {
+                name = "Adamantiumized Delquadrikamdon Augmenter",
+                tech = 22,
+
+            }
+        };
     }
 }
