@@ -27,41 +27,41 @@ namespace ssbot_6_cs {
         }
 
         #region POINTERS and OFFSETS
-        public const int GUI_BASE = 0x00699CFC;
-        public const int INVENTORY_WINDOW_BASE = 0x006EE074;
+        public const int GUI_BASE = 0x006A7D98;
+        public const int INVENTORY_WINDOW_BASE = 0x006FF184;
         // == Main ==
-        public MemoryAddress playerData = new(0x699DF8, 0x0);
+        public MemoryAddress playerData = new(0x6A7E70, 0x0);
         public MemoryAddress credits = new(0x6A7EC8, 0x0);
-        public MemoryAddress renderState = new(0x699C80, 0x0);
-        public MemoryAddress isDocked = new(0x77383B, 0x0);
-        public MemoryAddress dockedAt = new(0x0066C7F4, new List<int> { 0x0, 0x8, 0x4, 0x9C }, 0x0);
+        public MemoryAddress renderState = new(0x6A7CE0, 0x0);
+        public MemoryAddress isDocked = new(0x6FAFF0, 0x0);
+        public MemoryAddress dockedAt = new(0x0067A814, new List<int> { 0x0, 0x8, 0x4, 0x9C }, 0x0);
         public MemoryAddress guiStart = new(GUI_BASE, new List<int> { 0x38, 0x20 }, 0x0);
         // == Objects ==
-        public MemoryAddress object_list_first = new(0x75E794, 0x0);
-        public MemoryAddress object_list_last = new(0x75E794 + 0x4, 0x0);
+        public MemoryAddress object_list_first = new(0x770A50, 0x0);
+        public MemoryAddress object_list_last = new(0x770A50 + 0x4, 0x0);
         // == Target ==
-        public MemoryAddress selectedTarget1 = new(0x699E64, 0x0);
-        public MemoryAddress selectedTarget2 = new(0x699E64, 0x0);
+        public MemoryAddress selectedTarget1 = new(0x6A7EDC, 0x0);
+        public MemoryAddress selectedTarget2 = new(0x6A7EDC, 0x0);
         // == Weapon ==
         public MemoryAddress selectedWeaponRange = new(GUI_BASE, new List<int> { 0x38, 0x4, 0x0, 0x4, 0x20, 0xC, 0xC, 0x640 }, 0x0);
-        public MemoryAddress selectedWeaponID = new(0x66C344, 0x0);
+        public MemoryAddress selectedWeaponID = new(0x6A7EA8, 0x0);
         // == Autopilot ==
-        public MemoryAddress autopilotOn = new(0x699DE8, 0x0);
-        public MemoryAddress autopilotPosX = new(0x7738F0 + 0x0, 0x0);
-        public MemoryAddress autopilotPosY = new(0x7738F0 + 0x4, 0x0);
-        public MemoryAddress autopilotTargetEntityID = new(0x7738E4, 0x0);
+        public MemoryAddress autopilotOn = new(0x6A7E68, 0x0);
+        public MemoryAddress autopilotPosX = new(0x785BC8 + 0x0, 0x0);
+        public MemoryAddress autopilotPosY = new(0x785BC8 + 0x4, 0x0);
+        public MemoryAddress autopilotTargetEntityID = new(0x785BC8-14, 0x0);
         // == Input ==
-        public MemoryAddress hotkey0itemID1 = new(0x006EE0D4, new List<int> { 0x4, 0, 0x8, 0, 0x18 }, 0x0);
-        public MemoryAddress hotkey0itemID2 = new(0x006EE0D4, new List<int> { 0x4, 0, 0x8, 0, 0x14 }, 0x0);
-        public MemoryAddress input_spacebar = new(0x699E80, 0x0);
-        public MemoryAddress input_shipStopped = new(0x77383A, 0x0);
+        public MemoryAddress hotkey0itemID1 = new(0x006FF1E4, new List<int> { 0x4, 0, 0x8, 0, 0x18 }, 0x0);
+        public MemoryAddress hotkey0itemID2 = new(0x006FF1E4, new List<int> { 0x4, 0, 0x8, 0, 0x14 }, 0x0);
+        public MemoryAddress input_spacebar = new(0x785B04, 0x0);
+        public MemoryAddress input_shipStopped = new(0x6A7F2C, 0x0);
         // == Chat ==
         public MemoryAddress chatMessageListBegin = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x8, 0xC, 0, 0x570, 0x10 }, 0);
         public MemoryAddress chatMessageListEnd = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x8, 0xC, 0, 0x570, 0x14 }, 0);
         // == Location ==
-        public MemoryAddress currentSystemID = new(0x6EDFE0, 0x0);
-        public MemoryAddress currentSystemName = new(0x6EDFE4, 0x0);
-        public MemoryAddress currentSystemDF = new(0x6EE010, 0x0);
+        public MemoryAddress currentSystemID = new(0x6FF0F0, 0x0);
+        public MemoryAddress currentSystemName = new(0x6FF0F4, 0x0);
+        public MemoryAddress currentSystemDF = new(0x6FF120, 0x0);
         public MemoryAddress currentSystemLayer = new(GUI_BASE, new List<int> { 0x38, 0x0, 0x20, 0x24, 0xC, 0x8, 0xC, 0x28, 0x608, 0x0 }, 0x9C);
         // == GUI ==
         public MemoryAddress inventoryWindowPosition = new(INVENTORY_WINDOW_BASE, new List<int> { 0x48, 0x0, 0x8, 0xC, 0x38 }, 0x0);
@@ -83,42 +83,42 @@ namespace ssbot_6_cs {
             // === Entity
             public const int entity_type = 0x8;
             public const int entity_id = 0x1C;
-            public const int entity_name = 0x25C;
-            public const int entity_teamname = 0x480;
-            public const int entity_shipname = 0x884;
-            public const int entity_shiptype = 0x89C;
+            public const int entity_name = 0x264;
+            public const int entity_teamname = 0x488;
+            public const int entity_shipname = 0x88C;
+            public const int entity_shiptype = 0x8A4;
 
-            public const int entity_posx = 0x280;
-            public const int entity_posx2 = 0x2C8;
-            public const int entity_posy = 0x288;
-            public const int entity_posy2 = 0x2D0;
-            public const int entity_velocityx = 0x2D8;
-            public const int entity_velocityy = 0x2D8 + 0x8;
-            public const int entity_rotation = 0x2F0;
+            public const int entity_posx = 0x288;
+            public const int entity_posx2 = 0x2D0;
+            public const int entity_posy = 0x290;
+            public const int entity_posy2 = 0x2D8;
+            public const int entity_velocityx = 0x2E0;
+            public const int entity_velocityy = 0x2E0 + 0x8;
+            public const int entity_rotation = 0x2F8;
             public const int entity_rotation2 = 0x110;
-            public const int entity_speed = 0x2E8;
-            public const int entity_speedMax = 0x908;
+            public const int entity_speed = 0x2F0;
+            public const int entity_speedMax = 0x910;
 
             public const int entity_isVisible = 0xE8;
             public const int entity_isTractored = 0x190;
-            public const int entity_stasisType = 0x4D3;
+            public const int entity_stasisType = 0x4DB;
 
-            public const int entity_inventory = 0x448;
-            public const int entity_size = 0x302;
-            public const int entity_hullUsed = 0x450;
-            public const int entity_hullMax = 0x580;
+            public const int entity_inventory = 0x450;
+            public const int entity_size = 0x30A;
+            public const int entity_hullUsed = 0x458;
+            public const int entity_hullMax = 0x588;
 
-            public const int entity_level = 0x874;
-            public const int entity_droneLevel = 0x8F8;
-            public const int entity_owner = 0x8FC;
+            public const int entity_level = 0x87C;
+            public const int entity_droneLevel = 0x900;
+            public const int entity_owner = 0x904;
 
-            public const int entity_shield = 0x530;
-            public const int entity_shieldRegen = 0x478;
-            public const int entity_shieldMax = 0x578;
+            public const int entity_shield = 0x538;
+            public const int entity_shieldRegen = 0x480;
+            public const int entity_shieldMax = 0x580;
 
-            public const int entity_energy = 0x538;
-            public const int entity_energyRegen = 0x470;
-            public const int entity_energyMax = 0x584;
+            public const int entity_energy = 0x540;
+            public const int entity_energyRegen = 0x478;
+            public const int entity_energyMax = 0x58C;
             // === Chat
             public const int chat_tab = 0x0;
             public const int chat_message = 0x18;

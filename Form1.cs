@@ -296,40 +296,18 @@ namespace ssbot_6_cs {
 
         private void button_test_Click(object sender, EventArgs e) {
             lock(Program.bots) {
-                //foreach(var bot in Program.bots) {
-                //    bot.SetAI<AI_Explore>();
-                //}
+                ShipPlanner.score_dps = 100f;
+                ShipPlanner.score_shield = 0.01f;
+                var builds = ShipPlanner.GetBestBuilds();
+                Program.Log("builds: " + builds.Count);
+                Program.Log("a");
+                //ShipPlanner.score_dps = 1000;
+                //ShipPlanner.score_shield = 0.01f;
+                //ShipPlanner.score_resist = 0.01f;
 
-                //foreach(var bot in Program.bots) {
-                //    bot.SetAI<AI_Prospector>();
-                //}
+                //var test = ShipPlanner.GetBestBuilds();
 
-                foreach(var bot in Program.bots) {
-                    var ai = bot.SetAI<AI_DG>();
-                    ai.dgClearMode = AI_DG.DgClearMode.Fast;
-                    bot.SetCombatAI<CombatAI_FC>();
-                }
-
-                //var ai = Program.bots[0].SetAI<AI_Prospector>();
-
-                //Program.bots[0].SetAI<AI_Test>();
-
-                //lock(Program.bots[0].entityList.entityListLock) {
-                //    foreach(var item in Program.bots[0].entityList.wormholes) {
-                //        Program.Log(item.name + " - " + item.IsGateLocked);
-                //    }
-                //}
-                // Program.bots[0].gameChat.ReReadForDebug();
-                //Program.bots[0].inventory.Update();
-                //var targetEntity = Program.bots[0].entityList.GetEntityByID(Program.bots[0].GetSelectedTargetID());
-
-                //lock(Program.bots[0].entityList.entityListLock) {
-                //    var botForward = Program.bots[0].playerEntity.Forward();
-                //    var directionToTarget = (Program.bots[0].playerEntity.position - targetEntity.position).normalized;
-                //    var dot = Vector2.Dot(botForward, directionToTarget);
-
-                //    Program.Log(dot.ToString("F4"));
-                //}
+                //Program.Log("finished");
             }
         }
 
