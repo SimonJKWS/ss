@@ -31,7 +31,7 @@ namespace ssbot_6_cs {
         public const int INVENTORY_WINDOW_BASE = 0x006EE074;
         // == Main ==
         public MemoryAddress playerData = new(0x699DF8, 0x0);
-        public MemoryAddress credits = new(0x699E50, 0x0);
+        public MemoryAddress credits = new(0x6A7EC8, 0x0);
         public MemoryAddress renderState = new(0x699C80, 0x0);
         public MemoryAddress isDocked = new(0x77383B, 0x0);
         public MemoryAddress dockedAt = new(0x0066C7F4, new List<int> { 0x0, 0x8, 0x4, 0x9C }, 0x0);
