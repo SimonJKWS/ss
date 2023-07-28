@@ -8,18 +8,17 @@ using System.Threading.Tasks;
 namespace ssbot_6_cs {
     internal class Entity {
         public static class EntityTypes {
-            public const ushort ship = 0x5f84;
-            public const ushort planet = 0x90a0;
-            public const ushort star = 0xb34c;
-            public const ushort moon = 0x462c;
-            public const ushort asteroid = 0x322C;
-            public const ushort wormhole = 0x4a28;
-            public const ushort credits = 0x3540;
-            public const ushort drone = 0x4680;
-            public const ushort debris = 0x3538;
-            public const ushort augmenter = 0x3530;
-            public const ushort playerbase = 0x63d4;
-            public const ushort aibase = 0x5224;
+              public const ushort planet = 0x72AC;
+            public const ushort star = 0x6E64;
+            public const ushort moon = 0x3D40;
+            public const ushort asteroid = 0x2B08;
+            public const ushort wormhole = 0x00C8;
+            public const ushort credits = 0x2E1C;
+            public const ushort drone = 0x3D94;
+            public const ushort debris = 0x2E14;
+            public const ushort augmenter = 0x2E0C;
+            public const ushort playerbase = 0x5710;
+            public const ushort aibase = 0xC86C;
         }
         public bool isValid;
         public nint baseAddress;
