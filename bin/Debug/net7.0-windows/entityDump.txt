@@ -1,10 +1,825 @@
-===== 28217928 =====
-Name: Dark Sun
+===== 2D81DC30 =====
+Name: Sticky White Liquid
+Team: Trawlers
+Type: 5F84
+Ship: Earthforce Dreadnought
+ID: 7CBB24D
+Position: (-753.5874, 452.76575)
+Distance: 3963.6409
+Visible: True
+Tractored: False
+Irradiated: False
+===== 26C29D70 =====
+Name: Wormhole to Gunn
 Team: 
-Type: B34C
-ID: F25B
-Position: (-570.65265, -768.6085)
-Distance: 1135.4482
+Type: 4A28
+Ship: 
+ID: 9129
+Position: (1465, -1324)
+Distance: 4048.8218
 Visible: True
 Tractored: False
 Irradiated: True
+===== 26C25E00 =====
+Name: Wormhole to Caldorl
+Team: 
+Type: 4A28
+Ship: 
+ID: 912C
+Position: (-1369, 985)
+Distance: 4272.9463
+Visible: True
+Tractored: False
+Irradiated: True
+===== 1C466160 =====
+Name: Hell
+Team: 
+Type: 90A0
+Ship: 
+ID: A380
+Position: (723.76404, 59.164)
+Distance: 3129.2644
+Visible: True
+Tractored: False
+Irradiated: True
+===== 1C461228 =====
+Name: Brown Dwarf (Y1 class)
+Team: 
+Type: B34C
+Ship: 
+ID: A381
+Position: (685, 494)
+Distance: 2819.9407
+Visible: True
+Tractored: False
+Irradiated: True
+===== 2CEBFD18 =====
+Name: Feez
+Team: 
+Type: 5224
+Ship: 
+ID: A382
+Position: (51, -403)
+Distance: 3911.4536
+Visible: True
+Tractored: False
+Irradiated: True
+===== 2CEC5768 =====
+Name: Storms End
+Team: 
+Type: 5224
+Ship: 
+ID: A383
+Position: (2818, 2644)
+Distance: 230.76704
+Visible: True
+Tractored: False
+Irradiated: True
+===== 1C461CB8 =====
+Name: Sun (White Dwarf)
+Team: 
+Type: B34C
+Ship: 
+ID: A384
+Position: (-3349, 3970)
+Distance: 6115.7114
+Visible: True
+Tractored: False
+Irradiated: True
+===== 1C466BF0 =====
+Name: Picarde
+Team: 
+Type: 90A0
+Ship: 
+ID: A385
+Position: (-3811.3638, 3385.8828)
+Distance: 6466.4653
+Visible: True
+Tractored: False
+Irradiated: True
+===== 1C464C40 =====
+Name: Polven
+Team: 
+Type: 90A0
+Ship: 
+ID: A386
+Position: (-2607.9175, 4379.826)
+Distance: 5518.37
+Visible: True
+Tractored: False
+Irradiated: True
+===== 1C467680 =====
+Name: Skeede
+Team: 
+Type: 90A0
+Ship: 
+ID: A387
+Position: (-4102.0283, 5497.3115)
+Distance: 7318.902
+Visible: True
+Tractored: False
+Irradiated: True
+===== 1C462200 =====
+Name: Tinnumex
+Team: 
+Type: 462C
+Ship: 
+ID: A388
+Position: (-4027.9133, 5235.9194)
+Distance: 7149.245
+Visible: True
+Tractored: False
+Irradiated: True
+===== 1C4656D0 =====
+Name: Horse
+Team: 
+Type: 462C
+Ship: 
+ID: A389
+Position: (-3761.7944, 5579.4673)
+Distance: 7043.369
+Visible: True
+Tractored: False
+Irradiated: True
+===== 1C4666A8 =====
+Name: Parlay
+Team: 
+Type: 462C
+Ship: 
+ID: A38A
+Position: (-4490.7646, 5585.0566)
+Distance: 7710.5635
+Visible: True
+Tractored: False
+Irradiated: True
+===== 1C467BC8 =====
+Name: Chill
+Team: 
+Type: 90A0
+Ship: 
+ID: A38B
+Position: (-4621.7617, 1687.9949)
+Distance: 7276.789
+Visible: True
+Tractored: False
+Irradiated: True
+===== 1C460798 =====
+Name: Ilda
+Team: 
+Type: 462C
+Ship: 
+ID: A38C
+Position: (-4555.7334, 1453.6976)
+Distance: 7243.367
+Visible: True
+Tractored: False
+Irradiated: True
+===== 1C460CE0 =====
+Name: Mint Gum
+Team: 
+Type: 90A0
+Ship: 
+ID: A38D
+Position: (-317.8723, 3776.0718)
+Distance: 3162.6462
+Visible: True
+Tractored: False
+Irradiated: True
+===== 1C462C90 =====
+Name: Syntax
+Team: 
+Type: 462C
+Ship: 
+ID: A38E
+Position: (-300.52032, 4055.4888)
+Distance: 3264.651
+Visible: True
+Tractored: False
+Irradiated: True
+===== 1C4631D8 =====
+Name: Dogsled
+Team: 
+Type: 90A0
+Ship: 
+ID: A38F
+Position: (-5275.5537, 7995.0693)
+Distance: 9569.865
+Visible: True
+Tractored: False
+Irradiated: True
+===== 1C463720 =====
+Name: Shern
+Team: 
+Type: 462C
+Ship: 
+ID: A390
+Position: (-5365.6836, 8157.4775)
+Distance: 9736.617
+Visible: False
+Tractored: False
+Irradiated: True
+===== 1C463C68 =====
+Name: Taco
+Team: 
+Type: 462C
+Ship: 
+ID: A391
+Position: (-5518.9746, 7976.43)
+Distance: 9760.875
+Visible: False
+Tractored: False
+Irradiated: True
+===== 1AFA72C8 =====
+Name: Tanjang
+Team: 
+Type: 462C
+Ship: 
+ID: A392
+Position: (-5514.0005, 7835.6504)
+Distance: 9679.317
+Visible: False
+Tractored: False
+Irradiated: True
+===== 1AFA7D58 =====
+Name: Juto
+Team: 
+Type: 462C
+Ship: 
+ID: A393
+Position: (-5620.051, 8115.296)
+Distance: 9922.186
+Visible: False
+Tractored: False
+Irradiated: True
+===== 2CEC6070 =====
+Name: Earthforce Receiving Station 2
+Team: 
+Type: 5224
+Ship: 
+ID: A394
+Position: (-2959, 1506)
+Distance: 5660.704
+Visible: True
+Tractored: False
+Irradiated: True
+===== 1AFA5DA8 =====
+Name: Sun (K class)
+Team: 
+Type: B34C
+Ship: 
+ID: A395
+Position: (-3467.9404, 4347.0312)
+Distance: 6327.3867
+Visible: True
+Tractored: False
+Irradiated: True
+===== 26C254F0 =====
+Name: 
+Team: 
+Type: A7A0
+Ship: 
+ID: A396
+Position: (0, 0)
+Distance: 3651.7258
+Visible: True
+Tractored: False
+Irradiated: True
+===== 26C26B98 =====
+Name: 
+Team: 
+Type: A7A0
+Ship: 
+ID: A397
+Position: (0, 0)
+Distance: 3651.7258
+Visible: True
+Tractored: False
+Irradiated: True
+===== 26C2B8A0 =====
+Name: 
+Team: 
+Type: A7A0
+Ship: 
+ID: A398
+Position: (0, 0)
+Distance: 3651.7258
+Visible: True
+Tractored: False
+Irradiated: True
+===== 26C2AB08 =====
+Name: Wormhole to DG Pentheus 4.176
+Team: 
+Type: 4A28
+Ship: 
+ID: 139AD
+Position: (-3075, 3996)
+Distance: 5855.728
+Visible: True
+Tractored: False
+Irradiated: True
+===== 246C5960 =====
+Name: 
+Team: 
+Type: 3AF0
+Ship: 
+ID: 139AE
+Position: (-3174, 4071)
+Distance: 5970.279
+Visible: False
+Tractored: False
+Irradiated: True
+===== 26C28FD8 =====
+Name: Wormhole to DG Pentheus 10.501
+Team: 
+Type: 4A28
+Ship: 
+ID: 1C2E6
+Position: (-3726, 4150)
+Distance: 6524.6265
+Visible: True
+Tractored: False
+Irradiated: True
+===== 26C26710 =====
+Name: Wormhole to Juxtaposition P5C6-E
+Team: 
+Type: 4A28
+Ship: 
+ID: 1D900
+Position: (-3893, 3616)
+Distance: 6580.369
+Visible: True
+Tractored: False
+Irradiated: True
+===== 2A2DCCF8 =====
+Name: 
+Team: 
+Type: 3AF0
+Ship: 
+ID: 1D901
+Position: (-3862, 3663)
+Distance: 6557.5
+Visible: False
+Tractored: False
+Irradiated: True
+===== 1B545258 =====
+Name: Zavior
+Team: Twisted Fates
+Type: 5F84
+Ship: Space Blue Alpha Advanced x1
+ID: 63C7E
+Position: (1465, -1324)
+Distance: 4048.8218
+Visible: False
+Tractored: False
+Irradiated: False
+===== 2D820450 =====
+Name: Shake The Bushes
+Team: Earth Force Logistics
+Type: 5F84
+Ship: Reconditioned Massif II
+ID: 4656C99
+Position: (-1408.1726, 940.7109)
+Distance: 4325.7803
+Visible: True
+Tractored: False
+Irradiated: False
+===== 2D823678 =====
+Name: S.B. Blue Monday
+Team: 
+Type: 5F84
+Ship: Space Blue Alpha Interceptor
+ID: A40088
+Position: (-150.03171, -312.0253)
+Distance: 3979.263
+Visible: False
+Tractored: False
+Irradiated: False
+===== 2D81F040 =====
+Name: TB37 (Athene)
+Team: Fear is the mind Killer
+Type: 5F84
+Ship: Pax Felicitas
+ID: 8CC9CF1
+Position: (-4261.827, 6914.0483)
+Distance: 8127.6963
+Visible: False
+Tractored: False
+Irradiated: False
+===== 2D81C820 =====
+Name: WB461 (Sticky White Liquid)
+Team: Trawlers
+Type: 5F84
+Ship: Prog Rosemaries
+ID: 7C9C3A7
+Position: (-786.01874, 479.5532)
+Distance: 3977.047
+Visible: False
+Tractored: False
+Irradiated: False
+===== 126A21E8 =====
+Name: CB81 (Penetration Augmenter)
+Team: Trawlers
+Type: 5F84
+Ship: Earthforce Battlecruiser
+ID: 7CB7180
+Position: (2410.09, 2488.0176)
+Distance: 205.94936
+Visible: True
+Tractored: False
+Irradiated: False
+===== 2D824080 =====
+Name: TB293 (Emiel 2)
+Team: Fear is the mind Killer
+Type: 5F84
+Ship: Serenity
+ID: 8E5D4CD
+Position: (-2531.333, 3390.3652)
+Distance: 5200.1436
+Visible: True
+Tractored: False
+Irradiated: False
+===== 2D822268 =====
+Name: Shirokodama
+Team: 
+Type: 5F84
+Ship: Locution
+ID: 46EA7A4
+Position: (1249, -1360)
+Distance: 4148.7383
+Visible: False
+Tractored: False
+Irradiated: False
+===== 2D825490 =====
+Name: P.S.S. Moon
+Team: 
+Type: 5F84
+Ship: Pax Astralogica
+ID: A461A7
+Position: (-3954.1685, 7458.2896)
+Distance: 8183.1533
+Visible: True
+Tractored: False
+Irradiated: False
+===== 1269DBB0 =====
+Name: CB334 (Zavior)
+Team: Twisted Fates
+Type: 5F84
+Ship: Faranji Wingship
+ID: 8FBBA76
+Position: (1533, -1319)
+Distance: 4025.4272
+Visible: False
+Tractored: False
+Irradiated: False
+===== 126A03D0 =====
+Name: CB887 (Zavior)
+Team: Twisted Fates
+Type: 5F84
+Ship: Faranji Wingship
+ID: 8FBBC89
+Position: (1421, -1375)
+Distance: 4110.2227
+Visible: False
+Tractored: False
+Irradiated: False
+===== 2B2E3568 =====
+Name: Tekinoshisuwe Base 182
+Team: Deep Space Federation
+Type: 63D4
+Ship: 
+ID: 8AD07B0
+Position: (1249, -1360)
+Distance: 4148.7383
+Visible: True
+Tractored: False
+Irradiated: True
+===== 2B2E3EF0 =====
+Name: Clear 3
+Team: Fear is the mind Killer
+Type: 63D4
+Ship: 
+ID: 6BFF875
+Position: (-4609.573, 1767.4064)
+Distance: 7255.5654
+Visible: True
+Tractored: False
+Irradiated: True
+===== 2B2E18D0 =====
+Name: Clear 16
+Team: Fear is the mind Killer
+Type: 63D4
+Ship: 
+ID: 6BD0FBD
+Position: (-5345.7744, 7970.743)
+Distance: 9614.047
+Visible: True
+Tractored: False
+Irradiated: True
+===== 2B2E2BE0 =====
+Name: Clear 4
+Team: Fear is the mind Killer
+Type: 63D4
+Ship: 
+ID: 6BC3222
+Position: (-4672.958, 1629.0223)
+Distance: 7334.8833
+Visible: True
+Tractored: False
+Irradiated: True
+===== 2B2E4878 =====
+Name: Clear 11
+Team: Fear is the mind Killer
+Type: 63D4
+Ship: 
+ID: 6B8CCCD
+Position: (-5499.6353, 7981.4087)
+Distance: 9747.557
+Visible: True
+Tractored: False
+Irradiated: True
+===== 2B2E8B30 =====
+Name: Clear 7
+Team: Fear is the mind Killer
+Type: 63D4
+Ship: 
+ID: 6B8C310
+Position: (-372.47028, 3713.5574)
+Distance: 3190.0278
+Visible: True
+Tractored: False
+Irradiated: True
+===== 2B2E5200 =====
+Name: Clear 12
+Team: Fear is the mind Killer
+Type: 63D4
+Ship: 
+ID: 6B34174
+Position: (-5186.9917, 8017.35)
+Distance: 9509.857
+Visible: True
+Tractored: False
+Irradiated: True
+===== 2B2E5B88 =====
+Name: Clear 17
+Team: Fear is the mind Killer
+Type: 63D4
+Ship: 
+ID: 6B23D07
+Position: (-5246.8213, 7919.403)
+Distance: 9503.364
+Visible: True
+Tractored: False
+Irradiated: True
+===== 2B2E6510 =====
+Name: Clear 15
+Team: Fear is the mind Killer
+Type: 63D4
+Ship: 
+ID: 6AF1055
+Position: (-5529.7334, 7824.998)
+Distance: 9686.722
+Visible: True
+Tractored: False
+Irradiated: True
+===== 2B2E7820 =====
+Name: Clear 14
+Team: Fear is the mind Killer
+Type: 63D4
+Ship: 
+ID: 6ACBDC5
+Position: (-5340.943, 8154.689)
+Distance: 9714.774
+Visible: True
+Tractored: False
+Irradiated: True
+===== 2B2E2258 =====
+Name: Clear 6
+Team: Fear is the mind Killer
+Type: 63D4
+Ship: 
+ID: 6AA8426
+Position: (-236.09427, 3789.7595)
+Distance: 3092.7048
+Visible: True
+Tractored: False
+Irradiated: True
+===== 2B2E94B8 =====
+Name: Clear 2
+Team: Fear is the mind Killer
+Type: 63D4
+Ship: 
+ID: 6A9D0B9
+Position: (-4552.9546, 1663.0259)
+Distance: 7211.5537
+Visible: True
+Tractored: False
+Irradiated: True
+===== 2B2E6E98 =====
+Name: Clear 10
+Team: Fear is the mind Killer
+Type: 63D4
+Ship: 
+ID: 6A7C90A
+Position: (-5587.519, 8111.4595)
+Distance: 9893.09
+Visible: True
+Tractored: False
+Irradiated: True
+===== 2B2F0718 =====
+Name: Clear 5
+Team: Fear is the mind Killer
+Type: 63D4
+Ship: 
+ID: 6A4E836
+Position: (-391.3105, 3814.7478)
+Distance: 3245.314
+Visible: True
+Tractored: False
+Irradiated: True
+===== 2B2E9E40 =====
+Name: Clear 13
+Team: Fear is the mind Killer
+Type: 63D4
+Ship: 
+ID: 6A2EA43
+Position: (-5262.8853, 8082.506)
+Distance: 9609.404
+Visible: True
+Tractored: False
+Irradiated: True
+===== 2B2ED770 =====
+Name: Clear 1
+Team: Fear is the mind Killer
+Type: 63D4
+Ship: 
+ID: 6A113BC
+Position: (-4574.513, 1476.5165)
+Distance: 7258.4795
+Visible: True
+Tractored: False
+Irradiated: True
+===== 2B2EF408 =====
+Name: Clear 8
+Team: Fear is the mind Killer
+Type: 63D4
+Ship: 
+ID: 726EC3
+Position: (-276.96176, 3703.8545)
+Distance: 3097.563
+Visible: True
+Tractored: False
+Irradiated: True
+===== 1B542A38 =====
+Name: CB241 (Penetration Augmenter)
+Team: Trawlers
+Type: 5F84
+Ship: Earthforce Battlecruiser
+ID: 7D399B6
+Position: (2529.6968, 2535.0005)
+Distance: 77.45668
+Visible: True
+Tractored: False
+Irradiated: False
+===== 1269C7A0 =====
+Name: WB396 (Penetration Augmenter)
+Team: Trawlers
+Type: 5F84
+Ship: Prog Rosemaries
+ID: 7CE1356
+Position: (2386.5662, 2480.9553)
+Distance: 230.44936
+Visible: True
+Tractored: False
+Irradiated: False
+===== 2D81E638 =====
+Name: TB566 (Athene)
+Team: Fear is the mind Killer
+Type: 5F84
+Ship: Leviathan
+ID: 6B9D331
+Position: (-2238.0796, 2821.082)
+Distance: 4847.394
+Visible: True
+Tractored: False
+Irradiated: False
+===== 126A0DD8 =====
+Name: WB504 (Penetration Augmenter)
+Team: Trawlers
+Type: 5F84
+Ship: Prog Rosemaries
+ID: 4C8B29
+Position: (2511.2742, 2527.6658)
+Distance: 97.280464
+Visible: True
+Tractored: False
+Irradiated: False
+===== 2D81FA48 =====
+Name: Macadamian Selection
+Team: 
+Type: 5F84
+Ship: Inequanimity
+ID: A446E8
+Position: (-1319.685, 976.8925)
+Distance: 4230.182
+Visible: False
+Tractored: False
+Irradiated: False
+===== 126A17E0 =====
+Name: WB724 (Penetration Augmenter)
+Team: Trawlers
+Type: 5F84
+Ship: Prog Rosemaries
+ID: 7C738AE
+Position: (2530.5747, 2539.9941)
+Distance: 75.03408
+Visible: True
+Tractored: False
+Irradiated: False
+===== 2D820E58 =====
+Name: Nutty Nutty Pie Pie
+Team: 
+Type: 5F84
+Ship: Equanimity
+ID: 4591955
+Position: (411.74792, -316.9254)
+Distance: 3617.4338
+Visible: False
+Tractored: False
+Irradiated: False
+===== 2D822C70 =====
+Name: baby-eats-razor
+Team: 
+Type: 5F84
+Ship: Reconditioned Kelvin
+ID: 45CC936
+Position: (-1097.4487, 1094.3561)
+Distance: 3980.2065
+Visible: False
+Tractored: False
+Irradiated: False
+===== 2D827CB0 =====
+Name: bean Pizza
+Team: 
+Type: 5F84
+Ship: Reconditioned Banshee
+ID: A59D90
+Position: (-1181.0717, 540.58875)
+Distance: 4289.488
+Visible: False
+Tractored: False
+Irradiated: False
+===== 2D824A88 =====
+Name: WB603 (Sticky White Liquid)
+Team: Trawlers
+Type: 5F84
+Ship: Prog Rosemaries
+ID: 7CFAA8B
+Position: (-509.6381, 252.96674)
+Distance: 3874.9543
+Visible: False
+Tractored: False
+Irradiated: False
+===== 2D821860 =====
+Name: TB800 (Emiel 2)
+Team: Fear is the mind Killer
+Type: 5F84
+Ship: Serenity
+ID: 8F3A4F2
+Position: (-5187, 8068)
+Distance: 9539.012
+Visible: False
+Tractored: False
+Irradiated: False
+===== 2D8272A8 =====
+Name: Incomplete Goedel
+Team: 
+Type: 5F84
+Ship: Reconditioned Shrimp
+ID: 973469
+Position: (-2047.491, 1029.909)
+Distance: 4895.7017
+Visible: False
+Tractored: False
+Irradiated: False
+===== 2D8268A0 =====
+Name: WB543 (Sticky White Liquid)
+Team: Trawlers
+Type: 5F84
+Ship: Prog Rosemaries
+ID: 7C62DA8
+Position: (-515.67444, 266.89688)
+Distance: 3871.5303
+Visible: False
+Tractored: False
+Irradiated: False
+===== 2D8286B8 =====
+Name: P.S.S. Niche
+Team: 
+Type: 5F84
+Ship: Serenity
+ID: 4510099
+Position: (-2181.6113, 1206.6057)
+Distance: 4972.226
+Visible: True
+Tractored: False
+Irradiated: False

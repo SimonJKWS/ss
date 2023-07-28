@@ -1,79 +1,134 @@
 {
   "list": [
     {
-      "lockoutGalaxy": "DG Obbler 2.296B",
-      "lockoutStart": 1690222508886,
-      "lockoutTime": 3154000000
+      "lockoutGalaxy": "DG Cillar 0.102B",
+      "lockoutStart": 1690489044684,
+      "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Benda 2.173B",
-      "lockoutStart": 1690226473633,
-      "lockoutTime": 2154000000
+      "lockoutGalaxy": "DG Cillar 4.102B",
+      "lockoutStart": 1690489058688,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Cillar 0.102A",
+      "lockoutStart": 1690489150353,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Cillar 3.102A",
+      "lockoutStart": 1690489181099,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Cillar 9.102",
+      "lockoutStart": 1690489181110,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Erutio 0.483B",
+      "lockoutStart": 1690489351784,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Erutio 2.483B",
+      "lockoutStart": 1690489377165,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Erutio 0.483A",
+      "lockoutStart": 1690489490883,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Erutio 2.483A",
+      "lockoutStart": 1690489497881,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Erutio 6.483",
+      "lockoutStart": 1690489497892,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Polyxena 0.179B",
+      "lockoutStart": 1690489860909,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Polyxena 6.179B",
+      "lockoutStart": 1690489890728,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Polyxena 0.179A",
+      "lockoutStart": 1690490257868,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Polyxena 6.179A",
+      "lockoutStart": 1690490271663,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Polyxena 14.179",
+      "lockoutStart": 1690490271676,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Nesvadba 0.423",
+      "lockoutStart": 1690491029334,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Nesvadba 3.423",
+      "lockoutStart": 1690491048466,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Conrad 0.212",
+      "lockoutStart": 1690491255426,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Conrad 6.212",
+      "lockoutStart": 1690491262489,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Mussid 0.64A",
+      "lockoutStart": 1690491447103,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Mussid 4.64A",
+      "lockoutStart": 1690491473068,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Mussid 0.64B",
+      "lockoutStart": 1690491574342,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Mussid 3.64B",
+      "lockoutStart": 1690491590315,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Mussid 9.64",
+      "lockoutStart": 1690491590325,
+      "lockoutTime": 3600000
     },
     {
       "lockoutGalaxy": "DG Orson 0.22",
-      "lockoutStart": 1690379074312,
-      "lockoutTime": 141327000
+      "lockoutStart": 1690491714902,
+      "lockoutTime": 28686000
     },
     {
-      "lockoutGalaxy": "DG Bohr 0.12",
-      "lockoutStart": 1690379371812,
-      "lockoutTime": 141029000
-    },
-    {
-      "lockoutGalaxy": "DG Xibalba 0.44A",
-      "lockoutStart": 1690382190487,
-      "lockoutTime": 138211000
-    },
-    {
-      "lockoutGalaxy": "DG Xibalba 4.44A",
-      "lockoutStart": 1690382190488,
-      "lockoutTime": 138211000000
-    },
-    {
-      "lockoutGalaxy": "DG Xibalba 0.44B",
-      "lockoutStart": 1690382437002,
-      "lockoutTime": 137964000
-    },
-    {
-      "lockoutGalaxy": "DG Xibalba 6.44B",
-      "lockoutStart": 1690382437003,
-      "lockoutTime": 137964000000
-    },
-    {
-      "lockoutGalaxy": "DG Kared 0.9C",
-      "lockoutStart": 1690456438350,
-      "lockoutTime": 63963000
-    },
-    {
-      "lockoutGalaxy": "DG Kared 2.9C",
-      "lockoutStart": 1690456438351,
-      "lockoutTime": 63963000000
-    },
-    {
-      "lockoutGalaxy": "DG Mandy 0.54",
-      "lockoutStart": 1690458897550,
-      "lockoutTime": 61504000
-    },
-    {
-      "lockoutGalaxy": "DG Kared 0.9A",
-      "lockoutStart": 1690461372542,
-      "lockoutTime": 59029000
-    },
-    {
-      "lockoutGalaxy": "DG Kared 4.9A",
-      "lockoutStart": 1690461372543,
-      "lockoutTime": 59029000000
-    },
-    {
-      "lockoutGalaxy": "DG Kared 0.9B",
-      "lockoutStart": 1690461437638,
-      "lockoutTime": 58964000
-    },
-    {
-      "lockoutGalaxy": "DG Kared 2.9B",
-      "lockoutStart": 1690461437639,
-      "lockoutTime": 58964000000
+      "lockoutGalaxy": "DG Orson 3.22",
+      "lockoutStart": 1690491714909,
+      "lockoutTime": 3600000
     }
   ]
 }

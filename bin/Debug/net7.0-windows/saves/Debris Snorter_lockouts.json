@@ -1,44 +1,119 @@
 {
   "list": [
     {
-      "lockoutGalaxy": "DG Mandy 0.54",
-      "lockoutStart": 1690381136063,
-      "lockoutTime": 139265000
-    },
-    {
-      "lockoutGalaxy": "DG Kared 0.9C",
-      "lockoutStart": 1690386517428,
-      "lockoutTime": 133884000
-    },
-    {
-      "lockoutGalaxy": "DG Kared 2.9C",
-      "lockoutStart": 1690386516785,
-      "lockoutTime": 133884000000
-    },
-    {
-      "lockoutGalaxy": "DG Orson 0.22",
-      "lockoutStart": 1690390081665,
-      "lockoutTime": 130319000
-    },
-    {
-      "lockoutGalaxy": "DG Bohr 0.12",
-      "lockoutStart": 1690390366021,
-      "lockoutTime": 130034000
-    },
-    {
       "lockoutGalaxy": "DG Xibalba 0.44A",
-      "lockoutStart": 1690452863297,
-      "lockoutTime": 67538000
+      "lockoutStart": 1690486886870,
+      "lockoutTime": 33515000
     },
     {
       "lockoutGalaxy": "DG Xibalba 4.44A",
-      "lockoutStart": 1690452863954,
-      "lockoutTime": 67538000000
+      "lockoutStart": 1690486887753,
+      "lockoutTime": 33515000000
     },
     {
       "lockoutGalaxy": "DG Xibalba 0.44B",
-      "lockoutStart": 1690453251618,
-      "lockoutTime": 67149000
+      "lockoutStart": 1690487095466,
+      "lockoutTime": 33306000
+    },
+    {
+      "lockoutGalaxy": "DG Xibalba 6.44B",
+      "lockoutStart": 1690487095467,
+      "lockoutTime": 33306000000
+    },
+    {
+      "lockoutGalaxy": "DG Benda 0.173B",
+      "lockoutStart": 1690489020144,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Benda 2.173B",
+      "lockoutStart": 1690489029961,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Benda 0.173A",
+      "lockoutStart": 1690489184155,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Benda 3.173A",
+      "lockoutStart": 1690489193321,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Benda 9.173",
+      "lockoutStart": 1690489193328,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Etamin 0.122C",
+      "lockoutStart": 1690489402976,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Etamin 5.122C",
+      "lockoutStart": 1690489408434,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Etamin 13.122",
+      "lockoutStart": 1690489408446,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Obbler 0.296A",
+      "lockoutStart": 1690489692546,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Obbler 2.296A",
+      "lockoutStart": 1690489760630,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Obbler 11.296",
+      "lockoutStart": 1690489760637,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zag 0.408",
+      "lockoutStart": 1690490158850,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zag 4.408",
+      "lockoutStart": 1690490257050,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Broderick 0.31",
+      "lockoutStart": 1690491063820,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Broderick 6.31",
+      "lockoutStart": 1690491070069,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Mandy 0.54",
+      "lockoutStart": 1690491452599,
+      "lockoutTime": 28949000
+    },
+    {
+      "lockoutGalaxy": "DG Mandy 5.54",
+      "lockoutStart": 1690491452607,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Indigent 0.261",
+      "lockoutStart": 1690491720378,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Indigent 5.261",
+      "lockoutStart": 1690491733284,
+      "lockoutTime": 3600000
     }
   ]
 }
