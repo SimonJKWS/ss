@@ -7982,16 +7982,16 @@
         "galaxy": "DG Conrad 2.183A",
         "mobs": [
           {
-            "name": "S.B. Siniy",
+            "name": "S.B. Blue Bane",
             "ship": "Space Blue Gamma",
-            "level": 520,
+            "level": 515,
             "amount": 5
           },
           {
             "name": "Space Blue Alpha Prototype Fighter",
             "ship": "Space Blue Alpha Fighter Hull",
-            "level": 530,
-            "amount": 2
+            "level": 515,
+            "amount": 3
           }
         ]
       },
@@ -12569,16 +12569,16 @@
         "galaxy": "DG Proposition 1.148",
         "mobs": [
           {
-            "name": "S.B. Midnight Express",
+            "name": "S.B. Midnight Bleu",
             "ship": "Space Blue Gamma",
-            "level": 525,
+            "level": 530,
             "amount": 7
           },
           {
             "name": "Space Blue Alpha Prototype Fighter",
             "ship": "Space Blue Alpha Fighter Hull",
-            "level": 525,
-            "amount": 2
+            "level": 530,
+            "amount": 5
           }
         ]
       },
@@ -12700,16 +12700,16 @@
         "galaxy": "DG Proposition 3.182B",
         "mobs": [
           {
-            "name": "I'm just Nutty about you!",
+            "name": "Nuttington Sputtering",
             "ship": "Inequanimity",
-            "level": 516,
+            "level": 544,
             "amount": 7
           },
           {
             "name": "Inequalization Missile",
             "ship": "Tiny Nut Missile Hull",
-            "level": 461,
-            "amount": 2
+            "level": 477,
+            "amount": 4
           }
         ]
       },
@@ -16257,16 +16257,22 @@
         "galaxy": "DG Spinrad 0.425A",
         "mobs": [
           {
-            "name": "Phimandronaught",
+            "name": "S.B. Rainwater",
+            "ship": "Space Blue Gamma",
+            "level": 525,
+            "amount": 2
+          },
+          {
+            "name": "Mestrostonies",
             "ship": "Icepick",
-            "level": 1313,
+            "level": 1319,
             "amount": 1
           },
           {
-            "name": "S.B. Blue Bane",
-            "ship": "Space Blue Gamma",
-            "level": 540,
-            "amount": 2
+            "name": "Space Blue Alpha Prototype Fighter",
+            "ship": "Space Blue Alpha Fighter Hull",
+            "level": 525,
+            "amount": 1
           }
         ]
       },
@@ -18927,22 +18933,22 @@
         "galaxy": "DG Zavijava 0.80B",
         "mobs": [
           {
-            "name": "Baneful The Loony Kiwi",
-            "ship": "Bigger Green",
-            "level": 1523,
-            "amount": 1
+            "name": "S.B. Electric Blueness",
+            "ship": "Space Blue Gamma",
+            "level": 515,
+            "amount": 5
           },
           {
-            "name": "S.B. Auger Blue",
-            "ship": "Space Blue Gamma",
-            "level": 525,
-            "amount": 5
+            "name": "Initiator of Force AngerGreenBlaze",
+            "ship": "Bigger Green",
+            "level": 1518,
+            "amount": 1
           },
           {
             "name": "Space Blue Alpha Prototype Fighter",
             "ship": "Space Blue Alpha Fighter Hull",
-            "level": 525,
-            "amount": 2
+            "level": 520,
+            "amount": 3
           }
         ]
       }
@@ -21918,16 +21924,16 @@
         "galaxy": "DG Outrush 3.178B",
         "mobs": [
           {
-            "name": "Happiness",
+            "name": "Scrupulous",
             "ship": "Scruple",
-            "level": 994,
+            "level": 1032,
             "amount": 4
           },
           {
             "name": "AI Medium Armor Piercing Missile",
             "ship": "Medium Armor Piercing Missile Hull",
-            "level": 1005,
-            "amount": 2
+            "level": 999,
+            "amount": 4
           }
         ]
       },
@@ -22463,16 +22469,16 @@
         "galaxy": "DG Pollux 1.495",
         "mobs": [
           {
-            "name": "Tranquility",
+            "name": "Resonance",
             "ship": "Scruple",
-            "level": 1004,
+            "level": 989,
             "amount": 7
           },
           {
             "name": "AI Medium Armor Piercing Missile",
             "ship": "Medium Armor Piercing Missile Hull",
-            "level": 1004,
-            "amount": 2
+            "level": 1005,
+            "amount": 3
           }
         ]
       },
@@ -22552,16 +22558,16 @@
         "galaxy": "DG Golfer's Guile 7.70",
         "mobs": [
           {
-            "name": "Chakra",
+            "name": "Sleep",
             "ship": "Scruple",
-            "level": 1010,
+            "level": 999,
             "amount": 8
           },
           {
             "name": "AI Medium Armor Piercing Missile",
             "ship": "Medium Armor Piercing Missile Hull",
-            "level": 1007,
-            "amount": 3
+            "level": 984,
+            "amount": 4
           }
         ]
       },

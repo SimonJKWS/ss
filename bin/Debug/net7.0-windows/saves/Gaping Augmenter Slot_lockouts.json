@@ -46,28 +46,218 @@
       "lockoutTime": 127044000
     },
     {
-      "lockoutGalaxy": "DG Zavijava 0.242A",
-      "lockoutStart": 1690466449804,
+      "lockoutGalaxy": "DG Cillar 0.286",
+      "lockoutStart": 1690488361927,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Zavijava 3.242A",
-      "lockoutStart": 1690466505217,
+      "lockoutGalaxy": "DG Cillar 7.286",
+      "lockoutStart": 1690488374191,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Zavijava 0.242B",
-      "lockoutStart": 1690466997883,
+      "lockoutGalaxy": "DG Starfish 0.381",
+      "lockoutStart": 1690488569932,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Zavijava 5.242B",
-      "lockoutStart": 1690467006633,
+      "lockoutGalaxy": "DG Starfish 7.381",
+      "lockoutStart": 1690488580512,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Zavijava 10.242",
-      "lockoutStart": 1690467006641,
+      "lockoutGalaxy": "DG Tchaka 0.302A",
+      "lockoutStart": 1690488691581,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tchaka 2.302A",
+      "lockoutStart": 1690488710085,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tchaka 0.302B",
+      "lockoutStart": 1690488952638,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tchaka 9.302B",
+      "lockoutStart": 1690488989850,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tchaka 13.302",
+      "lockoutStart": 1690488989858,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Phrixus 0.140B",
+      "lockoutStart": 1690489210044,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Phrixus 2.140B",
+      "lockoutStart": 1690489238414,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Phrixus 0.140A",
+      "lockoutStart": 1690489467861,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Phrixus 5.140A",
+      "lockoutStart": 1690489484430,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Phrixus 11.140",
+      "lockoutStart": 1690489484440,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Mohican 0.301A",
+      "lockoutStart": 1690489774919,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Mohican 2.301A",
+      "lockoutStart": 1690489815098,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Mohican 0.301B",
+      "lockoutStart": 1690489908130,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Mohican 3.301B",
+      "lockoutStart": 1690489944586,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Mohican 8.301",
+      "lockoutStart": 1690489944594,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Biham 0.316A",
+      "lockoutStart": 1690490230255,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Biham 2.316A",
+      "lockoutStart": 1690490236958,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Biham 0.316B",
+      "lockoutStart": 1690490646148,
+      "lockoutTime": 3377000
+    },
+    {
+      "lockoutGalaxy": "DG Biham 8.316B",
+      "lockoutStart": 1690490479005,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Biham 0.316C",
+      "lockoutStart": 1690490593669,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Biham 3.316C",
+      "lockoutStart": 1690490611977,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Biham 3.316B",
+      "lockoutStart": 1690490646149,
+      "lockoutTime": 3377000000
+    },
+    {
+      "lockoutGalaxy": "DG Biham 12.316",
+      "lockoutStart": 1690490651148,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Vapouris 0.238",
+      "lockoutStart": 1690490861434,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Vapouris 3.238",
+      "lockoutStart": 1690490880375,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Vapouris 0.431",
+      "lockoutStart": 1690491012426,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Vapouris 3.431",
+      "lockoutStart": 1690491020634,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Dabih 0.124",
+      "lockoutStart": 1690491164114,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Dabih 4.124",
+      "lockoutStart": 1690491174761,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Dvorak 0.368A",
+      "lockoutStart": 1690491287640,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Dvorak 2.368A",
+      "lockoutStart": 1690491296577,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Dvorak 0.368B",
+      "lockoutStart": 1690491374274,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Dvorak 2.368B",
+      "lockoutStart": 1690491378920,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Dvorak 6.368",
+      "lockoutStart": 1690491378950,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Spinrad 0.537B",
+      "lockoutStart": 1690491596859,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Spinrad 5.537B",
+      "lockoutStart": 1690491601807,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Spinrad 0.537A",
+      "lockoutStart": 1690491759608,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Spinrad 5.537A",
+      "lockoutStart": 1690491769333,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Spinrad 12.537",
+      "lockoutStart": 1690491769344,
       "lockoutTime": 3600000
     }
   ]

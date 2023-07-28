@@ -1,3 +1,244 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "DG Orson 0.22",
+      "lockoutStart": 1690486733171,
+      "lockoutTime": 33668000
+    },
+    {
+      "lockoutGalaxy": "DG Bohr 0.12",
+      "lockoutStart": 1690486971118,
+      "lockoutTime": 33430000
+    },
+    {
+      "lockoutGalaxy": "DG Zandra 2.156B",
+      "lockoutStart": 1690488277251,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zandra 7.156",
+      "lockoutStart": 1690488277283,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Nesvadba 0.423",
+      "lockoutStart": 1690488453444,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Nesvadba 3.423",
+      "lockoutStart": 1690488460543,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Conrad 0.183A",
+      "lockoutStart": 1690488657426,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Conrad 2.183A",
+      "lockoutStart": 1690488660216,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Conrad 0.183B",
+      "lockoutStart": 1690488738549,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Conrad 3.183B",
+      "lockoutStart": 1690488746832,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Conrad 8.183",
+      "lockoutStart": 1690488746843,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Conrad 0.212",
+      "lockoutStart": 1690488889517,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Conrad 6.212",
+      "lockoutStart": 1690488894244,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Conrad 0.526B",
+      "lockoutStart": 1690488979243,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Conrad 2.526B",
+      "lockoutStart": 1690488985850,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Conrad 0.526A",
+      "lockoutStart": 1690489125038,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Conrad 7.526A",
+      "lockoutStart": 1690489128188,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Conrad 11.526",
+      "lockoutStart": 1690489128200,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Mussid 0.480B",
+      "lockoutStart": 1690489270448,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Mussid 2.480B",
+      "lockoutStart": 1690489288011,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Mussid 0.480A",
+      "lockoutStart": 1690489428400,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Mussid 5.480A",
+      "lockoutStart": 1690489447464,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Mussid 9.480",
+      "lockoutStart": 1690489447479,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Xibalba 0.44A",
+      "lockoutStart": 1690489625775,
+      "lockoutTime": 30776000
+    },
+    {
+      "lockoutGalaxy": "DG Xibalba 4.44A",
+      "lockoutStart": 1690489625920,
+      "lockoutTime": 30776000000
+    },
+    {
+      "lockoutGalaxy": "DG Xibalba 0.44B",
+      "lockoutStart": 1690489935541,
+      "lockoutTime": 30465000
+    },
+    {
+      "lockoutGalaxy": "DG Xibalba 6.44B",
+      "lockoutStart": 1690489954356,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Xibalba 12.44",
+      "lockoutStart": 1690489954369,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Gan 0.360A",
+      "lockoutStart": 1690490168592,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Gan 2.360A",
+      "lockoutStart": 1690490179234,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Gan 0.360B",
+      "lockoutStart": 1690490268372,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Gan 5.360B",
+      "lockoutStart": 1690490292212,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Gan 9.360",
+      "lockoutStart": 1690490292221,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Pollux 0.78B",
+      "lockoutStart": 1690490628652,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Pollux 3.78B",
+      "lockoutStart": 1690490644024,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Pollux 0.78A",
+      "lockoutStart": 1690490758285,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Pollux 2.78A",
+      "lockoutStart": 1690490758563,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Pollux 10.78",
+      "lockoutStart": 1690490758570,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Pollux 0.495",
+      "lockoutStart": 1690490954484,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Pollux 6.495",
+      "lockoutStart": 1690490978563,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Golfer's Guile 0.70A",
+      "lockoutStart": 1690491125660,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Golfer's Guile 2.70A",
+      "lockoutStart": 1690491142777,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Golfer's Guile 0.70B",
+      "lockoutStart": 1690491314838,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Golfer's Guile 3.70B",
+      "lockoutStart": 1690491349970,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Golfer's Guile 10.70",
+      "lockoutStart": 1690491349985,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Darana 0.119C",
+      "lockoutStart": 1690491628764,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Darana 4.119C",
+      "lockoutStart": 1690491644349,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Darana 13.119",
+      "lockoutStart": 1690491644367,
+      "lockoutTime": 3600000
+    }
+  ]
 }

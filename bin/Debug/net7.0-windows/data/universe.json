@@ -68311,7 +68311,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 3 enemies remain.",
     "explored": true,
     "scheduledForRemap": false,
     "wormholeNames": [
@@ -108659,16 +108659,25 @@
     ]
   },
   {
-    "id": 0,
+    "id": 81071,
     "name": "DG Proposition 3.182B",
-    "layer": null,
+    "layer": "EarthForce",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 15.863776,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Proposition 10.182",
+        "leadsTo": "DG Proposition 10.182"
+      },
+      {
+        "name": "Wormhole to DG Proposition 2.182B",
+        "leadsTo": "DG Proposition 2.182B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 2,
     "planets": 0,
     "moons": 0,
     "asteroids": 0,
@@ -108676,9 +108685,12 @@
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to DG Proposition 10.182",
+      "Wormhole to DG Proposition 2.182B"
+    ]
   },
   {
     "id": 81003,
@@ -109085,7 +109097,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
     "explored": true,
     "scheduledForRemap": false,
     "wormholeNames": [
@@ -109697,7 +109709,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 3 enemies remain.",
     "explored": true,
     "scheduledForRemap": false,
     "wormholeNames": [
@@ -109935,7 +109947,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 3 enemies remain.",
     "explored": true,
     "scheduledForRemap": false,
     "wormholeNames": [
@@ -110624,26 +110636,38 @@
     ]
   },
   {
-    "id": 0,
+    "id": 77221,
     "name": "DG Dvorak 2.149B",
-    "layer": null,
+    "layer": "EarthForce",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 16.872408,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Dvorak 6.149",
+        "leadsTo": "DG Dvorak 6.149"
+      },
+      {
+        "name": "Wormhole to DG Dvorak 1.149B",
+        "leadsTo": "DG Dvorak 1.149B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 3,
     "planets": 0,
     "moons": 0,
     "asteroids": 0,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
-    "explored": false,
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 2 enemies remain.",
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to DG Dvorak 6.149",
+      "Wormhole to DG Dvorak 1.149B"
+    ]
   },
   {
     "id": 100722,
@@ -110671,7 +110695,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 4 enemies remain.",
     "explored": true,
     "scheduledForRemap": false,
     "wormholeNames": [
@@ -110680,26 +110704,38 @@
     ]
   },
   {
-    "id": 0,
+    "id": 100761,
     "name": "DG Dvorak 2.368B",
-    "layer": null,
+    "layer": "EarthForce",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 16.942081,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Dvorak 6.368",
+        "leadsTo": "DG Dvorak 6.368"
+      },
+      {
+        "name": "Wormhole to DG Dvorak 1.368B",
+        "leadsTo": "DG Dvorak 1.368B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
     "moons": 0,
     "asteroids": 0,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
-    "explored": false,
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 4 enemies remain.",
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to DG Dvorak 6.368",
+      "Wormhole to DG Dvorak 1.368B"
+    ]
   },
   {
     "id": 77191,
@@ -111752,7 +111788,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
     "explored": true,
     "scheduledForRemap": false,
     "wormholeNames": [
@@ -112787,7 +112823,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 3 enemies remain.",
     "explored": true,
     "scheduledForRemap": false,
     "wormholeNames": [
@@ -116251,7 +116287,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
     "explored": true,
     "scheduledForRemap": false,
     "wormholeNames": [
@@ -116868,7 +116904,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 2 enemies remain.",
     "explored": true,
     "scheduledForRemap": false,
     "wormholeNames": [
@@ -117922,7 +117958,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 4 enemies remain.",
     "explored": true,
     "scheduledForRemap": false,
     "wormholeNames": [
@@ -117931,16 +117967,25 @@
     ]
   },
   {
-    "id": 0,
+    "id": 93557,
     "name": "DG Tchaka 9.302B",
-    "layer": null,
+    "layer": "EarthForce",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 16.707645,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Tchaka 13.302",
+        "leadsTo": "DG Tchaka 13.302"
+      },
+      {
+        "name": "Wormhole to DG Tchaka 8.302B",
+        "leadsTo": "DG Tchaka 8.302B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
     "planets": 0,
     "moons": 0,
     "asteroids": 0,
@@ -117948,9 +117993,12 @@
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to DG Tchaka 13.302",
+      "Wormhole to DG Tchaka 8.302B"
+    ]
   },
   {
     "id": 93529,
@@ -118162,16 +118210,25 @@
     ]
   },
   {
-    "id": 0,
+    "id": 67689,
     "name": "DG Nelro 2.61C",
-    "layer": null,
+    "layer": "EarthForce",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 15.69456,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Nelro 10.61",
+        "leadsTo": "DG Nelro 10.61"
+      },
+      {
+        "name": "Wormhole to DG Nelro 1.61C",
+        "leadsTo": "DG Nelro 1.61C"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 4,
     "planets": 0,
     "moons": 0,
     "asteroids": 0,
@@ -118179,9 +118236,12 @@
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to DG Nelro 10.61",
+      "Wormhole to DG Nelro 1.61C"
+    ]
   },
   {
     "id": 67601,
@@ -120020,26 +120080,38 @@
     ]
   },
   {
-    "id": 0,
+    "id": 78330,
     "name": "DG Grandell's Paradise 3.158B",
-    "layer": null,
+    "layer": "EarthForce",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 19.345201,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
-    "moons": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Grandell's Paradise 9.158",
+        "leadsTo": "DG Grandell's Paradise 9.158"
+      },
+      {
+        "name": "Wormhole to DG Grandell's Paradise 2.158B",
+        "leadsTo": "DG Grandell's Paradise 2.158B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 2,
+    "moons": 1,
     "asteroids": 0,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to DG Grandell's Paradise 9.158",
+      "Wormhole to DG Grandell's Paradise 2.158B"
+    ]
   },
   {
     "id": 78284,
@@ -120446,7 +120518,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 2 enemies remain.",
     "explored": true,
     "scheduledForRemap": false,
     "wormholeNames": [
@@ -120659,16 +120731,25 @@
     ]
   },
   {
-    "id": 0,
+    "id": 71297,
     "name": "DG Rerender 2.96B",
-    "layer": null,
+    "layer": "EarthForce",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 21.286829,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Rerender 6.96",
+        "leadsTo": "DG Rerender 6.96"
+      },
+      {
+        "name": "Wormhole to DG Rerender 1.96B",
+        "leadsTo": "DG Rerender 1.96B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 5,
     "planets": 0,
     "moons": 0,
     "asteroids": 0,
@@ -120676,9 +120757,12 @@
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to DG Rerender 6.96",
+      "Wormhole to DG Rerender 1.96B"
+    ]
   },
   {
     "id": 71272,
@@ -120774,7 +120858,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
     "explored": true,
     "scheduledForRemap": false,
     "wormholeNames": [
@@ -120783,26 +120867,38 @@
     ]
   },
   {
-    "id": 0,
+    "id": 92916,
     "name": "DG Rerender 4.297B",
-    "layer": null,
+    "layer": "EarthForce",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 20.936417,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Rerender 10.297",
+        "leadsTo": "DG Rerender 10.297"
+      },
+      {
+        "name": "Wormhole to DG Rerender 3.297B",
+        "leadsTo": "DG Rerender 3.297B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
     "planets": 0,
     "moons": 0,
     "asteroids": 0,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
-    "explored": false,
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 4 enemies remain.",
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to DG Rerender 10.297",
+      "Wormhole to DG Rerender 3.297B"
+    ]
   },
   {
     "id": 92868,
@@ -120966,7 +121062,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 2 enemies remain.",
     "explored": true,
     "scheduledForRemap": false,
     "wormholeNames": [
@@ -120975,26 +121071,43 @@
     ]
   },
   {
-    "id": 0,
+    "id": 95315,
     "name": "DG Biham 8.316B",
-    "layer": null,
+    "layer": "EarthForce",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 21.698187,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Biham 12.316",
+        "leadsTo": "DG Biham 12.316"
+      },
+      {
+        "name": "Wormhole to DG Biham 3.316B",
+        "leadsTo": "DG Biham 3.316B"
+      },
+      {
+        "name": "Wormhole to DG Biham 3.316C",
+        "leadsTo": "DG Biham 3.316C"
+      }
+    ],
+    "dungeons": 3,
+    "stars": 1,
     "planets": 0,
     "moons": 0,
-    "asteroids": 0,
+    "asteroids": 6,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to DG Biham 12.316",
+      "Wormhole to DG Biham 3.316B",
+      "Wormhole to DG Biham 3.316C"
+    ]
   },
   {
     "id": 95279,
@@ -122085,5 +122198,1195 @@
     "explored": false,
     "scheduledForRemap": false,
     "wormholeNames": []
+  },
+  {
+    "id": 77232,
+    "name": "DG Dvorak 1.149B",
+    "layer": "EarthForce",
+    "ownedBy": null,
+    "dangerFactor": 17.209854,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Dvorak 2.149B",
+        "leadsTo": "DG Dvorak 2.149B"
+      },
+      {
+        "name": "Wormhole to DG Dvorak 0.149B",
+        "leadsTo": "DG Dvorak 0.149B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Dvorak 2.149B",
+      "Wormhole to DG Dvorak 0.149B"
+    ]
+  },
+  {
+    "id": 77241,
+    "name": "DG Dvorak 0.149B",
+    "layer": "EarthForce",
+    "ownedBy": null,
+    "dangerFactor": 17.554052,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Dvorak 1.149B",
+        "leadsTo": "DG Dvorak 1.149B"
+      },
+      {
+        "name": "Wormhole to Dvorak",
+        "leadsTo": "Dvorak"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 4,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Dvorak 1.149B",
+      "Wormhole to Dvorak"
+    ]
+  },
+  {
+    "id": 100772,
+    "name": "DG Dvorak 1.368B",
+    "layer": "EarthForce",
+    "ownedBy": null,
+    "dangerFactor": 17.280924,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Dvorak 2.368B",
+        "leadsTo": "DG Dvorak 2.368B"
+      },
+      {
+        "name": "Wormhole to DG Dvorak 0.368B",
+        "leadsTo": "DG Dvorak 0.368B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 3,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Dvorak 2.368B",
+      "Wormhole to DG Dvorak 0.368B"
+    ]
+  },
+  {
+    "id": 100783,
+    "name": "DG Dvorak 0.368B",
+    "layer": "EarthForce",
+    "ownedBy": null,
+    "dangerFactor": 17.626543,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Dvorak 1.368B",
+        "leadsTo": "DG Dvorak 1.368B"
+      },
+      {
+        "name": "Wormhole to Dvorak",
+        "leadsTo": "Dvorak"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Dvorak 1.368B",
+      "Wormhole to Dvorak"
+    ]
+  },
+  {
+    "id": 93570,
+    "name": "DG Tchaka 8.302B",
+    "layer": "EarthForce",
+    "ownedBy": null,
+    "dangerFactor": 17.041798,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Tchaka 9.302B",
+        "leadsTo": "DG Tchaka 9.302B"
+      },
+      {
+        "name": "Wormhole to DG Tchaka 7.302B",
+        "leadsTo": "DG Tchaka 7.302B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Tchaka 9.302B",
+      "Wormhole to DG Tchaka 7.302B"
+    ]
+  },
+  {
+    "id": 93581,
+    "name": "DG Tchaka 7.302B",
+    "layer": "EarthForce",
+    "ownedBy": null,
+    "dangerFactor": 17.382633,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Tchaka 8.302B",
+        "leadsTo": "DG Tchaka 8.302B"
+      },
+      {
+        "name": "Wormhole to DG Tchaka 6.302B",
+        "leadsTo": "DG Tchaka 6.302B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 2,
+    "moons": 1,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Tchaka 8.302B",
+      "Wormhole to DG Tchaka 6.302B"
+    ]
+  },
+  {
+    "id": 93593,
+    "name": "DG Tchaka 6.302B",
+    "layer": "EarthForce",
+    "ownedBy": null,
+    "dangerFactor": 17.730288,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Tchaka 7.302B",
+        "leadsTo": "DG Tchaka 7.302B"
+      },
+      {
+        "name": "Wormhole to DG Tchaka 5.302B",
+        "leadsTo": "DG Tchaka 5.302B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Tchaka 7.302B",
+      "Wormhole to DG Tchaka 5.302B"
+    ]
+  },
+  {
+    "id": 93604,
+    "name": "DG Tchaka 5.302B",
+    "layer": "EarthForce",
+    "ownedBy": null,
+    "dangerFactor": 18.084892,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Tchaka 6.302B",
+        "leadsTo": "DG Tchaka 6.302B"
+      },
+      {
+        "name": "Wormhole to DG Tchaka 4.302B",
+        "leadsTo": "DG Tchaka 4.302B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Tchaka 6.302B",
+      "Wormhole to DG Tchaka 4.302B"
+    ]
+  },
+  {
+    "id": 93619,
+    "name": "DG Tchaka 4.302B",
+    "layer": "EarthForce",
+    "ownedBy": null,
+    "dangerFactor": 18.44659,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Tchaka 5.302B",
+        "leadsTo": "DG Tchaka 5.302B"
+      },
+      {
+        "name": "Wormhole to DG Tchaka 3.302B",
+        "leadsTo": "DG Tchaka 3.302B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Tchaka 5.302B",
+      "Wormhole to DG Tchaka 3.302B"
+    ]
+  },
+  {
+    "id": 93628,
+    "name": "DG Tchaka 3.302B",
+    "layer": "EarthForce",
+    "ownedBy": null,
+    "dangerFactor": 18.815521,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Tchaka 4.302B",
+        "leadsTo": "DG Tchaka 4.302B"
+      },
+      {
+        "name": "Wormhole to DG Tchaka 2.302B",
+        "leadsTo": "DG Tchaka 2.302B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Tchaka 4.302B",
+      "Wormhole to DG Tchaka 2.302B"
+    ]
+  },
+  {
+    "id": 93638,
+    "name": "DG Tchaka 2.302B",
+    "layer": "EarthForce",
+    "ownedBy": null,
+    "dangerFactor": 19.191833,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Tchaka 3.302B",
+        "leadsTo": "DG Tchaka 3.302B"
+      },
+      {
+        "name": "Wormhole to DG Tchaka 1.302B",
+        "leadsTo": "DG Tchaka 1.302B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Tchaka 3.302B",
+      "Wormhole to DG Tchaka 1.302B"
+    ]
+  },
+  {
+    "id": 93647,
+    "name": "DG Tchaka 1.302B",
+    "layer": "EarthForce",
+    "ownedBy": null,
+    "dangerFactor": 19.57567,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Tchaka 2.302B",
+        "leadsTo": "DG Tchaka 2.302B"
+      },
+      {
+        "name": "Wormhole to DG Tchaka 0.302B",
+        "leadsTo": "DG Tchaka 0.302B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
+    "moons": 1,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Tchaka 2.302B",
+      "Wormhole to DG Tchaka 0.302B"
+    ]
+  },
+  {
+    "id": 93663,
+    "name": "DG Tchaka 0.302B",
+    "layer": "EarthForce",
+    "ownedBy": null,
+    "dangerFactor": 19.967182,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Tchaka 1.302B",
+        "leadsTo": "DG Tchaka 1.302B"
+      },
+      {
+        "name": "Wormhole to Tchaka",
+        "leadsTo": "Tchaka"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 3,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Tchaka 1.302B",
+      "Wormhole to Tchaka"
+    ]
+  },
+  {
+    "id": 67702,
+    "name": "DG Nelro 1.61C",
+    "layer": "EarthForce",
+    "ownedBy": null,
+    "dangerFactor": 16.008451,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Nelro 2.61C",
+        "leadsTo": "DG Nelro 2.61C"
+      },
+      {
+        "name": "Wormhole to DG Nelro 0.61C",
+        "leadsTo": "DG Nelro 0.61C"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Nelro 2.61C",
+      "Wormhole to DG Nelro 0.61C"
+    ]
+  },
+  {
+    "id": 67713,
+    "name": "DG Nelro 0.61C",
+    "layer": "EarthForce",
+    "ownedBy": null,
+    "dangerFactor": 16.32862,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Nelro 1.61C",
+        "leadsTo": "DG Nelro 1.61C"
+      },
+      {
+        "name": "Wormhole to Nelro",
+        "leadsTo": "Nelro"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 2,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Nelro 1.61C",
+      "Wormhole to Nelro"
+    ]
+  },
+  {
+    "id": 78342,
+    "name": "DG Grandell's Paradise 2.158B",
+    "layer": "EarthForce",
+    "ownedBy": null,
+    "dangerFactor": 19.732105,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Grandell's Paradise 3.158B",
+        "leadsTo": "DG Grandell's Paradise 3.158B"
+      },
+      {
+        "name": "Wormhole to DG Grandell's Paradise 1.158B",
+        "leadsTo": "DG Grandell's Paradise 1.158B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 2,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Grandell's Paradise 3.158B",
+      "Wormhole to DG Grandell's Paradise 1.158B"
+    ]
+  },
+  {
+    "id": 78358,
+    "name": "DG Grandell's Paradise 1.158B",
+    "layer": "EarthForce",
+    "ownedBy": null,
+    "dangerFactor": 20.126747,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Grandell's Paradise 2.158B",
+        "leadsTo": "DG Grandell's Paradise 2.158B"
+      },
+      {
+        "name": "Wormhole to DG Grandell's Paradise 0.158B",
+        "leadsTo": "DG Grandell's Paradise 0.158B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 3,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Grandell's Paradise 2.158B",
+      "Wormhole to DG Grandell's Paradise 0.158B"
+    ]
+  },
+  {
+    "id": 78370,
+    "name": "DG Grandell's Paradise 0.158B",
+    "layer": "EarthForce",
+    "ownedBy": null,
+    "dangerFactor": 20.529282,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Grandell's Paradise 1.158B",
+        "leadsTo": "DG Grandell's Paradise 1.158B"
+      },
+      {
+        "name": "Wormhole to Grandell's Paradise",
+        "leadsTo": "Grandell's Paradise"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Grandell's Paradise 1.158B",
+      "Wormhole to Grandell's Paradise"
+    ]
+  },
+  {
+    "id": 71311,
+    "name": "DG Rerender 1.96B",
+    "layer": "EarthForce",
+    "ownedBy": null,
+    "dangerFactor": 21.712566,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Rerender 2.96B",
+        "leadsTo": "DG Rerender 2.96B"
+      },
+      {
+        "name": "Wormhole to DG Rerender 0.96B",
+        "leadsTo": "DG Rerender 0.96B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 2,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Rerender 2.96B",
+      "Wormhole to DG Rerender 0.96B"
+    ]
+  },
+  {
+    "id": 71325,
+    "name": "DG Rerender 0.96B",
+    "layer": "EarthForce",
+    "ownedBy": null,
+    "dangerFactor": 22.146816,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Rerender 1.96B",
+        "leadsTo": "DG Rerender 1.96B"
+      },
+      {
+        "name": "Wormhole to Rerender",
+        "leadsTo": "Rerender"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 3,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Rerender 1.96B",
+      "Wormhole to Rerender"
+    ]
+  },
+  {
+    "id": 92929,
+    "name": "DG Rerender 3.297B",
+    "layer": "EarthForce",
+    "ownedBy": null,
+    "dangerFactor": 21.355145,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Rerender 4.297B",
+        "leadsTo": "DG Rerender 4.297B"
+      },
+      {
+        "name": "Wormhole to DG Rerender 2.297B",
+        "leadsTo": "DG Rerender 2.297B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Rerender 4.297B",
+      "Wormhole to DG Rerender 2.297B"
+    ]
+  },
+  {
+    "id": 92939,
+    "name": "DG Rerender 2.297B",
+    "layer": "EarthForce",
+    "ownedBy": null,
+    "dangerFactor": 21.782248,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Rerender 3.297B",
+        "leadsTo": "DG Rerender 3.297B"
+      },
+      {
+        "name": "Wormhole to DG Rerender 1.297B",
+        "leadsTo": "DG Rerender 1.297B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 3,
+    "moons": 1,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Rerender 3.297B",
+      "Wormhole to DG Rerender 1.297B"
+    ]
+  },
+  {
+    "id": 92953,
+    "name": "DG Rerender 1.297B",
+    "layer": "EarthForce",
+    "ownedBy": null,
+    "dangerFactor": 22.217894,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Rerender 2.297B",
+        "leadsTo": "DG Rerender 2.297B"
+      },
+      {
+        "name": "Wormhole to DG Rerender 0.297B",
+        "leadsTo": "DG Rerender 0.297B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Rerender 2.297B",
+      "Wormhole to DG Rerender 0.297B"
+    ]
+  },
+  {
+    "id": 92965,
+    "name": "DG Rerender 0.297B",
+    "layer": "EarthForce",
+    "ownedBy": null,
+    "dangerFactor": 22.66225,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Rerender 1.297B",
+        "leadsTo": "DG Rerender 1.297B"
+      },
+      {
+        "name": "Wormhole to Rerender",
+        "leadsTo": "Rerender"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 2,
+    "moons": 1,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Rerender 1.297B",
+      "Wormhole to Rerender"
+    ]
+  },
+  {
+    "id": 95324,
+    "name": "DG Biham 3.316B",
+    "layer": "EarthForce",
+    "ownedBy": null,
+    "dangerFactor": 22.132149,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Biham 8.316B",
+        "leadsTo": "DG Biham 8.316B"
+      },
+      {
+        "name": "Wormhole to DG Biham 2.316B",
+        "leadsTo": "DG Biham 2.316B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Biham 8.316B",
+      "Wormhole to DG Biham 2.316B"
+    ]
+  },
+  {
+    "id": 95372,
+    "name": "DG Biham 3.316C",
+    "layer": "EarthForce",
+    "ownedBy": null,
+    "dangerFactor": 22.132149,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Biham 8.316B",
+        "leadsTo": "DG Biham 8.316B"
+      },
+      {
+        "name": "Wormhole to DG Biham 2.316C",
+        "leadsTo": "DG Biham 2.316C"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Biham 8.316B",
+      "Wormhole to DG Biham 2.316C"
+    ]
+  },
+  {
+    "id": 95334,
+    "name": "DG Biham 2.316B",
+    "layer": "EarthForce",
+    "ownedBy": null,
+    "dangerFactor": 22.574793,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Biham 3.316B",
+        "leadsTo": "DG Biham 3.316B"
+      },
+      {
+        "name": "Wormhole to DG Biham 1.316B",
+        "leadsTo": "DG Biham 1.316B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 6,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Biham 3.316B",
+      "Wormhole to DG Biham 1.316B"
+    ]
+  },
+  {
+    "id": 95344,
+    "name": "DG Biham 1.316B",
+    "layer": "EarthForce",
+    "ownedBy": null,
+    "dangerFactor": 23.026287,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Biham 2.316B",
+        "leadsTo": "DG Biham 2.316B"
+      },
+      {
+        "name": "Wormhole to DG Biham 0.316B",
+        "leadsTo": "DG Biham 0.316B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 4,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Biham 2.316B",
+      "Wormhole to DG Biham 0.316B"
+    ]
+  },
+  {
+    "id": 95356,
+    "name": "DG Biham 0.316B",
+    "layer": "EarthForce",
+    "ownedBy": null,
+    "dangerFactor": 23.486814,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Biham 1.316B",
+        "leadsTo": "DG Biham 1.316B"
+      },
+      {
+        "name": "Wormhole to Biham",
+        "leadsTo": "Biham"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Biham 1.316B",
+      "Wormhole to Biham"
+    ]
+  },
+  {
+    "id": 81082,
+    "name": "DG Proposition 2.182B",
+    "layer": "EarthForce",
+    "ownedBy": null,
+    "dangerFactor": 16.181051,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Proposition 3.182B",
+        "leadsTo": "DG Proposition 3.182B"
+      },
+      {
+        "name": "Wormhole to DG Proposition 1.182B",
+        "leadsTo": "DG Proposition 1.182B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Proposition 3.182B",
+      "Wormhole to DG Proposition 1.182B"
+    ]
+  },
+  {
+    "id": 81100,
+    "name": "DG Proposition 1.182B",
+    "layer": "EarthForce",
+    "ownedBy": null,
+    "dangerFactor": 16.504671,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Proposition 2.182B",
+        "leadsTo": "DG Proposition 2.182B"
+      },
+      {
+        "name": "Wormhole to DG Proposition 0.182B",
+        "leadsTo": "DG Proposition 0.182B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Proposition 2.182B",
+      "Wormhole to DG Proposition 0.182B"
+    ]
+  },
+  {
+    "id": 81109,
+    "name": "DG Proposition 0.182B",
+    "layer": "EarthForce",
+    "ownedBy": null,
+    "dangerFactor": 16.834766,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Proposition 1.182B",
+        "leadsTo": "DG Proposition 1.182B"
+      },
+      {
+        "name": "Wormhole to Proposition",
+        "leadsTo": "Proposition"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Proposition 1.182B",
+      "Wormhole to Proposition"
+    ]
+  },
+  {
+    "id": 95381,
+    "name": "DG Biham 2.316C",
+    "layer": "EarthForce",
+    "ownedBy": null,
+    "dangerFactor": 22.574793,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Biham 3.316C",
+        "leadsTo": "DG Biham 3.316C"
+      },
+      {
+        "name": "Wormhole to DG Biham 1.316C",
+        "leadsTo": "DG Biham 1.316C"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Biham 3.316C",
+      "Wormhole to DG Biham 1.316C"
+    ]
+  },
+  {
+    "id": 95395,
+    "name": "DG Biham 1.316C",
+    "layer": "EarthForce",
+    "ownedBy": null,
+    "dangerFactor": 23.026287,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Biham 2.316C",
+        "leadsTo": "DG Biham 2.316C"
+      },
+      {
+        "name": "Wormhole to DG Biham 0.316C",
+        "leadsTo": "DG Biham 0.316C"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Biham 2.316C",
+      "Wormhole to DG Biham 0.316C"
+    ]
+  },
+  {
+    "id": 95403,
+    "name": "DG Biham 0.316C",
+    "layer": "EarthForce",
+    "ownedBy": null,
+    "dangerFactor": 23.486814,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Biham 1.316C",
+        "leadsTo": "DG Biham 1.316C"
+      },
+      {
+        "name": "Wormhole to Biham",
+        "leadsTo": "Biham"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 3,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Biham 1.316C",
+      "Wormhole to Biham"
+    ]
   }
 ]
