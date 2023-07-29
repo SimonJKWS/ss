@@ -239,23 +239,26 @@ namespace ssbot_6_cs {
         }
         public async void UpdateWeaponData() {
             weapons.Clear();
+            try {
+                bool b = memory.Read<bool>(memory.shipInfoToggle.finalAddress);
+                // Send F10 key
+                if(!b) await SendKey((char)0x79);
+                nint weaponListAddress = memory.Read<int>(memory.weaponStatList.finalAddress);
+                nint listAddress = memory.Read<int>(weaponListAddress + 0x890);
+                var weaponList = memory.ReadList1(listAddress);
+                foreach(var weapon in weaponList) {
+                    if(weapon == 0) continue;
+                    var newWeapon = new Weapon();
+                    newWeapon.ReadFromGUI(memory, weapon);
+                    weapons.Add(newWeapon);
+                }
 
-            bool b = memory.Read<bool>(memory.shipInfoToggle.finalAddress);
-            // Send F10 key
-            if(!b) await SendKey((char)0x79);
-            nint weaponListAddress = memory.Read<int>(memory.weaponStatList.finalAddress);
-            nint listAddress = memory.Read<int>(weaponListAddress + 0x890);
-            var weaponList = memory.ReadList1(listAddress);
-            foreach(var weapon in weaponList) {
-                if(weapon == 0) continue;
-                var newWeapon = new Weapon();
-                newWeapon.ReadFromGUI(memory, weapon);
-                weapons.Add(newWeapon);
-            }
-
-            b = memory.Read<bool>(memory.shipInfoToggle.finalAddress);
-            if(b) {
-                SendKey((char)0x79);
+                b = memory.Read<bool>(memory.shipInfoToggle.finalAddress);
+                if(b) {
+                    SendKey((char)0x79);
+                }
+            }catch(System.Exception e) {
+                Program.LogException(e);
             }
         }
         public int GetSelectedTargetID() {

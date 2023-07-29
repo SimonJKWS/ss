@@ -324,7 +324,7 @@ namespace ssbot_6_cs {
             nint listEnd = Read<int>(listAddress + 0x4);
             nint endingItem = Read<int>(listAddress + 0x8);
             if(listStart == 0 || listEnd == 0) {
-                Program.LogError("Invalid list address: " + listAddress.ToString("X"));
+                throw new System.Exception("Invalid list address: " + listAddress.ToString("X"));
                 return new();
             }
             List<nint> ret = new();
