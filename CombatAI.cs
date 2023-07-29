@@ -40,11 +40,11 @@ namespace ssbot_6_cs {
         }
 
         public Weapon GetHighestDpsWeapon() {
-            return bot.weapons.OrderByDescending(e => e.dps).FirstOrDefault();
+            return bot!.weapons!.OrderByDescending(e => e.dps).FirstOrDefault()!;
         }
 
         public Weapon GetOptimalWeapon(float range) {
-            return bot.weapons.Where(e => e.range > range).OrderByDescending(e => e.dps).FirstOrDefault();
+            return bot!.weapons!.Where(e => e.range > range).OrderByDescending(e => e.dps).FirstOrDefault()!;
         }
     }
 
@@ -229,11 +229,27 @@ namespace ssbot_6_cs {
             // Normal target
             if(target == null) GetTarget(maxTargetRange);
 
-            if(target == null) return false;
+            if(target == null) {
+                bot.Shoot(false);
+                return false;
+            }
 
             // Rotate towards target
             bot!.RotateTowards(ref target);
+            var weapon = GetOptimalWeapon(Vector2.Distance(bot.playerEntity.position, target.position));
+            if(weapon != null) {
+                bot.SelectWeapon(weapon.id);
+            }
+            bot.Shoot(true);
 
+            bool facingTarget = bot.IsFacing(target.position);
+
+            Inventory.Item? dpsSuperitem;
+            if(!facingTarget) dpsSuperitem = bot.inventory.GetItem(Program.DPSSuperitems.Where(e => !e.mustFaceTarget).Select(e => e.name).ToArray());
+            else dpsSuperitem = bot.inventory.GetItem(Program.DPSSuperitems.Select(e => e.name).ToArray());
+            if(dpsSuperitem != null) {
+                bot.inventory.UseItem(dpsSuperitem);
+            }
 
             return true;
         }

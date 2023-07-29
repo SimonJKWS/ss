@@ -8,7 +8,8 @@ using System.Threading.Tasks;
 namespace ssbot_6_cs {
     internal class Entity {
         public static class EntityTypes {
-              public const ushort planet = 0x72AC;
+            public const ushort ship = 0x4B10;
+            public const ushort planet = 0x72AC;
             public const ushort star = 0x6E64;
             public const ushort moon = 0x3D40;
             public const ushort asteroid = 0x2B08;
@@ -485,9 +486,9 @@ namespace ssbot_6_cs {
             }
         }
         public delegate bool LootFilterCallback(Entity e);
-        public Entity GetNearestLoot(Vector2 position, Dictionary<int, long> ignoredDebris, LootFilterCallback lootFilter = null) {
+        public Entity? GetNearestLoot(Vector2 position, Dictionary<int, long> ignoredDebris, LootFilterCallback? lootFilter = null) {
             lock(entityListLock) {
-                Entity nearest = null;
+                Entity? nearest = null;
                 double nearestDistance = double.MaxValue;
                 foreach(Entity entity in allEntities) {
                     if(ignoredDebris.ContainsKey(entity.id)) continue;

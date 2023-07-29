@@ -1,5 +1,6 @@
 ﻿using Newtonsoft.Json;
 using System.Diagnostics;
+using System.Numerics;
 using System.Runtime.InteropServices;
 
 namespace ssbot_6_cs {
@@ -121,7 +122,6 @@ namespace ssbot_6_cs {
         #endregion
         #region ===== Bot settings
         public bool doUniverseMapping = true;
-        public string homeSystem = "Fortress";
         public float prospectorTractorRange = 1180;
         public float surfaceScannerRange = 500;
         #endregion
@@ -537,6 +537,13 @@ namespace ssbot_6_cs {
             }
             SetPathTo(targetGal);
             return true;
+        }
+
+        public bool IsFacing(Vector2 position, float angle = 0.99f) {
+            var forward = playerEntity.Forward();
+            var direction = (position - playerEntity.position).normalized;
+            var dot = Vector2.Dot(forward, direction);
+            return dot > angle;
         }
         #endregion
         #region ===== Client interactions
@@ -997,6 +1004,9 @@ namespace ssbot_6_cs {
 
             }
         }
+        public void SelectWeapon(int weaponId) {
+            memory.Write(weaponId, memory.selectedWeaponID);
+        }
         #endregion
         #region ===== Data dumps
         public delegate bool DumpEntitiesCallback(Entity entity);
@@ -1027,7 +1037,7 @@ namespace ssbot_6_cs {
         }
         #endregion
         #region ===== Scooping
-        protected Entity targetDebris;
+        protected Entity? targetDebris;
         private int targetDebrisId;
         protected long lastTargetDebrisSetAt;
         protected long lastScoopHoldStartTime;
@@ -1035,7 +1045,7 @@ namespace ssbot_6_cs {
         protected Dictionary<int, long> ignoredDebris = new();
 
 
-        public bool ScoopLoot(float maxDistance, out bool moved, bool allowMovement = false, EntityList.LootFilterCallback lootFilter = null) {
+        public bool ScoopLoot(float maxDistance, out bool moved, bool allowMovement = false, EntityList.LootFilterCallback? lootFilter = null, Vector2 anchorPosition = default) {
             moved = false;
             if(targetDebris == null) targetDebris = null;
             if(this.targetDebris != null) {
@@ -1044,10 +1054,11 @@ namespace ssbot_6_cs {
                     this.targetDebris = null;
                 }
             }
+            if(anchorPosition == default) anchorPosition = playerEntity.position;
             // See if can get new target debris
             if(targetDebris == null || Program.time > lastTargetDebrisSetAt + 2000) {
-                var nearestDebris = entityList.GetNearestLoot(playerEntity.position, ignoredDebris, lootFilter);
-                if(nearestDebris != null && Vector2.Distance(nearestDebris.position, playerEntity.position) < maxDistance) {
+                var nearestDebris = entityList.GetNearestLoot(anchorPosition, ignoredDebris, lootFilter);
+                if(nearestDebris != null && Vector2.Distance(nearestDebris.position, anchorPosition) < maxDistance) {
                     targetDebris = nearestDebris;
                     if(targetDebris.id != targetDebrisId) lastTargetDebrisSetAt = Program.time;
                     targetDebrisId = targetDebris.id;

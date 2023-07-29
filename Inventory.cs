@@ -34,6 +34,13 @@
             }
             return null;
         }
+        public Item GetItemNoCooldown(string[] names) {
+            foreach(var name in names) {
+                var item = GetItem(name);
+                if(item != null && item.charge >= 1) return item;
+            }
+            return null;
+        }
 
         public Item GetItem(nint id1) {
             return items.FirstOrDefault(x => x.id1 == id1);

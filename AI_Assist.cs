@@ -12,8 +12,13 @@ namespace ssbot_6_cs {
         // ===== Settings
         public bool scoopLoots;
 
-        private const float idleDistance = 300;
-        private const float combatDistance = 1000;
+        private const float idleDistance = 1500;
+        private const float combatDistance = 2500;
+
+        public enum Role { None, Tank, DPS, Healer, Engi, FC, Gunner }
+        public Role role;
+        public bool allowAutoTargeting;
+        public int priorityTargetId;
 
         // ===== Leader
         public string leaderName = "Aggravation Augmenter";
@@ -24,6 +29,10 @@ namespace ssbot_6_cs {
         private LookForLeaderState lookForLeaderState;
         private string lostLeaderInGal = "";
         private bool checkingGalForLeader;
+
+        private Entity? targetEntity;
+        private enum State { Idle, Combat }
+        private State state;
 
         // ===== Overrides
         public override void Start(BotInstance bot) {
@@ -52,59 +61,94 @@ namespace ssbot_6_cs {
                 LogAction("Dead");
                 return;
             }
+            state = State.Idle;
 
             leaderEntity = bot!.entityList.FindByName(leaderName, ref bot.entityList.allShips);
-            if(leaderEntity == null) {
-                if(lookForLeaderState == LookForLeaderState.None) {
-                    lostLeaderInGal = bot.currentLocation!.name!;
-                    lookForLeaderState = LookForLeaderState.ProbablyWarped;
-                }
-                if(lookForLeaderState == LookForLeaderState.ProbablyWarped) {
-                    // Get wormhole within 500 distance of last leader position
-                    var wormhole = bot.entityList.GetNearest(bot.entityList.wormholes, leaderLastPosition, 500);
-                    if(wormhole != null) {
-                        LogAction("Checking if leader warped through " + wormhole.name);
-                        // Leader likely warped through this wormhole
-                        checkingGalForLeader = true;
-                        bot.TryUseSpeedUp(wormhole);
-                        bot.WarpThrough(wormhole);
-                    } else {
-                        lookForLeaderState = LookForLeaderState.ProbablyDocked;
-                    }
-                } else if(lookForLeaderState == LookForLeaderState.ProbablyDocked) {
-                    var station = bot.entityList.GetNearest(bot.entityList.bases, leaderLastPosition, 500);
-                    if(station != null) {
-                        // Wait for leader to undock
-                        LogAction("Waiting for leader to undock");
-                    } else {
-                        lookForLeaderState = LookForLeaderState.LeaderMoved;
-                    }
-                } else if(lookForLeaderState == LookForLeaderState.LeaderMoved) {
-                    string targetGal = "";
-                    // Search through other bot clients to find leader
-                    lock(Program.bots) {
-                        foreach(var bot in Program.bots) {
-                            if(bot.playerEntity != null && bot.playerEntity.name == leaderName) {
-                                targetGal = bot.currentLocation!.name!;
-                            }
-                        }
-                    }
-                    if(targetGal == "" || targetGal == bot.currentLocation!.name)
-                        lookForLeaderState = LookForLeaderState.ProbablyLoggedOff;
-                    else {
-                        LogAction("Catching up to leader position");
-                        bot.SetPathTo(targetGal);
-                        bot.TraversePath();
-                    }
-                } else if(lookForLeaderState == LookForLeaderState.ProbablyLoggedOff) {
-                    LogAction("Waiting for leader to log in");
-                }
-                return;
-            }
+            //if(leaderEntity == null) {
+            //    if(lookForLeaderState == LookForLeaderState.None) {
+            //        lostLeaderInGal = bot.currentLocation!.name!;
+            //        lookForLeaderState = LookForLeaderState.ProbablyWarped;
+            //    }
+            //    if(lookForLeaderState == LookForLeaderState.ProbablyWarped) {
+            //        // Get wormhole within 500 distance of last leader position
+            //        var wormhole = bot.entityList.GetNearest(bot.entityList.wormholes, leaderLastPosition, 500);
+            //        if(wormhole != null) {
+            //            LogAction("Checking if leader warped through " + wormhole.name);
+            //            // Leader likely warped through this wormhole
+            //            checkingGalForLeader = true;
+            //            bot.TryUseSpeedUp(wormhole);
+            //            bot.WarpThrough(wormhole);
+            //        } else {
+            //            lookForLeaderState = LookForLeaderState.ProbablyDocked;
+            //        }
+            //    } else if(lookForLeaderState == LookForLeaderState.ProbablyDocked) {
+            //        var station = bot.entityList.GetNearest(bot.entityList.bases, leaderLastPosition, 500);
+            //        if(station != null) {
+            //            // Wait for leader to undock
+            //            LogAction("Waiting for leader to undock");
+            //        } else {
+            //            lookForLeaderState = LookForLeaderState.LeaderMoved;
+            //        }
+            //    } else if(lookForLeaderState == LookForLeaderState.LeaderMoved) {
+            //        string targetGal = "";
+            //        // Search through other bot clients to find leader
+            //        lock(Program.bots) {
+            //            foreach(var bot in Program.bots) {
+            //                if(bot.playerEntity != null && bot.playerEntity.name == leaderName) {
+            //                    targetGal = bot.currentLocation!.name!;
+            //                }
+            //            }
+            //        }
+            //        if(targetGal == "" || targetGal == bot.currentLocation!.name)
+            //            lookForLeaderState = LookForLeaderState.ProbablyLoggedOff;
+            //        else {
+            //            LogAction("Catching up to leader position");
+            //            bot.SetPathTo(targetGal);
+            //            bot.TraversePath();
+            //        }
+            //    } else if(lookForLeaderState == LookForLeaderState.ProbablyLoggedOff) {
+            //        LogAction("Waiting for leader to log in");
+            //    }
+            //    return;
+            //}
             leaderLastPosition = leaderEntity.position;
 
-            if(Vector2.Distance(bot.playerEntity.position, leaderEntity.position) > idleDistance) {
+            bool hasLootTarget = false;
+            bool moved = false;
+            if(scoopLoots) {
+                hasLootTarget = bot.ScoopLoot(combatDistance, out moved, true, null, leaderEntity.position);
+                if(hasLootTarget) state = State.Combat;
+            }
+            if(leaderEntity == null) return;
 
+            switch(role) {
+                case Role.None:
+                    // Just do nothing
+                    break;
+                case Role.Tank:
+                    break;
+                case Role.DPS:
+                    if(priorityTargetId != 0) {
+                        bot!.combatai!.SetPriorityTarget(priorityTargetId);
+                        if(bot.combatai.Update(!moved, combatDistance)) state = State.Combat;
+                    }
+                    break;
+                case Role.Healer:
+                    break;
+                case Role.Engi:
+                    break;
+                case Role.FC:
+                    break;
+                case Role.Gunner:
+                    break;
+                default:
+                    break;
+            }
+
+            if(state == State.Idle && Vector2.Distance(bot.playerEntity.position, leaderEntity.position) > idleDistance) {
+                bot.Autopilot(ref leaderEntity);
+            }else if(state == State.Combat && Vector2.Distance(bot.playerEntity.position, leaderEntity.position) > combatDistance) {
+                bot.Autopilot(ref leaderEntity);
             }
         }
     }

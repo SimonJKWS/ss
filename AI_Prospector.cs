@@ -277,7 +277,7 @@ namespace ssbot_6_cs {
             // Handle break
             if(Program.time < breakTime) {
                 LogAction("Taking a break");
-                var homeSystem = UniverseMap.GetGalaxyByName(bot.homeSystem);
+                var homeSystem = UniverseMap.GetGalaxyByName(Program.homeGalaxy);
                 if(homeSystem != null && currentLocation != homeSystem) {
                     LogAction("Going home");
                     bot.SetPathTo(homeSystem.name);

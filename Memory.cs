@@ -48,7 +48,7 @@ namespace ssbot_6_cs {
         // == Autopilot ==
         public MemoryAddress autopilotOn = new(0x6A7E68, 0x0);
         public MemoryAddress autopilotPosX = new(0x785BC8 + 0x0, 0x0);
-        public MemoryAddress autopilotPosY = new(0x785BC8 + 0x4, 0x0);
+        public MemoryAddress autopilotPosY = new(0x785BC8 - 0x4, 0x0);
         public MemoryAddress autopilotTargetEntityID = new(0x785BC8-14, 0x0);
         // == Input ==
         public MemoryAddress hotkey0itemID1 = new(0x006FF1E4, new List<int> { 0x4, 0, 0x8, 0, 0x18 }, 0x0);
