@@ -46,7 +46,7 @@ namespace ssbot_6_cs {
         public static readonly string[] ProspectorBeams = new string[] { "Drilling Beam", "Deeper Core Drilling Beam", "Precision Drilling Beam", "Sensitive Drilling Beam" };
         public static readonly string[] IgnoredProspectableNodes = new string[] { "Silicon", "Metals", "Nuclear Waste", "Xeno Isotope", "Pyrite" };
 
-        public static string homeGalaxy = "Toses";
+        public static string homeGalaxy = "Checkmark";
         public static string dumpBase = "Dump";
         public static string team = "Trawlers";
 

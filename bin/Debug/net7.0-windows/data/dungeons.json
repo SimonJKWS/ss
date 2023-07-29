@@ -2413,5 +2413,292 @@
     "depth": 5,
     "isFullyExplored": false,
     "levels": []
+  },
+  {
+    "name": "DG Microscopium 5.1",
+    "rootGalaxy": "Microscopium",
+    "depth": 5,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Lieto 10.311",
+    "rootGalaxy": "Lieto",
+    "depth": 10,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Kilauea 15.56",
+    "rootGalaxy": "Kilauea",
+    "depth": 15,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Kilauea 11.494",
+    "rootGalaxy": "Kilauea",
+    "depth": 11,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Virgo 5.60",
+    "rootGalaxy": "Virgo",
+    "depth": 5,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Magellan 11.284",
+    "rootGalaxy": "Magellan",
+    "depth": 11,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Blaylock 6.315",
+    "rootGalaxy": "Blaylock",
+    "depth": 6,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Curie 3.94",
+    "rootGalaxy": "Curie",
+    "depth": 3,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Curie 10.537",
+    "rootGalaxy": "Curie",
+    "depth": 10,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Bloch 9.453",
+    "rootGalaxy": "Bloch",
+    "depth": 9,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Mimosa 5.57",
+    "rootGalaxy": "Mimosa",
+    "depth": 5,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Sadalbari 8.222",
+    "rootGalaxy": "Sadalbari",
+    "depth": 8,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Sadalbari 11.316",
+    "rootGalaxy": "Sadalbari",
+    "depth": 11,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Utley 4.83",
+    "rootGalaxy": "Utley",
+    "depth": 4,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Utley 13.321",
+    "rootGalaxy": "Utley",
+    "depth": 13,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Porrerus 5.290",
+    "rootGalaxy": "Porrerus",
+    "depth": 5,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Tiptree 5.74",
+    "rootGalaxy": "Tiptree",
+    "depth": 5,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Tiptree 10.170",
+    "rootGalaxy": "Tiptree",
+    "depth": 10,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Tiptree 15.212",
+    "rootGalaxy": "Tiptree",
+    "depth": 15,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Tiptree 9.375",
+    "rootGalaxy": "Tiptree",
+    "depth": 9,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Norton 12.270",
+    "rootGalaxy": "Norton",
+    "depth": 12,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Circinus 6.384",
+    "rootGalaxy": "Circinus",
+    "depth": 6,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Kurhah 6.76",
+    "rootGalaxy": "Kurhah",
+    "depth": 6,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Letham 10.46",
+    "rootGalaxy": "Letham",
+    "depth": 10,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Kared 6.495",
+    "rootGalaxy": "Kared",
+    "depth": 6,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Motley 14.293",
+    "rootGalaxy": "Motley",
+    "depth": 14,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Poe 4.345",
+    "rootGalaxy": "Poe",
+    "depth": 4,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Amuru 3.374",
+    "rootGalaxy": "Amuru",
+    "depth": 3,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Amuru 4.381",
+    "rootGalaxy": "Amuru",
+    "depth": 4,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Benetnasch 5.191",
+    "rootGalaxy": "Benetnasch",
+    "depth": 5,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Albaniero 5.304",
+    "rootGalaxy": "Albaniero",
+    "depth": 5,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Albaniero 4.519",
+    "rootGalaxy": "Albaniero",
+    "depth": 4,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Pimms 12.93",
+    "rootGalaxy": "Pimms",
+    "depth": 12,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Solaris 15.442",
+    "rootGalaxy": "Solaris",
+    "depth": 15,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Situla 15.51",
+    "rootGalaxy": "Situla",
+    "depth": 15,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Situla 12.53",
+    "rootGalaxy": "Situla",
+    "depth": 12,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Situla 11.66",
+    "rootGalaxy": "Situla",
+    "depth": 11,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Situla 14.358",
+    "rootGalaxy": "Situla",
+    "depth": 14,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Waugh 5.17",
+    "rootGalaxy": "Waugh",
+    "depth": 5,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Waugh 3.513",
+    "rootGalaxy": "Waugh",
+    "depth": 3,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Wilhelm 6.143",
+    "rootGalaxy": "Wilhelm",
+    "depth": 6,
+    "isFullyExplored": false,
+    "levels": []
   }
 ]

@@ -274,48 +274,107 @@
     ]
   },
   {
-    "id": 0,
+    "id": 33312,
     "name": "Waugh",
-    "layer": null,
+    "layer": "EarthForce Space",
     "ownedBy": null,
     "dangerFactor": 0.0,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Tuvkhun",
+        "leadsTo": "Tuvkhun"
+      },
+      {
+        "name": "Wormhole to Corkscrew",
+        "leadsTo": "Corkscrew"
+      },
+      {
+        "name": "Wormhole to DG Waugh 5.17",
+        "leadsTo": "DG Waugh 5.17"
+      },
+      {
+        "name": "Wormhole to DG Waugh 3.513",
+        "leadsTo": "DG Waugh 3.513"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 2,
+    "planets": 1,
     "moons": 0,
     "asteroids": 0,
-    "aistations": 0,
+    "aistations": 2,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Tuvkhun",
+      "Wormhole to Corkscrew",
+      "Wormhole to DG Waugh 5.17",
+      "Wormhole to DG Waugh 3.513"
+    ]
   },
   {
-    "id": 0,
+    "id": 33836,
     "name": "Earthforce Sanctuary Bravo",
-    "layer": null,
+    "layer": "Wild Space",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 1.2,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
+    "wormholes": [
+      {
+        "name": "Wormhole to Muzuna",
+        "leadsTo": "Muzuna"
+      },
+      {
+        "name": "Wormhole to Treltrock",
+        "leadsTo": "Treltrock"
+      },
+      {
+        "name": "Proto Wormhole to Orchestral",
+        "leadsTo": "le to Orchestral"
+      },
+      {
+        "name": "Wormhole to Sondadarla",
+        "leadsTo": "Sondadarla"
+      },
+      {
+        "name": "Wormhole to Termanwe",
+        "leadsTo": "Termanwe"
+      },
+      {
+        "name": "Wormhole to Tuvkhun",
+        "leadsTo": "Tuvkhun"
+      },
+      {
+        "name": "Wormhole to Earthforce Perilous Outpost",
+        "leadsTo": "Earthforce Perilous Outpost"
+      }
+    ],
     "dungeons": 0,
-    "stars": 0,
+    "stars": 1,
     "planets": 0,
     "moons": 0,
-    "asteroids": 0,
-    "aistations": 0,
+    "asteroids": 50,
+    "aistations": 1,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Muzuna",
+      "Wormhole to Treltrock",
+      "Proto Wormhole to Orchestral",
+      "Wormhole to Sondadarla",
+      "Wormhole to Termanwe",
+      "Wormhole to Tuvkhun",
+      "Wormhole to Earthforce Perilous Outpost"
+    ]
   },
   {
     "id": 32770,
@@ -715,26 +774,43 @@
     ]
   },
   {
-    "id": 0,
+    "id": 32818,
     "name": "Corkscrew",
-    "layer": null,
+    "layer": "EarthForce Space",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 0.1,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
+    "wormholes": [
+      {
+        "name": "Wormhole to Waugh",
+        "leadsTo": "Waugh"
+      },
+      {
+        "name": "Wormhole to Hamilton",
+        "leadsTo": "Hamilton"
+      },
+      {
+        "name": "Wormhole to Tyneheld",
+        "leadsTo": "Tyneheld"
+      }
+    ],
     "dungeons": 0,
-    "stars": 0,
+    "stars": 1,
     "planets": 0,
     "moons": 0,
-    "asteroids": 0,
-    "aistations": 0,
+    "asteroids": 40,
+    "aistations": 1,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Waugh",
+      "Wormhole to Hamilton",
+      "Wormhole to Tyneheld"
+    ]
   },
   {
     "id": 32844,
@@ -796,26 +872,33 @@
     ]
   },
   {
-    "id": 0,
+    "id": 53438,
     "name": "Edge of Reason",
-    "layer": null,
+    "layer": "Nexus",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 0.2,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
+    "wormholes": [
+      {
+        "name": "Wormhole to Wolf 359",
+        "leadsTo": "Wolf 359"
+      }
+    ],
     "dungeons": 0,
-    "stars": 0,
+    "stars": 11,
     "planets": 0,
     "moons": 0,
     "asteroids": 0,
-    "aistations": 0,
+    "aistations": 1,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Wolf 359"
+    ]
   },
   {
     "id": 32772,
@@ -904,26 +987,58 @@
     "wormholeNames": []
   },
   {
-    "id": 0,
+    "id": 53234,
     "name": "Arena Lobby",
-    "layer": null,
+    "layer": "EarthForce Space",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 0.1,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
+    "wormholes": [
+      {
+        "name": "Wormhole to The Colosseum",
+        "leadsTo": "The Colosseum"
+      },
+      {
+        "name": "Wormhole to The Planetarium",
+        "leadsTo": "The Planetarium"
+      },
+      {
+        "name": "Rift to The Crucible",
+        "leadsTo": "The Crucible"
+      },
+      {
+        "name": "Wormhole to Improcerus",
+        "leadsTo": "Improcerus"
+      },
+      {
+        "name": "Wormhole to Galactic Colosseum",
+        "leadsTo": "Galactic Colosseum"
+      },
+      {
+        "name": "Wormhole to Vivace",
+        "leadsTo": "Vivace"
+      }
+    ],
     "dungeons": 0,
-    "stars": 0,
+    "stars": 1,
     "planets": 0,
-    "moons": 0,
-    "asteroids": 0,
-    "aistations": 0,
+    "moons": 6,
+    "asteroids": 100,
+    "aistations": 2,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to The Colosseum",
+      "Wormhole to The Planetarium",
+      "Rift to The Crucible",
+      "Wormhole to Improcerus",
+      "Wormhole to Galactic Colosseum",
+      "Wormhole to Vivace"
+    ]
   },
   {
     "id": 0,
@@ -3089,48 +3204,82 @@
     ]
   },
   {
-    "id": 0,
+    "id": 32910,
     "name": "Albali",
-    "layer": null,
+    "layer": "EarthForce Space",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 0.6,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
+    "wormholes": [
+      {
+        "name": "Wormhole to Lychee",
+        "leadsTo": "Lychee"
+      },
+      {
+        "name": "Wormhole to Bronte",
+        "leadsTo": "Bronte"
+      }
+    ],
     "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
-    "moons": 0,
+    "stars": 3,
+    "planets": 9,
+    "moons": 11,
     "asteroids": 0,
-    "aistations": 0,
+    "aistations": 3,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Lychee",
+      "Wormhole to Bronte"
+    ]
   },
   {
-    "id": 0,
+    "id": 32872,
     "name": "Amuru",
-    "layer": null,
+    "layer": "EarthForce Space",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 0.4,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Capella",
+        "leadsTo": "Capella"
+      },
+      {
+        "name": "Wormhole to Lychee",
+        "leadsTo": "Lychee"
+      },
+      {
+        "name": "Wormhole to DG Amuru 3.374",
+        "leadsTo": "DG Amuru 3.374"
+      },
+      {
+        "name": "Wormhole to DG Amuru 4.381",
+        "leadsTo": "DG Amuru 4.381"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 2,
     "planets": 0,
     "moons": 0,
     "asteroids": 0,
-    "aistations": 0,
+    "aistations": 1,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Capella",
+      "Wormhole to Lychee",
+      "Wormhole to DG Amuru 3.374",
+      "Wormhole to DG Amuru 4.381"
+    ]
   },
   {
     "id": 32902,
@@ -3216,14 +3365,23 @@
     ]
   },
   {
-    "id": 0,
+    "id": 123155,
     "name": "Juxtaposition I6G6-M",
-    "layer": null,
+    "layer": "EarthForce Space",
     "ownedBy": null,
     "dangerFactor": 0.0,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
+    "wormholes": [
+      {
+        "name": "Wormhole to Imponderable",
+        "leadsTo": "Imponderable"
+      },
+      {
+        "name": "Wormhole to Goon",
+        "leadsTo": "Goon"
+      }
+    ],
     "dungeons": 0,
     "stars": 0,
     "planets": 0,
@@ -3233,9 +3391,12 @@
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Imponderable",
+      "Wormhole to Goon"
+    ]
   },
   {
     "id": 32922,
@@ -3311,14 +3472,23 @@
     ]
   },
   {
-    "id": 0,
+    "id": 123314,
     "name": "Concourse I7A7-T",
-    "layer": null,
+    "layer": "EarthForce Space",
     "ownedBy": null,
     "dangerFactor": 0.0,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
+    "wormholes": [
+      {
+        "name": "Wormhole to Inn",
+        "leadsTo": "Inn"
+      },
+      {
+        "name": "Wormhole to Asterism",
+        "leadsTo": "Asterism"
+      }
+    ],
     "dungeons": 0,
     "stars": 0,
     "planets": 0,
@@ -3328,9 +3498,12 @@
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Inn",
+      "Wormhole to Asterism"
+    ]
   },
   {
     "id": 32862,
@@ -3538,14 +3711,23 @@
     ]
   },
   {
-    "id": 0,
+    "id": 54754,
     "name": "Lavanite",
-    "layer": null,
+    "layer": "EarthForce Space",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 0.5,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
+    "wormholes": [
+      {
+        "name": "Wormhole to Ranas con Ganas",
+        "leadsTo": "Ranas con Ganas"
+      },
+      {
+        "name": "Rift to Infernal Tempest",
+        "leadsTo": "Infernal Tempest"
+      }
+    ],
     "dungeons": 0,
     "stars": 0,
     "planets": 0,
@@ -3555,9 +3737,12 @@
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Ranas con Ganas",
+      "Rift to Infernal Tempest"
+    ]
   },
   {
     "id": 32906,
@@ -4479,48 +4664,92 @@
     ]
   },
   {
-    "id": 0,
+    "id": 32839,
     "name": "Blaylock",
-    "layer": null,
+    "layer": "EarthForce Space",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 0.7,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
-    "moons": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Tweety Spy",
+        "leadsTo": "Tweety Spy"
+      },
+      {
+        "name": "Wormhole to Caligro Minoris",
+        "leadsTo": "Caligro Minoris"
+      },
+      {
+        "name": "Wormhole to Virgo",
+        "leadsTo": "Virgo"
+      },
+      {
+        "name": "Wormhole to Lunder",
+        "leadsTo": "Lunder"
+      },
+      {
+        "name": "Wormhole to Underworld",
+        "leadsTo": "Underworld"
+      },
+      {
+        "name": "Wormhole to DG Blaylock 6.315",
+        "leadsTo": "DG Blaylock 6.315"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 8,
+    "moons": 15,
     "asteroids": 0,
-    "aistations": 0,
+    "aistations": 2,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Tweety Spy",
+      "Wormhole to Caligro Minoris",
+      "Wormhole to Virgo",
+      "Wormhole to Lunder",
+      "Wormhole to Underworld",
+      "Wormhole to DG Blaylock 6.315"
+    ]
   },
   {
-    "id": 0,
+    "id": 32896,
     "name": "Vici",
-    "layer": null,
+    "layer": "EarthForce Space",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 0.7,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
+    "wormholes": [
+      {
+        "name": "Wormhole to Tweety Spy",
+        "leadsTo": "Tweety Spy"
+      },
+      {
+        "name": "Wormhole to Adroit",
+        "leadsTo": "Adroit"
+      }
+    ],
     "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
-    "moons": 0,
+    "stars": 1,
+    "planets": 7,
+    "moons": 10,
     "asteroids": 0,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Tweety Spy",
+      "Wormhole to Adroit"
+    ]
   },
   {
     "id": 32797,
@@ -4670,26 +4899,38 @@
     ]
   },
   {
-    "id": 0,
+    "id": 55017,
     "name": "Steppes",
-    "layer": null,
+    "layer": "EarthForce Space",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 0.5,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
+    "wormholes": [
+      {
+        "name": "Wormhole to Steppes Plains",
+        "leadsTo": "Steppes Plains"
+      },
+      {
+        "name": "Wormhole to Bechtel",
+        "leadsTo": "Bechtel"
+      }
+    ],
     "dungeons": 0,
-    "stars": 0,
+    "stars": 1,
     "planets": 0,
-    "moons": 0,
+    "moons": 1,
     "asteroids": 0,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Steppes Plains",
+      "Wormhole to Bechtel"
+    ]
   },
   {
     "id": 32949,
@@ -4966,26 +5207,58 @@
     ]
   },
   {
-    "id": 0,
+    "id": 52070,
     "name": "Lyceum",
-    "layer": null,
+    "layer": "Serengeti",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 0.1,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
+    "wormholes": [
+      {
+        "name": "Wormhole to Serengeti Blockade",
+        "leadsTo": "Serengeti Blockade"
+      },
+      {
+        "name": "Wormhole to Platonic Academy",
+        "leadsTo": "Platonic Academy"
+      },
+      {
+        "name": "Wormhole to The Acropolis",
+        "leadsTo": "The Acropolis"
+      },
+      {
+        "name": "Wormhole to Building Academy Entrance",
+        "leadsTo": "Building Academy Entrance"
+      },
+      {
+        "name": "Wormhole to Sol",
+        "leadsTo": "Sol"
+      },
+      {
+        "name": "Wormhole to Deep Space",
+        "leadsTo": "Deep Space"
+      }
+    ],
     "dungeons": 0,
-    "stars": 0,
+    "stars": 4,
     "planets": 0,
     "moons": 0,
     "asteroids": 0,
-    "aistations": 0,
+    "aistations": 13,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Serengeti Blockade",
+      "Wormhole to Platonic Academy",
+      "Wormhole to The Acropolis",
+      "Wormhole to Building Academy Entrance",
+      "Wormhole to Sol",
+      "Wormhole to Deep Space"
+    ]
   },
   {
     "id": 40769,
@@ -5311,14 +5584,23 @@
     ]
   },
   {
-    "id": 0,
+    "id": 123110,
     "name": "Juxtaposition T2C2-L",
-    "layer": null,
+    "layer": "EarthForce Space",
     "ownedBy": null,
     "dangerFactor": 0.0,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
+    "wormholes": [
+      {
+        "name": "Wormhole to Thermia",
+        "leadsTo": "Thermia"
+      },
+      {
+        "name": "Wormhole to Caravel",
+        "leadsTo": "Caravel"
+      }
+    ],
     "dungeons": 0,
     "stars": 0,
     "planets": 0,
@@ -5328,9 +5610,12 @@
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Thermia",
+      "Wormhole to Caravel"
+    ]
   },
   {
     "id": 32841,
@@ -6149,26 +6434,53 @@
     ]
   },
   {
-    "id": 0,
+    "id": 32879,
     "name": "Albaniero",
-    "layer": null,
+    "layer": "EarthForce Space",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 0.5,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
-    "moons": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Aldhanab",
+        "leadsTo": "Aldhanab"
+      },
+      {
+        "name": "Wormhole to Nasir",
+        "leadsTo": "Nasir"
+      },
+      {
+        "name": "Wormhole to Absolution",
+        "leadsTo": "Absolution"
+      },
+      {
+        "name": "Wormhole to DG Albaniero 5.304",
+        "leadsTo": "DG Albaniero 5.304"
+      },
+      {
+        "name": "Wormhole to DG Albaniero 4.519",
+        "leadsTo": "DG Albaniero 4.519"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 2,
+    "planets": 5,
+    "moons": 4,
     "asteroids": 0,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Aldhanab",
+      "Wormhole to Nasir",
+      "Wormhole to Absolution",
+      "Wormhole to DG Albaniero 5.304",
+      "Wormhole to DG Albaniero 4.519"
+    ]
   },
   {
     "id": 0,
@@ -7070,48 +7382,82 @@
     ]
   },
   {
-    "id": 0,
+    "id": 33635,
     "name": "Tasty Tasty",
-    "layer": null,
+    "layer": "Wild Space",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 1.97,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
+    "wormholes": [
+      {
+        "name": "Wormhole to Neuss",
+        "leadsTo": "Neuss"
+      },
+      {
+        "name": "Wormhole to Martian Point",
+        "leadsTo": "Martian Point"
+      },
+      {
+        "name": "Wormhole to Scortia",
+        "leadsTo": "Scortia"
+      },
+      {
+        "name": "Wormhole to Freemen Freeway",
+        "leadsTo": "Freemen Freeway"
+      }
+    ],
     "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
-    "moons": 0,
-    "asteroids": 0,
+    "stars": 3,
+    "planets": 13,
+    "moons": 13,
+    "asteroids": 70,
     "aistations": 0,
-    "playerstations": 0,
+    "playerstations": 6,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Neuss",
+      "Wormhole to Martian Point",
+      "Wormhole to Scortia",
+      "Wormhole to Freemen Freeway"
+    ]
   },
   {
-    "id": 0,
+    "id": 33798,
     "name": "Martian Point",
-    "layer": null,
+    "layer": "Wild Space",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 1.774,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
+    "wormholes": [
+      {
+        "name": "Wormhole to Neuss",
+        "leadsTo": "Neuss"
+      },
+      {
+        "name": "Wormhole to Tasty Tasty",
+        "leadsTo": "Tasty Tasty"
+      }
+    ],
     "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
-    "moons": 0,
+    "stars": 3,
+    "planets": 12,
+    "moons": 10,
     "asteroids": 0,
     "aistations": 0,
-    "playerstations": 0,
+    "playerstations": 4,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Neuss",
+      "Wormhole to Tasty Tasty"
+    ]
   },
   {
     "id": 33126,
@@ -7192,48 +7538,87 @@
     ]
   },
   {
-    "id": 0,
+    "id": 33976,
     "name": "Mobile's Flystring",
-    "layer": null,
+    "layer": "Wild Space",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 2.272,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
+    "wormholes": [
+      {
+        "name": "Wormhole to Scortia",
+        "leadsTo": "Scortia"
+      },
+      {
+        "name": "Wormhole to Emphatic Biology",
+        "leadsTo": "Emphatic Biology"
+      },
+      {
+        "name": "Wormhole to Muzuna",
+        "leadsTo": "Muzuna"
+      },
+      {
+        "name": "Wormhole to Harbinger",
+        "leadsTo": "Harbinger"
+      }
+    ],
     "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
-    "moons": 0,
-    "asteroids": 0,
-    "aistations": 0,
-    "playerstations": 0,
+    "stars": 3,
+    "planets": 2,
+    "moons": 5,
+    "asteroids": 1,
+    "aistations": 1,
+    "playerstations": 1,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Scortia",
+      "Wormhole to Emphatic Biology",
+      "Wormhole to Muzuna",
+      "Wormhole to Harbinger"
+    ]
   },
   {
-    "id": 0,
+    "id": 33865,
     "name": "Freemen Freeway",
-    "layer": null,
+    "layer": "Wild Space",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 1.992,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
+    "wormholes": [
+      {
+        "name": "Wormhole to Hypothetical",
+        "leadsTo": "Hypothetical"
+      },
+      {
+        "name": "Wormhole to Scortia",
+        "leadsTo": "Scortia"
+      },
+      {
+        "name": "Wormhole to Tasty Tasty",
+        "leadsTo": "Tasty Tasty"
+      }
+    ],
     "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
-    "moons": 0,
+    "stars": 3,
+    "planets": 3,
+    "moons": 7,
     "asteroids": 0,
     "aistations": 0,
-    "playerstations": 0,
+    "playerstations": 1,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Hypothetical",
+      "Wormhole to Scortia",
+      "Wormhole to Tasty Tasty"
+    ]
   },
   {
     "id": 33136,
@@ -7717,7 +8102,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole leads to a premium only galaxy.  You must upgrade your account to go there.",
     "explored": false,
     "scheduledForRemap": false,
     "wormholeNames": []
@@ -7924,26 +8309,48 @@
     ]
   },
   {
-    "id": 0,
+    "id": 32877,
     "name": "Virgo",
-    "layer": null,
+    "layer": "EarthForce Space",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 0.6,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
-    "moons": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Blaylock",
+        "leadsTo": "Blaylock"
+      },
+      {
+        "name": "Wormhole to Beta Antares",
+        "leadsTo": "Beta Antares"
+      },
+      {
+        "name": "Wormhole to Gallun",
+        "leadsTo": "Gallun"
+      },
+      {
+        "name": "Wormhole to DG Virgo 5.60",
+        "leadsTo": "DG Virgo 5.60"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 6,
+    "moons": 9,
     "asteroids": 0,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Blaylock",
+      "Wormhole to Beta Antares",
+      "Wormhole to Gallun",
+      "Wormhole to DG Virgo 5.60"
+    ]
   },
   {
     "id": 32838,
@@ -8117,26 +8524,53 @@
     ]
   },
   {
-    "id": 0,
+    "id": 33735,
     "name": "Muzuna",
-    "layer": null,
+    "layer": "Wild Space",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 2.019,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
+    "wormholes": [
+      {
+        "name": "Wormhole to Mobile's Flystring",
+        "leadsTo": "Mobile's Flystring"
+      },
+      {
+        "name": "Wormhole to Earthforce Sanctuary Bravo",
+        "leadsTo": "Earthforce Sanctuary Bravo"
+      },
+      {
+        "name": "Wormhole to Harbinger",
+        "leadsTo": "Harbinger"
+      },
+      {
+        "name": "Proto Wormhole to Orchestral",
+        "leadsTo": "le to Orchestral"
+      },
+      {
+        "name": "Wormhole to Kuliant",
+        "leadsTo": "Kuliant"
+      }
+    ],
     "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
-    "moons": 0,
+    "stars": 3,
+    "planets": 2,
+    "moons": 5,
     "asteroids": 0,
-    "aistations": 0,
+    "aistations": 1,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Mobile's Flystring",
+      "Wormhole to Earthforce Sanctuary Bravo",
+      "Wormhole to Harbinger",
+      "Proto Wormhole to Orchestral",
+      "Wormhole to Kuliant"
+    ]
   },
   {
     "id": 33094,
@@ -8259,48 +8693,72 @@
     ]
   },
   {
-    "id": 0,
+    "id": 151324639,
     "name": "Blue Photon Test Range",
-    "layer": null,
+    "layer": "EarthForce Space",
     "ownedBy": null,
     "dangerFactor": 0.0,
-    "isInstance": false,
+    "isInstance": true,
     "isDungeon": false,
-    "wormholes": [],
+    "wormholes": [
+      {
+        "name": "Wormhole to Beta Antares",
+        "leadsTo": "Beta Antares"
+      }
+    ],
     "dungeons": 0,
-    "stars": 0,
+    "stars": 2,
     "planets": 0,
     "moons": 0,
     "asteroids": 0,
-    "aistations": 0,
+    "aistations": 1,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Beta Antares"
+    ]
   },
   {
-    "id": 0,
+    "id": 53119,
     "name": "Graveyard",
-    "layer": null,
+    "layer": "EarthForce Space",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 0.6,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
+    "wormholes": [
+      {
+        "name": "Wormhole to Beta Antares",
+        "leadsTo": "Beta Antares"
+      },
+      {
+        "name": "Rift to Plaguespace",
+        "leadsTo": "Plaguespace"
+      },
+      {
+        "name": "Rift to Broodmother's Lair",
+        "leadsTo": "Broodmother's Nest"
+      }
+    ],
     "dungeons": 0,
-    "stars": 0,
+    "stars": 1,
     "planets": 0,
-    "moons": 0,
-    "asteroids": 0,
-    "aistations": 0,
+    "moons": 5,
+    "asteroids": 29,
+    "aistations": 1,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Beta Antares",
+      "Rift to Plaguespace",
+      "Rift to Broodmother's Lair"
+    ]
   },
   {
     "id": 32878,
@@ -9190,48 +9648,97 @@
     ]
   },
   {
-    "id": 0,
+    "id": 33721,
     "name": "Red Badger Den",
-    "layer": null,
+    "layer": "Wild Space",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 1.592,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
+    "wormholes": [
+      {
+        "name": "Wormhole to Orodruin",
+        "leadsTo": "Orodruin"
+      },
+      {
+        "name": "Wormhole to Termanwe",
+        "leadsTo": "Termanwe"
+      },
+      {
+        "name": "Proto Wormhole to The Heath",
+        "leadsTo": "le to The Heath"
+      },
+      {
+        "name": "Proto Wormhole to Correlation",
+        "leadsTo": "le to Correlation"
+      },
+      {
+        "name": "Wormhole to Nose Crystals",
+        "leadsTo": "Nose Crystals"
+      },
+      {
+        "name": "/\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+        "leadsTo": "/\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+      }
+    ],
     "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
-    "moons": 0,
+    "stars": 3,
+    "planets": 11,
+    "moons": 7,
     "asteroids": 0,
     "aistations": 0,
-    "playerstations": 0,
+    "playerstations": 6,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Orodruin",
+      "Wormhole to Termanwe",
+      "Proto Wormhole to The Heath",
+      "Proto Wormhole to Correlation",
+      "Wormhole to Nose Crystals",
+      "/\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+    ]
   },
   {
-    "id": 0,
+    "id": 33908,
     "name": "Treltrock",
-    "layer": null,
+    "layer": "Wild Space",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 1.393,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
+    "wormholes": [
+      {
+        "name": "Wormhole to Earthforce Sanctuary Bravo",
+        "leadsTo": "Earthforce Sanctuary Bravo"
+      },
+      {
+        "name": "Wormhole to Termanwe",
+        "leadsTo": "Termanwe"
+      },
+      {
+        "name": "Wormhole to Orodruin",
+        "leadsTo": "Orodruin"
+      }
+    ],
     "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
-    "moons": 0,
+    "stars": 3,
+    "planets": 4,
+    "moons": 5,
     "asteroids": 0,
-    "aistations": 0,
-    "playerstations": 0,
+    "aistations": 1,
+    "playerstations": 2,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Earthforce Sanctuary Bravo",
+      "Wormhole to Termanwe",
+      "Wormhole to Orodruin"
+    ]
   },
   {
     "id": 33060,
@@ -9946,26 +10453,38 @@
     ]
   },
   {
-    "id": 0,
+    "id": 41175,
     "name": "Fortress",
-    "layer": null,
+    "layer": "EarthForce Space",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 0.5,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
+    "wormholes": [
+      {
+        "name": "Wormhole to Vidrio",
+        "leadsTo": "Vidrio"
+      },
+      {
+        "name": "Wormhole to Kurhah",
+        "leadsTo": "Kurhah"
+      }
+    ],
     "dungeons": 0,
     "stars": 0,
     "planets": 0,
     "moons": 0,
-    "asteroids": 0,
+    "asteroids": 29,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Vidrio",
+      "Wormhole to Kurhah"
+    ]
   },
   {
     "id": 33899,
@@ -11132,26 +11651,48 @@
     ]
   },
   {
-    "id": 0,
+    "id": 33702,
     "name": "Earthforce Sanctuary Alpha",
-    "layer": null,
+    "layer": "Wild Space",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 1.2,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
+    "wormholes": [
+      {
+        "name": "Wormhole to Magic",
+        "leadsTo": "Magic"
+      },
+      {
+        "name": "Wormhole to Trotsky Exile",
+        "leadsTo": "Trotsky Exile"
+      },
+      {
+        "name": "Wormhole to Waugh",
+        "leadsTo": "Waugh"
+      },
+      {
+        "name": "Wormhole to Earthforce Perilous Outpost",
+        "leadsTo": "Earthforce Perilous Outpost"
+      }
+    ],
     "dungeons": 0,
     "stars": 0,
     "planets": 0,
     "moons": 0,
-    "asteroids": 0,
-    "aistations": 0,
+    "asteroids": 29,
+    "aistations": 1,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Magic",
+      "Wormhole to Trotsky Exile",
+      "Wormhole to Waugh",
+      "Wormhole to Earthforce Perilous Outpost"
+    ]
   },
   {
     "id": 0,
@@ -12061,26 +12602,48 @@
     ]
   },
   {
-    "id": 0,
+    "id": 32923,
     "name": "Microscopium",
-    "layer": null,
+    "layer": "EarthForce Space",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 0.5,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
-    "dungeons": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Librador",
+        "leadsTo": "Librador"
+      },
+      {
+        "name": "Wormhole to Hyperion",
+        "leadsTo": "Hyperion"
+      },
+      {
+        "name": "Wormhole to Labyrinth",
+        "leadsTo": "Labyrinth"
+      },
+      {
+        "name": "Wormhole to DG Microscopium 5.1",
+        "leadsTo": "DG Microscopium 5.1"
+      }
+    ],
+    "dungeons": 1,
     "stars": 0,
     "planets": 0,
     "moons": 0,
     "asteroids": 0,
-    "aistations": 0,
+    "aistations": 1,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Librador",
+      "Wormhole to Hyperion",
+      "Wormhole to Labyrinth",
+      "Wormhole to DG Microscopium 5.1"
+    ]
   },
   {
     "id": 33034,
@@ -12478,14 +13041,23 @@
     ]
   },
   {
-    "id": 0,
+    "id": 123130,
     "name": "Juxtaposition T3D2-U",
-    "layer": null,
+    "layer": "EarthForce Space",
     "ownedBy": null,
     "dangerFactor": 0.0,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
+    "wormholes": [
+      {
+        "name": "Wormhole to Triangulum",
+        "leadsTo": "Triangulum"
+      },
+      {
+        "name": "Wormhole to Donatello",
+        "leadsTo": "Donatello"
+      }
+    ],
     "dungeons": 0,
     "stars": 0,
     "planets": 0,
@@ -12495,9 +13067,12 @@
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Triangulum",
+      "Wormhole to Donatello"
+    ]
   },
   {
     "id": 32975,
@@ -15411,26 +15986,38 @@
     "wormholeNames": []
   },
   {
-    "id": 0,
+    "id": 32983,
     "name": "Wilhelm",
-    "layer": null,
+    "layer": "EarthForce Space",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 0.9,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Daisy",
+        "leadsTo": "Daisy"
+      },
+      {
+        "name": "Wormhole to DG Wilhelm 6.143",
+        "leadsTo": "DG Wilhelm 6.143"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 2,
     "moons": 0,
     "asteroids": 0,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Daisy",
+      "Wormhole to DG Wilhelm 6.143"
+    ]
   },
   {
     "id": 41329,
@@ -18366,26 +18953,48 @@
     ]
   },
   {
-    "id": 0,
+    "id": 33224,
     "name": "Lieto",
-    "layer": null,
+    "layer": "EarthForce Space",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 3.0,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
-    "moons": 0,
-    "asteroids": 0,
-    "aistations": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Hona",
+        "leadsTo": "Hona"
+      },
+      {
+        "name": "Wormhole to Melur",
+        "leadsTo": "Melur"
+      },
+      {
+        "name": "Wormhole to Gonov",
+        "leadsTo": "Gonov"
+      },
+      {
+        "name": "Wormhole to DG Lieto 10.311",
+        "leadsTo": "DG Lieto 10.311"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 4,
+    "moons": 4,
+    "asteroids": 40,
+    "aistations": 1,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Hona",
+      "Wormhole to Melur",
+      "Wormhole to Gonov",
+      "Wormhole to DG Lieto 10.311"
+    ]
   },
   {
     "id": 33222,
@@ -19173,26 +19782,38 @@
     ]
   },
   {
-    "id": 0,
+    "id": 33278,
     "name": "Motley",
-    "layer": null,
+    "layer": "EarthForce Space",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 3.0,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Treogtyve",
+        "leadsTo": "Treogtyve"
+      },
+      {
+        "name": "Wormhole to DG Motley 14.293",
+        "leadsTo": "DG Motley 14.293"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 2,
+    "planets": 1,
     "moons": 0,
-    "asteroids": 0,
+    "asteroids": 1,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Treogtyve",
+      "Wormhole to DG Motley 14.293"
+    ]
   },
   {
     "id": 33226,
@@ -19273,26 +19894,38 @@
     ]
   },
   {
-    "id": 0,
+    "id": 33236,
     "name": "Devaloka",
-    "layer": null,
+    "layer": "EarthForce Space",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 3.0,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
+    "wormholes": [
+      {
+        "name": "Wormhole to Garp",
+        "leadsTo": "Garp"
+      },
+      {
+        "name": "Wormhole to Kilauea",
+        "leadsTo": "Kilauea"
+      }
+    ],
     "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
-    "moons": 0,
+    "stars": 1,
+    "planets": 7,
+    "moons": 7,
     "asteroids": 0,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Garp",
+      "Wormhole to Kilauea"
+    ]
   },
   {
     "id": 0,
@@ -19353,6 +19986,2531 @@
   {
     "id": 0,
     "name": "Juxtaposition A30T30-U",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 33180,
+    "name": "Melur",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 3.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Lieto",
+        "leadsTo": "Lieto"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 4,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 7,
+    "aistations": 2,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Lieto"
+    ]
+  },
+  {
+    "id": 33218,
+    "name": "Kilauea",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 3.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Devaloka",
+        "leadsTo": "Devaloka"
+      },
+      {
+        "name": "Wormhole to Rona",
+        "leadsTo": "Rona"
+      },
+      {
+        "name": "Wormhole to Curie",
+        "leadsTo": "Curie"
+      },
+      {
+        "name": "Wormhole to DG Kilauea 15.56",
+        "leadsTo": "DG Kilauea 15.56"
+      },
+      {
+        "name": "Wormhole to DG Kilauea 11.494",
+        "leadsTo": "DG Kilauea 11.494"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 2,
+    "planets": 7,
+    "moons": 7,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Devaloka",
+      "Wormhole to Rona",
+      "Wormhole to Curie",
+      "Wormhole to DG Kilauea 15.56",
+      "Wormhole to DG Kilauea 11.494"
+    ]
+  },
+  {
+    "id": 33250,
+    "name": "Rona",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 3.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Kilauea",
+        "leadsTo": "Kilauea"
+      },
+      {
+        "name": "Wormhole to Magellan",
+        "leadsTo": "Magellan"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 4,
+    "planets": 5,
+    "moons": 6,
+    "asteroids": 0,
+    "aistations": 2,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Kilauea",
+      "Wormhole to Magellan"
+    ]
+  },
+  {
+    "id": 33306,
+    "name": "Curie",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 3.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Kilauea",
+        "leadsTo": "Kilauea"
+      },
+      {
+        "name": "Wormhole to Bloch",
+        "leadsTo": "Bloch"
+      },
+      {
+        "name": "Wormhole to Utley",
+        "leadsTo": "Utley"
+      },
+      {
+        "name": "Wormhole to DG Curie 3.94",
+        "leadsTo": "DG Curie 3.94"
+      },
+      {
+        "name": "Wormhole to DG Curie 10.537",
+        "leadsTo": "DG Curie 10.537"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 2,
+    "planets": 5,
+    "moons": 7,
+    "asteroids": 70,
+    "aistations": 1,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Kilauea",
+      "Wormhole to Bloch",
+      "Wormhole to Utley",
+      "Wormhole to DG Curie 3.94",
+      "Wormhole to DG Curie 10.537"
+    ]
+  },
+  {
+    "id": 33274,
+    "name": "Magellan",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 3.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Rona",
+        "leadsTo": "Rona"
+      },
+      {
+        "name": "Wormhole to DG Magellan 11.284",
+        "leadsTo": "DG Magellan 11.284"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 2,
+    "planets": 17,
+    "moons": 25,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Rona",
+      "Wormhole to DG Magellan 11.284"
+    ]
+  },
+  {
+    "id": 32843,
+    "name": "Caligro Minoris",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 0.8,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Blaylock",
+        "leadsTo": "Blaylock"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Blaylock"
+    ]
+  },
+  {
+    "id": 53802,
+    "name": "Underworld",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 0.8,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Nihilite",
+        "leadsTo": "Nihilite"
+      },
+      {
+        "name": "Wormhole to Blaylock",
+        "leadsTo": "Blaylock"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 0,
+    "moons": 6,
+    "asteroids": 0,
+    "aistations": 1,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Nihilite",
+      "Wormhole to Blaylock"
+    ]
+  },
+  {
+    "id": 33244,
+    "name": "Bloch",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 3.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Curie",
+        "leadsTo": "Curie"
+      },
+      {
+        "name": "Wormhole to Mimosa",
+        "leadsTo": "Mimosa"
+      },
+      {
+        "name": "Wormhole to DG Bloch 9.453",
+        "leadsTo": "DG Bloch 9.453"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 2,
+    "planets": 3,
+    "moons": 5,
+    "asteroids": 169,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Curie",
+      "Wormhole to Mimosa",
+      "Wormhole to DG Bloch 9.453"
+    ]
+  },
+  {
+    "id": 33284,
+    "name": "Utley",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 3.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Curie",
+        "leadsTo": "Curie"
+      },
+      {
+        "name": "Wormhole to Fetid Straits",
+        "leadsTo": "Fetid Straits"
+      },
+      {
+        "name": "Wormhole to DG Utley 4.83",
+        "leadsTo": "DG Utley 4.83"
+      },
+      {
+        "name": "Wormhole to DG Utley 13.321",
+        "leadsTo": "DG Utley 13.321"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 4,
+    "planets": 8,
+    "moons": 14,
+    "asteroids": 40,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Curie",
+      "Wormhole to Fetid Straits",
+      "Wormhole to DG Utley 4.83",
+      "Wormhole to DG Utley 13.321"
+    ]
+  },
+  {
+    "id": 53831,
+    "name": "Nihilite",
+    "layer": "Under Underworld",
+    "ownedBy": null,
+    "dangerFactor": 0.9,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Hyper",
+        "leadsTo": "Hyper"
+      },
+      {
+        "name": "Wormhole to Underworld",
+        "leadsTo": "Underworld"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 1,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Hyper",
+      "Wormhole to Underworld"
+    ]
+  },
+  {
+    "id": 33234,
+    "name": "Mimosa",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 3.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Bloch",
+        "leadsTo": "Bloch"
+      },
+      {
+        "name": "Wormhole to Sadalbari",
+        "leadsTo": "Sadalbari"
+      },
+      {
+        "name": "Wormhole to DG Mimosa 5.57",
+        "leadsTo": "DG Mimosa 5.57"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 2,
+    "planets": 12,
+    "moons": 8,
+    "asteroids": 3,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Bloch",
+      "Wormhole to Sadalbari",
+      "Wormhole to DG Mimosa 5.57"
+    ]
+  },
+  {
+    "id": 33238,
+    "name": "Sadalbari",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 3.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Mimosa",
+        "leadsTo": "Mimosa"
+      },
+      {
+        "name": "Wormhole to DG Sadalbari 8.222",
+        "leadsTo": "DG Sadalbari 8.222"
+      },
+      {
+        "name": "Wormhole to DG Sadalbari 11.316",
+        "leadsTo": "DG Sadalbari 11.316"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 3,
+    "moons": 4,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Mimosa",
+      "Wormhole to DG Sadalbari 8.222",
+      "Wormhole to DG Sadalbari 11.316"
+    ]
+  },
+  {
+    "id": 53889,
+    "name": "Hyper",
+    "layer": "Under Underworld",
+    "ownedBy": null,
+    "dangerFactor": 1.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Nihilite",
+        "leadsTo": "Nihilite"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 0,
+    "moons": 2,
+    "asteroids": 80,
+    "aistations": 1,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Nihilite"
+    ]
+  },
+  {
+    "id": 33276,
+    "name": "Fetid Straits",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 3.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Utley",
+        "leadsTo": "Utley"
+      },
+      {
+        "name": "Wormhole to Porrerus",
+        "leadsTo": "Porrerus"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 3,
+    "moons": 4,
+    "asteroids": 40,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Utley",
+      "Wormhole to Porrerus"
+    ]
+  },
+  {
+    "id": 32894,
+    "name": "Adroit",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 0.8,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Vici",
+        "leadsTo": "Vici"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Vici"
+    ]
+  },
+  {
+    "id": 33266,
+    "name": "Porrerus",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 3.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Fetid Straits",
+        "leadsTo": "Fetid Straits"
+      },
+      {
+        "name": "Wormhole to Tiptree",
+        "leadsTo": "Tiptree"
+      },
+      {
+        "name": "Wormhole to DG Porrerus 5.290",
+        "leadsTo": "DG Porrerus 5.290"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 2,
+    "planets": 7,
+    "moons": 6,
+    "asteroids": 0,
+    "aistations": 1,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Fetid Straits",
+      "Wormhole to Tiptree",
+      "Wormhole to DG Porrerus 5.290"
+    ]
+  },
+  {
+    "id": 33264,
+    "name": "Tiptree",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 3.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Porrerus",
+        "leadsTo": "Porrerus"
+      },
+      {
+        "name": "Wormhole to Rilne",
+        "leadsTo": "Rilne"
+      },
+      {
+        "name": "Wormhole to DG Tiptree 5.74",
+        "leadsTo": "DG Tiptree 5.74"
+      },
+      {
+        "name": "Wormhole to DG Tiptree 10.170",
+        "leadsTo": "DG Tiptree 10.170"
+      },
+      {
+        "name": "Wormhole to DG Tiptree 15.212",
+        "leadsTo": "DG Tiptree 15.212"
+      },
+      {
+        "name": "Wormhole to DG Tiptree 9.375",
+        "leadsTo": "DG Tiptree 9.375"
+      }
+    ],
+    "dungeons": 4,
+    "stars": 5,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Porrerus",
+      "Wormhole to Rilne",
+      "Wormhole to DG Tiptree 5.74",
+      "Wormhole to DG Tiptree 10.170",
+      "Wormhole to DG Tiptree 15.212",
+      "Wormhole to DG Tiptree 9.375"
+    ]
+  },
+  {
+    "id": 33258,
+    "name": "Rilne",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 3.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Tiptree",
+        "leadsTo": "Tiptree"
+      },
+      {
+        "name": "Wormhole to Norton",
+        "leadsTo": "Norton"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 2,
+    "planets": 9,
+    "moons": 8,
+    "asteroids": 7,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Tiptree",
+      "Wormhole to Norton"
+    ]
+  },
+  {
+    "id": 33308,
+    "name": "Norton",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 3.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Rilne",
+        "leadsTo": "Rilne"
+      },
+      {
+        "name": "Wormhole to Circinus",
+        "leadsTo": "Circinus"
+      },
+      {
+        "name": "Wormhole to DG Norton 12.270",
+        "leadsTo": "DG Norton 12.270"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Rilne",
+      "Wormhole to Circinus",
+      "Wormhole to DG Norton 12.270"
+    ]
+  },
+  {
+    "id": 33268,
+    "name": "Circinus",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 3.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Norton",
+        "leadsTo": "Norton"
+      },
+      {
+        "name": "Wormhole to Unger's Loss",
+        "leadsTo": "Unger's Loss"
+      },
+      {
+        "name": "Wormhole to Dunyach",
+        "leadsTo": "Dunyach"
+      },
+      {
+        "name": "Wormhole to DG Circinus 6.384",
+        "leadsTo": "DG Circinus 6.384"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 3,
+    "planets": 5,
+    "moons": 0,
+    "asteroids": 9,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Norton",
+      "Wormhole to Unger's Loss",
+      "Wormhole to Dunyach",
+      "Wormhole to DG Circinus 6.384"
+    ]
+  },
+  {
+    "id": 0,
+    "name": "Steppes Plains",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 33286,
+    "name": "Unger's Loss",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 3.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Circinus",
+        "leadsTo": "Circinus"
+      },
+      {
+        "name": "Wormhole to Guin",
+        "leadsTo": "Guin"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 5,
+    "planets": 9,
+    "moons": 10,
+    "asteroids": 0,
+    "aistations": 2,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Circinus",
+      "Wormhole to Guin"
+    ]
+  },
+  {
+    "id": 33288,
+    "name": "Dunyach",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 3.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Circinus",
+        "leadsTo": "Circinus"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 2,
+    "planets": 14,
+    "moons": 10,
+    "asteroids": 0,
+    "aistations": 1,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Circinus"
+    ]
+  },
+  {
+    "id": 33280,
+    "name": "Guin",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 3.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Unger's Loss",
+        "leadsTo": "Unger's Loss"
+      },
+      {
+        "name": "Wormhole to Alsciaukat",
+        "leadsTo": "Alsciaukat"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 2,
+    "planets": 7,
+    "moons": 9,
+    "asteroids": 40,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Unger's Loss",
+      "Wormhole to Alsciaukat"
+    ]
+  },
+  {
+    "id": 32884,
+    "name": "Kurhah",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 0.5,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Fortress",
+        "leadsTo": "Fortress"
+      },
+      {
+        "name": "Wormhole to Letham",
+        "leadsTo": "Letham"
+      },
+      {
+        "name": "Wormhole to Rukbah",
+        "leadsTo": "Rukbah"
+      },
+      {
+        "name": "Wormhole to DG Kurhah 6.76",
+        "leadsTo": "DG Kurhah 6.76"
+      },
+      {
+        "name": "Wormhole to Juxtaposition T5K5-P",
+        "leadsTo": "Juxtaposition T5K5-P"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 3,
+    "planets": 14,
+    "moons": 10,
+    "asteroids": 7,
+    "aistations": 2,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Fortress",
+      "Wormhole to Letham",
+      "Wormhole to Rukbah",
+      "Wormhole to DG Kurhah 6.76",
+      "Wormhole to Juxtaposition T5K5-P"
+    ]
+  },
+  {
+    "id": 33292,
+    "name": "Alsciaukat",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 3.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Guin",
+        "leadsTo": "Guin"
+      },
+      {
+        "name": "Wormhole to Kared",
+        "leadsTo": "Kared"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 9,
+    "moons": 15,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Guin",
+      "Wormhole to Kared"
+    ]
+  },
+  {
+    "id": 32918,
+    "name": "Letham",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 0.6,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Kurhah",
+        "leadsTo": "Kurhah"
+      },
+      {
+        "name": "Wormhole to Bronte",
+        "leadsTo": "Bronte"
+      },
+      {
+        "name": "Wormhole to Liberty",
+        "leadsTo": "Liberty"
+      },
+      {
+        "name": "Wormhole to DG Letham 10.46",
+        "leadsTo": "DG Letham 10.46"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 6,
+    "moons": 9,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Kurhah",
+      "Wormhole to Bronte",
+      "Wormhole to Liberty",
+      "Wormhole to DG Letham 10.46"
+    ]
+  },
+  {
+    "id": 32826,
+    "name": "Rukbah",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 0.4,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Capella",
+        "leadsTo": "Capella"
+      },
+      {
+        "name": "Wormhole to Kurhah",
+        "leadsTo": "Kurhah"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 8,
+    "aistations": 1,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Capella",
+      "Wormhole to Kurhah"
+    ]
+  },
+  {
+    "id": 33270,
+    "name": "Kared",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 3.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Alsciaukat",
+        "leadsTo": "Alsciaukat"
+      },
+      {
+        "name": "Wormhole to Poe",
+        "leadsTo": "Poe"
+      },
+      {
+        "name": "Wormhole to DG Kared 6.495",
+        "leadsTo": "DG Kared 6.495"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 9,
+    "moons": 19,
+    "asteroids": 61,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Alsciaukat",
+      "Wormhole to Poe",
+      "Wormhole to DG Kared 6.495"
+    ]
+  },
+  {
+    "id": 32912,
+    "name": "Bronte",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 0.7,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Albali",
+        "leadsTo": "Albali"
+      },
+      {
+        "name": "Wormhole to Letham",
+        "leadsTo": "Letham"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 5,
+    "moons": 7,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Albali",
+      "Wormhole to Letham"
+    ]
+  },
+  {
+    "id": 54106,
+    "name": "Liberty",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 0.7,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Equality",
+        "leadsTo": "Equality"
+      },
+      {
+        "name": "Wormhole to Letham",
+        "leadsTo": "Letham"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Equality",
+      "Wormhole to Letham"
+    ]
+  },
+  {
+    "id": 33290,
+    "name": "Poe",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 3.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Kared",
+        "leadsTo": "Kared"
+      },
+      {
+        "name": "Wormhole to Whimsy",
+        "leadsTo": "Whimsy"
+      },
+      {
+        "name": "Wormhole to DG Poe 4.345",
+        "leadsTo": "DG Poe 4.345"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 9,
+    "moons": 18,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Kared",
+      "Wormhole to Whimsy",
+      "Wormhole to DG Poe 4.345"
+    ]
+  },
+  {
+    "id": 33296,
+    "name": "Whimsy",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 3.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Poe",
+        "leadsTo": "Poe"
+      },
+      {
+        "name": "Wormhole to Tenn",
+        "leadsTo": "Tenn"
+      },
+      {
+        "name": "Wormhole to Benetnasch",
+        "leadsTo": "Benetnasch"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Poe",
+      "Wormhole to Tenn",
+      "Wormhole to Benetnasch"
+    ]
+  },
+  {
+    "id": 33300,
+    "name": "Tenn",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 3.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Whimsy",
+        "leadsTo": "Whimsy"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 2,
+    "planets": 2,
+    "moons": 0,
+    "asteroids": 10,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Whimsy"
+    ]
+  },
+  {
+    "id": 33298,
+    "name": "Benetnasch",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 3.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Whimsy",
+        "leadsTo": "Whimsy"
+      },
+      {
+        "name": "Wormhole to Belknap",
+        "leadsTo": "Belknap"
+      },
+      {
+        "name": "Wormhole to DG Benetnasch 5.191",
+        "leadsTo": "DG Benetnasch 5.191"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 2,
+    "planets": 7,
+    "moons": 9,
+    "asteroids": 10,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Whimsy",
+      "Wormhole to Belknap",
+      "Wormhole to DG Benetnasch 5.191"
+    ]
+  },
+  {
+    "id": 41004,
+    "name": "Capella",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 0.3,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Hamilton",
+        "leadsTo": "Hamilton"
+      },
+      {
+        "name": "Wormhole to Rukbah",
+        "leadsTo": "Rukbah"
+      },
+      {
+        "name": "Wormhole to Amuru",
+        "leadsTo": "Amuru"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 2,
+    "moons": 2,
+    "asteroids": 45,
+    "aistations": 1,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Hamilton",
+      "Wormhole to Rukbah",
+      "Wormhole to Amuru"
+    ]
+  },
+  {
+    "id": 33310,
+    "name": "Belknap",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 3.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Benetnasch",
+        "leadsTo": "Benetnasch"
+      },
+      {
+        "name": "Wormhole to Forever Alone",
+        "leadsTo": "Forever Alone"
+      },
+      {
+        "name": "Wormhole to Juxtaposition F30B30-P",
+        "leadsTo": "Juxtaposition F30B30-P"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 4,
+    "planets": 8,
+    "moons": 12,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Benetnasch",
+      "Wormhole to Forever Alone",
+      "Wormhole to Juxtaposition F30B30-P"
+    ]
+  },
+  {
+    "id": 33302,
+    "name": "Forever Alone",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 3.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Belknap",
+        "leadsTo": "Belknap"
+      },
+      {
+        "name": "Wormhole to Pimms",
+        "leadsTo": "Pimms"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 2,
+    "planets": 13,
+    "moons": 12,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Belknap",
+      "Wormhole to Pimms"
+    ]
+  },
+  {
+    "id": 32887,
+    "name": "Nasir",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 0.6,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Albaniero",
+        "leadsTo": "Albaniero"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 4,
+    "moons": 1,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Albaniero"
+    ]
+  },
+  {
+    "id": 53659,
+    "name": "Absolution",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 0.6,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Penance",
+        "leadsTo": "Penance"
+      },
+      {
+        "name": "Wormhole to Albaniero",
+        "leadsTo": "Albaniero"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 4,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 1,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Penance",
+      "Wormhole to Albaniero"
+    ]
+  },
+  {
+    "id": 33314,
+    "name": "Pimms",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 3.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Forever Alone",
+        "leadsTo": "Forever Alone"
+      },
+      {
+        "name": "Wormhole to Solaris",
+        "leadsTo": "Solaris"
+      },
+      {
+        "name": "Wormhole to Situla",
+        "leadsTo": "Situla"
+      },
+      {
+        "name": "Wormhole to DG Pimms 12.93",
+        "leadsTo": "DG Pimms 12.93"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 2,
+    "planets": 4,
+    "moons": 3,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Forever Alone",
+      "Wormhole to Solaris",
+      "Wormhole to Situla",
+      "Wormhole to DG Pimms 12.93"
+    ]
+  },
+  {
+    "id": 0,
+    "name": "Equality",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "Penance",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "This wormhole requires a key of type Solar Cleansings.",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 33316,
+    "name": "Solaris",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 3.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Pimms",
+        "leadsTo": "Pimms"
+      },
+      {
+        "name": "Wormhole to DG Solaris 15.442",
+        "leadsTo": "DG Solaris 15.442"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 3,
+    "planets": 15,
+    "moons": 16,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Pimms",
+      "Wormhole to DG Solaris 15.442"
+    ]
+  },
+  {
+    "id": 33318,
+    "name": "Situla",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 3.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Pimms",
+        "leadsTo": "Pimms"
+      },
+      {
+        "name": "Wormhole to DG Situla 15.51",
+        "leadsTo": "DG Situla 15.51"
+      },
+      {
+        "name": "Wormhole to DG Situla 12.53",
+        "leadsTo": "DG Situla 12.53"
+      },
+      {
+        "name": "Wormhole to DG Situla 11.66",
+        "leadsTo": "DG Situla 11.66"
+      },
+      {
+        "name": "Wormhole to DG Situla 14.358",
+        "leadsTo": "DG Situla 14.358"
+      }
+    ],
+    "dungeons": 4,
+    "stars": 2,
+    "planets": 5,
+    "moons": 9,
+    "asteroids": 92,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Pimms",
+      "Wormhole to DG Situla 15.51",
+      "Wormhole to DG Situla 12.53",
+      "Wormhole to DG Situla 11.66",
+      "Wormhole to DG Situla 14.358"
+    ]
+  },
+  {
+    "id": 0,
+    "name": "Trotsky Exile",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "The Colosseum",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 53306,
+    "name": "The Planetarium",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 0.2,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Arena Lobby",
+        "leadsTo": "Arena Lobby"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 1,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Arena Lobby"
+    ]
+  },
+  {
+    "id": 0,
+    "name": "The Crucible",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "This wormhole has no gate.",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "Improcerus",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "Galactic Colosseum",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "Infernal Tempest",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 52103,
+    "name": "Serengeti Blockade",
+    "layer": "Serengeti",
+    "ownedBy": null,
+    "dangerFactor": 0.1,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to The Serengeti",
+        "leadsTo": "The Serengeti"
+      },
+      {
+        "name": "Wormhole to Platonic Academy",
+        "leadsTo": "Platonic Academy"
+      },
+      {
+        "name": "Wormhole to Lyceum",
+        "leadsTo": "Lyceum"
+      },
+      {
+        "name": "Wormhole to The Acropolis",
+        "leadsTo": "The Acropolis"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 3,
+    "moons": 1,
+    "asteroids": 6,
+    "aistations": 2,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to The Serengeti",
+      "Wormhole to Platonic Academy",
+      "Wormhole to Lyceum",
+      "Wormhole to The Acropolis"
+    ]
+  },
+  {
+    "id": 52277,
+    "name": "Platonic Academy",
+    "layer": "Serengeti",
+    "ownedBy": null,
+    "dangerFactor": 0.1,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Serengeti Blockade",
+        "leadsTo": "Serengeti Blockade"
+      },
+      {
+        "name": "Wormhole to The Acropolis",
+        "leadsTo": "The Acropolis"
+      },
+      {
+        "name": "Wormhole to Lyceum",
+        "leadsTo": "Lyceum"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 0,
+    "moons": 1,
+    "asteroids": 150,
+    "aistations": 4,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Serengeti Blockade",
+      "Wormhole to The Acropolis",
+      "Wormhole to Lyceum"
+    ]
+  },
+  {
+    "id": 52294,
+    "name": "The Acropolis",
+    "layer": "Serengeti",
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Serengeti Blockade",
+        "leadsTo": "Serengeti Blockade"
+      },
+      {
+        "name": "Wormhole to Platonic Academy",
+        "leadsTo": "Platonic Academy"
+      },
+      {
+        "name": "Wormhole to Lyceum",
+        "leadsTo": "Lyceum"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 1,
+    "moons": 4,
+    "asteroids": 0,
+    "aistations": 3,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Serengeti Blockade",
+      "Wormhole to Platonic Academy",
+      "Wormhole to Lyceum"
+    ]
+  },
+  {
+    "id": 52311,
+    "name": "Building Academy Entrance",
+    "layer": "Serengeti",
+    "ownedBy": null,
+    "dangerFactor": 0.2,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Lyceum",
+        "leadsTo": "Lyceum"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 2,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Lyceum"
+    ]
+  },
+  {
+    "id": 0,
+    "name": "Deep Space",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "This wormhole cannot be entered by ships with a hull of a tech level higher than 3",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "The Serengeti",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "le to Orchestral",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 33401,
+    "name": "Termanwe",
+    "layer": "Wild Space",
+    "ownedBy": null,
+    "dangerFactor": 1.211,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Treltrock",
+        "leadsTo": "Treltrock"
+      },
+      {
+        "name": "Wormhole to Red Badger Den",
+        "leadsTo": "Red Badger Den"
+      },
+      {
+        "name": "Proto Wormhole to Orchestral",
+        "leadsTo": "le to Orchestral"
+      },
+      {
+        "name": "Proto Wormhole to Correlation",
+        "leadsTo": "le to Correlation"
+      },
+      {
+        "name": "Wormhole to Earthforce Sanctuary Bravo",
+        "leadsTo": "Earthforce Sanctuary Bravo"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 4,
+    "planets": 5,
+    "moons": 5,
+    "asteroids": 85,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Treltrock",
+      "Wormhole to Red Badger Den",
+      "Proto Wormhole to Orchestral",
+      "Proto Wormhole to Correlation",
+      "Wormhole to Earthforce Sanctuary Bravo"
+    ]
+  },
+  {
+    "id": 0,
+    "name": "Emphatic Biology",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "This wormhole cannot be entered with an equipped engine.",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 151198655,
+    "name": "Plaguespace",
+    "layer": "Holiday",
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": true,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Dangerous Plaguespace",
+        "leadsTo": "Dangerous Plaguespace"
+      },
+      {
+        "name": "Wormhole to Dangerous Plaguespace",
+        "leadsTo": "Dangerous Plaguespace"
+      },
+      {
+        "name": "Wormhole to Dangerous Plaguespace",
+        "leadsTo": "Dangerous Plaguespace"
+      },
+      {
+        "name": "Wormhole to Graveyard",
+        "leadsTo": "Graveyard"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 10,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Dangerous Plaguespace",
+      "Wormhole to Dangerous Plaguespace",
+      "Wormhole to Dangerous Plaguespace",
+      "Wormhole to Graveyard"
+    ]
+  },
+  {
+    "id": 0,
+    "name": "Dangerous Plaguespace",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "This wormhole requires a key of type Putrid Rat Membrane x 2.",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 152165625,
+    "name": "Broodmother's Lair",
+    "layer": "Holiday",
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Broodmother's Nest",
+        "leadsTo": "Broodmother's Nest"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 0,
+    "moons": 5,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Broodmother's Nest"
+    ]
+  },
+  {
+    "id": 150995580,
+    "name": "Broodmother's Nest",
+    "layer": "Holiday",
+    "ownedBy": "Rat Zombies",
+    "dangerFactor": 0.0,
+    "isInstance": true,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Broodmother's Lair",
+        "leadsTo": "Broodmother's Lair"
+      },
+      {
+        "name": "\u001f\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+        "leadsTo": "\u001f\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 5,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Broodmother's Lair",
+      "\u001f\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+    ]
+  },
+  {
+    "id": 33407,
+    "name": "Hypothetical",
+    "layer": "Wild Space",
+    "ownedBy": null,
+    "dangerFactor": 2.021,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Freemen Freeway",
+        "leadsTo": "Freemen Freeway"
+      },
+      {
+        "name": "Wormhole to Rock Value",
+        "leadsTo": "Rock Value"
+      },
+      {
+        "name": "Wormhole to Funkytown",
+        "leadsTo": "Funkytown"
+      },
+      {
+        "name": "Proto Wormhole to Orchestral",
+        "leadsTo": "le to Orchestral"
+      },
+      {
+        "name": "Wormhole to Golf of Mexico",
+        "leadsTo": "Golf of Mexico"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 3,
+    "planets": 4,
+    "moons": 5,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 11,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Freemen Freeway",
+      "Wormhole to Rock Value",
+      "Wormhole to Funkytown",
+      "Proto Wormhole to Orchestral",
+      "Wormhole to Golf of Mexico"
+    ]
+  },
+  {
+    "id": 33951,
+    "name": "Rock Value",
+    "layer": "Wild Space",
+    "ownedBy": null,
+    "dangerFactor": 1.941,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Hypothetical",
+        "leadsTo": "Hypothetical"
+      },
+      {
+        "name": "Wormhole to Trisi",
+        "leadsTo": "Trisi"
+      },
+      {
+        "name": "Wormhole to Starbelt",
+        "leadsTo": "Starbelt"
+      },
+      {
+        "name": "Wormhole to Golf of Mexico",
+        "leadsTo": "Golf of Mexico"
+      },
+      {
+        "name": "Proto Wormhole to Parasol",
+        "leadsTo": "le to Parasol"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 3,
+    "planets": 2,
+    "moons": 5,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 5,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Hypothetical",
+      "Wormhole to Trisi",
+      "Wormhole to Starbelt",
+      "Wormhole to Golf of Mexico",
+      "Proto Wormhole to Parasol"
+    ]
+  },
+  {
+    "id": 0,
+    "name": "Funkytown",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "Golf of Mexico",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 33714,
+    "name": "Trisi",
+    "layer": "Wild Space",
+    "ownedBy": null,
+    "dangerFactor": 1.765,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Rock Value",
+        "leadsTo": "Rock Value"
+      },
+      {
+        "name": "Proto Wormhole to Parasol",
+        "leadsTo": "le to Parasol"
+      },
+      {
+        "name": "Proto Wormhole to Steins Bridge",
+        "leadsTo": "le to Steins Bridge"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 3,
+    "planets": 2,
+    "moons": 5,
+    "asteroids": 0,
+    "aistations": 1,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Rock Value",
+      "Proto Wormhole to Parasol",
+      "Proto Wormhole to Steins Bridge"
+    ]
+  },
+  {
+    "id": 0,
+    "name": "Starbelt",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "le to Parasol",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "le to Steins Bridge",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "le to Correlation",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "Nose Crystals",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "/\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "layer": null,
     "ownedBy": null,
     "dangerFactor": 0.0,
@@ -26943,6 +30101,908 @@
   {
     "id": 0,
     "name": "DG Inentaa 5.448",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "DG Microscopium 5.1",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "DG Lieto 10.311",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "DG Kilauea 15.56",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "DG Kilauea 11.494",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "DG Virgo 5.60",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "DG Magellan 11.284",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "DG Blaylock 6.315",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "DG Curie 3.94",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "DG Curie 10.537",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "DG Bloch 9.453",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "DG Mimosa 5.57",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "DG Sadalbari 8.222",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "DG Sadalbari 11.316",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "DG Utley 4.83",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "DG Utley 13.321",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "DG Porrerus 5.290",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "DG Tiptree 5.74",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "DG Tiptree 10.170",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "DG Tiptree 15.212",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "DG Tiptree 9.375",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "DG Norton 12.270",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "DG Circinus 6.384",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "DG Kurhah 6.76",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "DG Letham 10.46",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "DG Kared 6.495",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "DG Motley 14.293",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "DG Poe 4.345",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "DG Amuru 3.374",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "DG Amuru 4.381",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "DG Benetnasch 5.191",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "DG Albaniero 5.304",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "DG Albaniero 4.519",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "DG Pimms 12.93",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "DG Solaris 15.442",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "DG Situla 15.51",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "DG Situla 12.53",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "DG Situla 11.66",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "DG Situla 14.358",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "DG Waugh 5.17",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "DG Waugh 3.513",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "DG Wilhelm 6.143",
     "layer": null,
     "ownedBy": null,
     "dangerFactor": 0.0,
