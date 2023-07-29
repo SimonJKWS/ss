@@ -6215,7 +6215,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole leads to a premium only galaxy.  You must upgrade your account to go there.",
     "explored": false,
     "scheduledForRemap": false,
     "wormholeNames": []
@@ -10026,7 +10026,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole is not yet fully formed.",
     "explored": false,
     "scheduledForRemap": false,
     "wormholeNames": []
@@ -12056,7 +12056,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole is not yet fully formed.",
     "explored": false,
     "scheduledForRemap": false,
     "wormholeNames": []
@@ -21640,26 +21640,68 @@
     ]
   },
   {
-    "id": 0,
+    "id": 33538,
     "name": "Trotsky Exile",
-    "layer": null,
+    "layer": "Wild Space",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 1.448,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
-    "moons": 0,
-    "asteroids": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Earthforce Sanctuary Alpha",
+        "leadsTo": "Earthforce Sanctuary Alpha"
+      },
+      {
+        "name": "Wormhole to The 9th Technology",
+        "leadsTo": "The 9th Technology"
+      },
+      {
+        "name": "Proto Wormhole to Kipling",
+        "leadsTo": "le to Kipling"
+      },
+      {
+        "name": "Wormhole to Magic",
+        "leadsTo": "Magic"
+      },
+      {
+        "name": "Wormhole to Umbilical",
+        "leadsTo": "Umbilical"
+      },
+      {
+        "name": "Wormhole to Oven Glove",
+        "leadsTo": "Oven Glove"
+      },
+      {
+        "name": "Proto Wormhole to Adamantiumized Gaze",
+        "leadsTo": "le to Adamantiumized Gaze"
+      },
+      {
+        "name": "Wormhole to DG Trotsky Exile 11.603",
+        "leadsTo": "DG Trotsky Exile 11.603"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 3,
+    "planets": 6,
+    "moons": 6,
+    "asteroids": 1,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Earthforce Sanctuary Alpha",
+      "Wormhole to The 9th Technology",
+      "Proto Wormhole to Kipling",
+      "Wormhole to Magic",
+      "Wormhole to Umbilical",
+      "Wormhole to Oven Glove",
+      "Proto Wormhole to Adamantiumized Gaze",
+      "Wormhole to DG Trotsky Exile 11.603"
+    ]
   },
   {
     "id": 0,
@@ -22316,48 +22358,112 @@
     ]
   },
   {
-    "id": 0,
+    "id": 33825,
     "name": "Funkytown",
-    "layer": null,
+    "layer": "Wild Space",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 2.357,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
-    "moons": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Hypothetical",
+        "leadsTo": "Hypothetical"
+      },
+      {
+        "name": "Wormhole to Scorpius",
+        "leadsTo": "Scorpius"
+      },
+      {
+        "name": "Wormhole to Golf of Mexico",
+        "leadsTo": "Golf of Mexico"
+      },
+      {
+        "name": "Wormhole to DG Funkytown 9.643",
+        "leadsTo": "DG Funkytown 9.643"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 3,
+    "planets": 4,
+    "moons": 3,
     "asteroids": 0,
     "aistations": 0,
-    "playerstations": 0,
+    "playerstations": 13,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Hypothetical",
+      "Wormhole to Scorpius",
+      "Wormhole to Golf of Mexico",
+      "Wormhole to DG Funkytown 9.643"
+    ]
   },
   {
-    "id": 0,
+    "id": 33636,
     "name": "Golf of Mexico",
-    "layer": null,
+    "layer": "Wild Space",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 2.218,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
+    "wormholes": [
+      {
+        "name": "Wormhole to adum's Last Stand",
+        "leadsTo": "adum's Last Stand"
+      },
+      {
+        "name": "Wormhole to Hypothetical",
+        "leadsTo": "Hypothetical"
+      },
+      {
+        "name": "Wormhole to Scorpius",
+        "leadsTo": "Scorpius"
+      },
+      {
+        "name": "Wormhole to Samurai",
+        "leadsTo": "Samurai"
+      },
+      {
+        "name": "Wormhole to Funkytown",
+        "leadsTo": "Funkytown"
+      },
+      {
+        "name": "Wormhole to Rank",
+        "leadsTo": "Rank"
+      },
+      {
+        "name": "Wormhole to Attica",
+        "leadsTo": "Attica"
+      },
+      {
+        "name": "Wormhole to Rock Value",
+        "leadsTo": "Rock Value"
+      }
+    ],
     "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
-    "moons": 0,
+    "stars": 3,
+    "planets": 19,
+    "moons": 15,
     "asteroids": 0,
-    "aistations": 0,
-    "playerstations": 0,
+    "aistations": 1,
+    "playerstations": 13,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to adum's Last Stand",
+      "Wormhole to Hypothetical",
+      "Wormhole to Scorpius",
+      "Wormhole to Samurai",
+      "Wormhole to Funkytown",
+      "Wormhole to Rank",
+      "Wormhole to Attica",
+      "Wormhole to Rock Value"
+    ]
   },
   {
     "id": 33714,
@@ -22399,26 +22505,43 @@
     ]
   },
   {
-    "id": 0,
+    "id": 33758,
     "name": "Starbelt",
-    "layer": null,
+    "layer": "Wild Space",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 2.027,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
+    "wormholes": [
+      {
+        "name": "Wormhole to Rock Value",
+        "leadsTo": "Rock Value"
+      },
+      {
+        "name": "Wormhole to adum's Last Stand",
+        "leadsTo": "adum's Last Stand"
+      },
+      {
+        "name": "Proto Wormhole to Parasol",
+        "leadsTo": "le to Parasol"
+      }
+    ],
     "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
-    "moons": 0,
+    "stars": 3,
+    "planets": 4,
+    "moons": 3,
     "asteroids": 0,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Rock Value",
+      "Wormhole to adum's Last Stand",
+      "Proto Wormhole to Parasol"
+    ]
   },
   {
     "id": 0,
@@ -22437,7 +22560,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole is not yet fully formed.",
     "explored": false,
     "scheduledForRemap": false,
     "wormholeNames": []
@@ -22459,7 +22582,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole is not yet fully formed.",
     "explored": false,
     "scheduledForRemap": false,
     "wormholeNames": []
@@ -22481,14 +22604,531 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
+    "requirements": "This wormhole is not yet fully formed.",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 33637,
+    "name": "Nose Crystals",
+    "layer": "Wild Space",
+    "ownedBy": null,
+    "dangerFactor": 1.218,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Umbilical",
+        "leadsTo": "Umbilical"
+      },
+      {
+        "name": "Proto Wormhole to The Heath",
+        "leadsTo": "le to The Heath"
+      },
+      {
+        "name": "Proto Wormhole to Kipling",
+        "leadsTo": "le to Kipling"
+      },
+      {
+        "name": "Wormhole to Red Badger Den",
+        "leadsTo": "Red Badger Den"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 3,
+    "planets": 4,
+    "moons": 9,
+    "asteroids": 0,
+    "aistations": 1,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Umbilical",
+      "Proto Wormhole to The Heath",
+      "Proto Wormhole to Kipling",
+      "Wormhole to Red Badger Den"
+    ]
+  },
+  {
+    "id": 0,
+    "name": "/\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
     "requirements": "",
     "explored": false,
     "scheduledForRemap": false,
     "wormholeNames": []
   },
   {
+    "id": 33952,
+    "name": "Umbilical",
+    "layer": "Wild Space",
+    "ownedBy": null,
+    "dangerFactor": 1.2,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Oven Glove",
+        "leadsTo": "Oven Glove"
+      },
+      {
+        "name": "Wormhole to Nose Crystals",
+        "leadsTo": "Nose Crystals"
+      },
+      {
+        "name": "Wormhole to Qi",
+        "leadsTo": "Qi"
+      },
+      {
+        "name": "Proto Wormhole to Correlation",
+        "leadsTo": "le to Correlation"
+      },
+      {
+        "name": "Wormhole to Trotsky Exile",
+        "leadsTo": "Trotsky Exile"
+      },
+      {
+        "name": "Proto Wormhole to Kipling",
+        "leadsTo": "le to Kipling"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 3,
+    "planets": 4,
+    "moons": 2,
+    "asteroids": 0,
+    "aistations": 1,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Oven Glove",
+      "Wormhole to Nose Crystals",
+      "Wormhole to Qi",
+      "Proto Wormhole to Correlation",
+      "Wormhole to Trotsky Exile",
+      "Proto Wormhole to Kipling"
+    ]
+  },
+  {
+    "id": 33934,
+    "name": "adum's Last Stand",
+    "layer": "Wild Space",
+    "ownedBy": null,
+    "dangerFactor": 2.049,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Starbelt",
+        "leadsTo": "Starbelt"
+      },
+      {
+        "name": "Wormhole to Starch Block",
+        "leadsTo": "Starch Block"
+      },
+      {
+        "name": "Wormhole to Sandra",
+        "leadsTo": "Sandra"
+      },
+      {
+        "name": "Wormhole to Golf of Mexico",
+        "leadsTo": "Golf of Mexico"
+      },
+      {
+        "name": "Wormhole to Grandpa's Pipe",
+        "leadsTo": "Grandpa's Pipe"
+      },
+      {
+        "name": "Proto Wormhole to Parasol",
+        "leadsTo": "le to Parasol"
+      },
+      {
+        "name": "Proto Wormhole to Koguryo",
+        "leadsTo": "le to Koguryo"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 3,
+    "planets": 6,
+    "moons": 3,
+    "asteroids": 0,
+    "aistations": 1,
+    "playerstations": 11,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Starbelt",
+      "Wormhole to Starch Block",
+      "Wormhole to Sandra",
+      "Wormhole to Golf of Mexico",
+      "Wormhole to Grandpa's Pipe",
+      "Proto Wormhole to Parasol",
+      "Proto Wormhole to Koguryo"
+    ]
+  },
+  {
+    "id": 33685,
+    "name": "Oven Glove",
+    "layer": "Wild Space",
+    "ownedBy": null,
+    "dangerFactor": 1.224,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Goauld",
+        "leadsTo": "Goauld"
+      },
+      {
+        "name": "Wormhole to Umbilical",
+        "leadsTo": "Umbilical"
+      },
+      {
+        "name": "Wormhole to Qi",
+        "leadsTo": "Qi"
+      },
+      {
+        "name": "Wormhole to Trotsky Exile",
+        "leadsTo": "Trotsky Exile"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 3,
+    "planets": 6,
+    "moons": 6,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Goauld",
+      "Wormhole to Umbilical",
+      "Wormhole to Qi",
+      "Wormhole to Trotsky Exile"
+    ]
+  },
+  {
     "id": 0,
-    "name": "Nose Crystals",
+    "name": "Qi",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 33554,
+    "name": "Starch Block",
+    "layer": "Wild Space",
+    "ownedBy": null,
+    "dangerFactor": 1.918,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to adum's Last Stand",
+        "leadsTo": "adum's Last Stand"
+      },
+      {
+        "name": "Proto Wormhole to Koguryo",
+        "leadsTo": "le to Koguryo"
+      },
+      {
+        "name": "Proto Wormhole to Vast Ocean",
+        "leadsTo": "le to Vast Ocean"
+      },
+      {
+        "name": "Proto Wormhole to Compact Disk",
+        "leadsTo": "le to Compact Disk"
+      },
+      {
+        "name": "Wormhole to Grandpa's Pipe",
+        "leadsTo": "Grandpa's Pipe"
+      },
+      {
+        "name": "Wormhole to Dagless",
+        "leadsTo": "Dagless"
+      },
+      {
+        "name": "Wormhole to Woodmirk",
+        "leadsTo": "Woodmirk"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 3,
+    "planets": 3,
+    "moons": 8,
+    "asteroids": 40,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to adum's Last Stand",
+      "Proto Wormhole to Koguryo",
+      "Proto Wormhole to Vast Ocean",
+      "Proto Wormhole to Compact Disk",
+      "Wormhole to Grandpa's Pipe",
+      "Wormhole to Dagless",
+      "Wormhole to Woodmirk"
+    ]
+  },
+  {
+    "id": 33738,
+    "name": "Sandra",
+    "layer": "Wild Space",
+    "ownedBy": null,
+    "dangerFactor": 1.971,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to adum's Last Stand",
+        "leadsTo": "adum's Last Stand"
+      },
+      {
+        "name": "Wormhole to Attica",
+        "leadsTo": "Attica"
+      },
+      {
+        "name": "Wormhole to DG Sandra 6.570",
+        "leadsTo": "DG Sandra 6.570"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 3,
+    "planets": 14,
+    "moons": 9,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to adum's Last Stand",
+      "Wormhole to Attica",
+      "Wormhole to DG Sandra 6.570"
+    ]
+  },
+  {
+    "id": 33408,
+    "name": "Grandpa's Pipe",
+    "layer": "Wild Space",
+    "ownedBy": null,
+    "dangerFactor": 2.268,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Attica",
+        "leadsTo": "Attica"
+      },
+      {
+        "name": "Wormhole to Woodmirk",
+        "leadsTo": "Woodmirk"
+      },
+      {
+        "name": "Wormhole to Foundry",
+        "leadsTo": "Foundry"
+      },
+      {
+        "name": "Wormhole to adum's Last Stand",
+        "leadsTo": "adum's Last Stand"
+      },
+      {
+        "name": "Wormhole to Renril",
+        "leadsTo": "Renril"
+      },
+      {
+        "name": "Wormhole to Jack the Fat",
+        "leadsTo": "Jack the Fat"
+      },
+      {
+        "name": "Wormhole to Starch Block",
+        "leadsTo": "Starch Block"
+      },
+      {
+        "name": "Wormhole to DG Grandpa's Pipe 12.559",
+        "leadsTo": "DG Grandpa's Pipe 12.559"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 3,
+    "planets": 6,
+    "moons": 5,
+    "asteroids": 0,
+    "aistations": 1,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Attica",
+      "Wormhole to Woodmirk",
+      "Wormhole to Foundry",
+      "Wormhole to adum's Last Stand",
+      "Wormhole to Renril",
+      "Wormhole to Jack the Fat",
+      "Wormhole to Starch Block",
+      "Wormhole to DG Grandpa's Pipe 12.559"
+    ]
+  },
+  {
+    "id": 0,
+    "name": "le to Koguryo",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "This wormhole is not yet fully formed.",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 33918,
+    "name": "Goauld",
+    "layer": "Wild Space",
+    "ownedBy": null,
+    "dangerFactor": 1.2,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Razzmatazz Sky",
+        "leadsTo": "Razzmatazz Sky"
+      },
+      {
+        "name": "Wormhole to Oven Glove",
+        "leadsTo": "Oven Glove"
+      },
+      {
+        "name": "Wormhole to Hwando",
+        "leadsTo": "Hwando"
+      },
+      {
+        "name": "Wormhole to Qi",
+        "leadsTo": "Qi"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 3,
+    "planets": 10,
+    "moons": 8,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 1,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Razzmatazz Sky",
+      "Wormhole to Oven Glove",
+      "Wormhole to Hwando",
+      "Wormhole to Qi"
+    ]
+  },
+  {
+    "id": 0,
+    "name": "le to Vast Ocean",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "This wormhole is not yet fully formed.",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "le to Compact Disk",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "This wormhole is not yet fully formed.",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "Dagless",
     "layer": null,
     "ownedBy": null,
     "dangerFactor": 0.0,
@@ -22510,7 +23150,425 @@
   },
   {
     "id": 0,
-    "name": "/\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+    "name": "Woodmirk",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 33396,
+    "name": "Razzmatazz Sky",
+    "layer": "Wild Space",
+    "ownedBy": null,
+    "dangerFactor": 1.2,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to The 9th Technology",
+        "leadsTo": "The 9th Technology"
+      },
+      {
+        "name": "Wormhole to Mergtania",
+        "leadsTo": "Mergtania"
+      },
+      {
+        "name": "Wormhole to Goauld",
+        "leadsTo": "Goauld"
+      },
+      {
+        "name": "Wormhole to DG Razzmatazz Sky 4.590",
+        "leadsTo": "DG Razzmatazz Sky 4.590"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 3,
+    "planets": 2,
+    "moons": 5,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to The 9th Technology",
+      "Wormhole to Mergtania",
+      "Wormhole to Goauld",
+      "Wormhole to DG Razzmatazz Sky 4.590"
+    ]
+  },
+  {
+    "id": 0,
+    "name": "Hwando",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 33775,
+    "name": "The 9th Technology",
+    "layer": "Wild Space",
+    "ownedBy": null,
+    "dangerFactor": 1.2,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Trotsky Exile",
+        "leadsTo": "Trotsky Exile"
+      },
+      {
+        "name": "Wormhole to Razzmatazz Sky",
+        "leadsTo": "Razzmatazz Sky"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 3,
+    "planets": 5,
+    "moons": 3,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Trotsky Exile",
+      "Wormhole to Razzmatazz Sky"
+    ]
+  },
+  {
+    "id": 0,
+    "name": "Mergtania",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 33966,
+    "name": "Attica",
+    "layer": "Wild Space",
+    "ownedBy": null,
+    "dangerFactor": 2.37,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Sandra",
+        "leadsTo": "Sandra"
+      },
+      {
+        "name": "Wormhole to Grandpa's Pipe",
+        "leadsTo": "Grandpa's Pipe"
+      },
+      {
+        "name": "Wormhole to Renril",
+        "leadsTo": "Renril"
+      },
+      {
+        "name": "Wormhole to Samurai",
+        "leadsTo": "Samurai"
+      },
+      {
+        "name": "Wormhole to Golf of Mexico",
+        "leadsTo": "Golf of Mexico"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 3,
+    "planets": 2,
+    "moons": 5,
+    "asteroids": 40,
+    "aistations": 0,
+    "playerstations": 5,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Sandra",
+      "Wormhole to Grandpa's Pipe",
+      "Wormhole to Renril",
+      "Wormhole to Samurai",
+      "Wormhole to Golf of Mexico"
+    ]
+  },
+  {
+    "id": 0,
+    "name": "Foundry",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "Renril",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "Jack the Fat",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "le to Adamantiumized Gaze",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "This wormhole is not yet fully formed.",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "Samurai",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 33497,
+    "name": "Scorpius",
+    "layer": "Wild Space",
+    "ownedBy": null,
+    "dangerFactor": 2.956,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Funkytown",
+        "leadsTo": "Funkytown"
+      },
+      {
+        "name": "Wormhole to Boomer Economy",
+        "leadsTo": "Boomer Economy"
+      },
+      {
+        "name": "Wormhole to Pigfleet",
+        "leadsTo": "Pigfleet"
+      },
+      {
+        "name": "Wormhole to Golf of Mexico",
+        "leadsTo": "Golf of Mexico"
+      },
+      {
+        "name": "Wormhole to Gungnae",
+        "leadsTo": "Gungnae"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 2,
+    "moons": 0,
+    "asteroids": 102,
+    "aistations": 0,
+    "playerstations": 15,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Funkytown",
+      "Wormhole to Boomer Economy",
+      "Wormhole to Pigfleet",
+      "Wormhole to Golf of Mexico",
+      "Wormhole to Gungnae"
+    ]
+  },
+  {
+    "id": 0,
+    "name": "Rank",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "Boomer Economy",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "Pigfleet",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "Gungnae",
     "layer": null,
     "ownedBy": null,
     "dangerFactor": 0.0,
@@ -31003,6 +32061,116 @@
   {
     "id": 0,
     "name": "DG Wilhelm 6.143",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "DG Razzmatazz Sky 4.590",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "DG Grandpa's Pipe 12.559",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "DG Trotsky Exile 11.603",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "DG Sandra 6.570",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "DG Funkytown 9.643",
     "layer": null,
     "ownedBy": null,
     "dangerFactor": 0.0,

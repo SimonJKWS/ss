@@ -2700,5 +2700,40 @@
     "depth": 6,
     "isFullyExplored": false,
     "levels": []
+  },
+  {
+    "name": "DG Razzmatazz Sky 4.590",
+    "rootGalaxy": "Razzmatazz Sky",
+    "depth": 4,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Grandpa's Pipe 12.559",
+    "rootGalaxy": "Grandpa's Pipe",
+    "depth": 12,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Trotsky Exile 11.603",
+    "rootGalaxy": "Trotsky Exile",
+    "depth": 11,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Sandra 6.570",
+    "rootGalaxy": "Sandra",
+    "depth": 6,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Funkytown 9.643",
+    "rootGalaxy": "Funkytown",
+    "depth": 9,
+    "isFullyExplored": false,
+    "levels": []
   }
 ]
