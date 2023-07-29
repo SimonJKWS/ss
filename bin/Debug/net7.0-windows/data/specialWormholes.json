@@ -26,5 +26,21 @@
   {
     "name": "Interdimensional Rift",
     "leadsTo": "Juxtaposition"
+  },
+  {
+    "name": "Rift to The Crucible",
+    "leadsTo": "Crucible Lobby"
+  },
+  {
+    "name": "Gate to Eastern Warren",
+    "leadsTo": "Easter Warren"
+  },
+  {
+    "name": "Rift to Bunny Hideout Occupied",
+    "leadsTo": "Easter Bunny's Hideout"
+  },
+  {
+    "name": "Rift to Egg Hunting Grounds",
+    "leadsTo": "Easter Egg Hunting Grounds"
   }
 ]
