@@ -393,8 +393,9 @@ namespace ssbot_6_cs {
                 var p2p = msg.message.Contains("You must upgrade your account");
                 if(isp2p && p2p) isp2p = false;
                 var targetEntity = GetSelectedTargetEntity();
-                if(targetEntity != null && targetEntity.type == Entity.EntityTypes.wormhole && Vector2.Distance(playerEntity.position, targetEntity.position) < 300) {
-                    var galName = UniverseMap.GetGalaxyNameFromWormhole(targetEntity.name);
+                var dist = Vector2.Distance(playerEntity.position, targetEntity!.position);
+                if(targetEntity != null && targetEntity.type == Entity.EntityTypes.wormhole && dist < 1000) {
+                    var galName = UniverseMap.GetGalaxyNameFromWormhole(targetEntity!.name!);
                     if(!inaccessibleGalaxies.Contains(galName)) {
                         inaccessibleGalaxies.Add(galName);
                     } else {
@@ -407,7 +408,7 @@ namespace ssbot_6_cs {
                     }
                     // Repath
                     if(currentPath?.isValid ?? false) {
-                        currentPath = UniverseMap.GetPath(currentLocation, currentPath.GetLastNode(), inaccessibleGalaxies);
+                        currentPath = UniverseMap.GetPath(currentLocation!, currentPath.GetLastNode(), inaccessibleGalaxies);
                     }
                     onCannotJump?.Invoke(targetEntity?.name ?? "", msg.message);
                 }

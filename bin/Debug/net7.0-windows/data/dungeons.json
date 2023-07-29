@@ -2413,5 +2413,33 @@
     "depth": 5,
     "isFullyExplored": false,
     "levels": []
+  },
+  {
+    "name": "DG Virgo 5.60",
+    "rootGalaxy": "Virgo",
+    "depth": 5,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Microscopium 5.1",
+    "rootGalaxy": "Microscopium",
+    "depth": 5,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Kurhah 6.76",
+    "rootGalaxy": "Kurhah",
+    "depth": 6,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Letham 10.46",
+    "rootGalaxy": "Letham",
+    "depth": 10,
+    "isFullyExplored": false,
+    "levels": []
   }
 ]
