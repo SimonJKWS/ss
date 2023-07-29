@@ -22,5 +22,9 @@
   {
     "name": "Rift to Broodmother's Lair",
     "leadsTo": "Broodmother's Nest"
+  },
+  {
+    "name": "Interdimensional Rift",
+    "leadsTo": "Juxtaposition"
   }
 ]

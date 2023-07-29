@@ -302,7 +302,7 @@ namespace ssbot_6_cs {
                 int i = 0;
                 nint current = first;
                 do {
-                    nint entityAddress = fromMemory.Read<int>(current);
+                    nint entityAddress = (nint)fromMemory.Read<uint>(current);
                     allRawEntities.Add(new Entity());
                     if(entityAddress == 0 || entityAddress == playerEntity.baseAddress) {
                         allRawEntities[i].isValid = false;

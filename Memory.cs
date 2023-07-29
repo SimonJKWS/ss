@@ -211,9 +211,10 @@ namespace ssbot_6_cs {
             }
 
             if(maxStringLength > 15) {
-                byte[] addressBuffer = new byte[sizeof(int)];
-                ReadProcessMemory(hProcess, (IntPtr)address, addressBuffer, sizeof(int), out _);
-                ReadProcessMemory(hProcess, new IntPtr(BitConverter.ToInt32(addressBuffer, 0)), buffer, (uint)stringLength, out _);
+                byte[] addressBuffer = new byte[sizeof(uint)];
+                ReadProcessMemory(hProcess, (IntPtr)address, addressBuffer, sizeof(uint), out _);
+                nint addr = (nint)BitConverter.ToUInt32(addressBuffer, 0);
+                ReadProcessMemory(hProcess, addr, buffer, (uint)stringLength, out _);
             } else {
                 ReadProcessMemory(hProcess, (IntPtr)address, buffer, (uint)stringLength, out _);
             }
@@ -237,7 +238,7 @@ namespace ssbot_6_cs {
             byte[] buffer = new byte[(int)MathF.Max(4, stringLength)];
             nint addressBuffer;
             ReadProcessMemory(hProcess, address, buffer, sizeof(uint), out var _);
-            addressBuffer = BitConverter.ToInt32(buffer, 0);
+            addressBuffer = (nint)BitConverter.ToUInt32(buffer, 0);
             ReadProcessMemory(hProcess, addressBuffer, buffer, (uint)stringLength, out var _);
             //if(stringLength < 15) {
             //    stringLength = stringLength;
@@ -264,7 +265,7 @@ namespace ssbot_6_cs {
             }
             nint addressBuffer;
             ReadProcessMemory(hProcess, address, buffer, sizeof(uint), out var _);
-            addressBuffer = BitConverter.ToInt32(buffer, 0);
+            addressBuffer = (nint)BitConverter.ToUInt32(buffer, 0);
             ReadProcessMemory(hProcess, addressBuffer, buffer, (uint)stringLength, out var _);
             string ret = Encoding.ASCII.GetString(buffer, 0, stringLength-1);
             return ret;

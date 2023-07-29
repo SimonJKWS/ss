@@ -510,7 +510,8 @@ namespace ssbot_6_cs {
                 }
             }
             if(wormhole == null) {
-                LogAction("Can't find wormhole to " + currentPath.GetNextNode().name);
+                var target = currentPath.GetNextNode().name;
+                LogAction("Can't find wormhole to " + target);
 
                 // Try to update current node
                 if(!currentPath.UpdateCurrentNode(currentLocation)) {
@@ -525,6 +526,9 @@ namespace ssbot_6_cs {
                     }
                     return false;
                 }
+
+                if (playerEntity.speed > 0) StopShip();
+                else Unstop();
                 return false;
             }
             TryUseSpeedUp(wormhole);
