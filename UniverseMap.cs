@@ -896,9 +896,6 @@ namespace ssbot_6_cs {
             if(wormholeName.Contains("Gate to ")) {
                 return wormholeName.Substring(8);
             }
-            if(wormholeName.Contains("Proto Wormhole to ")) {
-                return wormholeName.Substring(19);
-            }
             if(wormholeName.Contains("Wormhole to ")) {
                 return wormholeName.Substring(12);
             }
