@@ -242,7 +242,11 @@ namespace ssbot_6_cs {
             try {
                 bool b = memory.Read<bool>(memory.shipInfoToggle.finalAddress);
                 // Send F10 key
-                if(!b) await SendKey((char)0x79);
+                if(!b) {
+                    await SendKey((char)0x79);
+                    await Task.Delay(500);
+                    memory.UpdateAddresses();
+                }
                 nint weaponListAddress = memory.Read<int>(memory.weaponStatList.finalAddress);
                 nint listAddress = memory.Read<int>(weaponListAddress + 0x890);
                 var weaponList = memory.ReadList1(listAddress);
@@ -382,7 +386,8 @@ namespace ssbot_6_cs {
             } else if(msg.tab == "Event" &&
                 (msg.message.Contains("Insufficient skill in Warp Navigation") || msg.message.Contains("cannot be entered"))
                 || msg.message.Contains("You must upgrade your account") || msg.message.Contains("This wormhole requires a key")
-                || msg.message.Contains("will remain locked until nearby enemies") || msg.message.Contains("This wormhole has no gate")) {
+                || msg.message.Contains("will remain locked until nearby enemies") || msg.message.Contains("This wormhole has no gate")
+                || msg.message.Contains("not yet fully formed")) {
                 var w4 = msg.message.Contains("Insufficient skill in Warp Navigation");
                 if(hasWarp4 && w4) hasWarp4 = false;
                 var p2p = msg.message.Contains("You must upgrade your account");
