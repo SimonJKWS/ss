@@ -11,11 +11,15 @@
             range = memory.Read<float>(memory.selectedWeaponRange.finalAddress);
         }
         public void ReadFromGUI(Memory memory, nint address) {
-            name = memory.ReadWString(address + 0x40);
-            var weaponDps = memory.ReadWString(address + 0x80);
-            dps = float.Parse(weaponDps);
-            var weaponRange = memory.ReadWString(address + 0x180);
-            range = float.Parse(weaponRange);
+            try {
+                name = memory.ReadWString(address + 0x40);
+                var weaponDps = memory.ReadWString(address + 0x80);
+                dps = float.Parse(weaponDps);
+                var weaponRange = memory.ReadWString(address + 0x180);
+                range = float.Parse(weaponRange);
+            }catch(System.Exception e) {
+                Program.LogException(e);
+            }
         }
     }
 }
