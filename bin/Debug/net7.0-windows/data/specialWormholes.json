@@ -10,5 +10,13 @@
   {
     "name": "Orange Anomaly",
     "leadsTo": "Orange Crush"
+  },
+  {
+    "name": "\u001f\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+    "leadsTo": "Damalr"
+  },
+  {
+    "name": "Rift to Emphatic Mother Peak",
+    "leadsTo": "Emphatic Mother"
   }
 ]
