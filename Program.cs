@@ -24,7 +24,7 @@ namespace ssbot_6_cs {
             public bool mustFaceTarget;
         }
         public static readonly string[] MainWeapons = new string[] {
-            "Advanced Red Photon Asteroid Drill", "Capital Armageddon Laser Core", "Capital Armageddon Laser Prototype"
+            "Advanced Red Photon Asteroid Drill", "Capital Armageddon Laser Core", "Capital Armageddon Laser Prototype", "Hermes Fire Starter"
         };
         public static readonly string[] FighterNames = new string[] { 
             "Qokuji'qii", "Panther Kitten Fighter", "Cerberus Fighter", "Honey Striker", "Twisted Striker"

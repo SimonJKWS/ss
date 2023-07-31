@@ -625,6 +625,10 @@ namespace ssbot_6_cs {
             }
         }
 
+        public void StopSilent() {
+            if (playerEntity.speed > 0) StopShip();
+            else Unstop();
+        }
         public void StopShip() {
             isShipStopped = true;
             PostMessage(hWindow, WM_KEYDOWN, 0x53, 0);
@@ -634,20 +638,22 @@ namespace ssbot_6_cs {
             memory.Write<bool>(false, memory.input_shipStopped.finalAddress);
             PostMessage(hWindow, WM_KEYUP, 0x53, 0);
         }
-        public void Shoot(bool state) {
-            if(hWindow == IntPtr.Zero)
+        private bool mtxShoot;
+        public async void Shoot(bool state) {
+            if (mtxShoot) return;
+            mtxShoot = true;
+            if (hWindow == IntPtr.Zero)
                 return;
-
             const int VK_SPACE = 0x20;
             if(state) {
                 weaponUsedThisFrame = true;
                 if(isShooting && GetSelectedTargetID() != shootAtTargetID) {
                     PostMessage(hWindow, WM_KEYUP, VK_SPACE, 0);
-                    Thread.Sleep(500);
+                    await Task.Delay(500);
                     isShooting = false;
                 }
                 PostMessage(hWindow, WM_KEYDOWN, VK_SPACE, 0);
-                Thread.Sleep(200);
+                await Task.Delay(200);
                 PostMessage(hWindow, WM_KEYUP, VK_SPACE, 0);
                 isShooting = true;
                 shootAtTargetID = GetSelectedTargetID();
@@ -655,6 +661,7 @@ namespace ssbot_6_cs {
                 PostMessage(hWindow, WM_KEYUP, VK_SPACE, 0);
                 isShooting = false;
             }
+            mtxShoot = false;
         }
         public void Autopilot(bool state) {
             memory.Write<bool>(state, memory.autopilotOn.finalAddress);

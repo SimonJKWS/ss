@@ -13,6 +13,9 @@ namespace ssbot_6_cs {
 
         public int priorityTargetId { get; private set; }
         protected Entity? target;
+
+        protected long markEnemyCooldown = 0;
+
         public virtual void Start(BotInstance bot) { this.bot = bot; }
         public abstract bool Update(bool allowMovement, float maxTargetRange = 2000);
 
@@ -45,6 +48,13 @@ namespace ssbot_6_cs {
 
         public Weapon GetOptimalWeapon(float range) {
             return bot!.weapons!.Where(e => e.range > range).OrderByDescending(e => e.dps).FirstOrDefault()!;
+        }
+
+        protected void MarkEnemy() {
+            if (lastTargetId != target.id || markEnemyCooldown < Program.time) {
+                markEnemyCooldown = Program.time + 5000;
+                bot!.MarkAsEnemy();
+            }
         }
     }
 
@@ -230,17 +240,27 @@ namespace ssbot_6_cs {
             if(target == null) GetTarget(maxTargetRange);
 
             if(target == null) {
-                bot.Shoot(false);
+                bot!.Shoot(false);
+                lastTargetId = 0;
                 return false;
             }
 
             // Rotate towards target
-            bot!.RotateTowards(ref target);
-            var weapon = GetOptimalWeapon(Vector2.Distance(bot.playerEntity.position, target.position));
+            if (allowMovement) {
+                bot!.StopSilent();
+                bot!.RotateTowards(ref target);
+            }
+            var distance = Vector2.Distance(bot.playerEntity.position, target.position);
+            var weapon = GetOptimalWeapon(distance);
             if(weapon != null) {
                 bot.SelectWeapon(weapon.id);
+                if (distance < weapon.range)
+                    bot.Shoot(true);
+                else
+                    bot.Shoot(false);
             }
-            bot.Shoot(true);
+            bot.SelectTarget(ref target);
+            MarkEnemy();
 
             bool facingTarget = bot.IsFacing(target.position);
 
@@ -251,6 +271,7 @@ namespace ssbot_6_cs {
                 bot.inventory.UseItem(dpsSuperitem);
             }
 
+            lastTargetId = target.id;
             return true;
         }
     }
