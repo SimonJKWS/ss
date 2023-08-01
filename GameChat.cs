@@ -8,21 +8,22 @@
             public ChatMessage(nint address, Memory memory) {
                 try {
                     this.tab = memory.ReadString(address + Memory.Offsets.chat_tab);
-                    nint addr = memory.Read<int>(address + Memory.Offsets.chat_message);
-                    string buffer = memory.ReadWString(addr);
-                    if(buffer == null) {
-                        message = "INVALID MESSAGE";
-                        sender = "";
-                        tab = "";
-                        return;
+                    // Read chat tokens
+                    nint addrstart = (nint)memory.Read<uint>(address + Memory.Offsets.chat_message);
+                    nint addrend = (nint)memory.Read<uint>(address + Memory.Offsets.chat_message + 0x4);
+                    nint current = addrstart;
+                    while(current < addrend) {
+                        var textToken = memory.ReadWString(current);
+                        message += textToken;
+                        current += 0x70;
                     }
+
                     // Extract sender name from buffer
-                    this.message = buffer;
                     if(tab != "Event") {
-                        int start = buffer.IndexOf("(");
-                        int end = buffer.IndexOf(")");
+                        int start = this.message.IndexOf("(");
+                        int end = this.message.IndexOf(")");
                         if(start != -1 && end != -1 && end > start) {
-                            this.sender = buffer.Substring(start + 1, end - start - 1);
+                            this.sender = this.message.Substring(start + 1, end - start - 1);
                         } else {
                             this.sender = "";
                         }

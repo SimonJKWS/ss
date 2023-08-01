@@ -19,6 +19,8 @@ namespace ssbot_6_cs {
         public static bool allBotsPaused;
 
         #region ===== Semi constants
+        public const string EarthforceLayerName = "EarthForce Space";
+
         public struct DPSSuperitem {
             public string name;
             public bool mustFaceTarget;

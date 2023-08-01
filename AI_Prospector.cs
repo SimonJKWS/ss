@@ -91,6 +91,7 @@ namespace ssbot_6_cs {
                 foreach(var resource in resources) {
                     var res = resource.Trim();
                     res = res.TrimEnd('.');
+                    res = res.TrimStart('[').TrimEnd(']');
                     if(res == "") continue;
                     availableResources.Add(res);
                 }
