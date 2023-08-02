@@ -42,5 +42,57 @@
   {
     "name": "Rift to Egg Hunting Grounds",
     "leadsTo": "Easter Egg Hunting Grounds"
+  },
+  {
+    "name": "Rift to Vihara",
+    "leadsTo": "Vihara Ekam"
+  },
+  {
+    "name": "Rift to Kottara Tra",
+    "leadsTo": "Uparaksana Sapta"
+  },
+  {
+    "name": "Rift to Devalaya",
+    "leadsTo": "Devalaya Ekam"
+  },
+  {
+    "name": "Gate to Mount Lemnos",
+    "leadsTo": "Fiery Lemnian Plains"
+  },
+  {
+    "name": "The Plughole",
+    "leadsTo": "Small Whirlpool"
+  },
+  {
+    "name": "Rift to Poseidon",
+    "leadsTo": "Medium Whirlpool"
+  },
+  {
+    "name": "Arena Gate",
+    "leadsTo": "Arena 3"
+  },
+  {
+    "name": "Rift to Zeus",
+    "leadsTo": "Far Jupiter Orbit"
+  },
+  {
+    "name": "Wormhole to Medium Jupiter Orbit",
+    "leadsTo": "Jupiter Orbit"
+  },
+  {
+    "name": "Rift to Bila",
+    "leadsTo": "Bila Ekam"
+  },
+  {
+    "name": "Rift to Kandara",
+    "leadsTo": "Kandara Ekam"
+  },
+  {
+    "name": "Gate to LACS S8472 Debris Field",
+    "leadsTo": "LACS S8472B"
+  },
+  {
+    "name": "Rift to Akhara",
+    "leadsTo": "Akhara Ekam"
   }
 ]
