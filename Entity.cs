@@ -115,7 +115,7 @@ namespace ssbot_6_cs {
                 int bitset2 = memory.Read<int>(entityAddress + Memory.Offsets.entity_isTractored);
                 isTractored = (bitset2 & (1 << 2)) != 0;
 
-                offset300 = memory.Read<int>(entityAddress + 0x308);
+                offset308 = memory.Read<int>(entityAddress + 0x308);
 
                 size = memory.Read<short>(entityAddress + Memory.Offsets.entity_size);
 
@@ -166,7 +166,7 @@ namespace ssbot_6_cs {
             // Extract first bit from bitset
             isTractored = (bitset & (1 << 2)) != 0;
 
-            offset300 = BitConverter.ToInt32(buffer, 0x308);
+            offset308 = BitConverter.ToInt32(buffer, 0x308);
 
             size = (short)(BitConverter.ToInt16(buffer, Memory.Offsets.entity_size) / 2);
 
