@@ -21658,7 +21658,7 @@
     ]
   },
   {
-    "id": 204623,
+    "id": 204633,
     "name": "Subspace Tunnel",
     "layer": "Subspace Dimension",
     "ownedBy": null,
@@ -21667,12 +21667,12 @@
     "isDungeon": false,
     "wormholes": [
       {
-        "name": "Wormhole to Paxian Front",
-        "leadsTo": "Paxian Front"
+        "name": "Wormhole to Vrishaba Ekam",
+        "leadsTo": "Vrishaba Ekam"
       },
       {
-        "name": "Wormhole to Bhomyavasar Tra",
-        "leadsTo": "Bhomyavasar Tra"
+        "name": "Wormhole to Atr Katur",
+        "leadsTo": "Atr Katur"
       }
     ],
     "dungeons": 0,
@@ -21687,8 +21687,8 @@
     "explored": true,
     "scheduledForRemap": false,
     "wormholeNames": [
-      "Wormhole to Paxian Front",
-      "Wormhole to Bhomyavasar Tra"
+      "Wormhole to Vrishaba Ekam",
+      "Wormhole to Atr Katur"
     ]
   },
   {
@@ -54520,34 +54520,51 @@
     ]
   },
   {
-    "id": 0,
+    "id": 145788175,
     "name": "Devalaya Dve",
-    "layer": null,
+    "layer": "Subspace",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 2.8,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
+    "wormholes": [
+      {
+        "name": "Wormhole to Devalaya Pajca",
+        "leadsTo": "Devalaya Pajca"
+      },
+      {
+        "name": "Wormhole to Devalaya Ekam",
+        "leadsTo": "Devalaya Ekam"
+      },
+      {
+        "name": "Wormhole to Devalaya Tra",
+        "leadsTo": "Devalaya Tra"
+      }
+    ],
     "dungeons": 0,
-    "stars": 0,
+    "stars": 1,
     "planets": 0,
     "moons": 0,
-    "asteroids": 0,
+    "asteroids": 42,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "This wormhole will remain locked until nearby enemies are defeated. 2 enemies remain.",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Devalaya Pajca",
+      "Wormhole to Devalaya Ekam",
+      "Wormhole to Devalaya Tra"
+    ]
   },
   {
-    "id": 146392632,
+    "id": 147472599,
     "name": "Devalaya Ekam",
     "layer": "Subspace",
     "ownedBy": "",
     "dangerFactor": 2.8,
-    "isInstance": true,
+    "isInstance": false,
     "isDungeon": false,
     "wormholes": [
       {
@@ -64943,6 +64960,198 @@
     "wormholeNames": [
       "Wormhole to Monologue",
       "Wormhole to Joyfull"
+    ]
+  },
+  {
+    "id": 0,
+    "name": "Devalaya Pajca",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 1210348,
+    "name": "Devalaya Tra",
+    "layer": "Subspace",
+    "ownedBy": null,
+    "dangerFactor": 2.8,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Devalaya Dve",
+        "leadsTo": "Devalaya Dve"
+      },
+      {
+        "name": "Wormhole to Devalaya Katur",
+        "leadsTo": "Devalaya Katur"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 5,
+    "moons": 0,
+    "asteroids": 55,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Devalaya Dve",
+      "Wormhole to Devalaya Katur"
+    ]
+  },
+  {
+    "id": 145669888,
+    "name": "Devalaya Katur",
+    "layer": "Subspace",
+    "ownedBy": null,
+    "dangerFactor": 2.8,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Devalaya Sas",
+        "leadsTo": "Devalaya Sas"
+      },
+      {
+        "name": "Wormhole to Devalaya Sahistha",
+        "leadsTo": "Devalaya Sahistha"
+      },
+      {
+        "name": "Wormhole to Devalaya Tra",
+        "leadsTo": "Devalaya Tra"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 70,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Devalaya Sas",
+      "Wormhole to Devalaya Sahistha",
+      "Wormhole to Devalaya Tra"
+    ]
+  },
+  {
+    "id": 145332809,
+    "name": "Devalaya Sas",
+    "layer": "Subspace",
+    "ownedBy": null,
+    "dangerFactor": 2.8,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Devalaya Katur",
+        "leadsTo": "Devalaya Katur"
+      },
+      {
+        "name": "Wormhole to Devalaya Pajca",
+        "leadsTo": "Devalaya Pajca"
+      },
+      {
+        "name": "Wormhole to Devalaya Deva",
+        "leadsTo": "Devalaya Deva"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 70,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Devalaya Katur",
+      "Wormhole to Devalaya Pajca",
+      "Wormhole to Devalaya Deva"
+    ]
+  },
+  {
+    "id": 145856575,
+    "name": "Devalaya Sahistha",
+    "layer": "Subspace",
+    "ownedBy": null,
+    "dangerFactor": 3.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Devalaya Katur",
+        "leadsTo": "Devalaya Katur"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 100,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Devalaya Katur"
+    ]
+  },
+  {
+    "id": 146630460,
+    "name": "Devalaya Deva",
+    "layer": "Subspace",
+    "ownedBy": null,
+    "dangerFactor": 3.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Devalaya Sas",
+        "leadsTo": "Devalaya Sas"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 2,
+    "planets": 3,
+    "moons": 0,
+    "asteroids": 160,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Devalaya Sas"
     ]
   },
   {

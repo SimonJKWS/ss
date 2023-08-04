@@ -11276,10 +11276,16 @@
         "galaxy": "DG Faulkner 13.536",
         "mobs": [
           {
-            "name": "S.B. Navy",
+            "name": "S.B. Lord Azure",
             "ship": "Space Blue Gamma",
-            "level": 515,
+            "level": 533,
             "amount": 6
+          },
+          {
+            "name": "Space Blue Alpha Prototype Fighter",
+            "ship": "Space Blue Alpha Fighter Hull",
+            "level": 515,
+            "amount": 1
           }
         ]
       },
