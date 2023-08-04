@@ -1,0 +1,89 @@
+{
+  "list": [
+    {
+      "lockoutGalaxy": "DG Corvus 0.172",
+      "lockoutStart": 1691097318545,
+      "lockoutTime": 27884000
+    },
+    {
+      "lockoutGalaxy": "DG Ruckbat 0.42",
+      "lockoutStart": 1691098356438,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ruckbat 5.42",
+      "lockoutStart": 1691098360165,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ruckbat 4.488A",
+      "lockoutStart": 1691098705571,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ruckbat 0.488B",
+      "lockoutStart": 1691098862805,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ruckbat 3.488B",
+      "lockoutStart": 1691098877738,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ruckbat 10.488",
+      "lockoutStart": 1691098877757,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Bragi 0.256A",
+      "lockoutStart": 1691099179531,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Bragi 2.256A",
+      "lockoutStart": 1691099182928,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Bragi 0.256B",
+      "lockoutStart": 1691099468325,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Bragi 3.256B",
+      "lockoutStart": 1691099472423,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Bragi 9.256",
+      "lockoutStart": 1691099472450,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ruchba 0.63",
+      "lockoutStart": 1691100278037,
+      "lockoutTime": 24924000
+    },
+    {
+      "lockoutGalaxy": "DG Ruchba 4.63",
+      "lockoutStart": 1691100386521,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Cursa 0.102",
+      "lockoutStart": 1691100732629,
+      "lockoutTime": 24470000
+    },
+    {
+      "lockoutGalaxy": "DG Cursa 4.102",
+      "lockoutStart": 1691100767752,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Cursa 0.546",
+      "lockoutStart": 1691101713708,
+      "lockoutTime": 3600000
+    }
+  ]
+}

@@ -1,3 +1,154 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "DG Aisi 0.73B",
+      "lockoutStart": 1691098596604,
+      "lockoutTime": 26606000
+    },
+    {
+      "lockoutGalaxy": "DG Gibbs State 0.9B",
+      "lockoutStart": 1691104550849,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Gibbs State 4.9B",
+      "lockoutStart": 1691104580104,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Gibbs State 0.9A",
+      "lockoutStart": 1691104680103,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Gibbs State 2.9A",
+      "lockoutStart": 1691104728385,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Gibbs State 11.9",
+      "lockoutStart": 1691104728396,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Gibbs State 0.331B",
+      "lockoutStart": 1691105906029,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Gibbs State 3.331B",
+      "lockoutStart": 1691105931618,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Gibbs State 0.331A",
+      "lockoutStart": 1691106034165,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Gibbs State 2.331A",
+      "lockoutStart": 1691106043520,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Gibbs State 9.331",
+      "lockoutStart": 1691106043535,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tsuful 0.229B",
+      "lockoutStart": 1691106318977,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tsuful 5.229B",
+      "lockoutStart": 1691106330540,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tsuful 0.229A",
+      "lockoutStart": 1691106445938,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tsuful 2.229A",
+      "lockoutStart": 1691106451491,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tsuful 9.229",
+      "lockoutStart": 1691106451504,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Demar 0.428",
+      "lockoutStart": 1691106804515,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Demar 9.428",
+      "lockoutStart": 1691106806481,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ruchba 0.63",
+      "lockoutStart": 1691107117627,
+      "lockoutTime": 18085000
+    },
+    {
+      "lockoutGalaxy": "DG Ruchba 4.63",
+      "lockoutStart": 1691107122208,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zuzzulzizar 0.450",
+      "lockoutStart": 1691107289217,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zuzzulzizar 3.450",
+      "lockoutStart": 1691107293203,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Sallis 0.33B",
+      "lockoutStart": 1691107550979,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Sallis 4.33B",
+      "lockoutStart": 1691107584748,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Sallis 0.33A",
+      "lockoutStart": 1691107691057,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Sallis 2.33A",
+      "lockoutStart": 1691107697420,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Sallis 9.33",
+      "lockoutStart": 1691107697429,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Corvus 0.172",
+      "lockoutStart": 1691107792737,
+      "lockoutTime": 17410000
+    },
+    {
+      "lockoutGalaxy": "DG Corvus 3.172",
+      "lockoutStart": 1691107842884,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Corvus 0.332A",
+      "lockoutStart": 1691107956548,
+      "lockoutTime": 3600000
+    }
+  ]
 }

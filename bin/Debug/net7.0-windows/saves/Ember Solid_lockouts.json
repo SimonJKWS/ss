@@ -1,0 +1,84 @@
+{
+  "list": [
+    {
+      "lockoutGalaxy": "DG Hrila 0.75A",
+      "lockoutStart": 1691098773111,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Hrila 2.75A",
+      "lockoutStart": 1691098861953,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Hrila 9.75",
+      "lockoutStart": 1691098861964,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Wolfgang 0.265",
+      "lockoutStart": 1691100167142,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Wolfgang 3.265",
+      "lockoutStart": 1691100193642,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Albireo 0.473A",
+      "lockoutStart": 1691100741240,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Albireo 4.473A",
+      "lockoutStart": 1691100810453,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Albireo 0.473B",
+      "lockoutStart": 1691100983447,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Albireo 2.473B",
+      "lockoutStart": 1691100985894,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Albireo 9.473",
+      "lockoutStart": 1691100985906,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Menkib 0.41",
+      "lockoutStart": 1691101220633,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Menkib 3.41",
+      "lockoutStart": 1691101221747,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Keauhou 0.352",
+      "lockoutStart": 1691101631949,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Keauhou 3.352",
+      "lockoutStart": 1691101645508,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Aisha 0.547A",
+      "lockoutStart": 1691102268570,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Aisha 3.547A",
+      "lockoutStart": 1691102284271,
+      "lockoutTime": 3600000
+    }
+  ]
+}

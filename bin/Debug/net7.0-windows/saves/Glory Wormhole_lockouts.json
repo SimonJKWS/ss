@@ -1,3 +1,144 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "DG Corvus 0.172",
+      "lockoutStart": 1691060776455,
+      "lockoutTime": 64426000
+    },
+    {
+      "lockoutGalaxy": "DG Feather Duster 0.20A",
+      "lockoutStart": 1691101734962,
+      "lockoutTime": 23468000
+    },
+    {
+      "lockoutGalaxy": "DG Tsuful 9.229",
+      "lockoutStart": 1691103023143,
+      "lockoutTime": 3600000000
+    },
+    {
+      "lockoutGalaxy": "DG Albireo 0.473A",
+      "lockoutStart": 1691103410467,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Albireo 4.473A",
+      "lockoutStart": 1691103436677,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Albireo 0.473B",
+      "lockoutStart": 1691103539205,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Albireo 2.473B",
+      "lockoutStart": 1691103539451,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Albireo 9.473",
+      "lockoutStart": 1691103539471,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Keauhou 0.352",
+      "lockoutStart": 1691103731093,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Keauhou 3.352",
+      "lockoutStart": 1691103756299,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Pragan 0.21A",
+      "lockoutStart": 1691104174622,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Pragan 8.21A",
+      "lockoutStart": 1691104181014,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Pragan 0.21B",
+      "lockoutStart": 1691104354006,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Pragan 3.21B",
+      "lockoutStart": 1691104365751,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Pragan 13.21",
+      "lockoutStart": 1691104365763,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Hrila 0.75B",
+      "lockoutStart": 1691104630180,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Hrila 2.75B",
+      "lockoutStart": 1691104637389,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Hrila 0.75A",
+      "lockoutStart": 1691104781588,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Hrila 2.75A",
+      "lockoutStart": 1691104798642,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Hrila 9.75",
+      "lockoutStart": 1691104798652,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Prunefield 0.176B",
+      "lockoutStart": 1691105209443,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Prunefield 7.176B",
+      "lockoutStart": 1691105229762,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Prunefield 0.176A",
+      "lockoutStart": 1691105434641,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Prunefield 4.176A",
+      "lockoutStart": 1691105463866,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Prunefield 13.176",
+      "lockoutStart": 1691105463877,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Pastorite 0.69",
+      "lockoutStart": 1691105799414,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Pastorite 5.69",
+      "lockoutStart": 1691105842246,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ecotech 0.230",
+      "lockoutStart": 1691106716070,
+      "lockoutTime": 3600000
+    }
+  ]
 }

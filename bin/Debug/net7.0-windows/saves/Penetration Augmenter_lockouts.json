@@ -1,3 +1,79 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "DG Bernott 0.112A",
+      "lockoutStart": 1691064307093,
+      "lockoutTime": 60895000
+    },
+    {
+      "lockoutGalaxy": "DG Abenaki Nation 0.408",
+      "lockoutStart": 1691104816584,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Abenaki Nation 4.408",
+      "lockoutStart": 1691104821789,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Danzig 0.356",
+      "lockoutStart": 1691105023743,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Danzig 4.356",
+      "lockoutStart": 1691105031026,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kindred 0.446",
+      "lockoutStart": 1691105188500,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kindred 3.446",
+      "lockoutStart": 1691105205316,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ingrate 0.433",
+      "lockoutStart": 1691105377004,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ingrate 3.433",
+      "lockoutStart": 1691105399844,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Baade's Galaxy B 0.6",
+      "lockoutStart": 1691105901955,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Baade's Galaxy B 5.6",
+      "lockoutStart": 1691105933296,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Calypso 0.217A",
+      "lockoutStart": 1691106349363,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Calypso 3.217A",
+      "lockoutStart": 1691106389797,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Calypso 0.217B",
+      "lockoutStart": 1691106680859,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Calypso 8.217B",
+      "lockoutStart": 1691106702693,
+      "lockoutTime": 3600000
+    }
+  ]
 }

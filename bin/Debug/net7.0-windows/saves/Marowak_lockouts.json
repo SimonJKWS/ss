@@ -1,3 +1,134 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "DG Ruchba 0.63",
+      "lockoutStart": 1691093975015,
+      "lockoutTime": 31227000
+    },
+    {
+      "lockoutGalaxy": "DG Cursa 0.102",
+      "lockoutStart": 1691094171262,
+      "lockoutTime": 31031000
+    },
+    {
+      "lockoutGalaxy": "DG Feather Duster 0.20A",
+      "lockoutStart": 1691098944248,
+      "lockoutTime": 26258000
+    },
+    {
+      "lockoutGalaxy": "DG Mecca 0.237",
+      "lockoutStart": 1691104272446,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Mecca 3.237",
+      "lockoutStart": 1691104284527,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zoeth 0.227",
+      "lockoutStart": 1691104725819,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zoeth 3.227",
+      "lockoutStart": 1691104728345,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zoeth 0.466A",
+      "lockoutStart": 1691104999778,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zoeth 3.466A",
+      "lockoutStart": 1691105011246,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zoeth 0.466B",
+      "lockoutStart": 1691105537800,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zoeth 7.466B",
+      "lockoutStart": 1691105648920,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zoeth 12.466",
+      "lockoutStart": 1691105648933,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Henneberg 0.277C",
+      "lockoutStart": 1691105926775,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Henneberg 2.277C",
+      "lockoutStart": 1691105945166,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Henneberg 11.277",
+      "lockoutStart": 1691105945178,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Henneberg 0.525",
+      "lockoutStart": 1691106281449,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Henneberg 5.525",
+      "lockoutStart": 1691106295620,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Belligerence 0.319C",
+      "lockoutStart": 1691106652857,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Belligerence 2.319C",
+      "lockoutStart": 1691106662106,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Belligerence 11.319",
+      "lockoutStart": 1691106662119,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Straub 0.281A",
+      "lockoutStart": 1691106961756,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Straub 2.281A",
+      "lockoutStart": 1691106973273,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Straub 0.281B",
+      "lockoutStart": 1691107138780,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Straub 2.281B",
+      "lockoutStart": 1691107140934,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Straub 6.281",
+      "lockoutStart": 1691107140946,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ban 0.243",
+      "lockoutStart": 1691107726496,
+      "lockoutTime": 3600000
+    }
+  ]
 }

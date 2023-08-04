@@ -1,0 +1,69 @@
+{
+  "list": [
+    {
+      "lockoutGalaxy": "DG Brainchild 0.36A",
+      "lockoutStart": 1691094211984,
+      "lockoutTime": 30990000
+    },
+    {
+      "lockoutGalaxy": "DG Prunefield 2.335B",
+      "lockoutStart": 1691097862580,
+      "lockoutTime": 3600000000
+    },
+    {
+      "lockoutGalaxy": "DG Aisha 0.195",
+      "lockoutStart": 1691099911002,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Aisha 7.195",
+      "lockoutStart": 1691100029725,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kailash Arrow 0.25A",
+      "lockoutStart": 1691100496198,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kailash Arrow 5.25A",
+      "lockoutStart": 1691100632874,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kailash Arrow 0.25B",
+      "lockoutStart": 1691100841923,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kailash Arrow 2.25B",
+      "lockoutStart": 1691100845271,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kailash Arrow 9.25",
+      "lockoutStart": 1691100845282,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Keauhou 0.334A",
+      "lockoutStart": 1691101610193,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Keauhou 2.334A",
+      "lockoutStart": 1691101618373,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Keauhou 0.334B",
+      "lockoutStart": 1691102513105,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Keauhou 4.334B",
+      "lockoutStart": 1691102517001,
+      "lockoutTime": 3600000
+    }
+  ]
+}

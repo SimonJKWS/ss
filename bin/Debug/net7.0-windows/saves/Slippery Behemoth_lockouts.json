@@ -1,0 +1,29 @@
+{
+  "list": [
+    {
+      "lockoutGalaxy": "DG Auriga 0.48B",
+      "lockoutStart": 1691099574772,
+      "lockoutTime": 25628000
+    },
+    {
+      "lockoutGalaxy": "DG Auriga 3.48B",
+      "lockoutStart": 1691099579752,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Auriga 11.48",
+      "lockoutStart": 1691099579769,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Faulkner 13.536",
+      "lockoutStart": 1691102301586,
+      "lockoutTime": 3600000000
+    },
+    {
+      "lockoutGalaxy": "DG Lynn 0.28",
+      "lockoutStart": 1691103035701,
+      "lockoutTime": 3600000
+    }
+  ]
+}

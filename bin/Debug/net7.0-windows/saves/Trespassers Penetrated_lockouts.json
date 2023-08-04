@@ -1,3 +1,49 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "DG Aisha 13.547",
+      "lockoutStart": 1691101224576,
+      "lockoutTime": 3600000000
+    },
+    {
+      "lockoutGalaxy": "DG Auriga 0.48B",
+      "lockoutStart": 1691102068681,
+      "lockoutTime": 23134000
+    },
+    {
+      "lockoutGalaxy": "DG Brainchild 0.36A",
+      "lockoutStart": 1691102645945,
+      "lockoutTime": 22557000
+    },
+    {
+      "lockoutGalaxy": "DG Zarss 0.31",
+      "lockoutStart": 1691102857181,
+      "lockoutTime": 22345000
+    },
+    {
+      "lockoutGalaxy": "DG Bernott 0.112A",
+      "lockoutStart": 1691104265383,
+      "lockoutTime": 20937000
+    },
+    {
+      "lockoutGalaxy": "DG Epitome 0.325",
+      "lockoutStart": 1691105749483,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Potowatomi 0.99",
+      "lockoutStart": 1691107711212,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Potowatomi 6.99",
+      "lockoutStart": 1691107725235,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Galvan 0.526",
+      "lockoutStart": 1691109193179,
+      "lockoutTime": 3600000
+    }
+  ]
 }

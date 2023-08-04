@@ -1,3 +1,54 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "DG Feather Duster 0.20A",
+      "lockoutStart": 1691062787537,
+      "lockoutTime": 62415000
+    },
+    {
+      "lockoutGalaxy": "DG Faulkner 2.536B",
+      "lockoutStart": 1691064270230,
+      "lockoutTime": 3358000000
+    },
+    {
+      "lockoutGalaxy": "DG Auriga 0.48B",
+      "lockoutStart": 1691093325512,
+      "lockoutTime": 31877000
+    },
+    {
+      "lockoutGalaxy": "DG Aisi 0.73B",
+      "lockoutStart": 1691100913677,
+      "lockoutTime": 24289000
+    },
+    {
+      "lockoutGalaxy": "DG Zelazny 0.504",
+      "lockoutStart": 1691106351118,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zelazny 6.504",
+      "lockoutStart": 1691106393641,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Cetus 0.343B",
+      "lockoutStart": 1691106654249,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Cetus 2.343B",
+      "lockoutStart": 1691106655456,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Cetus 0.343A",
+      "lockoutStart": 1691106871861,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Cetus 4.343A",
+      "lockoutStart": 1691106880606,
+      "lockoutTime": 3600000
+    }
+  ]
 }
