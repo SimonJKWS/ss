@@ -46,7 +46,10 @@ namespace ssbot_6_cs {
         public List<string> wormholeNames => wormholes!.ConvertAll(e => e.name);
 
         public override string ToString() {
-            return name;
+            return name!;
+        }
+        public static implicit operator string(Galaxy g) {
+            return g.name!;
         }
     }
     internal class GalaxyPath {

@@ -42,7 +42,7 @@ namespace ssbot_6_cs {
                 // Get selected AI type
                 var aiType = typeof(AI).Assembly.GetTypes().Where(t => t.IsSubclassOf(typeof(AI))).FirstOrDefault(t => t.Name == comboBox1.SelectedItem.ToString());
                 if(aiType == null) {
-                    MessageBox.Show("Please select an AI type");
+                    MessageBox.Show("Select an AI type");
                     return;
                 }
                 var method = typeof(BotInstance).GetMethod("SetAI");
