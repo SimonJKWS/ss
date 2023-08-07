@@ -6110,10 +6110,16 @@
         "galaxy": "DG Gowpen 9.120",
         "mobs": [
           {
-            "name": "Immunity",
+            "name": "Ambiance",
             "ship": "Scruple",
-            "level": 1016,
+            "level": 994,
             "amount": 5
+          },
+          {
+            "name": "AI Medium Armor Piercing Missile",
+            "ship": "Medium Armor Piercing Missile Hull",
+            "level": 1010,
+            "amount": 8
           }
         ]
       },
@@ -13266,10 +13272,16 @@
         "galaxy": "DG Lem 11.323",
         "mobs": [
           {
-            "name": "Almondo",
+            "name": "I'm Nutty",
             "ship": "Inequanimity",
             "level": 494,
             "amount": 7
+          },
+          {
+            "name": "Inequalization Missile",
+            "ship": "Tiny Nut Missile Hull",
+            "level": 477,
+            "amount": 4
           }
         ]
       },

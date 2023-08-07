@@ -321,9 +321,9 @@ namespace ssbot_6_cs {
         /// <param name="listAddress"></param>
         /// <returns></returns>
         public List<nint> ReadList1(nint listAddress) {
-            nint listStart = Read<int>(listAddress);
-            nint listEnd = Read<int>(listAddress + 0x4);
-            nint endingItem = Read<int>(listAddress + 0x8);
+            nint listStart = (nint)Read<uint>(listAddress);
+            nint listEnd = (nint)Read<uint>(listAddress + 0x4);
+            nint endingItem = (nint)Read<uint>(listAddress + 0x8);
             if(listStart == 0 || listEnd == 0) {
                 throw new System.Exception("Invalid list address: " + listAddress.ToString("X"));
                 return new();
@@ -332,10 +332,10 @@ namespace ssbot_6_cs {
 
             var currentItem = listStart;
             while(currentItem != 0) {
-                var item = Read<int>(currentItem + 0x8);
+                var item = (nint)Read<uint>(currentItem + 0x8);
                 if(item == endingItem) break;
                 ret.Add(item);
-                currentItem = Read<int>(currentItem + 0x0);
+                currentItem = (nint)Read<uint>(currentItem + 0x0);
                 if(currentItem == listStart) break;
             }
 

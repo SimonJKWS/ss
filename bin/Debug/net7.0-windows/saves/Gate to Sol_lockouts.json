@@ -41,88 +41,88 @@
       "lockoutTime": 324669000000
     },
     {
-      "lockoutGalaxy": "DG Choi 0.273B",
-      "lockoutStart": 1691419065093,
+      "lockoutGalaxy": "DG Langelaan 0.481A",
+      "lockoutStart": 1691425699238,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Choi 2.273B",
-      "lockoutStart": 1691419101374,
+      "lockoutGalaxy": "DG Langelaan 2.481A",
+      "lockoutStart": 1691425713475,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Choi 0.273A",
-      "lockoutStart": 1691419337977,
+      "lockoutGalaxy": "DG Langelaan 0.481B",
+      "lockoutStart": 1691425931238,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Choi 5.273A",
-      "lockoutStart": 1691419381440,
+      "lockoutGalaxy": "DG Langelaan 5.481B",
+      "lockoutStart": 1691425998143,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Choi 11.273",
-      "lockoutStart": 1691419381446,
+      "lockoutGalaxy": "DG Langelaan 11.481",
+      "lockoutStart": 1691425998147,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Ecotech 3.230",
-      "lockoutStart": 1691419461208,
+      "lockoutGalaxy": "DG Edasich 0.47A",
+      "lockoutStart": 1691426242366,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Fuji Veil 0.420",
-      "lockoutStart": 1691421537503,
+      "lockoutGalaxy": "DG Edasich 3.47A",
+      "lockoutStart": 1691426286874,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Fuji Veil 3.420",
-      "lockoutStart": 1691421550506,
+      "lockoutGalaxy": "DG Edasich 0.47B",
+      "lockoutStart": 1691426363535,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Edasich 0.167A",
-      "lockoutStart": 1691421830065,
+      "lockoutGalaxy": "DG Edasich 2.47B",
+      "lockoutStart": 1691426390608,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Edasich 7.167A",
-      "lockoutStart": 1691421853647,
+      "lockoutGalaxy": "DG Edasich 8.47",
+      "lockoutStart": 1691426390613,
       "lockoutTime": 3600000
     },
     {
       "lockoutGalaxy": "DG Edasich 0.167B",
-      "lockoutStart": 1691421962442,
+      "lockoutStart": 1691426553166,
       "lockoutTime": 3600000
     },
     {
       "lockoutGalaxy": "DG Edasich 3.167B",
-      "lockoutStart": 1691422008489,
+      "lockoutStart": 1691426601591,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Edasich 0.167A",
+      "lockoutStart": 1691426851567,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Edasich 7.167A",
+      "lockoutStart": 1691426878388,
       "lockoutTime": 3600000
     },
     {
       "lockoutGalaxy": "DG Edasich 12.167",
-      "lockoutStart": 1691422008495,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Langelaan 0.105A",
-      "lockoutStart": 1691422288983,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Langelaan 2.105A",
-      "lockoutStart": 1691422299080,
+      "lockoutStart": 1691426878395,
       "lockoutTime": 3600000
     },
     {
       "lockoutGalaxy": "DG Langelaan 0.105B",
-      "lockoutStart": 1691422561267,
+      "lockoutStart": 1691427298222,
       "lockoutTime": 3600000
     },
     {
       "lockoutGalaxy": "DG Langelaan 5.105B",
-      "lockoutStart": 1691422596647,
+      "lockoutStart": 1691427316924,
       "lockoutTime": 3600000
     }
   ]

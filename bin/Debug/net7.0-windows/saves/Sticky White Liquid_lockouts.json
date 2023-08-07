@@ -21,123 +21,103 @@
       "lockoutTime": 317038000000
     },
     {
-      "lockoutGalaxy": "DG Pragan 0.21B",
-      "lockoutStart": 1691419172219,
+      "lockoutGalaxy": "DG Gibbs State 2.331A",
+      "lockoutStart": 1691425584020,
+      "lockoutTime": 3600000000
+    },
+    {
+      "lockoutGalaxy": "DG Gibbs State 0.331B",
+      "lockoutStart": 1691425717601,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Pragan 3.21B",
-      "lockoutStart": 1691419172615,
+      "lockoutGalaxy": "DG Gibbs State 3.331B",
+      "lockoutStart": 1691425740095,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Pragan 13.21",
-      "lockoutStart": 1691419172622,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Hrila 0.75A",
-      "lockoutStart": 1691419424578,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Hrila 2.75A",
-      "lockoutStart": 1691419432552,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Hrila 0.75B",
-      "lockoutStart": 1691419558984,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Hrila 2.75B",
-      "lockoutStart": 1691419568175,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Hrila 9.75",
-      "lockoutStart": 1691419568180,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Dumas 0.113C",
-      "lockoutStart": 1691421095674,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Dumas 5.113C",
-      "lockoutStart": 1691421117281,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Dumas 13.113",
-      "lockoutStart": 1691421117287,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Potowatomi 0.99",
-      "lockoutStart": 1691421378065,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Potowatomi 6.99",
-      "lockoutStart": 1691421419171,
+      "lockoutGalaxy": "DG Gibbs State 9.331",
+      "lockoutStart": 1691425740100,
       "lockoutTime": 3600000
     },
     {
       "lockoutGalaxy": "DG Tsuful 0.229B",
-      "lockoutStart": 1691421711474,
+      "lockoutStart": 1691426042401,
       "lockoutTime": 3600000
     },
     {
       "lockoutGalaxy": "DG Tsuful 5.229B",
-      "lockoutStart": 1691421735207,
+      "lockoutStart": 1691426056813,
       "lockoutTime": 3600000
     },
     {
       "lockoutGalaxy": "DG Tsuful 0.229A",
-      "lockoutStart": 1691421826058,
+      "lockoutStart": 1691426150472,
       "lockoutTime": 3600000
     },
     {
       "lockoutGalaxy": "DG Tsuful 2.229A",
-      "lockoutStart": 1691421836733,
+      "lockoutStart": 1691426150816,
       "lockoutTime": 3600000
     },
     {
       "lockoutGalaxy": "DG Tsuful 9.229",
-      "lockoutStart": 1691421836738,
+      "lockoutStart": 1691426150820,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Gibbs State 0.9B",
-      "lockoutStart": 1691422307408,
+      "lockoutGalaxy": "DG Tsuful 0.439B",
+      "lockoutStart": 1691426408795,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tsuful 4.439B",
+      "lockoutStart": 1691426441413,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tsuful 0.439A",
+      "lockoutStart": 1691426700929,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tsuful 7.439A",
+      "lockoutStart": 1691426725948,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tsuful 13.439",
+      "lockoutStart": 1691426725953,
       "lockoutTime": 3600000
     },
     {
       "lockoutGalaxy": "DG Gibbs State 4.9B",
-      "lockoutStart": 1691422324342,
+      "lockoutStart": 1691427112671,
       "lockoutTime": 3600000
     },
     {
       "lockoutGalaxy": "DG Gibbs State 0.9A",
-      "lockoutStart": 1691422442618,
+      "lockoutStart": 1691427205306,
       "lockoutTime": 3600000
     },
     {
       "lockoutGalaxy": "DG Gibbs State 2.9A",
-      "lockoutStart": 1691422496480,
+      "lockoutStart": 1691427250017,
       "lockoutTime": 3600000
     },
     {
       "lockoutGalaxy": "DG Gibbs State 11.9",
-      "lockoutStart": 1691422496485,
+      "lockoutStart": 1691427250022,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Gibbs State 0.331A",
-      "lockoutStart": 1691422668352,
+      "lockoutGalaxy": "DG Galvan 0.148B",
+      "lockoutStart": 1691427769844,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Galvan 3.148B",
+      "lockoutStart": 1691427769849,
       "lockoutTime": 3600000
     }
   ]

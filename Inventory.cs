@@ -13,7 +13,7 @@
             lock(mtx) {
                 updateCooldown = Program.time + updateInterval;
 
-                inventoryAddress = bot!.memory.Read<int>(bot.playerEntity.baseAddress + Memory.Offsets.entity_inventory);
+                inventoryAddress = (nint)bot!.memory.Read<uint>(bot.playerEntity.baseAddress + Memory.Offsets.entity_inventory);
                 var allItems = bot.memory.ReadList1(inventoryAddress);
                 items.Clear();
                 foreach(var item in allItems) {
@@ -32,8 +32,8 @@
         }
         public Item GetItem(string[] names) {
             foreach(var name in names) {
-                var item = GetItem(name);
-                if(item != null && item.durability > 0) return item;
+                var item = GetItem(name, true);
+                if(item != null) return item;
             }
             return null;
         }
@@ -106,7 +106,7 @@
             public double chargeProgress;
             public int currentDurability;
             public int maxDurability;
-            public float durability => (maxDurability == 0) ? 1 : currentDurability / maxDurability;
+            public float durability => (maxDurability == 0) ? 1 : ((float)currentDurability / (float)maxDurability);
 
             public float charge => (chargeRequired == -1) ? 1 : (float)chargeProgress / (float)chargeRequired;
 
