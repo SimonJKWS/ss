@@ -15,6 +15,8 @@ namespace ssbot_6_cs {
         protected Entity? target;
 
         protected long markEnemyCooldown = 0;
+        public enum TargetMode { Weakest, Nearest }
+        public TargetMode targetMode;
 
         public virtual void Start(BotInstance bot) { this.bot = bot; }
         public abstract bool Update(bool allowMovement, float maxTargetRange = 2000);
@@ -32,7 +34,16 @@ namespace ssbot_6_cs {
                 }
             }
             if(targetId == 0 || target == null) {
-                target = bot!.entityList.GetWeakest(bot.entityList.viableTargets, maxTargetRange);
+                switch (targetMode) {
+                    case TargetMode.Weakest:
+                        target = bot!.entityList.GetWeakest(bot.entityList.viableTargets, maxTargetRange);
+                        break;
+                    case TargetMode.Nearest:
+                        target = bot!.entityList.GetNearest(bot.entityList.viableTargets, bot.playerEntity.position, maxTargetRange);
+                        break;
+                    default:
+                        break;
+                }
                 if(target == null) target = bot.entityList.GetNearest(bot.entityList.irradiatedShips, bot.playerEntity.position, maxTargetRange);
                 if(target != null) targetId = target.id;
             }
@@ -122,26 +133,20 @@ namespace ssbot_6_cs {
         public override void Start(BotInstance bot) {
             base.Start(bot);
             bot.gameChat.onNewChatMessage += OnNewChatMessage;
-            foreach(var item in bot.inventory.items) {
-                if(Program.FighterNames.Contains(item.name)) {
-                    hasFighters = true;
-                    break;
-                }
-            }
+            bot.inventory.Update();
+            hasFighters = true;
 
-            if(hasFighters) {
-                foreach(var fighterName in Program.FighterNames) {
-                    var fighterItem = bot.inventory.GetItem(fighterName);
-                    if(fighterItem != null) {
+            foreach(var fighterName in Program.FighterNames) {
+                var fighterItem = bot.inventory.GetItem(fighterName);
+                if(fighterItem != null) {
+                    fighters.Add(fighterName, fighterItem.quantity);
+                }
+                fighterItem = bot.inventory.GetItem("Destroyed " + fighterName);
+                if(fighterItem != null) {
+                    if(fighters.ContainsKey(fighterName)) {
+                        fighters[fighterName] += fighterItem.quantity;
+                    } else {
                         fighters.Add(fighterName, fighterItem.quantity);
-                    }
-                    fighterItem = bot.inventory.GetItem("Destroyed " + fighterName);
-                    if(fighterItem != null) {
-                        if(fighters.ContainsKey(fighterName)) {
-                            fighters[fighterName] += fighterItem.quantity;
-                        } else {
-                            fighters.Add(fighterName, fighterItem.quantity);
-                        }
                     }
                 }
             }

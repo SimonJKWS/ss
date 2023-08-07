@@ -114,10 +114,10 @@ namespace ssbot_6_cs {
         public bool needRepair;
         public GalaxyClaim? galaxyClaim;
 
-        public bool canRunBosses;
+        public bool autoRunBosses;
         public List<BossScript> bossScripts = new();
         public BossScript? currentBossScript;
-        private long bossScriptRescanCooldown;
+        public long bossScriptRescanCooldown;
         private long adminScanCooldown;
         #endregion
         #region ===== Bot settings
@@ -488,8 +488,10 @@ namespace ssbot_6_cs {
             if(currentPath == null) return false;
             currentPath.UpdateCurrentNode(currentLocation);
             // If path is completed or invalid, or the length is 0, or next node is null, return true
-            if(currentPath.isCompleted || !currentPath.isValid || currentPath.Length() == 0 || currentPath.GetNextNode() == null)
+            if(currentPath.isCompleted || !currentPath.isValid || currentPath.Length() == 0 || currentPath.GetNextNode() == null) {
+                LogAction("Path invalid");
                 return true;
+            }
 
             // Else, find the wormhole to the next node
             Entity wormhole = entityList.FindWormhole(currentPath.GetNextNode().name);
@@ -557,6 +559,17 @@ namespace ssbot_6_cs {
             var direction = (position - playerEntity.position).normalized;
             var dot = Vector2.Dot(forward, direction);
             return dot > angle;
+        }
+
+        public void GetAvailableBossScript() {
+            foreach (var bossScript in bossScripts) {
+                if (bossScript.IsAvailable()) {
+                    currentBossScript = bossScript;
+                    currentBossScript.Start();
+                    LogSpecial("Target boss script set to " + currentBossScript.name);
+                    break;
+                }
+            }
         }
         #endregion
         #region ===== Client interactions
@@ -791,9 +804,11 @@ namespace ssbot_6_cs {
                     if(dot >= 0.99f && playerEntity.speed > playerEntity.speedMax * 0.99f) {
                         Autopilot(false);
                     } else {
+                        if(!weaponUsedThisFrame) TryUseSpeedUp(wormhole);
                         Autopilot(ref wormhole);
                     }
                 } else {
+                    if (!weaponUsedThisFrame) TryUseSpeedUp(wormhole);
                     Autopilot(ref wormhole);
                 }
             } else {
@@ -1208,18 +1223,7 @@ namespace ssbot_6_cs {
                     }
 
                     // Handle bosses
-                    void GetAvailableBossScript() {
-                        foreach(var bossScript in bossScripts) {
-                            if(bossScript.IsAvailable()) {
-                                currentBossScript = bossScript;
-                                currentBossScript.Start();
-                                LogSpecial("Target boss script set to " + currentBossScript.name);
-                                break;
-                            }
-                        }
-                    }
-
-                    if(canRunBosses && bossScriptRescanCooldown < Program.time) {
+                    if(autoRunBosses && bossScriptRescanCooldown < Program.time) {
                         bossScriptRescanCooldown = Program.time + 2 * 60 * 1000;
                         GetAvailableBossScript();
                     }
@@ -1228,7 +1232,7 @@ namespace ssbot_6_cs {
                     try {
                         if(dumpLoots) {
                             BringLootsHome();
-                        } else if(combatai != null && canRunBosses && currentBossScript != null) {
+                        } else if(combatai != null && autoRunBosses && currentBossScript != null) {
                             LogAction("Doing boss [" + currentBossScript.name + "]");
                             if(currentBossScript.Update()) {
                                 GetAvailableBossScript();
@@ -1396,7 +1400,7 @@ namespace ssbot_6_cs {
                     //Program.Log($"system {galaxy.name}({systemID:X}) is already mapped");
                 }
             } // End mapping
-            this.currentLocation = UniverseMap.GetGalaxyByName(GetCurrentSystemName());
+            this.currentLocation = UniverseMap.GetGalaxyByID(systemID);
             if(this.currentLocation == null) {
                 Program.LogError(this.name + ": could not find current location");
             }
@@ -1429,6 +1433,8 @@ namespace ssbot_6_cs {
             //Thread systemChangedThread = new Thread(SystemChangedThread);
             //systemChangedThread.Start();
             SystemChangedTask();
+            var gal = UniverseMap.GetGalaxyByID(GetCurrentSystemID());
+            if(gal != null) this.currentLocation = gal;
             onSystemChanged?.Invoke();
         }
         #endregion

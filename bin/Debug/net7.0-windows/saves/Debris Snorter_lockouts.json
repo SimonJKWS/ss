@@ -11,98 +11,13 @@
       "lockoutTime": 3600000000
     },
     {
-      "lockoutGalaxy": "DG Pothal 0.263A",
-      "lockoutStart": 1691105453915,
-      "lockoutTime": 3575000
-    },
-    {
-      "lockoutGalaxy": "DG Pothal 2.263B",
-      "lockoutStart": 1691105428477,
-      "lockoutTime": 3600000
-    },
-    {
       "lockoutGalaxy": "DG Pothal 2.263A",
       "lockoutStart": 1691105453916,
       "lockoutTime": 3575000000
     },
     {
-      "lockoutGalaxy": "DG Pothal 8.263",
-      "lockoutStart": 1691105454584,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Brachium 0.145",
-      "lockoutStart": 1691105703088,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Brachium 5.145",
-      "lockoutStart": 1691105716273,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Brainchild 0.36B",
-      "lockoutStart": 1691105928508,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Brainchild 5.36B",
-      "lockoutStart": 1691105929652,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Brainchild 0.36A",
-      "lockoutStart": 1691106048911,
-      "lockoutTime": 19154000
-    },
-    {
-      "lockoutGalaxy": "DG Brainchild 3.36A",
-      "lockoutStart": 1691106050640,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Brainchild 10.36",
-      "lockoutStart": 1691106050655,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Zarss 0.31",
-      "lockoutStart": 1691106170922,
-      "lockoutTime": 19032000
-    },
-    {
-      "lockoutGalaxy": "DG Zarss 5.31",
-      "lockoutStart": 1691106170932,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Zarss 0.355B",
-      "lockoutStart": 1691106302401,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Zarss 2.355B",
-      "lockoutStart": 1691106307469,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Zarss 0.355A",
-      "lockoutStart": 1691106355085,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Zarss 2.355A",
-      "lockoutStart": 1691106359957,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Zarss 6.355",
-      "lockoutStart": 1691106359971,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Tomkyns 0.119",
-      "lockoutStart": 1691106491996,
+      "lockoutGalaxy": "DG Edasich 0.47A",
+      "lockoutStart": 1691427269044,
       "lockoutTime": 3600000
     }
   ]

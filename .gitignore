@@ -359,6 +359,6 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
-bin/Debug/net7.0-windows/ssbot 6 cs.dll
-bin/Debug/net7.0-windows/ssbot 6 cs.exe
-bin/Debug/net7.0-windows/ssbot 6 cs.dll
+
+*.exe
+*.dll

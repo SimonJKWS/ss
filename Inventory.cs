@@ -13,7 +13,7 @@
             lock(mtx) {
                 updateCooldown = Program.time + updateInterval;
 
-                inventoryAddress = bot!.memory.Read<int>(bot.playerEntity.baseAddress + Memory.Offsets.entity_inventory);
+                inventoryAddress = (nint)bot!.memory.Read<uint>(bot.playerEntity.baseAddress + Memory.Offsets.entity_inventory);
                 var allItems = bot.memory.ReadList1(inventoryAddress);
                 items.Clear();
                 foreach(var item in allItems) {
@@ -25,11 +25,21 @@
         }
 
         public Item GetItem(string name) {
+            return items.FirstOrDefault(x => x.name == name && x.durability > 0);
+        }
+        public Item GetItem(string name, bool acceptDestroyed) {
             return items.FirstOrDefault(x => x.name == name);
         }
         public Item GetItem(string[] names) {
             foreach(var name in names) {
-                var item = GetItem(name);
+                var item = GetItem(name, true);
+                if(item != null) return item;
+            }
+            return null;
+        }
+        public Item GetItem(string[] names, bool acceptDestroyed) {
+            foreach(var name in names) {
+                var item = GetItem(name, true);
                 if(item != null) return item;
             }
             return null;
@@ -94,6 +104,9 @@
             public short tech;
             public double chargeRequired;
             public double chargeProgress;
+            public int currentDurability;
+            public int maxDurability;
+            public float durability => (maxDurability == 0) ? 1 : ((float)currentDurability / (float)maxDurability);
 
             public float charge => (chargeRequired == -1) ? 1 : (float)chargeProgress / (float)chargeRequired;
 
@@ -109,6 +122,8 @@
                 tech = bot!.memory.Read<short>(address + 0x48);
                 chargeRequired = bot!.memory.Read<double>(address + 0xC0);
                 chargeProgress = bot!.memory.Read<double>(address + 0xD0);
+                currentDurability = bot!.memory.Read<int>(address + 0xA0);
+                maxDurability = bot!.memory.Read<int>(address + 0xA4);
             }
 
             public override string ToString() {

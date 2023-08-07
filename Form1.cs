@@ -144,11 +144,11 @@ namespace ssbot_6_cs {
                     forBot.ai?.CancelCurrentTarget();
                 };
                 contextMenu.Items.Add("Toggle boss running").Click += (sender, args) => {
-                    if(forBot.canRunBosses) {
-                        forBot.canRunBosses = false;
+                    if(forBot.autoRunBosses) {
+                        forBot.autoRunBosses = false;
                         forBot.Log("Disabled boss running");
                     } else {
-                        forBot.canRunBosses = true;
+                        forBot.autoRunBosses = true;
                         forBot.Log("Enabled boss running");
                     }
                 };
@@ -296,18 +296,17 @@ namespace ssbot_6_cs {
 
         private void button_test_Click(object sender, EventArgs e) {
             lock(Program.bots) {
-                ShipPlanner.score_dps = 100f;
-                ShipPlanner.score_shield = 0.01f;
+                ShipPlanner.extraElec = 2000;
+                ShipPlanner.score_sustainableDps = 100f;
+                ShipPlanner.inputWeapons = new() {
+                    new(ItemDatabase.weapons[0]),
+                    new(ItemDatabase.weapons[1]),
+                    new(ItemDatabase.weapons[2])
+                };
+                Program.Log("Possible builds: " + ShipPlanner.PossibleCombinations());
                 var builds = ShipPlanner.GetBestBuilds();
                 Program.Log("builds: " + builds.Count);
                 Program.Log("a");
-                //ShipPlanner.score_dps = 1000;
-                //ShipPlanner.score_shield = 0.01f;
-                //ShipPlanner.score_resist = 0.01f;
-
-                //var test = ShipPlanner.GetBestBuilds();
-
-                //Program.Log("finished");
             }
         }
 
