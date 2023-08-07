@@ -6,19 +6,9 @@
       "lockoutTime": 3427000000
     },
     {
-      "lockoutGalaxy": "DG Aisi 0.73B",
-      "lockoutStart": 1691094541995,
-      "lockoutTime": 30660000
-    },
-    {
       "lockoutGalaxy": "DG Demar 3.462A",
       "lockoutStart": 1691097537412,
       "lockoutTime": 2606000000
-    },
-    {
-      "lockoutGalaxy": "DG Calypso 0.389A",
-      "lockoutStart": 1691105426282,
-      "lockoutTime": 3368000
     },
     {
       "lockoutGalaxy": "DG Calypso 4.389A",
@@ -26,83 +16,118 @@
       "lockoutTime": 3368000000
     },
     {
-      "lockoutGalaxy": "DG Calypso 9.389",
-      "lockoutStart": 1691105426953,
+      "lockoutGalaxy": "DG Straub 0.281A",
+      "lockoutStart": 1691412680424,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Calypso 0.427",
-      "lockoutStart": 1691105716230,
+      "lockoutGalaxy": "DG Straub 2.281A",
+      "lockoutStart": 1691412691296,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Calypso 6.427",
-      "lockoutStart": 1691105741704,
+      "lockoutGalaxy": "DG Straub 0.281B",
+      "lockoutStart": 1691412811190,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Gershwin 0.344",
-      "lockoutStart": 1691105910554,
+      "lockoutGalaxy": "DG Straub 2.281B",
+      "lockoutStart": 1691412825006,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Gershwin 3.344",
-      "lockoutStart": 1691105932210,
+      "lockoutGalaxy": "DG Straub 6.281",
+      "lockoutStart": 1691412825016,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Gershwin 0.459",
-      "lockoutStart": 1691106303018,
+      "lockoutGalaxy": "DG Lupus 0.261A",
+      "lockoutStart": 1691413118213,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Gershwin 9.459",
-      "lockoutStart": 1691106303116,
+      "lockoutGalaxy": "DG Lupus 2.261A",
+      "lockoutStart": 1691413130499,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Cetus 0.135B",
-      "lockoutStart": 1691106833040,
+      "lockoutGalaxy": "DG Lupus 0.261B",
+      "lockoutStart": 1691413293246,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Cetus 7.135B",
-      "lockoutStart": 1691106835324,
+      "lockoutGalaxy": "DG Lupus 2.261B",
+      "lockoutStart": 1691413293763,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Cetus 0.135A",
-      "lockoutStart": 1691107020549,
+      "lockoutGalaxy": "DG Lupus 7.261",
+      "lockoutStart": 1691413293768,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Cetus 3.135A",
-      "lockoutStart": 1691107033743,
+      "lockoutGalaxy": "DG Feather Duster 0.236B",
+      "lockoutStart": 1691413493033,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Cetus 12.135",
-      "lockoutStart": 1691107033762,
+      "lockoutGalaxy": "DG Feather Duster 3.236B",
+      "lockoutStart": 1691413498510,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Edasich 0.47A",
-      "lockoutStart": 1691107472814,
+      "lockoutGalaxy": "DG Feather Duster 0.236A",
+      "lockoutStart": 1691413617440,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Edasich 3.47A",
-      "lockoutStart": 1691107576566,
+      "lockoutGalaxy": "DG Feather Duster 2.236A",
+      "lockoutStart": 1691413617776,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Edasich 0.47B",
-      "lockoutStart": 1691107709078,
+      "lockoutGalaxy": "DG Feather Duster 7.236",
+      "lockoutStart": 1691413617782,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Edasich 2.47B",
-      "lockoutStart": 1691107760075,
+      "lockoutGalaxy": "DG Kessel 0.301B",
+      "lockoutStart": 1691414091967,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kessel 7.301B",
+      "lockoutStart": 1691414106625,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kessel 0.301A",
+      "lockoutStart": 1691414230427,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kessel 2.301A",
+      "lockoutStart": 1691414246502,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kessel 11.301",
+      "lockoutStart": 1691414246508,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Wolfgang 0.265",
+      "lockoutStart": 1691414472930,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Keauhou 0.334A",
+      "lockoutStart": 1691416055873,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Keauhou 2.334A",
+      "lockoutStart": 1691416059281,
       "lockoutTime": 3600000
     }
   ]

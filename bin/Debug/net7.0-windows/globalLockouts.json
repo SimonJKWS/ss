@@ -1,3 +1,184 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "DG Hamal 7.231B",
+      "lockoutStart": 1691420855130,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Brainchild 5.36B",
+      "lockoutStart": 1691420861433,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Brainchild 3.36A",
+      "lockoutStart": 1691421002338,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Brainchild 10.36",
+      "lockoutStart": 1691421002344,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Dumas 5.113C",
+      "lockoutStart": 1691421117282,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Dumas 13.113",
+      "lockoutStart": 1691421117287,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Prunefield 5.335A",
+      "lockoutStart": 1691421184370,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Prunefield 13.335",
+      "lockoutStart": 1691421184375,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Zarss 5.31",
+      "lockoutStart": 1691421232594,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Hamal 3.231A",
+      "lockoutStart": 1691421259184,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Hamal 12.231",
+      "lockoutStart": 1691421259189,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Zarss 2.355B",
+      "lockoutStart": 1691421360167,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Prunefield 3.497",
+      "lockoutStart": 1691421401866,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Potowatomi 6.99",
+      "lockoutStart": 1691421419171,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Zarss 2.355A",
+      "lockoutStart": 1691421420289,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Zarss 6.355",
+      "lockoutStart": 1691421420295,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Fuji Veil 3.420",
+      "lockoutStart": 1691421550506,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Tomkyns 3.119",
+      "lockoutStart": 1691421584897,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Tsuful 5.229B",
+      "lockoutStart": 1691421735207,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Tsuful 2.229A",
+      "lockoutStart": 1691421836733,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Tsuful 9.229",
+      "lockoutStart": 1691421836738,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Abenaki Nation 5.139",
+      "lockoutStart": 1691421847724,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Aisha 7.195",
+      "lockoutStart": 1691421851206,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Edasich 7.167A",
+      "lockoutStart": 1691421853647,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Edasich 3.167B",
+      "lockoutStart": 1691422008489,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Edasich 12.167",
+      "lockoutStart": 1691422008495,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Faivre 2.200B",
+      "lockoutStart": 1691422101760,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Langelaan 2.105A",
+      "lockoutStart": 1691422299081,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Gibbs State 4.9B",
+      "lockoutStart": 1691422324343,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Faivre 2.200A",
+      "lockoutStart": 1691422350347,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Faivre 6.200",
+      "lockoutStart": 1691422350352,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Choi 2.273B",
+      "lockoutStart": 1691422425539,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Gibbs State 2.9A",
+      "lockoutStart": 1691422496481,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Gibbs State 11.9",
+      "lockoutStart": 1691422496485,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Lem 2.323B",
+      "lockoutStart": 1691422572847,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Langelaan 5.105B",
+      "lockoutStart": 1691422596648,
+      "lockoutTime": 1800000
+    }
+  ]
 }

@@ -1,133 +1,103 @@
 {
   "list": [
     {
-      "lockoutGalaxy": "DG Ruchba 0.63",
-      "lockoutStart": 1691093975015,
-      "lockoutTime": 31227000
-    },
-    {
-      "lockoutGalaxy": "DG Cursa 0.102",
-      "lockoutStart": 1691094171262,
-      "lockoutTime": 31031000
-    },
-    {
       "lockoutGalaxy": "DG Feather Duster 0.20A",
-      "lockoutStart": 1691098944248,
-      "lockoutTime": 26258000
+      "lockoutStart": 1691410052332,
+      "lockoutTime": 319948000
     },
     {
-      "lockoutGalaxy": "DG Mecca 0.237",
-      "lockoutStart": 1691104272446,
+      "lockoutGalaxy": "DG Prunefield 0.176A",
+      "lockoutStart": 1691418981782,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Mecca 3.237",
-      "lockoutStart": 1691104284527,
+      "lockoutGalaxy": "DG Prunefield 4.176A",
+      "lockoutStart": 1691418996739,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Zoeth 0.227",
-      "lockoutStart": 1691104725819,
+      "lockoutGalaxy": "DG Prunefield 0.176B",
+      "lockoutStart": 1691419381898,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Zoeth 3.227",
-      "lockoutStart": 1691104728345,
+      "lockoutGalaxy": "DG Prunefield 7.176B",
+      "lockoutStart": 1691419616263,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Zoeth 0.466A",
-      "lockoutStart": 1691104999778,
+      "lockoutGalaxy": "DG Prunefield 13.176",
+      "lockoutStart": 1691419616270,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Zoeth 3.466A",
-      "lockoutStart": 1691105011246,
+      "lockoutGalaxy": "DG Kailash Arrow 0.25A",
+      "lockoutStart": 1691420446214,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Zoeth 0.466B",
-      "lockoutStart": 1691105537800,
+      "lockoutGalaxy": "DG Kailash Arrow 5.25A",
+      "lockoutStart": 1691420516097,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Zoeth 7.466B",
-      "lockoutStart": 1691105648920,
+      "lockoutGalaxy": "DG Kailash Arrow 0.25B",
+      "lockoutStart": 1691420707553,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Zoeth 12.466",
-      "lockoutStart": 1691105648933,
+      "lockoutGalaxy": "DG Kailash Arrow 2.25B",
+      "lockoutStart": 1691420751599,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Henneberg 0.277C",
-      "lockoutStart": 1691105926775,
+      "lockoutGalaxy": "DG Kailash Arrow 9.25",
+      "lockoutStart": 1691420751605,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Henneberg 2.277C",
-      "lockoutStart": 1691105945166,
+      "lockoutGalaxy": "DG Prunefield 0.335A",
+      "lockoutStart": 1691421179270,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Henneberg 11.277",
-      "lockoutStart": 1691105945178,
+      "lockoutGalaxy": "DG Prunefield 5.335A",
+      "lockoutStart": 1691421184370,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Henneberg 0.525",
-      "lockoutStart": 1691106281449,
+      "lockoutGalaxy": "DG Prunefield 13.335",
+      "lockoutStart": 1691421184375,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Henneberg 5.525",
-      "lockoutStart": 1691106295620,
+      "lockoutGalaxy": "DG Prunefield 0.497",
+      "lockoutStart": 1691421367365,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Belligerence 0.319C",
-      "lockoutStart": 1691106652857,
+      "lockoutGalaxy": "DG Prunefield 3.497",
+      "lockoutStart": 1691421401866,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Belligerence 2.319C",
-      "lockoutStart": 1691106662106,
+      "lockoutGalaxy": "DG Aisha 0.195",
+      "lockoutStart": 1691421842416,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Belligerence 11.319",
-      "lockoutStart": 1691106662119,
+      "lockoutGalaxy": "DG Aisha 7.195",
+      "lockoutStart": 1691421851206,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Straub 0.281A",
-      "lockoutStart": 1691106961756,
+      "lockoutGalaxy": "DG Choi 0.273B",
+      "lockoutStart": 1691422267463,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Straub 2.281A",
-      "lockoutStart": 1691106973273,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Straub 0.281B",
-      "lockoutStart": 1691107138780,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Straub 2.281B",
-      "lockoutStart": 1691107140934,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Straub 6.281",
-      "lockoutStart": 1691107140946,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Ban 0.243",
-      "lockoutStart": 1691107726496,
+      "lockoutGalaxy": "DG Choi 2.273B",
+      "lockoutStart": 1691422425539,
       "lockoutTime": 3600000
     }
   ]

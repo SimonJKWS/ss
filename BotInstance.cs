@@ -488,8 +488,10 @@ namespace ssbot_6_cs {
             if(currentPath == null) return false;
             currentPath.UpdateCurrentNode(currentLocation);
             // If path is completed or invalid, or the length is 0, or next node is null, return true
-            if(currentPath.isCompleted || !currentPath.isValid || currentPath.Length() == 0 || currentPath.GetNextNode() == null)
+            if(currentPath.isCompleted || !currentPath.isValid || currentPath.Length() == 0 || currentPath.GetNextNode() == null) {
+                LogAction("Path invalid");
                 return true;
+            }
 
             // Else, find the wormhole to the next node
             Entity wormhole = entityList.FindWormhole(currentPath.GetNextNode().name);

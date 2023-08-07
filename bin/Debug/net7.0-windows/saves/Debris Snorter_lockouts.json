@@ -11,98 +11,133 @@
       "lockoutTime": 3600000000
     },
     {
-      "lockoutGalaxy": "DG Pothal 0.263A",
-      "lockoutStart": 1691105453915,
-      "lockoutTime": 3575000
-    },
-    {
-      "lockoutGalaxy": "DG Pothal 2.263B",
-      "lockoutStart": 1691105428477,
-      "lockoutTime": 3600000
-    },
-    {
       "lockoutGalaxy": "DG Pothal 2.263A",
       "lockoutStart": 1691105453916,
       "lockoutTime": 3575000000
     },
     {
-      "lockoutGalaxy": "DG Pothal 8.263",
-      "lockoutStart": 1691105454584,
+      "lockoutGalaxy": "DG Kindred 0.446",
+      "lockoutStart": 1691417031485,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Brachium 0.145",
-      "lockoutStart": 1691105703088,
+      "lockoutGalaxy": "DG Kindred 3.446",
+      "lockoutStart": 1691417052635,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Brachium 5.145",
-      "lockoutStart": 1691105716273,
+      "lockoutGalaxy": "DG Aquarius 0.329B",
+      "lockoutStart": 1691417232723,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Brainchild 0.36B",
-      "lockoutStart": 1691105928508,
+      "lockoutGalaxy": "DG Aquarius 3.329B",
+      "lockoutStart": 1691417247224,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Brainchild 5.36B",
-      "lockoutStart": 1691105929652,
+      "lockoutGalaxy": "DG Aquarius 0.329A",
+      "lockoutStart": 1691417330271,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Brainchild 0.36A",
-      "lockoutStart": 1691106048911,
-      "lockoutTime": 19154000
-    },
-    {
-      "lockoutGalaxy": "DG Brainchild 3.36A",
-      "lockoutStart": 1691106050640,
+      "lockoutGalaxy": "DG Aquarius 2.329A",
+      "lockoutStart": 1691417351239,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Brainchild 10.36",
-      "lockoutStart": 1691106050655,
+      "lockoutGalaxy": "DG Aquarius 8.329",
+      "lockoutStart": 1691417351245,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Zarss 0.31",
-      "lockoutStart": 1691106170922,
-      "lockoutTime": 19032000
-    },
-    {
-      "lockoutGalaxy": "DG Zarss 5.31",
-      "lockoutStart": 1691106170932,
+      "lockoutGalaxy": "DG Hamal 0.231A",
+      "lockoutStart": 1691417506831,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Zarss 0.355B",
-      "lockoutStart": 1691106302401,
+      "lockoutGalaxy": "DG Hamal 3.231A",
+      "lockoutStart": 1691417510537,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Zarss 2.355B",
-      "lockoutStart": 1691106307469,
+      "lockoutGalaxy": "DG Hamal 0.231B",
+      "lockoutStart": 1691417805062,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Zarss 0.355A",
-      "lockoutStart": 1691106355085,
+      "lockoutGalaxy": "DG Hamal 7.231B",
+      "lockoutStart": 1691417836088,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Zarss 2.355A",
-      "lockoutStart": 1691106359957,
+      "lockoutGalaxy": "DG Hamal 12.231",
+      "lockoutStart": 1691417836095,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Zarss 6.355",
-      "lockoutStart": 1691106359971,
+      "lockoutGalaxy": "DG Abenaki Nation 0.139",
+      "lockoutStart": 1691418065250,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Tomkyns 0.119",
-      "lockoutStart": 1691106491996,
+      "lockoutGalaxy": "DG Abenaki Nation 5.139",
+      "lockoutStart": 1691418074222,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Langelaan 0.105B",
+      "lockoutStart": 1691418833456,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Langelaan 5.105B",
+      "lockoutStart": 1691418902296,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Langelaan 0.105A",
+      "lockoutStart": 1691419119942,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Langelaan 2.105A",
+      "lockoutStart": 1691419127088,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Langelaan 11.105",
+      "lockoutStart": 1691419127230,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Langelaan 0.481A",
+      "lockoutStart": 1691419400912,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Langelaan 2.481A",
+      "lockoutStart": 1691419518823,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Langelaan 0.481B",
+      "lockoutStart": 1691419827737,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Langelaan 5.481B",
+      "lockoutStart": 1691420031572,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Langelaan 11.481",
+      "lockoutStart": 1691420031578,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Edasich 0.47A",
+      "lockoutStart": 1691420563656,
       "lockoutTime": 3600000
     }
   ]

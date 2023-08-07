@@ -1,16 +1,6 @@
 {
   "list": [
     {
-      "lockoutGalaxy": "DG Ruchba 0.63",
-      "lockoutStart": 1691060820611,
-      "lockoutTime": 64382000
-    },
-    {
-      "lockoutGalaxy": "DG Aisi 0.73B",
-      "lockoutStart": 1691061503559,
-      "lockoutTime": 63699000
-    },
-    {
       "lockoutGalaxy": "DG Edasich 8.47",
       "lockoutStart": 1691103789925,
       "lockoutTime": 3600000000
@@ -21,93 +11,118 @@
       "lockoutTime": 3070000000
     },
     {
-      "lockoutGalaxy": "DG Edasich 0.167B",
-      "lockoutStart": 1691105635760,
+      "lockoutGalaxy": "DG Brainchild 0.36A",
+      "lockoutStart": 1691402796003,
+      "lockoutTime": 68004000
+    },
+    {
+      "lockoutGalaxy": "DG Bernott 0.112A",
+      "lockoutStart": 1691403986098,
+      "lockoutTime": 326014000
+    },
+    {
+      "lockoutGalaxy": "DG Galvan 0.148A",
+      "lockoutStart": 1691416850952,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Edasich 3.167B",
-      "lockoutStart": 1691105682088,
+      "lockoutGalaxy": "DG Galvan 5.148A",
+      "lockoutStart": 1691416864866,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Edasich 12.167",
-      "lockoutStart": 1691105682101,
+      "lockoutGalaxy": "DG Galvan 0.148B",
+      "lockoutStart": 1691416961308,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Langelaan 0.105A",
-      "lockoutStart": 1691105935828,
+      "lockoutGalaxy": "DG Galvan 3.148B",
+      "lockoutStart": 1691416985956,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Langelaan 2.105A",
-      "lockoutStart": 1691105939546,
+      "lockoutGalaxy": "DG Galvan 10.148",
+      "lockoutStart": 1691416985962,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Langelaan 0.105B",
-      "lockoutStart": 1691106192449,
+      "lockoutGalaxy": "DG Galvan 0.526",
+      "lockoutStart": 1691417156274,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Langelaan 5.105B",
-      "lockoutStart": 1691106269505,
+      "lockoutGalaxy": "DG Galvan 6.526",
+      "lockoutStart": 1691417163850,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Langelaan 11.105",
-      "lockoutStart": 1691106269519,
+      "lockoutGalaxy": "DG Demar 0.462A",
+      "lockoutStart": 1691417283961,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Galvan 0.434B",
-      "lockoutStart": 1691106531881,
+      "lockoutGalaxy": "DG Demar 3.462A",
+      "lockoutStart": 1691417294912,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Galvan 3.434B",
-      "lockoutStart": 1691106559226,
+      "lockoutGalaxy": "DG Demar 0.462B",
+      "lockoutStart": 1691417416201,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Galvan 0.434A",
-      "lockoutStart": 1691106670173,
+      "lockoutGalaxy": "DG Demar 4.462B",
+      "lockoutStart": 1691417435505,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Galvan 2.434A",
-      "lockoutStart": 1691106674194,
+      "lockoutGalaxy": "DG Demar 9.462",
+      "lockoutStart": 1691417435510,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Galvan 9.434",
-      "lockoutStart": 1691106674218,
+      "lockoutGalaxy": "DG Tsuful 0.229A",
+      "lockoutStart": 1691417583467,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Zoeth 0.227",
-      "lockoutStart": 1691107686785,
+      "lockoutGalaxy": "DG Tsuful 2.229A",
+      "lockoutStart": 1691417592521,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Zoeth 3.227",
-      "lockoutStart": 1691107713455,
+      "lockoutGalaxy": "DG Tsuful 0.229B",
+      "lockoutStart": 1691417818474,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Cake 0.252B",
-      "lockoutStart": 1691107871930,
+      "lockoutGalaxy": "DG Tsuful 5.229B",
+      "lockoutStart": 1691417838717,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Cake 2.252B",
-      "lockoutStart": 1691107877543,
+      "lockoutGalaxy": "DG Tsuful 9.229",
+      "lockoutStart": 1691417838724,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Cake 0.252A",
-      "lockoutStart": 1691109193160,
+      "lockoutGalaxy": "DG Tsuful 0.439B",
+      "lockoutStart": 1691418062356,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tsuful 4.439B",
+      "lockoutStart": 1691418103458,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tsuful 0.439A",
+      "lockoutStart": 1691420353720,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tsuful 7.439A",
+      "lockoutStart": 1691420399773,
       "lockoutTime": 3600000
     }
   ]
