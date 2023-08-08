@@ -739,42 +739,6 @@ namespace ssbot_6_cs {
                 Thread.Sleep(5);
                 PostMessage(hWindow, WM_KEYUP, 0x53, 0);
             }
-
-            //// Calculate the angle difference between current rotation and target angle
-            //float angleDiff = targetAngle - playerEntity.RealRotation();
-
-            //// Normalize the angle difference to be within -pi to pi range
-            //if(angleDiff > Math.PI) {
-            //    angleDiff -= 2 * (float)Math.PI;
-            //} else if(angleDiff < -Math.PI) {
-            //    angleDiff += 2 * (float)Math.PI;
-            //}
-
-            //if(Math.Abs(angleDiff) < 0.3f) // Stop rotating if angle is ok
-            //{
-            //    PostMessage(hWindow, WM_KEYUP, 0x44, 0); // Release D
-            //    PostMessage(hWindow, WM_KEYUP, 0x41, 0); // Release A
-            //    if(Math.Abs(angleDiff) > 0.2f) {
-            //        Autopilot(position);
-            //        Thread.Sleep(50);
-            //        Autopilot(false);
-            //    }
-            //    return;
-            //}
-
-            //// Rotate to the left
-            //if(angleDiff > 0) {
-            //    PostMessage(hWindow, WM_KEYDOWN, 0x41, 0); // Press and hold A
-            //} else {
-            //    PostMessage(hWindow, WM_KEYUP, 0x41, 0); // Release A
-            //}
-
-            //// Rotate to the right
-            //if(angleDiff < 0) {
-            //    PostMessage(hWindow, WM_KEYDOWN, 0x44, 0); // Press and hold D
-            //} else {
-            //    PostMessage(hWindow, WM_KEYUP, 0x44, 0); // Release D
-            //}
         }
         public void RotateTowards(ref Entity entity) {
             RotateTowards(entity.position);
@@ -1062,6 +1026,23 @@ namespace ssbot_6_cs {
         public void SelectWeapon(int weaponId) {
             memory.Write(weaponId, memory.selectedWeaponID);
         }
+
+        public void LogIn() {
+            if(selectedCharacter == "") return;
+            ai.LogAction("Logging in");
+            switch(loginState) {
+                case LoginState.NotLoggedIn:
+                    SendKey((char)0x0D);
+                    Thread.Sleep(1000);
+                    break;
+                case LoginState.CharacterSelection:
+                    break;
+                case LoginState.InGame:
+                    break;
+                default:
+                    break;
+            }
+        }
         #endregion
         #region ===== Data dumps
         public delegate bool DumpEntitiesCallback(Entity entity);
@@ -1196,7 +1177,8 @@ namespace ssbot_6_cs {
                     lastLoginState = loginState;
 
                     if(loginState != LoginState.InGame) {
-                        Program.Log("Not logged in");
+                        LogAction("Not logged in");
+                        LogIn();
                         Thread.Sleep(50);
                         return;
                     }
