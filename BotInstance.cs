@@ -91,7 +91,7 @@ namespace ssbot_6_cs {
         public Galaxy? previousLocation = null;
         public bool isShipStopped { get; private set; }
         public bool isShooting { get; private set; }
-        public int shootAtTargetID { get; private set; }
+        public uint shootAtTargetID { get; private set; }
         public bool isScooping { get; set; }
 
         public List<string> inaccessibleGalaxies = new();
@@ -119,6 +119,12 @@ namespace ssbot_6_cs {
         public BossScript? currentBossScript;
         public long bossScriptRescanCooldown;
         private long adminScanCooldown;
+
+        public enum LoginState { NotLoggedIn, CharacterSelection, InGame }
+        public LoginState loginState { get; private set; } = LoginState.NotLoggedIn;
+        public LoginState lastLoginState { get; private set; } = LoginState.NotLoggedIn;
+        public string selectedAccount = "";
+        public string selectedCharacter = "";
         #endregion
         #region ===== Bot settings
         public bool doUniverseMapping = true;
@@ -230,11 +236,25 @@ namespace ssbot_6_cs {
         public event System.Action? onUndock, onDock;
         public event System.Action<List<Inventory.Item>>? onLootDumped;
         public event System.Action? onRepaired;
+        public event System.Action? onLoggedIn;
+        public event System.Action? onLoggedOff;
         #endregion
 
         #region ===== Data grabbers
+        public void UpdateLoginState() {
+            var loggedIn = memory.Read<bool>(memory.isLoggedOn);
+            var charSelected = memory.Read<bool>(memory.isCharacterSelected);
+            if(!loggedIn) {
+                loginState = LoginState.NotLoggedIn;
+            } else if(!charSelected) {
+                loginState = LoginState.CharacterSelection;
+            } else {
+                loginState = LoginState.InGame;
+            }
+            selectedCharacter = memory.ReadString(memory.selectedCharacter);
+        }
         public void UpdatePlayerData() {
-            var playerAddress = memory.Read<int>(memory.playerData.finalAddress);
+            var playerAddress = (nint)memory.Read<uint>(memory.playerData.finalAddress);
             playerEntity.Update(playerAddress, memory);
         }
         public async void UpdateWeaponData() {
@@ -247,8 +267,8 @@ namespace ssbot_6_cs {
                     await Task.Delay(500);
                     memory.UpdateAddresses();
                 }
-                nint weaponListAddress = memory.Read<int>(memory.weaponStatList.finalAddress);
-                nint listAddress = memory.Read<int>(weaponListAddress + 0x890);
+                nint weaponListAddress = (nint)memory.Read<uint>(memory.weaponStatList.finalAddress);
+                nint listAddress = (nint)memory.Read<uint>(weaponListAddress + 0x890);
                 var weaponList = memory.ReadList1(listAddress);
                 foreach(var weapon in weaponList) {
                     if(weapon == 0) continue;
@@ -265,11 +285,11 @@ namespace ssbot_6_cs {
                 Program.LogException(e);
             }
         }
-        public int GetSelectedTargetID() {
-            return memory.Read<int>(memory.selectedTarget1.finalAddress);
+        public uint GetSelectedTargetID() {
+            return memory.Read<uint>(memory.selectedTarget1.finalAddress);
         }
         public Entity? GetSelectedTargetEntity() {
-            int id = GetSelectedTargetID();
+            uint id = GetSelectedTargetID();
             if(id == 0xFFFF) return null;
             return entityList.GetEntityByID(id);
         }
@@ -763,9 +783,9 @@ namespace ssbot_6_cs {
             PostMessage(hWindow, WM_KEYUP, 0x44, 0); // Release D
             PostMessage(hWindow, WM_KEYUP, 0x41, 0); // Release A
         }
-        public void SelectTarget(int id) {
-            memory.Write<int>(id, memory.selectedTarget1.finalAddress);
-            memory.Write<int>(id, memory.selectedTarget2.finalAddress);
+        public void SelectTarget(uint id) {
+            memory.Write(id, memory.selectedTarget1.finalAddress);
+            memory.Write(id, memory.selectedTarget2.finalAddress);
         }
         private float lastJump;
         public void Jump() {
@@ -1073,11 +1093,11 @@ namespace ssbot_6_cs {
         #endregion
         #region ===== Scooping
         protected Entity? targetDebris;
-        private int targetDebrisId;
+        private uint targetDebrisId;
         protected long lastTargetDebrisSetAt;
         protected long lastScoopHoldStartTime;
 
-        protected Dictionary<int, long> ignoredDebris = new();
+        protected Dictionary<uint, long> ignoredDebris = new();
 
 
         public bool ScoopLoot(float maxDistance, out bool moved, bool allowMovement = false, EntityList.LootFilterCallback? lootFilter = null, Vector2 anchorPosition = default) {
@@ -1164,6 +1184,23 @@ namespace ssbot_6_cs {
                         UpdateLabel();
                         continue;
                     }
+                    // Check login state
+                    UpdateLoginState();
+                    if(lastLoginState == LoginState.InGame && loginState != LoginState.InGame) {
+                        onLoggedOff?.Invoke();
+                        Log("Logged off");
+                    }else if(lastLoginState != LoginState.InGame && loginState == LoginState.InGame) {
+                        onLoggedIn?.Invoke();
+                        Log("Logged in");
+                    }
+                    lastLoginState = loginState;
+
+                    if(loginState != LoginState.InGame) {
+                        Program.Log("Not logged in");
+                        Thread.Sleep(50);
+                        return;
+                    }
+
                     // Reset frame states
                     tractorUsedThisFrame = false;
                     weaponUsedThisFrame = false;
@@ -1214,7 +1251,7 @@ namespace ssbot_6_cs {
                     }
 
                     // Handle scooping/debris
-                    var toRemove = new List<int>();
+                    var toRemove = new List<uint>();
                     foreach(var item in ignoredDebris) {
                         if(item.Value < Program.time) toRemove.Add(item.Key);
                     }
@@ -1231,6 +1268,7 @@ namespace ssbot_6_cs {
                     // Do tasks/AI
                     try {
                         if(dumpLoots) {
+                            LogAction("Going to dump loots");
                             BringLootsHome();
                         } else if(combatai != null && autoRunBosses && currentBossScript != null) {
                             LogAction("Doing boss [" + currentBossScript.name + "]");

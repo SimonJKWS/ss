@@ -21,9 +21,9 @@ namespace ssbot_6_cs {
         private Galaxy? targetGalaxy;
 
         private List<string> resourcesOnTarget = new();
-        private int targetSolarbodyId;
-        private List<int> scannedSolarbodies = new();
-        private List<int> unscannedSolarbodies = new();
+        private uint targetSolarbodyId;
+        private List<uint> scannedSolarbodies = new();
+        private List<uint> unscannedSolarbodies = new();
 
         private bool isSystemScanned;
         private bool isTargetScanned;

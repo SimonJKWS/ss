@@ -32,7 +32,7 @@
         }
         public Item GetItem(string[] names) {
             foreach(var name in names) {
-                var item = GetItem(name, true);
+                var item = GetItem(name);
                 if(item != null) return item;
             }
             return null;
@@ -133,6 +133,7 @@
                 str += $"Quantity: {quantity}\r\n";
                 str += $"Tech: {tech}\r\n";
                 str += $"Charge: {chargeProgress}/{chargeRequired} ({charge.ToString("F2")})\r\n";
+                str += $"Durability: {currentDurability}/{maxDurability} ({durability.ToString("F2")})\r\n";
                 return str;
             }
         }

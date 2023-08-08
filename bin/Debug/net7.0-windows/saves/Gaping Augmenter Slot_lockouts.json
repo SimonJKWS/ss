@@ -1,28 +1,143 @@
 {
   "list": [
     {
-      "lockoutGalaxy": "DG Ruchba 0.63",
-      "lockoutStart": 1691403294920,
-      "lockoutTime": 326706000
+      "lockoutGalaxy": "DG Corvus 0.172",
+      "lockoutStart": 1691476889212,
+      "lockoutTime": 253111000
     },
     {
       "lockoutGalaxy": "DG Aisi 0.73B",
-      "lockoutStart": 1691411719225,
-      "lockoutTime": 318282000
+      "lockoutStart": 1691478283313,
+      "lockoutTime": 251718000
     },
     {
       "lockoutGalaxy": "DG Aisi 3.73B",
-      "lockoutStart": 1691411719226,
-      "lockoutTime": 318282000000
+      "lockoutStart": 1691478283974,
+      "lockoutTime": 251718000000
     },
     {
-      "lockoutGalaxy": "DG Aisi 5.73A",
-      "lockoutStart": 1691416826601,
-      "lockoutTime": 2694000000
+      "lockoutGalaxy": "DG Galvan 0.434B",
+      "lockoutStart": 1691489449788,
+      "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Abenaki Nation 0.408",
-      "lockoutStart": 1691427348360,
+      "lockoutGalaxy": "DG Galvan 3.434B",
+      "lockoutStart": 1691489456979,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Galvan 0.434A",
+      "lockoutStart": 1691489622819,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Galvan 2.434A",
+      "lockoutStart": 1691489638377,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Galvan 9.434",
+      "lockoutStart": 1691489638385,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tsuful 0.229B",
+      "lockoutStart": 1691489939968,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tsuful 5.229B",
+      "lockoutStart": 1691489975719,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tsuful 0.229A",
+      "lockoutStart": 1691490068984,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tsuful 2.229A",
+      "lockoutStart": 1691490070922,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tsuful 9.229",
+      "lockoutStart": 1691490070929,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tsuful 0.439B",
+      "lockoutStart": 1691490272939,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tsuful 4.439B",
+      "lockoutStart": 1691490301015,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tsuful 0.439A",
+      "lockoutStart": 1691490597425,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tsuful 7.439A",
+      "lockoutStart": 1691490603222,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tsuful 13.439",
+      "lockoutStart": 1691490603232,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Gowpen 0.120",
+      "lockoutStart": 1691491053519,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Gowpen 9.120",
+      "lockoutStart": 1691491070115,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Dumas 0.113C",
+      "lockoutStart": 1691491356203,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Dumas 5.113C",
+      "lockoutStart": 1691491362813,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Dumas 13.113",
+      "lockoutStart": 1691491362822,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Hrila 0.75B",
+      "lockoutStart": 1691492295797,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Hrila 2.75B",
+      "lockoutStart": 1691492302896,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Hrila 0.75A",
+      "lockoutStart": 1691492410382,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Hrila 2.75A",
+      "lockoutStart": 1691492437963,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Hrila 9.75",
+      "lockoutStart": 1691492438159,
       "lockoutTime": 3600000
     }
   ]

@@ -26,7 +26,7 @@ namespace ssbot_6_cs {
         public string? name;
         public string? teamname;
         public ushort type;
-        public int id;
+        public uint id;
         public string? shipname;
         public string? shiptype;
         public byte stasisType;
@@ -72,7 +72,7 @@ namespace ssbot_6_cs {
             memory.ReadMemoryChunk(entityAddress, ref buffer, out var bytesRead);
             if(bytesRead == 0) {
                 type = (ushort)memory.Read<short>(entityAddress + Memory.Offsets.entity_type);
-                id = memory.Read<int>(entityAddress + Memory.Offsets.entity_id);
+                id = memory.Read<uint>(entityAddress + Memory.Offsets.entity_id);
                 name = memory.ReadString(entityAddress + Memory.Offsets.entity_name);
                 if(type == EntityTypes.ship || type == EntityTypes.drone || type == EntityTypes.playerbase || type == EntityTypes.aibase) {
                     teamname = memory.ReadString(entityAddress + Memory.Offsets.entity_teamname);
@@ -124,7 +124,7 @@ namespace ssbot_6_cs {
             }
 
             type = (ushort)BitConverter.ToInt16(buffer, Memory.Offsets.entity_type);
-            id = BitConverter.ToInt32(buffer, Memory.Offsets.entity_id);
+            id = BitConverter.ToUInt32(buffer, Memory.Offsets.entity_id);
             name = memory.ReadString(entityAddress + Memory.Offsets.entity_name);
             if(type == EntityTypes.ship || type == EntityTypes.drone || type == EntityTypes.playerbase || type == EntityTypes.aibase) {
                 teamname = memory.ReadString(entityAddress + Memory.Offsets.entity_teamname);
@@ -265,8 +265,8 @@ namespace ssbot_6_cs {
         public void Update(Memory fromMemory, BotInstance bot) {
             lock(entityListLock) {
                 this.playerEntity = bot.playerEntity;
-                nint first = fromMemory.Read<int>(fromMemory.object_list_first.finalAddress);
-                nint last = fromMemory.Read<int>(fromMemory.object_list_last.finalAddress);
+                nint first = (nint)fromMemory.Read<uint>(fromMemory.object_list_first.finalAddress);
+                nint last = (nint)fromMemory.Read<uint>(fromMemory.object_list_last.finalAddress);
 
                 nint size = last - first;
                 if(size > 0x100000) {
@@ -449,7 +449,7 @@ namespace ssbot_6_cs {
                 return ret;
             }
         }
-        public Entity GetEntityByID(int id) {
+        public Entity GetEntityByID(uint id) {
             lock(entityListLock) {
                 return allEntities.FirstOrDefault(e => e.id == id);
             }
@@ -486,7 +486,7 @@ namespace ssbot_6_cs {
             }
         }
         public delegate bool LootFilterCallback(Entity e);
-        public Entity? GetNearestLoot(Vector2 position, Dictionary<int, long> ignoredDebris, LootFilterCallback? lootFilter = null) {
+        public Entity? GetNearestLoot(Vector2 position, Dictionary<uint, long> ignoredDebris, LootFilterCallback? lootFilter = null) {
             lock(entityListLock) {
                 Entity? nearest = null;
                 double nearestDistance = double.MaxValue;

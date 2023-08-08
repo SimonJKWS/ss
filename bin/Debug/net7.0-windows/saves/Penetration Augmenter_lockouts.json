@@ -1,78 +1,48 @@
 {
   "list": [
     {
-      "lockoutGalaxy": "DG Bernott 0.112A",
-      "lockoutStart": 1691064307093,
-      "lockoutTime": 60895000
+      "lockoutGalaxy": "DG Aisi 0.73B",
+      "lockoutStart": 1691483185324,
+      "lockoutTime": 246815000
     },
     {
-      "lockoutGalaxy": "DG Abenaki Nation 0.408",
-      "lockoutStart": 1691104816584,
+      "lockoutGalaxy": "DG Ruchba 0.63",
+      "lockoutStart": 1691488196212,
+      "lockoutTime": 241804000
+    },
+    {
+      "lockoutGalaxy": "DG Galvan 0.148B",
+      "lockoutStart": 1691489476263,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Abenaki Nation 4.408",
-      "lockoutStart": 1691104821789,
+      "lockoutGalaxy": "DG Galvan 3.148B",
+      "lockoutStart": 1691489482531,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Danzig 0.356",
-      "lockoutStart": 1691105023743,
+      "lockoutGalaxy": "DG Galvan 10.148",
+      "lockoutStart": 1691489482540,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Danzig 4.356",
-      "lockoutStart": 1691105031026,
+      "lockoutGalaxy": "DG Galvan 0.526",
+      "lockoutStart": 1691491481368,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Kindred 0.446",
-      "lockoutStart": 1691105188500,
+      "lockoutGalaxy": "DG Galvan 6.526",
+      "lockoutStart": 1691491522515,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Kindred 3.446",
-      "lockoutStart": 1691105205316,
+      "lockoutGalaxy": "DG Galvan 0.161A",
+      "lockoutStart": 1691492536072,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Ingrate 0.433",
-      "lockoutStart": 1691105377004,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Ingrate 3.433",
-      "lockoutStart": 1691105399844,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Baade's Galaxy B 0.6",
-      "lockoutStart": 1691105901955,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Baade's Galaxy B 5.6",
-      "lockoutStart": 1691105933296,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Calypso 0.217A",
-      "lockoutStart": 1691106349363,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Calypso 3.217A",
-      "lockoutStart": 1691106389797,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Calypso 0.217B",
-      "lockoutStart": 1691106680859,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Calypso 8.217B",
-      "lockoutStart": 1691106702693,
+      "lockoutGalaxy": "DG Galvan 2.161A",
+      "lockoutStart": 1691492549503,
       "lockoutTime": 3600000
     }
   ]

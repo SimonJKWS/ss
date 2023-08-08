@@ -18,7 +18,7 @@ namespace ssbot_6_cs {
         public enum Role { None, Tank, DPS, Healer, Engi, FC, Gunner }
         public Role role;
         public bool allowAutoTargeting;
-        public int priorityTargetId;
+        public uint priorityTargetId;
 
         // ===== Leader
         public string leaderName = "Aggravation Augmenter";

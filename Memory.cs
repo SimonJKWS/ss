@@ -36,6 +36,10 @@ namespace ssbot_6_cs {
         public MemoryAddress isDocked = new(0x701FFC, 0x0);
         public MemoryAddress dockedAt = new(0x00681814, new List<int> { 0x0, 0x8, 0x4, 0x9C }, 0x0);
         public MemoryAddress guiStart = new(GUI_BASE, new List<int> { 0x38, 0x20 }, 0x0);
+
+        public MemoryAddress isLoggedOn = new(0x702008, 0x0);
+        public MemoryAddress isCharacterSelected = new(0x706234, 0x0);
+        public MemoryAddress selectedCharacter = new(0x68192C, 0x0);
         // == Objects ==
         public MemoryAddress object_list_first = new(0x777B24, 0x0);
         public MemoryAddress object_list_last = new(0x777B24 + 0x4, 0x0);
@@ -133,6 +137,10 @@ namespace ssbot_6_cs {
             isDocked.ResolveAddress(this);
             dockedAt.ResolveAddress(this);
             guiStart.ResolveAddress(this);
+
+            isLoggedOn.ResolveAddress(this);
+            isCharacterSelected.ResolveAddress(this);
+            selectedCharacter.ResolveAddress(this);
 
             object_list_first.ResolveAddress(this);
             object_list_last.ResolveAddress(this);
@@ -353,7 +361,7 @@ namespace ssbot_6_cs {
                 return new();
             }
             byte[] buffer = new byte[size * 4];
-            nint address = Read<int>(vectorAddress);
+            nint address = (nint)Read<uint>(vectorAddress);
             ReadMemoryChunk(address, ref buffer, out var _);
             List<nint> ret = new();
             for(int i = 0; i < size; i++) {

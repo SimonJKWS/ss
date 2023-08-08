@@ -8,10 +8,10 @@ namespace ssbot_6_cs {
     internal abstract class CombatAI {
         public abstract string name { get; }
         public BotInstance? bot;
-        public int targetId;
-        public int lastTargetId;
+        public uint targetId;
+        public uint lastTargetId;
 
-        public int priorityTargetId { get; private set; }
+        public uint priorityTargetId { get; private set; }
         protected Entity? target;
 
         protected long markEnemyCooldown = 0;
@@ -49,7 +49,7 @@ namespace ssbot_6_cs {
             }
         }
 
-        public void SetPriorityTarget(int targetId) {
+        public void SetPriorityTarget(uint targetId) {
             priorityTargetId = targetId;
         }
 
@@ -158,6 +158,7 @@ namespace ssbot_6_cs {
             }
             if(message.message.Contains("cannot launch a destroyed fighter")) {
                 bot.needRepair = true;
+                fighterCooldown = Program.time + 1 * 1000;
             }
         }
 

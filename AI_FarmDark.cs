@@ -8,7 +8,7 @@ namespace ssbot_6_cs {
     internal class AI_FarmDark: AI {
         public override string? name => "Farming the dark";
 
-        private int lastTargetId;
+        private uint lastTargetId;
         public override void Update() {
             base.Update();
             if(bot!.combatai == null) {
