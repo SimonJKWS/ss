@@ -7,6 +7,7 @@
     <CheatEntry>
       <ID>30</ID>
       <Description>"===== Assemble ====="</Description>
+      <LastState/>
       <VariableType>Auto Assembler Script</VariableType>
       <AssemblerScript>[ENABLE]
 // ===== Pointers =====
@@ -346,6 +347,7 @@ unregistersymbol(_playerBase)
       <ID>4809</ID>
       <Description>"== Auto pointers"</Description>
       <Options moHideChildren="1" moAllowManualCollapseAndExpand="1"/>
+      <LastState Value="" RealAddress="00000000"/>
       <GroupHeader>1</GroupHeader>
       <CheatEntries>
         <CheatEntry>
@@ -497,11 +499,13 @@ unregistersymbol(_playerBase)
       <ID>4989</ID>
       <Description>"== Player data"</Description>
       <Options moHideChildren="1"/>
+      <LastState Value="" RealAddress="00000000"/>
       <GroupHeader>1</GroupHeader>
       <CheatEntries>
         <CheatEntry>
           <ID>4988</ID>
           <Description>"Credits"</Description>
+          <LastState Value="187447945" RealAddress="00E5EEB0"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>8 Bytes</VariableType>
           <Address>"Star Sonata.exe"+6AEEB0</Address>
@@ -512,6 +516,7 @@ unregistersymbol(_playerBase)
       <ID>32</ID>
       <Description>"== Player"</Description>
       <Options moHideChildren="1" moAllowManualCollapseAndExpand="1"/>
+      <LastState Value="" RealAddress="00000000"/>
       <ShowAsHex>1</ShowAsHex>
       <ShowAsSigned>0</ShowAsSigned>
       <GroupHeader>1</GroupHeader>
@@ -890,6 +895,7 @@ unregistersymbol(_playerBase)
       <ID>39</ID>
       <Description>"== Object list"</Description>
       <Options moHideChildren="1" moAllowManualCollapseAndExpand="1"/>
+      <LastState Value="" RealAddress="00000000"/>
       <ShowAsSigned>0</ShowAsSigned>
       <GroupHeader>1</GroupHeader>
       <Address/>
@@ -950,6 +956,7 @@ unregistersymbol(_playerBase)
       <ID>55</ID>
       <Description>"== Selected target"</Description>
       <Options moHideChildren="1" moAllowManualCollapseAndExpand="1"/>
+      <LastState Value="" RealAddress="00000000"/>
       <ShowAsSigned>0</ShowAsSigned>
       <GroupHeader>1</GroupHeader>
       <Address/>
@@ -974,6 +981,7 @@ unregistersymbol(_playerBase)
           <ID>61</ID>
           <Description>"Selected target data?"</Description>
           <Options moHideChildren="1"/>
+          <LastState Value="" RealAddress="00000000"/>
           <ShowAsHex>1</ShowAsHex>
           <ShowAsSigned>0</ShowAsSigned>
           <GroupHeader>1</GroupHeader>
@@ -1190,6 +1198,7 @@ unregistersymbol(_playerBase)
       <ID>83</ID>
       <Description>"== Autopilot ID**"</Description>
       <Options moHideChildren="1"/>
+      <LastState Value="" RealAddress="00000000"/>
       <GroupHeader>1</GroupHeader>
       <CheatEntries>
         <CheatEntry>
@@ -1251,6 +1260,7 @@ unregistersymbol(_playerBase)
       <ID>4972</ID>
       <Description>"== Inventory &amp; GUI"</Description>
       <Options moHideChildren="1"/>
+      <LastState Value="" RealAddress="00000000"/>
       <GroupHeader>1</GroupHeader>
       <CheatEntries>
         <CheatEntry>
@@ -1844,6 +1854,7 @@ unregistersymbol(_playerBase)
       <ID>147</ID>
       <Description>"== Input"</Description>
       <Options moHideChildren="1" moAllowManualCollapseAndExpand="1"/>
+      <LastState Value="" RealAddress="00000000"/>
       <ShowAsHex>1</ShowAsHex>
       <ShowAsSigned>0</ShowAsSigned>
       <GroupHeader>1</GroupHeader>
@@ -1852,6 +1863,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>151</ID>
           <Description>"Spacebar input"</Description>
+          <LastState Value="0" RealAddress="00E5EF2C"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>Byte</VariableType>
           <Address>"Star Sonata.exe"+6AEF2C</Address>
@@ -1859,6 +1871,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>4932</ID>
           <Description>"Ship stopped"</Description>
+          <LastState Value="0" RealAddress="00E5EF2D"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>Byte</VariableType>
           <Address>"Star Sonata.exe"+6AEF2D</Address>
@@ -1869,6 +1882,7 @@ unregistersymbol(_playerBase)
       <ID>139</ID>
       <Description>"== Weapon"</Description>
       <Options moHideChildren="1" moAllowManualCollapseAndExpand="1"/>
+      <LastState Value="" RealAddress="00000000"/>
       <ShowAsHex>1</ShowAsHex>
       <ShowAsSigned>0</ShowAsSigned>
       <GroupHeader>1</GroupHeader>
@@ -1926,6 +1940,7 @@ unregistersymbol(_playerBase)
       <ID>4789</ID>
       <Description>"== Location"</Description>
       <Options moHideChildren="1" moAllowManualCollapseAndExpand="1"/>
+      <LastState Value="" RealAddress="00000000"/>
       <ShowAsHex>1</ShowAsHex>
       <ShowAsSigned>0</ShowAsSigned>
       <GroupHeader>1</GroupHeader>
@@ -2001,6 +2016,7 @@ unregistersymbol(_playerBase)
       <ID>203</ID>
       <Description>"== Chat"</Description>
       <Options moHideChildren="1"/>
+      <LastState Value="" RealAddress="00000000"/>
       <GroupHeader>1</GroupHeader>
       <CheatEntries>
         <CheatEntry>
@@ -2212,6 +2228,7 @@ unregistersymbol(_playerBase)
       <ID>4862</ID>
       <Description>"== Useful for Bot"</Description>
       <Options moHideChildren="1" moAllowManualCollapseAndExpand="1"/>
+      <LastState Value="" RealAddress="00000000"/>
       <ShowAsHex>1</ShowAsHex>
       <ShowAsSigned>0</ShowAsSigned>
       <GroupHeader>1</GroupHeader>
@@ -2272,6 +2289,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>5047</ID>
           <Description>"Is docked 1"</Description>
+          <LastState Value="0" RealAddress="00EB1FFC"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>Byte</VariableType>
           <Address>"Star Sonata.exe"+701FFC</Address>
@@ -2279,6 +2297,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>5048</ID>
           <Description>"Is docked 2"</Description>
+          <LastState Value="0" RealAddress="00EB60EC"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>Byte</VariableType>
           <Address>"Star Sonata.exe"+7060EC</Address>
@@ -2286,6 +2305,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>5052</ID>
           <Description>"Docked at"</Description>
+          <LastState RealAddress="1B2DF0D0"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>String</VariableType>
           <Length>40</Length>
@@ -2304,6 +2324,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>7906</ID>
           <Description>"is Logged on 1"</Description>
+          <LastState Value="1" RealAddress="00EB2008"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>Byte</VariableType>
           <Address>"Star Sonata.exe"+702008</Address>
@@ -2311,6 +2332,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>1</ID>
           <Description>"is Logged on 2"</Description>
+          <LastState Value="1" RealAddress="00EB664C"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>Byte</VariableType>
           <Address>"Star Sonata.exe"+70664C</Address>
@@ -2318,9 +2340,21 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>2</ID>
           <Description>"Is character Selected"</Description>
+          <LastState Value="1" RealAddress="00EB6234"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>Byte</VariableType>
           <Address>"Star Sonata.exe"+706234</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>7923</ID>
+          <Description>"Selected character"</Description>
+          <LastState RealAddress="00E3192C"/>
+          <VariableType>String</VariableType>
+          <Length>8</Length>
+          <Unicode>0</Unicode>
+          <CodePage>0</CodePage>
+          <ZeroTerminate>1</ZeroTerminate>
+          <Address>"Star Sonata.exe"+68192C</Address>
         </CheatEntry>
       </CheatEntries>
     </CheatEntry>
@@ -2328,6 +2362,7 @@ unregistersymbol(_playerBase)
       <ID>4753</ID>
       <Description>"== Misc"</Description>
       <Options moHideChildren="1" moAllowManualCollapseAndExpand="1"/>
+      <LastState Value="" RealAddress="00000000"/>
       <ShowAsHex>1</ShowAsHex>
       <ShowAsSigned>0</ShowAsSigned>
       <GroupHeader>1</GroupHeader>
