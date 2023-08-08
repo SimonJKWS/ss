@@ -18,6 +18,8 @@ namespace ssbot_6_cs {
         public enum TargetMode { Weakest, Nearest }
         public TargetMode targetMode;
 
+        public float preferredRange = 300;
+
         public virtual void Start(BotInstance bot) { this.bot = bot; }
         public abstract bool Update(bool allowMovement, float maxTargetRange = 2000);
 
@@ -286,7 +288,7 @@ namespace ssbot_6_cs {
                 bot!.StopSilent();
                 bot!.RotateTowards(ref target);
             }
-            var distance = Vector2.Distance(bot.playerEntity.position, target.position);
+            var distance = Vector2.Distance(bot!.playerEntity.position, target.position);
             var weapon = GetOptimalWeapon(distance);
             if(weapon != null) {
                 bot.SelectWeapon(weapon.id);
@@ -294,6 +296,11 @@ namespace ssbot_6_cs {
                     bot.Shoot(true);
                 else
                     bot.Shoot(false);
+            }
+            if(allowMovement && distance > preferredRange) {
+                bot.Autopilot(ref target);
+            } else if(allowMovement) {
+                bot.StopSilent();
             }
             bot.SelectTarget(ref target);
             MarkEnemy();

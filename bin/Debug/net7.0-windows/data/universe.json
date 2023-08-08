@@ -66177,6 +66177,388 @@
     ]
   },
   {
+    "id": 52759,
+    "name": "Dalawa",
+    "layer": "Nexus",
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Recruit Staging Area",
+        "leadsTo": "Recruit Staging Area"
+      },
+      {
+        "name": "Wormhole to Cadet Academy",
+        "leadsTo": "Cadet Academy"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Recruit Staging Area",
+      "Wormhole to Cadet Academy"
+    ]
+  },
+  {
+    "id": 52776,
+    "name": "Recruit Staging Area",
+    "layer": "Nexus",
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Dalawa",
+        "leadsTo": "Dalawa"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Dalawa"
+    ]
+  },
+  {
+    "id": 52726,
+    "name": "Cadet Academy",
+    "layer": "Nexus",
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Dalawa",
+        "leadsTo": "Dalawa"
+      },
+      {
+        "name": "Wormhole to Cradle",
+        "leadsTo": "Cradle"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 1,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Dalawa",
+      "Wormhole to Cradle"
+    ]
+  },
+  {
+    "id": 52712,
+    "name": "Cradle",
+    "layer": "Nexus",
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Cadet Academy",
+        "leadsTo": "Cadet Academy"
+      },
+      {
+        "name": "Wormhole to Earthforce Outpost",
+        "leadsTo": "Earthforce Outpost"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 1,
+    "moons": 1,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Cadet Academy",
+      "Wormhole to Earthforce Outpost"
+    ]
+  },
+  {
+    "id": 52698,
+    "name": "Earthforce Outpost",
+    "layer": "Nexus",
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Cradle",
+        "leadsTo": "Cradle"
+      },
+      {
+        "name": "Wormhole to Refuse and Waste",
+        "leadsTo": "Refuse and Waste"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 30,
+    "aistations": 1,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Cradle",
+      "Wormhole to Refuse and Waste"
+    ]
+  },
+  {
+    "id": 52621,
+    "name": "Refuse and Waste",
+    "layer": "Nexus",
+    "ownedBy": null,
+    "dangerFactor": 0.1,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Tunnels and Droppings",
+        "leadsTo": "Tunnels and Droppings"
+      },
+      {
+        "name": "Wormhole to Contracosta",
+        "leadsTo": "Contracosta"
+      },
+      {
+        "name": "Wormhole to Earthforce Outpost",
+        "leadsTo": "Earthforce Outpost"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 4,
+    "moons": 18,
+    "asteroids": 150,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Tunnels and Droppings",
+      "Wormhole to Contracosta",
+      "Wormhole to Earthforce Outpost"
+    ]
+  },
+  {
+    "id": 0,
+    "name": "Tunnels and Droppings",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "This wormhole cannot be entered by players of level lower than 6",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 52548,
+    "name": "Contracosta",
+    "layer": "Nexus",
+    "ownedBy": null,
+    "dangerFactor": 0.1,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Whiskey Approach",
+        "leadsTo": "Whiskey Approach"
+      },
+      {
+        "name": "Wormhole to Twirl and Twist",
+        "leadsTo": "Twirl and Twist"
+      },
+      {
+        "name": "Wormhole to Refuse and Waste",
+        "leadsTo": "Refuse and Waste"
+      },
+      {
+        "name": "Wormhole to Deep Space",
+        "leadsTo": "Deep Space"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 50,
+    "aistations": 1,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Whiskey Approach",
+      "Wormhole to Twirl and Twist",
+      "Wormhole to Refuse and Waste",
+      "Wormhole to Deep Space"
+    ]
+  },
+  {
+    "id": 52565,
+    "name": "Whiskey Approach",
+    "layer": "Nexus",
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Contracosta",
+        "leadsTo": "Contracosta"
+      },
+      {
+        "name": "Rift to Whiskey Outpost",
+        "leadsTo": "Whiskey Outpost"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Contracosta",
+      "Rift to Whiskey Outpost"
+    ]
+  },
+  {
+    "id": 52575,
+    "name": "Twirl and Twist",
+    "layer": "Nexus",
+    "ownedBy": null,
+    "dangerFactor": 0.1,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Hangfire",
+        "leadsTo": "Hangfire"
+      },
+      {
+        "name": "Wormhole to Contracosta",
+        "leadsTo": "Contracosta"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 3,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 125,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Hangfire",
+      "Wormhole to Contracosta"
+    ]
+  },
+  {
+    "id": 0,
+    "name": "Whiskey Outpost",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "This wormhole cannot be entered by players of level lower than 10",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "Hangfire",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "This wormhole cannot be entered by players of level lower than 16",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
     "id": 0,
     "name": "DG Checkmark 9.166",
     "layer": null,

@@ -1,8 +1,6 @@
-using System.Runtime.InteropServices;
-using System;
-using System.Collections.Generic;
-using System.Diagnostics;
 using Newtonsoft.Json;
+using System.Diagnostics;
+using System.Runtime.InteropServices;
 
 namespace ssbot_6_cs {
     internal static class Program {
@@ -28,7 +26,7 @@ namespace ssbot_6_cs {
         public static readonly string[] MainWeapons = new string[] {
             "Advanced Red Photon Asteroid Drill", "Capital Armageddon Laser Core", "Capital Armageddon Laser Prototype", "Hermes Fire Starter"
         };
-        public static readonly string[] FighterNames = new string[] { 
+        public static readonly string[] FighterNames = new string[] {
             "Qokuji'qii", "Panther Kitten Fighter", "Cerberus Fighter", "Honey Striker", "Twisted Striker"
         };
         public static readonly DPSSuperitem[] DPSSuperitems = new DPSSuperitem[] {
@@ -61,13 +59,17 @@ namespace ssbot_6_cs {
         /// </summary>
         [STAThread]
         static void Main() {
-            // To customize application configuration such as set high DPI settings or default font,
-            // see https://aka.ms/applicationconfiguration.
             ApplicationConfiguration.Initialize();
 
             startTime = time;
 
+            using(Process.GetCurrentProcess())
+            using(ProcessModule module = Process.GetCurrentProcess().MainModule) {
+                _hookId = SetWindowsHookEx(WH_KEYBOARD_LL, HookCallback, GetModuleHandle(module.ModuleName), 0);
+            }
+
             Application.Run(new BotWindow());
+            UnhookWindowsHookEx(_hookId);
         }
 
         public static void Log(string str) {
@@ -91,17 +93,7 @@ namespace ssbot_6_cs {
         public static void LogException(Exception e) {
             var text = $"{e.Message}\r\n";
             var stackTrace = e.StackTrace;
-            text += stackTrace+"\r\n";
-            // Get stack trace
-            //StackFrame frame = stackTrace.GetFrame(0);
-
-            //// Extract information from the frame
-            //string fileName = frame.GetFileName();
-            //int lineNumber = frame.GetFileLineNumber();
-            //string methodName = frame.GetMethod().Name;
-            //text += $"{fileName} l{lineNumber} {methodName}\r\n";
-            //text += new StackTrace().ToString();
-
+            text += stackTrace + "\r\n";
 
             ThreadHelperClass.AppendText(BotWindow.instance, BotWindow.instance?.consoleText, text, Color.Red);
             ThreadHelperClass.ScrollToCaret(BotWindow.instance, BotWindow.instance?.consoleText);
@@ -121,6 +113,129 @@ namespace ssbot_6_cs {
             }
         }
 
+
+        private static IntPtr HookCallback(int nCode, IntPtr wParam, IntPtr lParam) {
+            if(nCode >= 0 && wParam == (IntPtr)WM_KEYDOWN) {
+                int vkCode = Marshal.ReadInt32(lParam);
+                try {
+                    if((Keys)vkCode == Keys.F1) { // Ap to leader
+                        var leader = AI_Assist.GetLeaderBot();
+                        if(leader == null) {
+                            Program.LogSpecial("Leader not found");
+                            goto ret;
+                        }
+                        lock(Program.bots) {
+                            foreach(var bot in Program.bots) {
+                                if(bot == leader) continue;
+                                if(bot.ai is AI_Assist) bot.Autopilot(leader.playerEntity.position);
+                            }
+                        }
+                    } else if((Keys)vkCode == Keys.F2) { // Ap to leader's target
+                        var leader = AI_Assist.GetLeaderBot();
+                        lock(Program.bots) {
+                            if(leader == null) {
+                                Program.LogSpecial("Leader not found");
+                                goto ret;
+                            }
+                            var leadersTarget = leader.entityList.GetEntityByID(leader.GetSelectedTargetID());
+                            if(leadersTarget == null) {
+                                Program.LogSpecial("Leader's target not found");
+                                goto ret;
+                            }
+
+                            foreach(var bot in Program.bots) {
+                                if(bot == leader) continue;
+                                if(bot.ai is AI_Assist) bot.Autopilot(leadersTarget.position);
+                            }
+                        }
+                    } else if((Keys)vkCode == Keys.F3) { // Set as priority target
+                        var leader = AI_Assist.GetLeaderBot();
+                        if(leader == null) {
+                            Program.LogSpecial("Leader not found");
+                            goto ret;
+                        }
+                        var targetId = leader.GetSelectedTargetID();
+                        if(targetId == 0) {
+                            Program.LogSpecial("Leader's target not found");
+                            goto ret;
+                        }
+                        lock(bots) {
+                            foreach(var bot in bots) {
+                                if(bot.ai is not AI_Assist assistAI) continue;
+                                assistAI.priorityTargetId = targetId;
+                            }
+                        }
+                    } else if((Keys)vkCode == Keys.F4) { // Warp all except leader
+                        var leaderBot = AI_Assist.GetLeaderBot();
+                        lock(bots) {
+                            foreach(var bot in bots) {
+                                if(bot == leaderBot) continue;
+                                bot.SendKey((char)Keys.F);
+                            }
+                        }
+                    } else if((Keys)vkCode == Keys.F5) { // Lock to position
+                        var selectedBot = GetForegroundWindowBot();
+                        if(selectedBot == null) goto ret;
+                        selectedBot.LockCharacterPosition();
+                    } else if((Keys)vkCode == Keys.F6) { // Unset priority target
+                        lock(bots) {
+                            foreach(var bot in bots) {
+                                if(bot.ai is not AI_Assist assistAI) continue;
+                                assistAI.priorityTargetId = 0;
+                            }
+                        }
+                    } else if((Keys)vkCode == Keys.F7) {
+
+                    } else if((Keys)vkCode == Keys.F8) {
+
+                    } else if((Keys)vkCode == Keys.F9) {
+
+                    } else if((Keys)vkCode == Keys.F10) { // Stop all ships
+                        lock(Program.bots) {
+                            foreach(var bot in bots) {
+                                bot.StopShip();
+                                bot.forceMoveToGalaxy = "";
+                            }
+                        }
+                    } else if((Keys)vkCode == Keys.F11) { // Get to leader's gal
+                        var leader = AI_Assist.GetLeaderBot();
+                        if(leader == null) {
+                            Program.LogSpecial("Leader not found");
+                            goto ret;
+                        }
+                        var leaderGalaxy = leader.currentLocation;
+                        if(leaderGalaxy == null) {
+                            Program.LogSpecial("Leader's galaxy not found");
+                            goto ret;
+                        }
+                        lock(Program.bots) {
+                            foreach(var bot in bots) {
+                                if(bot == leader) continue;
+                                bot.forceMoveToGalaxy = leaderGalaxy;
+                            }
+                        }
+                    } else if((Keys)vkCode == Keys.F12) { // Set leader
+                        var bot = GetForegroundWindowBot();
+                        if(bot == null) {
+                            LogSpecial("Can't set leader: no bot is in focus");
+                            goto ret;
+                        }
+                        var character = bot.playerEntity?.name;
+                        if(character == null) {
+                            LogSpecial("Can't set leader: no character is selected");
+                            goto ret;
+                        }
+                        AI_Assist.leaderName = character;
+                        LogSpecial($"Set leader to {character}");
+                    }
+                } catch(System.Exception e) {
+                    LogException(e);
+                }
+            }
+        ret:
+            return CallNextHookEx(_hookId, nCode, wParam, lParam);
+        }
+        #region Import or related
         // Win32 API constants
         private const int LOGPIXELSX = 88;
         private const int LOGPIXELSY = 90;
@@ -140,6 +255,41 @@ namespace ssbot_6_cs {
             return dpiX / 96f; // Assuming that X and Y DPI are the same (96 DPI is 100% scaling)
         }
 
+        private static IntPtr _hookId = IntPtr.Zero;
+
+        private const int WH_KEYBOARD_LL = 13;
+        private const int WM_KEYDOWN = 0x0100;
+
+        private delegate IntPtr LowLevelKeyboardProc(int nCode, IntPtr wParam, IntPtr lParam);
+
+        [DllImport("user32.dll", SetLastError = true)]
+        private static extern IntPtr SetWindowsHookEx(int idHook, LowLevelKeyboardProc lpfn, IntPtr hMod, uint dwThreadId);
+
+        [DllImport("user32.dll", SetLastError = true)]
+        [return: MarshalAs(UnmanagedType.Bool)]
+        private static extern bool UnhookWindowsHookEx(IntPtr hhk);
+
+        [DllImport("user32.dll", SetLastError = true)]
+        private static extern IntPtr CallNextHookEx(IntPtr hhk, int nCode, IntPtr wParam, IntPtr lParam);
+
+        [DllImport("kernel32.dll", SetLastError = true)]
+        private static extern IntPtr GetModuleHandle(string lpModuleName);
+        [DllImport("user32.dll")]
+        private static extern IntPtr GetForegroundWindow();
+
+        public static BotInstance? GetForegroundWindowBot() {
+            var foregroundWindow = GetForegroundWindow();
+            lock(Program.bots) {
+                foreach(var bot in Program.bots) {
+                    if(bot.hWindow == foregroundWindow) {
+                        return bot;
+                    }
+                }
+            }
+            return null;
+        }
+
+        #endregion
         #region GetProcessList
         [StructLayout(LayoutKind.Sequential)]
         public struct PROCESSENTRY32 {

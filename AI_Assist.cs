@@ -21,7 +21,7 @@ namespace ssbot_6_cs {
         public uint priorityTargetId;
 
         // ===== Leader
-        public string leaderName = "Aggravation Augmenter";
+        public static string leaderName = "";
         private Vector2 leaderLastPosition;
         private Entity? leaderEntity;
 
@@ -38,6 +38,10 @@ namespace ssbot_6_cs {
         public override void Start(BotInstance bot) {
             base.Start(bot);
             bot.onSystemChangedAndLoaded += Bot_onSystemChangedAndLoaded;
+            role = Role.DPS;
+            if(leaderName == "") {
+                Program.Log("Warning: AI assist has no leader set");
+            }
         }
         public override bool End() {
             bot!.onSystemChangedAndLoaded -= Bot_onSystemChangedAndLoaded;
@@ -53,6 +57,19 @@ namespace ssbot_6_cs {
             }
         }
 
+        #region ===== Utils
+        public static BotInstance? GetLeaderBot() {
+            if(leaderName == "") {
+                return null;
+            }
+            lock(Program.bots) {
+                foreach(var bot in Program.bots) {
+                    if(bot.playerEntity != null && bot.playerEntity.name == leaderName) return bot;
+                }
+            }
+            return null;
+        }
+        #endregion
         // ===== Update
         public override void Update() {
             base.Update();
@@ -62,6 +79,8 @@ namespace ssbot_6_cs {
                 return;
             }
             state = State.Idle;
+
+            if(GetLeaderBot() == bot) return;
 
             leaderEntity = bot!.entityList.FindByName(leaderName, ref bot.entityList.allShips);
             //if(leaderEntity == null) {
@@ -111,6 +130,7 @@ namespace ssbot_6_cs {
             //    }
             //    return;
             //}
+            if(leaderEntity == null) return;
             leaderLastPosition = leaderEntity.position;
 
             bool hasLootTarget = false;
@@ -119,7 +139,6 @@ namespace ssbot_6_cs {
                 hasLootTarget = bot.ScoopLoot(combatDistance, out moved, true, null, leaderEntity.position);
                 if(hasLootTarget) state = State.Combat;
             }
-            if(leaderEntity == null) return;
 
             switch(role) {
                 case Role.None:
@@ -130,7 +149,8 @@ namespace ssbot_6_cs {
                 case Role.DPS:
                     if(priorityTargetId != 0) {
                         bot!.combatai!.SetPriorityTarget(priorityTargetId);
-                        if(bot.combatai.Update(!moved, combatDistance)) state = State.Combat;
+                        var priorityTarget = bot.entityList.GetEntityByID(priorityTargetId);
+                        if(priorityTarget != null && bot.combatai.Update(!moved, combatDistance)) state = State.Combat;
                     }
                     break;
                 case Role.Healer:

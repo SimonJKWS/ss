@@ -72,7 +72,6 @@ namespace ssbot_6_cs {
         #endregion
         #region ===== Instance core
         public string? name { get; private set; }
-        public string? windowName { get; private set; }
         public IntPtr hProcess { get; private set; }
         public uint processID { get; private set; }
         public IntPtr hWindow { get; private set; }
@@ -141,6 +140,12 @@ namespace ssbot_6_cs {
         public LoginState lastLoginState { get; private set; } = LoginState.NotLoggedIn;
         public string selectedAccount = "";
         public string selectedCharacter = "";
+
+        public bool lockToPositionToggle;
+        public Vector2 lockToPosition;
+
+        public string forceMoveToGalaxy = "";
+        public bool movementBlocked;
         #endregion
         #region ===== Bot settings
         public bool doUniverseMapping = true;
@@ -249,6 +254,17 @@ namespace ssbot_6_cs {
             FlashWindowEx(ref flashInfo);
         }
 
+        public void LockCharacterPosition() {
+            if(lockToPositionToggle) {
+                lockToPositionToggle = false;
+                return;
+            }
+            if(loginState != LoginState.InGame || playerEntity == null) return;
+
+            lockToPositionToggle = true;
+            lockToPosition = playerEntity.position;
+        }
+
         public void Log(string msg) => Program.Log($"[{name}] {msg}");
         public void LogError(string msg, bool stackTrace = true) => Program.LogError($"[{name}] {msg}", stackTrace);
         public void LogSpecial(string msg) => Program.LogSpecial($"[{name}] {msg}");
@@ -287,9 +303,9 @@ namespace ssbot_6_cs {
             weapons.Clear();
             try {
                 bool b = memory.Read<bool>(memory.shipInfoToggle.finalAddress);
-                // Send F10 key
+                // Send L key
                 if(!b) {
-                    await SendKey((char)0x79);
+                    await SendKey((char)Keys.L);
                     await Task.Delay(500);
                     memory.UpdateAddresses();
                 }
@@ -305,7 +321,7 @@ namespace ssbot_6_cs {
 
                 b = memory.Read<bool>(memory.shipInfoToggle.finalAddress);
                 if(b) {
-                    SendKey((char)0x79);
+                    SendKey((char)Keys.L);
                 }
             }catch(System.Exception e) {
                 Program.LogException(e);
@@ -1206,6 +1222,13 @@ namespace ssbot_6_cs {
                 str += " " + ReadActionStack();
                 ThreadHelperClass.SetText(BotWindow.instance, statusLabel, $"{name} ({playerEntity?.name}) {str}");
             }
+            UpdateWindowName();
+        }
+        private void UpdateWindowName() {
+            string str = name;
+            if(lockToPositionToggle) str += " [P]";
+
+            SetWindowText(hWindow, str);
         }
         public void Update() {
             try {
@@ -1229,6 +1252,7 @@ namespace ssbot_6_cs {
                         UpdateLabel();
                         continue;
                     }
+                    RefreshRenderState();
                     // Check login state
                     UpdateLoginState();
                     if(lastLoginState == LoginState.InGame && loginState != LoginState.InGame) {
@@ -1253,8 +1277,8 @@ namespace ssbot_6_cs {
                     // Reset frame states
                     tractorUsedThisFrame = false;
                     weaponUsedThisFrame = false;
+                    movementBlocked = false;
                     // Start update stuff
-                    RefreshRenderState();
                     Stopwatch stopwatch = new Stopwatch();
                     stopwatch.Start();
                     // Handle docking
@@ -1296,6 +1320,27 @@ namespace ssbot_6_cs {
                         if(shieldPercent < 0.8f) {
                             var regenTweak = inventory.GetItem(Program.ShieldRegenTweakGenNames);
                             if(regenTweak != null) inventory.UseItem(regenTweak);
+                        }
+                    }
+
+                    // Handle position lock
+                    if(lockToPositionToggle) {
+                        if(Vector2.Distance(playerEntity.position, lockToPosition) > 100) {
+                            Autopilot(lockToPosition);
+                        } else {
+                            StopShip();
+                        }
+                    }
+                    // Handle forced autopilot
+                    if(forceMoveToGalaxy != "") {
+                        if(currentLocation.name != forceMoveToGalaxy) {
+                            LogAction("Forcing move to " + forceMoveToGalaxy);
+                            SetPathTo(forceMoveToGalaxy);
+                            TraversePath();
+                            combatai?.Update(false);
+                            continue;
+                        } else {
+                            forceMoveToGalaxy = "";
                         }
                     }
 
