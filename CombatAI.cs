@@ -130,6 +130,8 @@ namespace ssbot_6_cs {
         private long fighterCooldown;
         private bool hasFighters;
         private Dictionary<string, int> fighters = new();
+        private long checkFightersCooldown;
+
         public override void Start(BotInstance bot) {
             base.Start(bot);
             bot.gameChat.onNewChatMessage += OnNewChatMessage;
@@ -164,6 +166,34 @@ namespace ssbot_6_cs {
 
         public override bool Update(bool allowMovement, float maxTargetRange = 2000) {
             target = null;
+            // Check fighter state
+            if(Program.time > checkFightersCooldown) {
+                checkFightersCooldown = Program.time + 5000;
+                int totalFightersSum = 0;
+                int totalFightersCurrent = 0;
+                int destroyedFighters = 0;
+                var enumerator = fighters.GetEnumerator();
+                while(enumerator.MoveNext()) {
+                    totalFightersSum += enumerator.Current.Value;
+                    var f = bot.inventory.GetItem(enumerator.Current.Key);
+                    if(f != null) {
+                        totalFightersCurrent += f.quantity;
+                    }
+                    f = bot.inventory.GetDestroyedItem(enumerator.Current.Key);
+                    if(f != null) {
+                        destroyedFighters += f.quantity;
+                    }
+                }
+
+                if(totalFightersCurrent <= 4 && totalFightersSum > 6) {
+                    bot!.LogSpecial("Going to repair fighters");
+                    bot!.needRepair = true;
+                }else if(totalFightersSum <= 6 && destroyedFighters > 4) {
+                    bot!.LogSpecial("Going to repair fighters");
+                    bot!.needRepair = true;
+                }
+            }
+
             // Priority target
             GetPriorityTarget();
             // Normal target

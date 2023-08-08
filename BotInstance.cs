@@ -53,6 +53,22 @@ namespace ssbot_6_cs {
             QueryInformation = 0x0400,
             Synchronize = 0x100000
         }
+
+
+        [DllImport("user32.dll")]
+        [return: MarshalAs(UnmanagedType.Bool)]
+        public static extern bool FlashWindowEx(ref FLASHWINFO pwfi);
+
+        [StructLayout(LayoutKind.Sequential)]
+        public struct FLASHWINFO {
+            public uint cbSize;
+            public IntPtr hwnd;
+            public uint dwFlags;
+            public uint uCount;
+            public uint dwTimeout;
+        }
+
+        public const uint FLASHW_ALL = 3;
         #endregion
         #region ===== Instance core
         public string? name { get; private set; }
@@ -162,8 +178,6 @@ namespace ssbot_6_cs {
                     UpdateWindowText();
                 }
 
-                UpdateWeaponData();
-
                 if(thread != null && thread.ThreadState == System.Threading.ThreadState.Unstarted)
                     thread.Start();
             } catch(System.Exception e) {
@@ -221,6 +235,18 @@ namespace ssbot_6_cs {
         internal void AIReadyForCleanup() {
             ai = (AI)Activator.CreateInstance(nextAIType);
             ai.Start(this);
+        }
+
+        public void FlashWindow() {
+            FLASHWINFO flashInfo = new FLASHWINFO {
+                cbSize = Convert.ToUInt32(Marshal.SizeOf(typeof(FLASHWINFO))),
+                hwnd = hWindow,
+                dwFlags = FLASHW_ALL,
+                uCount = 1,
+                dwTimeout = 0
+            };
+
+            FlashWindowEx(ref flashInfo);
         }
 
         public void Log(string msg) => Program.Log($"[{name}] {msg}");
@@ -989,10 +1015,7 @@ namespace ssbot_6_cs {
         }
         private string repairAt = "";
         public void Repair() {
-            onRepaired?.Invoke();
-            needRepair = false;
-            // TODO
-            return;
+            LogAction("Repairing");
             if(repairAt == "") {
                 UniverseMap.AstarSearch(currentLocation, gal => {
                     if(gal.aistations > 0) {
@@ -1011,14 +1034,30 @@ namespace ssbot_6_cs {
                 if(!IsDocked()) {
                     var targetBase = entityList.GetNearest(entityList.aibases, playerEntity.position, 99999999);
                     if(targetBase == null) {
-                        ai?.LogAction("Target AI base not found");
+                        LogAction("Target AI base not found");
                         return;
                     }
-                    ai?.LogAction("Docking at AI base for repair");
+                    LogAction("Docking at AI base for repair");
                     DockAt(targetBase);
                     return;
                 } else {
-
+                    if(GetCredits() < 1e8) {
+                        LogAction("Not enough credits for repair");
+                        FlashWindow();
+                    }
+                    // Find item in inventory with lowest durability
+                    var item = inventory.items.Find(x => x.durability < 1);
+                    if(item == null) {
+                        LogAction("No items to repair");
+                        needRepair = false;
+                        Undock();
+                    } else {
+                        var repairAll = SSGuiElement.FindByText(Program.bots[0].memory, "Repair All", 5);
+                        SSGuiElement.Click(repairAll, Program.bots[0]);
+                        Thread.Sleep(500);
+                        Program.bots[0].SendKey((char)0x0D);
+                        Thread.Sleep(500);
+                    }
                 }
 
             }
@@ -1029,13 +1068,38 @@ namespace ssbot_6_cs {
 
         public void LogIn() {
             if(selectedCharacter == "") return;
-            ai.LogAction("Logging in");
+            LogAction("Logging in");
             switch(loginState) {
                 case LoginState.NotLoggedIn:
                     SendKey((char)0x0D);
                     Thread.Sleep(1000);
                     break;
                 case LoginState.CharacterSelection:
+                    var window = new SSGuiElement();
+                    nint addr = (nint)memory.Read<uint>(memory.characterSelectionWindow);
+                    window.Read(memory, addr);
+
+                    window.GetChildren(memory);
+
+                    if(window.children[10].text.Contains("subscription expires")) isp2p = true;
+                    List<string> characters = new();
+                    for(int i = 17; i <= 25; i+=2) {
+                        // Extract text from start to \n
+                        var text = window.children[i].text;
+                        var index = text.IndexOf('\n');
+                        if(index != -1) text = text.Substring(0, index);
+                        characters.Add(text);
+                    }
+
+                    int characterIndex = characters.IndexOf(selectedCharacter);
+                    if(characterIndex == -1) {
+                        LogAction($"Character {selectedCharacter} not found");
+                        return;
+                    }
+
+                    // send key where if characterIndex is 0 then key is 1 etc
+                    SendKey((char)(characterIndex + 1 + '0'));
+
                     break;
                 case LoginState.InGame:
                     break;
@@ -1152,13 +1216,13 @@ namespace ssbot_6_cs {
                         LogAction("No client process attached");
                         UpdateLabel();
                         Thread.Sleep(50);
-                        return;
+                        continue;
                     }
                     if(hWindow == 0) {
                         LogAction("No client window attached");
                         UpdateLabel();
                         Thread.Sleep(50);
-                        return;
+                        continue;
                     }
                     if(!memory.isReady || Program.allBotsPaused || paused) {
                         Thread.Sleep(50);
@@ -1172,6 +1236,8 @@ namespace ssbot_6_cs {
                         Log("Logged off");
                     }else if(lastLoginState != LoginState.InGame && loginState == LoginState.InGame) {
                         onLoggedIn?.Invoke();
+
+                        UpdateWeaponData();
                         Log("Logged in");
                     }
                     lastLoginState = loginState;
@@ -1179,8 +1245,9 @@ namespace ssbot_6_cs {
                     if(loginState != LoginState.InGame) {
                         LogAction("Not logged in");
                         LogIn();
+                        UpdateLabel();
                         Thread.Sleep(50);
-                        return;
+                        continue;
                     }
 
                     // Reset frame states
@@ -1261,6 +1328,8 @@ namespace ssbot_6_cs {
                             }
                         } else if(ai != null) {
                             ai.Update();
+                        } else if(needRepair) {
+                            Repair();
                         }
                     } catch(System.Exception e) {
                         Program.LogException(e);

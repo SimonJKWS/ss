@@ -24,12 +24,16 @@
             }
         }
 
-        public Item GetItem(string name) {
+        public Item? GetItem(string name) {
             return items.FirstOrDefault(x => x.name == name && x.durability > 0);
         }
-        public Item GetItem(string name, bool acceptDestroyed) {
+        public Item? GetItem(string name, bool acceptDestroyed) {
             return items.FirstOrDefault(x => x.name == name);
         }
+        public Item? GetDestroyedItem(string name) {
+            return items.FirstOrDefault(x => x.name == name && x.durability == 0);
+        }
+
         public Item GetItem(string[] names) {
             foreach(var name in names) {
                 var item = GetItem(name);
@@ -60,16 +64,24 @@
             item.Read(item.address, bot);
         }
 
-        public void UseItem(Item? item) {
+        private bool mtxUseItem;
+        public async void UseItem(Item? item) {
+            if(mtxUseItem) return;
+            mtxUseItem = true;
             if(item == null) {
                 bot!.LogError("Tried to use null item");
+                mtxUseItem = false;
                 return;
             }
             item.Read(item.address, bot);
-            if(item.charge < 1) return;
+            if(item.charge < 1) {
+                mtxUseItem = false;
+                return;
+            }
             bot!.memory.Write(item.id2, bot.memory.hotkey0itemID2);
             bot!.memory.Write(item.id1, bot.memory.hotkey0itemID1);
-            bot!.SendKey('0');
+            await bot!.SendKey('0');
+            mtxUseItem = false;
         }
 
         public List<Item> GetRemovedItems(List<Item> snapshot) {

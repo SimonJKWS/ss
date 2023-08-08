@@ -44,7 +44,7 @@ namespace ssbot_6_cs {
             GetChildren(memory);
             int a = 0;
             foreach(var item in children) {
-                var thisStr = str + ", 0xC, " + (a * 4).ToString("X");
+                var thisStr = str + ", 0xC, 0x" + (a * 4).ToString("X");
                 item.MapBelow(memory, depth - 1, thisStr, ref dumpStr);
                 dumpStr += thisStr + " = " + item.address.ToString("X") + ", " + item.dialogName + " / " + item.text + "\r\n";
                 a++;
@@ -90,6 +90,17 @@ namespace ssbot_6_cs {
             b.Read(memory, start);
 
             return b.FindChildByText(memory, text, depth);
+        }
+
+        public static SSGuiElement GetFirstWindow(Memory memory) {
+            var start = memory.ReadAddress(memory.guiStart.finalAddress);
+            SSGuiElement a = new();
+            a.Read(memory, start);
+            return a;
+        }
+
+        public static async void Click(SSGuiElement element, BotInstance bot) {
+            await bot.LeftClick(element.position + new Vector2(5, 5));
         }
     }
 }
