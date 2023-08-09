@@ -11,38 +11,63 @@
       "lockoutTime": 241804000
     },
     {
-      "lockoutGalaxy": "DG Galvan 0.148B",
-      "lockoutStart": 1691489476263,
+      "lockoutGalaxy": "DG Galvan 0.161B",
+      "lockoutStart": 1691528892306,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Galvan 3.148B",
-      "lockoutStart": 1691489482531,
+      "lockoutGalaxy": "DG Galvan 5.161B",
+      "lockoutStart": 1691528914008,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Galvan 10.148",
-      "lockoutStart": 1691489482540,
+      "lockoutGalaxy": "DG Galvan 10.161",
+      "lockoutStart": 1691528914041,
       "lockoutTime": 3600000
     },
     {
       "lockoutGalaxy": "DG Galvan 0.526",
-      "lockoutStart": 1691491481368,
+      "lockoutStart": 1691529160438,
       "lockoutTime": 3600000
     },
     {
       "lockoutGalaxy": "DG Galvan 6.526",
-      "lockoutStart": 1691491522515,
+      "lockoutStart": 1691529165009,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Galvan 0.161A",
-      "lockoutStart": 1691492536072,
+      "lockoutGalaxy": "DG Tsuful 0.229A",
+      "lockoutStart": 1691529282208,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Galvan 2.161A",
-      "lockoutStart": 1691492549503,
+      "lockoutGalaxy": "DG Tsuful 2.229A",
+      "lockoutStart": 1691529283655,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tsuful 0.229B",
+      "lockoutStart": 1691529642160,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tsuful 5.229B",
+      "lockoutStart": 1691529712643,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tsuful 9.229",
+      "lockoutStart": 1691529712656,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Gowpen 0.120",
+      "lockoutStart": 1691530253692,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Gowpen 9.120",
+      "lockoutStart": 1691530264962,
       "lockoutTime": 3600000
     }
   ]

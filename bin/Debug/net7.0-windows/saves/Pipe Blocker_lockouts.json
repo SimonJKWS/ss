@@ -1,53 +1,238 @@
 {
   "list": [
     {
-      "lockoutGalaxy": "DG Feather Duster 0.20A",
-      "lockoutStart": 1691062787537,
-      "lockoutTime": 62415000
-    },
-    {
       "lockoutGalaxy": "DG Faulkner 2.536B",
       "lockoutStart": 1691064270230,
       "lockoutTime": 3358000000
     },
     {
+      "lockoutGalaxy": "DG Oscar IV 0.412A",
+      "lockoutStart": 1691528695638,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Oscar IV 8.412",
+      "lockoutStart": 1691528710911,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Oscar IV 0.479B",
+      "lockoutStart": 1691528885527,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Oscar IV 2.479B",
+      "lockoutStart": 1691528902600,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Oscar IV 0.479A",
+      "lockoutStart": 1691529046408,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Oscar IV 5.479A",
+      "lockoutStart": 1691529057008,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Oscar IV 10.479",
+      "lockoutStart": 1691529057088,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ossified 0.175",
+      "lockoutStart": 1691529153065,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ossified 4.175",
+      "lockoutStart": 1691529165369,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ossified 0.390A",
+      "lockoutStart": 1691529261771,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ossified 2.390A",
+      "lockoutStart": 1691529268160,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ossified 0.390B",
+      "lockoutStart": 1691529358801,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ossified 2.390B",
+      "lockoutStart": 1691529362462,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ossified 12.390",
+      "lockoutStart": 1691529362547,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ossified 0.493A",
+      "lockoutStart": 1691529501838,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ossified 12.493",
+      "lockoutStart": 1691529513805,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Vustaban 0.178",
+      "lockoutStart": 1691529620446,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Vustaban 3.178",
+      "lockoutStart": 1691529649415,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Vustaban 0.544A",
+      "lockoutStart": 1691529753612,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Vustaban 11.544",
+      "lockoutStart": 1691529762617,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Brin 0.429",
+      "lockoutStart": 1691529873811,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Brin 4.429",
+      "lockoutStart": 1691529899010,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Brin 0.465A",
+      "lockoutStart": 1691530039110,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Brin 3.465A",
+      "lockoutStart": 1691530051724,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Brin 0.465B",
+      "lockoutStart": 1691530142328,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Brin 3.465B",
+      "lockoutStart": 1691530159011,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Brin 9.465",
+      "lockoutStart": 1691530159104,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Brachium 0.145",
+      "lockoutStart": 1691530410110,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Brachium 5.145",
+      "lockoutStart": 1691530412522,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zarss 0.355A",
+      "lockoutStart": 1691530554616,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zarss 2.355A",
+      "lockoutStart": 1691530562897,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zarss 0.355B",
+      "lockoutStart": 1691530655463,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zarss 2.355B",
+      "lockoutStart": 1691530666807,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zarss 6.355",
+      "lockoutStart": 1691530666820,
+      "lockoutTime": 3600000
+    },
+    {
       "lockoutGalaxy": "DG Auriga 0.48B",
-      "lockoutStart": 1691093325512,
-      "lockoutTime": 31877000
+      "lockoutStart": 1691530978697,
+      "lockoutTime": 199023000
     },
     {
-      "lockoutGalaxy": "DG Aisi 0.73B",
-      "lockoutStart": 1691100913677,
-      "lockoutTime": 24289000
-    },
-    {
-      "lockoutGalaxy": "DG Zelazny 0.504",
-      "lockoutStart": 1691106351118,
+      "lockoutGalaxy": "DG Auriga 3.48B",
+      "lockoutStart": 1691530981732,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Zelazny 6.504",
-      "lockoutStart": 1691106393641,
+      "lockoutGalaxy": "DG Auriga 0.48A",
+      "lockoutStart": 1691531089795,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Cetus 0.343B",
-      "lockoutStart": 1691106654249,
+      "lockoutGalaxy": "DG Auriga 3.48A",
+      "lockoutStart": 1691531092900,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Cetus 2.343B",
-      "lockoutStart": 1691106655456,
+      "lockoutGalaxy": "DG Auriga 11.48",
+      "lockoutStart": 1691531092918,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Cetus 0.343A",
-      "lockoutStart": 1691106871861,
+      "lockoutGalaxy": "DG Auriga 0.162",
+      "lockoutStart": 1691531288911,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Cetus 4.343A",
-      "lockoutStart": 1691106880606,
+      "lockoutGalaxy": "DG Auriga 6.162",
+      "lockoutStart": 1691531291859,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Pothal 0.263A",
+      "lockoutStart": 1691532031936,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Pothal 2.263A",
+      "lockoutStart": 1691532035742,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Pothal 0.263B",
+      "lockoutStart": 1691532158370,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Pothal 2.263B",
+      "lockoutStart": 1691532164706,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Pothal 8.263",
+      "lockoutStart": 1691532164719,
       "lockoutTime": 3600000
     }
   ]

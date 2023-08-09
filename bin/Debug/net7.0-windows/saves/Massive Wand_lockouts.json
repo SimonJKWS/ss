@@ -6,8 +6,113 @@
       "lockoutTime": 3600000000
     },
     {
+      "lockoutGalaxy": "DG Langelaan 0.105B",
+      "lockoutStart": 1691528757239,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Langelaan 5.105B",
+      "lockoutStart": 1691528797085,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Langelaan 0.105A",
+      "lockoutStart": 1691529085721,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Langelaan 2.105A",
+      "lockoutStart": 1691529087178,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Langelaan 11.105",
+      "lockoutStart": 1691529087192,
+      "lockoutTime": 3600000
+    },
+    {
       "lockoutGalaxy": "DG Langelaan 0.481B",
-      "lockoutStart": 1691492653441,
+      "lockoutStart": 1691529479373,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Langelaan 5.481B",
+      "lockoutStart": 1691529670769,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Langelaan 11.481",
+      "lockoutStart": 1691529670783,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kindred 0.446",
+      "lockoutStart": 1691529812923,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kindred 3.446",
+      "lockoutStart": 1691529832515,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ingrate 0.433",
+      "lockoutStart": 1691530120422,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ingrate 3.433",
+      "lockoutStart": 1691530137101,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Aquarius 0.329A",
+      "lockoutStart": 1691530413688,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Aquarius 2.329A",
+      "lockoutStart": 1691530515629,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Aquarius 0.329B",
+      "lockoutStart": 1691530626681,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Aquarius 3.329B",
+      "lockoutStart": 1691530631625,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Aquarius 8.329",
+      "lockoutStart": 1691530631638,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Preen 0.468A",
+      "lockoutStart": 1691530906229,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Preen 2.468A",
+      "lockoutStart": 1691530939862,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Preen 0.468B",
+      "lockoutStart": 1691531284645,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Preen 3.468B",
+      "lockoutStart": 1691531291130,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Preen 9.468",
+      "lockoutStart": 1691531291141,
       "lockoutTime": 3600000
     }
   ]
