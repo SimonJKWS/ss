@@ -36,6 +36,7 @@ namespace ssbot_6_cs {
         public MemoryAddress isDocked = new(0x701FFC, 0x0);
         public MemoryAddress dockedAt = new(0x00681814, new List<int> { 0x0, 0x8, 0x4, 0x9C }, 0x0);
         public MemoryAddress guiStart = new(GUI_BASE, new List<int> { 0x38, 0x20 }, 0x0);
+        public MemoryAddress gui2Start = new(GUI_BASE, new List<int> { 0x40, 0x8, 0x14 }, 0x0);
 
         public MemoryAddress isLoggedOn = new(0x702008, 0x0);
         public MemoryAddress isCharacterSelected = new(0x706234, 0x0);
@@ -82,6 +83,8 @@ namespace ssbot_6_cs {
         public MemoryAddress tradeTableTradeItems = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0xC, 0xC, 0x3C, 0xC, 0x4C, 0xC, 0x18 }, 0x0);
         public MemoryAddress weaponStatList = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0xC, 0xC, 0x3C, 0xC, 0xAC }, 0x0);
         public MemoryAddress shipInfoToggle = new(GUI_BASE, new List<int> { 0x38, 0x4, 0x20, 0x0 }, 0x98);
+
+        public MemoryAddress characterSelectionWindow = new(GUI_BASE, new List<int> { 0x40, 0x8, 0x14, 0x18 }, 0x0);
 
         public static class Offsets {
             // === Entity
@@ -137,6 +140,7 @@ namespace ssbot_6_cs {
             isDocked.ResolveAddress(this);
             dockedAt.ResolveAddress(this);
             guiStart.ResolveAddress(this);
+            gui2Start.ResolveAddress(this);
 
             isLoggedOn.ResolveAddress(this);
             isCharacterSelected.ResolveAddress(this);
@@ -177,6 +181,8 @@ namespace ssbot_6_cs {
             tradeTableTradeItems.ResolveAddress(this);
             weaponStatList.ResolveAddress(this);
             shipInfoToggle.ResolveAddress(this);
+
+            characterSelectionWindow.ResolveAddress(this);
         }
 
         private void ResolveModuleBaseAddress() {
@@ -277,6 +283,10 @@ namespace ssbot_6_cs {
             ReadProcessMemory(hProcess, addressBuffer, buffer, (uint)stringLength, out var _);
             string ret = Encoding.ASCII.GetString(buffer, 0, stringLength-1);
             return ret;
+        }
+
+        public nint ReadAddress(nint at) {
+            return (nint)Read<uint>(at);
         }
 
         public T Read<T>(nint address) {

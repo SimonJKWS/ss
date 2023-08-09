@@ -1,5 +1,3 @@
-using Newtonsoft.Json;
-using System.Security.Cryptography.X509Certificates;
 using Timer = System.Windows.Forms.Timer;
 
 namespace ssbot_6_cs {
@@ -209,10 +207,22 @@ namespace ssbot_6_cs {
                 };
                 contextMenu.Items.Add("Map GUI").Click += (sender, args) => {
                     var start = forBot.memory.Read<int>(forBot.memory.guiStart.finalAddress);
+                    SSGuiElement a = new();
+                    a.Read(forBot.memory, start);
+                    string dumpStr = "";
+                    a.MapBelow(forBot.memory, 4, "0x38, 0x20", ref dumpStr);
+
+                    dumpStr += "===== GUI2\r\n";
+
+                    start = forBot.memory.Read<int>(forBot.memory.gui2Start.finalAddress);
                     SSGuiElement b = new();
                     b.Read(forBot.memory, start);
-                    string dumpStr = "";
-                    b.MapBelow(forBot.memory, 4, "0x38, 0x20", ref dumpStr);
+                    b.MapBelow(forBot.memory, 4, "0x40, 0x8", ref dumpStr);
+
+                    nint addr = (nint)forBot.memory.Read<uint>(forBot.memory.characterSelectionWindow);
+                    SSGuiElement c = new();
+                    c.Read(forBot.memory, addr);
+                    c.MapBelow(forBot.memory, 3, "?", ref dumpStr);
 
                     File.WriteAllText("dump.txt", dumpStr);
                 };
@@ -270,6 +280,9 @@ namespace ssbot_6_cs {
                         BotInstance.ResumeThread(forBot.hProcess);
                     }
                 };
+                contextMenu.Items.Add("Repair").Click += (sender, args) => {
+                    forBot.needRepair = true;
+                };
 
                 contextMenu.ForeColor = Color.Lime;
                 contextMenu.BackColor = Color.FromArgb(20, 20, 20);
@@ -295,18 +308,21 @@ namespace ssbot_6_cs {
         }
 
         private void button_test_Click(object sender, EventArgs e) {
-            lock(Program.bots) {
-                ShipPlanner.extraElec = 2000;
-                ShipPlanner.score_sustainableDps = 100f;
-                ShipPlanner.inputWeapons = new() {
-                    new(ItemDatabase.weapons[0]),
-                    new(ItemDatabase.weapons[1]),
-                    new(ItemDatabase.weapons[2])
-                };
-                Program.Log("Possible builds: " + ShipPlanner.PossibleCombinations());
-                var builds = ShipPlanner.GetBestBuilds();
-                Program.Log("builds: " + builds.Count);
-                Program.Log("a");
+            //lock(Program.bots) {
+            //    ShipPlanner.extraElec = 2000;
+            //    ShipPlanner.score_sustainableDps = 100f;
+            //    ShipPlanner.inputWeapons = new() {
+            //        new(ItemDatabase.weapons[0]),
+            //        new(ItemDatabase.weapons[1]),
+            //        new(ItemDatabase.weapons[2])
+            //    };
+            //    Program.Log("Possible builds: " + ShipPlanner.PossibleCombinations());
+            //    var builds = ShipPlanner.GetBestBuilds();
+            //    Program.Log("builds: " + builds.Count);
+            //    Program.Log("a");
+            //}
+
+            lock(Program.bots){
             }
         }
 

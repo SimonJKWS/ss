@@ -18,6 +18,8 @@ namespace ssbot_6_cs {
         public enum TargetMode { Weakest, Nearest }
         public TargetMode targetMode;
 
+        public float preferredRange = 300;
+
         public virtual void Start(BotInstance bot) { this.bot = bot; }
         public abstract bool Update(bool allowMovement, float maxTargetRange = 2000);
 
@@ -130,6 +132,8 @@ namespace ssbot_6_cs {
         private long fighterCooldown;
         private bool hasFighters;
         private Dictionary<string, int> fighters = new();
+        private long checkFightersCooldown;
+
         public override void Start(BotInstance bot) {
             base.Start(bot);
             bot.gameChat.onNewChatMessage += OnNewChatMessage;
@@ -164,6 +168,34 @@ namespace ssbot_6_cs {
 
         public override bool Update(bool allowMovement, float maxTargetRange = 2000) {
             target = null;
+            // Check fighter state
+            if(Program.time > checkFightersCooldown) {
+                checkFightersCooldown = Program.time + 5000;
+                int totalFightersSum = 0;
+                int totalFightersCurrent = 0;
+                int destroyedFighters = 0;
+                var enumerator = fighters.GetEnumerator();
+                while(enumerator.MoveNext()) {
+                    totalFightersSum += enumerator.Current.Value;
+                    var f = bot.inventory.GetItem(enumerator.Current.Key);
+                    if(f != null) {
+                        totalFightersCurrent += f.quantity;
+                    }
+                    f = bot.inventory.GetDestroyedItem(enumerator.Current.Key);
+                    if(f != null) {
+                        destroyedFighters += f.quantity;
+                    }
+                }
+
+                if(totalFightersCurrent <= 4 && totalFightersSum > 6) {
+                    bot!.LogSpecial("Going to repair fighters");
+                    bot!.needRepair = true;
+                }else if(totalFightersSum <= 6 && destroyedFighters > 4) {
+                    bot!.LogSpecial("Going to repair fighters");
+                    bot!.needRepair = true;
+                }
+            }
+
             // Priority target
             GetPriorityTarget();
             // Normal target
@@ -256,7 +288,7 @@ namespace ssbot_6_cs {
                 bot!.StopSilent();
                 bot!.RotateTowards(ref target);
             }
-            var distance = Vector2.Distance(bot.playerEntity.position, target.position);
+            var distance = Vector2.Distance(bot!.playerEntity.position, target.position);
             var weapon = GetOptimalWeapon(distance);
             if(weapon != null) {
                 bot.SelectWeapon(weapon.id);
@@ -264,6 +296,11 @@ namespace ssbot_6_cs {
                     bot.Shoot(true);
                 else
                     bot.Shoot(false);
+            }
+            if(allowMovement && distance > preferredRange) {
+                bot.Autopilot(ref target);
+            } else if(allowMovement) {
+                bot.StopSilent();
             }
             bot.SelectTarget(ref target);
             MarkEnemy();
