@@ -38,7 +38,7 @@ namespace ssbot_6_cs {
         public MemoryAddress guiStart = new(GUI_BASE, new List<int> { 0x38, 0x20 }, 0x0);
         public MemoryAddress gui2Start = new(GUI_BASE, new List<int> { 0x40, 0x8, 0x14 }, 0x0);
 
-        public MemoryAddress isLoggedOn = new(0x6ABF48, 0x0);
+        public MemoryAddress isLoggedOn = new(0x6B050C, 0x0);
         public MemoryAddress isCharacterSelected = new(0x69BE64, 0x0);
         public MemoryAddress selectedCharacter = new(0x66E91C, 0x0);
         // == Objects ==
@@ -49,7 +49,7 @@ namespace ssbot_6_cs {
         public MemoryAddress selectedTarget2 = new(0x6AEED0, 0x0);
         // == Weapon ==
         public MemoryAddress selectedWeaponRange = new(GUI_BASE, new List<int> { 0x38, 0x4, 0x0, 0x4, 0x20, 0xC, 0xC, 0x640 }, 0x0);
-        public MemoryAddress selectedWeaponID = new(0x69BE4C8, 0x0);
+        public MemoryAddress selectedWeaponID = new(0x69BE4C, 0x0);
         // == Autopilot ==
         public MemoryAddress autopilotOn = new(0x69BE00, 0x0);
         public MemoryAddress autopilotPosX = new(0x7358AC + 0x0, 0x0);
