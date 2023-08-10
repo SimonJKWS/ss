@@ -7,7 +7,7 @@
     <CheatEntry>
       <ID>30</ID>
       <Description>"===== Assemble ====="</Description>
-      <LastState/>
+      <LastState Activated="1"/>
       <VariableType>Auto Assembler Script</VariableType>
       <AssemblerScript>[ENABLE]
 // ===== Pointers =====
@@ -22,7 +22,7 @@ readMem(_aobresult+F, 4)
 define(ap_playerBase, _scan1)
 registersymbol(ap_playerBase)
 // ADDRESS
-define(_playerBase, "Star Sonata.exe"+6AEE40)
+define(_playerBase, "Star Sonata.exe"+69BE10)
 registersymbol(_playerBase)
 // ===== Object list
 // AOB
@@ -151,7 +151,7 @@ define(ap_BGRenderingBase, _scan8)
 registersymbol(ap_BGRenderingBase)
 
 // ADDRESS
-define(_BGRenderingBase, "Star Sonata.exe"+6AECB0)
+define(_BGRenderingBase, "Star Sonata.exe"+69BCA8)
 registersymbol(_BGRenderingBase)
 
 // ===== Selected Weapon Base &lt;USEABLE BUT INCORRECT
@@ -266,73 +266,73 @@ registersymbol(OFF_ID)
 
 define(OFF_NAME,0x264)
 registersymbol(OFF_NAME)
-define(OFF_TEAMNAME,0x488)
+define(OFF_TEAMNAME,0x488+0x8)
 registersymbol(OFF_TEAMNAME)
-define(OFF_SHIPNAME,0x88C)
+define(OFF_SHIPNAME,0x88C+0x8)
 registersymbol(OFF_SHIPNAME)
-define(OFF_SHIPTYPE,0x8A4)
+define(OFF_SHIPTYPE,0x8A4+0x8)
 registersymbol(OFF_SHIPTYPE)
 // Position
 define(OFF_POSX,0x288)
 registersymbol(OFF_POSX)
-define(OFF_POSX2,0x2D0)
+define(OFF_POSX2,0x2D0+0x8)
 registersymbol(OFF_POSX2)
-define(OFF_POSY,0x290)
+define(OFF_POSY,0x290+0x8)
 registersymbol(OFF_POSY)
-define(OFF_POSY2,0x2D8)
+define(OFF_POSY2,0x2D8+0x8)
 registersymbol(OFF_POSY2)
 
-define(OFF_MOVEVECTORX,0x2E0)
+define(OFF_MOVEVECTORX,0x2E0+0x8)
 registersymbol(OFF_MOVEVECTORX)
 
-define(OFF_ROTATION,0x2F8)
+define(OFF_ROTATION,0x2F8+0x8)
 registersymbol(OFF_ROTATION)
-define(OFF_ROTATION2,0x118)
+define(OFF_ROTATION2,0x118+0x8)
 registersymbol(OFF_ROTATION2)
 
-define(OFF_SPEED,0x2F0)
+define(OFF_SPEED,0x2F0+0x8)
 registersymbol(OFF_SPEED)
-define(OFF_SPEEDMAX,0x910)
+define(OFF_SPEEDMAX,0x910+0x8)
 registersymbol(OFF_SPEEDMAX)
 // Util
 define(OFF_ISVISIBLE,0xE8) //stays the same
 registersymbol(OFF_ISVISIBLE)
 define(OFF_ISTRACTORED,0x179)
 registersymbol(OFF_ISTRACTORED)
-define(OFF_STASISTYPE,0x4D3)
+define(OFF_STASISTYPE,0x4D3+0x8)
 registersymbol(OFF_STASISTYPE)
 
-define(OFF_INVENTORY,0x450)
+define(OFF_INVENTORY,0x450+0x8)
 registersymbol(OFF_INVENTORY)
-define(OFF_SIZE,0x30A)
+define(OFF_SIZE,0x30A+0x8)
 registersymbol(OFF_SIZE)
-define(OFF_LEVEL,0x87C)
+define(OFF_LEVEL,0x87C+0x8)
 registersymbol(OFF_LEVEL)
 
-define(OFF_HULLUSED,0x458)
+define(OFF_HULLUSED,0x458+0x8)
 registersymbol(OFF_HULLUSED)
-define(OFF_HULLMAX,0x588)
+define(OFF_HULLMAX,0x588+0x8)
 registersymbol(OFF_HULLMAX)
 
-define(OFF_DRONELEVEL,0x900)
+define(OFF_DRONELEVEL,0x900+0x8)
 registersymbol(OFF_DRONELEVEL)
 
-define(OFF_OWNER,0x904)
+define(OFF_OWNER,0x904+0x8)
 registersymbol(OFF_OWNER)
 
 // Shield/energy
-define(OFF_SHIELD,0x538)
+define(OFF_SHIELD,0x538+0x8)
 registersymbol(OFF_SHIELD)
-define(OFF_SHIELDREGEN,0x4480)
+define(OFF_SHIELDREGEN,0x480+0x8)
 registersymbol(OFF_SHIELDREGEN)
-define(OFF_SHIELDMAX,0x580)
+define(OFF_SHIELDMAX,0x580+0x8)
 registersymbol(OFF_SHIELDMAX)
 
-define(OFF_ENERGY,0x540)
+define(OFF_ENERGY,0x540+0x8)
 registersymbol(OFF_ENERGY)
-define(OFF_ENERGYREGEN,0x478)
+define(OFF_ENERGYREGEN,0x478+0x8)
 registersymbol(OFF_ENERGYREGEN)
-define(OFF_ENERGYMAX,0x58C)
+define(OFF_ENERGYMAX,0x58C+0x8)
 registersymbol(OFF_ENERGYMAX)
 
 // === Item
@@ -347,13 +347,13 @@ unregistersymbol(_playerBase)
       <ID>4809</ID>
       <Description>"== Auto pointers"</Description>
       <Options moHideChildren="1" moAllowManualCollapseAndExpand="1"/>
-      <LastState Value="" RealAddress="00000000"/>
+      <LastState Value="" Activated="1" RealAddress="00000000"/>
       <GroupHeader>1</GroupHeader>
       <CheatEntries>
         <CheatEntry>
           <ID>4808</ID>
           <Description>"Player Base Address (Lower of the two Static Addresses)"</Description>
-          <LastState Value="2B5A9FC8" RealAddress="00E5EE40"/>
+          <LastState Value="2A699268" RealAddress="0119BE10"/>
           <ShowAsHex>1</ShowAsHex>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>4 Bytes</VariableType>
@@ -365,7 +365,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>4828</ID>
           <Description>"Objects list"</Description>
-          <LastState Value="28DB4D30" RealAddress="00F27B24"/>
+          <LastState Value="2B792AE0" RealAddress="012206D0"/>
           <ShowAsHex>1</ShowAsHex>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>4 Bytes</VariableType>
@@ -388,7 +388,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>4839</ID>
           <Description>"Selected target Data (Click something)"</Description>
-          <LastState Value="2B5A9FC8" RealAddress="00EE5910"/>
+          <LastState Value="2B335A40" RealAddress="01278C90"/>
           <ShowAsHex>1</ShowAsHex>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>4 Bytes</VariableType>
@@ -412,7 +412,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>4886</ID>
           <Description>"Autopilot2 (X,Y,ID)"</Description>
-          <LastState Value="000000D9" RealAddress="00E5EE50"/>
+          <LastState Value="000002A6" RealAddress="012358AC"/>
           <ShowAsHex>1</ShowAsHex>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>4 Bytes</VariableType>
@@ -446,7 +446,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>4854</ID>
           <Description>"BG Rendering Base (-4 from Static Address after scan)"</Description>
-          <LastState Value="005D58F8" RealAddress="00E5ECB8"/>
+          <LastState Value="00000001" RealAddress="0119BCA8"/>
           <ShowAsHex>1</ShowAsHex>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>4 Bytes</VariableType>
@@ -458,7 +458,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>4877</ID>
           <Description>"Location Base"</Description>
-          <LastState Value="000080C3" RealAddress="00EB6110"/>
+          <LastState Value="0000801C" RealAddress="011AFFF0"/>
           <ShowAsHex>1</ShowAsHex>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>4 Bytes</VariableType>
@@ -470,7 +470,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>4922</ID>
           <Description>"Danger Factor (try the bottom Static Address -MUST NOT BE IN 0DF GAL)"</Description>
-          <LastState Value="66666666" RealAddress="00EB6140"/>
+          <LastState Value="33333333" RealAddress="011B0020"/>
           <ShowAsHex>1</ShowAsHex>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>4 Bytes</VariableType>
@@ -482,7 +482,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>7918</ID>
           <Description>"HotkeyBase"</Description>
-          <LastState Value="005E1678" RealAddress="00EB6210"/>
+          <LastState Value="018453B8" RealAddress="011B00E4"/>
           <ShowAsHex>1</ShowAsHex>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>4 Bytes</VariableType>
@@ -494,7 +494,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>7922</ID>
           <Description>"SelectedWeaponID (Must have Weapon Selected)"</Description>
-          <LastState Value="0073D04D" RealAddress="00E5EE98"/>
+          <LastState Value="0096C614" RealAddress="0119BE4C"/>
           <ShowAsHex>1</ShowAsHex>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>4 Bytes</VariableType>
@@ -506,27 +506,10 @@ unregistersymbol(_playerBase)
       </CheatEntries>
     </CheatEntry>
     <CheatEntry>
-      <ID>4989</ID>
-      <Description>"== Player data"</Description>
-      <Options moHideChildren="1"/>
-      <LastState Value="" RealAddress="00000000"/>
-      <GroupHeader>1</GroupHeader>
-      <CheatEntries>
-        <CheatEntry>
-          <ID>4988</ID>
-          <Description>"Credits"</Description>
-          <LastState Value="3045373303" RealAddress="00E5EEB0"/>
-          <ShowAsSigned>0</ShowAsSigned>
-          <VariableType>8 Bytes</VariableType>
-          <Address>"Star Sonata.exe"+6AEEB0</Address>
-        </CheatEntry>
-      </CheatEntries>
-    </CheatEntry>
-    <CheatEntry>
       <ID>32</ID>
       <Description>"== Player"</Description>
       <Options moHideChildren="1" moAllowManualCollapseAndExpand="1"/>
-      <LastState Value="" RealAddress="2B5A9FC8"/>
+      <LastState Value="" Activated="1" RealAddress="2A699268"/>
       <ShowAsHex>1</ShowAsHex>
       <ShowAsSigned>0</ShowAsSigned>
       <GroupHeader>1</GroupHeader>
@@ -536,9 +519,17 @@ unregistersymbol(_playerBase)
       </Offsets>
       <CheatEntries>
         <CheatEntry>
+          <ID>4988</ID>
+          <Description>"Credits"</Description>
+          <LastState Value="7453348616" RealAddress="0119BE60"/>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>8 Bytes</VariableType>
+          <Address>"Star Sonata.exe"+69BE60</Address>
+        </CheatEntry>
+        <CheatEntry>
           <ID>31</ID>
           <Description>"Pointer"</Description>
-          <LastState Value="2B5A9FC8" RealAddress="00E5EE40"/>
+          <LastState Value="2A699268" RealAddress="0119BE10"/>
           <ShowAsHex>1</ShowAsHex>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>4 Bytes</VariableType>
@@ -547,7 +538,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>43</ID>
           <Description>"Name"</Description>
-          <LastState RealAddress="2B5AA22C"/>
+          <LastState RealAddress="2A6994CC"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>String</VariableType>
           <Length>20</Length>
@@ -577,7 +568,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>73</ID>
           <Description>"Shield"</Description>
-          <LastState Value="1009086.77" RealAddress="2B5AA500"/>
+          <LastState Value="0" RealAddress="2A6997A0"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>Double</VariableType>
           <Address>_playerBase</Address>
@@ -588,7 +579,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>123</ID>
           <Description>"Shield max"</Description>
-          <LastState Value="1009086" RealAddress="2B5AA548"/>
+          <LastState Value="0" RealAddress="2A6997E8"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>Double</VariableType>
           <Address>_playerBase</Address>
@@ -599,7 +590,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>33</ID>
           <Description>"Energy"</Description>
-          <LastState Value="136547" RealAddress="2B5AA508"/>
+          <LastState Value="336302.975" RealAddress="2A6997A8"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>Double</VariableType>
           <Address>_playerBase</Address>
@@ -610,7 +601,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>122</ID>
           <Description>"Energy max"</Description>
-          <LastState Value="136547" RealAddress="2B5AA554"/>
+          <LastState Value="1091864248" RealAddress="2A6997F4"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>4 Bytes</VariableType>
           <Address>_playerBase</Address>
@@ -621,7 +612,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>120</ID>
           <Description>"Rotation"</Description>
-          <LastState Value="3.64504861831665" RealAddress="2B5AA2C0"/>
+          <LastState Value="0" RealAddress="2A699560"/>
           <ShowAsSigned>1</ShowAsSigned>
           <VariableType>Double</VariableType>
           <Address>_playerBase</Address>
@@ -632,7 +623,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>121</ID>
           <Description>"Rotation2"</Description>
-          <LastState Value="2.45218408363464E198" RealAddress="2B5AA0E0"/>
+          <LastState Value="0" RealAddress="2A699380"/>
           <ShowAsSigned>1</ShowAsSigned>
           <VariableType>Double</VariableType>
           <Address>_playerBase</Address>
@@ -643,7 +634,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>111</ID>
           <Description>"Team Name"</Description>
-          <LastState RealAddress="2B5AA450"/>
+          <LastState RealAddress="2A6996F0"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>String</VariableType>
           <Length>20</Length>
@@ -658,7 +649,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>112</ID>
           <Description>"Ship Name"</Description>
-          <LastState RealAddress="2B5AA854"/>
+          <LastState RealAddress="2A699AF4"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>String</VariableType>
           <Length>30</Length>
@@ -673,7 +664,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>109</ID>
           <Description>"Ship Type"</Description>
-          <LastState RealAddress="2B5AA86C"/>
+          <LastState RealAddress="2A699B0C"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>String</VariableType>
           <Length>30</Length>
@@ -688,7 +679,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>4918</ID>
           <Description>"Ship Alias"</Description>
-          <LastState RealAddress="2B5AA804"/>
+          <LastState RealAddress="2A699AA4"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>String</VariableType>
           <Length>30</Length>
@@ -703,7 +694,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>110</ID>
           <Description>"Posx"</Description>
-          <LastState Value="217" RealAddress="2B5AA250"/>
+          <LastState Value="853" RealAddress="2A6994F0"/>
           <ShowAsSigned>1</ShowAsSigned>
           <VariableType>Double</VariableType>
           <Address>_playerBase</Address>
@@ -714,7 +705,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>130</ID>
           <Description>"Posx2"</Description>
-          <LastState Value="217" RealAddress="2B5AA298"/>
+          <LastState Value="1" RealAddress="2A699538"/>
           <ShowAsSigned>1</ShowAsSigned>
           <VariableType>Double</VariableType>
           <Address>_playerBase</Address>
@@ -725,7 +716,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>131</ID>
           <Description>"Posy"</Description>
-          <LastState Value="2332" RealAddress="2B5AA258"/>
+          <LastState Value="-244" RealAddress="2A6994F8"/>
           <ShowAsSigned>1</ShowAsSigned>
           <VariableType>Double</VariableType>
           <Address>_playerBase</Address>
@@ -736,7 +727,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>105</ID>
           <Description>"Posy2"</Description>
-          <LastState Value="2332" RealAddress="2B5AA2A0"/>
+          <LastState Value="853" RealAddress="2A699540"/>
           <ShowAsSigned>1</ShowAsSigned>
           <VariableType>Double</VariableType>
           <Address>_playerBase</Address>
@@ -747,7 +738,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>106</ID>
           <Description>"Move Vector x"</Description>
-          <LastState Value="0" RealAddress="2B5AA2A8"/>
+          <LastState Value="-244" RealAddress="2A699548"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>Double</VariableType>
           <Address>_playerBase</Address>
@@ -758,7 +749,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>5034</ID>
           <Description>"Move Vector y"</Description>
-          <LastState Value="0" RealAddress="2B5AA2B0"/>
+          <LastState Value="0" RealAddress="2A699550"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>Double</VariableType>
           <Address>_playerBase</Address>
@@ -769,7 +760,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>132</ID>
           <Description>"Speed"</Description>
-          <LastState Value="0" RealAddress="2B5AA2B8"/>
+          <LastState Value="0" RealAddress="2A699558"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>Double</VariableType>
           <Address>_playerBase</Address>
@@ -780,7 +771,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>102</ID>
           <Description>"Max Speed"</Description>
-          <LastState Value="0.107372025" RealAddress="2B5AA8D8"/>
+          <LastState Value="8.83061512801569E-317" RealAddress="2A699B78"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>Double</VariableType>
           <Address>_playerBase</Address>
@@ -791,7 +782,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>133</ID>
           <Description>"Is Visible"</Description>
-          <LastState Value="0" RealAddress="2B5AA0B0"/>
+          <LastState Value="0" RealAddress="2A699350"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>Byte</VariableType>
           <Address>_playerBase</Address>
@@ -802,7 +793,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>4915</ID>
           <Description>"Is Visible2"</Description>
-          <LastState Value="1" RealAddress="2B5AA104"/>
+          <LastState Value="1" RealAddress="2A6993A4"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>Byte</VariableType>
           <Address>_playerBase</Address>
@@ -813,7 +804,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>116</ID>
           <Description>"ISTRACTORED (last bit)"</Description>
-          <LastState Value="1001000" RealAddress="2B5AA141"/>
+          <LastState Value="" RealAddress="2A6993E1"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>Binary</VariableType>
           <BitStart>0</BitStart>
@@ -827,7 +818,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>5039</ID>
           <Description>"ISTRACTORED (last bit)"</Description>
-          <LastState Value="" RealAddress="2B5AA158"/>
+          <LastState Value="" RealAddress="2A6993F8"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>Binary</VariableType>
           <BitStart>0</BitStart>
@@ -841,7 +832,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>115</ID>
           <Description>"Statis Type"</Description>
-          <LastState Value="0" RealAddress="2B5AA49B"/>
+          <LastState Value="0" RealAddress="2A69973B"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>Byte</VariableType>
           <Address>_playerBase</Address>
@@ -852,7 +843,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>114</ID>
           <Description>"Size"</Description>
-          <LastState Value="355" RealAddress="2B5AA2D2"/>
+          <LastState Value="0" RealAddress="2A699572"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>2 Bytes</VariableType>
           <Address>_playerBase</Address>
@@ -863,7 +854,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>113</ID>
           <Description>"Level"</Description>
-          <LastState Value="1596" RealAddress="2B5AA844"/>
+          <LastState Value="1072603070" RealAddress="2A699AE4"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>4 Bytes</VariableType>
           <Address>_playerBase</Address>
@@ -874,7 +865,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>134</ID>
           <Description>"Hull Used"</Description>
-          <LastState Value="3313" RealAddress="2B5AA420"/>
+          <LastState Value="714193056" RealAddress="2A6996C0"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>4 Bytes</VariableType>
           <Address>_playerBase</Address>
@@ -885,7 +876,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>135</ID>
           <Description>"Hull Max"</Description>
-          <LastState Value="4772" RealAddress="2B5AA550"/>
+          <LastState Value="0" RealAddress="2A6997F0"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>4 Bytes</VariableType>
           <Address>_playerBase</Address>
@@ -896,7 +887,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>136</ID>
           <Description>"Drone Level"</Description>
-          <LastState Value="1202590843" RealAddress="2B5AA8C8"/>
+          <LastState Value="0" RealAddress="2A699B68"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>4 Bytes</VariableType>
           <Address>_playerBase</Address>
@@ -907,7 +898,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>137</ID>
           <Description>"Owner"</Description>
-          <LastState RealAddress="2B5AA8CC"/>
+          <LastState RealAddress="2A699B6C"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>String</VariableType>
           <Length>20</Length>
@@ -922,7 +913,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>4990</ID>
           <Description>"Inventory"</Description>
-          <LastState Value="1C74CF70" RealAddress="2B5AA418"/>
+          <LastState Value="010E7D8C" RealAddress="2A6996B8"/>
           <ShowAsHex>1</ShowAsHex>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>4 Bytes</VariableType>
@@ -945,7 +936,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>40</ID>
           <Description>"First object in list"</Description>
-          <LastState Value="28DB4D30" RealAddress="00F27B24"/>
+          <LastState Value="3F0A48AE" RealAddress="01277B24"/>
           <ShowAsHex>1</ShowAsHex>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>4 Bytes</VariableType>
@@ -954,7 +945,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>44</ID>
           <Description>"Pointer"</Description>
-          <LastState Value="2AF96A08" RealAddress="28DB4D30"/>
           <ShowAsHex>1</ShowAsHex>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>4 Bytes</VariableType>
@@ -966,7 +956,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>41</ID>
           <Description>"Name"</Description>
-          <LastState RealAddress="2AF96C6C"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>String</VariableType>
           <Length>16</Length>
@@ -982,7 +971,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>42</ID>
           <Description>"Name(ptr)"</Description>
-          <LastState RealAddress="26B918D8"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>String</VariableType>
           <Length>30</Length>
@@ -1010,7 +998,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>100</ID>
           <Description>"Selected target ID 1"</Description>
-          <LastState Value="0000AF8F" RealAddress="00E5EED0"/>
+          <LastState Value="00000000" RealAddress="011AEED0"/>
           <ShowAsHex>1</ShowAsHex>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>4 Bytes</VariableType>
@@ -1019,7 +1007,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>58</ID>
           <Description>"Selected target ID 2 (Useless)"</Description>
-          <LastState Value="45414040" RealAddress="00E49E64"/>
+          <LastState Value="56413F2E" RealAddress="01199E64"/>
           <ShowAsHex>1</ShowAsHex>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>4 Bytes</VariableType>
@@ -1029,7 +1017,7 @@ unregistersymbol(_playerBase)
           <ID>61</ID>
           <Description>"Selected target data?"</Description>
           <Options moHideChildren="1"/>
-          <LastState Value="" RealAddress="2B5A9FC8"/>
+          <LastState Value="" RealAddress="00067267"/>
           <ShowAsHex>1</ShowAsHex>
           <ShowAsSigned>0</ShowAsSigned>
           <GroupHeader>1</GroupHeader>
@@ -1041,7 +1029,6 @@ unregistersymbol(_playerBase)
             <CheatEntry>
               <ID>62</ID>
               <Description>"Selected target type"</Description>
-              <LastState Value="1FAC" RealAddress="2B5A9FD0"/>
               <ShowAsHex>1</ShowAsHex>
               <ShowAsSigned>0</ShowAsSigned>
               <VariableType>2 Bytes</VariableType>
@@ -1053,7 +1040,6 @@ unregistersymbol(_playerBase)
             <CheatEntry>
               <ID>101</ID>
               <Description>"Selected target ID"</Description>
-              <LastState Value="090D0B9E" RealAddress="2B5A9FE4"/>
               <ShowAsHex>1</ShowAsHex>
               <ShowAsSigned>0</ShowAsSigned>
               <VariableType>4 Bytes</VariableType>
@@ -1065,7 +1051,6 @@ unregistersymbol(_playerBase)
             <CheatEntry>
               <ID>77</ID>
               <Description>"Selected target name"</Description>
-              <LastState RealAddress="2B5AA22C"/>
               <ShowAsSigned>0</ShowAsSigned>
               <VariableType>String</VariableType>
               <Length>10</Length>
@@ -1095,7 +1080,6 @@ unregistersymbol(_playerBase)
             <CheatEntry>
               <ID>81</ID>
               <Description>"Selected target posx"</Description>
-              <LastState Value="217" RealAddress="2B5AA250"/>
               <ShowAsSigned>0</ShowAsSigned>
               <VariableType>Double</VariableType>
               <Address>_selectedTargetData</Address>
@@ -1106,7 +1090,6 @@ unregistersymbol(_playerBase)
             <CheatEntry>
               <ID>82</ID>
               <Description>"Selected target posy"</Description>
-              <LastState Value="2332" RealAddress="2B5AA258"/>
               <ShowAsSigned>0</ShowAsSigned>
               <VariableType>Double</VariableType>
               <Address>_selectedTargetData</Address>
@@ -1117,7 +1100,6 @@ unregistersymbol(_playerBase)
             <CheatEntry>
               <ID>5035</ID>
               <Description>"Selected target velocity x"</Description>
-              <LastState Value="0" RealAddress="2B5AA2A8"/>
               <ShowAsSigned>0</ShowAsSigned>
               <VariableType>Double</VariableType>
               <Address>_selectedTargetData</Address>
@@ -1128,7 +1110,6 @@ unregistersymbol(_playerBase)
             <CheatEntry>
               <ID>5036</ID>
               <Description>"Selected target velocity y"</Description>
-              <LastState Value="0" RealAddress="2B5AA2B0"/>
               <ShowAsSigned>0</ShowAsSigned>
               <VariableType>Double</VariableType>
               <Address>_selectedTargetData</Address>
@@ -1139,7 +1120,6 @@ unregistersymbol(_playerBase)
             <CheatEntry>
               <ID>4916</ID>
               <Description>"Selected target IsVisible"</Description>
-              <LastState Value="1" RealAddress="2B5AA0B0"/>
               <ShowAsSigned>0</ShowAsSigned>
               <VariableType>Float</VariableType>
               <Address>_selectedTargetData</Address>
@@ -1150,7 +1130,6 @@ unregistersymbol(_playerBase)
             <CheatEntry>
               <ID>4933</ID>
               <Description>"Selected target is tractored (bit)"</Description>
-              <LastState Value="1001000" RealAddress="2B5AA141"/>
               <ShowAsSigned>0</ShowAsSigned>
               <VariableType>Binary</VariableType>
               <BitStart>0</BitStart>
@@ -1164,7 +1143,6 @@ unregistersymbol(_playerBase)
             <CheatEntry>
               <ID>5038</ID>
               <Description>"Selected target is tractored (bit 2)"</Description>
-              <LastState Value="" RealAddress="2B5AA158"/>
               <ShowAsSigned>0</ShowAsSigned>
               <VariableType>Binary</VariableType>
               <BitStart>0</BitStart>
@@ -1178,7 +1156,6 @@ unregistersymbol(_playerBase)
             <CheatEntry>
               <ID>4943</ID>
               <Description>"Selected target is Warpable (bit)"</Description>
-              <LastState Value="" RealAddress="2B5AA2C8"/>
               <ShowAsSigned>0</ShowAsSigned>
               <VariableType>Binary</VariableType>
               <BitStart>0</BitStart>
@@ -1192,7 +1169,6 @@ unregistersymbol(_playerBase)
             <CheatEntry>
               <ID>4944</ID>
               <Description>"Selected target is friend (3=Friend,2=Squad,1=Enemy,0=Neutral)"</Description>
-              <LastState Value="3" RealAddress="2B5AA3F0"/>
               <ShowAsSigned>0</ShowAsSigned>
               <VariableType>Byte</VariableType>
               <Address>_selectedTargetData</Address>
@@ -1203,7 +1179,6 @@ unregistersymbol(_playerBase)
             <CheatEntry>
               <ID>4947</ID>
               <Description>"Selected target is Player 2DC"</Description>
-              <LastState Value="" RealAddress="2B5AA2A4"/>
               <ShowAsSigned>0</ShowAsSigned>
               <VariableType>Binary</VariableType>
               <BitStart>0</BitStart>
@@ -1217,7 +1192,6 @@ unregistersymbol(_playerBase)
             <CheatEntry>
               <ID>4948</ID>
               <Description>"Selected target is Player "</Description>
-              <LastState Value="" RealAddress="2B5AA338"/>
               <ShowAsSigned>0</ShowAsSigned>
               <VariableType>Binary</VariableType>
               <BitStart>0</BitStart>
@@ -1231,7 +1205,6 @@ unregistersymbol(_playerBase)
             <CheatEntry>
               <ID>7910</ID>
               <Description>"Selected target owner"</Description>
-              <LastState RealAddress="2B5AA8CC"/>
               <ShowAsSigned>0</ShowAsSigned>
               <VariableType>String</VariableType>
               <Length>8</Length>
@@ -1246,7 +1219,6 @@ unregistersymbol(_playerBase)
             <CheatEntry>
               <ID>7882</ID>
               <Description>"Stasis type"</Description>
-              <LastState Value="0" RealAddress="2B5AA49B"/>
               <ShowAsSigned>0</ShowAsSigned>
               <VariableType>Byte</VariableType>
               <Address>_selectedTargetData</Address>
@@ -1268,7 +1240,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>0</ID>
           <Description>"Autopilot on // 1 for pos, 2, for dock , 3 for gal target,6 for wormhole jump"</Description>
-          <LastState Value="0" RealAddress="00E5EE30"/>
+          <LastState Value="10" RealAddress="011AEE30"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>Byte</VariableType>
           <Address>_autopilot</Address>
@@ -1276,7 +1248,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>78</ID>
           <Description>"Autopilot Pos X"</Description>
-          <LastState Value="217" RealAddress="00E5EE50"/>
+          <LastState Value="1881284896" RealAddress="011AEE50"/>
           <ShowAsSigned>1</ShowAsSigned>
           <VariableType>4 Bytes</VariableType>
           <Address>_autopilot2</Address>
@@ -1284,7 +1256,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>79</ID>
           <Description>"Autopilot Pos Y"</Description>
-          <LastState Value="2332" RealAddress="00E5EE4C"/>
+          <LastState Value="-524173248" RealAddress="011AEE4C"/>
           <ShowAsSigned>1</ShowAsSigned>
           <VariableType>4 Bytes</VariableType>
           <Address>_autopilot2-4</Address>
@@ -1292,7 +1264,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>91</ID>
           <Description>"Autopilot Target ID"</Description>
-          <LastState Value="0000AF8F" RealAddress="00E5EE48"/>
+          <LastState Value="93929190" RealAddress="011AEE48"/>
           <ShowAsHex>1</ShowAsHex>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>4 Bytes</VariableType>
@@ -1301,7 +1273,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>4963</ID>
           <Description>"Autopilot Destination"</Description>
-          <LastState RealAddress="12AFDD10"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>String</VariableType>
           <Length>100</Length>
@@ -1335,7 +1306,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>3895</ID>
           <Description>"inventory window"</Description>
-          <LastState Value="1937BA98" RealAddress="19346B0C"/>
           <ShowAsHex>1</ShowAsHex>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>4 Bytes</VariableType>
@@ -1350,7 +1320,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>4867</ID>
           <Description>"Inventory Window Base (Scan for toggle using offsets then find base)"</Description>
-          <LastState Value="131561DC" RealAddress="00EB61A4"/>
+          <LastState Value="BFE31789" RealAddress="012061A4"/>
           <ShowAsHex>1</ShowAsHex>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>4 Bytes</VariableType>
@@ -1359,7 +1329,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>4830</ID>
           <Description>"inventory toggle"</Description>
-          <LastState Value="0" RealAddress="1937BB30"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>Byte</VariableType>
           <Address>_InventoryWindowBase</Address>
@@ -1374,7 +1343,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>4831</ID>
           <Description>"inventory x"</Description>
-          <LastState Value="587" RealAddress="1937BAD0"/>
           <ShowAsSigned>1</ShowAsSigned>
           <VariableType>2 Bytes</VariableType>
           <Address>_InventoryWindowBase</Address>
@@ -1389,7 +1357,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>4832</ID>
           <Description>"inventory y"</Description>
-          <LastState Value="265" RealAddress="1937BAD4"/>
           <ShowAsSigned>1</ShowAsSigned>
           <VariableType>2 Bytes</VariableType>
           <Address>_InventoryWindowBase</Address>
@@ -1404,7 +1371,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>3894</ID>
           <Description>"station undock button"</Description>
-          <LastState Value="16E09C40" RealAddress="16D6E948"/>
           <ShowAsHex>1</ShowAsHex>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>4 Bytes</VariableType>
@@ -1424,7 +1390,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>4853</ID>
           <Description>"itemoptions"</Description>
-          <LastState Value="19A42308" RealAddress="19AF2700"/>
           <ShowAsHex>1</ShowAsHex>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>4 Bytes</VariableType>
@@ -1441,7 +1406,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>5055</ID>
           <Description>"itemoptions toggle"</Description>
-          <LastState Value="0" RealAddress="19A423A0"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>Byte</VariableType>
           <Address>_GUIBase</Address>
@@ -1458,7 +1422,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>4815</ID>
           <Description>"itemoptions_x"</Description>
-          <LastState Value="0" RealAddress="19A42340"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>4 Bytes</VariableType>
           <Address>_GUIBase</Address>
@@ -1475,7 +1438,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>495</ID>
           <Description>"itemoptions_y"</Description>
-          <LastState Value="0" RealAddress="19A42344"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>4 Bytes</VariableType>
           <Address>_GUIBase</Address>
@@ -1492,7 +1454,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>4865</ID>
           <Description>"itemoptions list"</Description>
-          <LastState RealAddress="198BEF90"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>String</VariableType>
           <Length>200</Length>
@@ -1514,7 +1475,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>3892</ID>
           <Description>"item transfer all options toggle"</Description>
-          <LastState Value="1" RealAddress="19A3B108"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>Byte</VariableType>
           <Address>_GUIBase</Address>
@@ -1533,7 +1493,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>5058</ID>
           <Description>"item transfer options list"</Description>
-          <LastState RealAddress="198BF1F0"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>String</VariableType>
           <Length>100</Length>
@@ -1557,7 +1516,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>4817</ID>
           <Description>"item transfer options ALL x"</Description>
-          <LastState Value="0" RealAddress="19A3B0A8"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>4 Bytes</VariableType>
           <Address>_GUIBase</Address>
@@ -1576,7 +1534,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>4816</ID>
           <Description>"item transfer options ALL y"</Description>
-          <LastState Value="0" RealAddress="19A3B0AC"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>4 Bytes</VariableType>
           <Address>_GUIBase</Address>
@@ -1595,7 +1552,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>3648</ID>
           <Description>"undockbutton_x"</Description>
-          <LastState Value="1419" RealAddress="16E09C78"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>4 Bytes</VariableType>
           <Address>_GUIBase</Address>
@@ -1615,7 +1571,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>3649</ID>
           <Description>"undockbutton_y"</Description>
-          <LastState Value="738" RealAddress="16E09C7C"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>4 Bytes</VariableType>
           <Address>_GUIBase</Address>
@@ -1701,7 +1656,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>4693</ID>
           <Description>"station window"</Description>
-          <LastState Value="16E047D0" RealAddress="16F2A7FC"/>
           <ShowAsHex>1</ShowAsHex>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>4 Bytes</VariableType>
@@ -1718,7 +1672,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>4726</ID>
           <Description>"station window xpos"</Description>
-          <LastState Value="974" RealAddress="16E04808"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>4 Bytes</VariableType>
           <Address>_GUIBase</Address>
@@ -1738,7 +1691,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>4769</ID>
           <Description>"station window ypos"</Description>
-          <LastState Value="290" RealAddress="16E0480C"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>4 Bytes</VariableType>
           <Address>_GUIBase</Address>
@@ -1758,7 +1710,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>4691</ID>
           <Description>"undock button x (bottom bar)"</Description>
-          <LastState Value="1656" RealAddress="12E10310"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>4 Bytes</VariableType>
           <Address>_GUIBase</Address>
@@ -1777,7 +1728,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>7881</ID>
           <Description>"undock button x (bottom bar)"</Description>
-          <LastState Value="1079" RealAddress="12E10314"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>4 Bytes</VariableType>
           <Address>_GUIBase</Address>
@@ -1796,7 +1746,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>4979</ID>
           <Description>"Ship Info toggle"</Description>
-          <LastState Value="0" RealAddress="16AA4368"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>Byte</VariableType>
           <Address>_GUIBase</Address>
@@ -1810,7 +1759,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>4980</ID>
           <Description>"Options Toggle"</Description>
-          <LastState Value="0" RealAddress="192974F0"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>Byte</VariableType>
           <Address>_GUIBase</Address>
@@ -1825,7 +1773,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>4981</ID>
           <Description>"Class Skills Button"</Description>
-          <LastState Value="0" RealAddress="16712E10"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>Byte</VariableType>
           <Address>_GUIBase</Address>
@@ -1840,7 +1787,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>4870</ID>
           <Description>"Squad Invite Menu Toggle"</Description>
-          <LastState Value="0" RealAddress="19A40578"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>Byte</VariableType>
           <Address>_GUIBase</Address>
@@ -1857,7 +1803,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>4987</ID>
           <Description>"Squad Invite Menu Toggle"</Description>
-          <LastState Value="0" RealAddress="195B2848"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>Byte</VariableType>
           <Address>_GUIBase</Address>
@@ -1874,7 +1819,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>4982</ID>
           <Description>"Squad Invite Menu x"</Description>
-          <LastState Value="100" RealAddress="19A40518"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>4 Bytes</VariableType>
           <Address>_GUIBase</Address>
@@ -1891,7 +1835,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>4872</ID>
           <Description>"Squad Invite Menu y"</Description>
-          <LastState Value="100" RealAddress="19A4051C"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>4 Bytes</VariableType>
           <Address>_GUIBase</Address>
@@ -1908,7 +1851,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>7902</ID>
           <Description>"Trade window table"</Description>
-          <LastState Value="16C2C410" RealAddress="16DBD8B0"/>
           <ShowAsHex>1</ShowAsHex>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>4 Bytes</VariableType>
@@ -1962,7 +1904,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>151</ID>
           <Description>"Spacebar input"</Description>
-          <LastState Value="0" RealAddress="00E5EF2C"/>
+          <LastState Value="0" RealAddress="011AEF2C"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>Byte</VariableType>
           <Address>"Star Sonata.exe"+6AEF2C</Address>
@@ -1970,7 +1912,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>4932</ID>
           <Description>"Ship stopped"</Description>
-          <LastState Value="0" RealAddress="00E5EF2D"/>
+          <LastState Value="0" RealAddress="011AEF2D"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>Byte</VariableType>
           <Address>"Star Sonata.exe"+6AEF2D</Address>
@@ -1990,7 +1932,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>144</ID>
           <Description>"Selected weapon range"</Description>
-          <LastState Value="52" RealAddress="169771D0"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>Float</VariableType>
           <Address>_GUIBase</Address>
@@ -2008,7 +1949,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>152</ID>
           <Description>"Selected weapon name"</Description>
-          <LastState RealAddress="28D718D0"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>String</VariableType>
           <Length>50</Length>
@@ -2030,7 +1970,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>146</ID>
           <Description>"Selected weapon ID"</Description>
-          <LastState Value="0073D04D" RealAddress="00E5EE98"/>
+          <LastState Value="00000000" RealAddress="011AEE98"/>
           <ShowAsHex>1</ShowAsHex>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>4 Bytes</VariableType>
@@ -2051,7 +1991,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>4790</ID>
           <Description>"Current system ID"</Description>
-          <LastState Value="000080C3" RealAddress="00EB6110"/>
+          <LastState Value="30E96E25" RealAddress="01206110"/>
           <ShowAsHex>1</ShowAsHex>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>4 Bytes</VariableType>
@@ -2060,7 +2000,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>4794</ID>
           <Description>"Current system name"</Description>
-          <LastState RealAddress="00EB6114"/>
+          <LastState RealAddress="01206114"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>String</VariableType>
           <Length>15</Length>
@@ -2072,7 +2012,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>4795</ID>
           <Description>"Current system name (ptr)"</Description>
-          <LastState RealAddress="6B636959"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>String</VariableType>
           <Length>50</Length>
@@ -2087,7 +2026,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>4919</ID>
           <Description>"Danger Factor"</Description>
-          <LastState Value="1.4" RealAddress="00EB6140"/>
+          <LastState Value="-0.59477491669178" RealAddress="01206140"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>Double</VariableType>
           <Address>_DangerFactor</Address>
@@ -2095,7 +2034,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>4929</ID>
           <Description>"Universe Layer"</Description>
-          <LastState RealAddress="26B57A10"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>String</VariableType>
           <Length>100</Length>
@@ -2129,7 +2067,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>4746</ID>
           <Description>"chat messages list begin"</Description>
-          <LastState Value="28E9DC20" RealAddress="166F9E20"/>
           <ShowAsHex>1</ShowAsHex>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>4 Bytes</VariableType>
@@ -2148,7 +2085,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>4747</ID>
           <Description>"chat messages list end"</Description>
-          <LastState Value="28E9F9A8" RealAddress="166F9E24"/>
           <ShowAsHex>1</ShowAsHex>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>4 Bytes</VariableType>
@@ -2167,7 +2103,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>4748</ID>
           <Description>"first message (to validate pointer)"</Description>
-          <LastState RealAddress="26691440"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>String</VariableType>
           <Length>100</Length>
@@ -2192,7 +2127,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>4749</ID>
           <Description>"chat input structure"</Description>
-          <LastState Value="16976518" RealAddress="168F1B14"/>
           <ShowAsHex>1</ShowAsHex>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>4 Bytes</VariableType>
@@ -2210,7 +2144,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>4750</ID>
           <Description>"chat input"</Description>
-          <LastState RealAddress="16975140"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>String</VariableType>
           <Length>100</Length>
@@ -2233,7 +2166,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>4751</ID>
           <Description>"chat input max length"</Description>
-          <LastState Value="1" RealAddress="169765B8"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>4 Bytes</VariableType>
           <Address>_GUIBase</Address>
@@ -2251,7 +2183,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>4752</ID>
           <Description>"is chat open"</Description>
-          <LastState Value="0" RealAddress="169765B0"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>Byte</VariableType>
           <Address>_GUIBase</Address>
@@ -2269,7 +2200,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>266</ID>
           <Description>"chat toggle (to unstuck chat)"</Description>
-          <LastState Value="0" RealAddress="168F1D5C"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>Byte</VariableType>
           <Address>_GUIBase</Address>
@@ -2286,7 +2216,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>259</ID>
           <Description>"chat target tab ID (Grouped)"</Description>
-          <LastState Value="1517F9C0" RealAddress="12CB4AE4"/>
           <ShowAsHex>1</ShowAsHex>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>4 Bytes</VariableType>
@@ -2298,7 +2227,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>4783</ID>
           <Description>"Chat target tab name (Grouped)"</Description>
-          <LastState RealAddress="1517F9C8"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>String</VariableType>
           <Length>10</Length>
@@ -2314,7 +2242,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>257</ID>
           <Description>"Chat tabs list (Grouped)"</Description>
-          <LastState Value="14E6C050" RealAddress="12CB4A9C"/>
           <ShowAsHex>1</ShowAsHex>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>4 Bytes</VariableType>
@@ -2326,7 +2253,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>258</ID>
           <Description>"Chat tabs list first element (Grouped)"</Description>
-          <LastState RealAddress="1517FE00"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>String</VariableType>
           <Length>50</Length>
@@ -2356,7 +2282,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>4863</ID>
           <Description>"Radar On/Off"</Description>
-          <LastState Value="1" RealAddress="1697C460"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>Byte</VariableType>
           <Address>_GUIBase</Address>
@@ -2372,7 +2297,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>4871</ID>
           <Description>"BG Rendering (0=True)"</Description>
-          <LastState Value="0" RealAddress="00E5ECB0"/>
+          <LastState Value="255" RealAddress="011AECB0"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>Byte</VariableType>
           <Address>_BGRenderingBase</Address>
@@ -2380,7 +2305,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>17</ID>
           <Description>"Hotkey 0 assigned item (id1)"</Description>
-          <LastState Value="00000000" RealAddress="165D8090"/>
           <ShowAsHex>1</ShowAsHex>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>4 Bytes</VariableType>
@@ -2396,7 +2320,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>5046</ID>
           <Description>"Hotkey 0 assigned item (id2)"</Description>
-          <LastState Value="0000" RealAddress="165D808C"/>
           <ShowAsHex>1</ShowAsHex>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>2 Bytes</VariableType>
@@ -2412,7 +2335,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>5047</ID>
           <Description>"Is docked 1"</Description>
-          <LastState Value="0" RealAddress="00EB1FFC"/>
+          <LastState Value="49" RealAddress="01201FFC"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>Byte</VariableType>
           <Address>"Star Sonata.exe"+701FFC</Address>
@@ -2420,7 +2343,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>5048</ID>
           <Description>"Is docked 2"</Description>
-          <LastState Value="0" RealAddress="00EB60EC"/>
+          <LastState Value="126" RealAddress="012060EC"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>Byte</VariableType>
           <Address>"Star Sonata.exe"+7060EC</Address>
@@ -2428,7 +2351,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>5052</ID>
           <Description>"Docked at"</Description>
-          <LastState RealAddress="2BA69F08"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>String</VariableType>
           <Length>40</Length>
@@ -2447,7 +2369,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>7906</ID>
           <Description>"is Logged on 1"</Description>
-          <LastState Value="1" RealAddress="00EB2008"/>
+          <LastState Value="199" RealAddress="01202008"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>Byte</VariableType>
           <Address>"Star Sonata.exe"+702008</Address>
@@ -2455,7 +2377,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>1</ID>
           <Description>"is Logged on 2"</Description>
-          <LastState Value="1" RealAddress="00EB664C"/>
+          <LastState Value="88" RealAddress="0120664C"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>Byte</VariableType>
           <Address>"Star Sonata.exe"+70664C</Address>
@@ -2463,7 +2385,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>2</ID>
           <Description>"Is character Selected"</Description>
-          <LastState Value="1" RealAddress="00EB6234"/>
+          <LastState Value="50" RealAddress="01206234"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>Byte</VariableType>
           <Address>"Star Sonata.exe"+706234</Address>
@@ -2471,7 +2393,7 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>7923</ID>
           <Description>"Selected character"</Description>
-          <LastState RealAddress="00E3192C"/>
+          <LastState RealAddress="0118192C"/>
           <VariableType>String</VariableType>
           <Length>8</Length>
           <Unicode>0</Unicode>
@@ -2482,7 +2404,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>7936</ID>
           <Description>"character selection window"</Description>
-          <LastState Value="13150158" RealAddress="19675350"/>
           <ShowAsHex>1</ShowAsHex>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>4 Bytes</VariableType>
@@ -2509,7 +2430,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>4757</ID>
           <Description>"Toggle Hud"</Description>
-          <LastState Value="1" RealAddress="131501F0"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>Byte</VariableType>
           <Address>_GUIBase</Address>
@@ -2527,7 +2447,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>4758</ID>
           <Description>"Ship Info"</Description>
-          <LastState Value="0" RealAddress="16AA4368"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>Byte</VariableType>
           <Address>_GUIBase</Address>
@@ -2541,7 +2460,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>4759</ID>
           <Description>"Options"</Description>
-          <LastState Value="0" RealAddress="192974F0"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>Byte</VariableType>
           <Address>_GUIBase</Address>
@@ -2556,7 +2474,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>4760</ID>
           <Description>"Weapon List - First in GUI List"</Description>
-          <LastState Value="0" RealAddress="19A3CF30"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>Byte</VariableType>
           <Address>_GUIBase</Address>
@@ -2576,7 +2493,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>4762</ID>
           <Description>"Class Skills Button"</Description>
-          <LastState Value="0" RealAddress="16712E10"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>Byte</VariableType>
           <Address>_GUIBase</Address>
@@ -2591,7 +2507,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>4764</ID>
           <Description>"Trade Menu?"</Description>
-          <LastState Value="0" RealAddress="1927FF00"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>Byte</VariableType>
           <Address>_GUIBase</Address>
@@ -2608,7 +2523,6 @@ unregistersymbol(_playerBase)
         <CheatEntry>
           <ID>4766</ID>
           <Description>"Top Bar"</Description>
-          <LastState Value="1" RealAddress="1687F610"/>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>Byte</VariableType>
           <Address>_GUIBase</Address>
@@ -2622,6 +2536,21 @@ unregistersymbol(_playerBase)
           </Offsets>
         </CheatEntry>
       </CheatEntries>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>7937</ID>
+      <Description>"No description"</Description>
+      <LastState Value="2A699268" RealAddress="0119BE10"/>
+      <ShowAsHex>1</ShowAsHex>
+      <VariableType>4 Bytes</VariableType>
+      <Address>"Star Sonata.exe"+69BE10</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>7938</ID>
+      <Description>"No description"</Description>
+      <LastState Value="1" RealAddress="0119BCA8"/>
+      <VariableType>Byte</VariableType>
+      <Address>"Star Sonata.exe"+69BCA8</Address>
     </CheatEntry>
   </CheatEntries>
   <UserdefinedSymbols/>
@@ -36625,6 +36554,7 @@ unregistersymbol(_playerBase)
           </Structure>
         </Element>
         <Element Offset="8" Vartype="String" Bytesize="6" OffsetHex="00000008" DisplayMethod="unsigned integer"/>
+        <Element Offset="12" Vartype="Pointer" Bytesize="4" OffsetHex="0000000C" DisplayMethod="unsigned integer"/>
         <Element Offset="12" Vartype="Pointer" Bytesize="4" OffsetHex="0000000C" DisplayMethod="unsigned integer">
           <Structure Name="Autocreated from 16881738" AutoFill="0" AutoCreate="1" DefaultHex="0" AutoDestroy="0" DoNotSaveLocal="0" RLECompression="1" AutoCreateStructsize="4096">
             <Elements>
@@ -37037,7 +36967,6 @@ unregistersymbol(_playerBase)
             </Elements>
           </Structure>
         </Element>
-        <Element Offset="12" Vartype="Pointer" Bytesize="4" OffsetHex="0000000C" DisplayMethod="unsigned integer"/>
         <Element Offset="14" Vartype="Byte" Bytesize="1" RLECount="2" OffsetHex="0000000E" DisplayMethod="unsigned integer"/>
         <Element Offset="16" Vartype="4 Bytes" Bytesize="4" RLECount="2" OffsetHex="00000010" DisplayMethod="unsigned integer"/>
         <Element Offset="24" Vartype="Pointer" Bytesize="4" OffsetHex="00000018" DisplayMethod="unsigned integer">
@@ -112953,7 +112882,7 @@ unregistersymbol(_playerBase)
                         </Elements>
                       </Structure>
                     </Element>
-                    <Element Offset="12" Vartype="Pointer" Bytesize="4" RLECount="2" OffsetHex="0000000C" DisplayMethod="unsigned integer"/>
+                    <Element Offset="12" Vartype="Pointer" Bytesize="4" RLECount="3" OffsetHex="0000000C" DisplayMethod="unsigned integer"/>
                     <Element Offset="20" Vartype="Pointer" Bytesize="4" OffsetHex="00000014" DisplayMethod="unsigned integer">
                       <Structure Name="Autocreated from 00CC6EB4" AutoFill="0" AutoCreate="1" DefaultHex="0" AutoDestroy="0" DoNotSaveLocal="0" RLECompression="1" AutoCreateStructsize="4096">
                         <Elements>
@@ -113023,7 +112952,7 @@ unregistersymbol(_playerBase)
                         </Elements>
                       </Structure>
                     </Element>
-                    <Element Offset="20" Vartype="Pointer" Bytesize="4" RLECount="3" OffsetHex="00000014" DisplayMethod="unsigned integer"/>
+                    <Element Offset="24" Vartype="Pointer" Bytesize="4" RLECount="2" OffsetHex="00000018" DisplayMethod="unsigned integer"/>
                     <Element Offset="32" Vartype="Pointer" Bytesize="4" OffsetHex="00000020" DisplayMethod="unsigned integer">
                       <Structure Name="Autocreated from 155BD8B8" AutoFill="0" AutoCreate="1" DefaultHex="0" AutoDestroy="0" DoNotSaveLocal="0" RLECompression="1" AutoCreateStructsize="4096">
                         <Elements>

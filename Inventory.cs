@@ -14,7 +14,7 @@
                 updateCooldown = Program.time + updateInterval;
 
                 inventoryAddress = (nint)bot!.memory.Read<uint>(bot.playerEntity.baseAddress + Memory.Offsets.entity_inventory);
-                var allItems = bot.memory.ReadList1(inventoryAddress);
+                var allItems = bot.memory.ReadList(inventoryAddress);
                 items.Clear();
                 foreach(var item in allItems) {
                     var newItem = new Item();

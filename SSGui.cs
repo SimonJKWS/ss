@@ -15,6 +15,8 @@ namespace ssbot_6_cs {
         public List<SSGuiElement> children = new();
         public nint owner;
 
+        private static long guiScanCooldown;
+
         // 0xC - controls under this?
         // 0x24 - controls that owns this?
         // 0x614 - ?
@@ -53,6 +55,8 @@ namespace ssbot_6_cs {
         }
 
         public SSGuiElement FindChildByName(Memory memory, string dialogName, int depth) {
+            if(Program.time < guiScanCooldown) return null;
+            guiScanCooldown = Program.time + 3000;
             if(depth == 0) return null;
             GetChildren(memory);
             int a = 0;
@@ -65,6 +69,8 @@ namespace ssbot_6_cs {
             return null;
         }
         public SSGuiElement FindChildByText(Memory memory, string text, int depth) {
+            if(Program.time < guiScanCooldown) return null;
+            guiScanCooldown = Program.time + 3000;
             if(depth == 0) return null;
             GetChildren(memory);
             int a = 0;

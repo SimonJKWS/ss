@@ -31,35 +31,34 @@ namespace ssbot_6_cs {
         public const int INVENTORY_WINDOW_BASE = 0x006B0084;
         // == Main ==
         public MemoryAddress playerData = new(0x69BE10, 0x0);
-        public MemoryAddress credits = new(0x6AEEB0, 0x0);
-        public MemoryAddress renderState = new(0x69BCA0, 0x0);
-        public MemoryAddress isDocked = new(0x701FFC, 0x0);
-        public MemoryAddress dockedAt = new(0x00681814, new List<int> { 0x0, 0x8, 0x4, 0x9C }, 0x0);
+        public MemoryAddress credits = new(0x69BE60, 0x0);
+        public MemoryAddress renderState = new(0x69BCA8, 0x0);
+        public MemoryAddress isDocked = new(0x7357EB, 0x0);
+        public MemoryAddress dockedAt = new(0x0066E7D4, new List<int> { 0x0, 0x8, 0x4, 0x9C }, 0x0);
         public MemoryAddress guiStart = new(GUI_BASE, new List<int> { 0x38, 0x20 }, 0x0);
         public MemoryAddress gui2Start = new(GUI_BASE, new List<int> { 0x40, 0x8, 0x14 }, 0x0);
-
-        public MemoryAddress isLoggedOn = new(0x6B050C, 0x0);
-        public MemoryAddress isCharacterSelected = new(0x69BE64, 0x0);
+        public MemoryAddress isLoggedOn = new(0x6ABF48, 0x0);
+        public MemoryAddress isCharacterSelected = new(0x6B0108, 0x0);
         public MemoryAddress selectedCharacter = new(0x66E91C, 0x0);
         // == Objects ==
         public MemoryAddress object_list_first = new(0x7206D0, 0x0);
-        public MemoryAddress object_list_last = new(0x7206D04 + 0x4, 0x0);
+        public MemoryAddress object_list_last = new(0x7206D0 + 0x4, 0x0);
         // == Target ==
-        public MemoryAddress selectedTarget1 = new(0x6AEED0, 0x0);
-        public MemoryAddress selectedTarget2 = new(0x6AEED0, 0x0);
+        public MemoryAddress selectedTarget1 = new(0x69BE74, 0x0);
+        public MemoryAddress selectedTarget2 = new(0x69BE74, 0x0);
         // == Weapon ==
         public MemoryAddress selectedWeaponRange = new(GUI_BASE, new List<int> { 0x38, 0x4, 0x0, 0x4, 0x20, 0xC, 0xC, 0x640 }, 0x0);
-        public MemoryAddress selectedWeaponID = new(0x69BE4C, 0x0);
+        public MemoryAddress selectedWeaponID = new(0x0096C618, 0x0);
         // == Autopilot ==
-        public MemoryAddress autopilotOn = new(0x69BE00, 0x0);
+        public MemoryAddress autopilotOn = new(0x6AEE30, 0x0);
         public MemoryAddress autopilotPosX = new(0x7358AC + 0x0, 0x0);
         public MemoryAddress autopilotPosY = new(0x7358AC - 0x4, 0x0);
         public MemoryAddress autopilotTargetEntityID = new(0x7358AC - 8, 0x0);
         // == Input ==
-        public MemoryAddress hotkey0itemID1 = new(0x706210, new List<int> { 0x4, 0, 0x8, 0, 0x18 }, 0x0);
-        public MemoryAddress hotkey0itemID2 = new(0x706210, new List<int> { 0x4, 0, 0x8, 0, 0x14 }, 0x0);
-        public MemoryAddress input_spacebar = new(0x6AEF2C, 0x0);
-        public MemoryAddress input_shipStopped = new(0x6AEF2D, 0x0);
+        public MemoryAddress hotkey0itemID1 = new(0x006B00E4, new List<int> { 0x4, 0, 0x8, 0, 0x18 }, 0x0);
+        public MemoryAddress hotkey0itemID2 = new(0x006B00E4, new List<int> { 0x4, 0, 0x8, 0, 0x14 }, 0x0);
+        public MemoryAddress input_spacebar = new(0x69BE90, 0x0);
+        public MemoryAddress input_shipStopped = new(0x7357EA, 0x0);
         // == Chat ==
         public MemoryAddress chatMessageListBegin = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x8, 0xC, 0, 0x570, 0x10 }, 0);
         public MemoryAddress chatMessageListEnd = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x8, 0xC, 0, 0x570, 0x14 }, 0);
@@ -91,41 +90,41 @@ namespace ssbot_6_cs {
             public const int entity_type = 0x8;
             public const int entity_id = 0x1C;
             public const int entity_name = 0x264;
-            public const int entity_teamname = 0x488;
-            public const int entity_shipname = 0x88C;
-            public const int entity_shiptype = 0x8A4;
+            public const int entity_teamname = 0x488 + 0x8;
+            public const int entity_shipname = 0x88C + 0x8;
+            public const int entity_shiptype = 0x8A4 + 0x8;
 
             public const int entity_posx = 0x288;
-            public const int entity_posx2 = 0x2D0;
-            public const int entity_posy = 0x290;
-            public const int entity_posy2 = 0x2D8;
-            public const int entity_velocityx = 0x2E0;
+            public const int entity_posx2 = 0x2D0 + 0x8;
+            public const int entity_posy = 0x290 + 0x8;
+            public const int entity_posy2 = 0x2D8 + 0x8;
+            public const int entity_velocityx = 0x2E0 + 0x8;
             public const int entity_velocityy = 0x2E0 + 0x8;
-            public const int entity_rotation = 0x2F8;
+            public const int entity_rotation = 0x2F8 + 0x8;
             public const int entity_rotation2 = 0x110;
-            public const int entity_speed = 0x2F0;
-            public const int entity_speedMax = 0x910;
+            public const int entity_speed = 0x2F0 + 0x8;
+            public const int entity_speedMax = 0x910 + 0x8;
 
             public const int entity_isVisible = 0xE8;
             public const int entity_isTractored = 0x190;
-            public const int entity_stasisType = 0x4DB;
+            public const int entity_stasisType = 0x4DB + 0x8;
 
-            public const int entity_inventory = 0x450;
-            public const int entity_size = 0x30A;
-            public const int entity_hullUsed = 0x458;
-            public const int entity_hullMax = 0x588;
+            public const int entity_inventory = 0x450 + 0x8;
+            public const int entity_size = 0x30A + 0x8;
+            public const int entity_hullUsed = 0x458 + 0x8;
+            public const int entity_hullMax = 0x588 + 0x8;
 
-            public const int entity_level = 0x87C;
-            public const int entity_droneLevel = 0x900;
-            public const int entity_owner = 0x904;
+            public const int entity_level = 0x87C + 0x8;
+            public const int entity_droneLevel = 0x900 + 0x8;
+            public const int entity_owner = 0x904 + 0x8;
 
-            public const int entity_shield = 0x538;
-            public const int entity_shieldRegen = 0x480;
-            public const int entity_shieldMax = 0x580;
+            public const int entity_shield = 0x538 + 0x8;
+            public const int entity_shieldRegen = 0x480 + 0x8;
+            public const int entity_shieldMax = 0x580 + 0x8;
 
-            public const int entity_energy = 0x540;
-            public const int entity_energyRegen = 0x478;
-            public const int entity_energyMax = 0x58C;
+            public const int entity_energy = 0x540 + 0x8;
+            public const int entity_energyRegen = 0x478 + 0x8;
+            public const int entity_energyMax = 0x58C + 0x8;
             // === Chat
             public const int chat_tab = 0x0;
             public const int chat_message = 0x18;
@@ -297,6 +296,11 @@ namespace ssbot_6_cs {
 
             ReadProcessMemory(hProcess, (IntPtr)address, buffer, (uint)buffer.Length, out bytesRead);
 
+            //if(!success) {
+            //    int errorCode = Marshal.GetLastWin32Error();
+            //    Program.Log($"ReadProcessMemory failed with error code: {errorCode}");
+            //}
+
             GCHandle handle = GCHandle.Alloc(buffer, GCHandleType.Pinned);
             T value = (T)Marshal.PtrToStructure(handle.AddrOfPinnedObject(), typeof(T));
             handle.Free();
@@ -338,12 +342,12 @@ namespace ssbot_6_cs {
         /// </summary>
         /// <param name="listAddress"></param>
         /// <returns></returns>
-        public List<nint> ReadList1(nint listAddress) {
+        public List<nint> ReadList(nint listAddress) {
             nint listStart = (nint)Read<uint>(listAddress);
             nint listEnd = (nint)Read<uint>(listAddress + 0x4);
             nint endingItem = (nint)Read<uint>(listAddress + 0x8);
             if(listStart == 0 || listEnd == 0) {
-                throw new System.Exception("Invalid list address: " + listAddress.ToString("X"));
+                throw new System.Exception($"Invalid list address when trying to read from {listAddress.ToString("X")}: " + listAddress.ToString("X"));
                 return new();
             }
             List<nint> ret = new();

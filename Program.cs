@@ -118,7 +118,7 @@ namespace ssbot_6_cs {
             if(nCode >= 0 && wParam == (IntPtr)WM_KEYDOWN) {
                 int vkCode = Marshal.ReadInt32(lParam);
                 try {
-                    if((Keys)vkCode == Keys.F1) { // Ap to leader
+                    if((Keys)vkCode == Keys.F1) { // Ap to leader in the same location
                         var leader = AI_Assist.GetLeaderBot();
                         if(leader == null) {
                             Program.LogSpecial("Leader not found");
@@ -127,10 +127,11 @@ namespace ssbot_6_cs {
                         lock(Program.bots) {
                             foreach(var bot in Program.bots) {
                                 if(bot == leader) continue;
+                                if(bot.currentLocation != leader.currentLocation) continue;
                                 if(bot.ai is AI_Assist) bot.Autopilot(leader.playerEntity.position);
                             }
                         }
-                    } else if((Keys)vkCode == Keys.F2) { // Ap to leader's target
+                    } else if((Keys)vkCode == Keys.F2) { // Ap to leader's target in the same location
                         var leader = AI_Assist.GetLeaderBot();
                         lock(Program.bots) {
                             if(leader == null) {
@@ -145,6 +146,7 @@ namespace ssbot_6_cs {
 
                             foreach(var bot in Program.bots) {
                                 if(bot == leader) continue;
+                                if(bot.currentLocation != leader.currentLocation) continue;
                                 if(bot.ai is AI_Assist) bot.Autopilot(leadersTarget.position);
                             }
                         }
@@ -190,9 +192,16 @@ namespace ssbot_6_cs {
 
                     } else if((Keys)vkCode == Keys.F9) {
 
-                    } else if((Keys)vkCode == Keys.F10) { // Stop all ships
+                    } else if((Keys)vkCode == Keys.F10) { // Stop all ships in the same gal as leader
+                        var leader = AI_Assist.GetLeaderBot();
+                        if(leader == null) {
+                            Program.LogSpecial("Leader not found");
+                            goto ret;
+                        }
                         lock(Program.bots) {
                             foreach(var bot in bots) {
+                                if(bot == leader) continue;
+                                if(bot.currentLocation != leader.currentLocation) continue;
                                 bot.StopShip();
                                 bot.forceMoveToGalaxy = "";
                             }

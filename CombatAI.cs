@@ -169,7 +169,7 @@ namespace ssbot_6_cs {
         public override bool Update(bool allowMovement, float maxTargetRange = 2000) {
             target = null;
             // Check fighter state
-            if(Program.time > checkFightersCooldown) {
+            if(Program.time > checkFightersCooldown && !bot.needRepair) {
                 checkFightersCooldown = Program.time + 5000;
                 int totalFightersSum = 0;
                 int totalFightersCurrent = 0;

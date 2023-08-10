@@ -161,7 +161,7 @@ namespace ssbot_6_cs {
                     lock(Utils.itemPriceData) Utils.itemPriceData.Clear();
                     var address = forBot.memory.Read<int>(forBot.memory.tradeTableTradeItems);
                     var start = forBot.memory.Read<int>(address + 0x890);
-                    var list = forBot.memory.ReadList1(start);
+                    var list = forBot.memory.ReadList(start);
 
                     string str = "";
                     string str2 = "";
@@ -229,7 +229,7 @@ namespace ssbot_6_cs {
                 contextMenu.Items.Add("Get trade items list").Click += (sender, args) => {
                     var address = forBot.memory.Read<int>(forBot.memory.tradeTableTradeItems);
                     var start = forBot.memory.Read<int>(address + 0x890);
-                    var list = forBot.memory.ReadList1(start);
+                    var list = forBot.memory.ReadList(start);
 
                     string str = "";
                     lock(Utils.itemPriceData) {
@@ -256,7 +256,7 @@ namespace ssbot_6_cs {
 
 
                         nint listAddress = forBot.memory.Read<int>(e.address + 0x890);
-                        var list = forBot.memory.ReadList1(listAddress);
+                        var list = forBot.memory.ReadList(listAddress);
                         var baseItems = new List<string>();
                         string dumpStr = "";
                         foreach(var item in list) {

@@ -1,6 +1,5 @@
 ﻿using Newtonsoft.Json;
 using System.Diagnostics;
-using System.Numerics;
 using System.Runtime.InteropServices;
 
 namespace ssbot_6_cs {
@@ -173,7 +172,7 @@ namespace ssbot_6_cs {
         public void Attach(uint processID, bool silent = false) {
             try {
                 this.processID = processID;
-                hProcess = OpenProcess(ProcessAccessFlags.All, false, (int)processID);
+                hProcess = OpenProcess(ProcessAccessFlags.VMRead | ProcessAccessFlags.VMWrite, false, (int)processID);
                 hWindow = Program.GetProcessWindow(processID);
                 memory.Attach(hProcess, processID);
                 gameChat.Initialize(memory);
@@ -311,7 +310,7 @@ namespace ssbot_6_cs {
                 }
                 nint weaponListAddress = (nint)memory.Read<uint>(memory.weaponStatList.finalAddress);
                 nint listAddress = (nint)memory.Read<uint>(weaponListAddress + 0x890);
-                var weaponList = memory.ReadList1(listAddress);
+                var weaponList = memory.ReadList(listAddress);
                 foreach(var weapon in weaponList) {
                     if(weapon == 0) continue;
                     var newWeapon = new Weapon();
@@ -323,7 +322,7 @@ namespace ssbot_6_cs {
                 if(b) {
                     SendKey((char)Keys.L);
                 }
-            }catch(System.Exception e) {
+            } catch(System.Exception e) {
                 Program.LogException(e);
             }
         }
@@ -591,7 +590,7 @@ namespace ssbot_6_cs {
                     return false;
                 }
 
-                if (playerEntity.speed > 0) StopShip();
+                if(playerEntity.speed > 0) StopShip();
                 else Unstop();
                 return false;
             }
@@ -624,8 +623,8 @@ namespace ssbot_6_cs {
         }
 
         public void GetAvailableBossScript() {
-            foreach (var bossScript in bossScripts) {
-                if (bossScript.IsAvailable()) {
+            foreach(var bossScript in bossScripts) {
+                if(bossScript.IsAvailable()) {
                     currentBossScript = bossScript;
                     currentBossScript.Start();
                     LogSpecial("Target boss script set to " + currentBossScript.name);
@@ -701,7 +700,7 @@ namespace ssbot_6_cs {
         }
 
         public void StopSilent() {
-            if (playerEntity.speed > 0) StopShip();
+            if(playerEntity.speed > 0) StopShip();
             else Unstop();
         }
         public void StopShip() {
@@ -715,9 +714,9 @@ namespace ssbot_6_cs {
         }
         private bool mtxShoot;
         public async void Shoot(bool state) {
-            if (mtxShoot) return;
+            if(mtxShoot) return;
             mtxShoot = true;
-            if (hWindow == IntPtr.Zero)
+            if(hWindow == IntPtr.Zero)
                 return;
             const int VK_SPACE = 0x20;
             if(state) {
@@ -834,7 +833,7 @@ namespace ssbot_6_cs {
                         Autopilot(ref wormhole);
                     }
                 } else {
-                    if (!weaponUsedThisFrame) TryUseSpeedUp(wormhole);
+                    if(!weaponUsedThisFrame) TryUseSpeedUp(wormhole);
                     Autopilot(ref wormhole);
                 }
             } else {
@@ -1032,50 +1031,55 @@ namespace ssbot_6_cs {
         private string repairAt = "";
         public void Repair() {
             LogAction("Repairing");
-            if(repairAt == "") {
-                UniverseMap.AstarSearch(currentLocation, gal => {
-                    if(gal.aistations > 0) {
-                        repairAt = gal.name;
-                        return false;
-                    }
-                    return true;
-                }, inaccessibleGalaxies);
-            }
-
-            if(currentLocation.name != repairAt) {
-                SetPathTo(repairAt);
-                TraversePath();
-                return;
-            } else {
-                if(!IsDocked()) {
-                    var targetBase = entityList.GetNearest(entityList.aibases, playerEntity.position, 99999999);
-                    if(targetBase == null) {
-                        LogAction("Target AI base not found");
-                        return;
-                    }
-                    LogAction("Docking at AI base for repair");
-                    DockAt(targetBase);
-                    return;
-                } else {
-                    if(GetCredits() < 1e8) {
-                        LogAction("Not enough credits for repair");
-                        FlashWindow();
-                    }
-                    // Find item in inventory with lowest durability
-                    var item = inventory.items.Find(x => x.durability < 1);
-                    if(item == null) {
-                        LogAction("No items to repair");
-                        needRepair = false;
-                        Undock();
-                    } else {
-                        var repairAll = SSGuiElement.FindByText(Program.bots[0].memory, "Repair All", 5);
-                        SSGuiElement.Click(repairAll, Program.bots[0]);
-                        Thread.Sleep(500);
-                        Program.bots[0].SendKey((char)0x0D);
-                        Thread.Sleep(500);
-                    }
+            try {
+                if(repairAt == "") {
+                    UniverseMap.AstarSearch(currentLocation, gal => {
+                        if(gal.aistations > 0) {
+                            repairAt = gal.name;
+                            return false;
+                        }
+                        return true;
+                    }, inaccessibleGalaxies);
                 }
 
+                if(currentLocation.name != repairAt) {
+                    SetPathTo(repairAt);
+                    TraversePath();
+                    return;
+                } else {
+                    if(!IsDocked()) {
+                        var targetBase = entityList.GetNearest(entityList.aibases, playerEntity.position, 99999999);
+                        if(targetBase == null) {
+                            LogAction("Target AI base not found");
+                            return;
+                        }
+                        LogAction("Docking at AI base for repair");
+                        DockAt(targetBase);
+                        return;
+                    } else {
+                        if(GetCredits() < 1e8) {
+                            LogAction("Not enough credits for repair");
+                            FlashWindow();
+                        }
+                        // Find item in inventory with lowest durability
+                        var item = inventory.items.Find(x => x.durability < 1);
+                        if(item == null) {
+                            LogAction("No items to repair");
+                            needRepair = false;
+                            Undock();
+                        } else {
+                            var repairAll = SSGuiElement.FindByName(Program.bots[0].memory, "generalButtonRepairAll", 5);
+                            if(repairAll != null) {
+                                SSGuiElement.Click(repairAll, Program.bots[0]);
+                                Thread.Sleep(500);
+                                Program.bots[0].SendKey((char)0x0D);
+                                Thread.Sleep(500);
+                            }
+                        }
+                    }
+                }
+            } catch(System.Exception e) {
+                Program.LogException(e);
             }
         }
         public void SelectWeapon(int weaponId) {
@@ -1099,7 +1103,7 @@ namespace ssbot_6_cs {
 
                     if(window.children[10].text.Contains("subscription expires")) isp2p = true;
                     List<string> characters = new();
-                    for(int i = 17; i <= 25; i+=2) {
+                    for(int i = 17; i <= 25; i += 2) {
                         // Extract text from start to \n
                         var text = window.children[i].text;
                         var index = text.IndexOf('\n');
@@ -1231,8 +1235,8 @@ namespace ssbot_6_cs {
             SetWindowText(hWindow, str);
         }
         public void Update() {
-            try {
-                while(running) {
+            while(running) {
+                try {
                     actionStack.Clear();
                     galaxyClaim?.RefreshClaim();
                     if(processID == 0) {
@@ -1258,11 +1262,13 @@ namespace ssbot_6_cs {
                     if(lastLoginState == LoginState.InGame && loginState != LoginState.InGame) {
                         onLoggedOff?.Invoke();
                         Log("Logged off");
-                    }else if(lastLoginState != LoginState.InGame && loginState == LoginState.InGame) {
+                    } else if(lastLoginState != LoginState.InGame && loginState == LoginState.InGame) {
+                        memory.UpdateAddresses();
                         onLoggedIn?.Invoke();
 
                         UpdateWeaponData();
                         Log("Logged in");
+                        Thread.Sleep(500);
                     }
                     lastLoginState = loginState;
 
@@ -1384,12 +1390,12 @@ namespace ssbot_6_cs {
                     stopwatch.Stop();
                     UpdateLabel($"{stopwatch.ElapsedMilliseconds}ms");
                     Thread.Sleep(20);
+                } catch(System.Exception e) {
+                    Program.LogException(e);
                 }
-                hasExited = true;
-                CloseHandle(hProcess);
-            } catch(System.Exception e) {
-                Program.LogException(e);
             }
+            hasExited = true;
+            CloseHandle(hProcess);
         }
         #region == mapping
         private async Task MappingTask(int systemID) {
