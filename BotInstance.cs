@@ -172,7 +172,7 @@ namespace ssbot_6_cs {
         public void Attach(uint processID, bool silent = false) {
             try {
                 this.processID = processID;
-                hProcess = OpenProcess(ProcessAccessFlags.VMRead | ProcessAccessFlags.VMWrite, false, (int)processID);
+                hProcess = OpenProcess(ProcessAccessFlags.All, false, (int)processID);
                 hWindow = Program.GetProcessWindow(processID);
                 memory.Attach(hProcess, processID);
                 gameChat.Initialize(memory);
@@ -1068,7 +1068,7 @@ namespace ssbot_6_cs {
                             needRepair = false;
                             Undock();
                         } else {
-                            var repairAll = SSGuiElement.FindByName(Program.bots[0].memory, "generalButtonRepairAll", 5);
+                            var repairAll = SSGuiElement.FindByName(Program.bots[0].memory, "generalButtonRepairAll", 4);
                             if(repairAll != null) {
                                 SSGuiElement.Click(repairAll, Program.bots[0]);
                                 Thread.Sleep(500);

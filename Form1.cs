@@ -252,7 +252,7 @@ namespace ssbot_6_cs {
                         var start = forBot.memory.Read<int>(forBot.memory.guiStart.finalAddress);
                         SSGuiElement b = new();
                         b.Read(forBot.memory, start);
-                        var e = b.FindChildByName(forBot.memory, "itemsTableBaseItems", 4);
+                        var e = SSGuiElement.FindByName(forBot.memory, "itemsTableBaseItems", 4);
 
 
                         nint listAddress = forBot.memory.Read<int>(e.address + 0x890);
