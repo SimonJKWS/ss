@@ -305,7 +305,7 @@ namespace ssbot_6_cs {
                 // Send L key
                 if(!b) {
                     await SendKey((char)Keys.L);
-                    await Task.Delay(500);
+                    await Task.Delay(1000);
                     memory.UpdateAddresses();
                 }
                 nint weaponListAddress = (nint)memory.Read<uint>(memory.weaponStatList.finalAddress);
@@ -1119,6 +1119,7 @@ namespace ssbot_6_cs {
 
                     // send key where if characterIndex is 0 then key is 1 etc
                     SendKey((char)(characterIndex + 1 + '0'));
+                    Thread.Sleep(500);
 
                     break;
                 case LoginState.InGame:
@@ -1347,6 +1348,7 @@ namespace ssbot_6_cs {
                             continue;
                         } else {
                             forceMoveToGalaxy = "";
+                            StopShip();
                         }
                     }
 

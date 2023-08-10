@@ -32,7 +32,7 @@ namespace ssbot_6_cs {
         // == Main ==
         public MemoryAddress playerData = new(0x69BE10, 0x0);
         public MemoryAddress credits = new(0x69BE60, 0x0);
-        public MemoryAddress renderState = new(0x69BCA8, 0x0);
+        public MemoryAddress renderState = new(0x69BCA0, 0x0);
         public MemoryAddress isDocked = new(0x7357EB, 0x0);
         public MemoryAddress dockedAt = new(0x0066E7D4, new List<int> { 0x0, 0x8, 0x4, 0x9C }, 0x0);
         public MemoryAddress guiStart = new(GUI_BASE, new List<int> { 0x38, 0x20 }, 0x0);
@@ -53,7 +53,7 @@ namespace ssbot_6_cs {
         public MemoryAddress autopilotOn = new(0x69BE00, 0x0);
         public MemoryAddress autopilotPosX = new(0x7358AC + 0x0, 0x0);
         public MemoryAddress autopilotPosY = new(0x7358AC - 0x4, 0x0);
-        public MemoryAddress autopilotTargetEntityID = new(0x7358AC - 8, 0x0);
+        public MemoryAddress autopilotTargetEntityID = new(0x7358AC - 0x8, 0x0);
         // == Input ==
         public MemoryAddress hotkey0itemID1 = new(0x006B00E4, new List<int> { 0x4, 0, 0x8, 0, 0x18 }, 0x0);
         public MemoryAddress hotkey0itemID2 = new(0x006B00E4, new List<int> { 0x4, 0, 0x8, 0, 0x14 }, 0x0);

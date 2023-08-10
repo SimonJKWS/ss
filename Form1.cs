@@ -322,7 +322,7 @@ namespace ssbot_6_cs {
             //    Program.Log("a");
             //}
 
-            lock(Program.bots){
+            lock(Program.bots) {
             }
         }
 
@@ -482,6 +482,15 @@ namespace ssbot_6_cs {
             } else {
                 setAiForm.SetForAll();
                 setAiForm.Show();
+            }
+        }
+
+        private void button13_Click(object sender, EventArgs e) { // Autopilot all assist to
+            lock(Program.bots) {
+                foreach(var bot in Program.bots) {
+                    if(bot.ai is not AI_Assist assistAi) continue;
+                    
+                }
             }
         }
     }

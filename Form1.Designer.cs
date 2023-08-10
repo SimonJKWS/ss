@@ -46,6 +46,7 @@
             button10 = new Button();
             button11 = new Button();
             button12 = new Button();
+            button13 = new Button();
             panel1.SuspendLayout();
             SuspendLayout();
             // 
@@ -251,6 +252,20 @@
             button12.UseVisualStyleBackColor = false;
             button12.Click += button12_Click;
             // 
+            // button13
+            // 
+            button13.BackColor = Color.DimGray;
+            button13.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            button13.FlatAppearance.CheckedBackColor = Color.White;
+            button13.ForeColor = Color.White;
+            button13.Location = new Point(1610, 630);
+            button13.Name = "button13";
+            button13.Size = new Size(158, 29);
+            button13.TabIndex = 16;
+            button13.Text = "Autopilot all assist to";
+            button13.UseVisualStyleBackColor = false;
+            button13.Click += button13_Click;
+            // 
             // BotWindow
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
@@ -258,6 +273,7 @@
             AutoScroll = true;
             BackColor = SystemColors.InactiveCaptionText;
             ClientSize = new Size(2013, 678);
+            Controls.Add(button13);
             Controls.Add(button12);
             Controls.Add(button11);
             Controls.Add(button10);
@@ -303,5 +319,6 @@
         private Button button10;
         private Button button11;
         private Button button12;
+        private Button button13;
     }
 }

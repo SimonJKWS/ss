@@ -16424,26 +16424,38 @@
     ]
   },
   {
-    "id": 0,
+    "id": 52468,
     "name": "Deep Space",
-    "layer": null,
+    "layer": "Nexus",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 0.1,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
+    "wormholes": [
+      {
+        "name": "Wormhole to Contracosta",
+        "leadsTo": "Contracosta"
+      },
+      {
+        "name": "Wormhole to Lyceum",
+        "leadsTo": "Lyceum"
+      }
+    ],
     "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
-    "moons": 0,
+    "stars": 2,
+    "planets": 2,
+    "moons": 4,
     "asteroids": 0,
-    "aistations": 0,
+    "aistations": 3,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "This wormhole cannot be entered by ships with a hull of a tech level higher than 3",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Contracosta",
+      "Wormhole to Lyceum"
+    ]
   },
   {
     "id": 33961,
@@ -66381,26 +66393,38 @@
     ]
   },
   {
-    "id": 0,
+    "id": 52685,
     "name": "Tunnels and Droppings",
-    "layer": null,
+    "layer": "Nexus",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 0.1,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
+    "wormholes": [
+      {
+        "name": "Wormhole to Refuse and Waste",
+        "leadsTo": "Refuse and Waste"
+      },
+      {
+        "name": "Rift to Pellets and Mice",
+        "leadsTo": "Pellets and Mice"
+      }
+    ],
     "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
+    "stars": 1,
+    "planets": 1,
     "moons": 0,
-    "asteroids": 0,
+    "asteroids": 45,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "This wormhole cannot be entered by players of level lower than 6",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Refuse and Waste",
+      "Rift to Pellets and Mice"
+    ]
   },
   {
     "id": 52548,
@@ -66554,6 +66578,28 @@
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "This wormhole cannot be entered by players of level lower than 16",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "Pellets and Mice",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
     "explored": false,
     "scheduledForRemap": false,
     "wormholeNames": []
