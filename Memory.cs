@@ -1,4 +1,5 @@
-﻿using System.Diagnostics;
+﻿using Newtonsoft.Json.Linq;
+using System.Diagnostics;
 using System.Runtime.InteropServices;
 using System.Text;
 
@@ -59,6 +60,7 @@ namespace ssbot_6_cs {
         public MemoryAddress hotkey0itemID2 = new(0x006B00E4, new List<int> { 0x4, 0, 0x8, 0, 0x14 }, 0x0);
         public MemoryAddress input_spacebar = new(0x69BE90, 0x0);
         public MemoryAddress input_shipStopped = new(0x7357EA, 0x0);
+        public MemoryAddress loginInput = new(0x0069BD28, new List<int> { 0x40, 0x0, 0x0, 0x4, 0x1C, 0x1CC }, 0x0);
         // == Chat ==
         public MemoryAddress chatMessageListBegin = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x8, 0xC, 0, 0x570, 0x10 }, 0);
         public MemoryAddress chatMessageListEnd = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x8, 0xC, 0, 0x570, 0x14 }, 0);
@@ -140,6 +142,7 @@ namespace ssbot_6_cs {
             dockedAt.ResolveAddress(this);
             guiStart.ResolveAddress(this);
             gui2Start.ResolveAddress(this);
+            loginInput.ResolveAddress(this);
 
             isLoggedOn.ResolveAddress(this);
             isCharacterSelected.ResolveAddress(this);
@@ -253,12 +256,6 @@ namespace ssbot_6_cs {
             ReadProcessMemory(hProcess, address, buffer, sizeof(uint), out var _);
             addressBuffer = (nint)BitConverter.ToUInt32(buffer, 0);
             ReadProcessMemory(hProcess, addressBuffer, buffer, (uint)stringLength, out var _);
-            //if(stringLength < 15) {
-            //    stringLength = stringLength;
-            //} else {
-            //    stringLength = stringLength * 2 - 2;
-            //}
-            //buffer[stringLength] = (byte)'\0';
             string ret = Encoding.Unicode.GetString(buffer, 0, stringLength - 2);
             return ret;
         }
@@ -280,7 +277,7 @@ namespace ssbot_6_cs {
             ReadProcessMemory(hProcess, address, buffer, sizeof(uint), out var _);
             addressBuffer = (nint)BitConverter.ToUInt32(buffer, 0);
             ReadProcessMemory(hProcess, addressBuffer, buffer, (uint)stringLength, out var _);
-            string ret = Encoding.ASCII.GetString(buffer, 0, stringLength-1);
+            string ret = Encoding.ASCII.GetString(buffer, 0, stringLength - 1);
             return ret;
         }
 
@@ -314,6 +311,15 @@ namespace ssbot_6_cs {
             handle.Free();
 
             WriteProcessMemory(hProcess, (IntPtr)address, buffer, (uint)buffer.Length, out _);
+        }
+
+        public void WriteWString(string str, nint address) {
+            str += '\0';
+            Write<int>(str.Length + 1, address + 0x8);
+
+            var targetAddress = ReadAddress(address);
+            byte[] buffer = Encoding.Unicode.GetBytes(str);
+            WriteProcessMemory(hProcess, targetAddress, buffer, (uint)buffer.Length, out _);
         }
 
         public Vector2 ReadVector2Float(nint address) {

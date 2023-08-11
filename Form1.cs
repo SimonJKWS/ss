@@ -1,3 +1,4 @@
+using System.Diagnostics;
 using Timer = System.Windows.Forms.Timer;
 
 namespace ssbot_6_cs {
@@ -323,6 +324,11 @@ namespace ssbot_6_cs {
             //}
 
             lock(Program.bots) {
+                //Program.bots[0].memory.WriteWString("thyra", Program.bots[0].memory.loginInput);
+                try {
+                } catch(System.Exception ex) {
+                    Program.LogException(ex);
+                }
             }
         }
 
@@ -486,10 +492,51 @@ namespace ssbot_6_cs {
         }
 
         private void button13_Click(object sender, EventArgs e) { // Autopilot all assist to
+            SingleInputForm.Prompt(SingleInputForm.Mode.SetAssistApTarget);
+        }
+
+        private void button14_Click(object sender, EventArgs e) { // Dock
             lock(Program.bots) {
                 foreach(var bot in Program.bots) {
-                    if(bot.ai is not AI_Assist assistAi) continue;
-                    
+                    if(bot.ai is not AI_Assist) continue;
+                    bot.SendKey((char)Keys.R);
+                }
+            }
+        }
+
+        private void button15_Click(object sender, EventArgs e) { // Undock
+            lock(Program.bots) {
+                foreach(var bot in Program.bots) {
+                    if(bot.ai is not AI_Assist) continue;
+                    //async void Do() {
+                    //    while(bot.IsDocked()) {
+                    //        bot.Undock();
+                    //    }
+                    //}
+                    //Do();
+                    bot.Undock();
+                }
+            }
+        }
+
+        private void button16_Click(object sender, EventArgs e) { // Open alts
+            SingleInputForm.Prompt(SingleInputForm.Mode.OpenAlts);
+        }
+
+        private void button17_Click(object sender, EventArgs e) { // Toggle autobrake
+            bool state = AI_Assist.autoBrake;
+            AI_Assist.autoBrake = !state;
+            button17.BackColor = AI_Assist.autoBrake ? Color.DarkGreen : Color.FromArgb(80, 80, 80);
+        }
+
+        private void button18_Click(object sender, EventArgs e) { // Close alts
+            lock(Program.bots) {
+                for(int i = Program.bots.Count - 1; i >= 0; i--) {
+                    var bot = Program.bots[i];
+                    bot.running = false;
+                    bot.CloseClient();
+                    statusLabels.RemoveAt(i);
+                    Program.bots.RemoveAt(i);
                 }
             }
         }

@@ -245,7 +245,7 @@
         }
         public override bool Update() {
             bool hasLoot = bot!.ScoopLoot(1000, out var moved, true);
-            bot.combatai!.Update(!moved, 10000);
+            bot.combatai!.Update(!moved, out moved, 10000);
 
             if (bot!.currentLocation!.name == "Bonnet" && bot.inventory.GetItem("Basil Bouquet") == null) {
                 return false;

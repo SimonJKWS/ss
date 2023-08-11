@@ -634,6 +634,9 @@ namespace ssbot_6_cs {
         }
         #endregion
         #region ===== Client interactions
+        public void CloseClient() {
+            PostMessage(hWindow, 0x10, 0, 0);
+        }
         public void RefreshRenderState() {
             memory.Write<byte>(0, memory.renderState.finalAddress);
         }
@@ -641,7 +644,11 @@ namespace ssbot_6_cs {
         public async Task SendKey(char key) {
             if(mtxKeys.Contains(key)) return;
 
-            mtxKeys.Add(key);
+            try {
+                mtxKeys.Add(key);
+            }catch(System.Exception e) {
+                Program.LogException(e);
+            }
             PostMessage(hWindow, WM_KEYDOWN, key, 0);
             await Task.Delay(100);
             PostMessage(hWindow, WM_KEYUP, key, 0);
@@ -736,6 +743,9 @@ namespace ssbot_6_cs {
                 isShooting = false;
             }
             mtxShoot = false;
+        }
+        public bool IsAutopilotOn() {
+            return memory.Read<byte>(memory.autopilotOn) != 0;
         }
         public void Autopilot(bool state) {
             memory.Write<bool>(state, memory.autopilotOn.finalAddress);
@@ -1029,7 +1039,7 @@ namespace ssbot_6_cs {
             }
         }
         private string repairAt = "";
-        public void Repair() {
+        public bool Repair() {
             LogAction("Repairing");
             try {
                 if(repairAt == "") {
@@ -1045,17 +1055,17 @@ namespace ssbot_6_cs {
                 if(currentLocation.name != repairAt) {
                     SetPathTo(repairAt);
                     TraversePath();
-                    return;
+                    return false;
                 } else {
                     if(!IsDocked()) {
                         var targetBase = entityList.GetNearest(entityList.aibases, playerEntity.position, 99999999);
                         if(targetBase == null) {
                             LogAction("Target AI base not found");
-                            return;
+                            return false;
                         }
                         LogAction("Docking at AI base for repair");
                         DockAt(targetBase);
-                        return;
+                        return false;
                     } else {
                         if(GetCredits() < 1e8) {
                             LogAction("Not enough credits for repair");
@@ -1067,6 +1077,8 @@ namespace ssbot_6_cs {
                             LogAction("No items to repair");
                             needRepair = false;
                             Undock();
+                            Thread.Sleep(500);
+                            return true;
                         } else {
                             var repairAll = SSGuiElement.FindByName(Program.bots[0].memory, "generalButtonRepairAll", 4);
                             if(repairAll != null) {
@@ -1074,6 +1086,7 @@ namespace ssbot_6_cs {
                                 Thread.Sleep(500);
                                 Program.bots[0].SendKey((char)0x0D);
                                 Thread.Sleep(500);
+                                return true;
                             }
                         }
                     }
@@ -1081,6 +1094,7 @@ namespace ssbot_6_cs {
             } catch(System.Exception e) {
                 Program.LogException(e);
             }
+            return false;
         }
         public void SelectWeapon(int weaponId) {
             memory.Write(weaponId, memory.selectedWeaponID);
@@ -1344,7 +1358,7 @@ namespace ssbot_6_cs {
                             LogAction("Forcing move to " + forceMoveToGalaxy);
                             SetPathTo(forceMoveToGalaxy);
                             TraversePath();
-                            combatai?.Update(false);
+                            //combatai?.Update(false);
                             continue;
                         } else {
                             forceMoveToGalaxy = "";

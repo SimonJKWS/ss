@@ -166,7 +166,7 @@ namespace ssbot_6_cs {
             // Extract first bit from bitset
             isTractored = (bitset & (1 << 2)) != 0;
 
-            offset308 = BitConverter.ToInt32(buffer, 0x308);
+            offset308 = BitConverter.ToInt32(buffer, 0x308 + 0x8);
 
             size = (short)(BitConverter.ToInt16(buffer, Memory.Offsets.entity_size) / 2);
 

@@ -47,6 +47,11 @@
             button11 = new Button();
             button12 = new Button();
             button13 = new Button();
+            button14 = new Button();
+            button15 = new Button();
+            button16 = new Button();
+            button17 = new Button();
+            button18 = new Button();
             panel1.SuspendLayout();
             SuspendLayout();
             // 
@@ -260,11 +265,81 @@
             button13.ForeColor = Color.White;
             button13.Location = new Point(1610, 630);
             button13.Name = "button13";
-            button13.Size = new Size(158, 29);
+            button13.Size = new Size(123, 29);
             button13.TabIndex = 16;
-            button13.Text = "Autopilot all assist to";
+            button13.Text = "Autopilot all to";
             button13.UseVisualStyleBackColor = false;
             button13.Click += button13_Click;
+            // 
+            // button14
+            // 
+            button14.BackColor = Color.DimGray;
+            button14.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            button14.FlatAppearance.CheckedBackColor = Color.White;
+            button14.ForeColor = Color.White;
+            button14.Location = new Point(1739, 630);
+            button14.Name = "button14";
+            button14.Size = new Size(71, 29);
+            button14.TabIndex = 17;
+            button14.Text = "Dock";
+            button14.UseVisualStyleBackColor = false;
+            button14.Click += button14_Click;
+            // 
+            // button15
+            // 
+            button15.BackColor = Color.DimGray;
+            button15.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            button15.FlatAppearance.CheckedBackColor = Color.White;
+            button15.ForeColor = Color.White;
+            button15.Location = new Point(1816, 630);
+            button15.Name = "button15";
+            button15.Size = new Size(71, 29);
+            button15.TabIndex = 18;
+            button15.Text = "Undock";
+            button15.UseVisualStyleBackColor = false;
+            button15.Click += button15_Click;
+            // 
+            // button16
+            // 
+            button16.BackColor = Color.DimGray;
+            button16.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            button16.FlatAppearance.CheckedBackColor = Color.White;
+            button16.ForeColor = Color.White;
+            button16.Location = new Point(1857, 203);
+            button16.Name = "button16";
+            button16.Size = new Size(112, 29);
+            button16.TabIndex = 19;
+            button16.Text = "Open alts";
+            button16.UseVisualStyleBackColor = false;
+            button16.Click += button16_Click;
+            // 
+            // button17
+            // 
+            button17.BackColor = Color.DimGray;
+            button17.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            button17.FlatAppearance.CheckedBackColor = Color.White;
+            button17.ForeColor = Color.White;
+            button17.Location = new Point(1893, 630);
+            button17.Name = "button17";
+            button17.Size = new Size(108, 29);
+            button17.TabIndex = 20;
+            button17.Text = "Auto brake";
+            button17.UseVisualStyleBackColor = false;
+            button17.Click += button17_Click;
+            // 
+            // button18
+            // 
+            button18.BackColor = Color.DimGray;
+            button18.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            button18.FlatAppearance.CheckedBackColor = Color.White;
+            button18.ForeColor = Color.White;
+            button18.Location = new Point(1857, 238);
+            button18.Name = "button18";
+            button18.Size = new Size(112, 29);
+            button18.TabIndex = 21;
+            button18.Text = "Close alts";
+            button18.UseVisualStyleBackColor = false;
+            button18.Click += button18_Click;
             // 
             // BotWindow
             // 
@@ -273,6 +348,11 @@
             AutoScroll = true;
             BackColor = SystemColors.InactiveCaptionText;
             ClientSize = new Size(2013, 678);
+            Controls.Add(button18);
+            Controls.Add(button17);
+            Controls.Add(button16);
+            Controls.Add(button15);
+            Controls.Add(button14);
             Controls.Add(button13);
             Controls.Add(button12);
             Controls.Add(button11);
@@ -320,5 +400,10 @@
         private Button button11;
         private Button button12;
         private Button button13;
+        private Button button14;
+        private Button button15;
+        private Button button16;
+        private Button button17;
+        private Button button18;
     }
 }

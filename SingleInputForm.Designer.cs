@@ -31,8 +31,9 @@
             // textBox1
             // 
             textBox1.Location = new Point(12, 34);
+            textBox1.Multiline = true;
             textBox1.Name = "textBox1";
-            textBox1.Size = new Size(357, 27);
+            textBox1.Size = new Size(357, 563);
             textBox1.TabIndex = 0;
             // 
             // label1
@@ -46,7 +47,7 @@
             // 
             // button1
             // 
-            button1.Location = new Point(128, 67);
+            button1.Location = new Point(128, 603);
             button1.Name = "button1";
             button1.Size = new Size(94, 29);
             button1.TabIndex = 2;
@@ -58,7 +59,7 @@
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(381, 104);
+            ClientSize = new Size(381, 644);
             Controls.Add(button1);
             Controls.Add(label1);
             Controls.Add(textBox1);

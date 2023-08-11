@@ -21,7 +21,7 @@ namespace ssbot_6_cs {
         public float preferredRange = 300;
 
         public virtual void Start(BotInstance bot) { this.bot = bot; }
-        public abstract bool Update(bool allowMovement, float maxTargetRange = 2000);
+        public abstract bool Update(bool allowMovement, out bool moved, float maxTargetRange = 2000);
 
         protected void GetPriorityTarget() {
             var targetEntity = bot!.entityList.GetEntityByID(priorityTargetId);
@@ -77,7 +77,8 @@ namespace ssbot_6_cs {
             base.Start(bot);
         }
 
-        public override bool Update(bool allowMovement, float maxTargetRange = 2000) {
+        public override bool Update(bool allowMovement, out bool moved, float maxTargetRange = 2000) {
+            moved = false;
             target = null;
             // Priority target
             GetPriorityTarget();
@@ -92,6 +93,7 @@ namespace ssbot_6_cs {
             // If target not visible then move to it
             if(!target.isVisible && allowMovement) {
                 bot.Autopilot(ref target);
+                moved = true;
             }
 
             // Firing on ships
@@ -107,6 +109,7 @@ namespace ssbot_6_cs {
                 if(allowMovement && bot.Raycast(bot.playerEntity.position, target.position, mask, 0) != null) {
                     bot.Autopilot(ref target);
                     bot.Shoot(true);
+                    moved = true;
                 } else {
                     bot.SelectTarget(ref target);
                     bot.Shoot(true);
@@ -114,9 +117,11 @@ namespace ssbot_6_cs {
                         if(bot.playerEntity.Distance(target) > 1200) { // Replace with weapon range
                             bot.TryUseSpeedUp(target);
                             bot.Autopilot(ref target);
+                            moved = true;
                         } else {
                             bot.StopShip();
                             bot.RotateTowards(ref target);
+                            moved = true;
                         }
                     }
                 }
@@ -166,7 +171,8 @@ namespace ssbot_6_cs {
             }
         }
 
-        public override bool Update(bool allowMovement, float maxTargetRange = 2000) {
+        public override bool Update(bool allowMovement, out bool moved, float maxTargetRange = 2000) {
+            moved = false;
             target = null;
             // Check fighter state
             if(Program.time > checkFightersCooldown && !bot.needRepair) {
@@ -230,6 +236,7 @@ namespace ssbot_6_cs {
             // If target not visible then move to it
             if(!target.isVisible && allowMovement) {
                 bot.Autopilot(ref target);
+                moved = true;
             }
 
             // Firing on irradiated ships
@@ -245,6 +252,7 @@ namespace ssbot_6_cs {
                 if(allowMovement && bot.Raycast(bot.playerEntity.position, target.position, mask, 0) != null) {
                     bot.Autopilot(ref target);
                     bot.Shoot(true);
+                    moved = true;
                 } else {
                     bot.SelectTarget(ref target);
                     bot.Shoot(true);
@@ -252,15 +260,19 @@ namespace ssbot_6_cs {
                         if(bot.playerEntity.Distance(target) > 1200) { // Replace with weapon range
                             bot.TryUseSpeedUp(target);
                             bot.Autopilot(ref target);
+                            moved = true;
                         } else {
                             bot.StopShip();
                             bot.RotateTowards(ref target);
+                            moved = true;
                         }
                     }
                 }
             } else if(allowMovement) {
-                if(target != null && Vector2.Distance(bot.playerEntity.position, target.position) > 500) bot.Autopilot(ref target);
-                else bot.StopShip();
+                if(target != null && Vector2.Distance(bot.playerEntity.position, target.position) > 500) {
+                    bot.Autopilot(ref target);
+                    moved = true;
+                } else bot.StopShip();
             }
             lastTargetId = targetId;
             return true;
@@ -270,7 +282,8 @@ namespace ssbot_6_cs {
     internal class CombatAI_Sniper: CombatAI {
         public override string name => "Sniper";
 
-        public override bool Update(bool allowMovement, float maxTargetRange = 2000) {
+        public override bool Update(bool allowMovement, out bool moved, float maxTargetRange = 2000) {
+            moved = false;
             target = null;
             // Priority target
             GetPriorityTarget();
@@ -287,6 +300,7 @@ namespace ssbot_6_cs {
             if (allowMovement) {
                 bot!.StopSilent();
                 bot!.RotateTowards(ref target);
+                moved = true;
             }
             var distance = Vector2.Distance(bot!.playerEntity.position, target.position);
             var weapon = GetOptimalWeapon(distance);
@@ -299,6 +313,7 @@ namespace ssbot_6_cs {
             }
             if(allowMovement && distance > preferredRange) {
                 bot.Autopilot(ref target);
+                moved = true;
             } else if(allowMovement) {
                 bot.StopSilent();
             }

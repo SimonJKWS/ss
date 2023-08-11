@@ -16,6 +16,8 @@ namespace ssbot_6_cs {
 
         public static bool allBotsPaused;
 
+        public static string gameExecutablePath = "";
+
         #region ===== Semi constants
         public const string EarthforceLayerName = "EarthForce Space";
 
@@ -400,6 +402,8 @@ namespace ssbot_6_cs {
         }
 
         public static void LoadData() {
+            // Get game executable path
+            gameExecutablePath = File.ReadAllText("settings/gameExecutablePath.txt");
             // Universe map
             UniverseMap.Load();
             // Lockouts

@@ -2,6 +2,7 @@
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
+using System.Diagnostics;
 using System.Drawing;
 using System.Linq;
 using System.Text;
@@ -10,15 +11,28 @@ using System.Windows.Forms;
 
 namespace ssbot_6_cs {
     public partial class SingleInputForm: Form {
-        public enum Mode { SetAssistApTarget }
+        private static SingleInputForm singleInputForm;
+        public enum Mode { SetAssistApTarget, OpenAlts }
         public Mode mode;
         public SingleInputForm() {
             InitializeComponent();
         }
 
+        public static void Prompt(Mode mode) {
+            if(singleInputForm == null || singleInputForm.IsDisposed) {
+                singleInputForm = new();
+                singleInputForm.Show();
+            } else {
+                singleInputForm.Show();
+            }
+            singleInputForm.mode = mode;
+            singleInputForm.UpdateLabel();
+        }
+
         public void UpdateLabel() {
             label1.Text = mode switch {
                 Mode.SetAssistApTarget => "Enter Assist AP Target",
+                Mode.OpenAlts => "Enter account logins",
                 _ => "Unknown mode"
             };
         }
@@ -33,9 +47,29 @@ namespace ssbot_6_cs {
                         }
                     }
                     break;
+                case Mode.OpenAlts:
+                    async void run(string alt, int delay) {
+                        await Task.Delay(delay);
+                        var p = Process.Start(Program.gameExecutablePath);
+                        await Task.Delay(5000);
+                        var bot = Program.CreateNewBotInstance((uint)p.Id);
+                        bot.memory.UpdateAddresses();
+                        bot.memory.WriteWString(alt, bot.memory.loginInput);
+                        bot.SendKey((char)Keys.Enter);
+                    }
+                    lock(Program.bots) {
+                        var lines = textBox1.Text.Split('\n');
+                        for(int i = 0; i < lines.Length; i++) {
+                            var line = lines[i];
+                            if(line == "") continue;
+                            run(line, i * 1000);
+                        }
+                    }
+                    break;
                 default:
                     break;
             }
+            Hide();
         }
     }
 }

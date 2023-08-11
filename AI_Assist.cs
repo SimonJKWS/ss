@@ -10,10 +10,12 @@ namespace ssbot_6_cs {
         public override string? name => "Assist";
 
         // ===== Settings
-        public bool scoopLoots;
+
+        public static bool autoBrake;
 
         private const float idleDistance = 1500;
         private const float combatDistance = 2500;
+        public bool scoopLoots;
 
         public enum Role { None, Tank, DPS, Healer, Engi, FC, Gunner }
         public Role role;
@@ -30,7 +32,7 @@ namespace ssbot_6_cs {
         private string lostLeaderInGal = "";
         private bool checkingGalForLeader;
 
-        private Entity? targetEntity;
+        // ===== State
         private enum State { Idle, Combat }
         private State state;
 
@@ -76,6 +78,7 @@ namespace ssbot_6_cs {
 
             if(bot!.IsDead) {
                 LogAction("Dead");
+                bot.StopShip();
                 return;
             }
             state = State.Idle;
@@ -150,7 +153,7 @@ namespace ssbot_6_cs {
                     if(priorityTargetId != 0) {
                         bot!.combatai!.SetPriorityTarget(priorityTargetId);
                         var priorityTarget = bot.entityList.GetEntityByID(priorityTargetId);
-                        if(priorityTarget != null && bot.combatai.Update(!moved, combatDistance)) state = State.Combat;
+                        if(priorityTarget != null && bot.combatai.Update(!moved, out moved, combatDistance)) state = State.Combat;
                     }
                     break;
                 case Role.Healer:
@@ -167,8 +170,14 @@ namespace ssbot_6_cs {
 
             if(state == State.Idle && Vector2.Distance(bot.playerEntity.position, leaderEntity.position) > idleDistance) {
                 bot.Autopilot(ref leaderEntity);
+                moved = true;
             }else if(state == State.Combat && Vector2.Distance(bot.playerEntity.position, leaderEntity.position) > combatDistance) {
                 bot.Autopilot(ref leaderEntity);
+                moved = true;
+            }
+
+            if(!moved && autoBrake && !bot.IsAutopilotOn()) {
+                bot.StopShip();
             }
         }
     }

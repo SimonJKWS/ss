@@ -71011,26 +71011,38 @@
     "wormholeNames": []
   },
   {
-    "id": 0,
+    "id": 104250,
     "name": "DG Zaza 4.379",
-    "layer": null,
+    "layer": "EarthForce Space",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 13.987316,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
-    "moons": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Zaza",
+        "leadsTo": "Zaza"
+      },
+      {
+        "name": "Wormhole to DG Zaza 3.379",
+        "leadsTo": "DG Zaza 3.379"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 3,
+    "moons": 1,
     "asteroids": 0,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Zaza",
+      "Wormhole to DG Zaza 3.379"
+    ]
   },
   {
     "id": 0,
@@ -71138,16 +71150,29 @@
     "wormholeNames": []
   },
   {
-    "id": 0,
+    "id": 120594,
     "name": "DG Cadenza 6.532",
-    "layer": null,
+    "layer": "EarthForce Space",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 14.740163,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Cadenza",
+        "leadsTo": "Cadenza"
+      },
+      {
+        "name": "Wormhole to DG Cadenza 2.532A",
+        "leadsTo": "DG Cadenza 2.532A"
+      },
+      {
+        "name": "Wormhole to DG Cadenza 2.532B",
+        "leadsTo": "DG Cadenza 2.532B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 3,
     "planets": 0,
     "moons": 0,
     "asteroids": 0,
@@ -71155,9 +71180,13 @@
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Cadenza",
+      "Wormhole to DG Cadenza 2.532A",
+      "Wormhole to DG Cadenza 2.532B"
+    ]
   },
   {
     "id": 0,
@@ -77285,16 +77314,25 @@
     ]
   },
   {
-    "id": 0,
+    "id": 107972,
     "name": "DG Muliphein 9.415",
-    "layer": null,
+    "layer": "EarthForce Space",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 14.359176,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Muliphein",
+        "leadsTo": "Muliphein"
+      },
+      {
+        "name": "Wormhole to DG Muliphein 8.415",
+        "leadsTo": "DG Muliphein 8.415"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
     "planets": 0,
     "moons": 0,
     "asteroids": 0,
@@ -77302,9 +77340,12 @@
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Muliphein",
+      "Wormhole to DG Muliphein 8.415"
+    ]
   },
   {
     "id": 86434,
@@ -99655,7 +99696,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
     "explored": true,
     "scheduledForRemap": false,
     "wormholeNames": [
@@ -108298,7 +108339,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 3 enemies remain.",
     "explored": true,
     "scheduledForRemap": false,
     "wormholeNames": [
@@ -117717,7 +117758,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 2 enemies remain.",
     "explored": true,
     "scheduledForRemap": false,
     "wormholeNames": [
@@ -120625,7 +120666,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
     "explored": true,
     "scheduledForRemap": false,
     "wormholeNames": [
@@ -120634,26 +120675,38 @@
     ]
   },
   {
-    "id": 0,
+    "id": 110847,
     "name": "DG Vustaban 3.443B",
-    "layer": null,
+    "layer": "EarthForce Space",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 14.243136,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Vustaban 7.443",
+        "leadsTo": "DG Vustaban 7.443"
+      },
+      {
+        "name": "Wormhole to DG Vustaban 2.443B",
+        "leadsTo": "DG Vustaban 2.443B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
     "moons": 0,
     "asteroids": 0,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to DG Vustaban 7.443",
+      "Wormhole to DG Vustaban 2.443B"
+    ]
   },
   {
     "id": 110823,
@@ -120826,26 +120879,43 @@
     ]
   },
   {
-    "id": 0,
+    "id": 122141,
     "name": "DG Vustaban 6.544B",
-    "layer": null,
+    "layer": "EarthForce Space",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 13.648712,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Vustaban 11.544",
+        "leadsTo": "DG Vustaban 11.544"
+      },
+      {
+        "name": "Wormhole to DG Vustaban 2.544B",
+        "leadsTo": "DG Vustaban 2.544B"
+      },
+      {
+        "name": "Wormhole to DG Vustaban 2.544C",
+        "leadsTo": "DG Vustaban 2.544C"
+      }
+    ],
+    "dungeons": 3,
+    "stars": 1,
     "planets": 0,
     "moons": 0,
     "asteroids": 0,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
-    "explored": false,
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to DG Vustaban 11.544",
+      "Wormhole to DG Vustaban 2.544B",
+      "Wormhole to DG Vustaban 2.544C"
+    ]
   },
   {
     "id": 76769,
@@ -121014,7 +121084,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 3 enemies remain.",
     "explored": true,
     "scheduledForRemap": false,
     "wormholeNames": [
@@ -125911,16 +125981,25 @@
     ]
   },
   {
-    "id": 0,
+    "id": 90273,
     "name": "DG Ka Lae 2.257B",
-    "layer": null,
+    "layer": "EarthForce Space",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 13.685841,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Ka Lae 6.257",
+        "leadsTo": "DG Ka Lae 6.257"
+      },
+      {
+        "name": "Wormhole to DG Ka Lae 1.257B",
+        "leadsTo": "DG Ka Lae 1.257B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 5,
     "planets": 0,
     "moons": 0,
     "asteroids": 0,
@@ -125928,9 +126007,12 @@
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to DG Ka Lae 6.257",
+      "Wormhole to DG Ka Lae 1.257B"
+    ]
   },
   {
     "id": 90246,
@@ -126711,7 +126793,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 3 enemies remain.",
     "explored": true,
     "scheduledForRemap": false,
     "wormholeNames": [
@@ -127167,26 +127249,38 @@
     ]
   },
   {
-    "id": 0,
+    "id": 117671,
     "name": "DG Contrakk 3.506C",
-    "layer": null,
+    "layer": "EarthForce Space",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 15.05257,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
-    "moons": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Contrakk 12.506",
+        "leadsTo": "DG Contrakk 12.506"
+      },
+      {
+        "name": "Wormhole to DG Contrakk 2.506C",
+        "leadsTo": "DG Contrakk 2.506C"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 3,
+    "moons": 1,
     "asteroids": 0,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
-    "explored": false,
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to DG Contrakk 12.506",
+      "Wormhole to DG Contrakk 2.506C"
+    ]
   },
   {
     "id": 93766,
@@ -127214,7 +127308,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 2 enemies remain.",
     "explored": true,
     "scheduledForRemap": false,
     "wormholeNames": [
@@ -127223,26 +127317,38 @@
     ]
   },
   {
-    "id": 0,
+    "id": 93850,
     "name": "DG Milieu 4.287B",
-    "layer": null,
+    "layer": "EarthForce Space",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 14.952532,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Milieu 12.287",
+        "leadsTo": "DG Milieu 12.287"
+      },
+      {
+        "name": "Wormhole to DG Milieu 3.287B",
+        "leadsTo": "DG Milieu 3.287B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 3,
     "moons": 0,
     "asteroids": 0,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
-    "explored": false,
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 2 enemies remain.",
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to DG Milieu 12.287",
+      "Wormhole to DG Milieu 3.287B"
+    ]
   },
   {
     "id": 86479,
@@ -127678,7 +127784,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 3 enemies remain.",
     "explored": true,
     "scheduledForRemap": false,
     "wormholeNames": [
@@ -128610,8 +128716,314 @@
     ]
   },
   {
-    "id": 0,
+    "id": 116326,
     "name": "DG Ossified 1.493B",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 14.638947,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Ossified 2.493B",
+        "leadsTo": "DG Ossified 2.493B"
+      },
+      {
+        "name": "Wormhole to DG Ossified 0.493B",
+        "leadsTo": "DG Ossified 0.493B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 2,
+    "moons": 1,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Ossified 2.493B",
+      "Wormhole to DG Ossified 0.493B"
+    ]
+  },
+  {
+    "id": 104263,
+    "name": "DG Zaza 3.379",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 14.267062,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Zaza 4.379",
+        "leadsTo": "DG Zaza 4.379"
+      },
+      {
+        "name": "Wormhole to DG Zaza 2.379",
+        "leadsTo": "DG Zaza 2.379"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Zaza 4.379",
+      "Wormhole to DG Zaza 2.379"
+    ]
+  },
+  {
+    "id": 104273,
+    "name": "DG Zaza 2.379",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 14.552403,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Zaza 3.379",
+        "leadsTo": "DG Zaza 3.379"
+      },
+      {
+        "name": "Wormhole to DG Zaza 1.379",
+        "leadsTo": "DG Zaza 1.379"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Zaza 3.379",
+      "Wormhole to DG Zaza 1.379"
+    ]
+  },
+  {
+    "id": 104282,
+    "name": "DG Zaza 1.379",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 14.843451,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Zaza 2.379",
+        "leadsTo": "DG Zaza 2.379"
+      },
+      {
+        "name": "Wormhole to DG Zaza 0.379",
+        "leadsTo": "DG Zaza 0.379"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Zaza 2.379",
+      "Wormhole to DG Zaza 0.379"
+    ]
+  },
+  {
+    "id": 104291,
+    "name": "DG Zaza 0.379",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 15.14032,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Zaza 1.379",
+        "leadsTo": "DG Zaza 1.379"
+      },
+      {
+        "name": "Wormhole to Zaza",
+        "leadsTo": "Zaza"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 5,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Zaza 1.379",
+      "Wormhole to Zaza"
+    ]
+  },
+  {
+    "id": 117684,
+    "name": "DG Contrakk 2.506C",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 15.353622,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Contrakk 3.506C",
+        "leadsTo": "DG Contrakk 3.506C"
+      },
+      {
+        "name": "Wormhole to DG Contrakk 1.506C",
+        "leadsTo": "DG Contrakk 1.506C"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 2,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Contrakk 3.506C",
+      "Wormhole to DG Contrakk 1.506C"
+    ]
+  },
+  {
+    "id": 117695,
+    "name": "DG Contrakk 1.506C",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 15.660694,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Contrakk 2.506C",
+        "leadsTo": "DG Contrakk 2.506C"
+      },
+      {
+        "name": "Wormhole to DG Contrakk 0.506C",
+        "leadsTo": "DG Contrakk 0.506C"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Contrakk 2.506C",
+      "Wormhole to DG Contrakk 0.506C"
+    ]
+  },
+  {
+    "id": 117705,
+    "name": "DG Contrakk 0.506C",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 15.973908,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Contrakk 1.506C",
+        "leadsTo": "DG Contrakk 1.506C"
+      },
+      {
+        "name": "Wormhole to Contrakk",
+        "leadsTo": "Contrakk"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 2,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Contrakk 1.506C",
+      "Wormhole to Contrakk"
+    ]
+  },
+  {
+    "id": 120609,
+    "name": "DG Cadenza 2.532A",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 15.034966,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Cadenza 6.532",
+        "leadsTo": "DG Cadenza 6.532"
+      },
+      {
+        "name": "Wormhole to DG Cadenza 1.532A",
+        "leadsTo": "DG Cadenza 1.532A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 3,
+    "moons": 1,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Cadenza 6.532",
+      "Wormhole to DG Cadenza 1.532A"
+    ]
+  },
+  {
+    "id": 0,
+    "name": "DG Cadenza 2.532B",
     "layer": null,
     "ownedBy": null,
     "dangerFactor": 0.0,
@@ -128630,5 +129042,928 @@
     "explored": false,
     "scheduledForRemap": false,
     "wormholeNames": []
+  },
+  {
+    "id": 120626,
+    "name": "DG Cadenza 1.532A",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 15.335666,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Cadenza 2.532A",
+        "leadsTo": "DG Cadenza 2.532A"
+      },
+      {
+        "name": "Wormhole to DG Cadenza 0.532A",
+        "leadsTo": "DG Cadenza 0.532A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 3,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Cadenza 2.532A",
+      "Wormhole to DG Cadenza 0.532A"
+    ]
+  },
+  {
+    "id": 90286,
+    "name": "DG Ka Lae 1.257B",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 13.959558,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Ka Lae 2.257B",
+        "leadsTo": "DG Ka Lae 2.257B"
+      },
+      {
+        "name": "Wormhole to DG Ka Lae 0.257B",
+        "leadsTo": "DG Ka Lae 0.257B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Ka Lae 2.257B",
+      "Wormhole to DG Ka Lae 0.257B"
+    ]
+  },
+  {
+    "id": 90297,
+    "name": "DG Ka Lae 0.257B",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 14.238749,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Ka Lae 1.257B",
+        "leadsTo": "DG Ka Lae 1.257B"
+      },
+      {
+        "name": "Wormhole to Ka Lae",
+        "leadsTo": "Ka Lae"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Ka Lae 1.257B",
+      "Wormhole to Ka Lae"
+    ]
+  },
+  {
+    "id": 120638,
+    "name": "DG Cadenza 0.532A",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 15.642379,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Cadenza 1.532A",
+        "leadsTo": "DG Cadenza 1.532A"
+      },
+      {
+        "name": "Wormhole to Cadenza",
+        "leadsTo": "Cadenza"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Cadenza 1.532A",
+      "Wormhole to Cadenza"
+    ]
+  },
+  {
+    "id": 93861,
+    "name": "DG Milieu 3.287B",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 15.251583,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Milieu 4.287B",
+        "leadsTo": "DG Milieu 4.287B"
+      },
+      {
+        "name": "Wormhole to DG Milieu 2.287B",
+        "leadsTo": "DG Milieu 2.287B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Milieu 4.287B",
+      "Wormhole to DG Milieu 2.287B"
+    ]
+  },
+  {
+    "id": 93873,
+    "name": "DG Milieu 2.287B",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 15.556615,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Milieu 3.287B",
+        "leadsTo": "DG Milieu 3.287B"
+      },
+      {
+        "name": "Wormhole to DG Milieu 1.287B",
+        "leadsTo": "DG Milieu 1.287B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 5,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Milieu 3.287B",
+      "Wormhole to DG Milieu 1.287B"
+    ]
+  },
+  {
+    "id": 93884,
+    "name": "DG Milieu 1.287B",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 15.867747,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Milieu 2.287B",
+        "leadsTo": "DG Milieu 2.287B"
+      },
+      {
+        "name": "Wormhole to DG Milieu 0.287B",
+        "leadsTo": "DG Milieu 0.287B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Milieu 2.287B",
+      "Wormhole to DG Milieu 0.287B"
+    ]
+  },
+  {
+    "id": 93892,
+    "name": "DG Milieu 0.287B",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 16.185102,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Milieu 1.287B",
+        "leadsTo": "DG Milieu 1.287B"
+      },
+      {
+        "name": "Wormhole to Milieu",
+        "leadsTo": "Milieu"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Milieu 1.287B",
+      "Wormhole to Milieu"
+    ]
+  },
+  {
+    "id": 122149,
+    "name": "DG Vustaban 2.544B",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 13.921686,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Vustaban 6.544B",
+        "leadsTo": "DG Vustaban 6.544B"
+      },
+      {
+        "name": "Wormhole to DG Vustaban 1.544B",
+        "leadsTo": "DG Vustaban 1.544B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 3,
+    "moons": 2,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Vustaban 6.544B",
+      "Wormhole to DG Vustaban 1.544B"
+    ]
+  },
+  {
+    "id": 122195,
+    "name": "DG Vustaban 2.544C",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 13.921686,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Vustaban 6.544B",
+        "leadsTo": "DG Vustaban 6.544B"
+      },
+      {
+        "name": "Wormhole to DG Vustaban 1.544C",
+        "leadsTo": "DG Vustaban 1.544C"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 5,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Vustaban 6.544B",
+      "Wormhole to DG Vustaban 1.544C"
+    ]
+  },
+  {
+    "id": 122167,
+    "name": "DG Vustaban 1.544B",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 14.200119,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Vustaban 2.544B",
+        "leadsTo": "DG Vustaban 2.544B"
+      },
+      {
+        "name": "Wormhole to DG Vustaban 0.544B",
+        "leadsTo": "DG Vustaban 0.544B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 4,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Vustaban 2.544B",
+      "Wormhole to DG Vustaban 0.544B"
+    ]
+  },
+  {
+    "id": 122179,
+    "name": "DG Vustaban 0.544B",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 14.484122,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Vustaban 1.544B",
+        "leadsTo": "DG Vustaban 1.544B"
+      },
+      {
+        "name": "Wormhole to Vustaban",
+        "leadsTo": "Vustaban"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 3,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Vustaban 1.544B",
+      "Wormhole to Vustaban"
+    ]
+  },
+  {
+    "id": 122206,
+    "name": "DG Vustaban 1.544C",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 14.200119,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Vustaban 2.544C",
+        "leadsTo": "DG Vustaban 2.544C"
+      },
+      {
+        "name": "Wormhole to DG Vustaban 0.544C",
+        "leadsTo": "DG Vustaban 0.544C"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 3,
+    "moons": 1,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Vustaban 2.544C",
+      "Wormhole to DG Vustaban 0.544C"
+    ]
+  },
+  {
+    "id": 122219,
+    "name": "DG Vustaban 0.544C",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 14.484122,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Vustaban 1.544C",
+        "leadsTo": "DG Vustaban 1.544C"
+      },
+      {
+        "name": "Wormhole to Vustaban",
+        "leadsTo": "Vustaban"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 3,
+    "moons": 2,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Vustaban 1.544C",
+      "Wormhole to Vustaban"
+    ]
+  },
+  {
+    "id": 107983,
+    "name": "DG Muliphein 8.415",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 14.646359,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Muliphein 9.415",
+        "leadsTo": "DG Muliphein 9.415"
+      },
+      {
+        "name": "Wormhole to DG Muliphein 4.415A",
+        "leadsTo": "DG Muliphein 4.415A"
+      },
+      {
+        "name": "Wormhole to DG Muliphein 2.415B",
+        "leadsTo": "DG Muliphein 2.415B"
+      }
+    ],
+    "dungeons": 3,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Muliphein 9.415",
+      "Wormhole to DG Muliphein 4.415A",
+      "Wormhole to DG Muliphein 2.415B"
+    ]
+  },
+  {
+    "id": 107993,
+    "name": "DG Muliphein 4.415A",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 14.939286,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Muliphein 8.415",
+        "leadsTo": "DG Muliphein 8.415"
+      },
+      {
+        "name": "Wormhole to DG Muliphein 3.415A",
+        "leadsTo": "DG Muliphein 3.415A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 3 enemies remain.",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Muliphein 8.415",
+      "Wormhole to DG Muliphein 3.415A"
+    ]
+  },
+  {
+    "id": 108064,
+    "name": "DG Muliphein 2.415B",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 14.939286,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Muliphein 8.415",
+        "leadsTo": "DG Muliphein 8.415"
+      },
+      {
+        "name": "Wormhole to DG Muliphein 1.415B",
+        "leadsTo": "DG Muliphein 1.415B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Muliphein 8.415",
+      "Wormhole to DG Muliphein 1.415B"
+    ]
+  },
+  {
+    "id": 108006,
+    "name": "DG Muliphein 3.415A",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 15.238072,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Muliphein 4.415A",
+        "leadsTo": "DG Muliphein 4.415A"
+      },
+      {
+        "name": "Wormhole to DG Muliphein 2.415A",
+        "leadsTo": "DG Muliphein 2.415A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 3,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Muliphein 4.415A",
+      "Wormhole to DG Muliphein 2.415A"
+    ]
+  },
+  {
+    "id": 108023,
+    "name": "DG Muliphein 2.415A",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 15.542834,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Muliphein 3.415A",
+        "leadsTo": "DG Muliphein 3.415A"
+      },
+      {
+        "name": "Wormhole to DG Muliphein 1.415A",
+        "leadsTo": "DG Muliphein 1.415A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 4,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Muliphein 3.415A",
+      "Wormhole to DG Muliphein 1.415A"
+    ]
+  },
+  {
+    "id": 108035,
+    "name": "DG Muliphein 1.415A",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 15.85369,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Muliphein 2.415A",
+        "leadsTo": "DG Muliphein 2.415A"
+      },
+      {
+        "name": "Wormhole to DG Muliphein 0.415A",
+        "leadsTo": "DG Muliphein 0.415A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 3,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Muliphein 2.415A",
+      "Wormhole to DG Muliphein 0.415A"
+    ]
+  },
+  {
+    "id": 108046,
+    "name": "DG Muliphein 0.415A",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 16.170765,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Muliphein 1.415A",
+        "leadsTo": "DG Muliphein 1.415A"
+      },
+      {
+        "name": "Wormhole to Muliphein",
+        "leadsTo": "Muliphein"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 3,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Muliphein 1.415A",
+      "Wormhole to Muliphein"
+    ]
+  },
+  {
+    "id": 108077,
+    "name": "DG Muliphein 1.415B",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 15.238072,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Muliphein 2.415B",
+        "leadsTo": "DG Muliphein 2.415B"
+      },
+      {
+        "name": "Wormhole to DG Muliphein 0.415B",
+        "leadsTo": "DG Muliphein 0.415B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Muliphein 2.415B",
+      "Wormhole to DG Muliphein 0.415B"
+    ]
+  },
+  {
+    "id": 108085,
+    "name": "DG Muliphein 0.415B",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 15.542834,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Muliphein 1.415B",
+        "leadsTo": "DG Muliphein 1.415B"
+      },
+      {
+        "name": "Wormhole to Muliphein",
+        "leadsTo": "Muliphein"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 5,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Muliphein 1.415B",
+      "Wormhole to Muliphein"
+    ]
+  },
+  {
+    "id": 116338,
+    "name": "DG Ossified 0.493B",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 14.931725,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Ossified 1.493B",
+        "leadsTo": "DG Ossified 1.493B"
+      },
+      {
+        "name": "Wormhole to Ossified",
+        "leadsTo": "Ossified"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Ossified 1.493B",
+      "Wormhole to Ossified"
+    ]
+  },
+  {
+    "id": 110856,
+    "name": "DG Vustaban 2.443B",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 14.527999,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Vustaban 3.443B",
+        "leadsTo": "DG Vustaban 3.443B"
+      },
+      {
+        "name": "Wormhole to DG Vustaban 1.443B",
+        "leadsTo": "DG Vustaban 1.443B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 4,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Vustaban 3.443B",
+      "Wormhole to DG Vustaban 1.443B"
+    ]
+  },
+  {
+    "id": 110873,
+    "name": "DG Vustaban 1.443B",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 14.818559,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Vustaban 2.443B",
+        "leadsTo": "DG Vustaban 2.443B"
+      },
+      {
+        "name": "Wormhole to DG Vustaban 0.443B",
+        "leadsTo": "DG Vustaban 0.443B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Vustaban 2.443B",
+      "Wormhole to DG Vustaban 0.443B"
+    ]
+  },
+  {
+    "id": 110883,
+    "name": "DG Vustaban 0.443B",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 15.11493,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Vustaban 1.443B",
+        "leadsTo": "DG Vustaban 1.443B"
+      },
+      {
+        "name": "Wormhole to Vustaban",
+        "leadsTo": "Vustaban"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 5,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Vustaban 1.443B",
+      "Wormhole to Vustaban"
+    ]
   }
 ]
