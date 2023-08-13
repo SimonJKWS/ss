@@ -20,6 +20,9 @@ namespace ssbot_6_cs {
 
         #region ===== Semi constants
         public const string EarthforceLayerName = "EarthForce Space";
+        public static readonly string[] P2PLayers = new string[] { 
+            "Perilous Space", "Kalthi Depths", "Subspace Dimension" 
+        };
 
         public struct DPSSuperitem {
             public string name;
@@ -43,18 +46,24 @@ namespace ssbot_6_cs {
         public static readonly string[] ShieldRegenTweakGenNames = new string[] { "Super Shield Service", "Shield Salvation Device" };
         public static readonly string[] AfterburnerTweakGenNames = new string[] { "Oilheart's Best Supersonic Afterburner" };
 
+        // Prospecting
+        public static readonly string[] ProspectableLayers = new string[] { 
+            "Earthforce Space", "Wild Space", "Perilous Space", "Kalthi Depths", "Subspace Dimension"
+        };
+
         public static readonly string[] SystemScanners = new string[] { "EDVAC Intensive Prospecting Scanner" };
         public static readonly string[] SurfaceScanners = new string[] { "Assayer's Scanner" };
         public static readonly string[] ProspectorBeams = new string[] { "Drilling Beam", "Deeper Core Drilling Beam", "Precision Drilling Beam", "Sensitive Drilling Beam" };
         public static readonly string[] IgnoredProspectableNodes = new string[] { "Silicon", "Metals", "Nuclear Waste", "Xeno Isotope", "Pyrite" };
 
+        public const long ProspectingCooldown = 48 * 60 * 60 * 1000; // 48 hours
+        // Base
         public static string homeGalaxy = "Checkmark";
         public static string dumpBase = "Dump";
         public static string team = "Trawlers";
 
         public static List<string> forbiddenSystems = new();
         public static List<string> bossSystems = new();
-        public const long ProspectingCooldown = 48 * 60 * 60 * 1000; // 48 hours
         #endregion
         /// <summary>
         ///  The main entry point for the application.

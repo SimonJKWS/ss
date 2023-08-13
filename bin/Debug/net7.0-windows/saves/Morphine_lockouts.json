@@ -1,3 +1,14 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "DG Ruchba 0.63",
+      "lockoutStart": 1691944500461,
+      "lockoutTime": 390300000
+    },
+    {
+      "lockoutGalaxy": "DG Demar 0.428",
+      "lockoutStart": 1691945020854,
+      "lockoutTime": 3600000
+    }
+  ]
 }
