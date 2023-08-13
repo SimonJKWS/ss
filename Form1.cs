@@ -110,6 +110,9 @@ namespace ssbot_6_cs {
                         setAiForm.Show();
                     }
                 };
+                contextMenu.Items.Add("Unset AI").Click += (sender, args) => {
+                    forBot.UnsetAI();
+                };
                 contextMenu.Items.Add("Set combat AI").Click += (sender, args) => {
                     if(setCombatAiForm == null || setCombatAiForm.IsDisposed) {
                         setCombatAiForm = new SetCombatAiForm();

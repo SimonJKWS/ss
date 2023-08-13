@@ -13,8 +13,8 @@ namespace ssbot_6_cs {
 
         public static bool autoBrake;
 
-        private const float idleDistance = 1500;
-        private const float combatDistance = 2500;
+        private const float idleDistance = 99999999f;
+        private const float combatDistance = 99999999f;
         public bool scoopLoots;
 
         public enum Role { None, Tank, DPS, Healer, Engi, FC, Gunner }
@@ -176,7 +176,7 @@ namespace ssbot_6_cs {
                 moved = true;
             }
 
-            if(!moved && autoBrake && !bot.IsAutopilotOn()) {
+            if(!moved && autoBrake && !bot.IsAutopilotOn() && player.speed > 0) {
                 bot.StopShip();
             }
         }

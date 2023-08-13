@@ -94,5 +94,13 @@
   {
     "name": "Rift to Akhara",
     "leadsTo": "Akhara Ekam"
+  },
+  {
+    "name": "Wormhole to Damalr",
+    "leadsTo": "DG Damalr 2.548B"
+  },
+  {
+    "name": "Wormhole to Ruby Steppes",
+    "leadsTo": "Ruby Steppes Hills"
   }
 ]

@@ -431,7 +431,19 @@
     "rootGalaxy": "Ranas con Ganas",
     "depth": 3,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Ranas con Ganas 3.180",
+        "mobs": [
+          {
+            "name": "Diot Coke",
+            "ship": "Ghostship",
+            "level": 82,
+            "amount": 6
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Ranas con Ganas 7.296",
@@ -487,7 +499,108 @@
     "rootGalaxy": "Fleming",
     "depth": 7,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Fleming 7.302",
+        "mobs": [
+          {
+            "name": "Juju'jiji",
+            "ship": "Suqqa Uj'qi",
+            "level": 254,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Fleming 6.302",
+        "mobs": [
+          {
+            "name": "KoQuii niq",
+            "ship": "Suqqa Uj'qi",
+            "level": 186,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Fleming 2.302B",
+        "mobs": [
+          {
+            "name": "Foolspear",
+            "ship": "Orc",
+            "level": 120,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Fleming 1.302B",
+        "mobs": [
+          {
+            "name": "Mak'tar",
+            "ship": "Thyme",
+            "level": 201,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Fleming 0.302B",
+        "mobs": [
+          {
+            "name": "MelonFelon",
+            "ship": "Sapphire Carrier",
+            "level": 224,
+            "amount": 1
+          },
+          {
+            "name": "S.B. Blau Augen",
+            "ship": "Space Blue Beta",
+            "level": 175,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Fleming 2.302A",
+        "mobs": [
+          {
+            "name": "Chief Anger Kill",
+            "ship": "Orc",
+            "level": 120,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Fleming 1.302A",
+        "mobs": [
+          {
+            "name": "froggy-in-pond",
+            "ship": "Oregano",
+            "level": 166,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Fleming 0.302A",
+        "mobs": [
+          {
+            "name": "Mad Mezannine",
+            "ship": "Ruby Transport",
+            "level": 206,
+            "amount": 1
+          },
+          {
+            "name": "Mad Mad Hottie",
+            "ship": "Inferno",
+            "level": 101,
+            "amount": 3
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Indigent 3.34",
@@ -662,7 +775,19 @@
     "rootGalaxy": "Senate",
     "depth": 10,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Senate 10.215",
+        "mobs": [
+          {
+            "name": "Hot Ross",
+            "ship": "Inferno",
+            "level": 101,
+            "amount": 6
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Brujitos 11.159",
@@ -683,7 +808,91 @@
     "rootGalaxy": "Amegla",
     "depth": 9,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Amegla 9.262",
+        "mobs": [
+          {
+            "name": "The Doomed One",
+            "ship": "Oregano",
+            "level": 166,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Amegla 8.262",
+        "mobs": [
+          {
+            "name": "Prak",
+            "ship": "Oregano",
+            "level": 166,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Amegla 7.262",
+        "mobs": [
+          {
+            "name": "Kik Qua",
+            "ship": "Suqqa Uj'qi",
+            "level": 254,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Amegla 6.262",
+        "mobs": [
+          {
+            "name": "prof pitt",
+            "ship": "Blaze Inferno",
+            "level": 105,
+            "amount": 5
+          },
+          {
+            "name": "Small Firestreak Missile",
+            "ship": "Small Incendiary Missile Hull",
+            "level": 105,
+            "amount": 12
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Amegla 2.262B",
+        "mobs": [
+          {
+            "name": "Voce Lovesong",
+            "ship": "Slumberchrome",
+            "level": 345,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Amegla 2.262A",
+        "mobs": [
+          {
+            "name": "no more viruses",
+            "ship": "Sapphire Transport",
+            "level": 196,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Amegla 1.262A",
+        "mobs": [
+          {
+            "name": "Kabhi Gham",
+            "ship": "Slumberchrome",
+            "level": 306,
+            "amount": 6
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Vespucci 8.387",
@@ -711,7 +920,30 @@
     "rootGalaxy": "Yeller",
     "depth": 9,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Yeller 9.7",
+        "mobs": [
+          {
+            "name": "USS Peabrain",
+            "ship": "Alpha Platform",
+            "level": 149,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Yeller 3.7A",
+        "mobs": [
+          {
+            "name": "Iiquok KoQuii",
+            "ship": "Suqqa Uj'qi",
+            "level": 254,
+            "amount": 5
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Yeller 4.55",
@@ -732,7 +964,58 @@
     "rootGalaxy": "Kine",
     "depth": 4,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Kine 4.278",
+        "mobs": [
+          {
+            "name": "carniv0rousVegan",
+            "ship": "Sapphire Transport",
+            "level": 201,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Kine 3.278",
+        "mobs": [
+          {
+            "name": "masterOFkings",
+            "ship": "Wildfire Inferno",
+            "level": 135,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Kine 2.278",
+        "mobs": [
+          {
+            "name": "freeYourMind",
+            "ship": "Wildfire Inferno",
+            "level": 135,
+            "amount": 3
+          },
+          {
+            "name": "Small Firestreak Missile",
+            "ship": "Small Incendiary Missile Hull",
+            "level": 135,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Kine 1.278",
+        "mobs": [
+          {
+            "name": "only for zebucarts",
+            "ship": "Dark Guard",
+            "level": 278,
+            "amount": 4
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Nillass 4.81",
@@ -767,7 +1050,108 @@
     "rootGalaxy": "Zyzzyva",
     "depth": 7,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Zyzzyva 7.84",
+        "mobs": [
+          {
+            "name": "would chuck",
+            "ship": "Basil",
+            "level": 338,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Zyzzyva 2.84B",
+        "mobs": [
+          {
+            "name": "Suterusupairotto",
+            "ship": "Zebu Masuta",
+            "level": 204,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Zyzzyva 1.84B",
+        "mobs": [
+          {
+            "name": "spiritualNOTchemical",
+            "ship": "Emerald Transport",
+            "level": 273,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Zyzzyva 0.84B",
+        "mobs": [
+          {
+            "name": "S.B. Navy",
+            "ship": "Space Blue Gamma",
+            "level": 530,
+            "amount": 1
+          },
+          {
+            "name": "Thug",
+            "ship": "Ragnarock",
+            "level": 158,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Zyzzyva 3.84A",
+        "mobs": [
+          {
+            "name": "technology",
+            "ship": "Dark Guard",
+            "level": 278,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Zyzzyva 2.84A",
+        "mobs": [
+          {
+            "name": "Djibooty",
+            "ship": "Dark Guard",
+            "level": 229,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Zyzzyva 1.84A",
+        "mobs": [
+          {
+            "name": "Elongated Musky",
+            "ship": "Wildfire Inferno",
+            "level": 135,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Zyzzyva 0.84A",
+        "mobs": [
+          {
+            "name": "IsThisJazz",
+            "ship": "Oversized Tortoise",
+            "level": 350,
+            "amount": 1
+          },
+          {
+            "name": "Czar Trek",
+            "ship": "Thyme",
+            "level": 201,
+            "amount": 4
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Zyzzyva 4.317",
@@ -1904,7 +2288,64 @@
     "rootGalaxy": "Free Market",
     "depth": 3,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Free Market 3.436",
+        "mobs": [
+          {
+            "name": "Not-So-Fools-Gold",
+            "ship": "Goldenboy Nugget",
+            "level": 44,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Free Market 2.436",
+        "mobs": [
+          {
+            "name": "Gold Sky",
+            "ship": "Goldenboy Pyrite",
+            "level": 28,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Free Market 1.436",
+        "mobs": [
+          {
+            "name": "Gold Munchies",
+            "ship": "Goldenboy Pyrite",
+            "level": 28,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Free Market 0.436",
+        "mobs": [
+          {
+            "name": "Space Rat Kitten",
+            "ship": "Rat Kitten",
+            "level": 6,
+            "amount": 7
+          },
+          {
+            "name": "sus",
+            "ship": "Rat Queen",
+            "level": 6,
+            "amount": 7
+          },
+          {
+            "name": "countemkup",
+            "ship": "Oversized Zebucart",
+            "level": 32,
+            "amount": 1
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Lychee 7.399",
@@ -2109,7 +2550,58 @@
     "rootGalaxy": "Damalr",
     "depth": 8,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Damalr 8.548",
+        "mobs": [
+          {
+            "name": "Plate of Grey",
+            "ship": "Monochrome Tint",
+            "level": 56,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Damalr 2.548B",
+        "mobs": [
+          {
+            "name": "Dont Black Out",
+            "ship": "Monochrome Hue",
+            "level": 95,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Damalr 1.548B",
+        "mobs": [
+          {
+            "name": "S.B. Midnight Bleu",
+            "ship": "Space Blue Prototype",
+            "level": 29,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Damalr 0.548B",
+        "mobs": [
+          {
+            "name": "Chamelion Withought a Mind",
+            "ship": "Monochrome Hue",
+            "level": 95,
+            "amount": 1
+          },
+          {
+            "name": "Fly",
+            "ship": "Flyswatter Flylet",
+            "level": 23,
+            "amount": 7
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Funkytown 9.643",
@@ -6711,7 +7203,58 @@
     "rootGalaxy": "Baade's Galaxy A",
     "depth": 7,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Baade's Galaxy A 7.426",
+        "mobs": [
+          {
+            "name": "YLEgirl",
+            "ship": "Oregano",
+            "level": 166,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Baade's Galaxy A 2.426B",
+        "mobs": [
+          {
+            "name": "Condemnation",
+            "ship": "Ragnarock",
+            "level": 158,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Baade's Galaxy A 1.426B",
+        "mobs": [
+          {
+            "name": "Tchintchirote",
+            "ship": "Imp",
+            "level": 101,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Baade's Galaxy A 0.426B",
+        "mobs": [
+          {
+            "name": "Pink Envalope+",
+            "ship": "Blaze Inferno",
+            "level": 105,
+            "amount": 1
+          },
+          {
+            "name": "Shoe Event Horizon",
+            "ship": "Imp",
+            "level": 101,
+            "amount": 4
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Ieyasu 6.555",

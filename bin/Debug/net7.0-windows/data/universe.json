@@ -15112,26 +15112,38 @@
     ]
   },
   {
-    "id": 0,
+    "id": 55373,
     "name": "Bonnet",
-    "layer": null,
+    "layer": "EarthForce Space",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 1.3,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
+    "wormholes": [
+      {
+        "name": "Wormhole to Coronet",
+        "leadsTo": "Coronet"
+      },
+      {
+        "name": "Wormhole to Yokosuka",
+        "leadsTo": "Yokosuka"
+      }
+    ],
     "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
-    "moons": 0,
-    "asteroids": 0,
-    "aistations": 0,
+    "stars": 3,
+    "planets": 14,
+    "moons": 8,
+    "asteroids": 100,
+    "aistations": 3,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Coronet",
+      "Wormhole to Yokosuka"
+    ]
   },
   {
     "id": 32797,
@@ -23517,16 +23529,25 @@
     ]
   },
   {
-    "id": 0,
+    "id": 55107,
     "name": "Ruby Steppes Plains",
-    "layer": null,
+    "layer": "EarthForce Space",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 0.9,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
+    "wormholes": [
+      {
+        "name": "Wormhole to Ruby Steppes Hills",
+        "leadsTo": "Ruby Steppes Hills"
+      },
+      {
+        "name": "Wormhole to Ruby Steppes",
+        "leadsTo": "Ruby Steppes Hills"
+      }
+    ],
     "dungeons": 0,
-    "stars": 0,
+    "stars": 1,
     "planets": 0,
     "moons": 0,
     "asteroids": 0,
@@ -23534,9 +23555,12 @@
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Ruby Steppes Hills",
+      "Wormhole to Ruby Steppes"
+    ]
   },
   {
     "id": 33022,
@@ -36233,12 +36257,12 @@
     ]
   },
   {
-    "id": 141502346,
+    "id": 139288172,
     "name": "Rumble Room",
     "layer": "EarthForce Space",
     "ownedBy": null,
     "dangerFactor": 0.0,
-    "isInstance": true,
+    "isInstance": false,
     "isDungeon": false,
     "wormholes": [
       {
@@ -66606,6 +66630,91 @@
   },
   {
     "id": 0,
+    "name": "Coronet",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 55121,
+    "name": "Ruby Steppes Hills",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 1.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Ruby Steppes Peak",
+        "leadsTo": "Ruby Steppes Peak"
+      },
+      {
+        "name": "Wormhole to Ruby Steppes Plains",
+        "leadsTo": "Ruby Steppes Plains"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Ruby Steppes Peak",
+      "Wormhole to Ruby Steppes Plains"
+    ]
+  },
+  {
+    "id": 55135,
+    "name": "Ruby Steppes Peak",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 1.1,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Ruby Steppes Hills",
+        "leadsTo": "Ruby Steppes Hills"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 0,
+    "moons": 1,
+    "asteroids": 0,
+    "aistations": 1,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Ruby Steppes Hills"
+    ]
+  },
+  {
+    "id": 0,
     "name": "DG Checkmark 9.166",
     "layer": null,
     "ownedBy": null,
@@ -67617,26 +67726,38 @@
     "wormholeNames": []
   },
   {
-    "id": 0,
+    "id": 81867,
     "name": "DG Ranas con Ganas 3.180",
-    "layer": null,
+    "layer": "EarthForce Space",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 4.72316,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Ranas con Ganas",
+        "leadsTo": "Ranas con Ganas"
+      },
+      {
+        "name": "Wormhole to DG Ranas con Ganas 2.180",
+        "leadsTo": "DG Ranas con Ganas 2.180"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 3,
     "moons": 0,
     "asteroids": 0,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Ranas con Ganas",
+      "Wormhole to DG Ranas con Ganas 2.180"
+    ]
   },
   {
     "id": 0,
@@ -67793,26 +67914,38 @@
     "wormholeNames": []
   },
   {
-    "id": 0,
+    "id": 95559,
     "name": "DG Fleming 7.302",
-    "layer": null,
+    "layer": "EarthForce Space",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 8.6366,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Fleming",
+        "leadsTo": "Fleming"
+      },
+      {
+        "name": "Wormhole to DG Fleming 6.302",
+        "leadsTo": "DG Fleming 6.302"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
     "planets": 0,
     "moons": 0,
-    "asteroids": 0,
+    "asteroids": 5,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Fleming",
+      "Wormhole to DG Fleming 6.302"
+    ]
   },
   {
     "id": 0,
@@ -68343,16 +68476,25 @@
     "wormholeNames": []
   },
   {
-    "id": 0,
+    "id": 85710,
     "name": "DG Senate 10.215",
-    "layer": null,
+    "layer": "EarthForce Space",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 8.597969,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Senate",
+        "leadsTo": "Senate"
+      },
+      {
+        "name": "Wormhole to DG Senate 9.215",
+        "leadsTo": "DG Senate 9.215"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
     "planets": 0,
     "moons": 0,
     "asteroids": 0,
@@ -68360,9 +68502,12 @@
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Senate",
+      "Wormhole to DG Senate 9.215"
+    ]
   },
   {
     "id": 0,
@@ -68409,26 +68554,38 @@
     "wormholeNames": []
   },
   {
-    "id": 0,
+    "id": 90845,
     "name": "DG Amegla 9.262",
-    "layer": null,
+    "layer": "EarthForce Space",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 9.349325,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Amegla",
+        "leadsTo": "Amegla"
+      },
+      {
+        "name": "Wormhole to DG Amegla 8.262",
+        "leadsTo": "DG Amegla 8.262"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 2,
     "moons": 0,
     "asteroids": 0,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Amegla",
+      "Wormhole to DG Amegla 8.262"
+    ]
   },
   {
     "id": 0,
@@ -68497,16 +68654,29 @@
     "wormholeNames": []
   },
   {
-    "id": 0,
+    "id": 62582,
     "name": "DG Yeller 9.7",
-    "layer": null,
+    "layer": "EarthForce Space",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 8.594942,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Yeller",
+        "leadsTo": "Yeller"
+      },
+      {
+        "name": "Wormhole to DG Yeller 3.7A",
+        "leadsTo": "DG Yeller 3.7A"
+      },
+      {
+        "name": "Wormhole to DG Yeller 4.7B",
+        "leadsTo": "DG Yeller 4.7B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
     "planets": 0,
     "moons": 0,
     "asteroids": 0,
@@ -68514,9 +68684,13 @@
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Yeller",
+      "Wormhole to DG Yeller 3.7A",
+      "Wormhole to DG Yeller 4.7B"
+    ]
   },
   {
     "id": 0,
@@ -68563,16 +68737,25 @@
     "wormholeNames": []
   },
   {
-    "id": 0,
+    "id": 92899,
     "name": "DG Kine 4.278",
-    "layer": null,
+    "layer": "EarthForce Space",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 10.73657,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Kine",
+        "leadsTo": "Kine"
+      },
+      {
+        "name": "Wormhole to DG Kine 3.278",
+        "leadsTo": "DG Kine 3.278"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
     "planets": 0,
     "moons": 0,
     "asteroids": 0,
@@ -68580,9 +68763,12 @@
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Kine",
+      "Wormhole to DG Kine 3.278"
+    ]
   },
   {
     "id": 0,
@@ -68673,16 +68859,29 @@
     "wormholeNames": []
   },
   {
-    "id": 0,
+    "id": 71000,
     "name": "DG Zyzzyva 7.84",
-    "layer": null,
+    "layer": "EarthForce Space",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 11.775233,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Zyzzyva",
+        "leadsTo": "Zyzzyva"
+      },
+      {
+        "name": "Wormhole to DG Zyzzyva 3.84A",
+        "leadsTo": "DG Zyzzyva 3.84A"
+      },
+      {
+        "name": "Wormhole to DG Zyzzyva 2.84B",
+        "leadsTo": "DG Zyzzyva 2.84B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
     "planets": 0,
     "moons": 0,
     "asteroids": 0,
@@ -68690,9 +68889,13 @@
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Zyzzyva",
+      "Wormhole to DG Zyzzyva 3.84A",
+      "Wormhole to DG Zyzzyva 2.84B"
+    ]
   },
   {
     "id": 0,
@@ -69295,16 +69498,25 @@
     ]
   },
   {
-    "id": 0,
+    "id": 109966,
     "name": "DG Free Market 3.436",
-    "layer": null,
+    "layer": "EarthForce Space",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 1.946057,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Free Market",
+        "leadsTo": "Free Market"
+      },
+      {
+        "name": "Wormhole to DG Free Market 2.436",
+        "leadsTo": "DG Free Market 2.436"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
     "planets": 0,
     "moons": 0,
     "asteroids": 0,
@@ -69312,9 +69524,12 @@
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Free Market",
+      "Wormhole to DG Free Market 2.436"
+    ]
   },
   {
     "id": 0,
@@ -69527,26 +69742,43 @@
     "wormholeNames": []
   },
   {
-    "id": 0,
+    "id": 122646,
     "name": "DG Damalr 8.548",
-    "layer": null,
+    "layer": "EarthForce Space",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 4.534636,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
-    "moons": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Damalr",
+        "leadsTo": "DG Damalr 2.548B"
+      },
+      {
+        "name": "Wormhole to DG Damalr 4.548A",
+        "leadsTo": "DG Damalr 4.548A"
+      },
+      {
+        "name": "Wormhole to DG Damalr 2.548B",
+        "leadsTo": "DG Damalr 2.548B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 3,
+    "moons": 1,
     "asteroids": 0,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Damalr",
+      "Wormhole to DG Damalr 4.548A",
+      "Wormhole to DG Damalr 2.548B"
+    ]
   },
   {
     "id": 0,
@@ -72541,16 +72773,29 @@
     "wormholeNames": []
   },
   {
-    "id": 0,
+    "id": 109050,
     "name": "DG Baade's Galaxy A 7.426",
-    "layer": null,
+    "layer": "EarthForce Space",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 8.389004,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Baade's Galaxy A",
+        "leadsTo": "Baade's Galaxy A"
+      },
+      {
+        "name": "Wormhole to DG Baade's Galaxy A 3.426A",
+        "leadsTo": "DG Baade's Galaxy A 3.426A"
+      },
+      {
+        "name": "Wormhole to DG Baade's Galaxy A 2.426B",
+        "leadsTo": "DG Baade's Galaxy A 2.426B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
     "planets": 0,
     "moons": 0,
     "asteroids": 0,
@@ -72558,9 +72803,13 @@
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Baade's Galaxy A",
+      "Wormhole to DG Baade's Galaxy A 3.426A",
+      "Wormhole to DG Baade's Galaxy A 2.426B"
+    ]
   },
   {
     "id": 0,
@@ -129964,6 +130213,1520 @@
     "wormholeNames": [
       "Wormhole to DG Vustaban 1.443B",
       "Wormhole to Vustaban"
+    ]
+  },
+  {
+    "id": 109977,
+    "name": "DG Free Market 2.436",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 1.984978,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Free Market 3.436",
+        "leadsTo": "DG Free Market 3.436"
+      },
+      {
+        "name": "Wormhole to DG Free Market 1.436",
+        "leadsTo": "DG Free Market 1.436"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Free Market 3.436",
+      "Wormhole to DG Free Market 1.436"
+    ]
+  },
+  {
+    "id": 109985,
+    "name": "DG Free Market 1.436",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 2.024678,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Free Market 2.436",
+        "leadsTo": "DG Free Market 2.436"
+      },
+      {
+        "name": "Wormhole to DG Free Market 0.436",
+        "leadsTo": "DG Free Market 0.436"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Free Market 2.436",
+      "Wormhole to DG Free Market 0.436"
+    ]
+  },
+  {
+    "id": 109993,
+    "name": "DG Free Market 0.436",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 2.065171,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Free Market 1.436",
+        "leadsTo": "DG Free Market 1.436"
+      },
+      {
+        "name": "Wormhole to Free Market",
+        "leadsTo": "Free Market"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Free Market 1.436",
+      "Wormhole to Free Market"
+    ]
+  },
+  {
+    "id": 0,
+    "name": "DG Damalr 4.548A",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 122731,
+    "name": "DG Damalr 2.548B",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 4.625329,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Damalr 8.548",
+        "leadsTo": "DG Damalr 8.548"
+      },
+      {
+        "name": "Wormhole to DG Damalr 1.548B",
+        "leadsTo": "DG Damalr 1.548B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 4,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Damalr 8.548",
+      "Wormhole to DG Damalr 1.548B"
+    ]
+  },
+  {
+    "id": 122748,
+    "name": "DG Damalr 1.548B",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 4.717835,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Damalr 2.548B",
+        "leadsTo": "DG Damalr 2.548B"
+      },
+      {
+        "name": "Wormhole to DG Damalr 0.548B",
+        "leadsTo": "DG Damalr 0.548B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Damalr 2.548B",
+      "Wormhole to DG Damalr 0.548B"
+    ]
+  },
+  {
+    "id": 122758,
+    "name": "DG Damalr 0.548B",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 4.812192,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Damalr 1.548B",
+        "leadsTo": "DG Damalr 1.548B"
+      },
+      {
+        "name": "Wormhole to Damalr",
+        "leadsTo": "Damalr"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Damalr 1.548B",
+      "Wormhole to Damalr"
+    ]
+  },
+  {
+    "id": 0,
+    "name": "DG Ranas con Ganas 2.180",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 95574,
+    "name": "DG Fleming 6.302",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 8.809332,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Fleming 7.302",
+        "leadsTo": "DG Fleming 7.302"
+      },
+      {
+        "name": "Wormhole to DG Fleming 2.302A",
+        "leadsTo": "DG Fleming 2.302A"
+      },
+      {
+        "name": "Wormhole to DG Fleming 2.302B",
+        "leadsTo": "DG Fleming 2.302B"
+      }
+    ],
+    "dungeons": 3,
+    "stars": 1,
+    "planets": 2,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Fleming 7.302",
+      "Wormhole to DG Fleming 2.302A",
+      "Wormhole to DG Fleming 2.302B"
+    ]
+  },
+  {
+    "id": 95586,
+    "name": "DG Fleming 2.302A",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 8.985519,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Fleming 6.302",
+        "leadsTo": "DG Fleming 6.302"
+      },
+      {
+        "name": "Wormhole to DG Fleming 1.302A",
+        "leadsTo": "DG Fleming 1.302A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Fleming 6.302",
+      "Wormhole to DG Fleming 1.302A"
+    ]
+  },
+  {
+    "id": 95619,
+    "name": "DG Fleming 2.302B",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 8.985519,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Fleming 6.302",
+        "leadsTo": "DG Fleming 6.302"
+      },
+      {
+        "name": "Wormhole to DG Fleming 1.302B",
+        "leadsTo": "DG Fleming 1.302B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 4,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Fleming 6.302",
+      "Wormhole to DG Fleming 1.302B"
+    ]
+  },
+  {
+    "id": 95631,
+    "name": "DG Fleming 1.302B",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 9.165229,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Fleming 2.302B",
+        "leadsTo": "DG Fleming 2.302B"
+      },
+      {
+        "name": "Wormhole to DG Fleming 0.302B",
+        "leadsTo": "DG Fleming 0.302B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Fleming 2.302B",
+      "Wormhole to DG Fleming 0.302B"
+    ]
+  },
+  {
+    "id": 95640,
+    "name": "DG Fleming 0.302B",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 9.348534,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Fleming 1.302B",
+        "leadsTo": "DG Fleming 1.302B"
+      },
+      {
+        "name": "Wormhole to Fleming",
+        "leadsTo": "Fleming"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Fleming 1.302B",
+      "Wormhole to Fleming"
+    ]
+  },
+  {
+    "id": 95594,
+    "name": "DG Fleming 1.302A",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 9.165229,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Fleming 2.302A",
+        "leadsTo": "DG Fleming 2.302A"
+      },
+      {
+        "name": "Wormhole to DG Fleming 0.302A",
+        "leadsTo": "DG Fleming 0.302A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 2,
+    "moons": 1,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Fleming 2.302A",
+      "Wormhole to DG Fleming 0.302A"
+    ]
+  },
+  {
+    "id": 95606,
+    "name": "DG Fleming 0.302A",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 9.348534,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Fleming 1.302A",
+        "leadsTo": "DG Fleming 1.302A"
+      },
+      {
+        "name": "Wormhole to Fleming",
+        "leadsTo": "Fleming"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Fleming 1.302A",
+      "Wormhole to Fleming"
+    ]
+  },
+  {
+    "id": 62591,
+    "name": "DG Yeller 3.7A",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 8.766841,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Yeller 9.7",
+        "leadsTo": "DG Yeller 9.7"
+      },
+      {
+        "name": "Wormhole to DG Yeller 2.7A",
+        "leadsTo": "DG Yeller 2.7A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Yeller 9.7",
+      "Wormhole to DG Yeller 2.7A"
+    ]
+  },
+  {
+    "id": 0,
+    "name": "DG Yeller 4.7B",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 62600,
+    "name": "DG Yeller 2.7A",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 8.942178,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Yeller 3.7A",
+        "leadsTo": "DG Yeller 3.7A"
+      },
+      {
+        "name": "Wormhole to DG Yeller 1.7A",
+        "leadsTo": "DG Yeller 1.7A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Yeller 3.7A",
+      "Wormhole to DG Yeller 1.7A"
+    ]
+  },
+  {
+    "id": 62613,
+    "name": "DG Yeller 1.7A",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 9.121021,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Yeller 2.7A",
+        "leadsTo": "DG Yeller 2.7A"
+      },
+      {
+        "name": "Wormhole to DG Yeller 0.7A",
+        "leadsTo": "DG Yeller 0.7A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Yeller 2.7A",
+      "Wormhole to DG Yeller 0.7A"
+    ]
+  },
+  {
+    "id": 62627,
+    "name": "DG Yeller 0.7A",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 9.303442,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Yeller 1.7A",
+        "leadsTo": "DG Yeller 1.7A"
+      },
+      {
+        "name": "Wormhole to Yeller",
+        "leadsTo": "Yeller"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Yeller 1.7A",
+      "Wormhole to Yeller"
+    ]
+  },
+  {
+    "id": 90855,
+    "name": "DG Amegla 8.262",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 9.536312,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Amegla 9.262",
+        "leadsTo": "DG Amegla 9.262"
+      },
+      {
+        "name": "Wormhole to DG Amegla 7.262",
+        "leadsTo": "DG Amegla 7.262"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
+    "moons": 1,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Amegla 9.262",
+      "Wormhole to DG Amegla 7.262"
+    ]
+  },
+  {
+    "id": 90867,
+    "name": "DG Amegla 7.262",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 9.727038,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Amegla 8.262",
+        "leadsTo": "DG Amegla 8.262"
+      },
+      {
+        "name": "Wormhole to DG Amegla 6.262",
+        "leadsTo": "DG Amegla 6.262"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Amegla 8.262",
+      "Wormhole to DG Amegla 6.262"
+    ]
+  },
+  {
+    "id": 90877,
+    "name": "DG Amegla 6.262",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 9.921579,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Amegla 7.262",
+        "leadsTo": "DG Amegla 7.262"
+      },
+      {
+        "name": "Wormhole to DG Amegla 2.262A",
+        "leadsTo": "DG Amegla 2.262A"
+      },
+      {
+        "name": "Wormhole to DG Amegla 2.262B",
+        "leadsTo": "DG Amegla 2.262B"
+      }
+    ],
+    "dungeons": 3,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Amegla 7.262",
+      "Wormhole to DG Amegla 2.262A",
+      "Wormhole to DG Amegla 2.262B"
+    ]
+  },
+  {
+    "id": 90890,
+    "name": "DG Amegla 2.262A",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 10.12001,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Amegla 6.262",
+        "leadsTo": "DG Amegla 6.262"
+      },
+      {
+        "name": "Wormhole to DG Amegla 1.262A",
+        "leadsTo": "DG Amegla 1.262A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 3,
+    "moons": 1,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Amegla 6.262",
+      "Wormhole to DG Amegla 1.262A"
+    ]
+  },
+  {
+    "id": 90928,
+    "name": "DG Amegla 2.262B",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 10.12001,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Amegla 6.262",
+        "leadsTo": "DG Amegla 6.262"
+      },
+      {
+        "name": "Wormhole to DG Amegla 1.262B",
+        "leadsTo": "DG Amegla 1.262B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 3,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Amegla 6.262",
+      "Wormhole to DG Amegla 1.262B"
+    ]
+  },
+  {
+    "id": 90939,
+    "name": "DG Amegla 1.262B",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 10.322411,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Amegla 2.262B",
+        "leadsTo": "DG Amegla 2.262B"
+      },
+      {
+        "name": "Wormhole to DG Amegla 0.262B",
+        "leadsTo": "DG Amegla 0.262B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Amegla 2.262B",
+      "Wormhole to DG Amegla 0.262B"
+    ]
+  },
+  {
+    "id": 90948,
+    "name": "DG Amegla 0.262B",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 10.528859,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Amegla 1.262B",
+        "leadsTo": "DG Amegla 1.262B"
+      },
+      {
+        "name": "Wormhole to Amegla",
+        "leadsTo": "Amegla"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Amegla 1.262B",
+      "Wormhole to Amegla"
+    ]
+  },
+  {
+    "id": 85719,
+    "name": "DG Senate 9.215",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 8.769928,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Senate 10.215",
+        "leadsTo": "DG Senate 10.215"
+      },
+      {
+        "name": "Wormhole to DG Senate 8.215",
+        "leadsTo": "DG Senate 8.215"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 3,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Senate 10.215",
+      "Wormhole to DG Senate 8.215"
+    ]
+  },
+  {
+    "id": 0,
+    "name": "DG Senate 8.215",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 90904,
+    "name": "DG Amegla 1.262A",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 10.322411,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Amegla 2.262A",
+        "leadsTo": "DG Amegla 2.262A"
+      },
+      {
+        "name": "Wormhole to DG Amegla 0.262A",
+        "leadsTo": "DG Amegla 0.262A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 3,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Amegla 2.262A",
+      "Wormhole to DG Amegla 0.262A"
+    ]
+  },
+  {
+    "id": 90914,
+    "name": "DG Amegla 0.262A",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 10.528859,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Amegla 1.262A",
+        "leadsTo": "DG Amegla 1.262A"
+      },
+      {
+        "name": "Wormhole to Amegla",
+        "leadsTo": "Amegla"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 5,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Amegla 1.262A",
+      "Wormhole to Amegla"
+    ]
+  },
+  {
+    "id": 92909,
+    "name": "DG Kine 3.278",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 10.951301,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Kine 4.278",
+        "leadsTo": "DG Kine 4.278"
+      },
+      {
+        "name": "Wormhole to DG Kine 2.278",
+        "leadsTo": "DG Kine 2.278"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Kine 4.278",
+      "Wormhole to DG Kine 2.278"
+    ]
+  },
+  {
+    "id": 92919,
+    "name": "DG Kine 2.278",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 11.170327,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Kine 3.278",
+        "leadsTo": "DG Kine 3.278"
+      },
+      {
+        "name": "Wormhole to DG Kine 1.278",
+        "leadsTo": "DG Kine 1.278"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Kine 3.278",
+      "Wormhole to DG Kine 1.278"
+    ]
+  },
+  {
+    "id": 92927,
+    "name": "DG Kine 1.278",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 11.393733,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Kine 2.278",
+        "leadsTo": "DG Kine 2.278"
+      },
+      {
+        "name": "Wormhole to DG Kine 0.278",
+        "leadsTo": "DG Kine 0.278"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Kine 2.278",
+      "Wormhole to DG Kine 0.278"
+    ]
+  },
+  {
+    "id": 92935,
+    "name": "DG Kine 0.278",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 11.621608,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Kine 1.278",
+        "leadsTo": "DG Kine 1.278"
+      },
+      {
+        "name": "Wormhole to Kine",
+        "leadsTo": "Kine"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Kine 1.278",
+      "Wormhole to Kine"
+    ]
+  },
+  {
+    "id": 71008,
+    "name": "DG Zyzzyva 3.84A",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 12.010738,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Zyzzyva 7.84",
+        "leadsTo": "DG Zyzzyva 7.84"
+      },
+      {
+        "name": "Wormhole to DG Zyzzyva 2.84A",
+        "leadsTo": "DG Zyzzyva 2.84A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 3,
+    "moons": 1,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Zyzzyva 7.84",
+      "Wormhole to DG Zyzzyva 2.84A"
+    ]
+  },
+  {
+    "id": 71058,
+    "name": "DG Zyzzyva 2.84B",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 12.010738,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Zyzzyva 7.84",
+        "leadsTo": "DG Zyzzyva 7.84"
+      },
+      {
+        "name": "Wormhole to DG Zyzzyva 1.84B",
+        "leadsTo": "DG Zyzzyva 1.84B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 5,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Zyzzyva 7.84",
+      "Wormhole to DG Zyzzyva 1.84B"
+    ]
+  },
+  {
+    "id": 71069,
+    "name": "DG Zyzzyva 1.84B",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 12.250953,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Zyzzyva 2.84B",
+        "leadsTo": "DG Zyzzyva 2.84B"
+      },
+      {
+        "name": "Wormhole to DG Zyzzyva 0.84B",
+        "leadsTo": "DG Zyzzyva 0.84B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 5,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Zyzzyva 2.84B",
+      "Wormhole to DG Zyzzyva 0.84B"
+    ]
+  },
+  {
+    "id": 71079,
+    "name": "DG Zyzzyva 0.84B",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 12.495972,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Zyzzyva 1.84B",
+        "leadsTo": "DG Zyzzyva 1.84B"
+      },
+      {
+        "name": "Wormhole to Zyzzyva",
+        "leadsTo": "Zyzzyva"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Zyzzyva 1.84B",
+      "Wormhole to Zyzzyva"
+    ]
+  },
+  {
+    "id": 71022,
+    "name": "DG Zyzzyva 2.84A",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 12.250953,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Zyzzyva 3.84A",
+        "leadsTo": "DG Zyzzyva 3.84A"
+      },
+      {
+        "name": "Wormhole to DG Zyzzyva 1.84A",
+        "leadsTo": "DG Zyzzyva 1.84A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Zyzzyva 3.84A",
+      "Wormhole to DG Zyzzyva 1.84A"
+    ]
+  },
+  {
+    "id": 71030,
+    "name": "DG Zyzzyva 1.84A",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 12.495972,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Zyzzyva 2.84A",
+        "leadsTo": "DG Zyzzyva 2.84A"
+      },
+      {
+        "name": "Wormhole to DG Zyzzyva 0.84A",
+        "leadsTo": "DG Zyzzyva 0.84A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 2,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Zyzzyva 2.84A",
+      "Wormhole to DG Zyzzyva 0.84A"
+    ]
+  },
+  {
+    "id": 71041,
+    "name": "DG Zyzzyva 0.84A",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 12.745891,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Zyzzyva 1.84A",
+        "leadsTo": "DG Zyzzyva 1.84A"
+      },
+      {
+        "name": "Wormhole to Zyzzyva",
+        "leadsTo": "Zyzzyva"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 2,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Zyzzyva 1.84A",
+      "Wormhole to Zyzzyva"
+    ]
+  },
+  {
+    "id": 0,
+    "name": "DG Baade's Galaxy A 3.426A",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 109101,
+    "name": "DG Baade's Galaxy A 2.426B",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 8.556784,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Baade's Galaxy A 7.426",
+        "leadsTo": "DG Baade's Galaxy A 7.426"
+      },
+      {
+        "name": "Wormhole to DG Baade's Galaxy A 1.426B",
+        "leadsTo": "DG Baade's Galaxy A 1.426B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Baade's Galaxy A 7.426",
+      "Wormhole to DG Baade's Galaxy A 1.426B"
+    ]
+  },
+  {
+    "id": 109111,
+    "name": "DG Baade's Galaxy A 1.426B",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 8.72792,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Baade's Galaxy A 2.426B",
+        "leadsTo": "DG Baade's Galaxy A 2.426B"
+      },
+      {
+        "name": "Wormhole to DG Baade's Galaxy A 0.426B",
+        "leadsTo": "DG Baade's Galaxy A 0.426B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Baade's Galaxy A 2.426B",
+      "Wormhole to DG Baade's Galaxy A 0.426B"
+    ]
+  },
+  {
+    "id": 109128,
+    "name": "DG Baade's Galaxy A 0.426B",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 8.902478,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Baade's Galaxy A 1.426B",
+        "leadsTo": "DG Baade's Galaxy A 1.426B"
+      },
+      {
+        "name": "Wormhole to Baade's Galaxy A",
+        "leadsTo": "Baade's Galaxy A"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 2,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Baade's Galaxy A 1.426B",
+      "Wormhole to Baade's Galaxy A"
     ]
   }
 ]

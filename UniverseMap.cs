@@ -616,7 +616,7 @@ namespace ssbot_6_cs {
             public Node? parent;
             public int gScore; // Cost of path from start to node
         }
-        public static GalaxyPath GetPath(Galaxy from, Galaxy to, List<string>? ignoredGalaxies = null) {
+        public static GalaxyPath GetPath(Galaxy from, Galaxy to, List<string>? ignoredGalaxies = null, bool hasWarp4 = true) {
             if(from == null || to == null) return GalaxyPath.Invalid;
             lock(mtx) {
                 List<Galaxy> path = new List<Galaxy>();
@@ -660,9 +660,12 @@ namespace ssbot_6_cs {
                         Galaxy neighbour = GetGalaxyByNameInternal(galName);
                         // Validate neighbour
                         if(neighbour == null) continue;
-                        if(ignoredGalaxies != null && ignoredGalaxies.Contains(neighbour.name)) continue; // Do not path through ignored galaxies
-                        if(IsDungeon(neighbour.name) && GetDungeonDepthLevel(neighbour.name) == 0) continue; // Do not path through dungeon bosses
-                                                                                                             // If neighbour is in closedList, continue
+                        bool isTarget = neighbour.name == to.name;
+                        if(!isTarget) {
+                            if(IsWarp4(neighbour) && !hasWarp4) continue;
+                            if(ignoredGalaxies != null && ignoredGalaxies.Contains(neighbour.name)) continue; // Do not path through ignored galaxies
+                            if(IsDungeon(neighbour.name) && GetDungeonDepthLevel(neighbour.name) == 0) continue; // Do not path through dungeon bosses
+                        }                                                       // If neighbour is in closedList, continue
                         bool inClosedList = false;
                         foreach(Node node in closedList) {
                             if(node.galaxy == neighbour) {
@@ -712,77 +715,77 @@ namespace ssbot_6_cs {
             if(start == null) return;
             if(callback == null) return;
             lock(mtx) {
-                    List<Galaxy> path = new List<Galaxy>();
+                List<Galaxy> path = new List<Galaxy>();
 
-                    List<Node> openList = new List<Node>();
-                    List<Node> closedList = new List<Node>();
+                List<Node> openList = new List<Node>();
+                List<Node> closedList = new List<Node>();
 
-                    Node startNode = new Node();
-                    startNode.galaxy = start;
-                    startNode.parent = null;
-                    startNode.gScore = 0;
-                    openList.Add(startNode);
+                Node startNode = new Node();
+                startNode.galaxy = start;
+                startNode.parent = null;
+                startNode.gScore = 0;
+                openList.Add(startNode);
 
-                    while(openList.Count > 0) {
-                        // Get node with lowest gScore
-                        Node currentNode = openList[0];
-                        for(int i = 1; i < openList.Count; i++) {
-                            if(openList[i].gScore < currentNode.gScore) {
-                                currentNode = openList[i];
+                while(openList.Count > 0) {
+                    // Get node with lowest gScore
+                    Node currentNode = openList[0];
+                    for(int i = 1; i < openList.Count; i++) {
+                        if(openList[i].gScore < currentNode.gScore) {
+                            currentNode = openList[i];
+                        }
+                    }
+                    // Remove currentNode from openList
+                    openList.Remove(currentNode);
+                    closedList.Add(currentNode);
+                    // Invoke callback for current node, if it returns false then break the loop
+                    if(!callback(currentNode.galaxy)) {
+                        return;
+                    }
+                    // If not goal then check its neighbours and add them to open list
+                    foreach(string wormholeName in currentNode.galaxy.wormholes) {
+                        if(wormholeName == null) continue;
+                        string galName = GetGalaxyNameFromWormhole(wormholeName);
+                        Galaxy neighbour = GetGalaxyByNameInternal(galName);
+                        // Validate neighbour
+                        if(neighbour == null) continue;
+                        if(ignoredGalaxies != null && ignoredGalaxies.Contains(neighbour.name)) continue; // Do not path through ignored galaxies
+                        if(IsDungeon(neighbour.name) && GetDungeonDepthLevel(neighbour.name) == 0) continue; // Do not path through dungeon bosses
+                                                                                                             // If neighbour is in closedList, continue
+                        bool inClosedList = false;
+                        foreach(Node node in closedList) {
+                            if(node.galaxy == neighbour) {
+                                inClosedList = true;
+                                break;
                             }
                         }
-                        // Remove currentNode from openList
-                        openList.Remove(currentNode);
-                        closedList.Add(currentNode);
-                        // Invoke callback for current node, if it returns false then break the loop
-                        if(!callback(currentNode.galaxy)) {
-                            return;
+                        if(inClosedList) {
+                            continue;
                         }
-                        // If not goal then check its neighbours and add them to open list
-                        foreach(string wormholeName in currentNode.galaxy.wormholes) {
-                            if(wormholeName == null) continue;
-                            string galName = GetGalaxyNameFromWormhole(wormholeName);
-                            Galaxy neighbour = GetGalaxyByNameInternal(galName);
-                            // Validate neighbour
-                            if(neighbour == null) continue;
-                            if(ignoredGalaxies != null && ignoredGalaxies.Contains(neighbour.name)) continue; // Do not path through ignored galaxies
-                            if(IsDungeon(neighbour.name) && GetDungeonDepthLevel(neighbour.name) == 0) continue; // Do not path through dungeon bosses
-                            // If neighbour is in closedList, continue
-                            bool inClosedList = false;
-                            foreach(Node node in closedList) {
-                                if(node.galaxy == neighbour) {
-                                    inClosedList = true;
-                                    break;
-                                }
+                        // Calculate tentative gScore for neighbour
+                        int tentativeGScore = currentNode.gScore + 1;
+                        // If neighbour is not in openList, add it
+                        bool inOpenList = false;
+                        Node neighbourNode = null;
+                        foreach(Node node in openList) {
+                            if(node.galaxy == neighbour) {
+                                inOpenList = true;
+                                neighbourNode = node;
+                                break;
                             }
-                            if(inClosedList) {
-                                continue;
-                            }
-                            // Calculate tentative gScore for neighbour
-                            int tentativeGScore = currentNode.gScore + 1;
-                            // If neighbour is not in openList, add it
-                            bool inOpenList = false;
-                            Node neighbourNode = null;
-                            foreach(Node node in openList) {
-                                if(node.galaxy == neighbour) {
-                                    inOpenList = true;
-                                    neighbourNode = node;
-                                    break;
-                                }
-                            }
-                            if(!inOpenList) {
-                                neighbourNode = new Node();
-                                neighbourNode.galaxy = neighbour;
-                                openList.Add(neighbourNode);
-                            }
-                            // If this path to neighbour is better than any previous one, set neighbour's parent to currentNode
-                            if(tentativeGScore < neighbourNode.gScore || neighbourNode.parent == null) {
-                                neighbourNode.parent = currentNode;
-                                neighbourNode.gScore = tentativeGScore;
-                            }
+                        }
+                        if(!inOpenList) {
+                            neighbourNode = new Node();
+                            neighbourNode.galaxy = neighbour;
+                            openList.Add(neighbourNode);
+                        }
+                        // If this path to neighbour is better than any previous one, set neighbour's parent to currentNode
+                        if(tentativeGScore < neighbourNode.gScore || neighbourNode.parent == null) {
+                            neighbourNode.parent = currentNode;
+                            neighbourNode.gScore = tentativeGScore;
                         }
                     }
                 }
+            }
         }
         public static int GetDistance(Galaxy from, Galaxy to) {
             GalaxyPath path = GetPath(from, to, null);

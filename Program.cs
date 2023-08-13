@@ -128,7 +128,7 @@ namespace ssbot_6_cs {
                         }
                         lock(Program.bots) {
                             foreach(var bot in Program.bots) {
-                                if(bot == leader) continue;
+                                if(bot == leader || bot.IsDead) continue;
                                 if(bot.currentLocation != leader.currentLocation) continue;
                                 if(bot.ai is AI_Assist) bot.Autopilot(leader.playerEntity.position);
                             }
@@ -147,7 +147,7 @@ namespace ssbot_6_cs {
                             }
 
                             foreach(var bot in Program.bots) {
-                                if(bot == leader) continue;
+                                if(bot == leader || bot.IsDead) continue;
                                 if(bot.currentLocation != leader.currentLocation) continue;
                                 if(bot.ai is AI_Assist) bot.Autopilot(leadersTarget.position);
                             }
@@ -173,7 +173,7 @@ namespace ssbot_6_cs {
                         var leaderBot = AI_Assist.GetLeaderBot();
                         lock(bots) {
                             foreach(var bot in bots) {
-                                if(bot == leaderBot) continue;
+                                if(bot == leaderBot || bot.IsDead) continue;
                                 bot.SendKey((char)Keys.F);
                             }
                         }
@@ -188,7 +188,10 @@ namespace ssbot_6_cs {
                                 assistAI.priorityTargetId = 0;
                             }
                         }
-                    } else if((Keys)vkCode == Keys.F7) {
+                    } else if((Keys)vkCode == Keys.F7) { // Unset forced galaxy on selected bot
+                        var selectedBot = GetForegroundWindowBot();
+                        if(selectedBot == null) goto ret;
+                        selectedBot.forceMoveToGalaxy = "";
 
                     } else if((Keys)vkCode == Keys.F8) {
 

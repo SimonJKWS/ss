@@ -5,7 +5,7 @@ using System.Runtime.InteropServices;
 namespace ssbot_6_cs {
     internal class BotInstance {
         public override string ToString() {
-            return name;
+            return name + ((playerEntity != null)? " " + playerEntity?.name : "");
         }
 
         #region ===== Imports
@@ -206,6 +206,12 @@ namespace ssbot_6_cs {
         public void Unpause(Color color) {
             paused = false;
             statusLabel.ForeColor = color;
+            var lastCharacter = playerEntity.name;
+            memory.UpdateAddresses();
+            UpdatePlayerData();
+            if(lastCharacter != playerEntity.name) {
+                loginState = LoginState.NotLoggedIn;
+            }
         }
 
         public T SetCombatAI<T>() where T : CombatAI {
@@ -601,7 +607,7 @@ namespace ssbot_6_cs {
         }
         public void SetPathTo(Galaxy galaxy) {
             if(currentPath == null || currentPath.Length() == 0 || currentPath.GetLastNode() != galaxy) {
-                currentPath = UniverseMap.GetPath(currentLocation, galaxy, inaccessibleGalaxies);
+                currentPath = UniverseMap.GetPath(currentLocation, galaxy, inaccessibleGalaxies, hasWarp4);
             }
         }
         public bool SetPathTo(string destination) {
@@ -1243,12 +1249,17 @@ namespace ssbot_6_cs {
             }
             UpdateWindowName();
         }
+        private long updateWindowNameCooldown;
         private void UpdateWindowName() {
-            string str = name;
+            if(Program.time < updateWindowNameCooldown) return;
+            updateWindowNameCooldown = Program.time + 1000;
+            string str = (loginState == LoginState.InGame) ? playerEntity.name : name;
             if(lockToPositionToggle) str += " [P]";
 
             SetWindowText(hWindow, str);
         }
+
+        private long entityListUpdateCooldown;
         public void Update() {
             while(running) {
                 try {
@@ -1277,9 +1288,11 @@ namespace ssbot_6_cs {
                     if(lastLoginState == LoginState.InGame && loginState != LoginState.InGame) {
                         onLoggedOff?.Invoke();
                         Log("Logged off");
+                        SetWindowText(hWindow, name);
                     } else if(lastLoginState != LoginState.InGame && loginState == LoginState.InGame) {
                         memory.UpdateAddresses();
                         onLoggedIn?.Invoke();
+                        SetWindowText(hWindow, playerEntity.name);
 
                         UpdateWeaponData();
                         Log("Logged in");
@@ -1313,7 +1326,10 @@ namespace ssbot_6_cs {
                     }
                     // Update data
                     UpdatePlayerData();
-                    entityList.Update(memory, this);
+                    if(Program.time > entityListUpdateCooldown) {
+                        entityList.Update(memory, this);
+                        entityListUpdateCooldown = Program.time + 200;
+                    }
                     gameChat.Update();
                     inventory.Update();
 
@@ -1336,6 +1352,16 @@ namespace ssbot_6_cs {
                         lastLocationName = sysName;
                     }
 
+                    // Handle death
+                    
+                    if(IsDead) {
+                        LogAction("Dead");
+                        UpdateLabel();
+                        ai?.Update();
+                        Thread.Sleep(20);
+                        continue;
+                    }
+
                     // Shield tweak
                     if(!IsDocked()) {
                         if(shieldPercent < 0.8f) {
@@ -1353,12 +1379,13 @@ namespace ssbot_6_cs {
                         }
                     }
                     // Handle forced autopilot
-                    if(forceMoveToGalaxy != "") {
+                    if(forceMoveToGalaxy != "" && !IsDead) {
                         if(currentLocation.name != forceMoveToGalaxy) {
                             LogAction("Forcing move to " + forceMoveToGalaxy);
                             SetPathTo(forceMoveToGalaxy);
                             TraversePath();
                             //combatai?.Update(false);
+                            Thread.Sleep(20);
                             continue;
                         } else {
                             forceMoveToGalaxy = "";
