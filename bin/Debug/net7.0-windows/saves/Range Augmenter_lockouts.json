@@ -11,13 +11,18 @@
       "lockoutTime": 390300000
     },
     {
-      "lockoutGalaxy": "DG Demar 0.428",
-      "lockoutStart": 1691945020865,
+      "lockoutGalaxy": "DG Bronson 0.324A",
+      "lockoutStart": 1691950513675,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Demar 0.462A",
-      "lockoutStart": 1691945641101,
+      "lockoutGalaxy": "DG Calypso 0.427",
+      "lockoutStart": 1691950974884,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Sussex 0.4B",
+      "lockoutStart": 1691951482024,
       "lockoutTime": 3600000
     }
   ]

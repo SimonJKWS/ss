@@ -16713,7 +16713,73 @@
     "rootGalaxy": "Bronson",
     "depth": 12,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Bronson 12.324",
+        "mobs": []
+      },
+      {
+        "galaxy": "DG Bronson 4.324A",
+        "mobs": [
+          {
+            "name": "Cannibalistic Forgotten the Vegetarian",
+            "ship": "UnForgone",
+            "level": 1626,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Bronson 3.324A",
+        "mobs": [
+          {
+            "name": "Harmful Forgotten the Snake",
+            "ship": "UnForgone",
+            "level": 1624,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Bronson 2.324A",
+        "mobs": [
+          {
+            "name": "UrQa Kasa'uu",
+            "ship": "Qokuji'qi",
+            "level": 1474,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Bronson 1.324A",
+        "mobs": [
+          {
+            "name": "Uuu'Akka",
+            "ship": "Qokuji'qi",
+            "level": 1452,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Bronson 0.324A",
+        "mobs": [
+          {
+            "name": "Jehanne Darc",
+            "ship": "Omega Platform",
+            "level": 1910,
+            "amount": 1
+          },
+          {
+            "name": "Crab Grass",
+            "ship": "Big Green",
+            "level": 723,
+            "amount": 5
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Pastorite 5.69",
@@ -21037,7 +21103,97 @@
     "rootGalaxy": "Alchiba",
     "depth": 9,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Alchiba 9.542",
+        "mobs": [
+          {
+            "name": "Uka Vazuk",
+            "ship": "Qokuji'qi",
+            "level": 1460,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Alchiba 8.542",
+        "mobs": [
+          {
+            "name": "Juju'jiji",
+            "ship": "Qokuji'qi",
+            "level": 1473,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Alchiba 7.542",
+        "mobs": [
+          {
+            "name": "Zilandropliq the Corrupt",
+            "ship": "Angry Icepick",
+            "level": 1825,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Alchiba 3.542B",
+        "mobs": [
+          {
+            "name": "Kii Uzu'ik",
+            "ship": "Qokuji'qi",
+            "level": 1465,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Alchiba 2.542B",
+        "mobs": [
+          {
+            "name": "Qinangamix the Corrupt",
+            "ship": "Angry Icepick",
+            "level": 1815,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Alchiba 1.542B",
+        "mobs": [
+          {
+            "name": "Agamemnon Fighter",
+            "ship": "Agamemnon Fighter Hull",
+            "level": 2013,
+            "amount": 4
+          },
+          {
+            "name": "Murderous Escalon the Vegetarian",
+            "ship": "Green Battleship",
+            "level": 2013,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Alchiba 0.542B",
+        "mobs": [
+          {
+            "name": "Suicidal Glimmerslice",
+            "ship": "Big Green",
+            "level": 955,
+            "amount": 7
+          },
+          {
+            "name": "no rinkles",
+            "ship": "Omega BattleStation",
+            "level": 2510,
+            "amount": 1
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Henneberg 11.277",
@@ -21483,14 +21639,88 @@
     "rootGalaxy": "Sussex",
     "depth": 7,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Sussex 7.4",
+        "mobs": [
+          {
+            "name": "fingers ten",
+            "ship": "Roused Slumberchrome",
+            "level": 1021,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Sussex 6.4",
+        "mobs": [
+          {
+            "name": "Armagecko",
+            "ship": "Roused Slumberchrome",
+            "level": 1010,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Sussex 2.4B",
+        "mobs": [
+          {
+            "name": "Spitoon-Goon",
+            "ship": "Cleft Claw",
+            "level": 1219,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Sussex 1.4B",
+        "mobs": [
+          {
+            "name": "Base Forgotten the Lost",
+            "ship": "UnForgone",
+            "level": 1615,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Sussex 0.4B",
+        "mobs": [
+          {
+            "name": "UrQa Kasa'uu",
+            "ship": "Jujuso'qi",
+            "level": 765,
+            "amount": 5
+          },
+          {
+            "name": "No Turning Back",
+            "ship": "Reaver",
+            "level": 1218,
+            "amount": 1
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Sussex 3.254",
     "rootGalaxy": "Sussex",
     "depth": 3,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Sussex 3.254",
+        "mobs": [
+          {
+            "name": "Nanpa Cruiser",
+            "ship": "Prog Rosemaries",
+            "level": 1421,
+            "amount": 8
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Sussex 6.337",
