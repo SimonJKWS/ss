@@ -4192,16 +4192,16 @@
         "galaxy": "DG Galvan 2.161B",
         "mobs": [
           {
-            "name": "Ambiance",
+            "name": "Wonder",
             "ship": "Scruple",
-            "level": 1013,
+            "level": 1029,
             "amount": 7
           },
           {
             "name": "AI Medium Armor Piercing Missile",
             "ship": "Medium Armor Piercing Missile Hull",
-            "level": 1026,
-            "amount": 2
+            "level": 1013,
+            "amount": 4
           }
         ]
       },
@@ -16713,7 +16713,19 @@
     "rootGalaxy": "Bronson",
     "depth": 12,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Bronson 12.324",
+        "mobs": [
+          {
+            "name": "Whim Worshipping Sanguine",
+            "ship": "Bigger Green",
+            "level": 1513,
+            "amount": 4
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Pastorite 5.69",
@@ -16806,7 +16818,58 @@
     "rootGalaxy": "Frontier",
     "depth": 3,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Frontier 3.318",
+        "mobs": [
+          {
+            "name": "Free.99",
+            "ship": "Cleft Claw",
+            "level": 1229,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Frontier 2.318",
+        "mobs": [
+          {
+            "name": "ThisBillPeriod",
+            "ship": "Cleft Claw",
+            "level": 1219,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Frontier 1.318",
+        "mobs": [
+          {
+            "name": "Slim Carrey",
+            "ship": "Cleft Claw",
+            "level": 1232,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Frontier 0.318",
+        "mobs": [
+          {
+            "name": "KnowYogaNoPeace",
+            "ship": "Vulture",
+            "level": 1715,
+            "amount": 1
+          },
+          {
+            "name": "Ambiosis",
+            "ship": "Big Green",
+            "level": 726,
+            "amount": 2
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Fuji Veil 3.420",

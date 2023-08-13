@@ -11,13 +11,63 @@
       "lockoutTime": 390300000
     },
     {
-      "lockoutGalaxy": "DG Demar 0.428",
-      "lockoutStart": 1691945020877,
+      "lockoutGalaxy": "DG Galvan 0.434B",
+      "lockoutStart": 1691946364507,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Demar 0.462A",
-      "lockoutStart": 1691945641101,
+      "lockoutGalaxy": "DG Galvan 0.161A",
+      "lockoutStart": 1691946577484,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Galvan 0.161B",
+      "lockoutStart": 1691947019979,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Galvan 0.148B",
+      "lockoutStart": 1691947196831,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Galvan 0.148A",
+      "lockoutStart": 1691947476996,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Galvan 0.526",
+      "lockoutStart": 1691947740629,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Langelaan 0.105A",
+      "lockoutStart": 1691948319028,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Langelaan 0.105B",
+      "lockoutStart": 1691948686767,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Edasich 0.47B",
+      "lockoutStart": 1691949047271,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Edasich 0.47A",
+      "lockoutStart": 1691949297519,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Edasich 0.167B",
+      "lockoutStart": 1691949586218,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Frontier 0.318",
+      "lockoutStart": 1691949873990,
       "lockoutTime": 3600000
     }
   ]

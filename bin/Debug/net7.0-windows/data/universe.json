@@ -77338,26 +77338,43 @@
     "wormholeNames": []
   },
   {
-    "id": 0,
+    "id": 98073,
     "name": "DG Bronson 12.324",
-    "layer": null,
+    "layer": "EarthForce Space",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 25.627502,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Bronson",
+        "leadsTo": "Bronson"
+      },
+      {
+        "name": "Wormhole to DG Bronson 4.324A",
+        "leadsTo": "DG Bronson 4.324A"
+      },
+      {
+        "name": "Wormhole to DG Bronson 6.324B",
+        "leadsTo": "DG Bronson 6.324B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
     "moons": 0,
     "asteroids": 0,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Bronson",
+      "Wormhole to DG Bronson 4.324A",
+      "Wormhole to DG Bronson 6.324B"
+    ]
   },
   {
     "id": 69401,
@@ -77394,26 +77411,38 @@
     ]
   },
   {
-    "id": 0,
+    "id": 97253,
     "name": "DG Frontier 3.318",
-    "layer": null,
+    "layer": "EarthForce Space",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 24.91592,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Frontier",
+        "leadsTo": "Frontier"
+      },
+      {
+        "name": "Wormhole to DG Frontier 2.318",
+        "leadsTo": "DG Frontier 2.318"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 2,
     "moons": 0,
     "asteroids": 0,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Frontier",
+      "Wormhole to DG Frontier 2.318"
+    ]
   },
   {
     "id": 108536,
@@ -132164,6 +132193,152 @@
   {
     "id": 0,
     "name": "DG Tegmen 2.396",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 97266,
+    "name": "DG Frontier 2.318",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 25.36856,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Frontier 3.318",
+        "leadsTo": "DG Frontier 3.318"
+      },
+      {
+        "name": "Wormhole to DG Frontier 1.318",
+        "leadsTo": "DG Frontier 1.318"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Frontier 3.318",
+      "Wormhole to DG Frontier 1.318"
+    ]
+  },
+  {
+    "id": 97281,
+    "name": "DG Frontier 1.318",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 25.87593,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Frontier 2.318",
+        "leadsTo": "DG Frontier 2.318"
+      },
+      {
+        "name": "Wormhole to DG Frontier 0.318",
+        "leadsTo": "DG Frontier 0.318"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
+    "moons": 1,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Frontier 2.318",
+      "Wormhole to DG Frontier 0.318"
+    ]
+  },
+  {
+    "id": 97295,
+    "name": "DG Frontier 0.318",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 26.271229,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Frontier 1.318",
+        "leadsTo": "DG Frontier 1.318"
+      },
+      {
+        "name": "Wormhole to Frontier",
+        "leadsTo": "Frontier"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to DG Frontier 1.318",
+      "Wormhole to Frontier"
+    ]
+  },
+  {
+    "id": 0,
+    "name": "DG Bronson 4.324A",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "DG Bronson 6.324B",
     "layer": null,
     "ownedBy": null,
     "dangerFactor": 0.0,
