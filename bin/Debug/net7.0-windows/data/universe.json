@@ -12770,26 +12770,278 @@
     ]
   },
   {
-    "id": 0,
+    "id": 41090,
     "name": "Labyrinth",
-    "layer": null,
+    "layer": "EarthForce Space",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 0.4,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
+    "wormholes": [
+      {
+        "name": "Wormhole to Borgese",
+        "leadsTo": "Borgese"
+      },
+      {
+        "name": "Wormhole to Microscopium",
+        "leadsTo": "Microscopium"
+      },
+      {
+        "name": "Wormhole to Labyrinth",
+        "leadsTo": "Labyrinth"
+      },
+      {
+        "name": "Wormhole to East Vindia",
+        "leadsTo": "East Vindia"
+      },
+      {
+        "name": "Wormhole to Labyrinth",
+        "leadsTo": "Labyrinth"
+      },
+      {
+        "name": "Wormhole to Labyrinth",
+        "leadsTo": "Labyrinth"
+      },
+      {
+        "name": "Wormhole to Labyrinth",
+        "leadsTo": "Labyrinth"
+      },
+      {
+        "name": "Wormhole to Labyrinth",
+        "leadsTo": "Labyrinth"
+      },
+      {
+        "name": "Wormhole to Labyrinth",
+        "leadsTo": "Labyrinth"
+      },
+      {
+        "name": "Wormhole to Labyrinth",
+        "leadsTo": "Labyrinth"
+      },
+      {
+        "name": "Wormhole to Labyrinth",
+        "leadsTo": "Labyrinth"
+      },
+      {
+        "name": "Wormhole to Labyrinth",
+        "leadsTo": "Labyrinth"
+      },
+      {
+        "name": "Wormhole to Labyrinth",
+        "leadsTo": "Labyrinth"
+      },
+      {
+        "name": "Wormhole to Labyrinth",
+        "leadsTo": "Labyrinth"
+      },
+      {
+        "name": "Wormhole to Labyrinth",
+        "leadsTo": "Labyrinth"
+      },
+      {
+        "name": "Wormhole to Labyrinth",
+        "leadsTo": "Labyrinth"
+      },
+      {
+        "name": "Wormhole to Labyrinth",
+        "leadsTo": "Labyrinth"
+      },
+      {
+        "name": "Wormhole to Labyrinth",
+        "leadsTo": "Labyrinth"
+      },
+      {
+        "name": "Wormhole to Labyrinth",
+        "leadsTo": "Labyrinth"
+      },
+      {
+        "name": "Wormhole to Labyrinth",
+        "leadsTo": "Labyrinth"
+      },
+      {
+        "name": "Wormhole to Labyrinth",
+        "leadsTo": "Labyrinth"
+      },
+      {
+        "name": "Wormhole to Labyrinth",
+        "leadsTo": "Labyrinth"
+      },
+      {
+        "name": "Wormhole to Labyrinth",
+        "leadsTo": "Labyrinth"
+      },
+      {
+        "name": "Wormhole to Labyrinth",
+        "leadsTo": "Labyrinth"
+      },
+      {
+        "name": "Wormhole to Labyrinth",
+        "leadsTo": "Labyrinth"
+      },
+      {
+        "name": "Wormhole to Labyrinth",
+        "leadsTo": "Labyrinth"
+      },
+      {
+        "name": "Wormhole to Labyrinth",
+        "leadsTo": "Labyrinth"
+      },
+      {
+        "name": "Wormhole to Labyrinth",
+        "leadsTo": "Labyrinth"
+      },
+      {
+        "name": "Wormhole to Labyrinth",
+        "leadsTo": "Labyrinth"
+      },
+      {
+        "name": "Wormhole to Labyrinth",
+        "leadsTo": "Labyrinth"
+      },
+      {
+        "name": "Wormhole to Labyrinth",
+        "leadsTo": "Labyrinth"
+      },
+      {
+        "name": "Wormhole to Labyrinth",
+        "leadsTo": "Labyrinth"
+      },
+      {
+        "name": "Wormhole to Labyrinth",
+        "leadsTo": "Labyrinth"
+      },
+      {
+        "name": "Wormhole to Labyrinth",
+        "leadsTo": "Labyrinth"
+      },
+      {
+        "name": "Wormhole to Labyrinth",
+        "leadsTo": "Labyrinth"
+      },
+      {
+        "name": "Wormhole to Labyrinth",
+        "leadsTo": "Labyrinth"
+      },
+      {
+        "name": "Wormhole to Labyrinth",
+        "leadsTo": "Labyrinth"
+      },
+      {
+        "name": "Wormhole to Labyrinth",
+        "leadsTo": "Labyrinth"
+      },
+      {
+        "name": "Wormhole to Labyrinth",
+        "leadsTo": "Labyrinth"
+      },
+      {
+        "name": "Wormhole to Labyrinth",
+        "leadsTo": "Labyrinth"
+      },
+      {
+        "name": "Wormhole to Labyrinth",
+        "leadsTo": "Labyrinth"
+      },
+      {
+        "name": "Wormhole to Labyrinth",
+        "leadsTo": "Labyrinth"
+      },
+      {
+        "name": "Wormhole to Labyrinth",
+        "leadsTo": "Labyrinth"
+      },
+      {
+        "name": "Wormhole to Labyrinth",
+        "leadsTo": "Labyrinth"
+      },
+      {
+        "name": "Wormhole to Labyrinth",
+        "leadsTo": "Labyrinth"
+      },
+      {
+        "name": "Wormhole to Labyrinth",
+        "leadsTo": "Labyrinth"
+      },
+      {
+        "name": "Wormhole to Labyrinth",
+        "leadsTo": "Labyrinth"
+      },
+      {
+        "name": "Wormhole to Labyrinth",
+        "leadsTo": "Labyrinth"
+      },
+      {
+        "name": "Wormhole to Labyrinth",
+        "leadsTo": "Labyrinth"
+      },
+      {
+        "name": "Wormhole to Labyrinth",
+        "leadsTo": "Labyrinth"
+      }
+    ],
     "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
-    "moons": 0,
-    "asteroids": 0,
-    "aistations": 0,
+    "stars": 7,
+    "planets": 3,
+    "moons": 1,
+    "asteroids": 1,
+    "aistations": 1,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Borgese",
+      "Wormhole to Microscopium",
+      "Wormhole to Labyrinth",
+      "Wormhole to East Vindia",
+      "Wormhole to Labyrinth",
+      "Wormhole to Labyrinth",
+      "Wormhole to Labyrinth",
+      "Wormhole to Labyrinth",
+      "Wormhole to Labyrinth",
+      "Wormhole to Labyrinth",
+      "Wormhole to Labyrinth",
+      "Wormhole to Labyrinth",
+      "Wormhole to Labyrinth",
+      "Wormhole to Labyrinth",
+      "Wormhole to Labyrinth",
+      "Wormhole to Labyrinth",
+      "Wormhole to Labyrinth",
+      "Wormhole to Labyrinth",
+      "Wormhole to Labyrinth",
+      "Wormhole to Labyrinth",
+      "Wormhole to Labyrinth",
+      "Wormhole to Labyrinth",
+      "Wormhole to Labyrinth",
+      "Wormhole to Labyrinth",
+      "Wormhole to Labyrinth",
+      "Wormhole to Labyrinth",
+      "Wormhole to Labyrinth",
+      "Wormhole to Labyrinth",
+      "Wormhole to Labyrinth",
+      "Wormhole to Labyrinth",
+      "Wormhole to Labyrinth",
+      "Wormhole to Labyrinth",
+      "Wormhole to Labyrinth",
+      "Wormhole to Labyrinth",
+      "Wormhole to Labyrinth",
+      "Wormhole to Labyrinth",
+      "Wormhole to Labyrinth",
+      "Wormhole to Labyrinth",
+      "Wormhole to Labyrinth",
+      "Wormhole to Labyrinth",
+      "Wormhole to Labyrinth",
+      "Wormhole to Labyrinth",
+      "Wormhole to Labyrinth",
+      "Wormhole to Labyrinth",
+      "Wormhole to Labyrinth",
+      "Wormhole to Labyrinth",
+      "Wormhole to Labyrinth",
+      "Wormhole to Labyrinth",
+      "Wormhole to Labyrinth",
+      "Wormhole to Labyrinth"
+    ]
   },
   {
     "id": 33036,
@@ -33966,16 +34218,29 @@
     ]
   },
   {
-    "id": 0,
+    "id": 52392,
     "name": "River",
-    "layer": null,
+    "layer": "Jungle",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 1.0,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
+    "wormholes": [
+      {
+        "name": "Wormhole to Deep Jungle",
+        "leadsTo": "Deep Jungle"
+      },
+      {
+        "name": "Wormhole to Dark Jungle",
+        "leadsTo": "Dark Jungle"
+      },
+      {
+        "name": "Rift to Princess Hathi",
+        "leadsTo": "Princess Hathi"
+      }
+    ],
     "dungeons": 0,
-    "stars": 0,
+    "stars": 1,
     "planets": 0,
     "moons": 0,
     "asteroids": 0,
@@ -33983,31 +34248,52 @@
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "This wormhole will remain locked until nearby enemies are defeated. 3 enemies remain.",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Deep Jungle",
+      "Wormhole to Dark Jungle",
+      "Rift to Princess Hathi"
+    ]
   },
   {
-    "id": 0,
+    "id": 52426,
     "name": "Badlands",
-    "layer": null,
+    "layer": "Jungle",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 1.0,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
+    "wormholes": [
+      {
+        "name": "Wormhole to Deep Jungle",
+        "leadsTo": "Deep Jungle"
+      },
+      {
+        "name": "Wormhole to Dark Jungle",
+        "leadsTo": "Dark Jungle"
+      },
+      {
+        "name": "Rift to King Shere Kahn",
+        "leadsTo": "King Shere Kahn"
+      }
+    ],
     "dungeons": 0,
-    "stars": 0,
+    "stars": 1,
     "planets": 0,
     "moons": 0,
-    "asteroids": 0,
+    "asteroids": 50,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "This wormhole will remain locked until nearby enemies are defeated. 3 enemies remain.",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Deep Jungle",
+      "Wormhole to Dark Jungle",
+      "Rift to King Shere Kahn"
+    ]
   },
   {
     "id": 0,
@@ -66714,6 +67000,140 @@
     ]
   },
   {
+    "id": 140147910,
+    "name": "Forest Floor",
+    "layer": "Jungle",
+    "ownedBy": "",
+    "dangerFactor": 1.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Undergrowth",
+        "leadsTo": "Undergrowth"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to Undergrowth"
+    ]
+  },
+  {
+    "id": 52409,
+    "name": "Dark Jungle",
+    "layer": "Jungle",
+    "ownedBy": null,
+    "dangerFactor": 1.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to River",
+        "leadsTo": "River"
+      },
+      {
+        "name": "Wormhole to Badlands",
+        "leadsTo": "Badlands"
+      },
+      {
+        "name": "Rift to Subemperor Baloo",
+        "leadsTo": "Subemperor Baloo"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "wormholeNames": [
+      "Wormhole to River",
+      "Wormhole to Badlands",
+      "Rift to Subemperor Baloo"
+    ]
+  },
+  {
+    "id": 0,
+    "name": "Princess Hathi",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "Subemperor Baloo",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "King Shere Kahn",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
+  },
+  {
     "id": 0,
     "name": "DG Checkmark 9.166",
     "layer": null,
@@ -74856,26 +75276,38 @@
     "wormholeNames": []
   },
   {
-    "id": 0,
+    "id": 106005,
     "name": "DG Tegmen 3.396",
-    "layer": null,
+    "layer": "EarthForce Space",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 13.759218,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Tegmen",
+        "leadsTo": "Tegmen"
+      },
+      {
+        "name": "Wormhole to DG Tegmen 2.396",
+        "leadsTo": "DG Tegmen 2.396"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
     "planets": 0,
     "moons": 0,
-    "asteroids": 0,
+    "asteroids": 5,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Tegmen",
+      "Wormhole to DG Tegmen 2.396"
+    ]
   },
   {
     "id": 0,
@@ -131728,5 +132160,27 @@
       "Wormhole to DG Baade's Galaxy A 1.426B",
       "Wormhole to Baade's Galaxy A"
     ]
+  },
+  {
+    "id": 0,
+    "name": "DG Tegmen 2.396",
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "wormholeNames": []
   }
 ]

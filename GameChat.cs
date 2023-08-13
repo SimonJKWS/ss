@@ -20,15 +20,19 @@
 
                     // Extract sender name from buffer
                     if(tab != "Event") {
-                        int start = this.message.IndexOf("(");
-                        int end = this.message.IndexOf(")");
-                        if(start != -1 && end != -1 && end > start) {
-                            this.sender = this.message.Substring(start + 1, end - start - 1);
+                        int start = this.message?.IndexOf("(") ?? 0;
+                        if(start == 0) {
+                            this.sender = "?";
                         } else {
-                            this.sender = "";
+                            int end = this.message.IndexOf(")");
+                            if(start != -1 && end != -1 && end > start) {
+                                this.sender = this.message.Substring(start + 1, end - start - 1);
+                            } else {
+                                this.sender = "";
+                            }
+                            // Remove sender from message
+                            this.message = this.message.Substring(end + 1);
                         }
-                        // Remove sender from message
-                        this.message = this.message.Substring(end + 1);
                     } else this.sender = "";
                 } catch(Exception e) {
                     Program.LogError(e.Message);

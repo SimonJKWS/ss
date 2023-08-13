@@ -130,7 +130,9 @@ namespace ssbot_6_cs {
                             foreach(var bot in Program.bots) {
                                 if(bot == leader || bot.IsDead) continue;
                                 if(bot.currentLocation != leader.currentLocation) continue;
-                                if(bot.ai is AI_Assist) bot.Autopilot(leader.playerEntity.position);
+                                if(bot.ai is AI_Assist) {
+                                    bot.Autopilot(leader.playerEntity.position);
+                                }
                             }
                         }
                     } else if((Keys)vkCode == Keys.F2) { // Ap to leader's target in the same location

@@ -11561,7 +11561,19 @@
     "rootGalaxy": "Tegmen",
     "depth": 3,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Tegmen 3.396",
+        "mobs": [
+          {
+            "name": "Super Sonic Spinball",
+            "ship": "Pretty Boy",
+            "level": 165,
+            "amount": 8
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Guangdong Frontier 3.553",
