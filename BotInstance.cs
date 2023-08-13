@@ -1121,7 +1121,7 @@ namespace ssbot_6_cs {
 
                     window.GetChildren(memory);
 
-                    if(window.children[10].text.Contains("subscription expires")) isp2p = true;
+                    //if(window.children[10].text.Contains("subscription expires")) isp2p = true;
                     List<string> characters = new();
                     for(int i = 17; i <= 25; i += 2) {
                         // Extract text from start to \n
@@ -1293,6 +1293,7 @@ namespace ssbot_6_cs {
                         memory.UpdateAddresses();
                         onLoggedIn?.Invoke();
                         SetWindowText(hWindow, playerEntity.name);
+                        isp2p = memory.Read<bool>(memory.isp2p);
 
                         UpdateWeaponData();
                         Log("Logged in");

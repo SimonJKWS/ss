@@ -41,6 +41,7 @@ namespace ssbot_6_cs {
         public MemoryAddress isLoggedOn = new(0x6ABF48, 0x0);
         public MemoryAddress isCharacterSelected = new(0x6B0108, 0x0);
         public MemoryAddress selectedCharacter = new(0x66E91C, 0x0);
+        public MemoryAddress isp2p = new(0x69BF29, 0x0);
         // == Objects ==
         public MemoryAddress object_list_first = new(0x7206D0, 0x0);
         public MemoryAddress object_list_last = new(0x7206D0 + 0x4, 0x0);
@@ -143,6 +144,7 @@ namespace ssbot_6_cs {
             guiStart.ResolveAddress(this);
             gui2Start.ResolveAddress(this);
             loginInput.ResolveAddress(this);
+            isp2p.ResolveAddress(this);
 
             isLoggedOn.ResolveAddress(this);
             isCharacterSelected.ResolveAddress(this);
