@@ -288,23 +288,35 @@ namespace ssbot_6_cs {
             }
         }
         public static bool IsViableForProspecting(Galaxy galaxy, BotInstance? forBot, List<string> exclude, bool ignoreCooldown = false) {
+            // Dungeons
             if(galaxy.isDungeon) {
                 return false;
             }
+            // Excludes
             if(exclude.Contains(galaxy.name)) {
                 return false;
             }
+            // Warp4
             if(forBot != null && !forBot.hasWarp4 && IsWarp4(galaxy.name)) {
                 return false;
             }
+            // Not in prospectable layer
+            if(!Program.ProspectableLayers.Contains(galaxy.layer)) return false;
+            // P2P layers
+            if(forBot != null && !forBot.isp2p && Program.P2PLayers.Contains(galaxy.layer)) return false;
+            // Claims
             if(GalaxyClaim.IsClaimed(galaxy, ref GalaxyClaim.prospecting)) {
                 return false;
             }
+            // Forbidden systems
             if(Program.forbiddenSystems.Contains(galaxy.name) || Program.bossSystems.Contains(galaxy.name)) {
                 return false;
             }
+            // Cooldown
             if(!ignoreCooldown && galaxy.prospectingCooldown > Program.time) return false;
+            // No solarbodies
             if(galaxy.stars == 0 && galaxy.planets == 0 && galaxy.moons == 0) return false;
+            // Has wormhole requirements
             if(galaxy.requirements != "") return false;
             return true;
         }

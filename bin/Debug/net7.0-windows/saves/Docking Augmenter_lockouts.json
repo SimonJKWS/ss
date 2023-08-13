@@ -1,3 +1,19 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "DG Feather Duster 0.20A",
+      "lockoutStart": 1691919035822,
+      "lockoutTime": 415765000
+    },
+    {
+      "lockoutGalaxy": "DG Ruchba 0.63",
+      "lockoutStart": 1691944500492,
+      "lockoutTime": 390300000
+    },
+    {
+      "lockoutGalaxy": "DG Demar 0.428",
+      "lockoutStart": 1691945020870,
+      "lockoutTime": 3600000
+    }
+  ]
 }
