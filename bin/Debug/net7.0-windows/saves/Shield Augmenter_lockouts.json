@@ -11,48 +11,78 @@
       "lockoutTime": 390300000
     },
     {
-      "lockoutGalaxy": "DG Silver Destiny 0.62B",
-      "lockoutStart": 1692114400427,
+      "lockoutGalaxy": "DG Keauhou 0.334B",
+      "lockoutStart": 1692120987251,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Silver Destiny 2.62B",
-      "lockoutStart": 1692114415844,
+      "lockoutGalaxy": "DG Keauhou 4.334B",
+      "lockoutStart": 1692120994304,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Silver Destiny 0.62A",
-      "lockoutStart": 1692114489455,
+      "lockoutGalaxy": "DG Keauhou 2.334A",
+      "lockoutStart": 1692121317641,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Silver Destiny 2.62A",
-      "lockoutStart": 1692114495522,
+      "lockoutGalaxy": "DG Keauhou 8.334",
+      "lockoutStart": 1692121317726,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Silver Destiny 7.62",
-      "lockoutStart": 1692114877556,
+      "lockoutGalaxy": "DG Keauhou 0.352",
+      "lockoutStart": 1692121627976,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Mirfak 0.216A",
-      "lockoutStart": 1692115428048,
+      "lockoutGalaxy": "DG Keauhou 3.352",
+      "lockoutStart": 1692121645323,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Mirfak 4.216A",
-      "lockoutStart": 1692115430957,
+      "lockoutGalaxy": "DG Wolfgang 0.265",
+      "lockoutStart": 1692121980207,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Mirfak 0.216B",
-      "lockoutStart": 1692115522979,
+      "lockoutGalaxy": "DG Wolfgang 3.265",
+      "lockoutStart": 1692121986235,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Mirfak 2.216B",
-      "lockoutStart": 1692115536810,
+      "lockoutGalaxy": "DG Wolfgang 0.435B",
+      "lockoutStart": 1692122259911,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Wolfgang 4.435B",
+      "lockoutStart": 1692122274079,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Wolfgang 0.435A",
+      "lockoutStart": 1692122411595,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Wolfgang 3.435A",
+      "lockoutStart": 1692122442274,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Wolfgang 10.435",
+      "lockoutStart": 1692122442281,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Aisha 0.547A",
+      "lockoutStart": 1692123249619,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Aisha 3.547A",
+      "lockoutStart": 1692123271172,
       "lockoutTime": 3600000
     }
   ]

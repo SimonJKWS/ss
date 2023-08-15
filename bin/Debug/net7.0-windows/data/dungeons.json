@@ -2793,7 +2793,13 @@
         "galaxy": "DG Contrakk 0.506B",
         "mobs": [
           {
-            "name": "ApathyApache",
+            "name": "Ur Kii UrQa",
+            "ship": "Jujuso'qi",
+            "level": 760,
+            "amount": 1
+          },
+          {
+            "name": "Welcome our new overlords",
             "ship": "Dark Guard",
             "level": 229,
             "amount": 5
@@ -2887,16 +2893,16 @@
         "galaxy": "DG Jeans Field 8.545",
         "mobs": [
           {
-            "name": "A Nutty Kind of Calmness",
+            "name": "Macadamian Selection",
             "ship": "Inequanimity",
-            "level": 494,
+            "level": 477,
             "amount": 7
           },
           {
             "name": "Inequalization Missile",
             "ship": "Tiny Nut Missile Hull",
             "level": 494,
-            "amount": 6
+            "amount": 7
           }
         ]
       },
@@ -10147,10 +10153,16 @@
         "galaxy": "DG Silver Destiny 1.117B",
         "mobs": [
           {
-            "name": "S.B. Obsidian Blues",
+            "name": "S.B. Blue Town Dancers",
             "ship": "Space Blue Gamma",
-            "level": 525,
+            "level": 530,
             "amount": 3
+          },
+          {
+            "name": "Space Blue Alpha Prototype Fighter",
+            "ship": "Space Blue Alpha Fighter Hull",
+            "level": 515,
+            "amount": 2
           }
         ]
       },

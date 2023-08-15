@@ -1,4 +1,5 @@
 using System.Diagnostics;
+using System.IO;
 using Timer = System.Windows.Forms.Timer;
 
 namespace ssbot_6_cs {
@@ -46,8 +47,16 @@ namespace ssbot_6_cs {
             Program.SaveData();
         }
 
+        private long textClearCd = 0;
         private void Tick(object? sender, EventArgs e) {
             GalaxyClaim.UpdateClaims();
+
+            if(Program.time > textClearCd) {
+                textClearCd = Program.time + 10000;
+                if(consoleText.TextLength > 100000) {
+                    consoleText.ResetText();
+                }
+            }
 
             //string allClaims = "";
             //foreach(var item in GalaxyClaim.dungeons) {
@@ -542,6 +551,19 @@ namespace ssbot_6_cs {
                     Program.bots.RemoveAt(i);
                 }
             }
+        }
+
+        private void button2_Click(object sender, EventArgs e) { // Load settings
+            lock(Program.bots) {
+                foreach(var bot in Program.bots) {
+                    bot.botSettings.Load();
+                }
+            }
+        }
+
+        private void button19_Click(object sender, EventArgs e) { // Open explorer
+            string appPath = System.Reflection.Assembly.GetExecutingAssembly().Location;
+            Process.Start("explorer.exe", $"/select,\"{appPath}\"");
         }
     }
 

@@ -11,134 +11,49 @@
       "lockoutTime": 390300000
     },
     {
-      "lockoutGalaxy": "DG Ka Lae 0.244",
-      "lockoutStart": 1692114526111,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Ka Lae 6.244",
-      "lockoutStart": 1692114706844,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Cake 0.252A",
-      "lockoutStart": 1692115001884,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Cake 2.252A",
-      "lockoutStart": 1692115062708,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Cake 0.252B",
-      "lockoutStart": 1692115126220,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Cake 2.252B",
-      "lockoutStart": 1692115130940,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Cake 7.252",
-      "lockoutStart": 1692115130944,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Lupus 0.261B",
-      "lockoutStart": 1692115356489,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Lupus 2.261B",
-      "lockoutStart": 1692115380414,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Lupus 0.261A",
-      "lockoutStart": 1692115561696,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Lupus 2.261A",
-      "lockoutStart": 1692115564931,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Lupus 7.261",
-      "lockoutStart": 1692115564936,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Feather Duster 0.236A",
-      "lockoutStart": 1692115732134,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Feather Duster 2.236A",
-      "lockoutStart": 1692115734909,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Feather Duster 0.236B",
-      "lockoutStart": 1692115845353,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Feather Duster 3.236B",
-      "lockoutStart": 1692115855931,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Feather Duster 7.236",
-      "lockoutStart": 1692115855938,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Feather Duster 0.253A",
-      "lockoutStart": 1692116150795,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Feather Duster 3.253A",
-      "lockoutStart": 1692116166212,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Feather Duster 0.253B",
-      "lockoutStart": 1692116379037,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Feather Duster 4.253B",
-      "lockoutStart": 1692116393546,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Feather Duster 10.253",
-      "lockoutStart": 1692116393563,
+      "lockoutGalaxy": "DG Kartable's Forward 0.225",
+      "lockoutStart": 1692120747876,
       "lockoutTime": 3600000
     },
     {
       "lockoutGalaxy": "DG Kessel 0.301A",
-      "lockoutStart": 1692116846930,
+      "lockoutStart": 1692121379524,
       "lockoutTime": 3600000
     },
     {
       "lockoutGalaxy": "DG Kessel 2.301A",
-      "lockoutStart": 1692116903657,
+      "lockoutStart": 1692121422489,
       "lockoutTime": 3600000
     },
     {
       "lockoutGalaxy": "DG Kessel 0.301B",
-      "lockoutStart": 1692117498947,
+      "lockoutStart": 1692122063490,
       "lockoutTime": 3600000
     },
     {
       "lockoutGalaxy": "DG Kessel 7.301B",
-      "lockoutStart": 1692117509940,
+      "lockoutStart": 1692122094664,
       "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kessel 11.301",
+      "lockoutStart": 1692122094671,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Hrila 0.75A",
+      "lockoutStart": 1692122662691,
+      "lockoutTime": 3548000
+    },
+    {
+      "lockoutGalaxy": "DG Hrila 2.75B",
+      "lockoutStart": 1692122634627,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Hrila 2.75A",
+      "lockoutStart": 1692122662692,
+      "lockoutTime": 3548000000
     }
   ]
 }

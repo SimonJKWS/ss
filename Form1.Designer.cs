@@ -52,6 +52,8 @@
             button16 = new Button();
             button17 = new Button();
             button18 = new Button();
+            button2 = new Button();
+            button19 = new Button();
             panel1.SuspendLayout();
             SuspendLayout();
             // 
@@ -341,6 +343,34 @@
             button18.UseVisualStyleBackColor = false;
             button18.Click += button18_Click;
             // 
+            // button2
+            // 
+            button2.BackColor = Color.DimGray;
+            button2.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            button2.FlatAppearance.CheckedBackColor = Color.White;
+            button2.ForeColor = Color.White;
+            button2.Location = new Point(1610, 238);
+            button2.Name = "button2";
+            button2.Size = new Size(233, 29);
+            button2.TabIndex = 22;
+            button2.Text = "Load settings for all";
+            button2.UseVisualStyleBackColor = false;
+            button2.Click += button2_Click;
+            // 
+            // button19
+            // 
+            button19.BackColor = Color.DimGray;
+            button19.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            button19.FlatAppearance.CheckedBackColor = Color.White;
+            button19.ForeColor = Color.White;
+            button19.Location = new Point(1857, 273);
+            button19.Name = "button19";
+            button19.Size = new Size(112, 29);
+            button19.TabIndex = 23;
+            button19.Text = "Open folder";
+            button19.UseVisualStyleBackColor = false;
+            button19.Click += button19_Click;
+            // 
             // BotWindow
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
@@ -349,6 +379,8 @@
             AutoSizeMode = AutoSizeMode.GrowAndShrink;
             BackColor = SystemColors.InactiveCaptionText;
             ClientSize = new Size(2013, 678);
+            Controls.Add(button19);
+            Controls.Add(button2);
             Controls.Add(button18);
             Controls.Add(button17);
             Controls.Add(button16);
@@ -371,6 +403,7 @@
             Controls.Add(consoleText);
             Controls.Add(panel1);
             ForeColor = Color.Lime;
+            MaximumSize = new Size(99999, 99999);
             Name = "BotWindow";
             Text = "SS bot";
             FormClosing += BotWindow_FormClosing;
@@ -406,5 +439,6 @@
         private Button button16;
         private Button button17;
         private Button button18;
+        private Button button19;
     }
 }

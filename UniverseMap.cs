@@ -389,7 +389,7 @@ namespace ssbot_6_cs {
                 Galaxy dgGal = null;
                 AstarSearch(fromPoint, (Galaxy gal) => {
                     if(gal.name == "Sol") return true;
-                    if(gal.layer != Program.EarthforceLayerName) return true;
+                    if(!forBot.botSettings.dgLayers.Contains(gal.layer)) return true;
                     if(gal.dangerFactor < dfRange.x || gal.dangerFactor > dfRange.y) {
                         return true;
                     }

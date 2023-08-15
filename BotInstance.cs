@@ -150,6 +150,7 @@ namespace ssbot_6_cs {
         public bool doUniverseMapping = true;
         public float prospectorTractorRange = 1180;
         public float surfaceScannerRange = 500;
+        public BotSettings botSettings = new();
         #endregion
         #region ===== Bot core stuff
         public void CreateBot() {
@@ -164,6 +165,7 @@ namespace ssbot_6_cs {
                 thread.Name = "BotInstance - " + name;
 
                 BossScript.FillList(ref bossScripts, this);
+                botSettings.bot = this;
             } catch(System.Exception e) {
                 LogError(e.Message);
             }
@@ -1314,6 +1316,14 @@ namespace ssbot_6_cs {
                         SetWindowText(hWindow, playerEntity.name);
                         isp2p = memory.Read<bool>(memory.isp2p);
 
+                        if(!botSettings.HasSettings()) {
+                            Log($"Generated bot settings for [{selectedCharacter}]");
+                            botSettings.Generate();
+                            botSettings = new();
+                            botSettings.bot = this;
+                        } else {
+                            botSettings.Load();
+                        }
                         UpdateWeaponData();
                         Log("Logged in");
                     }
