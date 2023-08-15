@@ -11,23 +11,38 @@
       "lockoutTime": 390300000
     },
     {
-      "lockoutGalaxy": "DG Bronson 0.324A",
-      "lockoutStart": 1691950513530,
+      "lockoutGalaxy": "Snakepit",
+      "lockoutStart": 1692111113156,
+      "lockoutTime": 224773000
+    },
+    {
+      "lockoutGalaxy": "DG Edmondson 0.371",
+      "lockoutStart": 1692117032162,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Calypso 0.427",
-      "lockoutStart": 1691950974884,
+      "lockoutGalaxy": "DG Edmondson 10.371",
+      "lockoutStart": 1692117045445,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Sussex 0.4B",
-      "lockoutStart": 1691951482055,
+      "lockoutGalaxy": "DG Pothal 0.263A",
+      "lockoutStart": 1692117255265,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Alchiba 0.542B",
-      "lockoutStart": 1691952330807,
+      "lockoutGalaxy": "DG Pothal 2.263A",
+      "lockoutStart": 1692117279297,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Pothal 0.263B",
+      "lockoutStart": 1692117434082,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Pothal 2.263B",
+      "lockoutStart": 1692117463088,
       "lockoutTime": 3600000
     }
   ]

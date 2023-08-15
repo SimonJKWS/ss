@@ -11,23 +11,148 @@
       "lockoutTime": 390300000
     },
     {
-      "lockoutGalaxy": "DG Bronson 0.324A",
-      "lockoutStart": 1691950513608,
+      "lockoutGalaxy": "Snakepit",
+      "lockoutStart": 1692111113156,
+      "lockoutTime": 224451000
+    },
+    {
+      "lockoutGalaxy": "DG Ka Lae 0.29B",
+      "lockoutStart": 1692114555019,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Calypso 0.427",
-      "lockoutStart": 1691950974869,
+      "lockoutGalaxy": "DG Ka Lae 2.29B",
+      "lockoutStart": 1692114572297,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Sussex 0.4B",
-      "lockoutStart": 1691951482043,
+      "lockoutGalaxy": "DG Ka Lae 0.29A",
+      "lockoutStart": 1692114665666,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Alchiba 0.542B",
-      "lockoutStart": 1691952330799,
+      "lockoutGalaxy": "DG Ka Lae 4.29A",
+      "lockoutStart": 1692114676995,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ka Lae 11.29",
+      "lockoutStart": 1692114677000,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Cake 0.92",
+      "lockoutStart": 1692114915751,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Cake 5.92",
+      "lockoutStart": 1692114925788,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Sakers 0.359B",
+      "lockoutStart": 1692115137454,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Sakers 3.359B",
+      "lockoutStart": 1692115141506,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Sakers 0.359A",
+      "lockoutStart": 1692115236309,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Sakers 4.359A",
+      "lockoutStart": 1692115245338,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Sakers 9.359",
+      "lockoutStart": 1692115245345,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Menkib 0.41",
+      "lockoutStart": 1692115488637,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Menkib 3.41",
+      "lockoutStart": 1692115501147,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Keauhou 0.334A",
+      "lockoutStart": 1692115745056,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Keauhou 2.334A",
+      "lockoutStart": 1692115778939,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Keauhou 0.334B",
+      "lockoutStart": 1692116114066,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Keauhou 4.334B",
+      "lockoutStart": 1692116157477,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Keauhou 8.334",
+      "lockoutStart": 1692116157487,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Wolfgang 0.435B",
+      "lockoutStart": 1692116541699,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Wolfgang 4.435B",
+      "lockoutStart": 1692116557527,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Wolfgang 0.435A",
+      "lockoutStart": 1692116686104,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Wolfgang 3.435A",
+      "lockoutStart": 1692116721322,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Wolfgang 10.435",
+      "lockoutStart": 1692116721331,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Prunefield 0.497",
+      "lockoutStart": 1692117049415,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Prunefield 3.497",
+      "lockoutStart": 1692117093743,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Sakers 0.529C",
+      "lockoutStart": 1692117417438,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Sakers 2.529C",
+      "lockoutStart": 1692117442803,
       "lockoutTime": 3600000
     }
   ]

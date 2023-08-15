@@ -75,7 +75,11 @@
                         this.newMessages.Add(message);
                         // Call callbacks
                         if(!discard) {
-                            onNewChatMessage?.Invoke(message);
+                            try {
+                                onNewChatMessage?.Invoke(message);
+                            }catch(System.Exception e) {
+                                Program.LogException(e);
+                            }
                         }
                     }
                     this.totalMessages += totalToRead;

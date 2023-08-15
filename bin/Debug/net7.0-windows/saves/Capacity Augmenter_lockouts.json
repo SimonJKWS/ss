@@ -11,23 +11,103 @@
       "lockoutTime": 390300000
     },
     {
-      "lockoutGalaxy": "DG Bronson 0.324A",
-      "lockoutStart": 1691950513561,
+      "lockoutGalaxy": "Snakepit",
+      "lockoutStart": 1692112836852,
+      "lockoutTime": 223473000
+    },
+    {
+      "lockoutGalaxy": "DG Black Haze 0.221",
+      "lockoutStart": 1692114512424,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Calypso 0.427",
-      "lockoutStart": 1691950974869,
+      "lockoutGalaxy": "DG Black Haze 7.221",
+      "lockoutStart": 1692114529938,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Sussex 0.4B",
-      "lockoutStart": 1691951482040,
+      "lockoutGalaxy": "DG Black Haze 0.267A",
+      "lockoutStart": 1692114656775,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Alchiba 0.542B",
-      "lockoutStart": 1691952330788,
+      "lockoutGalaxy": "DG Black Haze 3.267A",
+      "lockoutStart": 1692114661085,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Black Haze 11.267",
+      "lockoutStart": 1692114661089,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Muliphein 0.415B",
+      "lockoutStart": 1692114823503,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Muliphein 2.415B",
+      "lockoutStart": 1692114831997,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Muliphein 0.415A",
+      "lockoutStart": 1692115009480,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Muliphein 4.415A",
+      "lockoutStart": 1692115061945,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Muliphein 9.415",
+      "lockoutStart": 1692115061951,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Lem 0.323B",
+      "lockoutStart": 1692115237921,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Lem 2.323B",
+      "lockoutStart": 1692115243175,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Lem 0.323A",
+      "lockoutStart": 1692115473639,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Lem 6.323A",
+      "lockoutStart": 1692115496498,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Lem 11.323",
+      "lockoutStart": 1692115496504,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Bernott 0.112A",
+      "lockoutStart": 1692115856053,
+      "lockoutTime": 218944000
+    },
+    {
+      "lockoutGalaxy": "DG Bernott 6.112A",
+      "lockoutStart": 1692115891283,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Bernott 0.112B",
+      "lockoutStart": 1692116008518,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Bernott 4.112B",
+      "lockoutStart": 1692116017870,
       "lockoutTime": 3600000
     }
   ]

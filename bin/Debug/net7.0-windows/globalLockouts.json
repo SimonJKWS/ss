@@ -1,3 +1,244 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "DG Feather Duster 2.236A",
+      "lockoutStart": 1692115734910,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Keauhou 2.334A",
+      "lockoutStart": 1692115778940,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Faulkner 5.536A",
+      "lockoutStart": 1692115819136,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Faulkner 13.536",
+      "lockoutStart": 1692115819141,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Feather Duster 3.236B",
+      "lockoutStart": 1692115855932,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Feather Duster 7.236",
+      "lockoutStart": 1692115855938,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Menkib 6.294A",
+      "lockoutStart": 1692115885999,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Bernott 6.112A",
+      "lockoutStart": 1692115891283,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Bernott 4.112B",
+      "lockoutStart": 1692116017871,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Bernott 12.112",
+      "lockoutStart": 1692116017880,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Keauhou 3.352",
+      "lockoutStart": 1692116081813,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Keauhou 4.334B",
+      "lockoutStart": 1692116157477,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Keauhou 8.334",
+      "lockoutStart": 1692116157487,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Feather Duster 3.253A",
+      "lockoutStart": 1692116166212,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Menkib 5.294B",
+      "lockoutStart": 1692116232749,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Menkib 13.294",
+      "lockoutStart": 1692116232759,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Feather Duster 3.20B",
+      "lockoutStart": 1692116327142,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Feather Duster 7.20",
+      "lockoutStart": 1692116327155,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Feather Duster 4.253B",
+      "lockoutStart": 1692116393547,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Feather Duster 10.253",
+      "lockoutStart": 1692116393563,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Wolfgang 4.435B",
+      "lockoutStart": 1692116557527,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Mecca 3.237",
+      "lockoutStart": 1692116668548,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Wolfgang 3.435A",
+      "lockoutStart": 1692116721322,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Wolfgang 10.435",
+      "lockoutStart": 1692116721331,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Prunefield 7.176B",
+      "lockoutStart": 1692116730614,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Wolfgang 3.265",
+      "lockoutStart": 1692116749316,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Kessel 2.301A",
+      "lockoutStart": 1692116903657,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Kornbluth 3.165B",
+      "lockoutStart": 1692116954681,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Kornbluth 8.165",
+      "lockoutStart": 1692116954727,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Prunefield 5.335A",
+      "lockoutStart": 1692116960949,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Prunefield 13.335",
+      "lockoutStart": 1692116960970,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Cake 5.92",
+      "lockoutStart": 1692116972064,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Edmondson 10.371",
+      "lockoutStart": 1692117045445,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Prunefield 3.497",
+      "lockoutStart": 1692117093743,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Cake 2.252A",
+      "lockoutStart": 1692117193132,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Cake 2.252B",
+      "lockoutStart": 1692117267517,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Cake 7.252",
+      "lockoutStart": 1692117267638,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Pothal 2.263A",
+      "lockoutStart": 1692117279300,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Sakers 4.359A",
+      "lockoutStart": 1692117310994,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Sakers 2.529C",
+      "lockoutStart": 1692117442804,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Sakers 10.529",
+      "lockoutStart": 1692117442908,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Pothal 2.263B",
+      "lockoutStart": 1692117463089,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Pothal 8.263",
+      "lockoutStart": 1692117463195,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Sakers 3.359B",
+      "lockoutStart": 1692117481659,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Sakers 9.359",
+      "lockoutStart": 1692117481987,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Silver Destiny 2.62B",
+      "lockoutStart": 1692117485842,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Hrila 2.75B",
+      "lockoutStart": 1692117492194,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Kessel 7.301B",
+      "lockoutStart": 1692117509941,
+      "lockoutTime": 1800000
+    }
+  ]
 }

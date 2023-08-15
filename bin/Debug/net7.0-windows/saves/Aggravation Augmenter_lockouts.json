@@ -11,23 +11,28 @@
       "lockoutTime": 390300000
     },
     {
-      "lockoutGalaxy": "DG Bronson 0.324A",
-      "lockoutStart": 1691950516312,
+      "lockoutGalaxy": "DG Silver Destiny 5.305",
+      "lockoutStart": 1692114871776,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Calypso 0.427",
-      "lockoutStart": 1691950974869,
+      "lockoutGalaxy": "DG Kornbluth 3.165A",
+      "lockoutStart": 1692115387083,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Sussex 0.4B",
-      "lockoutStart": 1691951482055,
+      "lockoutGalaxy": "DG Kornbluth 3.165B",
+      "lockoutStart": 1692116954681,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Alchiba 0.542B",
-      "lockoutStart": 1691952330819,
+      "lockoutGalaxy": "DG Kornbluth 8.165",
+      "lockoutStart": 1692116954727,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Silver Destiny 2.62B",
+      "lockoutStart": 1692117485842,
       "lockoutTime": 3600000
     }
   ]

@@ -11,23 +11,48 @@
       "lockoutTime": 390300000
     },
     {
-      "lockoutGalaxy": "DG Bronson 0.324A",
-      "lockoutStart": 1691950513673,
+      "lockoutGalaxy": "DG Silver Destiny 0.62B",
+      "lockoutStart": 1692114400427,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Calypso 0.427",
-      "lockoutStart": 1691950974900,
+      "lockoutGalaxy": "DG Silver Destiny 2.62B",
+      "lockoutStart": 1692114415844,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Sussex 0.4B",
-      "lockoutStart": 1691951482040,
+      "lockoutGalaxy": "DG Silver Destiny 0.62A",
+      "lockoutStart": 1692114489455,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Alchiba 0.542B",
-      "lockoutStart": 1691952330834,
+      "lockoutGalaxy": "DG Silver Destiny 2.62A",
+      "lockoutStart": 1692114495522,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Silver Destiny 7.62",
+      "lockoutStart": 1692114877556,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Mirfak 0.216A",
+      "lockoutStart": 1692115428048,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Mirfak 4.216A",
+      "lockoutStart": 1692115430957,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Mirfak 0.216B",
+      "lockoutStart": 1692115522979,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Mirfak 2.216B",
+      "lockoutStart": 1692115536810,
       "lockoutTime": 3600000
     }
   ]

@@ -547,11 +547,17 @@ namespace ssbot_6_cs {
 
     public static class ThreadHelperClass {
         private static object loggingLock = new();
-        delegate void SetTextCallback(Form f, Control ctrl, string text);
+
+        private static long setTextCooldown = 0;
+        private static long appendTextCooldown = 0;
+
+        public delegate void SetTextCallback(Form f, Control ctrl, string text);
         public static void SetText(Form form, Control ctrl, string text) {
             if(BotWindow.exiting) return;
             if(ctrl.InvokeRequired) {
                 try {
+                    if(Program.time < setTextCooldown) return;
+                    setTextCooldown = Program.time + 10;
                     SetTextCallback d = new SetTextCallback(SetText);
                     form.Invoke(d, new object[] { form, ctrl, text });
                 } catch(Exception e) { }
@@ -563,6 +569,8 @@ namespace ssbot_6_cs {
         public static void AppendText(Form form, RichTextBox ctrl, string text) {
             if(BotWindow.exiting) return;
             if(ctrl.InvokeRequired) {
+                //if(Program.time < appendTextCooldown) return;
+                //appendTextCooldown = Program.time + 10;
                 AppendTextCallback d = new AppendTextCallback(AppendText);
                 form.Invoke(d, new object[] { form, ctrl, text });
             } else {
@@ -575,6 +583,8 @@ namespace ssbot_6_cs {
         public static void AppendText(Form form, RichTextBox ctrl, string text, Color c) {
             if(BotWindow.exiting) return;
             if(ctrl.InvokeRequired) {
+                //if(Program.time < appendTextCooldown) return;
+                //appendTextCooldown = Program.time + 10;
                 AppendTextCallback2 d = new AppendTextCallback2(AppendText);
                 form.Invoke(d, new object[] { form, ctrl, text, c });
             } else {

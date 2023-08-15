@@ -57,6 +57,9 @@ namespace ssbot_6_cs {
         public static readonly string[] IgnoredProspectableNodes = new string[] { "Silicon", "Metals", "Nuclear Waste", "Xeno Isotope", "Pyrite" };
 
         public const long ProspectingCooldown = 48 * 60 * 60 * 1000; // 48 hours
+
+        // Bases
+        public static readonly string[] PlanetScanners = new string[] { "Armada Planet Scanner" };
         // Base
         public static string homeGalaxy = "Checkmark";
         public static string dumpBase = "Dump";
@@ -102,7 +105,7 @@ namespace ssbot_6_cs {
             ThreadHelperClass.ScrollToCaret(BotWindow.instance, BotWindow.instance?.consoleText);
         }
         public static void LogException(Exception e) {
-            var text = $"{e.Message}\r\n";
+            var text = $"[EXCEPTION]:{e.Message}\r\n";
             var stackTrace = e.StackTrace;
             text += stackTrace + "\r\n";
 

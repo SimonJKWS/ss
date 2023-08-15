@@ -5,7 +5,7 @@ using System.Runtime.InteropServices;
 namespace ssbot_6_cs {
     internal class BotInstance {
         public override string ToString() {
-            return name + ((playerEntity != null)? " " + playerEntity?.name : "");
+            return name + ((playerEntity != null) ? " " + playerEntity?.name : "");
         }
 
         #region ===== Imports
@@ -314,8 +314,14 @@ namespace ssbot_6_cs {
                     await Task.Delay(1000);
                     memory.UpdateAddresses();
                 }
+                await Task.Delay(500);
                 nint weaponListAddress = (nint)memory.Read<uint>(memory.weaponStatList.finalAddress);
                 nint listAddress = (nint)memory.Read<uint>(weaponListAddress + 0x890);
+                long maxTime = Program.time + 5000;
+                while(listAddress == 0 && Program.time < maxTime) {
+                    await Task.Delay(500);
+                    listAddress = memory.ReadAddress(weaponListAddress + 0x890);
+                }
                 var weaponList = memory.ReadList(listAddress);
                 foreach(var weapon in weaponList) {
                     if(weapon == 0) continue;
@@ -647,14 +653,23 @@ namespace ssbot_6_cs {
             memory.Write<byte>(0, memory.renderState.finalAddress);
         }
         private HashSet<char> mtxKeys = new();
+        private bool mtxSendKey;
         public async Task SendKey(char key) {
-            if(mtxKeys.Contains(key)) return;
+            if(mtxSendKey) return;
+            mtxSendKey = true;
+            lock(mtxKeys) {
+                if(mtxKeys.Contains(key)) {
+                    mtxSendKey = false;
+                    return;
+                }
 
-            try {
-                mtxKeys.Add(key);
-            }catch(System.Exception e) {
-                Program.LogException(e);
+                try {
+                    mtxKeys.Add(key);
+                } catch(System.Exception e) {
+                    Program.LogException(e);
+                }
             }
+            mtxSendKey = false;
             PostMessage(hWindow, WM_KEYDOWN, key, 0);
             await Task.Delay(100);
             PostMessage(hWindow, WM_KEYUP, key, 0);
@@ -754,9 +769,9 @@ namespace ssbot_6_cs {
             return memory.Read<byte>(memory.autopilotOn) != 0;
         }
         public void Autopilot(bool state) {
-            memory.Write<bool>(state, memory.autopilotOn.finalAddress);
             Unstop();
             ReleaseRotation();
+            memory.Write<bool>(state, memory.autopilotOn.finalAddress);
         }
         public void Autopilot(Vector2 position) {
             memory.Write<int>((int)position.x, memory.autopilotPosX.finalAddress);
@@ -770,6 +785,9 @@ namespace ssbot_6_cs {
             }
         }
         public void Autopilot(ref Entity entity) {
+            Autopilot(entity.position);
+        }
+        public void Autopilot(Entity entity) {
             Autopilot(entity.position);
         }
         public void SetRotation(float rotation) {
@@ -1290,6 +1308,7 @@ namespace ssbot_6_cs {
                         Log("Logged off");
                         SetWindowText(hWindow, name);
                     } else if(lastLoginState != LoginState.InGame && loginState == LoginState.InGame) {
+                        Thread.Sleep(2000);
                         memory.UpdateAddresses();
                         onLoggedIn?.Invoke();
                         SetWindowText(hWindow, playerEntity.name);
@@ -1297,7 +1316,6 @@ namespace ssbot_6_cs {
 
                         UpdateWeaponData();
                         Log("Logged in");
-                        Thread.Sleep(500);
                     }
                     lastLoginState = loginState;
 
@@ -1354,12 +1372,12 @@ namespace ssbot_6_cs {
                     }
 
                     // Handle death
-                    
+
                     if(IsDead) {
                         LogAction("Dead");
                         UpdateLabel();
                         ai?.Update();
-                        Thread.Sleep(20);
+                        Thread.Sleep(50);
                         continue;
                     }
 
@@ -1386,7 +1404,7 @@ namespace ssbot_6_cs {
                             SetPathTo(forceMoveToGalaxy);
                             TraversePath();
                             //combatai?.Update(false);
-                            Thread.Sleep(20);
+                            Thread.Sleep(50);
                             continue;
                         } else {
                             forceMoveToGalaxy = "";
@@ -1563,6 +1581,7 @@ namespace ssbot_6_cs {
 
         private async Task SystemChangedTask() {
             previousLocation = currentLocation;
+            string previousOwnership = currentLocation?.ownedBy ?? "";
             DateTime startTime = DateTime.Now;
             int systemIDWhenEntered = GetCurrentSystemID();
             while(entityList.CountByType(Entity.EntityTypes.wormhole) == 0 && (DateTime.Now - startTime).TotalMilliseconds < 10000) {
@@ -1589,7 +1608,14 @@ namespace ssbot_6_cs {
                 Program.LogError(this.name + ": could not find current location");
             }
             this.isCurrentSystemLoaded = true;
+            // Update entity list
             entityList.Update(memory, this);
+            // Update galaxy ownership
+            currentLocation.ownedBy = currentLocationOwnedBy;
+            if(previousOwnership != currentLocation.ownedBy) {
+                UniverseMap.Save();
+            }
+            // Invoke events
             onSystemChangedAndLoaded?.Invoke();
         }
 

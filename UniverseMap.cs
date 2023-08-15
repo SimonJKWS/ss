@@ -22,9 +22,9 @@ namespace ssbot_6_cs {
     }
     internal class Galaxy {
         public int id;
-        public string? name;
-        public string? layer;
-        public string? ownedBy;
+        public string name = "";
+        public string layer = "";
+        public string ownedBy = "";
         public float dangerFactor;
         public bool isInstance;
         public bool isDungeon;
@@ -558,7 +558,9 @@ namespace ssbot_6_cs {
                 currentSplit = ResolveCurrentDungeonSplit(currentGalaxy);
                 // If this is boss level then no more splits, write down the boss level
                 if(currentDgLevel == 0) {
-                    splitBossLevels.Add(currentSplit, currentGalaxy.name);
+                    if(!splitBossLevels.ContainsKey(currentSplit)) {
+                        splitBossLevels.Add(currentSplit, currentGalaxy.name);
+                    }
                 } else {
                     // Get unchecked wormholes
                     foreach(var item in currentGalaxy.wormholeNames) {

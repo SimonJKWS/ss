@@ -1,110 +1,264 @@
-===== 11EC61A8 =====
-Name: Dark Sun
+===== 2EA397C8 =====
+Name: Hot Sun
 Team: 
-Type: 59F8
+Type: EDEC
 Ship: 
-ID: 18898
-Position: (-63.78354, -838.19257)
-Distance: 417.5318
+ID: 191A6
+Position: (-126.82277, -6.3792725)
+Distance: 494.92108
 Visible: True
 Tractored: False
 Irradiated: True
-===== 24999600 =====
+===== 2EA3ACE8 =====
+Name: Hot Sun
+Team: 
+Type: EDEC
+Ship: 
+ID: 191A7
+Position: (173.77365, -72.442245)
+Distance: 288.7327
+Visible: True
+Tractored: False
+Irradiated: True
+===== 2EA37D60 =====
+Name: Hot Sun
+Team: 
+Type: EDEC
+Ship: 
+ID: 191A8
+Position: (14.638275, -164.15494)
+Distance: 461.29416
+Visible: True
+Tractored: False
+Irradiated: True
+===== 2EA372D0 =====
+Name: Hot Sun
+Team: 
+Type: EDEC
+Ship: 
+ID: 191A9
+Position: (-384.40286, -154.7824)
+Distance: 789.57623
+Visible: True
+Tractored: False
+Irradiated: True
+===== 2EA3D728 =====
+Name: Hot Sun
+Team: 
+Type: EDEC
+Ship: 
+ID: 191AA
+Position: (-471.9975, -57.267315)
+Distance: 839.38855
+Visible: True
+Tractored: False
+Irradiated: True
+===== 23C1B148 =====
 Name: 
 Team: 
-Type: 5B78
+Type: EC18
 Ship: 
-ID: 18899
-Position: (0, 0)
-Distance: 1116.9603
+ID: 191AB
+Position: (-393, 225)
+Distance: 732.6997
 Visible: True
 Tractored: False
 Irradiated: True
-===== 24997648 =====
+===== 23C1CDF8 =====
 Name: 
 Team: 
-Type: 5B78
+Type: EC18
 Ship: 
-ID: 1889A
-Position: (0, 0)
-Distance: 1116.9603
+ID: 191AC
+Position: (-393, 225)
+Distance: 732.6997
 Visible: True
 Tractored: False
 Irradiated: True
-===== 24994470 =====
+===== 23C1B610 =====
 Name: 
 Team: 
-Type: 5B78
+Type: EC18
 Ship: 
-ID: 1889B
+ID: 191AD
+Position: (-393, 225)
+Distance: 732.6997
+Visible: True
+Tractored: False
+Irradiated: True
+===== 23C1EAA8 =====
+Name: 
+Team: 
+Type: EC18
+Ship: 
+ID: 191AE
+Position: (-393, 225)
+Distance: 732.6997
+Visible: True
+Tractored: False
+Irradiated: True
+===== 23C19960 =====
+Name: 
+Team: 
+Type: EC18
+Ship: 
+ID: 191AF
 Position: (0, 0)
-Distance: 1116.9603
+Distance: 375.71274
 Visible: True
 Tractored: False
 Irradiated: True
-===== 1B06B620 =====
-Name: Wormhole to DG Gershwin 3.344
+===== 23C177E8 =====
+Name: 
 Team: 
-Type: 6504
+Type: EC18
 Ship: 
-ID: 1889E
-Position: (-71, -306)
-Distance: 809.28375
+ID: 191B0
+Position: (0, 0)
+Distance: 375.71274
 Visible: True
 Tractored: False
 Irradiated: True
-===== 128BC738 =====
-Name: Wormhole to DG Gershwin 1.344
+===== 23C1D788 =====
+Name: 
 Team: 
-Type: 6504
+Type: EC18
 Ship: 
-ID: 188A9
-Position: (-585, -1120)
-Distance: 175.33379
+ID: 191B1
+Position: (0, 0)
+Distance: 375.71274
 Visible: True
 Tractored: False
 Irradiated: True
-===== 24FDA490 =====
-Name: CB502 (Gaping Augmenter Slot)
+===== 212EDFE0 =====
+Name: Wormhole to DG Lamat 3.367
+Team: 
+Type: 5EF8
+Ship: 
+ID: 191B5
+Position: (-249, -404)
+Distance: 817.36957
+Visible: True
+Tractored: False
+Irradiated: True
+===== 2A1E2B68 =====
+Name: Wormhole to DG Lamat 1.367
+Team: 
+Type: 5EF8
+Ship: 
+ID: 191C4
+Position: (426, 260)
+Distance: 129.59601
+Visible: True
+Tractored: False
+Irradiated: True
+===== 23C1C930 =====
+Name: 
+Team: 
+Type: EC18
+Ship: 
+ID: 843E277
+Position: (319, 152)
+Distance: 22.745226
+Visible: True
+Tractored: False
+Irradiated: True
+===== 23C1A2F0 =====
+Name: 
+Team: 
+Type: EC18
+Ship: 
+ID: 84057B5
+Position: (337, 165)
+Distance: 0.60178393
+Visible: True
+Tractored: False
+Irradiated: True
+===== 23C1EF70 =====
+Name: 
+Team: 
+Type: EC18
+Ship: 
+ID: 85DA4BA
+Position: (337, 165)
+Distance: 0.60178393
+Visible: True
+Tractored: False
+Irradiated: True
+===== 2F40AE90 =====
+Name: CB213 (Pipe Blocker)
 Team: Trawlers
-Type: 1FAC
-Ship: Earthforce Battlecruiser
-ID: 8FFBBEE
-Position: (-456, -1000)
-Distance: 35.28648
+Type: 7DB8
+Ship: Mordred
+ID: 8B5D35C
+Position: (319.0964, 152.95047)
+Distance: 22.113585
 Visible: True
 Tractored: False
 Irradiated: False
-===== 1C0A9DA8 =====
-Name: WB441 (Gaping Augmenter Slot)
+===== 21039150 =====
+Name: WB415 (Pipe Blocker)
 Team: Trawlers
-Type: 1FAC
+Type: 7DB8
 Ship: Qokuji'qi
-ID: 8DDBF5B
-Position: (-315, -1049)
-Distance: 122.07403
+ID: 8BD1D4A
+Position: (304, 150)
+Distance: 36.727962
 Visible: True
 Tractored: False
 Irradiated: False
-===== 24FDAE40 =====
-Name: CB719 (Gaping Augmenter Slot)
+===== 2DD2D420 =====
+Name: Panther Kitten Fighter
 Team: Trawlers
-Type: 1FAC
-Ship: Earthforce Battlecruiser
-ID: 8FFBBEB
-Position: (-400, -993)
-Distance: 50.192253
+Type: 7DB8
+Ship: Panther Kitten
+ID: 84AD3F6
+Position: (264.31146, 535.75543)
+Distance: 377.34677
 Visible: True
 Tractored: False
 Irradiated: False
-===== 245327C0 =====
-Name: WB112 (Gaping Augmenter Slot)
+===== 21039B58 =====
+Name: Panther Kitten Fighter
 Team: Trawlers
-Type: 1FAC
+Type: 7DB8
+Ship: Panther Kitten
+ID: 2ABFB5
+Position: (106.22235, -100.22292)
+Distance: 352.15637
+Visible: True
+Tractored: False
+Irradiated: False
+===== 2F408670 =====
+Name: WB411 (Pipe Blocker)
+Team: Trawlers
+Type: 7DB8
 Ship: Qokuji'qi
-ID: 8D71551
-Position: (-397.93124, -1000)
-Distance: 47.1185
+ID: 8DE6BD4
+Position: (304.66208, 148.7562)
+Distance: 36.68097
+Visible: True
+Tractored: False
+Irradiated: False
+===== 2F405448 =====
+Name: CB494 (Pipe Blocker)
+Team: Trawlers
+Type: 7DB8
+Ship: Mordred
+ID: 8BF18D1
+Position: (324, 128)
+Distance: 39.812416
+Visible: True
+Tractored: False
+Irradiated: False
+===== 21737AD0 =====
+Name: Panther Kitten Fighter
+Team: Trawlers
+Type: 7DB8
+Ship: Panther Kitten
+ID: 83DB523
+Position: (23.089155, 26.053417)
+Distance: 343.76083
 Visible: True
 Tractored: False
 Irradiated: False
