@@ -18,6 +18,7 @@
         }
 
         public static List<ItemDatabase.WeaponData> inputWeapons = new();
+        public static ItemDatabase.Multipliers? characterClassMultipliers = null;
         public static float score_shield;
         public static float score_shieldRegen;
         public static float score_dps;
@@ -81,6 +82,7 @@
                 if (augmenter5 != null && augmenter5.multipliers != null) totalMultipliers += augmenter5.multipliers;
                 if (augmenter6 != null && augmenter6.multipliers != null) totalMultipliers += augmenter6.multipliers;
                 totalMultipliers.FinalizeMultipliers();
+                if(characterClassMultipliers != null) totalMultipliers *= characterClassMultipliers;
             }
 
             public void CalculateStats() {
@@ -89,7 +91,7 @@
                 stats.shieldRegen = shield.regen * totalMultipliers.shieldRegen;
                 stats.energyRegen = energy.regen * totalMultipliers.energyRegen + extraElec;
                 stats.passiveEnergyDrain = shield.elec + charger!.elec;
-                stats.energyEfficiency = 1 * totalMultipliers.energyEfficiency;
+                stats.energyEfficiency = 1 * totalMultipliers.energyUseMultiplier;
 
 
                 float bestDps = 0;
@@ -106,14 +108,14 @@
                     w.rateOfFire *= totalMultipliers.rateOfFire;
                     w.rateOfFire = MathF.Min(w.rateOfFire, 6);
 
-                    w.critDamage = w.damage * (1.5f * totalMultipliers.critDamage);
+                    w.critDamage = w.damage * (totalMultipliers.critDamage);
                     w.eps = w.electricity * w.rateOfFire;
 
                     w.CalculateSustain(stats.energyRegen, stats.energy);
                     var critChance = MathF.Min(0.05f + totalMultipliers.critChance, 1);
                     if (w.damage > 0) {
                         w.dps = w.damage * w.rateOfFire;
-                        w.critDps = w.dps + (critChance * (1.5f * totalMultipliers.critDamage) * w.dps);
+                        w.critDps = w.dps + (critChance * totalMultipliers.critDamage * w.dps);
                         w.sustainableDps = w.critDps * MathF.Min(w.energySutainability, 1);
                         if (w.critDps > bestDps) {
                             bestDps = w.critDps;
@@ -247,5 +249,20 @@
             // Return the list of best builds sorted by score in descending order
             return ret.OrderByDescending(bs => bs.score).ToList();
         }
+    }
+
+    internal class CharacterClass {
+        public ItemDatabase.Multipliers multipliers;
+
+        public static CharacterClass sniper = new() {
+            multipliers = new() {
+                shield = 0.04f * 3,
+                damage = (1.4f * 1.09f * 1.9f * 1.9f * 1.5f) - 1,
+                rateOfFire = -0.3f,
+                energyUseMultiplier = (1 + .05f) * (1 + .01f * 50) - 1,
+                range = .4f * 3,
+                critChance = 0.21f
+            }
+        };
     }
 }

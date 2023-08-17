@@ -243,6 +243,9 @@ namespace ssbot_6_cs {
             ai = null;
             return true;
         }
+        public void UnsetCombatAI() {
+            combatai = null;
+        }
 
         internal void AIReadyForCleanup() {
             ai = (AI)Activator.CreateInstance(nextAIType);
@@ -462,7 +465,7 @@ namespace ssbot_6_cs {
                 (msg.message.Contains("Insufficient skill in Warp Navigation") || msg.message.Contains("cannot be entered"))
                 || msg.message.Contains("You must upgrade your account") || msg.message.Contains("This wormhole requires a key")
                 || msg.message.Contains("will remain locked until nearby enemies") || msg.message.Contains("This wormhole has no gate")
-                || msg.message.Contains("not yet fully formed")) {
+                || msg.message.Contains("not yet fully formed") || msg.message.Contains("is currently blocked")) {
                 var w4 = msg.message.Contains("Insufficient skill in Warp Navigation");
                 if(hasWarp4 && w4) hasWarp4 = false;
                 var p2p = msg.message.Contains("You must upgrade your account");
@@ -848,12 +851,17 @@ namespace ssbot_6_cs {
             PostMessage(hWindow, WM_KEYUP, 0x43, 0);
         }
 
-        public void Tractor(Entity target) {
+        private bool mtxTractor;
+        public async void Tractor(Entity target) {
+            if(mtxTractor) return;
+            mtxTractor = true;
             tractorUsedThisFrame = true;
             SelectTarget(target.id);
             if(!target.isTractored || !playerEntity.isTractored) {
                 SendKey((char)0x47); // G
+                await Task.Delay(500);
             }
+            mtxTractor = false;
         }
 
         public void WarpThrough(Entity wormhole, bool slowDown = false) {

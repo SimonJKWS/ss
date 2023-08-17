@@ -21,7 +21,7 @@ namespace ssbot_6_cs {
         public float preferredRange = 300;
 
         public virtual void Start(BotInstance bot) { this.bot = bot; }
-        public abstract bool Update(bool allowMovement, out bool moved, float maxTargetRange = 2000);
+        public abstract bool Update(bool allowMovement, bool allowRotation, out bool moved, float maxTargetRange = 2000, Entity? priorityTarget = null);
 
         protected void GetPriorityTarget() {
             var targetEntity = bot!.entityList.GetEntityByID(priorityTargetId);
@@ -77,11 +77,11 @@ namespace ssbot_6_cs {
             base.Start(bot);
         }
 
-        public override bool Update(bool allowMovement, out bool moved, float maxTargetRange = 2000) {
+        public override bool Update(bool allowMovement, bool allowRotation, out bool moved, float maxTargetRange = 2000, Entity? priorityTarget = null) {
             moved = false;
-            target = null;
+            target = priorityTarget;
             // Priority target
-            GetPriorityTarget();
+            if(target == null) GetPriorityTarget();
             // Normal target
             if(target == null) GetTarget(maxTargetRange);
             // Unshoot
@@ -113,16 +113,14 @@ namespace ssbot_6_cs {
                 } else {
                     bot.SelectTarget(ref target);
                     bot.Shoot(true);
-                    if(allowMovement) {
-                        if(bot.playerEntity.Distance(target) > 1200) { // Replace with weapon range
-                            bot.TryUseSpeedUp(target);
-                            bot.Autopilot(ref target);
-                            moved = true;
-                        } else {
-                            bot.StopShip();
-                            bot.RotateTowards(ref target);
-                            moved = true;
-                        }
+                    if(bot.playerEntity.Distance(target) > 1200) { // Replace with weapon range
+                        bot.TryUseSpeedUp(target);
+                        if(allowMovement) bot.Autopilot(ref target);
+                        moved = true;
+                    } else {
+                        if(allowMovement) bot.StopShip();
+                        if(allowRotation) bot.RotateTowards(ref target);
+                        moved = true;
                     }
                 }
             } else if(allowMovement) {
@@ -171,9 +169,9 @@ namespace ssbot_6_cs {
             }
         }
 
-        public override bool Update(bool allowMovement, out bool moved, float maxTargetRange = 2000) {
+        public override bool Update(bool allowMovement, bool allowRotation, out bool moved, float maxTargetRange = 2000, Entity? priorityTarget = null) {
             moved = false;
-            target = null;
+            target = priorityTarget;
             // Check fighter state
             if(Program.time > checkFightersCooldown && !bot.needRepair) {
                 checkFightersCooldown = Program.time + 5000;
@@ -203,7 +201,7 @@ namespace ssbot_6_cs {
             }
 
             // Priority target
-            GetPriorityTarget();
+            if(target == null) GetPriorityTarget();
             // Normal target
             if(target == null) GetTarget(maxTargetRange);
 
@@ -269,7 +267,7 @@ namespace ssbot_6_cs {
                     }
                 }
             } else if(allowMovement) {
-                if(target != null && Vector2.Distance(bot.playerEntity.position, target.position) > 500) {
+                if(target != null && Vector2.Distance(bot.playerEntity.position, target.position) > 2000) {
                     bot.Autopilot(ref target);
                     moved = true;
                 } else bot.StopShip();
@@ -282,11 +280,11 @@ namespace ssbot_6_cs {
     internal class CombatAI_Sniper: CombatAI {
         public override string name => "Sniper";
 
-        public override bool Update(bool allowMovement, out bool moved, float maxTargetRange = 2000) {
+        public override bool Update(bool allowMovement, bool allowRotation, out bool moved, float maxTargetRange = 2000, Entity? priorityTarget = null) {
             moved = false;
-            target = null;
+            target = priorityTarget;
             // Priority target
-            GetPriorityTarget();
+            if(target == null) GetPriorityTarget();
             // Normal target
             if(target == null) GetTarget(maxTargetRange);
 
@@ -299,6 +297,9 @@ namespace ssbot_6_cs {
             // Rotate towards target
             if (allowMovement) {
                 bot!.StopSilent();
+                moved = true;
+            }
+            if(allowRotation) {
                 bot!.RotateTowards(ref target);
                 moved = true;
             }

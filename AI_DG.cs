@@ -290,7 +290,7 @@ namespace ssbot_6_cs {
                 LogAction("Waiting for shield regen");
                 if(bot.shieldPercent > 0.9f) waitingForRegen = false;
                 ScoopLoot(5000, out var moved, true);
-                var a = bot.combatai.Update(!moved, out moved);
+                var a = bot.combatai.Update(!moved, !moved, out moved);
                 if(!a) bot.StopShip();
                 return;
             }
@@ -353,13 +353,13 @@ namespace ssbot_6_cs {
                     ScoopLoot(1000, out var _, false);
                 } else {
                     if(fullClearMode) {
-                        if(!ScoopLoot(2000, out var _, true)) if(!bot.combatai.Update(true, out var _)) {
+                        if(!ScoopLoot(2000, out var _, true)) if(!bot.combatai.Update(true, true, out var _)) {
                                 SetPathTo(targetDG);
                                 TraversePath();
                             }
                     } else {
                         var a = ScoopLoot(2000, out var _, true);
-                        bot.combatai.Update(false, out var _);
+                        bot.combatai.Update(false, false, out var _);
                         if(!a) {
                             SetPathTo(targetDG);
                             TraversePath();
@@ -381,19 +381,19 @@ namespace ssbot_6_cs {
                     if(!hasReachedNextGate && target != null) {
                         LogAction("Reaching next gate");
                         var a = ScoopLoot(1500, out var _, true);
-                        bot.combatai.Update(false, out var _);
+                        bot.combatai.Update(false, false, out var _);
                         bot.TryUseSpeedUp(target);
                         if(!a) bot.Autopilot(ref target);
                         if(Vector2.Distance(player.position, target.position) < 200) hasReachedNextGate = true;
                     } else {
                         if(fullClearMode) {
-                            if(!ScoopLoot(2000, out var _, true)) if(!bot.combatai.Update(true, out var _)) {
+                            if(!ScoopLoot(2000, out var _, true)) if(!bot.combatai.Update(true, true, out var _)) {
                                     SetPathTo(targetSplit);
                                     TraversePath();
                                 }
                         } else {
                             var a = ScoopLoot(2000, out var _, true);
-                            bot.combatai.Update(false, out var _);
+                            bot.combatai.Update(false, false, out var _);
                             if(!a) {
                                 SetPathTo(targetSplit);
                                 TraversePath();
@@ -431,7 +431,7 @@ namespace ssbot_6_cs {
             }
             if(targetWormhole == null) {
                 LogAction("Failed to find next wormhole");
-                if(!ScoopLoot(5000, out var _, true)) bot.combatai.Update(false, out var _);
+                if(!ScoopLoot(5000, out var _, true)) bot.combatai.Update(false, false, out var _);
                 if(targetSplit != "") {
                     SetPathTo(targetSplit);
                     if(TraversePath()) bot.StopShip();
@@ -444,7 +444,7 @@ namespace ssbot_6_cs {
             if(!hasReachedNextGate) {
                 LogAction("Reaching next gate");
                 var a = ScoopLoot(1500, out var moved, true);
-                bot.combatai.Update(false, out var _);
+                bot.combatai.Update(false, false, out var _);
                 bot.TryUseSpeedUp(targetWormhole);
                 if(!moved) bot.Autopilot(ref targetWormhole);
                 if(Vector2.Distance(player.position, targetWormhole.position) < 200) hasReachedNextGate = true;
@@ -505,15 +505,15 @@ namespace ssbot_6_cs {
                     LogAction("Killing and pillaging");
                     var a = ScoopLoot(maxRange, out var moved, true);
                     var b = false;
-                    if(moved) b = bot.combatai.Update(false, out moved, maxRange);
+                    if(moved) b = bot.combatai.Update(false, false, out moved, maxRange);
                     else {
                         if(viableTargets.Count != 0 && viableTargets.Count <= 2 && Vector2.Distance(player.position, targetWormhole.position) > 200) {
                             b = true;
-                            bot.combatai.Update(false, out moved);
+                            bot.combatai.Update(false, false, out moved);
                             bot.Autopilot(ref targetWormhole);
                             bot.TryUseSpeedUp(targetWormhole);
                         }else
-                            b = bot.combatai.Update(true, out moved, maxRange);
+                            b = bot.combatai.Update(true, true, out moved, maxRange);
                     }
                     if(!moved && !b) bot.StopShip();
                 }

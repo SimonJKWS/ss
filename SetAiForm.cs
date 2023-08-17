@@ -71,12 +71,14 @@ namespace ssbot_6_cs {
                         var generic = method.MakeGenericMethod(aiType);
                         generic.Invoke(bot, new object[] { false });
                         bot.Log("Set AI to " + aiType.Name);
-                        var combatAiType = typeof(CombatAI).Assembly.GetTypes().Where(t => t.IsSubclassOf(typeof(CombatAI))).FirstOrDefault(t => t.Name == comboBox2.SelectedItem.ToString());
-                        if(combatAiType != null) {
-                            var method2 = typeof(BotInstance).GetMethod("SetCombatAI");
-                            var generic2 = method2.MakeGenericMethod(combatAiType);
-                            generic2.Invoke(bot, null);
-                            bot.Log("Set combat AI to " + combatAiType.Name);
+                        if(comboBox2.SelectedItem != null) {
+                            var combatAiType = typeof(CombatAI).Assembly.GetTypes().Where(t => t.IsSubclassOf(typeof(CombatAI))).FirstOrDefault(t => t.Name == comboBox2.SelectedItem.ToString());
+                            if(combatAiType != null) {
+                                var method2 = typeof(BotInstance).GetMethod("SetCombatAI");
+                                var generic2 = method2.MakeGenericMethod(combatAiType);
+                                generic2.Invoke(bot, null);
+                                bot.Log("Set combat AI to " + combatAiType.Name);
+                            }
                         }
                     }
                 }

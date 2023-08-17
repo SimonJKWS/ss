@@ -316,7 +316,7 @@ namespace ssbot_6_cs {
                 }
 
                 // Slow ship down to <50
-                if(player.velocity.magnitude > 45) {
+                if(player.speed > 45) {
                     bot.StopShip();
                     return;
                 } else {

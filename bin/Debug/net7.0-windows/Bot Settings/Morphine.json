@@ -1,0 +1,25 @@
+{
+  "dgDfRange": {
+    "x": 130.0,
+    "y": 200.0,
+    "magnitude": 238.53722,
+    "normalized": {
+      "x": 0.54498833,
+      "y": 0.8384436,
+      "magnitude": 0.99999994,
+      "normalized": {
+        "x": 0.5449884,
+        "y": 0.83844364,
+        "magnitude": 1.0
+      }
+    }
+  },
+  "dgLayers": [
+    "EarthForce Space"
+  ],
+  "ai": "",
+  "combatAi": "",
+  "squadRole": 4,
+  "focusElec": "Torment",
+  "focusHeal": ""
+}

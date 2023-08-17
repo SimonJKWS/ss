@@ -14,8 +14,12 @@
       }
     }
   },
+  "dgLayers": [
+    "EarthForce Space"
+  ],
   "ai": "",
   "combatAi": "",
+  "squadRole": 5,
   "focusElec": "",
   "focusHeal": ""
 }

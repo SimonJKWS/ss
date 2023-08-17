@@ -54,6 +54,8 @@
             button18 = new Button();
             button2 = new Button();
             button19 = new Button();
+            button20 = new Button();
+            button21 = new Button();
             panel1.SuspendLayout();
             SuspendLayout();
             // 
@@ -86,6 +88,7 @@
             botStatusPanel.Padding = new Padding(1);
             botStatusPanel.Size = new Size(1115, 647);
             botStatusPanel.TabIndex = 2;
+            botStatusPanel.Paint += botStatusPanel_Paint;
             // 
             // panel1
             // 
@@ -371,6 +374,34 @@
             button19.UseVisualStyleBackColor = false;
             button19.Click += button19_Click;
             // 
+            // button20
+            // 
+            button20.BackColor = Color.DimGray;
+            button20.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            button20.FlatAppearance.CheckedBackColor = Color.White;
+            button20.ForeColor = Color.White;
+            button20.Location = new Point(1610, 595);
+            button20.Name = "button20";
+            button20.Size = new Size(200, 29);
+            button20.TabIndex = 24;
+            button20.Text = "Allow combat movement";
+            button20.UseVisualStyleBackColor = false;
+            button20.Click += button20_Click;
+            // 
+            // button21
+            // 
+            button21.BackColor = Color.DimGray;
+            button21.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            button21.FlatAppearance.CheckedBackColor = Color.White;
+            button21.ForeColor = Color.White;
+            button21.Location = new Point(1816, 595);
+            button21.Name = "button21";
+            button21.Size = new Size(185, 29);
+            button21.TabIndex = 25;
+            button21.Text = "Fire at will";
+            button21.UseVisualStyleBackColor = false;
+            button21.Click += button21_Click;
+            // 
             // BotWindow
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
@@ -379,6 +410,8 @@
             AutoSizeMode = AutoSizeMode.GrowAndShrink;
             BackColor = SystemColors.InactiveCaptionText;
             ClientSize = new Size(2013, 678);
+            Controls.Add(button21);
+            Controls.Add(button20);
             Controls.Add(button19);
             Controls.Add(button2);
             Controls.Add(button18);
@@ -440,5 +473,7 @@
         private Button button17;
         private Button button18;
         private Button button19;
+        private Button button20;
+        private Button button21;
     }
 }

@@ -13,6 +13,7 @@ namespace ssbot_6_cs {
 
         public string ai = "";
         public string combatAi = "";
+        public AI_Assist.Role squadRole = AI_Assist.Role.DPS;
 
         public string focusElec = "";
         public string focusHeal = "";
@@ -46,8 +47,10 @@ namespace ssbot_6_cs {
             this.dgDfRange = settings.dgDfRange;
             this.ai = settings.ai;
             this.combatAi = settings.combatAi;
+            this.squadRole = settings.squadRole;
             this.focusElec = settings.focusElec;
             this.focusHeal = settings.focusHeal;
+
             // Get AI type from string
             var aiType = Type.GetType(ai);
             if(aiType == null) {

@@ -4,6 +4,7 @@ using System.Linq;
 using System.Numerics;
 using System.Text;
 using System.Threading.Tasks;
+using static ssbot_6_cs.SingleInputForm;
 
 namespace ssbot_6_cs {
     internal class AI_Assist: AI {
@@ -12,14 +13,15 @@ namespace ssbot_6_cs {
         // ===== Settings
 
         public static bool autoBrake;
+        public static bool allowCombatMovement = false;
+        public static bool fireAtWill;
 
         private const float idleDistance = 99999999f;
         private const float combatDistance = 99999999f;
         public bool scoopLoots;
 
         public enum Role { None, Tank, DPS, Healer, Engi, FC, Gunner }
-        public Role role;
-        public bool allowAutoTargeting;
+        //public Role role;
         public uint priorityTargetId;
 
         // ===== Leader
@@ -40,7 +42,7 @@ namespace ssbot_6_cs {
         public override void Start(BotInstance bot) {
             base.Start(bot);
             bot.onSystemChangedAndLoaded += Bot_onSystemChangedAndLoaded;
-            role = Role.DPS;
+            //role = Role.DPS;
             if(leaderName == "") {
                 Program.Log("Warning: AI assist has no leader set");
             }
@@ -72,6 +74,19 @@ namespace ssbot_6_cs {
             return null;
         }
         #endregion
+
+        private void Attack(ref bool moved) {
+            if(bot.combatai == null) return;
+            Entity? priorityTarget = null;
+            if(priorityTargetId != 0) {
+                bot!.combatai!.SetPriorityTarget(priorityTargetId);
+                priorityTarget = bot.entityList.GetEntityByID(priorityTargetId);
+                if(priorityTarget != null && bot.combatai.Update(!moved && allowCombatMovement, true, out moved, combatDistance)) state = State.Combat;
+            }
+            if(fireAtWill && priorityTarget == null) {
+                bot!.combatai!.Update(!moved && allowCombatMovement, true, out moved, combatDistance);
+            }
+        }
         // ===== Update
         public override void Update() {
             base.Update();
@@ -86,94 +101,62 @@ namespace ssbot_6_cs {
             if(GetLeaderBot() == bot) return;
 
             leaderEntity = bot!.entityList.FindByName(leaderName, ref bot.entityList.allShips);
-            //if(leaderEntity == null) {
-            //    if(lookForLeaderState == LookForLeaderState.None) {
-            //        lostLeaderInGal = bot.currentLocation!.name!;
-            //        lookForLeaderState = LookForLeaderState.ProbablyWarped;
-            //    }
-            //    if(lookForLeaderState == LookForLeaderState.ProbablyWarped) {
-            //        // Get wormhole within 500 distance of last leader position
-            //        var wormhole = bot.entityList.GetNearest(bot.entityList.wormholes, leaderLastPosition, 500);
-            //        if(wormhole != null) {
-            //            LogAction("Checking if leader warped through " + wormhole.name);
-            //            // Leader likely warped through this wormhole
-            //            checkingGalForLeader = true;
-            //            bot.TryUseSpeedUp(wormhole);
-            //            bot.WarpThrough(wormhole);
-            //        } else {
-            //            lookForLeaderState = LookForLeaderState.ProbablyDocked;
-            //        }
-            //    } else if(lookForLeaderState == LookForLeaderState.ProbablyDocked) {
-            //        var station = bot.entityList.GetNearest(bot.entityList.bases, leaderLastPosition, 500);
-            //        if(station != null) {
-            //            // Wait for leader to undock
-            //            LogAction("Waiting for leader to undock");
-            //        } else {
-            //            lookForLeaderState = LookForLeaderState.LeaderMoved;
-            //        }
-            //    } else if(lookForLeaderState == LookForLeaderState.LeaderMoved) {
-            //        string targetGal = "";
-            //        // Search through other bot clients to find leader
-            //        lock(Program.bots) {
-            //            foreach(var bot in Program.bots) {
-            //                if(bot.playerEntity != null && bot.playerEntity.name == leaderName) {
-            //                    targetGal = bot.currentLocation!.name!;
-            //                }
-            //            }
-            //        }
-            //        if(targetGal == "" || targetGal == bot.currentLocation!.name)
-            //            lookForLeaderState = LookForLeaderState.ProbablyLoggedOff;
-            //        else {
-            //            LogAction("Catching up to leader position");
-            //            bot.SetPathTo(targetGal);
-            //            bot.TraversePath();
-            //        }
-            //    } else if(lookForLeaderState == LookForLeaderState.ProbablyLoggedOff) {
-            //        LogAction("Waiting for leader to log in");
-            //    }
-            //    return;
-            //}
-            if(leaderEntity == null) return;
-            leaderLastPosition = leaderEntity.position;
+            if(leaderEntity != null) {
+                leaderLastPosition = leaderEntity.position;
+            }
 
             bool hasLootTarget = false;
             bool moved = false;
             if(scoopLoots) {
-                hasLootTarget = bot.ScoopLoot(combatDistance, out moved, true, null, leaderEntity.position);
+                var pos = leaderEntity == null? bot.playerEntity.position : leaderEntity.position;
+                hasLootTarget = bot.ScoopLoot(combatDistance, out moved, true, null, pos);
                 if(hasLootTarget) state = State.Combat;
             }
 
-            switch(role) {
+            switch(bot.botSettings.squadRole) {
                 case Role.None:
                     // Just do nothing
                     break;
                 case Role.Tank:
                     break;
                 case Role.DPS:
-                    if(priorityTargetId != 0) {
-                        bot!.combatai!.SetPriorityTarget(priorityTargetId);
-                        var priorityTarget = bot.entityList.GetEntityByID(priorityTargetId);
-                        if(priorityTarget != null && bot.combatai.Update(!moved, out moved, combatDistance)) state = State.Combat;
-                    }
+                    Attack(ref moved);
                     break;
                 case Role.Healer:
                     break;
                 case Role.Engi:
+                    if(bot.botSettings.focusElec != "" && !bot.playerEntity.isTractored) {
+                        // Equip elec tractor
+                        var elecTractor = bot.inventory.GetItem(Program.ElecTractors);
+                        if(elecTractor == null) break;
+                        if(!elecTractor.isEquipped) {
+                            bot.inventory.UseItem(elecTractor);
+                            break;
+                        }
+
+                        var target = bot.entityList.FindByName(bot.botSettings.focusElec, ref bot.entityList.allShips);
+                        if(target == null) break;
+                        bot.Tractor(target);
+                    }
                     break;
                 case Role.FC:
+                    Attack(ref moved);
                     break;
                 case Role.Gunner:
+                    Attack(ref moved);
                     break;
                 default:
                     break;
             }
 
-            if(state == State.Idle && Vector2.Distance(bot.playerEntity.position, leaderEntity.position) > idleDistance) {
-                bot.Autopilot(ref leaderEntity);
-                moved = true;
-            }else if(state == State.Combat && Vector2.Distance(bot.playerEntity.position, leaderEntity.position) > combatDistance) {
-                bot.Autopilot(ref leaderEntity);
-                moved = true;
+            if(leaderEntity != null) {
+                if(state == State.Idle && Vector2.Distance(bot.playerEntity.position, leaderEntity.position) > idleDistance) {
+                    bot.Autopilot(ref leaderEntity);
+                    moved = true;
+                } else if(state == State.Combat && Vector2.Distance(bot.playerEntity.position, leaderEntity.position) > combatDistance) {
+                    bot.Autopilot(ref leaderEntity);
+                    moved = true;
+                }
             }
 
             if(!moved && autoBrake && !bot.IsAutopilotOn() && player.speed > 0) {

@@ -102,7 +102,7 @@ namespace ssbot_6_cs {
             public const int entity_posy = 0x290 + 0x8;
             public const int entity_posy2 = 0x2D8 + 0x8;
             public const int entity_velocityx = 0x2E0 + 0x8;
-            public const int entity_velocityy = 0x2E0 + 0x8;
+            public const int entity_velocityy = 0x2E0 + 0x8 + 0x8;
             public const int entity_rotation = 0x2F8 + 0x8;
             public const int entity_rotation2 = 0x110;
             public const int entity_speed = 0x2F0 + 0x8;

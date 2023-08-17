@@ -1,5 +1,6 @@
 using System.Diagnostics;
 using System.IO;
+using static ssbot_6_cs.ShipPlanner;
 using Timer = System.Windows.Forms.Timer;
 
 namespace ssbot_6_cs {
@@ -119,9 +120,6 @@ namespace ssbot_6_cs {
                         setAiForm.Show();
                     }
                 };
-                contextMenu.Items.Add("Unset AI").Click += (sender, args) => {
-                    forBot.UnsetAI();
-                };
                 contextMenu.Items.Add("Set combat AI").Click += (sender, args) => {
                     if(setCombatAiForm == null || setCombatAiForm.IsDisposed) {
                         setCombatAiForm = new SetCombatAiForm();
@@ -132,6 +130,12 @@ namespace ssbot_6_cs {
                         setCombatAiForm.SetBot(forBot);
                         setCombatAiForm.Show();
                     }
+                };
+                contextMenu.Items.Add("Unset AI").Click += (sender, args) => {
+                    forBot.UnsetAI();
+                };
+                contextMenu.Items.Add("Unset combat AI").Click += (sender, args) => {
+                    forBot.UnsetCombatAI();
                 };
                 contextMenu.Items.Add("Pause/Unpause").Click += (sender, args) => {
                     if(forBot.paused) forBot.Unpause(unpauseColor);
@@ -321,26 +325,69 @@ namespace ssbot_6_cs {
         }
 
         private void button_test_Click(object sender, EventArgs e) {
+            lock(Program.bots) {
+                ShipPlanner.maxShipTech = 22;
+                ShipPlanner.extraElec = 2000;
+                ShipPlanner.score_dps = 1f;
+                ShipPlanner.characterClassMultipliers = CharacterClass.sniper.multipliers;
+                ShipPlanner.characterClassMultipliers.FinalizeMultipliers();
+                ShipPlanner.inputWeapons = new() {
+                    new(ItemDatabase.weapons[0]),
+                    //new(ItemDatabase.weapons[1]),
+                    //new(ItemDatabase.weapons[2])
+                };
+                Program.Log("Possible builds: " + ShipPlanner.PossibleCombinations());
+                var builds = ShipPlanner.GetBestBuilds();
+                Program.Log("builds: " + builds.Count);
+
+
+                // Test build
+                var testBuild = new ShipPlanner.Build();
+                testBuild.ship = ItemDatabase.ships.Find(s => s.name == "Isvas'ayu");
+                testBuild.augmenter1 = ItemDatabase.augmenters.Find(e => e.name == "Adamanturized Rage Augmenter");
+                testBuild.augmenter2 = ItemDatabase.augmenters.Find(e => e.name == "Hantr Psu");
+                testBuild.augmenter3 = ItemDatabase.augmenters.Find(e => e.name == "Hantr Psu");
+                testBuild.shield = ItemDatabase.shields[0];
+                testBuild.cloak = ItemDatabase.cloaks[0];
+                testBuild.energy = ItemDatabase.energies[0];
+                testBuild.charger = ItemDatabase.chargers[0];
+
+
+                testBuild.SumMultipliers();
+                testBuild.CalculateStats();
+                testBuild.score = testBuild.GetBuildScore();
+
+                Program.Log("a");
+            }
+
             //lock(Program.bots) {
-            //    ShipPlanner.extraElec = 2000;
-            //    ShipPlanner.score_sustainableDps = 100f;
-            //    ShipPlanner.inputWeapons = new() {
-            //        new(ItemDatabase.weapons[0]),
-            //        new(ItemDatabase.weapons[1]),
-            //        new(ItemDatabase.weapons[2])
-            //    };
-            //    Program.Log("Possible builds: " + ShipPlanner.PossibleCombinations());
-            //    var builds = ShipPlanner.GetBestBuilds();
-            //    Program.Log("builds: " + builds.Count);
-            //    Program.Log("a");
+            //    //Program.bots[0].memory.WriteWString("thyra", Program.bots[0].memory.loginInput);
+            //    try {
+            //    } catch(System.Exception ex) {
+            //        Program.LogException(ex);
+            //    }
             //}
 
-            lock(Program.bots) {
-                //Program.bots[0].memory.WriteWString("thyra", Program.bots[0].memory.loginInput);
-                try {
-                } catch(System.Exception ex) {
-                    Program.LogException(ex);
-                }
+            lock(UniverseMap.mtx) {
+                //int i = 0;
+                //foreach(var gal in UniverseMap.galaxies) {
+                //    if(gal.layer != "Wild Space") continue;
+                //    gal.scheduledForRemap = true;
+                //    i++;
+                //}
+                //UniverseMap.Save();
+                //Program.Log("Scheduled " + i + " gals for remap");
+                //List<Galaxy> toDelete = new();
+                //foreach(var gal in UniverseMap.galaxies) {
+                //    if(gal.name.StartsWith("le to ")) {
+                //        toDelete.Add(gal);
+                //    }
+                //}
+                //foreach(var item in toDelete) {
+                //    UniverseMap.RemoveGalaxy(item);
+                //}
+                //UniverseMap.Save();
+                //Program.Log("Deleted " + toDelete.Count + " gals");
             }
         }
 
@@ -564,6 +611,20 @@ namespace ssbot_6_cs {
         private void button19_Click(object sender, EventArgs e) { // Open explorer
             string appPath = System.Reflection.Assembly.GetExecutingAssembly().Location;
             Process.Start("explorer.exe", $"/select,\"{appPath}\"");
+        }
+
+        private void button20_Click(object sender, EventArgs e) {
+            AI_Assist.allowCombatMovement = !AI_Assist.allowCombatMovement;
+            button20.BackColor = AI_Assist.allowCombatMovement ? Color.DarkGreen : Color.FromArgb(80, 80, 80);
+        }
+
+        private void button21_Click(object sender, EventArgs e) {
+            AI_Assist.fireAtWill = !AI_Assist.fireAtWill;
+            button21.BackColor = AI_Assist.fireAtWill ? Color.DarkGreen : Color.FromArgb(80, 80, 80);
+        }
+
+        private void botStatusPanel_Paint(object sender, PaintEventArgs e) {
+
         }
     }
 

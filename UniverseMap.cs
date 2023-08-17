@@ -42,6 +42,7 @@ namespace ssbot_6_cs {
 
         public bool explored;
         public bool scheduledForRemap;
+        public bool isProto;
 
         public List<string> wormholeNames => wormholes!.ConvertAll(e => e.name);
 
@@ -244,7 +245,7 @@ namespace ssbot_6_cs {
             return galName.StartsWith("Juxtaposition ") || galName.StartsWith("Concourse ") || galName.StartsWith("Subspace ");
         }
         public static bool IsViableForExploration(Galaxy galaxy, BotInstance? forBot, List<string> exclude) {
-            if(galaxy.explored || galaxy.isDungeon) {
+            if((galaxy.explored && !galaxy.scheduledForRemap) || galaxy.isDungeon) {
                 return false;
             }
             if(exclude.Contains(galaxy.name)) {
@@ -265,9 +266,21 @@ namespace ssbot_6_cs {
         public static Galaxy GetNearestUnexploredGalaxy(Galaxy fromPoint, BotInstance? forBot, List<string> exclude) {
             Galaxy ret = null;
             AstarSearch(fromPoint, gal => {
+                if(Program.bossSystems.Contains(gal)) return true;
                 if(IsViableForExploration(gal, forBot, exclude)) {
                     ret = gal;
                     return false;
+                }
+                foreach(var wh in gal.wormholeNames) {
+                    if(wh.StartsWith("Proto Wormhole")) {
+                        var galName = GetGalaxyByNameInternal(wh.Substring(15));
+                        if(galName != null) {
+                            if(IsViableForExploration(galName, forBot, exclude)) {
+                                ret = galName;
+                                return false;
+                            }
+                        }
+                    }
                 }
                 return true;
             }, exclude);
@@ -296,14 +309,14 @@ namespace ssbot_6_cs {
             if(exclude.Contains(galaxy.name)) {
                 return false;
             }
+            // Cooldown
+            if(!ignoreCooldown && galaxy.prospectingCooldown > Program.time) return false;
             // Warp4
             if(forBot != null && !forBot.hasWarp4 && IsWarp4(galaxy.name)) {
                 return false;
             }
             // Not in prospectable layer
             if(!Program.ProspectableLayers.Contains(galaxy.layer)) return false;
-            // P2P layers
-            if(forBot != null && !forBot.isp2p && Program.P2PLayers.Contains(galaxy.layer)) return false;
             // Claims
             if(GalaxyClaim.IsClaimed(galaxy, ref GalaxyClaim.prospecting)) {
                 return false;
@@ -312,12 +325,12 @@ namespace ssbot_6_cs {
             if(Program.forbiddenSystems.Contains(galaxy.name) || Program.bossSystems.Contains(galaxy.name)) {
                 return false;
             }
-            // Cooldown
-            if(!ignoreCooldown && galaxy.prospectingCooldown > Program.time) return false;
             // No solarbodies
             if(galaxy.stars == 0 && galaxy.planets == 0 && galaxy.moons == 0) return false;
             // Has wormhole requirements
             if(galaxy.requirements != "") return false;
+            // P2P layers
+            if(forBot != null && !forBot.isp2p && Program.P2PLayers.Contains(galaxy.layer)) return false;
             return true;
         }
         private static object mtx_prospect = new();
@@ -679,8 +692,8 @@ namespace ssbot_6_cs {
                             if(IsWarp4(neighbour) && !hasWarp4) continue;
                             if(ignoredGalaxies != null && ignoredGalaxies.Contains(neighbour.name)) continue; // Do not path through ignored galaxies
                             if(IsDungeon(neighbour.name) && GetDungeonDepthLevel(neighbour.name) == 0) continue; // Do not path through dungeon bosses
-                        }                                                       // If neighbour is in closedList, continue
-                        bool inClosedList = false;
+                        }                                                       
+                        bool inClosedList = false; // If neighbour is in closedList, continue
                         foreach(Node node in closedList) {
                             if(node.galaxy == neighbour) {
                                 inClosedList = true;
@@ -813,7 +826,7 @@ namespace ssbot_6_cs {
         public static bool AddGalaxy(Galaxy system) {
             lock(mtx) {
                 system.explored = true;
-                ExtractGalaxiesFromWormholes(system.wormholeNames);
+                ExtractGalaxiesFromWormholes(system, system.wormholeNames);
                 if(!IsDungeon(system.name)) {
                     ExtractDungeonsFromWormholes(ref system);
                 }
@@ -867,7 +880,7 @@ namespace ssbot_6_cs {
             return connections;
         }
 
-        public static void ExtractGalaxiesFromWormholes(List<string> wormholes) {
+        public static void ExtractGalaxiesFromWormholes(Galaxy rootGalaxy, List<string> wormholes) {
             // Go through wormholes, extract galaxy name from wormhole and add it as new unexplored galaxy
             foreach(string wormhole in wormholes) {
                 if(specialWormholes.Find(e => e.name == wormhole) != null) {
@@ -883,6 +896,8 @@ namespace ssbot_6_cs {
                         newGalaxy.explored = false;
                         newGalaxy.name = galaxyName;
                         newGalaxy.isDungeon = IsDungeon(wormhole);
+                        newGalaxy.layer = rootGalaxy.layer;
+                        newGalaxy.isProto = wormhole.StartsWith("Proto Wormhole");
                         //newGalaxy.wormholes.Add("Gate to " + system.name);
 
                         Program.Log("UniverseMap: New galaxy added from wormhole: " + newGalaxy.name);
@@ -913,6 +928,9 @@ namespace ssbot_6_cs {
             return false;
         }
         public static string GetGalaxyNameFromWormhole(string wormholeName) {
+            if(wormholeName.Contains("Proto Wormhole to")) {
+                return wormholeName.Substring(18);
+            }
             if(wormholeName.Contains("Gate to ")) {
                 return wormholeName.Substring(8);
             }

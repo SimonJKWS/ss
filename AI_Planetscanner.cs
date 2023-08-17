@@ -54,6 +54,14 @@ namespace ssbot_6_cs {
 
             bot.onSystemChangedAndLoaded += Bot_onSystemChangedAndLoaded;
             bot.gameChat.onNewChatMessage += GameChat_onNewChatMessage;
+            bot.onCannotJump += Bot_onCannotJump;
+        }
+
+        private void Bot_onCannotJump(string arg1, string arg2) {
+            if(currentTargetGalaxy == null) return;
+            bot.inaccessibleGalaxies.Add(currentTargetGalaxy.name);
+            currentTargetGalaxy = null;
+            rescanCooldown = 0;
         }
 
         private void Bot_onSystemChangedAndLoaded() {
@@ -110,9 +118,10 @@ namespace ssbot_6_cs {
                     rescanCooldown = Program.time + 5000;
                     UniverseMap.AstarSearch(bot!.currentLocation!, gal => {
                         if(scannedSystems.Find(s => s.galaxy == gal.name) != null) return true;
-                        if(gal.layer != "Wild Space") return true;
+                        if(string.IsNullOrEmpty(gal.layer) || gal.layer != "Wild Space") return true;
                         if(gal.ownedBy != null && gal.ownedBy != "") return true;
-                        if(gal.planets == 0 && gal.moons == 0) return true;
+                        if(gal.explored && gal.planets == 0 && gal.moons == 0) return true;
+                        if(bot.inaccessibleGalaxies.Contains(gal.name)) return true;
                         currentTargetGalaxy = gal;
                         currentScanData.galaxy = gal.name;
                         return false;

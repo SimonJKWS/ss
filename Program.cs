@@ -46,9 +46,11 @@ namespace ssbot_6_cs {
         public static readonly string[] ShieldRegenTweakGenNames = new string[] { "Super Shield Service", "Shield Salvation Device" };
         public static readonly string[] AfterburnerTweakGenNames = new string[] { "Oilheart's Best Supersonic Afterburner" };
 
+        public static readonly string[] ElecTractors = new string[] { "Zeus' Energizing Beam" };
+
         // Prospecting (Temp: "Perilous Space", "Kalthi Depths", "Subspace Dimension"
         public static readonly string[] ProspectableLayers = new string[] { 
-            "Earthforce Space", "Wild Space",
+            "Earthforce Space", "Wild Space", "Kalthi Depths", "Subspace Dimension", "Perilous Space"
         };
 
         public static readonly string[] SystemScanners = new string[] { "EDVAC Intensive Prospecting Scanner" };
