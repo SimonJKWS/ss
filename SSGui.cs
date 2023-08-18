@@ -54,7 +54,7 @@ namespace ssbot_6_cs {
 
         }
 
-        private SSGuiElement FindChildByName(Memory memory, string dialogName, int depth) {
+        public SSGuiElement FindChildByName(Memory memory, string dialogName, int depth) {
             if(depth == 0) return null;
             GetChildren(memory);
             foreach(var item in children) {
@@ -64,8 +64,8 @@ namespace ssbot_6_cs {
             }
             return null;
         }
-        private SSGuiElement FindChildByText(Memory memory, string text, int depth) {
-            if(Program.time < guiScanCooldown) return null;
+        public SSGuiElement FindChildByText(Memory memory, string text, int depth, bool ignoreSafety = false) {
+            if(!ignoreSafety && Program.time < guiScanCooldown) return null;
             guiScanCooldown = Program.time + 3000;
             if(depth == 0) return null;
             GetChildren(memory);
@@ -77,8 +77,8 @@ namespace ssbot_6_cs {
             return null;
         }
 
-        public static SSGuiElement FindByName(Memory memory, string dialogName, int depth) {
-            if(Program.time < guiScanCooldown) return null;
+        public static SSGuiElement FindByName(Memory memory, string dialogName, int depth, bool ignoreSafety = false) {
+            if(!ignoreSafety && Program.time < guiScanCooldown) return null;
             guiScanCooldown = Program.time + 3000;
             var start = memory.Read<int>(memory.guiStart.finalAddress);
             SSGuiElement b = new();

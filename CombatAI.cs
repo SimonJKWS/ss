@@ -98,7 +98,12 @@ namespace ssbot_6_cs {
 
             // Firing on ships
             if(!bot.weaponUsedThisFrame) {
-                var weaponItem = bot.inventory.GetItem(Program.MainWeapons);
+                var dist = bot.playerEntity.Distance(target);
+                var w = GetOptimalWeapon(dist);
+                if(w == null) {
+                    w = GetHighestDpsWeapon();
+                }
+                var weaponItem = bot.inventory.GetItem(w.name);
                 if(weaponItem == null) {
                     lastTargetId = targetId;
                     return false;
@@ -113,10 +118,11 @@ namespace ssbot_6_cs {
                 } else {
                     bot.SelectTarget(ref target);
                     bot.Shoot(true);
-                    if(bot.playerEntity.Distance(target) > 1200) { // Replace with weapon range
-                        bot.TryUseSpeedUp(target);
+                    if(bot.playerEntity.Distance(target) > w.range) { // Replace with weapon range
+                        //bot.TryUseSpeedUp(target);
                         if(allowMovement) bot.Autopilot(ref target);
                         moved = true;
+                        bot.Shoot(false);
                     } else {
                         if(allowMovement) bot.StopShip();
                         if(allowRotation) bot.RotateTowards(ref target);

@@ -56,6 +56,7 @@
             button19 = new Button();
             button20 = new Button();
             button21 = new Button();
+            button22 = new Button();
             panel1.SuspendLayout();
             SuspendLayout();
             // 
@@ -402,6 +403,20 @@
             button21.UseVisualStyleBackColor = false;
             button21.Click += button21_Click;
             // 
+            // button22
+            // 
+            button22.BackColor = Color.DimGray;
+            button22.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            button22.FlatAppearance.CheckedBackColor = Color.White;
+            button22.ForeColor = Color.White;
+            button22.Location = new Point(1610, 560);
+            button22.Name = "button22";
+            button22.Size = new Size(200, 29);
+            button22.TabIndex = 26;
+            button22.Text = "Allow looting";
+            button22.UseVisualStyleBackColor = false;
+            button22.Click += button22_Click;
+            // 
             // BotWindow
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
@@ -410,6 +425,7 @@
             AutoSizeMode = AutoSizeMode.GrowAndShrink;
             BackColor = SystemColors.InactiveCaptionText;
             ClientSize = new Size(2013, 678);
+            Controls.Add(button22);
             Controls.Add(button21);
             Controls.Add(button20);
             Controls.Add(button19);
@@ -475,5 +491,6 @@
         private Button button19;
         private Button button20;
         private Button button21;
+        private Button button22;
     }
 }

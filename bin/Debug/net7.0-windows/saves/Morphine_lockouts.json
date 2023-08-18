@@ -1,14 +1,3 @@
 {
-  "list": [
-    {
-      "lockoutGalaxy": "DG Harmony 0.1015",
-      "lockoutStart": 1692306983965,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Harmony 0.1079A",
-      "lockoutStart": 1692308325348,
-      "lockoutTime": 3600000
-    }
-  ]
+  "list": []
 }

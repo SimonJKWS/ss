@@ -15,6 +15,7 @@ namespace ssbot_6_cs {
         public static bool autoBrake;
         public static bool allowCombatMovement = false;
         public static bool fireAtWill;
+        public static bool allowLootScooping = false;
 
         private const float idleDistance = 99999999f;
         private const float combatDistance = 99999999f;
@@ -125,6 +126,8 @@ namespace ssbot_6_cs {
                 case Role.Healer:
                     break;
                 case Role.Engi:
+                    bool shouldElec = true;
+                    bool hasLoot = bot.entityList.loot.Count > 0;
                     if(bot.botSettings.focusElec != "" && !bot.playerEntity.isTractored) {
                         // Equip elec tractor
                         var elecTractor = bot.inventory.GetItem(Program.ElecTractors);
@@ -136,7 +139,15 @@ namespace ssbot_6_cs {
 
                         var target = bot.entityList.FindByName(bot.botSettings.focusElec, ref bot.entityList.allShips);
                         if(target == null) break;
-                        bot.Tractor(target);
+                        if(target.energy / target.energyMax > 0.9f && hasLoot) shouldElec = false;
+                        if(shouldElec) bot.Tractor(target);
+                    }
+                    if(allowLootScooping) {
+                        if(!bot.tractorUsedThisFrame && hasLoot) {
+                            var pullTractor = bot.inventory.GetItem(Program.PullTractors);
+                            if(pullTractor != null && !pullTractor.isEquipped) bot.inventory.UseItem(pullTractor);
+                        }
+                        bot.ScoopLoot(idleDistance, out moved, allowCombatMovement);
                     }
                     break;
                 case Role.FC:

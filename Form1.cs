@@ -626,6 +626,11 @@ namespace ssbot_6_cs {
         private void botStatusPanel_Paint(object sender, PaintEventArgs e) {
 
         }
+
+        private void button22_Click(object sender, EventArgs e) {
+            AI_Assist.allowLootScooping = !AI_Assist.allowLootScooping;
+            button22.BackColor = AI_Assist.allowLootScooping ? Color.DarkGreen : Color.FromArgb(80, 80, 80);
+        }
     }
 
     public static class ThreadHelperClass {

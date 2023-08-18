@@ -320,13 +320,16 @@ namespace ssbot_6_cs {
                     memory.UpdateAddresses();
                 }
                 await Task.Delay(500);
-                nint weaponListAddress = (nint)memory.Read<uint>(memory.weaponStatList.finalAddress);
-                nint listAddress = (nint)memory.Read<uint>(weaponListAddress + 0x890);
-                long maxTime = Program.time + 5000;
-                while(listAddress == 0 && Program.time < maxTime) {
-                    await Task.Delay(500);
-                    listAddress = memory.ReadAddress(weaponListAddress + 0x890);
-                }
+                var asdf = SSGuiElement.FindByName(memory, "shipInfoDialog", 3, true);
+                asdf.GetChildren(memory);
+                var asdf2 = asdf.FindChildByName(memory, "weaponStatList", 3);
+                //nint weaponListAddress = (nint)memory.Read<uint>(memory.weaponStatList.finalAddress);
+                nint listAddress = (nint)memory.Read<uint>(asdf2.address + 0x890);
+                //long maxTime = Program.time + 5000;
+                //while(listAddress == 0 && Program.time < maxTime) {
+                //    await Task.Delay(500);
+                //    listAddress = memory.ReadAddress(weaponListAddress + 0x890);
+                //}
                 var weaponList = memory.ReadList(listAddress);
                 foreach(var weapon in weaponList) {
                     if(weapon == 0) continue;

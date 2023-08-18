@@ -22938,7 +22938,19 @@
     "rootGalaxy": "Jirahae's Star",
     "depth": 16,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Jirahae's Star 16.1072",
+        "mobs": [
+          {
+            "name": "Incomplete Goedel",
+            "ship": "Hawk",
+            "level": 3125,
+            "amount": 8
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Draco 13.1070",
@@ -23141,7 +23153,147 @@
     "rootGalaxy": "Presto",
     "depth": 15,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Presto 15.1047",
+        "mobs": [
+          {
+            "name": "Liparfanet the Socialist",
+            "ship": "Icepick Assassin",
+            "level": 3184,
+            "amount": 7
+          },
+          {
+            "name": "Ice Hunter Missile",
+            "ship": "Ice Hunter Shard",
+            "level": 3174,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Presto 8.1047A",
+        "mobs": [
+          {
+            "name": "Angry Lawyer",
+            "ship": "Roc",
+            "level": 3215,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Presto 7.1047A",
+        "mobs": [
+          {
+            "name": "Orwell Revolution",
+            "ship": "Red Wattage",
+            "level": 2899,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Presto 6.1047A",
+        "mobs": [
+          {
+            "name": "Nefildomene the Snake",
+            "ship": "Icepick Assassin",
+            "level": 3198,
+            "amount": 8
+          },
+          {
+            "name": "Ice Hunter Missile",
+            "ship": "Ice Hunter Shard",
+            "level": 3173,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Presto 5.1047A",
+        "mobs": [
+          {
+            "name": "deathBYcliche",
+            "ship": "Conclusion",
+            "level": 3229,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Presto 4.1047A",
+        "mobs": [
+          {
+            "name": "The Sniffles",
+            "ship": "Delquadrakimdan",
+            "level": 2818,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Presto 3.1047A",
+        "mobs": [
+          {
+            "name": "martial lawstudent",
+            "ship": "Hawk",
+            "level": 3128,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Presto 2.1047A",
+        "mobs": [
+          {
+            "name": "Sol",
+            "ship": "Stellation",
+            "level": 2863,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Presto 1.1047A",
+        "mobs": [
+          {
+            "name": "Math Envy",
+            "ship": "Decrepit Phoenix",
+            "level": 3328,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Presto 0.1047A",
+        "mobs": [
+          {
+            "name": "I'm doing my part!",
+            "ship": "Frail Glaucopennia",
+            "level": 3334,
+            "amount": 8
+          },
+          {
+            "name": "Not Yer Friend",
+            "ship": "Badger Queen",
+            "level": 3993,
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Presto 5.1047B",
+        "mobs": [
+          {
+            "name": "tupperware",
+            "ship": "Delquadrakimdan",
+            "level": 2839,
+            "amount": 8
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Yellow Cluster 17.1126",
@@ -23157,6 +23309,62 @@
             "ship": "Delquadrakimdan",
             "level": 2815,
             "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Yellow Cluster 7.1126A",
+        "mobs": [
+          {
+            "name": "Baleful I'm the Bee the Vegetarian",
+            "ship": "Loyal Hive",
+            "level": 3010,
+            "amount": 8
+          },
+          {
+            "name": "Wasp",
+            "ship": "Wasp Fighter",
+            "level": 3000,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Yellow Cluster 2.1126B",
+        "mobs": [
+          {
+            "name": "box-YOUR-ears",
+            "ship": "Roc",
+            "level": 3229,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Yellow Cluster 1.1126B",
+        "mobs": [
+          {
+            "name": "Weirdplanet",
+            "ship": "Delquadrakimdan",
+            "level": 2815,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Yellow Cluster 0.1126B",
+        "mobs": [
+          {
+            "name": "Angst Gene",
+            "ship": "Red Wattage",
+            "level": 2908,
+            "amount": 8
+          },
+          {
+            "name": "Ermahgerd mate",
+            "ship": "Guisarme",
+            "level": 3876,
+            "amount": 1
           }
         ]
       }

@@ -1,4 +1,6 @@
-﻿namespace ssbot_6_cs {
+﻿using System.Text.RegularExpressions;
+
+namespace ssbot_6_cs {
     internal class Weapon {
         public int id;
         public string? name;
@@ -12,7 +14,10 @@
         }
         public void ReadFromGUI(Memory memory, nint address) {
             try {
-                name = memory.ReadWString(address + 0x40);
+                name = memory.ReadWString(address + 0x40); 
+                string pattern = @"^\d+x\s+";
+                name = Regex.Replace(name, pattern, "");
+
                 var weaponDps = memory.ReadWString(address + 0x80);
                 dps = float.Parse(weaponDps);
                 var weaponRange = memory.ReadWString(address + 0x180);

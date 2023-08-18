@@ -718,7 +718,7 @@
     "id": 40932,
     "name": "Ring",
     "layer": "EarthForce Space",
-    "ownedBy": "",
+    "ownedBy": null,
     "dangerFactor": 0.2,
     "isInstance": false,
     "isDungeon": false,
@@ -758,7 +758,7 @@
     "id": 32772,
     "name": "Kasar",
     "layer": "EarthForce Space",
-    "ownedBy": "Earthforce",
+    "ownedBy": "",
     "dangerFactor": 0.0,
     "isInstance": false,
     "isDungeon": false,
@@ -873,7 +873,7 @@
     "id": 32786,
     "name": "Furud",
     "layer": "EarthForce Space",
-    "ownedBy": "",
+    "ownedBy": null,
     "dangerFactor": 0.1,
     "isInstance": false,
     "isDungeon": false,
@@ -43744,7 +43744,7 @@
     "id": 37212,
     "name": "Jirahae's Star",
     "layer": "Kalthi Depths",
-    "ownedBy": "",
+    "ownedBy": null,
     "dangerFactor": 4.1,
     "isInstance": false,
     "isDungeon": false,
@@ -43929,7 +43929,7 @@
     "id": 37408,
     "name": "Paxian Stronghold",
     "layer": "Kalthi Depths",
-    "ownedBy": "Paxian Operatives",
+    "ownedBy": null,
     "dangerFactor": 4.0,
     "isInstance": false,
     "isDungeon": false,
@@ -45264,7 +45264,7 @@
     "id": 37328,
     "name": "Forage",
     "layer": "Kalthi Depths",
-    "ownedBy": "",
+    "ownedBy": null,
     "dangerFactor": 4.6,
     "isInstance": false,
     "isDungeon": false,
@@ -45309,7 +45309,7 @@
     "asteroids": 171,
     "aistations": 1,
     "playerstations": 0,
-    "prospectingCooldown": 0,
+    "prospectingCooldown": 1692541530838,
     "requirements": "",
     "explored": true,
     "scheduledForRemap": false,
@@ -46009,7 +46009,7 @@
     "id": 37315,
     "name": "Panshin",
     "layer": "Kalthi Depths",
-    "ownedBy": "",
+    "ownedBy": null,
     "dangerFactor": 4.7,
     "isInstance": false,
     "isDungeon": false,
@@ -99535,16 +99535,29 @@
     "wormholeNames": []
   },
   {
-    "id": 0,
+    "id": 152433179,
     "name": "DG Jirahae's Star 16.1072",
-    "layer": null,
-    "ownedBy": null,
-    "dangerFactor": 0.0,
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 41.94831,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Jirahae's Star",
+        "leadsTo": "Jirahae's Star"
+      },
+      {
+        "name": "Wormhole to DG Jirahae's Star 7.1072A",
+        "leadsTo": "DG Jirahae's Star 7.1072A"
+      },
+      {
+        "name": "Wormhole to DG Jirahae's Star 7.1072C",
+        "leadsTo": "DG Jirahae's Star 7.1072C"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 3,
     "planets": 0,
     "moons": 0,
     "asteroids": 0,
@@ -99552,10 +99565,14 @@
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Jirahae's Star",
+      "Wormhole to DG Jirahae's Star 7.1072A",
+      "Wormhole to DG Jirahae's Star 7.1072C"
+    ]
   },
   {
     "id": 0,
@@ -100202,27 +100219,44 @@
     "wormholeNames": []
   },
   {
-    "id": 0,
+    "id": 152429153,
     "name": "DG Presto 15.1047",
-    "layer": null,
+    "layer": "Kalthi Depths",
     "ownedBy": null,
-    "dangerFactor": 0.0,
+    "dangerFactor": 46.47086,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Presto",
+        "leadsTo": "Presto"
+      },
+      {
+        "name": "Wormhole to DG Presto 8.1047A",
+        "leadsTo": "DG Presto 8.1047A"
+      },
+      {
+        "name": "Wormhole to DG Presto 5.1047B",
+        "leadsTo": "DG Presto 5.1047B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 2,
     "moons": 0,
     "asteroids": 0,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Presto",
+      "Wormhole to DG Presto 8.1047A",
+      "Wormhole to DG Presto 5.1047B"
+    ]
   },
   {
     "id": 152440831,
@@ -159575,8 +159609,48 @@
     "wormholeNames": []
   },
   {
-    "id": 0,
+    "id": 152440840,
     "name": "DG Yellow Cluster 7.1126A",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 46.487457,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Yellow Cluster 17.1126",
+        "leadsTo": "DG Yellow Cluster 17.1126"
+      },
+      {
+        "name": "Wormhole to DG Yellow Cluster 3.1126A",
+        "leadsTo": "DG Yellow Cluster 3.1126A"
+      },
+      {
+        "name": "Wormhole to DG Yellow Cluster 2.1126B",
+        "leadsTo": "DG Yellow Cluster 2.1126B"
+      }
+    ],
+    "dungeons": 3,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Yellow Cluster 17.1126",
+      "Wormhole to DG Yellow Cluster 3.1126A",
+      "Wormhole to DG Yellow Cluster 2.1126B"
+    ]
+  },
+  {
+    "id": 0,
+    "name": "DG Yellow Cluster 8.1126C",
     "layer": "Kalthi Depths",
     "ownedBy": "",
     "dangerFactor": 0.0,
@@ -159599,7 +159673,683 @@
   },
   {
     "id": 0,
-    "name": "DG Yellow Cluster 8.1126C",
+    "name": "DG Yellow Cluster 3.1126A",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 152440897,
+    "name": "DG Yellow Cluster 2.1126B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 46.913757,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Yellow Cluster 7.1126A",
+        "leadsTo": "DG Yellow Cluster 7.1126A"
+      },
+      {
+        "name": "Wormhole to DG Yellow Cluster 1.1126B",
+        "leadsTo": "DG Yellow Cluster 1.1126B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 3,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Yellow Cluster 7.1126A",
+      "Wormhole to DG Yellow Cluster 1.1126B"
+    ]
+  },
+  {
+    "id": 152440907,
+    "name": "DG Yellow Cluster 1.1126B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 47.35222,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Yellow Cluster 2.1126B",
+        "leadsTo": "DG Yellow Cluster 2.1126B"
+      },
+      {
+        "name": "Wormhole to DG Yellow Cluster 0.1126B",
+        "leadsTo": "DG Yellow Cluster 0.1126B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Yellow Cluster 2.1126B",
+      "Wormhole to DG Yellow Cluster 0.1126B"
+    ]
+  },
+  {
+    "id": 152440918,
+    "name": "DG Yellow Cluster 0.1126B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 47.762226,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Yellow Cluster 1.1126B",
+        "leadsTo": "DG Yellow Cluster 1.1126B"
+      },
+      {
+        "name": "Wormhole to Yellow Cluster",
+        "leadsTo": "Yellow Cluster"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 3,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Yellow Cluster 1.1126B",
+      "Wormhole to Yellow Cluster"
+    ]
+  },
+  {
+    "id": 152429165,
+    "name": "DG Presto 8.1047A",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 47.06211,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Presto 15.1047",
+        "leadsTo": "DG Presto 15.1047"
+      },
+      {
+        "name": "Wormhole to DG Presto 7.1047A",
+        "leadsTo": "DG Presto 7.1047A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Presto 15.1047",
+      "Wormhole to DG Presto 7.1047A"
+    ]
+  },
+  {
+    "id": 152429278,
+    "name": "DG Presto 5.1047B",
+    "layer": "Kalthi Depths",
+    "ownedBy": null,
+    "dangerFactor": 46.94798,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Presto 15.1047",
+        "leadsTo": "DG Presto 15.1047"
+      },
+      {
+        "name": "Wormhole to DG Presto 4.1047B",
+        "leadsTo": "DG Presto 4.1047B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Presto 15.1047",
+      "Wormhole to DG Presto 4.1047B"
+    ]
+  },
+  {
+    "id": 152429174,
+    "name": "DG Presto 7.1047A",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 47.456486,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Presto 8.1047A",
+        "leadsTo": "DG Presto 8.1047A"
+      },
+      {
+        "name": "Wormhole to DG Presto 6.1047A",
+        "leadsTo": "DG Presto 6.1047A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 3,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Presto 8.1047A",
+      "Wormhole to DG Presto 6.1047A"
+    ]
+  },
+  {
+    "id": 152429186,
+    "name": "DG Presto 6.1047A",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 48.076164,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Presto 7.1047A",
+        "leadsTo": "DG Presto 7.1047A"
+      },
+      {
+        "name": "Wormhole to DG Presto 5.1047A",
+        "leadsTo": "DG Presto 5.1047A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Presto 7.1047A",
+      "Wormhole to DG Presto 5.1047A"
+    ]
+  },
+  {
+    "id": 152429199,
+    "name": "DG Presto 5.1047A",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 48.62114,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Presto 6.1047A",
+        "leadsTo": "DG Presto 6.1047A"
+      },
+      {
+        "name": "Wormhole to DG Presto 4.1047A",
+        "leadsTo": "DG Presto 4.1047A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
+    "moons": 1,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Presto 6.1047A",
+      "Wormhole to DG Presto 4.1047A"
+    ]
+  },
+  {
+    "id": 152429211,
+    "name": "DG Presto 4.1047A",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 49.165916,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Presto 5.1047A",
+        "leadsTo": "DG Presto 5.1047A"
+      },
+      {
+        "name": "Wormhole to DG Presto 3.1047A",
+        "leadsTo": "DG Presto 3.1047A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 3,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Presto 5.1047A",
+      "Wormhole to DG Presto 3.1047A"
+    ]
+  },
+  {
+    "id": 152429221,
+    "name": "DG Presto 3.1047A",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 49.71195,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Presto 4.1047A",
+        "leadsTo": "DG Presto 4.1047A"
+      },
+      {
+        "name": "Wormhole to DG Presto 2.1047A",
+        "leadsTo": "DG Presto 2.1047A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Presto 4.1047A",
+      "Wormhole to DG Presto 2.1047A"
+    ]
+  },
+  {
+    "id": 152429233,
+    "name": "DG Presto 2.1047A",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 50.272682,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Presto 3.1047A",
+        "leadsTo": "DG Presto 3.1047A"
+      },
+      {
+        "name": "Wormhole to DG Presto 1.1047A",
+        "leadsTo": "DG Presto 1.1047A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Presto 3.1047A",
+      "Wormhole to DG Presto 1.1047A"
+    ]
+  },
+  {
+    "id": 152429250,
+    "name": "DG Presto 1.1047A",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 50.711952,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Presto 2.1047A",
+        "leadsTo": "DG Presto 2.1047A"
+      },
+      {
+        "name": "Wormhole to DG Presto 0.1047A",
+        "leadsTo": "DG Presto 0.1047A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 2,
+    "moons": 1,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Presto 2.1047A",
+      "Wormhole to DG Presto 0.1047A"
+    ]
+  },
+  {
+    "id": 152429261,
+    "name": "DG Presto 0.1047A",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 51.122646,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Presto 1.1047A",
+        "leadsTo": "DG Presto 1.1047A"
+      },
+      {
+        "name": "Wormhole to Presto",
+        "leadsTo": "Presto"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 3,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Presto 1.1047A",
+      "Wormhole to Presto"
+    ]
+  },
+  {
+    "id": 152429288,
+    "name": "DG Presto 4.1047B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 47.44629,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Presto 5.1047B",
+        "leadsTo": "DG Presto 5.1047B"
+      },
+      {
+        "name": "Wormhole to DG Presto 3.1047B",
+        "leadsTo": "DG Presto 3.1047B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 3,
+    "moons": 3,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Presto 5.1047B",
+      "Wormhole to DG Presto 3.1047B"
+    ]
+  },
+  {
+    "id": 152429308,
+    "name": "DG Presto 3.1047B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 47.903122,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Presto 4.1047B",
+        "leadsTo": "DG Presto 4.1047B"
+      },
+      {
+        "name": "Wormhole to DG Presto 2.1047B",
+        "leadsTo": "DG Presto 2.1047B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Presto 4.1047B",
+      "Wormhole to DG Presto 2.1047B"
+    ]
+  },
+  {
+    "id": 152429322,
+    "name": "DG Presto 2.1047B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 48.297146,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Presto 3.1047B",
+        "leadsTo": "DG Presto 3.1047B"
+      },
+      {
+        "name": "Wormhole to DG Presto 1.1047B",
+        "leadsTo": "DG Presto 1.1047B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 4,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Presto 3.1047B",
+      "Wormhole to DG Presto 1.1047B"
+    ]
+  },
+  {
+    "id": 152429333,
+    "name": "DG Presto 1.1047B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 48.766617,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Presto 2.1047B",
+        "leadsTo": "DG Presto 2.1047B"
+      },
+      {
+        "name": "Wormhole to DG Presto 0.1047B",
+        "leadsTo": "DG Presto 0.1047B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Presto 2.1047B",
+      "Wormhole to DG Presto 0.1047B"
+    ]
+  },
+  {
+    "id": 152429347,
+    "name": "DG Presto 0.1047B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 49.252007,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Presto 1.1047B",
+        "leadsTo": "DG Presto 1.1047B"
+      },
+      {
+        "name": "Wormhole to Presto",
+        "leadsTo": "Presto"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Presto 1.1047B",
+      "Wormhole to Presto"
+    ]
+  },
+  {
+    "id": 0,
+    "name": "DG Jirahae's Star 7.1072A",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "DG Jirahae's Star 7.1072C",
     "layer": "Kalthi Depths",
     "ownedBy": "",
     "dangerFactor": 0.0,
