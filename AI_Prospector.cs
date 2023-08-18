@@ -31,6 +31,7 @@ namespace ssbot_6_cs {
         private bool isEscaping;
         private long minEscapeTime;
         private int scanFails;
+        private bool waitingForScanToFinish;
 
         public override void Start(BotInstance bot) {
             base.Start(bot);
@@ -85,6 +86,9 @@ namespace ssbot_6_cs {
 
         private void OnNewChatMessage(GameChat.ChatMessage message) {
             if(targetGalaxy == null) return;
+            if(message.message.Contains("Scanning [")){
+                waitingForScanToFinish = true;
+            }
             if(message.message.Contains("Prospectable nodes detected in scan of") && message.message.Contains(targetGalaxy.name)) {
                 // Extract resources from string, resources start after the last : and are separated by comma
                 var resources = message.message.Split(':').Last().Split(',');
@@ -101,6 +105,7 @@ namespace ssbot_6_cs {
                 }
                 availableResources.Remove(".");
                 isSystemScanned = true;
+                waitingForScanToFinish = false;
                 return;
             }
             if(message.message.Contains("Nothing detected in scan") || message.message.Contains("Droppable items on Comet")) {
@@ -109,6 +114,7 @@ namespace ssbot_6_cs {
             if(message.message.Contains("Scanning failed")) {
                 isEscaping = true;
                 minEscapeTime = Program.time + 10 * 1000;
+                waitingForScanToFinish = false;
             }
             if(message.message.Contains("You must target")) {
                 scanFails++;
@@ -308,8 +314,9 @@ namespace ssbot_6_cs {
                 bot.TraversePath();
                 return;
             }
+            var systemScanner = bot.inventory.GetItem(Program.SystemScanners);
             // Otherwise in target galaxy
-            if(!isSystemScanned) {
+            if(!isSystemScanned && unscannedSolarbodies.Count > 5 && (systemScanner.charge >= 1 || waitingForScanToFinish)) {
                 LogAction("Scanning system " + targetGalaxy.name);
                 if(currentLocation.dangerFactor > 300) {
                     if(Escape()) return;
@@ -322,7 +329,6 @@ namespace ssbot_6_cs {
                 } else {
                     bot.Unstop();
                 }
-                var systemScanner = bot.inventory.GetItem(Program.SystemScanners);
                 LogAction((systemScanner?.charge * 100 ?? 0).ToString("F0") + "%");
                 bot.inventory.UseItem(systemScanner);
 
@@ -330,7 +336,7 @@ namespace ssbot_6_cs {
                 return;
             }
 
-            if(isSystemScanned && (availableResources.Count == 0 || unscannedSolarbodies.Count == 0)) {
+            if((isSystemScanned || unscannedSolarbodies.Count == 0) && availableResources.Count == 0) {
                 SystemProspected();
                 return;
             }
