@@ -1,29 +1,39 @@
 {
   "list": [
     {
-      "lockoutGalaxy": "DG Feather Duster 0.20A",
-      "lockoutStart": 1691919035836,
-      "lockoutTime": 415765000
-    },
-    {
-      "lockoutGalaxy": "DG Ruchba 0.63",
-      "lockoutStart": 1691944500498,
-      "lockoutTime": 390300000
-    },
-    {
-      "lockoutGalaxy": "DG Bronson 0.324A",
-      "lockoutStart": 1691950513655,
+      "lockoutGalaxy": "DG Ioann Ziatoust 0.79A",
+      "lockoutStart": 1692530189127,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Calypso 0.427",
-      "lockoutStart": 1691950974869,
+      "lockoutGalaxy": "DG Ioann Ziatoust 3.79A",
+      "lockoutStart": 1692530269695,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Alchiba 0.542B",
-      "lockoutStart": 1691952330803,
+      "lockoutGalaxy": "DG Parthibb 0.813",
+      "lockoutStart": 1692531154158,
       "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Forgotten Girl 0.775",
+      "lockoutStart": 1692531697477,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Forgotten Girl 5.775",
+      "lockoutStart": 1692531883829,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Forgotten Girl 0.785A",
+      "lockoutStart": 1692532223897,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Forgotten Girl 3.785A",
+      "lockoutStart": 1692533111733,
+      "lockoutTime": 3600000000
     }
   ]
 }

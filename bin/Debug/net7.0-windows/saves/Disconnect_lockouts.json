@@ -1,29 +1,144 @@
 {
   "list": [
     {
-      "lockoutGalaxy": "DG Auriga 0.48B",
-      "lockoutStart": 1692105099830,
-      "lockoutTime": 229701000
-    },
-    {
-      "lockoutGalaxy": "DG Corvus 0.172",
-      "lockoutStart": 1691740519615,
-      "lockoutTime": 594281000
-    },
-    {
-      "lockoutGalaxy": "DG Cursa 0.102",
-      "lockoutStart": 1691741068129,
-      "lockoutTime": 593732000
+      "lockoutGalaxy": "DG Brainchild 0.36A",
+      "lockoutStart": 1692538903147,
+      "lockoutTime": 55098000
     },
     {
       "lockoutGalaxy": "DG Zarss 0.31",
-      "lockoutStart": 1692104368973,
-      "lockoutTime": 230431000
+      "lockoutStart": 1692534563928,
+      "lockoutTime": 405036000
     },
     {
-      "lockoutGalaxy": "DG Auriga 3.48B",
-      "lockoutStart": 1692105099831,
-      "lockoutTime": 229701000000
+      "lockoutGalaxy": "DG Croddy 0.72B",
+      "lockoutStart": 1692537371183,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Croddy 5.72B",
+      "lockoutStart": 1692537384997,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Croddy 0.72A",
+      "lockoutStart": 1692537512226,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Croddy 3.72A",
+      "lockoutStart": 1692537520887,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Croddy 10.72",
+      "lockoutStart": 1692537520914,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ossified 0.175",
+      "lockoutStart": 1692537655970,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ossified 4.175",
+      "lockoutStart": 1692537836264,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ossified 0.493A",
+      "lockoutStart": 1692538212280,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ossified 5.493A",
+      "lockoutStart": 1692538220452,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ossified 0.493B",
+      "lockoutStart": 1692538349344,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ossified 5.493B",
+      "lockoutStart": 1692538349656,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ossified 12.493",
+      "lockoutStart": 1692538349727,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Brachium 0.145",
+      "lockoutStart": 1692538621877,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Brachium 5.145",
+      "lockoutStart": 1692538626942,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Brainchild 0.36B",
+      "lockoutStart": 1692538811602,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Brainchild 5.36B",
+      "lockoutStart": 1692538817274,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Brainchild 3.36A",
+      "lockoutStart": 1692538903148,
+      "lockoutTime": 55098000000
+    },
+    {
+      "lockoutGalaxy": "DG Brainchild 10.36",
+      "lockoutStart": 1692538903875,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Brin 0.136B",
+      "lockoutStart": 1692539098437,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Brin 4.136B",
+      "lockoutStart": 1692539117830,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Brin 0.136A",
+      "lockoutStart": 1692539518254,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Brin 4.136A",
+      "lockoutStart": 1692539531981,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Brin 11.136",
+      "lockoutStart": 1692539532055,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Brin 0.429",
+      "lockoutStart": 1692539821848,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Brin 4.429",
+      "lockoutStart": 1692539827275,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Brin 0.465A",
+      "lockoutStart": 1692540236675,
+      "lockoutTime": 3600000
     }
   ]
 }

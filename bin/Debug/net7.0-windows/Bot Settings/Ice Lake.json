@@ -1,0 +1,26 @@
+{
+  "dgDfRange": {
+    "x": 310.0,
+    "y": 400.0,
+    "magnitude": 238.53722,
+    "normalized": {
+      "x": 0.54498833,
+      "y": 0.8384436,
+      "magnitude": 0.99999994,
+      "normalized": {
+        "x": 0.5449884,
+        "y": 0.83844364,
+        "magnitude": 1.0
+      }
+    }
+  },
+  "dgLayers": [
+    "Perilous Space",
+    "Kalthi Depths"
+  ],
+  "ai": "",
+  "combatAi": "",
+  "squadRole": 2,
+  "focusElec": "",
+  "focusHeal": ""
+}

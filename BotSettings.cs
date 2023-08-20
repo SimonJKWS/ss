@@ -45,6 +45,7 @@ namespace ssbot_6_cs {
             var json = System.IO.File.ReadAllText(path);
             var settings = Newtonsoft.Json.JsonConvert.DeserializeObject<BotSettings>(json);
             this.dgDfRange = settings.dgDfRange;
+            this.dgLayers = settings.dgLayers;
             this.ai = settings.ai;
             this.combatAi = settings.combatAi;
             this.squadRole = settings.squadRole;
@@ -54,7 +55,7 @@ namespace ssbot_6_cs {
             // Get AI type from string
             var aiType = Type.GetType(ai);
             if(aiType == null) {
-                bot.LogError($"Could not find AI type [{ai}]");
+                if(ai != "") bot.LogError($"Could not find AI type [{ai}]");
             } else {
                 // Invoke bot.SetAI
                 var setAiMethod = typeof(BotInstance).GetMethod("SetAI");
@@ -64,7 +65,7 @@ namespace ssbot_6_cs {
             // Get combat AI type from string
             var combatAiType = Type.GetType(combatAi);
             if(combatAiType == null) {
-                bot.LogError($"Could not find combat AI type [{combatAi}]");
+                if(combatAi != "") bot.LogError($"Could not find combat AI type [{combatAi}]");
             } else {
                 // Invoke bot.SetCombatAI
                 var setCombatAiMethod = typeof(BotInstance).GetMethod("SetCombatAI");

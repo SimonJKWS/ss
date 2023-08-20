@@ -806,7 +806,10 @@ namespace ssbot_6_cs {
             // Release S
             PostMessage(hWindow, WM_KEYUP, 0x53, 0);
         }
-        public void RotateTowards(Vector2 position) {
+        private bool mtxRotateTowards;
+        public async void RotateTowards(Vector2 position) {
+            if(mtxRotateTowards) return;
+            mtxRotateTowards = true;
             float targetAngle = (float)(AngleTo(position) + Math.PI);
 
             var playerRotation = memory.Read<double>(playerEntity.baseAddress + Memory.Offsets.entity_rotation);
@@ -818,10 +821,12 @@ namespace ssbot_6_cs {
 
                 PostMessage(hWindow, WM_KEYUP, 0x44, 0); // Release D
                 PostMessage(hWindow, WM_KEYUP, 0x41, 0); // Release A
+                await Task.Delay(100);
                 PostMessage(hWindow, WM_KEYDOWN, 0x53, 0); // Hold S
-                Thread.Sleep(5);
+                await Task.Delay(10);
                 PostMessage(hWindow, WM_KEYUP, 0x53, 0);
             }
+            mtxRotateTowards = false;
         }
         public void RotateTowards(ref Entity entity) {
             RotateTowards(entity.position);
@@ -830,9 +835,15 @@ namespace ssbot_6_cs {
             PostMessage(hWindow, WM_KEYUP, 0x44, 0); // Release D
             PostMessage(hWindow, WM_KEYUP, 0x41, 0); // Release A
         }
+        private long setTargetCooldown;
         public void SelectTarget(uint id) {
+            if(Program.time < setTargetCooldown && id != 0) return;
+            setTargetCooldown = Program.time + 500;
             memory.Write(id, memory.selectedTarget1.finalAddress);
             memory.Write(id, memory.selectedTarget2.finalAddress);
+        }
+        public void SelectTarget(ref Entity entity) {
+            SelectTarget(entity.id);
         }
         private float lastJump;
         public void Jump() {
@@ -841,9 +852,6 @@ namespace ssbot_6_cs {
             Thread.Sleep(100);
             PostMessage(hWindow, WM_KEYUP, 0x46, 0); // Release F
             lastJump = Program.time;
-        }
-        public void SelectTarget(ref Entity entity) {
-            SelectTarget(entity.id);
         }
 
         public void ScoopHold() {
@@ -1261,7 +1269,7 @@ namespace ssbot_6_cs {
             }
             //bot.SelectTarget(0);
             isScooping = true;
-            if(Program.time > lastScoopHoldStartTime + 800) {
+            if(Program.time > lastScoopHoldStartTime + 800 && Vector2.Distance(playerEntity.position, targetDebris.position) < 500) {
                 ScoopHold();
                 lastScoopHoldStartTime = Program.time;
             }
@@ -1276,7 +1284,7 @@ namespace ssbot_6_cs {
                 if(combatai != null) str += combatai.name + "/";
                 if(paused || Program.allBotsPaused) str += " (paused)";
                 str += " " + ReadActionStack();
-                ThreadHelperClass.SetText(BotWindow.instance, statusLabel, $"{name} ({playerEntity?.name}) {str}");
+                ThreadHelperClass.QueueSetText(this, BotWindow.instance, statusLabel, $"{name} ({playerEntity?.name}) {str}");
             }
             UpdateWindowName();
         }

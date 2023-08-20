@@ -1,10 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-
-namespace ssbot_6_cs {
+﻿namespace ssbot_6_cs {
     internal abstract class CombatAI {
         public abstract string name { get; }
         public BotInstance? bot;
@@ -36,7 +30,7 @@ namespace ssbot_6_cs {
                 }
             }
             if(targetId == 0 || target == null) {
-                switch (targetMode) {
+                switch(targetMode) {
                     case TargetMode.Weakest:
                         target = bot!.entityList.GetWeakest(bot.entityList.viableTargets, maxTargetRange);
                         break;
@@ -64,17 +58,27 @@ namespace ssbot_6_cs {
         }
 
         protected void MarkEnemy() {
-            if (lastTargetId != target.id || markEnemyCooldown < Program.time) {
+            if(lastTargetId != target.id || markEnemyCooldown < Program.time) {
                 markEnemyCooldown = Program.time + 5000;
                 bot!.MarkAsEnemy();
             }
         }
     }
 
-    internal class CombatAI_Gunner : CombatAI {
+    internal class CombatAI_Gunner: CombatAI {
         public override string name => "Gunner";
+
+        private long launchMissileCooldown, openAmmoCooldown;
+
         public override void Start(BotInstance bot) {
             base.Start(bot);
+            bot.gameChat.onNewChatMessage += OnNewChatMessage;
+        }
+
+        private void OnNewChatMessage(GameChat.ChatMessage message) {
+            if(message.message.Contains("Too far from target") || message.message.Contains("at maximum capacity")) {
+                launchMissileCooldown = Program.time + 5000;
+            }
         }
 
         public override bool Update(bool allowMovement, bool allowRotation, out bool moved, float maxTargetRange = 2000, Entity? priorityTarget = null) {
@@ -96,6 +100,7 @@ namespace ssbot_6_cs {
                 moved = true;
             }
 
+            bool selectedTarget = false;
             // Firing on ships
             if(!bot.weaponUsedThisFrame) {
                 var dist = bot.playerEntity.Distance(target);
@@ -117,26 +122,48 @@ namespace ssbot_6_cs {
                     moved = true;
                 } else {
                     bot.SelectTarget(ref target);
-                    bot.Shoot(true);
-                    if(bot.playerEntity.Distance(target) > w.range) { // Replace with weapon range
+                    selectedTarget = true;
+                    if(dist > w.range) { // Replace with weapon range
                         //bot.TryUseSpeedUp(target);
-                        if(allowMovement) bot.Autopilot(ref target);
-                        moved = true;
+                        if(allowMovement) {
+                            bot.Autopilot(ref target);
+                            moved = true;
+                        }
                         bot.Shoot(false);
                     } else {
                         if(allowMovement) bot.StopShip();
-                        if(allowRotation) bot.RotateTowards(ref target);
-                        moved = true;
+                        if(allowRotation) {
+                            bot.RotateTowards(ref target);
+                        }
                     }
+                    if(dist < w.range * 1.1f) bot.Shoot(true);
                 }
             } else if(allowMovement) {
                 bot.StopShip();
+            }
+
+            if(Program.time > launchMissileCooldown && target.shield > 100000) {
+                launchMissileCooldown = Program.time + 1000;
+                if(!selectedTarget) {
+                    bot.SelectTarget(ref target);
+                    selectedTarget = true;
+                }
+                var missile = bot.inventory.GetItem(Program.MissileNames);
+                if(missile == null) {
+                    var ammoCrate = bot.inventory.GetItem(Program.MissileCrateNames);
+                    if(ammoCrate != null) {
+                        bot.inventory.UseItem(ammoCrate);
+                        openAmmoCooldown = Program.time + 5000;
+                    }
+                } else {
+                    bot.inventory.UseItem(missile);
+                }
             }
             lastTargetId = targetId;
             return true;
         }
     }
-    internal class CombatAI_FC : CombatAI {
+    internal class CombatAI_FC: CombatAI {
         public override string name => "FC";
         private long fighterCooldown;
         private bool hasFighters;
@@ -197,10 +224,7 @@ namespace ssbot_6_cs {
                     }
                 }
 
-                if(totalFightersCurrent <= 4 && totalFightersSum > 6) {
-                    bot!.LogSpecial("Going to repair fighters");
-                    bot!.needRepair = true;
-                }else if(totalFightersSum <= 6 && destroyedFighters > 4) {
+                if(destroyedFighters > 4) {
                     bot!.LogSpecial("Going to repair fighters");
                     bot!.needRepair = true;
                 }
@@ -301,7 +325,7 @@ namespace ssbot_6_cs {
             }
 
             // Rotate towards target
-            if (allowMovement) {
+            if(allowMovement) {
                 bot!.StopSilent();
                 moved = true;
             }
@@ -313,7 +337,7 @@ namespace ssbot_6_cs {
             var weapon = GetOptimalWeapon(distance);
             if(weapon != null) {
                 bot.SelectWeapon(weapon.id);
-                if (distance < weapon.range)
+                if(distance < weapon.range)
                     bot.Shoot(true);
                 else
                     bot.Shoot(false);

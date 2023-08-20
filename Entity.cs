@@ -327,6 +327,7 @@ namespace ssbot_6_cs {
                                 bool ok = true;
                                 if(allRawEntities[i].teamname == playerEntity.teamname) ok = false;
                                 if(Program.DoNotAttackTeams.Contains(allRawEntities[i].teamname)) ok = false;
+                                if(allRawEntities[i].shipname == "Wasp Fighter") ok = false;
 
                                 if(ok) viableTargets.Add(allRawEntities[i]);
                             }

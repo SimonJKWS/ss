@@ -59,6 +59,15 @@ namespace ssbot_6_cs {
                 }
             }
 
+            lock(ThreadHelperClass.queue) {
+                if(ThreadHelperClass.queue.Count > 0) {
+                    var asdf = ThreadHelperClass.queue.Dequeue();
+                    if(asdf != null) {
+                        ThreadHelperClass.SetTextInternal(asdf.form, asdf.control, asdf.text);
+                    }
+                }
+            }
+
             //string allClaims = "";
             //foreach(var item in GalaxyClaim.dungeons) {
             //    allClaims += item.galaxy.name + " " + item.autoExpireAt + "\n";
@@ -176,7 +185,9 @@ namespace ssbot_6_cs {
                 };
                 contextMenu.Items.Add("Grab base sale data").Click += (sender, args) => {
                     lock(Utils.itemPriceData) Utils.itemPriceData.Clear();
-                    var address = forBot.memory.Read<int>(forBot.memory.tradeTableTradeItems);
+                    var tradeTable = SSGuiElement.FindByName(forBot.memory, "tradeTableTradeItems", 5, true);
+                    //var address = forBot.memory.Read<int>(forBot.memory.tradeTableTradeItems);
+                    var address = tradeTable.address;
                     var start = forBot.memory.Read<int>(address + 0x890);
                     var list = forBot.memory.ReadList(start);
 
@@ -210,7 +221,7 @@ namespace ssbot_6_cs {
                                     continue;
                                 }
                                 if(name == "Rations" || name == "Space Oats") continue;
-                                str2 += Utils.GenerateTradeImport(lbuy - 1, lsell + 1, 2147483646, 0, 9999999, name) + "\r\n";
+                                str2 += Utils.GenerateTradeImport(lbuy - 1, 1, 2147483646, 0, 9999999, name) + "\r\n";
                                 Utils.itemPriceData.Add(name, lbuy);
                             } catch(System.Exception e) {
                                 Program.LogException(e);
@@ -325,40 +336,40 @@ namespace ssbot_6_cs {
         }
 
         private void button_test_Click(object sender, EventArgs e) {
-            lock(Program.bots) {
-                ShipPlanner.maxShipTech = 22;
-                ShipPlanner.extraElec = 2000;
-                ShipPlanner.score_dps = 1f;
-                ShipPlanner.characterClassMultipliers = CharacterClass.sniper.multipliers;
-                ShipPlanner.characterClassMultipliers.FinalizeMultipliers();
-                ShipPlanner.inputWeapons = new() {
-                    new(ItemDatabase.weapons[0]),
-                    //new(ItemDatabase.weapons[1]),
-                    //new(ItemDatabase.weapons[2])
-                };
-                Program.Log("Possible builds: " + ShipPlanner.PossibleCombinations());
-                var builds = ShipPlanner.GetBestBuilds();
-                Program.Log("builds: " + builds.Count);
+            //lock(Program.bots) {
+            //    ShipPlanner.maxShipTech = 22;
+            //    ShipPlanner.extraElec = 2000;
+            //    ShipPlanner.score_dps = 1f;
+            //    ShipPlanner.characterClassMultipliers = CharacterClass.sniper.multipliers;
+            //    ShipPlanner.characterClassMultipliers.FinalizeMultipliers();
+            //    ShipPlanner.inputWeapons = new() {
+            //        new(ItemDatabase.weapons[0]),
+            //        //new(ItemDatabase.weapons[1]),
+            //        //new(ItemDatabase.weapons[2])
+            //    };
+            //    Program.Log("Possible builds: " + ShipPlanner.PossibleCombinations());
+            //    var builds = ShipPlanner.GetBestBuilds();
+            //    Program.Log("builds: " + builds.Count);
 
 
-                // Test build
-                var testBuild = new ShipPlanner.Build();
-                testBuild.ship = ItemDatabase.ships.Find(s => s.name == "Isvas'ayu");
-                testBuild.augmenter1 = ItemDatabase.augmenters.Find(e => e.name == "Adamanturized Rage Augmenter");
-                testBuild.augmenter2 = ItemDatabase.augmenters.Find(e => e.name == "Hantr Psu");
-                testBuild.augmenter3 = ItemDatabase.augmenters.Find(e => e.name == "Hantr Psu");
-                testBuild.shield = ItemDatabase.shields[0];
-                testBuild.cloak = ItemDatabase.cloaks[0];
-                testBuild.energy = ItemDatabase.energies[0];
-                testBuild.charger = ItemDatabase.chargers[0];
+            //    // Test build
+            //    var testBuild = new ShipPlanner.Build();
+            //    testBuild.ship = ItemDatabase.ships.Find(s => s.name == "Isvas'ayu");
+            //    testBuild.augmenter1 = ItemDatabase.augmenters.Find(e => e.name == "Adamanturized Rage Augmenter");
+            //    testBuild.augmenter2 = ItemDatabase.augmenters.Find(e => e.name == "Hantr Psu");
+            //    testBuild.augmenter3 = ItemDatabase.augmenters.Find(e => e.name == "Hantr Psu");
+            //    testBuild.shield = ItemDatabase.shields[0];
+            //    testBuild.cloak = ItemDatabase.cloaks[0];
+            //    testBuild.energy = ItemDatabase.energies[0];
+            //    testBuild.charger = ItemDatabase.chargers[0];
 
 
-                testBuild.SumMultipliers();
-                testBuild.CalculateStats();
-                testBuild.score = testBuild.GetBuildScore();
+            //    testBuild.SumMultipliers();
+            //    testBuild.CalculateStats();
+            //    testBuild.score = testBuild.GetBuildScore();
 
-                Program.Log("a");
-            }
+            //    Program.Log("a");
+            //}
 
             //lock(Program.bots) {
             //    //Program.bots[0].memory.WriteWString("thyra", Program.bots[0].memory.loginInput);
@@ -367,6 +378,22 @@ namespace ssbot_6_cs {
             //        Program.LogException(ex);
             //    }
             //}
+
+            //string[] lines = str.Split('\n');
+            //var fixedStr = "";
+            //foreach(var line in lines) {
+            //    var parts = line.Split('|');
+            //    if(parts.Length != 6) continue;
+            //    var sellprice = long.Parse(parts[0]);
+            //    var buyprice = long.Parse(parts[1]);
+            //    var keepamount = long.Parse(parts[2]);
+            //    var buyamount = long.Parse(parts[3]);
+            //    var name = parts[5].Trim();
+
+            //    var fix = $"{sellprice} | 1 | {keepamount} | {buyamount} | {int.MaxValue - 1} | {name}";
+            //    fixedStr += fix + "\n";
+            //}
+            //File.WriteAllText("fixed trade bay.txt", fixedStr);
 
             lock(UniverseMap.mtx) {
                 //int i = 0;
@@ -636,17 +663,32 @@ namespace ssbot_6_cs {
     public static class ThreadHelperClass {
         private static object loggingLock = new();
 
+        internal class SetTextCallbackQueue {
+            internal BotInstance bot;
+            internal Form form;
+            internal Control control;
+            internal string text;
+        }
+
+        internal static Queue<SetTextCallbackQueue> queue = new Queue<SetTextCallbackQueue>();
+
         private static long setTextCooldown = 0;
         private static long appendTextCooldown = 0;
 
         public delegate void SetTextCallback(Form f, Control ctrl, string text);
-        public static void SetText(Form form, Control ctrl, string text) {
+        internal static void QueueSetText(BotInstance forBot, Form form, Control control, string text) {
+            lock(queue) {
+                if(queue.FirstOrDefault(e => e.bot == forBot) != default) return;
+                queue.Enqueue(new SetTextCallbackQueue() { bot = forBot, form = form, control = control, text = text });
+            }
+        }
+        internal static void SetTextInternal(Form form, Control ctrl, string text) {
             if(BotWindow.exiting) return;
             if(ctrl.InvokeRequired) {
                 try {
                     if(Program.time < setTextCooldown) return;
                     setTextCooldown = Program.time + 10;
-                    SetTextCallback d = new SetTextCallback(SetText);
+                    SetTextCallback d = new SetTextCallback(SetTextInternal);
                     form.Invoke(d, new object[] { form, ctrl, text });
                 } catch(Exception e) { }
             } else {

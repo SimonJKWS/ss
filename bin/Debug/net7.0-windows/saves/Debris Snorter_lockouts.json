@@ -1,3 +1,234 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "DG Feather Duster 0.20A",
+      "lockoutStart": 1692534593254,
+      "lockoutTime": 405008000
+    },
+    {
+      "lockoutGalaxy": "DG Feather Duster 2.20A",
+      "lockoutStart": 1692534592594,
+      "lockoutTime": 405008000000
+    },
+    {
+      "lockoutGalaxy": "DG Cake 0.252A",
+      "lockoutStart": 1692537244225,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Cake 2.252A",
+      "lockoutStart": 1692537256261,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Cake 0.252B",
+      "lockoutStart": 1692537371468,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Cake 2.252B",
+      "lockoutStart": 1692537391919,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Cake 7.252",
+      "lockoutStart": 1692537391932,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Leonardo 0.128",
+      "lockoutStart": 1692537548527,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Leonardo 3.128",
+      "lockoutStart": 1692537558078,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ka Lae 0.29B",
+      "lockoutStart": 1692537706948,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ka Lae 2.29B",
+      "lockoutStart": 1692537716122,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ka Lae 0.29A",
+      "lockoutStart": 1692537838042,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ka Lae 4.29A",
+      "lockoutStart": 1692537844216,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ka Lae 11.29",
+      "lockoutStart": 1692537844281,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ka Lae 0.244",
+      "lockoutStart": 1692538006897,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ka Lae 6.244",
+      "lockoutStart": 1692538013649,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ka Lae 0.257B",
+      "lockoutStart": 1692538091942,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ka Lae 2.257B",
+      "lockoutStart": 1692538109771,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ka Lae 0.257A",
+      "lockoutStart": 1692538199050,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ka Lae 2.257A",
+      "lockoutStart": 1692538220200,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ka Lae 6.257",
+      "lockoutStart": 1692538220287,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ka Lae 0.400",
+      "lockoutStart": 1692538305207,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ka Lae 4.400",
+      "lockoutStart": 1692538333404,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Blossom 0.510B",
+      "lockoutStart": 1692538461632,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Blossom 3.510B",
+      "lockoutStart": 1692538472309,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Blossom 0.510A",
+      "lockoutStart": 1692538549196,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Blossom 2.510A",
+      "lockoutStart": 1692538609828,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Blossom 8.510",
+      "lockoutStart": 1692538609899,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Milieu 0.287A",
+      "lockoutStart": 1692538903051,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Milieu 6.287A",
+      "lockoutStart": 1692538916255,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Milieu 0.287B",
+      "lockoutStart": 1692539055131,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Milieu 4.287B",
+      "lockoutStart": 1692539110830,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Milieu 12.287",
+      "lockoutStart": 1692539110964,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Albireo 0.473A",
+      "lockoutStart": 1692539348480,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Albireo 4.473A",
+      "lockoutStart": 1692539425690,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Albireo 0.473B",
+      "lockoutStart": 1692539519428,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Albireo 2.473B",
+      "lockoutStart": 1692539527113,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Albireo 9.473",
+      "lockoutStart": 1692539527179,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Lupus 0.261B",
+      "lockoutStart": 1692539844785,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Lupus 2.261B",
+      "lockoutStart": 1692539881504,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Lupus 0.261A",
+      "lockoutStart": 1692539981388,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Lupus 2.261A",
+      "lockoutStart": 1692540004246,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Lupus 7.261",
+      "lockoutStart": 1692540004364,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Feather Duster 0.20B",
+      "lockoutStart": 1692540204397,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Feather Duster 3.20B",
+      "lockoutStart": 1692540213659,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Feather Duster 7.20",
+      "lockoutStart": 1692540213820,
+      "lockoutTime": 3600000
+    }
+  ]
 }

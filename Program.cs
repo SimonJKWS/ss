@@ -38,10 +38,16 @@ namespace ssbot_6_cs {
         public static readonly string[] FighterNames = new string[] {
             "Qokuji'qii", "Panther Kitten Fighter", "Cerberus Fighter", "Honey Striker", "Twisted Striker"
         };
+        public static readonly string[] MissileNames = new string[] {
+            "Large MIRV Rocket"
+        };
+        public static readonly string[] MissileCrateNames = new string[] {
+            "Ammo Crate - Large MIRV Rocket"
+        };
         public static readonly DPSSuperitem[] DPSSuperitems = new DPSSuperitem[] {
             new(){ name = "Mini Mass Driver Device", mustFaceTarget = true },
         };
-        public static readonly string[] TorchNames = new string[] { "Radish Torch" };
+        public static readonly string[] TorchNames = new string[] { "Radish Torch", "Nectar Torch", "Twisted Torch" };
         public static readonly string[] DPEAuraNames = new string[] { "Commander's Enlightenment" };
         public static readonly string[] TravelAuraNames = new string[] { "Capital Ship Traveling Field 6" };
         public static readonly string[] FieldAmplifierNames = new string[] { "Amplified Field Amplification Device" };

@@ -113,7 +113,7 @@ namespace ssbot_6_cs {
                 hasLootTarget = bot.ScoopLoot(combatDistance, out moved, true, null, pos);
                 if(hasLootTarget) state = State.Combat;
             }
-
+            if(bot.combatai != null) bot.combatai.targetMode = CombatAI.TargetMode.Nearest;
             switch(bot.botSettings.squadRole) {
                 case Role.None:
                     // Just do nothing
@@ -128,9 +128,9 @@ namespace ssbot_6_cs {
                 case Role.Engi:
                     bool shouldElec = true;
                     bool hasLoot = bot.entityList.loot.Count > 0;
-                    if(bot.botSettings.focusElec != "" && !bot.playerEntity.isTractored) {
+                    var elecTractor = bot.inventory.GetItem(Program.ElecTractors);
+                    if(elecTractor != null && bot.botSettings.focusElec != "" && (!elecTractor.isEquipped || !bot.playerEntity.isTractored)) {
                         // Equip elec tractor
-                        var elecTractor = bot.inventory.GetItem(Program.ElecTractors);
                         if(elecTractor == null) break;
                         if(!elecTractor.isEquipped) {
                             bot.inventory.UseItem(elecTractor);
