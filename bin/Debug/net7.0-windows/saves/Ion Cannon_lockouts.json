@@ -1,3 +1,34 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "Vihara",
+      "lockoutStart": 1692240240781,
+      "lockoutTime": 94560000
+    },
+    {
+      "lockoutGalaxy": "Vihara Vaidya",
+      "lockoutStart": 1692240512971,
+      "lockoutTime": 94288000
+    },
+    {
+      "lockoutGalaxy": "Vihara Sahvika",
+      "lockoutStart": 1692240657380,
+      "lockoutTime": 94143000
+    },
+    {
+      "lockoutGalaxy": "Devalaya Sahistha",
+      "lockoutStart": 1692241613095,
+      "lockoutTime": 93188000
+    },
+    {
+      "lockoutGalaxy": "Kandara Var",
+      "lockoutStart": 1692243961527,
+      "lockoutTime": 90839000
+    },
+    {
+      "lockoutGalaxy": "Akhara Gupta",
+      "lockoutStart": 1692244926833,
+      "lockoutTime": 89874000
+    }
+  ]
 }

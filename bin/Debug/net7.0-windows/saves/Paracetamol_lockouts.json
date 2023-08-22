@@ -1,3 +1,29 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "Twisted Fate of Death Chamber",
+      "lockoutStart": 1692153851342,
+      "lockoutTime": 180949000
+    },
+    {
+      "lockoutGalaxy": "Artillery Fleet",
+      "lockoutStart": 1692226120540,
+      "lockoutTime": 108681000
+    },
+    {
+      "lockoutGalaxy": "Protection Fleet",
+      "lockoutStart": 1692226656652,
+      "lockoutTime": 108145000
+    },
+    {
+      "lockoutGalaxy": "Apex Fleet",
+      "lockoutStart": 1692227771120,
+      "lockoutTime": 107030000
+    },
+    {
+      "lockoutGalaxy": "Rear Brawler Fleet",
+      "lockoutStart": 1692228169533,
+      "lockoutTime": 106632000
+    }
+  ]
 }

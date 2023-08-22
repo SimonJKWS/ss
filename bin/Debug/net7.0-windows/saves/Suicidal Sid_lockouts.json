@@ -1,3 +1,14 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "Artillery Fleet",
+      "lockoutStart": 1692226120533,
+      "lockoutTime": 108681000
+    },
+    {
+      "lockoutGalaxy": "Protection Fleet",
+      "lockoutStart": 1692226656640,
+      "lockoutTime": 108145000
+    }
+  ]
 }

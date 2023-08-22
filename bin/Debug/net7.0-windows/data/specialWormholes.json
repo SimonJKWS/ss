@@ -102,5 +102,25 @@
   {
     "name": "Wormhole to Ruby Steppes",
     "leadsTo": "Ruby Steppes Hills"
+  },
+  {
+    "name": "The Track",
+    "leadsTo": "Hermes' Track Start"
+  },
+  {
+    "name": "Rift to Hermes",
+    "leadsTo": "Hermes' Track"
+  },
+  {
+    "name": "Rift to Subemperor Baloo",
+    "leadsTo": "Cave"
+  },
+  {
+    "name": "Wormhole to Devalaya Dvarata",
+    "leadsTo": "Devalaya Dve"
+  },
+  {
+    "name": "Wormhole to Bila Dvarata",
+    "leadsTo": "Bila Dve"
   }
 ]

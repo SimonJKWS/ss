@@ -11,19 +11,94 @@
       "lockoutTime": 390300000
     },
     {
-      "lockoutGalaxy": "DG Bronson 0.324A",
-      "lockoutStart": 1691950513655,
-      "lockoutTime": 3600000
+      "lockoutGalaxy": "Twisted Fate of Death Chamber",
+      "lockoutStart": 1692153851320,
+      "lockoutTime": 180949000
     },
     {
-      "lockoutGalaxy": "DG Calypso 0.427",
-      "lockoutStart": 1691950974869,
-      "lockoutTime": 3600000
+      "lockoutGalaxy": "Artillery Fleet",
+      "lockoutStart": 1692226120555,
+      "lockoutTime": 108681000
     },
     {
-      "lockoutGalaxy": "DG Alchiba 0.542B",
-      "lockoutStart": 1691952330803,
-      "lockoutTime": 3600000
+      "lockoutGalaxy": "Protection Fleet",
+      "lockoutStart": 1692226656637,
+      "lockoutTime": 108145000
+    },
+    {
+      "lockoutGalaxy": "Apex Fleet",
+      "lockoutStart": 1692227771120,
+      "lockoutTime": 107030000
+    },
+    {
+      "lockoutGalaxy": "Rear Brawler Fleet",
+      "lockoutStart": 1692228169517,
+      "lockoutTime": 106632000
+    },
+    {
+      "lockoutGalaxy": "Vihara",
+      "lockoutStart": 1692240240757,
+      "lockoutTime": 94560000
+    },
+    {
+      "lockoutGalaxy": "Vihara Vaidya",
+      "lockoutStart": 1692240512987,
+      "lockoutTime": 94288000
+    },
+    {
+      "lockoutGalaxy": "Vihara Sahvika",
+      "lockoutStart": 1692240657411,
+      "lockoutTime": 94143000
+    },
+    {
+      "lockoutGalaxy": "Devalaya",
+      "lockoutStart": 1692241263042,
+      "lockoutTime": 93538000
+    },
+    {
+      "lockoutGalaxy": "Devalaya Sahistha",
+      "lockoutStart": 1692241613135,
+      "lockoutTime": 93188000
+    },
+    {
+      "lockoutGalaxy": "Devalaya Deva",
+      "lockoutStart": 1692241995298,
+      "lockoutTime": 92805000
+    },
+    {
+      "lockoutGalaxy": "Bila",
+      "lockoutStart": 1692242792380,
+      "lockoutTime": 92008000
+    },
+    {
+      "lockoutGalaxy": "Bila Akara",
+      "lockoutStart": 1692243011585,
+      "lockoutTime": 91789000
+    },
+    {
+      "lockoutGalaxy": "Bila Zarkara",
+      "lockoutStart": 1692243405879,
+      "lockoutTime": 91395000
+    },
+    {
+      "lockoutGalaxy": "Kandara",
+      "lockoutStart": 1692243750136,
+      "lockoutTime": 91051000
+    },
+    {
+      "lockoutGalaxy": "Kandara Var",
+      "lockoutStart": 1692243961531,
+      "lockoutTime": 90839000
+    },
+    {
+      "lockoutGalaxy": "Akhara",
+      "lockoutStart": 1692244401529,
+      "lockoutTime": 90399000
+    },
+    {
+      "lockoutGalaxy": "Akhara Gupta",
+      "lockoutStart": 1692244926833,
+      "lockoutTime": 89874000
     }
   ]
 }
