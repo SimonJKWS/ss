@@ -150,6 +150,7 @@ namespace ssbot_6_cs {
         public bool doUniverseMapping = true;
         public float prospectorTractorRange = 1180;
         public float surfaceScannerRange = 500;
+        public BotSettings botSettings = new();
         #endregion
         #region ===== Bot core stuff
         public void CreateBot() {
@@ -164,6 +165,7 @@ namespace ssbot_6_cs {
                 thread.Name = "BotInstance - " + name;
 
                 BossScript.FillList(ref bossScripts, this);
+                botSettings.bot = this;
             } catch(System.Exception e) {
                 LogError(e.Message);
             }
@@ -241,6 +243,9 @@ namespace ssbot_6_cs {
             ai = null;
             return true;
         }
+        public void UnsetCombatAI() {
+            combatai = null;
+        }
 
         internal void AIReadyForCleanup() {
             ai = (AI)Activator.CreateInstance(nextAIType);
@@ -315,13 +320,16 @@ namespace ssbot_6_cs {
                     memory.UpdateAddresses();
                 }
                 await Task.Delay(500);
-                nint weaponListAddress = (nint)memory.Read<uint>(memory.weaponStatList.finalAddress);
-                nint listAddress = (nint)memory.Read<uint>(weaponListAddress + 0x890);
-                long maxTime = Program.time + 5000;
-                while(listAddress == 0 && Program.time < maxTime) {
-                    await Task.Delay(500);
-                    listAddress = memory.ReadAddress(weaponListAddress + 0x890);
-                }
+                var asdf = SSGuiElement.FindByName(memory, "shipInfoDialog", 3, true);
+                asdf.GetChildren(memory);
+                var asdf2 = asdf.FindChildByName(memory, "weaponStatList", 3);
+                //nint weaponListAddress = (nint)memory.Read<uint>(memory.weaponStatList.finalAddress);
+                nint listAddress = (nint)memory.Read<uint>(asdf2.address + 0x890);
+                //long maxTime = Program.time + 5000;
+                //while(listAddress == 0 && Program.time < maxTime) {
+                //    await Task.Delay(500);
+                //    listAddress = memory.ReadAddress(weaponListAddress + 0x890);
+                //}
                 var weaponList = memory.ReadList(listAddress);
                 foreach(var weapon in weaponList) {
                     if(weapon == 0) continue;
@@ -460,7 +468,7 @@ namespace ssbot_6_cs {
                 (msg.message.Contains("Insufficient skill in Warp Navigation") || msg.message.Contains("cannot be entered"))
                 || msg.message.Contains("You must upgrade your account") || msg.message.Contains("This wormhole requires a key")
                 || msg.message.Contains("will remain locked until nearby enemies") || msg.message.Contains("This wormhole has no gate")
-                || msg.message.Contains("not yet fully formed")) {
+                || msg.message.Contains("not yet fully formed") || msg.message.Contains("is currently blocked")) {
                 var w4 = msg.message.Contains("Insufficient skill in Warp Navigation");
                 if(hasWarp4 && w4) hasWarp4 = false;
                 var p2p = msg.message.Contains("You must upgrade your account");
@@ -798,7 +806,10 @@ namespace ssbot_6_cs {
             // Release S
             PostMessage(hWindow, WM_KEYUP, 0x53, 0);
         }
-        public void RotateTowards(Vector2 position) {
+        private bool mtxRotateTowards;
+        public async void RotateTowards(Vector2 position) {
+            if(mtxRotateTowards) return;
+            mtxRotateTowards = true;
             float targetAngle = (float)(AngleTo(position) + Math.PI);
 
             var playerRotation = memory.Read<double>(playerEntity.baseAddress + Memory.Offsets.entity_rotation);
@@ -810,10 +821,12 @@ namespace ssbot_6_cs {
 
                 PostMessage(hWindow, WM_KEYUP, 0x44, 0); // Release D
                 PostMessage(hWindow, WM_KEYUP, 0x41, 0); // Release A
+                await Task.Delay(100);
                 PostMessage(hWindow, WM_KEYDOWN, 0x53, 0); // Hold S
-                Thread.Sleep(5);
+                await Task.Delay(10);
                 PostMessage(hWindow, WM_KEYUP, 0x53, 0);
             }
+            mtxRotateTowards = false;
         }
         public void RotateTowards(ref Entity entity) {
             RotateTowards(entity.position);
@@ -822,9 +835,15 @@ namespace ssbot_6_cs {
             PostMessage(hWindow, WM_KEYUP, 0x44, 0); // Release D
             PostMessage(hWindow, WM_KEYUP, 0x41, 0); // Release A
         }
+        private long setTargetCooldown;
         public void SelectTarget(uint id) {
+            if(Program.time < setTargetCooldown && id != 0) return;
+            setTargetCooldown = Program.time + 500;
             memory.Write(id, memory.selectedTarget1.finalAddress);
             memory.Write(id, memory.selectedTarget2.finalAddress);
+        }
+        public void SelectTarget(ref Entity entity) {
+            SelectTarget(entity.id);
         }
         private float lastJump;
         public void Jump() {
@@ -833,9 +852,6 @@ namespace ssbot_6_cs {
             Thread.Sleep(100);
             PostMessage(hWindow, WM_KEYUP, 0x46, 0); // Release F
             lastJump = Program.time;
-        }
-        public void SelectTarget(ref Entity entity) {
-            SelectTarget(entity.id);
         }
 
         public void ScoopHold() {
@@ -846,12 +862,17 @@ namespace ssbot_6_cs {
             PostMessage(hWindow, WM_KEYUP, 0x43, 0);
         }
 
-        public void Tractor(Entity target) {
+        private bool mtxTractor;
+        public async void Tractor(Entity target) {
+            if(mtxTractor) return;
+            mtxTractor = true;
             tractorUsedThisFrame = true;
             SelectTarget(target.id);
             if(!target.isTractored || !playerEntity.isTractored) {
                 SendKey((char)0x47); // G
+                await Task.Delay(500);
             }
+            mtxTractor = false;
         }
 
         public void WarpThrough(Entity wormhole, bool slowDown = false) {
@@ -1248,7 +1269,7 @@ namespace ssbot_6_cs {
             }
             //bot.SelectTarget(0);
             isScooping = true;
-            if(Program.time > lastScoopHoldStartTime + 800) {
+            if(Program.time > lastScoopHoldStartTime + 800 && Vector2.Distance(playerEntity.position, targetDebris.position) < 500) {
                 ScoopHold();
                 lastScoopHoldStartTime = Program.time;
             }
@@ -1263,7 +1284,7 @@ namespace ssbot_6_cs {
                 if(combatai != null) str += combatai.name + "/";
                 if(paused || Program.allBotsPaused) str += " (paused)";
                 str += " " + ReadActionStack();
-                ThreadHelperClass.SetText(BotWindow.instance, statusLabel, $"{name} ({playerEntity?.name}) {str}");
+                ThreadHelperClass.QueueSetText(this, BotWindow.instance, statusLabel, $"{name} ({playerEntity?.name}) {str}");
             }
             UpdateWindowName();
         }
@@ -1314,6 +1335,14 @@ namespace ssbot_6_cs {
                         SetWindowText(hWindow, playerEntity.name);
                         isp2p = memory.Read<bool>(memory.isp2p);
 
+                        if(!botSettings.HasSettings()) {
+                            Log($"Generated bot settings for [{selectedCharacter}]");
+                            botSettings.Generate();
+                            botSettings = new();
+                            botSettings.bot = this;
+                        } else {
+                            botSettings.Load();
+                        }
                         UpdateWeaponData();
                         Log("Logged in");
                     }

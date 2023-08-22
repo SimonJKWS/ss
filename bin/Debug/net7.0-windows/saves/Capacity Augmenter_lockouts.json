@@ -16,98 +16,143 @@
       "lockoutTime": 223473000
     },
     {
-      "lockoutGalaxy": "DG Black Haze 0.221",
-      "lockoutStart": 1692114512424,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Black Haze 7.221",
-      "lockoutStart": 1692114529938,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Black Haze 0.267A",
-      "lockoutStart": 1692114656775,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Black Haze 3.267A",
-      "lockoutStart": 1692114661085,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Black Haze 11.267",
-      "lockoutStart": 1692114661089,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Muliphein 0.415B",
-      "lockoutStart": 1692114823503,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Muliphein 2.415B",
-      "lockoutStart": 1692114831997,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Muliphein 0.415A",
-      "lockoutStart": 1692115009480,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Muliphein 4.415A",
-      "lockoutStart": 1692115061945,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Muliphein 9.415",
-      "lockoutStart": 1692115061951,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Lem 0.323B",
-      "lockoutStart": 1692115237921,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Lem 2.323B",
-      "lockoutStart": 1692115243175,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Lem 0.323A",
-      "lockoutStart": 1692115473639,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Lem 6.323A",
-      "lockoutStart": 1692115496498,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Lem 11.323",
-      "lockoutStart": 1692115496504,
-      "lockoutTime": 3600000
-    },
-    {
       "lockoutGalaxy": "DG Bernott 0.112A",
       "lockoutStart": 1692115856053,
       "lockoutTime": 218944000
     },
     {
-      "lockoutGalaxy": "DG Bernott 6.112A",
-      "lockoutStart": 1692115891283,
+      "lockoutGalaxy": "DG Auriga 0.48A",
+      "lockoutStart": 1692120872983,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Bernott 0.112B",
-      "lockoutStart": 1692116008518,
+      "lockoutGalaxy": "DG Auriga 3.48A",
+      "lockoutStart": 1692120881341,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Bernott 4.112B",
-      "lockoutStart": 1692116017870,
+      "lockoutGalaxy": "DG Auriga 0.48B",
+      "lockoutStart": 1692120978570,
+      "lockoutTime": 213821000
+    },
+    {
+      "lockoutGalaxy": "DG Auriga 3.48B",
+      "lockoutStart": 1692120987033,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Auriga 6.162",
+      "lockoutStart": 1692121317713,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Pothal 0.263B",
+      "lockoutStart": 1692121621935,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Pothal 2.263B",
+      "lockoutStart": 1692121634016,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Pothal 0.263A",
+      "lockoutStart": 1692121724446,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Pothal 2.263A",
+      "lockoutStart": 1692121733273,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Pothal 8.263",
+      "lockoutStart": 1692121733277,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Contrakk 0.506B",
+      "lockoutStart": 1692121907935,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Contrakk 3.506B",
+      "lockoutStart": 1692121913564,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Contrakk 0.506A",
+      "lockoutStart": 1692122024211,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Contrakk 2.506A",
+      "lockoutStart": 1692122038704,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Contrakk 12.506",
+      "lockoutStart": 1692122038708,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Arkin 0.147A",
+      "lockoutStart": 1692122266596,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Arkin 2.147A",
+      "lockoutStart": 1692122376831,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Arkin 13.147",
+      "lockoutStart": 1692122376837,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Arkin 0.342A",
+      "lockoutStart": 1692122678411,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Arkin 5.342A",
+      "lockoutStart": 1692122689094,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Arkin 0.342B",
+      "lockoutStart": 1692122834164,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Arkin 5.342B",
+      "lockoutStart": 1692122842369,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Arkin 12.342",
+      "lockoutStart": 1692122842376,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Jeans Field 0.545A",
+      "lockoutStart": 1692123100611,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Jeans Field 3.545A",
+      "lockoutStart": 1692123108732,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Jeans Field 0.545B",
+      "lockoutStart": 1692123189616,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Jeans Field 3.545B",
+      "lockoutStart": 1692123194616,
       "lockoutTime": 3600000
     }
   ]

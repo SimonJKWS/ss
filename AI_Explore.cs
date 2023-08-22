@@ -16,14 +16,23 @@ namespace ssbot_6_cs {
             bot.onSystemChangedAndLoaded += Explored;
             bot.onWormholeLinkFixed += Fix;
             bot.gameChat.onNewChatMessage += OnNewChatMessage;
+            bot.onLockoutAdded += Bot_onLockoutAdded;
         }
-
         public override bool End() {
             bot.onCannotJump -= OnCannotJump;
             bot.onSystemChangedAndLoaded -= Explored;
             bot.onWormholeLinkFixed -= Fix;
             bot.gameChat.onNewChatMessage -= OnNewChatMessage;
+            bot.onLockoutAdded -= Bot_onLockoutAdded;
             return base.End();
+        }
+
+
+        private void Bot_onLockoutAdded(Lockouts.Lockout obj) {
+            if(obj.lockoutGalaxy == targetGalaxy) {
+                bot.inaccessibleGalaxies.Add(targetGalaxy);
+                targetGalaxy = null;
+            }
         }
 
         private void OnCannotJump(string obj, string reason) {
@@ -94,14 +103,18 @@ namespace ssbot_6_cs {
 
         public override void Update() {
             base.Update();
-            if(!bot!.isCurrentSystemLoaded) return;
+            if(!bot!.isCurrentSystemLoaded || bot.IsDead) return;
             if(string.IsNullOrEmpty(targetGalaxyName)) {
+                var inaccessibleGalaxies = new List<string>(bot.inaccessibleGalaxies);
+                foreach(var bossSystem in Program.bossSystems) {
+                    if(!inaccessibleGalaxies.Contains(bossSystem)) inaccessibleGalaxies.Add(bossSystem);
+                }
                 // Find a galaxy to explore
-                targetGalaxy = UniverseMap.GetNearestUnexploredGalaxy(bot!.currentLocation!, bot, bot.inaccessibleGalaxies);
+                targetGalaxy = UniverseMap.GetNearestUnexploredGalaxy(bot!.currentLocation!, bot, inaccessibleGalaxies);
                 if(targetGalaxy != null) {
                     targetGalaxyName = targetGalaxy.name;
                     // Get path to galaxy
-                    bot.currentPath = UniverseMap.GetPath(bot!.currentLocation!, targetGalaxy, bot.inaccessibleGalaxies);
+                    bot.currentPath = UniverseMap.GetPath(bot!.currentLocation!, targetGalaxy, inaccessibleGalaxies);
                     if(!bot.currentPath.isValid) {
                         IgnoreDueToPath();
                         return;

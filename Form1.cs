@@ -1,4 +1,6 @@
 using System.Diagnostics;
+using System.IO;
+using static ssbot_6_cs.ShipPlanner;
 using Timer = System.Windows.Forms.Timer;
 
 namespace ssbot_6_cs {
@@ -46,8 +48,25 @@ namespace ssbot_6_cs {
             Program.SaveData();
         }
 
+        private long textClearCd = 0;
         private void Tick(object? sender, EventArgs e) {
             GalaxyClaim.UpdateClaims();
+
+            if(Program.time > textClearCd) {
+                textClearCd = Program.time + 10000;
+                if(consoleText.TextLength > 100000) {
+                    consoleText.ResetText();
+                }
+            }
+
+            lock(ThreadHelperClass.queue) {
+                if(ThreadHelperClass.queue.Count > 0) {
+                    var asdf = ThreadHelperClass.queue.Dequeue();
+                    if(asdf != null) {
+                        ThreadHelperClass.SetTextInternal(asdf.form, asdf.control, asdf.text);
+                    }
+                }
+            }
 
             //string allClaims = "";
             //foreach(var item in GalaxyClaim.dungeons) {
@@ -110,9 +129,6 @@ namespace ssbot_6_cs {
                         setAiForm.Show();
                     }
                 };
-                contextMenu.Items.Add("Unset AI").Click += (sender, args) => {
-                    forBot.UnsetAI();
-                };
                 contextMenu.Items.Add("Set combat AI").Click += (sender, args) => {
                     if(setCombatAiForm == null || setCombatAiForm.IsDisposed) {
                         setCombatAiForm = new SetCombatAiForm();
@@ -123,6 +139,12 @@ namespace ssbot_6_cs {
                         setCombatAiForm.SetBot(forBot);
                         setCombatAiForm.Show();
                     }
+                };
+                contextMenu.Items.Add("Unset AI").Click += (sender, args) => {
+                    forBot.UnsetAI();
+                };
+                contextMenu.Items.Add("Unset combat AI").Click += (sender, args) => {
+                    forBot.UnsetCombatAI();
                 };
                 contextMenu.Items.Add("Pause/Unpause").Click += (sender, args) => {
                     if(forBot.paused) forBot.Unpause(unpauseColor);
@@ -163,7 +185,9 @@ namespace ssbot_6_cs {
                 };
                 contextMenu.Items.Add("Grab base sale data").Click += (sender, args) => {
                     lock(Utils.itemPriceData) Utils.itemPriceData.Clear();
-                    var address = forBot.memory.Read<int>(forBot.memory.tradeTableTradeItems);
+                    var tradeTable = SSGuiElement.FindByName(forBot.memory, "tradeTableTradeItems", 5, true);
+                    //var address = forBot.memory.Read<int>(forBot.memory.tradeTableTradeItems);
+                    var address = tradeTable.address;
                     var start = forBot.memory.Read<int>(address + 0x890);
                     var list = forBot.memory.ReadList(start);
 
@@ -197,7 +221,7 @@ namespace ssbot_6_cs {
                                     continue;
                                 }
                                 if(name == "Rations" || name == "Space Oats") continue;
-                                str2 += Utils.GenerateTradeImport(lbuy - 1, lsell + 1, 2147483646, 0, 9999999, name) + "\r\n";
+                                str2 += Utils.GenerateTradeImport(lbuy - 1, 1, 2147483646, 0, 9999999, name) + "\r\n";
                                 Utils.itemPriceData.Add(name, lbuy);
                             } catch(System.Exception e) {
                                 Program.LogException(e);
@@ -313,25 +337,84 @@ namespace ssbot_6_cs {
 
         private void button_test_Click(object sender, EventArgs e) {
             //lock(Program.bots) {
+            //    ShipPlanner.maxShipTech = 22;
             //    ShipPlanner.extraElec = 2000;
-            //    ShipPlanner.score_sustainableDps = 100f;
+            //    ShipPlanner.score_dps = 1f;
+            //    ShipPlanner.characterClassMultipliers = CharacterClass.sniper.multipliers;
+            //    ShipPlanner.characterClassMultipliers.FinalizeMultipliers();
             //    ShipPlanner.inputWeapons = new() {
             //        new(ItemDatabase.weapons[0]),
-            //        new(ItemDatabase.weapons[1]),
-            //        new(ItemDatabase.weapons[2])
+            //        //new(ItemDatabase.weapons[1]),
+            //        //new(ItemDatabase.weapons[2])
             //    };
             //    Program.Log("Possible builds: " + ShipPlanner.PossibleCombinations());
             //    var builds = ShipPlanner.GetBestBuilds();
             //    Program.Log("builds: " + builds.Count);
+
+
+            //    // Test build
+            //    var testBuild = new ShipPlanner.Build();
+            //    testBuild.ship = ItemDatabase.ships.Find(s => s.name == "Isvas'ayu");
+            //    testBuild.augmenter1 = ItemDatabase.augmenters.Find(e => e.name == "Adamanturized Rage Augmenter");
+            //    testBuild.augmenter2 = ItemDatabase.augmenters.Find(e => e.name == "Hantr Psu");
+            //    testBuild.augmenter3 = ItemDatabase.augmenters.Find(e => e.name == "Hantr Psu");
+            //    testBuild.shield = ItemDatabase.shields[0];
+            //    testBuild.cloak = ItemDatabase.cloaks[0];
+            //    testBuild.energy = ItemDatabase.energies[0];
+            //    testBuild.charger = ItemDatabase.chargers[0];
+
+
+            //    testBuild.SumMultipliers();
+            //    testBuild.CalculateStats();
+            //    testBuild.score = testBuild.GetBuildScore();
+
             //    Program.Log("a");
             //}
 
-            lock(Program.bots) {
-                //Program.bots[0].memory.WriteWString("thyra", Program.bots[0].memory.loginInput);
-                try {
-                } catch(System.Exception ex) {
-                    Program.LogException(ex);
-                }
+            //lock(Program.bots) {
+            //    //Program.bots[0].memory.WriteWString("thyra", Program.bots[0].memory.loginInput);
+            //    try {
+            //    } catch(System.Exception ex) {
+            //        Program.LogException(ex);
+            //    }
+            //}
+
+            //string[] lines = str.Split('\n');
+            //var fixedStr = "";
+            //foreach(var line in lines) {
+            //    var parts = line.Split('|');
+            //    if(parts.Length != 6) continue;
+            //    var sellprice = long.Parse(parts[0]);
+            //    var buyprice = long.Parse(parts[1]);
+            //    var keepamount = long.Parse(parts[2]);
+            //    var buyamount = long.Parse(parts[3]);
+            //    var name = parts[5].Trim();
+
+            //    var fix = $"{sellprice} | 1 | {keepamount} | {buyamount} | {int.MaxValue - 1} | {name}";
+            //    fixedStr += fix + "\n";
+            //}
+            //File.WriteAllText("fixed trade bay.txt", fixedStr);
+
+            lock(UniverseMap.mtx) {
+                //int i = 0;
+                //foreach(var gal in UniverseMap.galaxies) {
+                //    if(gal.layer != "Wild Space") continue;
+                //    gal.scheduledForRemap = true;
+                //    i++;
+                //}
+                //UniverseMap.Save();
+                //Program.Log("Scheduled " + i + " gals for remap");
+                //List<Galaxy> toDelete = new();
+                //foreach(var gal in UniverseMap.galaxies) {
+                //    if(gal.name.StartsWith("le to ")) {
+                //        toDelete.Add(gal);
+                //    }
+                //}
+                //foreach(var item in toDelete) {
+                //    UniverseMap.RemoveGalaxy(item);
+                //}
+                //UniverseMap.Save();
+                //Program.Log("Deleted " + toDelete.Count + " gals");
             }
         }
 
@@ -543,22 +626,69 @@ namespace ssbot_6_cs {
                 }
             }
         }
+
+        private void button2_Click(object sender, EventArgs e) { // Load settings
+            lock(Program.bots) {
+                foreach(var bot in Program.bots) {
+                    bot.botSettings.Load();
+                }
+            }
+        }
+
+        private void button19_Click(object sender, EventArgs e) { // Open explorer
+            string appPath = System.Reflection.Assembly.GetExecutingAssembly().Location;
+            Process.Start("explorer.exe", $"/select,\"{appPath}\"");
+        }
+
+        private void button20_Click(object sender, EventArgs e) {
+            AI_Assist.allowCombatMovement = !AI_Assist.allowCombatMovement;
+            button20.BackColor = AI_Assist.allowCombatMovement ? Color.DarkGreen : Color.FromArgb(80, 80, 80);
+        }
+
+        private void button21_Click(object sender, EventArgs e) {
+            AI_Assist.fireAtWill = !AI_Assist.fireAtWill;
+            button21.BackColor = AI_Assist.fireAtWill ? Color.DarkGreen : Color.FromArgb(80, 80, 80);
+        }
+
+        private void botStatusPanel_Paint(object sender, PaintEventArgs e) {
+
+        }
+
+        private void button22_Click(object sender, EventArgs e) {
+            AI_Assist.allowLootScooping = !AI_Assist.allowLootScooping;
+            button22.BackColor = AI_Assist.allowLootScooping ? Color.DarkGreen : Color.FromArgb(80, 80, 80);
+        }
     }
 
     public static class ThreadHelperClass {
         private static object loggingLock = new();
 
+        internal class SetTextCallbackQueue {
+            internal BotInstance bot;
+            internal Form form;
+            internal Control control;
+            internal string text;
+        }
+
+        internal static Queue<SetTextCallbackQueue> queue = new Queue<SetTextCallbackQueue>();
+
         private static long setTextCooldown = 0;
         private static long appendTextCooldown = 0;
 
         public delegate void SetTextCallback(Form f, Control ctrl, string text);
-        public static void SetText(Form form, Control ctrl, string text) {
+        internal static void QueueSetText(BotInstance forBot, Form form, Control control, string text) {
+            lock(queue) {
+                if(queue.FirstOrDefault(e => e.bot == forBot) != default) return;
+                queue.Enqueue(new SetTextCallbackQueue() { bot = forBot, form = form, control = control, text = text });
+            }
+        }
+        internal static void SetTextInternal(Form form, Control ctrl, string text) {
             if(BotWindow.exiting) return;
             if(ctrl.InvokeRequired) {
                 try {
                     if(Program.time < setTextCooldown) return;
                     setTextCooldown = Program.time + 10;
-                    SetTextCallback d = new SetTextCallback(SetText);
+                    SetTextCallback d = new SetTextCallback(SetTextInternal);
                     form.Invoke(d, new object[] { form, ctrl, text });
                 } catch(Exception e) { }
             } else {

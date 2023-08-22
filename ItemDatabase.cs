@@ -1,4 +1,5 @@
-﻿using System.Text.RegularExpressions;
+﻿using System.Diagnostics.Eventing.Reader;
+using System.Text.RegularExpressions;
 
 namespace ssbot_6_cs {
     internal class ItemDatabase {
@@ -7,7 +8,7 @@ namespace ssbot_6_cs {
             public float energy;
             public float shieldRegen;
             public float energyRegen;
-            public float energyEfficiency;
+            public float energyUseMultiplier;
             public float damage;
             public float range;
             public float rateOfFire;
@@ -18,6 +19,25 @@ namespace ssbot_6_cs {
             public float transferencePower;
             public float transferenceEfficiency;
 
+            public static Multipliers One() {
+                return new Multipliers {
+                    shield = 1,
+                    energy = 1,
+                    shieldRegen = 1,
+                    energyRegen = 1,
+                    energyUseMultiplier = 1,
+                    damage = 1,
+                    range = 1,
+                    rateOfFire = 1,
+                    hostility = 1,
+                    resistances = 1,
+                    critChance = 1,
+                    critDamage = 1,
+                    transferencePower = 1,
+                    transferenceEfficiency = 1,
+                };
+            }
+
             public static Multipliers operator +(Multipliers a, Multipliers b) {
                 if (b == null) return a;
                 return new Multipliers {
@@ -25,7 +45,9 @@ namespace ssbot_6_cs {
                     energy = a.energy + ProcessMultiplier(b.energy),
                     shieldRegen = a.shieldRegen + ProcessMultiplier(b.shieldRegen),
                     energyRegen = a.energyRegen + ProcessMultiplier(b.energyRegen),
-                    energyEfficiency = a.energyEfficiency + ProcessMultiplier(b.energyEfficiency),
+                    energyUseMultiplier = a.energyUseMultiplier + ProcessMultiplier(b.energyUseMultiplier),
+                    damage = a.damage + ProcessMultiplier(b.damage),
+                    range = a.range + ProcessMultiplier(b.range),
                     rateOfFire = a.rateOfFire + ProcessMultiplier(b.rateOfFire),
                     hostility = a.hostility + ProcessMultiplier(b.hostility),
                     resistances = a.resistances + ProcessMultiplier(b.resistances),
@@ -33,6 +55,26 @@ namespace ssbot_6_cs {
                     critDamage = a.critDamage + ProcessMultiplier(b.critDamage),
                     transferencePower = a.transferencePower + ProcessMultiplier(b.transferencePower),
                     transferenceEfficiency = a.transferenceEfficiency + ProcessMultiplier(b.transferenceEfficiency),
+                };
+            }
+
+            public static Multipliers operator *(Multipliers a, Multipliers b) {
+                if (b == null) return a;
+                return new Multipliers {
+                    shield = a.shield * ProcessMultiplier(b.shield),
+                    energy = a.energy * ProcessMultiplier(b.energy),
+                    shieldRegen = a.shieldRegen * ProcessMultiplier(b.shieldRegen),
+                    energyRegen = a.energyRegen * ProcessMultiplier(b.energyRegen),
+                    energyUseMultiplier = a.energyUseMultiplier * ProcessMultiplier(b.energyUseMultiplier),
+                    damage = a.damage * ProcessMultiplier(b.damage),
+                    range = a.range * ProcessMultiplier(b.range),
+                    rateOfFire = a.rateOfFire * ProcessMultiplier(b.rateOfFire),
+                    hostility = a.hostility * ProcessMultiplier(b.hostility),
+                    resistances = a.resistances * ProcessMultiplier(b.resistances),
+                    critChance = a.critChance * b.critChance,
+                    critDamage = a.critDamage * ProcessMultiplier(b.critDamage),
+                    transferencePower = a.transferencePower * ProcessMultiplier(b.transferencePower),
+                    transferenceEfficiency = a.transferenceEfficiency * ProcessMultiplier(b.transferenceEfficiency),
                 };
             }
             private static float ProcessMultiplier(float value) {
@@ -43,8 +85,10 @@ namespace ssbot_6_cs {
             }
             public void FinalizeMultipliers() {
                 void Convert(ref float value) {
-                    if (value > 0) value = 1 + value;
+                    if(value > 0) value = 1 + value;
+                    else if(value == 0) value = 1;
                     else value = -1 / (value - 1);
+                    
                 }
                 Convert(ref shield);
                 Convert(ref range);
@@ -52,11 +96,11 @@ namespace ssbot_6_cs {
                 Convert(ref energy);
                 Convert(ref shieldRegen);
                 Convert(ref energyRegen);
-                Convert(ref energyEfficiency);
+                Convert(ref energyUseMultiplier);
                 Convert(ref rateOfFire);
                 Convert(ref hostility);
                 Convert(ref resistances);
-                //Convert(ref critChance);
+                Convert(ref critChance);
                 Convert(ref critDamage);
                 Convert(ref transferencePower);
                 Convert(ref transferenceEfficiency);
@@ -71,7 +115,7 @@ namespace ssbot_6_cs {
 
                     if (text == "Shield Max") ret.shield = number;
                     else if (text == "Energy Max") ret.energy = number;
-                    else if (text == "Electric Tempering") ret.energyEfficiency = number;
+                    else if (text == "Electric Tempering") ret.energyUseMultiplier = number;
                     else if (text == "Rate of Fire") ret.rateOfFire = number;
                     else if (text == "Range") ret.range = number;
                     else if (text == "Hostility") ret.hostility = number;
@@ -229,6 +273,17 @@ namespace ssbot_6_cs {
                     rateOfFire = 0.25f,
                     critChance = 0.2f
                 }
+            },
+            new ShipData() {
+                name = "Resistance",
+                tech = 23,
+                augSlots = 3,
+                multipliers = new() {
+                    energyUseMultiplier = -0.3f,
+                    damage = 0.3f,
+                    rateOfFire = 0.25f,
+                    range = 0.15f
+                }
             }
         };
         public static List<WeaponData> weapons = new() {
@@ -277,7 +332,7 @@ namespace ssbot_6_cs {
                 size = 266,
                 elec = 132,
                 multipliers = new() {
-                    energyEfficiency = 0.1f,
+                    energyUseMultiplier = 0.1f,
                     damage = 0.1f,
                     rateOfFire = 0.25f
                 }
@@ -290,7 +345,7 @@ namespace ssbot_6_cs {
                 regen = 1043,
                 size = 1071,
                 multipliers = new() {
-                    energyEfficiency = -0.12f
+                    energyUseMultiplier = -0.12f
                 }
             }
         };
@@ -313,7 +368,7 @@ namespace ssbot_6_cs {
                 tech = 22,
                 multipliers = new() {
                     shield = 1,
-                    energyEfficiency = -0.38f,
+                    energyUseMultiplier = -0.38f,
                     rateOfFire = 1.3f,
                     range = 0.7f,
                 }
@@ -323,7 +378,7 @@ namespace ssbot_6_cs {
                 tech = 22,
                 multipliers = new() {
                     shield = 0.74f,
-                    energyEfficiency = -0.48f
+                    energyUseMultiplier = -0.48f
                 }
             },
             new() {
@@ -331,7 +386,7 @@ namespace ssbot_6_cs {
                 tech = 22,
                 multipliers = new() {
                     shield = 1.5f,
-                    energyEfficiency = -0.2f,
+                    energyUseMultiplier = -0.2f,
                     rateOfFire = 1.3f
                 }
             },
@@ -373,7 +428,7 @@ namespace ssbot_6_cs {
                 tech = 22,
                 multipliers = new() {
                     shield = 1.65f,
-                    energyEfficiency = -0.12f,
+                    energyUseMultiplier = -0.12f,
                     damage = 0.6f,
                     rateOfFire = 1.8f
                 }
@@ -384,7 +439,7 @@ namespace ssbot_6_cs {
                 multipliers = new() {
                     shield = 1.65f,
                     energy = 2f,
-                    energyEfficiency = -0.16f,
+                    energyUseMultiplier = -0.16f,
                     range = 0.3f,
                     rateOfFire = 1.7f,
                     resistances = 0.1f
@@ -395,7 +450,7 @@ namespace ssbot_6_cs {
                 tech = 22,
                 multipliers = new() {
                     shield = 1.7f,
-                    energyEfficiency = -0.5f,
+                    energyUseMultiplier = -0.5f,
                     rateOfFire = 1.7f,
                     range = 0.4f,
                     resistances = 0.32f,
@@ -417,7 +472,7 @@ namespace ssbot_6_cs {
                 tech = 23,
                 multipliers = new() {
                     energy = 3f,
-                    energyEfficiency = -0.33f,
+                    energyUseMultiplier = -0.33f,
                     damage = .38f,
                     range = .4f,
                     resistances = .19f,
@@ -432,7 +487,7 @@ namespace ssbot_6_cs {
                 multipliers = new() {
                     shield = 1.75f,
                     energy = 0.8f,
-                    energyEfficiency = -0.25f,
+                    energyUseMultiplier = -0.25f,
                     damage = 0.25f,
                     range = 0.75f,
                     critChance = 0.2f,
@@ -446,7 +501,7 @@ namespace ssbot_6_cs {
                 multipliers = new() {
                     shield = 0.44f,
                     shieldRegen = 0.73f,
-                    energyEfficiency = -0.31f,
+                    energyUseMultiplier = -0.31f,
                     damage = 0.61f,
                     rateOfFire = 0.73f
                 }
@@ -457,7 +512,7 @@ namespace ssbot_6_cs {
                 tech = 23,
                 multipliers = new() {
                     energy = 0.65f,
-                    energyEfficiency = -0.15f,
+                    energyUseMultiplier = -0.15f,
                     damage = 0.65f,
                     rateOfFire = 0.65f,
                     range = 0.4f,
@@ -496,7 +551,7 @@ namespace ssbot_6_cs {
                 tech = 23,
                 multipliers = new() {
                     shield = 0.9f,
-                    energyEfficiency = -0.1f,
+                    energyUseMultiplier = -0.1f,
                     damage = 0.9f,
                     range = 0.35f,
                     hostility = 1f,
@@ -521,7 +576,7 @@ namespace ssbot_6_cs {
                 tech = 23,
                 multipliers = new() {
                     energy = 1.8f,
-                    energyEfficiency = 0.3f,
+                    energyUseMultiplier = 0.3f,
                     damage = 0.86f,
                     rateOfFire = 0.75f,
                     range = 0.5f,
@@ -543,7 +598,7 @@ namespace ssbot_6_cs {
                 tech = 23,
                 multipliers = new() {
                     energyRegen = 0.7f,
-                    energyEfficiency = -0.35f,
+                    energyUseMultiplier = -0.35f,
                     damage = 0.2f,
                     hostility = 0.3f,
                     critChance = 0.18f,
@@ -568,7 +623,7 @@ namespace ssbot_6_cs {
                 multipliers = new() {
                     shieldRegen = 0.4f,
                     energy = 0.6f,
-                    energyEfficiency = -0.1f,
+                    energyUseMultiplier = -0.1f,
                     damage = 0.4f,
                     rateOfFire = 0.5f,
                     range = 0.46f,
@@ -582,7 +637,7 @@ namespace ssbot_6_cs {
                 multipliers = new() {
                     shield = 0.4f,
                     energyRegen = 0.4f,
-                    energyEfficiency = -0.14f,
+                    energyUseMultiplier = -0.14f,
                     damage = 0.6f,
                     rateOfFire = 0.5f,
                     range = 0.47f
@@ -598,6 +653,240 @@ namespace ssbot_6_cs {
                     damage = 0.3f,
                     rateOfFire = 0.38f,
                     resistances = 0.14f
+                }
+            },
+            //Ult. Warrior Augmenter	13	Shield Max +80%, Electric Tempering -20%, Damage +82%, Hostility +80%, Resistance to Damage +16%
+            new() {
+                name = "Ult. Warrior Augmenter",
+                tech = 22,
+                multipliers = new() {
+                    shield = 0.8f,
+                    energyUseMultiplier = -0.2f,
+                    damage = 0.82f,
+                    hostility = 0.8f,
+                    resistances = 0.16f
+                }
+            },
+            //Ult. Vanguard Augmenter	13	Shield Max +60%, Energy Charge +40%, Damage +49%, Speed +20%, Thrust +60%, Hostility +60%, Resistance to Damage +22%
+            new() {
+                name = "Ult. Vanguard Augmenter",
+                tech = 22,
+                multipliers = new() {
+                    shield = 0.6f,
+                    energyRegen = 0.4f,
+                    damage = 0.49f,
+                    hostility = 0.6f,
+                    resistances = 0.22f
+                }
+            },
+            //Ult. Stimulating Augmenter	13	Shield Max +60%, Shield Recovery +60%, Energy Max +60%, Energy Charge +60%, Damage +18%, Range +30%, Tracking +30%, Capacity +15%, Transference Power +25%
+            new() {
+                name = "Ult. Stimulating Augmenter",
+                tech = 22,
+                multipliers = new() {
+                    shield = 0.6f,
+                    shieldRegen = 0.6f,
+                    energy = 0.6f,
+                    energyRegen = 0.6f,
+                    damage = 0.18f,
+                    range = 0.3f,
+                    transferencePower = 0.25f
+                }
+            },
+            //Ult. Smuggling Augmenter	13	Shield Max +40%, Speed +87%, Thrust +100%, Turning +80%, Capacity +60%, Resistance to Damage +10%
+            new() {
+                name = "Ult. Smuggling Augmenter",
+                tech = 22,
+                multipliers = new() {
+                    shield = 0.4f,
+                    resistances = 0.1f
+                }
+            },
+            //Ult. Scoundrel Augmenter	13	Shield Max +25%, Damage +74%, Rate of Fire +74%, Range -25%, Visibility -40%, Resistance to Damage +24%, Critical Hit Chance +10%
+            new() {
+                name = "Ult. Scoundrel Augmenter",
+                tech = 22,
+                multipliers = new() {
+                    shield = 0.25f,
+                    damage = 0.74f,
+                    rateOfFire = 0.74f,
+                    range = -0.25f,
+                    resistances = 0.24f,
+                    critChance = 0.1f
+                }
+            },
+            //Ult. Reviving Augmenter	13	Shield Max +35%, Shield Recovery +100%, Rate of Fire +100%, Speed +20%, Hostility -33%, Transference Power +100%
+            new() {
+                name = "Ult. Reviving Augmenter",
+                tech = 22,
+                multipliers = new() {
+                    shield = 0.35f,
+                    shieldRegen = 1f,
+                    rateOfFire = 1f,
+                    hostility = -0.33f,
+                    transferencePower = 1f
+                }
+            },
+            //Ult. Rejuvenating Augmenter	13	Shield Max +80%, Shield Recovery +80%, Energy Charge +50%, Resistance to Damage +15%, Transference Power +89%
+            new() {
+                name = "Ult. Rejuvenating Augmenter",
+                tech = 22,
+                multipliers = new() {
+                    shield = 0.8f,
+                    shieldRegen = 0.8f,
+                    energyRegen = 0.5f,
+                    resistances = 0.15f,
+                    transferencePower = 0.89f
+                }
+            },
+            //Ult. Obliteration Augmenter	13	Damage +55%, Rate of Fire +55%, Range +110%, Critical Hit Strength +100%
+            new() {
+                name = "Ult. Obliteration Augmenter",
+                tech = 22,
+                multipliers = new() {
+                    damage = 0.55f,
+                    rateOfFire = 0.55f,
+                    range = 1.1f,
+                    critDamage = 1f
+                }
+            },
+            //Ult. Messenger Augmenter	13	Shield Max +80%, Energy Max +80%, Speed +115%, Docking Speed +600%, Thrust +100%, Turning +60%, Weight -46%
+            new() {
+                name = "Ult. Messenger Augmenter",
+                tech = 22,
+                multipliers = new() {
+                    shield = 0.8f,
+                    energy = 0.8f,
+                }
+            },
+            //Ult. Marauder Augmenter	13	Damage +100%, Speed +42%, Thrust +100%, Turning +100%, Capacity +20%, Visibility -33%, Resistance to Damage -18%
+            new() {
+                name = "Ult. Marauder Augmenter",
+                tech = 22,
+                multipliers = new() {
+                    damage = 1f,
+                    resistances = -0.18f
+                }
+            },
+            //Ult. Madness Augmenter	13	Shield Max -33%, Electric Tempering -33%, Damage +20%, Rate of Fire +200%, Speed +40%, Thrust +60%, Turning +60%, Visibility +200%
+            new() {
+                name = "Ult. Madness Augmenter",
+                tech = 22,
+                multipliers = new() {
+                    shield = -0.33f,
+                    energyUseMultiplier = -0.33f,
+                    damage = 0.2f,
+                    rateOfFire = 2f
+                }
+            },
+            //Ult. Interceptor Augmenter	13	Energy Max +100%, Damage +45%, Tracking +100%, Speed +70%, Thrust +200%, Turning +60%, Critical Hit Chance +20%
+            new() {
+                name = "Ult. Interceptor Augmenter",
+                tech = 22,
+                multipliers = new() {
+                    energy = 1f,
+                    damage = 0.45f,
+                    critChance = 0.2f
+                }
+            },
+            //Ult. Insanity Augmenter	13	Shield Max -33%, Energy Charge +60%, Damage +50%, Rate of Fire +170%, Weight -18%, Resistance to Damage -5%
+            new() {
+                name = "Ult. Insanity Augmenter",
+                tech = 22,
+                multipliers = new() {
+                    shield = -0.33f,
+                    energyRegen = 0.6f,
+                    damage = 0.5f,
+                    rateOfFire = 1.7f,
+                    resistances = -0.05f
+                }
+            },
+            //Ult. Harrier Augmenter	13	Damage +69%, Rate of Fire +60%, Range +50%, Speed +60%, Thrust +160%, Turning -33%, Visibility +100%
+            new() {
+                name = "Ult. Harrier Augmenter",
+                tech = 22,
+                multipliers = new() {
+                    damage = 0.69f,
+                    rateOfFire = 0.6f,
+                    range = 0.5f
+                }
+            },
+            //Ult. Frenzy Augmenter	13	Shield Max -26%, Shield Recovery -26%, Energy Max +100%, Damage +100%, Rate of Fire +100%, Range -40%, Speed +40%
+            new() {
+                name = "Ult. Frenzy Augmenter",
+                tech = 22,
+                multipliers = new() {
+                    shield = -0.26f,
+                    shieldRegen = -0.26f,
+                    energy = 1f,
+                    damage = 1f,
+                    rateOfFire = 1f,
+                    range = -0.4f
+                }
+            },
+            //Ult. Defender Augmenter	13	Shield Max +100%, Energy Charge +40%, Rate of Fire +60%, Turning +40%, Hostility +120%, Resistance to Damage +34%
+            new() {
+                name = "Ult. Defender Augmenter",
+                tech = 22,
+                multipliers = new() {
+                    shield = 1f,
+                    energyRegen = 0.4f,
+                    rateOfFire = 0.6f,
+                    hostility = 1.2f,
+                    resistances = 0.34f
+                }
+            },
+            //Ult. Barrage Augmenter	13	Energy Max +250%, Damage +60%, Rate of Fire +120%, Range +65%, Tracking -25%
+            new() {
+                name = "Ult. Barrage Augmenter",
+                tech = 22,
+                multipliers = new() {
+                    energy = 2.5f,
+                    damage = 0.6f,
+                    rateOfFire = 1.2f,
+                    range = 0.65f
+                }
+            },
+            //Ult. Assassin Augmenter	13	Damage +50%, Speed +31%, Radar +200%, Visibility -75%, Critical Hit Strength +100%
+            new() {
+                name = "Ult. Assassin Augmenter",
+                tech = 22,
+                multipliers = new() {
+                    damage = 0.5f,
+                    critDamage = 1f
+                }
+            },
+            //Ult. Artillery Augmenter	13	Damage +90%, Rate of Fire -25%, Range +110%, Tracking +100%, Critical Hit Chance +15%
+            new() {
+                name = "Ult. Artillery Augmenter",
+                tech = 22,
+                multipliers = new() {
+                    damage = 0.9f,
+                    rateOfFire = -0.25f,
+                    range = 1.1f,
+                    critChance = 0.15f
+                }
+            },
+            //Adamanturized Rage Augmenter	11	Electric Tempering -15%, Damage +75%, Rate of Fire +150%
+            new() {
+                name = "Adamanturized Rage Augmenter",
+                tech = 20,
+                multipliers = new() {
+                    energyUseMultiplier = -0.15f,
+                    damage = 0.75f,
+                    rateOfFire = 1.5f
+                }
+            },
+            //Hantr Psu	13	Shield Max -30%, Range +35%, Tracking +100%, Speed +25%, Thrust +150%, Turning +100%, Visibility -75%, Critical Hit Chance +15%, Critical Hit Strength +120%, Weapon Hold +100%
+            new() {
+                name = "Hantr Psu",
+                tech = 22,
+                multipliers = new() {
+                    shield = -0.3f,
+                    range = 0.35f,
+                    rateOfFire = 1.5f,
+                    critChance = 0.15f,
+                    critDamage = 1.2f
                 }
             },
         };

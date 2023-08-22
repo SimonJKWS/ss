@@ -11,81 +11,6 @@
       "lockoutTime": 390300000
     },
     {
-      "lockoutGalaxy": "DG Silver Destiny 0.441",
-      "lockoutStart": 1692114474610,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Silver Destiny 5.441",
-      "lockoutStart": 1692114478449,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Kornbluth 0.475B",
-      "lockoutStart": 1692115284424,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Kornbluth 2.475B",
-      "lockoutStart": 1692115295338,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Kornbluth 0.475A",
-      "lockoutStart": 1692115358146,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Kornbluth 2.475A",
-      "lockoutStart": 1692115376572,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Kornbluth 6.475",
-      "lockoutStart": 1692115376577,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Menkib 0.294A",
-      "lockoutStart": 1692115850354,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Menkib 6.294A",
-      "lockoutStart": 1692115885999,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Menkib 0.294B",
-      "lockoutStart": 1692116220289,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Menkib 5.294B",
-      "lockoutStart": 1692116232748,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Menkib 13.294",
-      "lockoutStart": 1692116232759,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Prunefield 0.335A",
-      "lockoutStart": 1692116925058,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Prunefield 5.335A",
-      "lockoutStart": 1692116960949,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Prunefield 13.335",
-      "lockoutStart": 1692116960970,
-      "lockoutTime": 3600000
-    },
-    {
       "lockoutGalaxy": "DG Sakers 0.359A",
       "lockoutStart": 1692117304387,
       "lockoutTime": 3600000
@@ -103,6 +28,11 @@
     {
       "lockoutGalaxy": "DG Sakers 3.359B",
       "lockoutStart": 1692117481659,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Menkib 0.41",
+      "lockoutStart": 1692120797310,
       "lockoutTime": 3600000
     }
   ]

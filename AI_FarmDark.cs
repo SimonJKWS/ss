@@ -42,7 +42,7 @@ namespace ssbot_6_cs {
             }
             
             bot.combatai.SetPriorityTarget(nearest.id);
-            bot.combatai.Update(!moved, out moved, 10000);
+            bot.combatai.Update(!moved, !moved, out moved, 10000);
             if (lastTargetId != nearest.id) bot.MarkAsEnemy();
             lastTargetId = nearest.id;
         }

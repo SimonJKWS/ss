@@ -11,63 +11,48 @@
       "lockoutTime": 390300000
     },
     {
-      "lockoutGalaxy": "DG Silver Destiny 0.117A",
-      "lockoutStart": 1692114496369,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Silver Destiny 3.117A",
-      "lockoutStart": 1692114502738,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Silver Destiny 0.117B",
-      "lockoutStart": 1692114631398,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Silver Destiny 2.117B",
-      "lockoutStart": 1692114691316,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Silver Destiny 9.117",
-      "lockoutStart": 1692114871963,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Kornbluth 0.518",
-      "lockoutStart": 1692115299114,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Kornbluth 4.518",
-      "lockoutStart": 1692115330621,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Faulkner 0.536A",
-      "lockoutStart": 1692115804036,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Faulkner 5.536A",
-      "lockoutStart": 1692115819135,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Faulkner 13.536",
-      "lockoutStart": 1692115819141,
-      "lockoutTime": 3600000
-    },
-    {
       "lockoutGalaxy": "DG Prunefield 0.176B",
-      "lockoutStart": 1692116614620,
+      "lockoutStart": 1692121071444,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Prunefield 7.176B",
-      "lockoutStart": 1692116730613,
+      "lockoutGalaxy": "DG Prunefield 4.176A",
+      "lockoutStart": 1692121317701,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Prunefield 13.176",
+      "lockoutStart": 1692121317743,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Prunefield 0.335A",
+      "lockoutStart": 1692121725259,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Prunefield 5.335A",
+      "lockoutStart": 1692121733660,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Prunefield 13.335",
+      "lockoutStart": 1692121733664,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Prunefield 0.497",
+      "lockoutStart": 1692121923286,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Prunefield 3.497",
+      "lockoutStart": 1692121965513,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Aisha 0.195",
+      "lockoutStart": 1692122631163,
       "lockoutTime": 3600000
     }
   ]

@@ -1,3 +1,159 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "DG Albireo 4.473A",
+      "lockoutStart": 1692530082710,
+      "lockoutTime": 3600000000
+    },
+    {
+      "lockoutGalaxy": "DG Prunefield 0.497",
+      "lockoutStart": 1692537214407,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Prunefield 3.497",
+      "lockoutStart": 1692537266613,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Faulkner 0.536A",
+      "lockoutStart": 1692537598484,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Faulkner 5.536A",
+      "lockoutStart": 1692537606840,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Faulkner 13.536",
+      "lockoutStart": 1692537606857,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Bernott 0.112B",
+      "lockoutStart": 1692537823663,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Bernott 4.112B",
+      "lockoutStart": 1692537836717,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Bernott 0.112A",
+      "lockoutStart": 1692537994786,
+      "lockoutTime": 401606000
+    },
+    {
+      "lockoutGalaxy": "DG Bernott 6.112A",
+      "lockoutStart": 1692538000457,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Bernott 12.112",
+      "lockoutStart": 1692538000531,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Lem 0.323B",
+      "lockoutStart": 1692538168390,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Lem 2.323B",
+      "lockoutStart": 1692538194591,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Lem 0.323A",
+      "lockoutStart": 1692538364164,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Lem 6.323A",
+      "lockoutStart": 1692538411379,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Lem 11.323",
+      "lockoutStart": 1692538411484,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Muliphein 0.415B",
+      "lockoutStart": 1692538671773,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Muliphein 2.415B",
+      "lockoutStart": 1692538687276,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Muliphein 0.415A",
+      "lockoutStart": 1692538842131,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Muliphein 4.415A",
+      "lockoutStart": 1692538879988,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Muliphein 9.415",
+      "lockoutStart": 1692538880085,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Menkib 0.294A",
+      "lockoutStart": 1692539221614,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Menkib 6.294A",
+      "lockoutStart": 1692539234022,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Menkib 0.294B",
+      "lockoutStart": 1692539469199,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Menkib 5.294B",
+      "lockoutStart": 1692539480287,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Menkib 13.294",
+      "lockoutStart": 1692539480368,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Black Haze 0.221",
+      "lockoutStart": 1692539822842,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Black Haze 7.221",
+      "lockoutStart": 1692539829618,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Black Haze 0.267A",
+      "lockoutStart": 1692540091365,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Black Haze 3.267A",
+      "lockoutStart": 1692540106441,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Black Haze 11.267",
+      "lockoutStart": 1692540106584,
+      "lockoutTime": 3600000
+    }
+  ]
 }

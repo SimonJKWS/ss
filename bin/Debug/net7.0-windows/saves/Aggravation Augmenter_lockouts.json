@@ -11,28 +11,138 @@
       "lockoutTime": 390300000
     },
     {
-      "lockoutGalaxy": "DG Silver Destiny 5.305",
-      "lockoutStart": 1692114871776,
+      "lockoutGalaxy": "DG Silver Destiny 0.62A",
+      "lockoutStart": 1692120689965,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Silver Destiny 2.62A",
+      "lockoutStart": 1692120706735,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Silver Destiny 7.62",
+      "lockoutStart": 1692120706741,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Silver Destiny 0.117B",
+      "lockoutStart": 1692120872792,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Silver Destiny 2.117B",
+      "lockoutStart": 1692120885872,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Silver Destiny 0.117A",
+      "lockoutStart": 1692121013333,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Silver Destiny 3.117A",
+      "lockoutStart": 1692121017777,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Silver Destiny 9.117",
+      "lockoutStart": 1692121017782,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Silver Destiny 0.305",
+      "lockoutStart": 1692121113883,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Silver Destiny 0.441",
+      "lockoutStart": 1692121508544,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Silver Destiny 5.441",
+      "lockoutStart": 1692121525357,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kornbluth 0.165A",
+      "lockoutStart": 1692121732155,
       "lockoutTime": 3600000
     },
     {
       "lockoutGalaxy": "DG Kornbluth 3.165A",
-      "lockoutStart": 1692115387083,
+      "lockoutStart": 1692121735806,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kornbluth 0.165B",
+      "lockoutStart": 1692122318487,
       "lockoutTime": 3600000
     },
     {
       "lockoutGalaxy": "DG Kornbluth 3.165B",
-      "lockoutStart": 1692116954681,
+      "lockoutStart": 1692122318986,
       "lockoutTime": 3600000
     },
     {
       "lockoutGalaxy": "DG Kornbluth 8.165",
-      "lockoutStart": 1692116954727,
+      "lockoutStart": 1692122318993,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Silver Destiny 2.62B",
-      "lockoutStart": 1692117485842,
+      "lockoutGalaxy": "DG Kornbluth 0.475A",
+      "lockoutStart": 1692122421282,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kornbluth 2.475A",
+      "lockoutStart": 1692122492801,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kornbluth 0.475B",
+      "lockoutStart": 1692122618850,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kornbluth 2.475B",
+      "lockoutStart": 1692122620964,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kornbluth 6.475",
+      "lockoutStart": 1692122620973,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kornbluth 0.518",
+      "lockoutStart": 1692122706187,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kornbluth 4.518",
+      "lockoutStart": 1692122712072,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Mirfak 0.216B",
+      "lockoutStart": 1692122978066,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Mirfak 2.216B",
+      "lockoutStart": 1692122992385,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Mirfak 0.216A",
+      "lockoutStart": 1692123097984,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Mirfak 4.216A",
+      "lockoutStart": 1692123104879,
       "lockoutTime": 3600000
     }
   ]

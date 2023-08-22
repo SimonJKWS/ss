@@ -1,10 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-
-namespace ssbot_6_cs {
+﻿namespace ssbot_6_cs {
     internal abstract class CombatAI {
         public abstract string name { get; }
         public BotInstance? bot;
@@ -21,7 +15,7 @@ namespace ssbot_6_cs {
         public float preferredRange = 300;
 
         public virtual void Start(BotInstance bot) { this.bot = bot; }
-        public abstract bool Update(bool allowMovement, out bool moved, float maxTargetRange = 2000);
+        public abstract bool Update(bool allowMovement, bool allowRotation, out bool moved, float maxTargetRange = 2000, Entity? priorityTarget = null);
 
         protected void GetPriorityTarget() {
             var targetEntity = bot!.entityList.GetEntityByID(priorityTargetId);
@@ -36,7 +30,7 @@ namespace ssbot_6_cs {
                 }
             }
             if(targetId == 0 || target == null) {
-                switch (targetMode) {
+                switch(targetMode) {
                     case TargetMode.Weakest:
                         target = bot!.entityList.GetWeakest(bot.entityList.viableTargets, maxTargetRange);
                         break;
@@ -64,24 +58,34 @@ namespace ssbot_6_cs {
         }
 
         protected void MarkEnemy() {
-            if (lastTargetId != target.id || markEnemyCooldown < Program.time) {
+            if(lastTargetId != target.id || markEnemyCooldown < Program.time) {
                 markEnemyCooldown = Program.time + 5000;
                 bot!.MarkAsEnemy();
             }
         }
     }
 
-    internal class CombatAI_Gunner : CombatAI {
+    internal class CombatAI_Gunner: CombatAI {
         public override string name => "Gunner";
+
+        private long launchMissileCooldown, openAmmoCooldown;
+
         public override void Start(BotInstance bot) {
             base.Start(bot);
+            bot.gameChat.onNewChatMessage += OnNewChatMessage;
         }
 
-        public override bool Update(bool allowMovement, out bool moved, float maxTargetRange = 2000) {
+        private void OnNewChatMessage(GameChat.ChatMessage message) {
+            if(message.message.Contains("Too far from target") || message.message.Contains("at maximum capacity")) {
+                launchMissileCooldown = Program.time + 5000;
+            }
+        }
+
+        public override bool Update(bool allowMovement, bool allowRotation, out bool moved, float maxTargetRange = 2000, Entity? priorityTarget = null) {
             moved = false;
-            target = null;
+            target = priorityTarget;
             // Priority target
-            GetPriorityTarget();
+            if(target == null) GetPriorityTarget();
             // Normal target
             if(target == null) GetTarget(maxTargetRange);
             // Unshoot
@@ -96,9 +100,15 @@ namespace ssbot_6_cs {
                 moved = true;
             }
 
+            bool selectedTarget = false;
             // Firing on ships
             if(!bot.weaponUsedThisFrame) {
-                var weaponItem = bot.inventory.GetItem(Program.MainWeapons);
+                var dist = bot.playerEntity.Distance(target);
+                var w = GetOptimalWeapon(dist);
+                if(w == null) {
+                    w = GetHighestDpsWeapon();
+                }
+                var weaponItem = bot.inventory.GetItem(w.name);
                 if(weaponItem == null) {
                     lastTargetId = targetId;
                     return false;
@@ -112,27 +122,48 @@ namespace ssbot_6_cs {
                     moved = true;
                 } else {
                     bot.SelectTarget(ref target);
-                    bot.Shoot(true);
-                    if(allowMovement) {
-                        if(bot.playerEntity.Distance(target) > 1200) { // Replace with weapon range
-                            bot.TryUseSpeedUp(target);
+                    selectedTarget = true;
+                    if(dist > w.range) { // Replace with weapon range
+                        //bot.TryUseSpeedUp(target);
+                        if(allowMovement) {
                             bot.Autopilot(ref target);
                             moved = true;
-                        } else {
-                            bot.StopShip();
+                        }
+                        bot.Shoot(false);
+                    } else {
+                        if(allowMovement) bot.StopShip();
+                        if(allowRotation) {
                             bot.RotateTowards(ref target);
-                            moved = true;
                         }
                     }
+                    if(dist < w.range * 1.1f) bot.Shoot(true);
                 }
             } else if(allowMovement) {
                 bot.StopShip();
+            }
+
+            if(Program.time > launchMissileCooldown && target.shield > 100000) {
+                launchMissileCooldown = Program.time + 1000;
+                if(!selectedTarget) {
+                    bot.SelectTarget(ref target);
+                    selectedTarget = true;
+                }
+                var missile = bot.inventory.GetItem(Program.MissileNames);
+                if(missile == null) {
+                    var ammoCrate = bot.inventory.GetItem(Program.MissileCrateNames);
+                    if(ammoCrate != null) {
+                        bot.inventory.UseItem(ammoCrate);
+                        openAmmoCooldown = Program.time + 5000;
+                    }
+                } else {
+                    bot.inventory.UseItem(missile);
+                }
             }
             lastTargetId = targetId;
             return true;
         }
     }
-    internal class CombatAI_FC : CombatAI {
+    internal class CombatAI_FC: CombatAI {
         public override string name => "FC";
         private long fighterCooldown;
         private bool hasFighters;
@@ -171,9 +202,9 @@ namespace ssbot_6_cs {
             }
         }
 
-        public override bool Update(bool allowMovement, out bool moved, float maxTargetRange = 2000) {
+        public override bool Update(bool allowMovement, bool allowRotation, out bool moved, float maxTargetRange = 2000, Entity? priorityTarget = null) {
             moved = false;
-            target = null;
+            target = priorityTarget;
             // Check fighter state
             if(Program.time > checkFightersCooldown && !bot.needRepair) {
                 checkFightersCooldown = Program.time + 5000;
@@ -193,17 +224,14 @@ namespace ssbot_6_cs {
                     }
                 }
 
-                if(totalFightersCurrent <= 4 && totalFightersSum > 6) {
-                    bot!.LogSpecial("Going to repair fighters");
-                    bot!.needRepair = true;
-                }else if(totalFightersSum <= 6 && destroyedFighters > 4) {
+                if(destroyedFighters > 4) {
                     bot!.LogSpecial("Going to repair fighters");
                     bot!.needRepair = true;
                 }
             }
 
             // Priority target
-            GetPriorityTarget();
+            if(target == null) GetPriorityTarget();
             // Normal target
             if(target == null) GetTarget(maxTargetRange);
 
@@ -269,7 +297,7 @@ namespace ssbot_6_cs {
                     }
                 }
             } else if(allowMovement) {
-                if(target != null && Vector2.Distance(bot.playerEntity.position, target.position) > 500) {
+                if(target != null && Vector2.Distance(bot.playerEntity.position, target.position) > 2000) {
                     bot.Autopilot(ref target);
                     moved = true;
                 } else bot.StopShip();
@@ -282,11 +310,11 @@ namespace ssbot_6_cs {
     internal class CombatAI_Sniper: CombatAI {
         public override string name => "Sniper";
 
-        public override bool Update(bool allowMovement, out bool moved, float maxTargetRange = 2000) {
+        public override bool Update(bool allowMovement, bool allowRotation, out bool moved, float maxTargetRange = 2000, Entity? priorityTarget = null) {
             moved = false;
-            target = null;
+            target = priorityTarget;
             // Priority target
-            GetPriorityTarget();
+            if(target == null) GetPriorityTarget();
             // Normal target
             if(target == null) GetTarget(maxTargetRange);
 
@@ -297,8 +325,11 @@ namespace ssbot_6_cs {
             }
 
             // Rotate towards target
-            if (allowMovement) {
+            if(allowMovement) {
                 bot!.StopSilent();
+                moved = true;
+            }
+            if(allowRotation) {
                 bot!.RotateTowards(ref target);
                 moved = true;
             }
@@ -306,7 +337,7 @@ namespace ssbot_6_cs {
             var weapon = GetOptimalWeapon(distance);
             if(weapon != null) {
                 bot.SelectWeapon(weapon.id);
-                if (distance < weapon.range)
+                if(distance < weapon.range)
                     bot.Shoot(true);
                 else
                     bot.Shoot(false);

@@ -12,7 +12,7 @@ namespace ssbot_6_cs {
             base.Update();
             bot!.ScoopLoot(5000, out var moved, true);
             if(bot.combatai == null) return;
-            bot.combatai!.Update(moved, out moved, 5000);
+            bot.combatai!.Update(moved, moved, out moved, 5000);
             if(!moved && !bot.IsAutopilotOn()) bot.StopShip();
         }
     }
