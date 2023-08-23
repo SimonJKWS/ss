@@ -1,3 +1,44 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "Vihara",
+      "lockoutStart": 1692686869945,
+      "lockoutTime": 252731000
+    },
+    {
+      "lockoutGalaxy": "Vihara Vaidya",
+      "lockoutStart": 1692687819120,
+      "lockoutTime": 251782000
+    },
+    {
+      "lockoutGalaxy": "Devalaya",
+      "lockoutStart": 1692688483807,
+      "lockoutTime": 251117000
+    },
+    {
+      "lockoutGalaxy": "Devalaya Deva",
+      "lockoutStart": 1692689894787,
+      "lockoutTime": 249706000
+    },
+    {
+      "lockoutGalaxy": "Devalaya Sahistha",
+      "lockoutStart": 1692691122176,
+      "lockoutTime": 248479000
+    },
+    {
+      "lockoutGalaxy": "Bila Zarkara",
+      "lockoutStart": 1692692685990,
+      "lockoutTime": 246915000
+    },
+    {
+      "lockoutGalaxy": "Akhara",
+      "lockoutStart": 1692693271918,
+      "lockoutTime": 246329000
+    },
+    {
+      "lockoutGalaxy": "Ancalagon's Lair",
+      "lockoutStart": 1692785888507,
+      "lockoutTime": 153714000
+    }
+  ]
 }

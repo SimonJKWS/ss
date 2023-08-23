@@ -1,39 +1,19 @@
 {
   "list": [
     {
-      "lockoutGalaxy": "DG Ioann Ziatoust 0.79A",
-      "lockoutStart": 1692530189127,
-      "lockoutTime": 3600000
+      "lockoutGalaxy": "Vihara",
+      "lockoutStart": 1692686869945,
+      "lockoutTime": 252731000
     },
     {
-      "lockoutGalaxy": "DG Ioann Ziatoust 3.79A",
-      "lockoutStart": 1692530269695,
-      "lockoutTime": 3600000
+      "lockoutGalaxy": "Vihara Sahvika",
+      "lockoutStart": 1692687467047,
+      "lockoutTime": 252134000
     },
     {
-      "lockoutGalaxy": "DG Parthibb 0.813",
-      "lockoutStart": 1692531154158,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Forgotten Girl 0.775",
-      "lockoutStart": 1692531697477,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Forgotten Girl 5.775",
-      "lockoutStart": 1692531883829,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Forgotten Girl 0.785A",
-      "lockoutStart": 1692532223897,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Forgotten Girl 3.785A",
-      "lockoutStart": 1692533111733,
-      "lockoutTime": 3600000000
+      "lockoutGalaxy": "Ancalagon's Lair",
+      "lockoutStart": 1692785888501,
+      "lockoutTime": 153714000
     }
   ]
 }

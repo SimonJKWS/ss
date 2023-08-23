@@ -24,10 +24,6 @@ namespace ssbot_6_cs {
             "Perilous Space", "Kalthi Depths", "Subspace Dimension" 
         };
 
-        public static readonly string[] DoNotAttackTeams = new string[] {
-            "Merchant Navy Seals", "Kalthi Armada"
-        };
-
         public struct DPSSuperitem {
             public string name;
             public bool mustFaceTarget;
@@ -36,18 +32,12 @@ namespace ssbot_6_cs {
             "Advanced Red Photon Asteroid Drill", "Capital Armageddon Laser Core", "Capital Armageddon Laser Prototype", "Hermes Fire Starter"
         };
         public static readonly string[] FighterNames = new string[] {
-            "Qokuji'qii", "Panther Kitten Fighter", "Cerberus Fighter", "Honey Striker", "Twisted Striker"
-        };
-        public static readonly string[] MissileNames = new string[] {
-            "Large MIRV Rocket"
-        };
-        public static readonly string[] MissileCrateNames = new string[] {
-            "Ammo Crate - Large MIRV Rocket"
+            "Qokuji'qii", "Panther Kitten Fighter", "Delquad Spawn", "Cerberus Fighter", "Honey Striker", "Twisted Striker", 
         };
         public static readonly DPSSuperitem[] DPSSuperitems = new DPSSuperitem[] {
             new(){ name = "Mini Mass Driver Device", mustFaceTarget = true },
         };
-        public static readonly string[] TorchNames = new string[] { "Radish Torch", "Nectar Torch", "Twisted Torch" };
+        public static readonly string[] TorchNames = new string[] { "Radish Torch", "Twisted Torch", "Nectar Torch" };
         public static readonly string[] DPEAuraNames = new string[] { "Commander's Enlightenment" };
         public static readonly string[] TravelAuraNames = new string[] { "Capital Ship Traveling Field 6" };
         public static readonly string[] FieldAmplifierNames = new string[] { "Amplified Field Amplification Device" };
@@ -55,13 +45,15 @@ namespace ssbot_6_cs {
         public static readonly string[] SelfTranswarpNames = new string[] { "?" };
         public static readonly string[] ShieldRegenTweakGenNames = new string[] { "Super Shield Service", "Shield Salvation Device" };
         public static readonly string[] AfterburnerTweakGenNames = new string[] { "Oilheart's Best Supersonic Afterburner" };
-
-        public static readonly string[] ElecTractors = new string[] { "Zeus' Energizing Beam" };
-        public static readonly string[] PullTractors = new string[] { "Flaming Snow Reign", "Hitchhiker Gamma" };
+        public static readonly string[] DoNotAttackTeams = new string[] { "" };
+        public static readonly string[] ElecTractors = new string[] { "Zeus' Energizing Beam", "Twisted Energizing Plasma Beam" };
+        public static readonly string[] PullTractors = new string[] { "Flaming Snow Reign" };
+        public static readonly string[] MissileNames = new string[] { "Large MIRV Rocket" };
+        public static readonly string[] MissileCrateNames = new string[] { "Ammo Crate - Large MIRV Rocket" };
 
         // Prospecting (Temp: "Perilous Space", "Kalthi Depths", "Subspace Dimension"
         public static readonly string[] ProspectableLayers = new string[] { 
-            "Earthforce Space", "Wild Space", "Kalthi Depths", "Subspace Dimension", "Perilous Space"
+            "Earthforce Space", "Wild Space",
         };
 
         public static readonly string[] SystemScanners = new string[] { "EDVAC Intensive Prospecting Scanner" };

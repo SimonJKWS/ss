@@ -1,264 +1,1089 @@
-===== 2EA397C8 =====
-Name: Hot Sun
-Team: 
-Type: EDEC
-Ship: 
-ID: 191A6
-Position: (-126.82277, -6.3792725)
-Distance: 494.92108
-Visible: True
-Tractored: False
-Irradiated: True
-===== 2EA3ACE8 =====
-Name: Hot Sun
-Team: 
-Type: EDEC
-Ship: 
-ID: 191A7
-Position: (173.77365, -72.442245)
-Distance: 288.7327
-Visible: True
-Tractored: False
-Irradiated: True
-===== 2EA37D60 =====
-Name: Hot Sun
-Team: 
-Type: EDEC
-Ship: 
-ID: 191A8
-Position: (14.638275, -164.15494)
-Distance: 461.29416
-Visible: True
-Tractored: False
-Irradiated: True
-===== 2EA372D0 =====
-Name: Hot Sun
-Team: 
-Type: EDEC
-Ship: 
-ID: 191A9
-Position: (-384.40286, -154.7824)
-Distance: 789.57623
-Visible: True
-Tractored: False
-Irradiated: True
-===== 2EA3D728 =====
-Name: Hot Sun
-Team: 
-Type: EDEC
-Ship: 
-ID: 191AA
-Position: (-471.9975, -57.267315)
-Distance: 839.38855
-Visible: True
-Tractored: False
-Irradiated: True
-===== 23C1B148 =====
+===== B0CFCA30 =====
 Name: 
 Team: 
-Type: EC18
+Type: 4FC4
 Ship: 
-ID: 191AB
-Position: (-393, 225)
-Distance: 732.6997
+ID: 7E6DBE2
+Position: (-1639.8715, 117.4069)
+Distance: 1637.2966
 Visible: True
 Tractored: False
 Irradiated: True
-===== 23C1CDF8 =====
-Name: 
-Team: 
-Type: EC18
-Ship: 
-ID: 191AC
-Position: (-393, 225)
-Distance: 732.6997
-Visible: True
-Tractored: False
-Irradiated: True
-===== 23C1B610 =====
-Name: 
-Team: 
-Type: EC18
-Ship: 
-ID: 191AD
-Position: (-393, 225)
-Distance: 732.6997
-Visible: True
-Tractored: False
-Irradiated: True
-===== 23C1EAA8 =====
-Name: 
-Team: 
-Type: EC18
-Ship: 
-ID: 191AE
-Position: (-393, 225)
-Distance: 732.6997
-Visible: True
-Tractored: False
-Irradiated: True
-===== 23C19960 =====
-Name: 
-Team: 
-Type: EC18
-Ship: 
-ID: 191AF
-Position: (0, 0)
-Distance: 375.71274
-Visible: True
-Tractored: False
-Irradiated: True
-===== 23C177E8 =====
-Name: 
-Team: 
-Type: EC18
-Ship: 
-ID: 191B0
-Position: (0, 0)
-Distance: 375.71274
-Visible: True
-Tractored: False
-Irradiated: True
-===== 23C1D788 =====
-Name: 
-Team: 
-Type: EC18
-Ship: 
-ID: 191B1
-Position: (0, 0)
-Distance: 375.71274
-Visible: True
-Tractored: False
-Irradiated: True
-===== 212EDFE0 =====
-Name: Wormhole to DG Lamat 3.367
+===== 7ABEE8F8 =====
+Name: Rift to Bila
 Team: 
 Type: 5EF8
 Ship: 
-ID: 191B5
-Position: (-249, -404)
-Distance: 817.36957
+ID: 31D44
+Position: (0, 0)
+Distance: 6.7748094
 Visible: True
 Tractored: False
 Irradiated: True
-===== 2A1E2B68 =====
-Name: Wormhole to DG Lamat 1.367
+===== A09B42E8 =====
+Name: Wormhole Layer 3
+Team: 
+Type: EC18
+Ship: 
+ID: 31D45
+Position: (0, 0)
+Distance: 6.7748094
+Visible: True
+Tractored: False
+Irradiated: True
+===== A09B6928 =====
+Name: Wormhole Layer 2
+Team: 
+Type: EC18
+Ship: 
+ID: 31D46
+Position: (0, 0)
+Distance: 6.7748094
+Visible: True
+Tractored: False
+Irradiated: True
+===== A09B4C78 =====
+Name: Wormhole Layer 1
+Team: 
+Type: EC18
+Ship: 
+ID: 31D47
+Position: (0, 0)
+Distance: 6.7748094
+Visible: True
+Tractored: False
+Irradiated: True
+===== A09B5F98 =====
+Name: Wormhole Particles
+Team: 
+Type: EC18
+Ship: 
+ID: 31D48
+Position: (0, 0)
+Distance: 6.7748094
+Visible: True
+Tractored: False
+Irradiated: True
+===== A09B6460 =====
+Name: 
+Team: 
+Type: EC18
+Ship: 
+ID: 31D49
+Position: (0, 0)
+Distance: 6.7748094
+Visible: True
+Tractored: False
+Irradiated: True
+===== A09B7780 =====
+Name: 
+Team: 
+Type: EC18
+Ship: 
+ID: 31D4A
+Position: (0, 0)
+Distance: 6.7748094
+Visible: True
+Tractored: False
+Irradiated: True
+===== A09B8110 =====
+Name: 
+Team: 
+Type: EC18
+Ship: 
+ID: 31D4B
+Position: (0, 0)
+Distance: 6.7748094
+Visible: True
+Tractored: False
+Irradiated: True
+===== A09B5140 =====
+Name: Subspace Background 4
+Team: 
+Type: EC18
+Ship: 
+ID: 31D4C
+Position: (0, 0)
+Distance: 6.7748094
+Visible: True
+Tractored: False
+Irradiated: True
+===== 7AD9B030 =====
+Name: Subspace Anomaly
+Team: 
+Type: EDEC
+Ship: 
+ID: 31D4D
+Position: (533.7575, -132.67606)
+Distance: 556.7041
+Visible: True
+Tractored: False
+Irradiated: True
+===== 7AD9FA20 =====
+Name: P.S.S. Coronae Moon
+Team: 
+Type: 63C0
+Ship: 
+ID: 31D4E
+Position: (788.53143, 242.57608)
+Distance: 831.25323
+Visible: False
+Tractored: False
+Irradiated: True
+===== 7B85A668 =====
+Name: P.S.S. Coronae
+Team: 
+Type: 6FCC
+Ship: 
+ID: 31D4F
+Position: (788.53143, 242.57608)
+Distance: 831.25323
+Visible: True
+Tractored: False
+Irradiated: True
+===== 7AD9DFB8 =====
+Name: P.S.S. Heliosoleta
+Team: 
+Type: 63C0
+Ship: 
+ID: 31D50
+Position: (-1433.6646, -441.14154)
+Distance: 1493.7533
+Visible: True
+Tractored: False
+Irradiated: True
+===== 7AD9DA70 =====
+Name: Wormhole Moon
+Team: 
+Type: 63C0
+Ship: 
+ID: 31D51
+Position: (-1095.4623, 1024.6766)
+Distance: 1494.6285
+Visible: False
+Tractored: False
+Irradiated: True
+===== 7ABEF208 =====
+Name: Wormhole to Sthiti Ekam
 Team: 
 Type: 5EF8
 Ship: 
-ID: 191C4
-Position: (426, 260)
-Distance: 129.59601
+ID: 31D52
+Position: (-1095.4623, 1024.6766)
+Distance: 1494.6285
 Visible: True
 Tractored: False
 Irradiated: True
-===== 23C1C930 =====
-Name: 
+===== A09B85D8 =====
+Name: Background Cloud
 Team: 
 Type: EC18
 Ship: 
-ID: 843E277
-Position: (319, 152)
-Distance: 22.745226
+ID: 31D53
+Position: (0, 0)
+Distance: 6.7748094
 Visible: True
 Tractored: False
 Irradiated: True
-===== 23C1A2F0 =====
-Name: 
+===== 7ADA1F18 =====
+Name: Subspace Anomaly
+Team: 
+Type: EDEC
+Ship: 
+ID: 31D54
+Position: (1734.3683, -233.3806)
+Distance: 1756.7705
+Visible: True
+Tractored: False
+Irradiated: True
+===== A09B8AA0 =====
+Name: Asteroids 1
 Team: 
 Type: EC18
 Ship: 
-ID: 84057B5
-Position: (337, 165)
-Distance: 0.60178393
+ID: 31D55
+Position: (0, 0)
+Distance: 6.7748094
 Visible: True
 Tractored: False
 Irradiated: True
-===== 23C1EF70 =====
-Name: 
+===== A09B72B8 =====
+Name: Asteroids 2
 Team: 
 Type: EC18
 Ship: 
-ID: 85DA4BA
-Position: (337, 165)
-Distance: 0.60178393
+ID: 31D56
+Position: (0, 0)
+Distance: 6.7748094
 Visible: True
 Tractored: False
 Irradiated: True
-===== 2F40AE90 =====
-Name: CB213 (Pipe Blocker)
+===== 7AD9FF68 =====
+Name: 
+Team: 
+Type: 4FC4
+Ship: 
+ID: 3CA17C
+Position: (-1532.8641, -350.9095)
+Distance: 1566.0945
+Visible: True
+Tractored: False
+Irradiated: True
+===== AF94F690 =====
+Name: CB104 (Torment)
 Team: Trawlers
 Type: 7DB8
-Ship: Mordred
-ID: 8B5D35C
-Position: (319.0964, 152.95047)
-Distance: 22.113585
+Ship: Rosmarinus+
+ID: 9088F12
+Position: (-54, -39)
+Distance: 61.69675
 Visible: True
 Tractored: False
 Irradiated: False
-===== 21039150 =====
-Name: WB415 (Pipe Blocker)
-Team: Trawlers
+===== AF9550D8 =====
+Name: Constable Mark Whaleson
+Team: Alien Defense Alliance
 Type: 7DB8
-Ship: Qokuji'qi
-ID: 8BD1D4A
-Position: (304, 150)
-Distance: 36.727962
+Ship: Constable
+ID: 3D1581
+Position: (-1162.5415, -1344.4694)
+Distance: 1773.4865
 Visible: True
 Tractored: False
 Irradiated: False
-===== 2DD2D420 =====
-Name: Panther Kitten Fighter
-Team: Trawlers
+===== AF955AE0 =====
+Name: Constable M. Archer
+Team: Alien Defense Alliance
 Type: 7DB8
-Ship: Panther Kitten
-ID: 84AD3F6
-Position: (264.31146, 535.75543)
-Distance: 377.34677
+Ship: Constable
+ID: 3D1583
+Position: (-214.50354, -323.86066)
+Distance: 385.3319
 Visible: True
 Tractored: False
 Irradiated: False
-===== 21039B58 =====
-Name: Panther Kitten Fighter
+===== 7ADA04B0 =====
+Name: 
+Team: 
+Type: 4FC4
+Ship: 
+ID: 3E3F87
+Position: (-797.3234, 1332.6299)
+Distance: 1548.92
+Visible: True
+Tractored: False
+Irradiated: True
+===== 7AD9CA98 =====
+Name: 
+Team: 
+Type: 4FC4
+Ship: 
+ID: 7DA17AE
+Position: (1500.2247, -207.48466)
+Distance: 1521.2742
+Visible: True
+Tractored: False
+Irradiated: True
+===== 7ADA0F40 =====
+Name: 
+Team: 
+Type: 4FC4
+Ship: 
+ID: 7DAB0C5
+Position: (881.9673, -1190.6342)
+Distance: 1486.2687
+Visible: True
+Tractored: False
+Irradiated: True
+===== 7ADA2460 =====
+Name: 
+Team: 
+Type: 4FC4
+Ship: 
+ID: 7DAFFAC
+Position: (1379.019, 844.8573)
+Distance: 1622.6514
+Visible: True
+Tractored: False
+Irradiated: True
+===== 7ADA29A8 =====
+Name: 
+Team: 
+Type: 4FC4
+Ship: 
+ID: 7DB346A
+Position: (-308.547, -1318.3799)
+Distance: 1353.1302
+Visible: True
+Tractored: False
+Irradiated: True
+===== 7AD9E500 =====
+Name: 
+Team: 
+Type: 4FC4
+Ship: 
+ID: 7DB98D4
+Position: (1264.5463, 795.0318)
+Distance: 1499.0648
+Visible: True
+Tractored: False
+Irradiated: True
+===== 7AD9CFE0 =====
+Name: 
+Team: 
+Type: 4FC4
+Ship: 
+ID: 7DCD5F5
+Position: (1629.989, 78.46142)
+Distance: 1638.5791
+Visible: True
+Tractored: False
+Irradiated: True
+===== 7AD9D528 =====
+Name: 
+Team: 
+Type: 4FC4
+Ship: 
+ID: 7DD513A
+Position: (1487.1467, -138.19206)
+Distance: 1500.3282
+Visible: True
+Tractored: False
+Irradiated: True
+===== 7AD9EF90 =====
+Name: 
+Team: 
+Type: 4FC4
+Ship: 
+ID: 7DE5310
+Position: (-1449.4246, 668.9511)
+Distance: 1589.95
+Visible: True
+Tractored: False
+Irradiated: True
+===== 7ADA09F8 =====
+Name: 
+Team: 
+Type: 4FC4
+Ship: 
+ID: 7DF5C7C
+Position: (1342.7368, -874.42896)
+Distance: 1608.3782
+Visible: True
+Tractored: False
+Irradiated: True
+===== 7AD9F4D8 =====
+Name: 
+Team: 
+Type: 4FC4
+Ship: 
+ID: 7DF83DB
+Position: (-792.17975, 1144.104)
+Distance: 1387.2161
+Visible: True
+Tractored: False
+Irradiated: True
+===== 4B473DD8 =====
+Name: 
+Team: 
+Type: 4FC4
+Ship: 
+ID: 7E00D6A
+Position: (1608.2883, 255.10698)
+Distance: 1634.951
+Visible: True
+Tractored: False
+Irradiated: True
+===== 4B470E50 =====
+Name: 
+Team: 
+Type: 4FC4
+Ship: 
+ID: 7E098C9
+Position: (538.6381, 1338.526)
+Distance: 1444.7546
+Visible: True
+Tractored: False
+Irradiated: True
+===== 4B476818 =====
+Name: 
+Team: 
+Type: 4FC4
+Ship: 
+ID: 7E169D4
+Position: (-84.84912, 1486.7383)
+Distance: 1488.1261
+Visible: True
+Tractored: False
+Irradiated: True
+===== 4B4777F0 =====
+Name: 
+Team: 
+Type: 4FC4
+Ship: 
+ID: 7E179AD
+Position: (1022.89465, 950.9083)
+Distance: 1401.1129
+Visible: True
+Tractored: False
+Irradiated: True
+===== 4B4718E0 =====
+Name: 
+Team: 
+Type: 4FC4
+Ship: 
+ID: 7E365FB
+Position: (1458.7653, -24.343426)
+Distance: 1465.7207
+Visible: True
+Tractored: False
+Irradiated: True
+===== 4B472370 =====
+Name: 
+Team: 
+Type: 4FC4
+Ship: 
+ID: 7E44646
+Position: (-1361.6227, -701.72205)
+Distance: 1526.1213
+Visible: True
+Tractored: False
+Irradiated: True
+===== AF951EB0 =====
+Name: TB167 (Morphine)
 Team: Trawlers
 Type: 7DB8
-Ship: Panther Kitten
-ID: 2ABFB5
-Position: (106.22235, -100.22292)
-Distance: 352.15637
+Ship: Super Phunka
+ID: 9092552
+Position: (343, 26.05811)
+Distance: 350.66296
 Visible: True
 Tractored: False
 Irradiated: False
-===== 2F408670 =====
-Name: WB411 (Pipe Blocker)
+===== 4B4752F8 =====
+Name: 
+Team: 
+Type: 4FC4
+Ship: 
+ID: 7E5007B
+Position: (-484.50766, -1460.304)
+Distance: 1537.1029
+Visible: True
+Tractored: False
+Irradiated: True
+===== 4B477D38 =====
+Name: 
+Team: 
+Type: 4FC4
+Ship: 
+ID: 7E6F6ED
+Position: (1370.183, -641.72235)
+Distance: 1519.402
+Visible: True
+Tractored: False
+Irradiated: True
+===== B0CFD4C0 =====
+Name: 
+Team: 
+Type: 4FC4
+Ship: 
+ID: 7EE9AEC
+Position: (115.29824, 1424.6921)
+Distance: 1429.2487
+Visible: True
+Tractored: False
+Irradiated: True
+===== 4B476D60 =====
+Name: 
+Team: 
+Type: 4FC4
+Ship: 
+ID: 7E729AE
+Position: (-611.3113, -1404.6808)
+Distance: 1529.8679
+Visible: True
+Tractored: False
+Irradiated: True
+===== 4B478280 =====
+Name: 
+Team: 
+Type: 4FC4
+Ship: 
+ID: 7E9442E
+Position: (1412.8281, -765.00354)
+Distance: 1612.8937
+Visible: True
+Tractored: False
+Irradiated: True
+===== 4B472E00 =====
+Name: 
+Team: 
+Type: 4FC4
+Ship: 
+ID: 7E97C74
+Position: (969.578, 1138.4197)
+Distance: 1499.23
+Visible: True
+Tractored: False
+Irradiated: True
+===== A09B6DF0 =====
+Name: 
+Team: 
+Type: 55B8
+Ship: 
+ID: 7E8E21F
+Position: (-6.742241, 0.6634983)
+Distance: 0
+Visible: True
+Tractored: False
+Irradiated: True
+===== 4B475840 =====
+Name: 
+Team: 
+Type: 4FC4
+Ship: 
+ID: 7EA1048
+Position: (-1387.1001, 631.4686)
+Distance: 1517.6637
+Visible: True
+Tractored: False
+Irradiated: True
+===== 4B475D88 =====
+Name: 
+Team: 
+Type: 4FC4
+Ship: 
+ID: 7EB9199
+Position: (914.9706, -1079.1592)
+Distance: 1419.7083
+Visible: True
+Tractored: False
+Irradiated: True
+===== 4B4762D0 =====
+Name: 
+Team: 
+Type: 4FC4
+Ship: 
+ID: 7EBF11C
+Position: (1348.8849, 626.6107)
+Distance: 1493.1627
+Visible: True
+Tractored: False
+Irradiated: True
+===== B0CFDF50 =====
+Name: 
+Team: 
+Type: 4FC4
+Ship: 
+ID: 7DC36F1
+Position: (1393.7645, -204.2761)
+Distance: 1415.4219
+Visible: True
+Tractored: False
+Irradiated: True
+===== AF950098 =====
+Name: CB94 (Torment)
 Team: Trawlers
 Type: 7DB8
-Ship: Qokuji'qi
-ID: 8DE6BD4
-Position: (304.66208, 148.7562)
-Distance: 36.68097
+Ship: Rosmarinus+
+ID: 8F7BA2A
+Position: (521.34937, 139.32059)
+Distance: 545.99133
 Visible: True
 Tractored: False
 Irradiated: False
-===== 2F405448 =====
-Name: CB494 (Pipe Blocker)
+===== B2D99A78 =====
+Name: 
+Team: 
+Type: 4FC4
+Ship: 
+ID: 7ED2FBC
+Position: (1072.5074, 1038.2719)
+Distance: 1497.1343
+Visible: True
+Tractored: False
+Irradiated: True
+===== AF94C468 =====
+Name: Sedative
 Team: Trawlers
 Type: 7DB8
-Ship: Mordred
-ID: 8BF18D1
-Position: (324, 128)
-Distance: 39.812416
+Ship: Bhisajayu
+ID: 9105520
+Position: (-8, 0)
+Distance: 1.4220365
 Visible: True
 Tractored: False
 Irradiated: False
-===== 21737AD0 =====
-Name: Panther Kitten Fighter
+===== B2D98558 =====
+Name: 
+Team: 
+Type: 4FC4
+Ship: 
+ID: 7EE4484
+Position: (365.79544, -1511.1445)
+Distance: 1557.0317
+Visible: True
+Tractored: False
+Irradiated: True
+===== B2D98010 =====
+Name: 
+Team: 
+Type: 4FC4
+Ship: 
+ID: 7EEC460
+Position: (1073.2533, 880.93115)
+Distance: 1393.2915
+Visible: True
+Tractored: False
+Irradiated: True
+===== B2D99530 =====
+Name: 
+Team: 
+Type: 4FC4
+Ship: 
+ID: 7F02C45
+Position: (223.35095, -1455.7471)
+Distance: 1474.4744
+Visible: True
+Tractored: False
+Irradiated: True
+===== B2D98FE8 =====
+Name: 
+Team: 
+Type: 4FC4
+Ship: 
+ID: 7F125DB
+Position: (1390.1503, 828.4388)
+Distance: 1623.7366
+Visible: True
+Tractored: False
+Irradiated: True
+===== B2D97038 =====
+Name: 
+Team: 
+Type: 4FC4
+Ship: 
+ID: 7F19F3B
+Position: (1508.4456, -192.67189)
+Distance: 1527.4725
+Visible: True
+Tractored: False
+Irradiated: True
+===== B2D99FC0 =====
+Name: 
+Team: 
+Type: 4FC4
+Ship: 
+ID: 7F21F31
+Position: (1163.0942, -774.7852)
+Distance: 1403.5092
+Visible: True
+Tractored: False
+Irradiated: True
+===== B2D97AC8 =====
+Name: 
+Team: 
+Type: 4FC4
+Ship: 
+ID: 7F22C21
+Position: (-1317.9316, -880.85077)
+Distance: 1579.9637
+Visible: True
+Tractored: False
+Irradiated: True
+===== B2D9A508 =====
+Name: 
+Team: 
+Type: 4FC4
+Ship: 
+ID: 7F2949A
+Position: (-1556.1396, 147.3937)
+Distance: 1556.3297
+Visible: True
+Tractored: False
+Irradiated: True
+===== A09B7C48 =====
+Name: 
+Team: 
+Type: 55B8
+Ship: 
+ID: 7F6C738
+Position: (-8, 0)
+Distance: 1.4220365
+Visible: True
+Tractored: False
+Irradiated: True
+===== A09B3E20 =====
+Name: 
+Team: 
+Type: 55B8
+Ship: 
+ID: 7F5FA5F
+Position: (62.004406, -4.0832505)
+Distance: 68.910324
+Visible: True
+Tractored: False
+Irradiated: True
+===== 1F752038 =====
+Name: 
+Team: 
+Type: 4FC4
+Ship: 
+ID: 7F2C425
+Position: (1418.3308, -717.5564)
+Distance: 1595.8298
+Visible: True
+Tractored: False
+Irradiated: True
+===== 1F74FB40 =====
+Name: 
+Team: 
+Type: 4FC4
+Ship: 
+ID: 7F2E604
+Position: (8.33533, 1349.9766)
+Distance: 1349.3973
+Visible: True
+Tractored: False
+Irradiated: True
+===== AF94EC88 =====
+Name: cubiq
 Team: Trawlers
 Type: 7DB8
-Ship: Panther Kitten
-ID: 83DB523
-Position: (23.089155, 26.053417)
-Distance: 343.76083
+Ship: Kalthi Armored Deployer
+ID: 89E4FCA
+Position: (57.74951, -4.617772)
+Distance: 64.707634
 Visible: True
 Tractored: False
 Irradiated: False
+===== 1F752AC8 =====
+Name: 
+Team: 
+Type: 4FC4
+Ship: 
+ID: 7F3B941
+Position: (864.2801, -1103.8304)
+Distance: 1406.6224
+Visible: True
+Tractored: False
+Irradiated: True
+===== 1F7505D0 =====
+Name: 
+Team: 
+Type: 4FC4
+Ship: 
+ID: 7F41A97
+Position: (-468.11758, -1528.3434)
+Distance: 1597.1002
+Visible: True
+Tractored: False
+Irradiated: True
+===== 1F750B18 =====
+Name: 
+Team: 
+Type: 4FC4
+Ship: 
+ID: 7F5B80E
+Position: (-563.0014, 1439.0839)
+Distance: 1542.2313
+Visible: True
+Tractored: False
+Irradiated: True
+===== 1F751060 =====
+Name: 
+Team: 
+Type: 4FC4
+Ship: 
+ID: 7F5DF39
+Position: (648.2569, -1330.8533)
+Distance: 1483.9004
+Visible: True
+Tractored: False
+Irradiated: True
+===== 1F7515A8 =====
+Name: 
+Team: 
+Type: 4FC4
+Ship: 
+ID: 7F68591
+Position: (-373.79028, -1440.5342)
+Distance: 1487.2037
+Visible: True
+Tractored: False
+Irradiated: True
+===== B0CFE9E0 =====
+Name: 
+Team: 
+Type: 4FC4
+Ship: 
+ID: 8159E55
+Position: (-1360.5824, -403.22482)
+Distance: 1412.8019
+Visible: True
+Tractored: False
+Irradiated: True
+===== B0CFF9B8 =====
+Name: 
+Team: 
+Type: 4FC4
+Ship: 
+ID: 8160DBB
+Position: (-1578.4678, -255.14674)
+Distance: 1592.4071
+Visible: True
+Tractored: False
+Irradiated: True
+===== A09B98F8 =====
+Name: 
+Team: 
+Type: 55B8
+Ship: 
+ID: 7DB971D
+Position: (57.74951, -4.617772)
+Distance: 64.707634
+Visible: True
+Tractored: False
+Irradiated: True
+===== B0CFA538 =====
+Name: 
+Team: 
+Type: 4FC4
+Ship: 
+ID: 7EAE611
+Position: (95.264336, 1377.1227)
+Distance: 1380.2338
+Visible: True
+Tractored: False
+Irradiated: True
+===== AF9528B8 =====
+Name: Ice Lake
+Team: Trawlers
+Type: 7DB8
+Ship: Twisted Honey
+ID: 901E73A
+Position: (73, -4)
+Distance: 79.878494
+Visible: True
+Tractored: False
+Irradiated: False
+===== B0CF8040 =====
+Name: 
+Team: 
+Type: 4FC4
+Ship: 
+ID: 7E38156
+Position: (930.1515, -1084.4016)
+Distance: 1433.5746
+Visible: True
+Tractored: False
+Irradiated: True
+===== B0CFB510 =====
+Name: 
+Team: 
+Type: 4FC4
+Ship: 
+ID: 7F1BB47
+Position: (1021.54913, -1212.5519)
+Distance: 1590.3693
+Visible: True
+Tractored: False
+Irradiated: True
+===== AF94BA60 =====
+Name: Firing Augmenter
+Team: Trawlers
+Type: 7DB8
+Ship: Earthforce Dreadnought
+ID: 8266C8D
+Position: (-5, 0)
+Distance: 1.864305
+Visible: True
+Tractored: False
+Irradiated: False
+===== AF9514A8 =====
+Name: CB876 (Paracetamol)
+Team: Trawlers
+Type: 7DB8
+Ship: The Hanged Man
+ID: D8174
+Position: (251.49968, 339.17166)
+Distance: 425.76596
+Visible: True
+Tractored: False
+Irradiated: False
+===== B0CF8AD0 =====
+Name: 
+Team: 
+Type: 4FC4
+Ship: 
+ID: 7F2DEA8
+Position: (-44.65529, -1394.3464)
+Distance: 1395.525
+Visible: True
+Tractored: False
+Irradiated: True
+===== AF94CE70 =====
+Name: Curse
+Team: Trawlers
+Type: 7DB8
+Ship: Bhisajayu
+ID: 8F4ABC7
+Position: (62.004406, -4.0832505)
+Distance: 68.910324
+Visible: True
+Tractored: False
+Irradiated: False
+===== B0CFBA58 =====
+Name: 
+Team: 
+Type: 4FC4
+Ship: 
+ID: 7D9ECCB
+Position: (458.75177, -1410.1221)
+Distance: 1485.5977
+Visible: True
+Tractored: False
+Irradiated: True
+===== AF94E280 =====
+Name: Morphine
+Team: Trawlers
+Type: 7DB8
+Ship: Voulge
+ID: 909F6AA
+Position: (-12, 0)
+Distance: 5.2994585
+Visible: True
+Tractored: True
+Irradiated: False
+===== B0CFAFC8 =====
+Name: 
+Team: 
+Type: 7EF4
+Ship: 
+ID: 7E8A8F6
+Position: (-9, 0)
+Distance: 2.353233
+Visible: True
+Tractored: False
+Irradiated: True
+===== AF9532C0 =====
+Name: CB909 (Paracetamol)
+Team: Trawlers
+Type: 7DB8
+Ship: Lion
+ID: 8DCB5A9
+Position: (377.66528, -120.15358)
+Distance: 402.94656
+Visible: True
+Tractored: False
+Irradiated: False
+===== A09B9430 =====
+Name: 
+Team: 
+Type: 55B8
+Ship: 
+ID: 7F3A88C
+Position: (-12, 0)
+Distance: 5.2994585
+Visible: True
+Tractored: False
+Irradiated: True
+===== B0CF9018 =====
+Name: 
+Team: 
+Type: 4FC4
+Ship: 
+ID: 7E002CC
+Position: (-1360.909, 717.2729)
+Distance: 1532.0891
+Visible: True
+Tractored: False
+Irradiated: True
+===== B0CF8588 =====
+Name: 
+Team: 
+Type: 4FC4
+Ship: 
+ID: 7F20201
+Position: (1331.7234, -814.20197)
+Distance: 1567.0022
+Visible: True
+Tractored: False
+Irradiated: True
+===== AF953CC8 =====
+Name: CB895 (Paracetamol)
+Team: Trawlers
+Type: 7DB8
+Ship: Lion
+ID: 8DBDE0B
+Position: (-151.30252, -198.33894)
+Distance: 245.96675
+Visible: True
+Tractored: False
+Irradiated: False
+===== AF9546D0 =====
+Name: CB878 (Ice Lake)
+Team: Trawlers
+Type: 7DB8
+Ship: Paxian Battle Frigate
+ID: 909220F
+Position: (272.03085, -241)
+Distance: 368.9386
+Visible: True
+Tractored: False
+Irradiated: False
+===== AF94B058 =====
+Name: Paracetamol
+Team: Trawlers
+Type: 7DB8
+Ship: Vaziayu
+ID: 8E07C9E
+Position: (115.20324, 20.307718)
+Distance: 123.51759
+Visible: True
+Tractored: False
+Irradiated: False
+===== A09B47B0 =====
+Name: 
+Team: 
+Type: 55B8
+Ship: 
+ID: 8155D2A
+Position: (115.20324, 20.307718)
+Distance: 123.51759
+Visible: True
+Tractored: False
+Irradiated: True
+===== AF9578F8 =====
+Name: CB94 (Ice Lake)
+Team: Trawlers
+Type: 7DB8
+Ship: Paxian Battle Frigate
+ID: 8FF9BC4
+Position: (292, 217.02441)
+Distance: 368.86172
+Visible: True
+Tractored: False
+Irradiated: False
+===== AF9564E8 =====
+Name: GeorgOhm
+Team: Trawlers
+Type: 7DB8
+Ship: Kalthi Wrathful Commander
+ID: 8A26975
+Position: (-3.2121313, -0.5534303)
+Distance: 3.7339776
+Visible: True
+Tractored: False
+Irradiated: False
+===== B0CF9560 =====
+Name: 
+Team: 
+Type: 4FC4
+Ship: 
+ID: 7E1614A
+Position: (523.01135, -1351.9418)
+Distance: 1452.6458
+Visible: True
+Tractored: False
+Irradiated: True

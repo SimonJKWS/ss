@@ -1,3 +1,14 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "Vihara",
+      "lockoutStart": 1692686869945,
+      "lockoutTime": 252731000
+    },
+    {
+      "lockoutGalaxy": "Vihara Sahvika",
+      "lockoutStart": 1692687467047,
+      "lockoutTime": 252134000
+    }
+  ]
 }
