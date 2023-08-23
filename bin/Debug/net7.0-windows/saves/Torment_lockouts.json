@@ -1,3 +1,24 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "Kidd's Hideaway",
+      "lockoutStart": 1692817407903,
+      "lockoutTime": 122193000
+    },
+    {
+      "lockoutGalaxy": "Red Photon Research Complex",
+      "lockoutStart": 1692817751555,
+      "lockoutTime": 121849000
+    },
+    {
+      "lockoutGalaxy": "Morgan",
+      "lockoutStart": 1692818419346,
+      "lockoutTime": 34781000
+    },
+    {
+      "lockoutGalaxy": "Kalos Anthos",
+      "lockoutStart": 1692818512099,
+      "lockoutTime": 121089000
+    }
+  ]
 }

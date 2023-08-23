@@ -14,6 +14,26 @@
       "lockoutGalaxy": "Ancalagon's Lair",
       "lockoutStart": 1692785888501,
       "lockoutTime": 153714000
+    },
+    {
+      "lockoutGalaxy": "Levasseur",
+      "lockoutStart": 1692818364507,
+      "lockoutTime": 34836000
+    },
+    {
+      "lockoutGalaxy": "Morgan",
+      "lockoutStart": 1692818419315,
+      "lockoutTime": 34781000
+    },
+    {
+      "lockoutGalaxy": "Kalos Anthos",
+      "lockoutStart": 1692818512099,
+      "lockoutTime": 121089000
+    },
+    {
+      "lockoutGalaxy": "Drake",
+      "lockoutStart": 1692818982388,
+      "lockoutTime": 120618000
     }
   ]
 }

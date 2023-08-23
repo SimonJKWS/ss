@@ -4,6 +4,101 @@
       "lockoutGalaxy": "DG Bernott 6.112A",
       "lockoutStart": 1691481740705,
       "lockoutTime": 248260000000
+    },
+    {
+      "lockoutGalaxy": "DG Oscar IV 0.412B",
+      "lockoutStart": 1692823434413,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Oscar IV 3.412B",
+      "lockoutStart": 1692823444300,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Oscar IV 0.412A",
+      "lockoutStart": 1692823517763,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Oscar IV 3.412A",
+      "lockoutStart": 1692823520939,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Oscar IV 8.412",
+      "lockoutStart": 1692823520959,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Brachium 0.145",
+      "lockoutStart": 1692823778255,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Brachium 5.145",
+      "lockoutStart": 1692823779063,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tomkyns 0.119",
+      "lockoutStart": 1692823972296,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tomkyns 3.119",
+      "lockoutStart": 1692823984651,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Corvus 0.332A",
+      "lockoutStart": 1692824201647,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Corvus 2.332A",
+      "lockoutStart": 1692824226692,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Corvus 12.332",
+      "lockoutStart": 1692824226710,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ruchba 0.63",
+      "lockoutStart": 1692824432855,
+      "lockoutTime": 115168000
+    },
+    {
+      "lockoutGalaxy": "DG Ruchba 4.63",
+      "lockoutStart": 1692824432861,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Demar 9.428",
+      "lockoutStart": 1692824826927,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Galvan 2.161A",
+      "lockoutStart": 1692825045816,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Galvan 5.161B",
+      "lockoutStart": 1692825323082,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Galvan 10.161",
+      "lockoutStart": 1692825323094,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Aisi 2.320C",
+      "lockoutStart": 1692825486965,
+      "lockoutTime": 3600000
     }
   ]
 }

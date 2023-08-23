@@ -58,8 +58,8 @@
         public void Update(bool discard = false) {
             lock(updateLock) {
                 this.newMessages.Clear();
-                nint start = memory.Read<int>(memory.chatMessageListBegin.finalAddress);
-                nint end = memory.Read<int>(memory.chatMessageListEnd.finalAddress);
+                nint start = (nint)memory.Read<uint>(memory.chatMessageListBegin.finalAddress);
+                nint end = (nint)memory.Read<uint>(memory.chatMessageListEnd.finalAddress);
                 start += (this.totalMessages * Memory.Offsets.chat_messageSize);
 
                 int totalToRead = (int)((end - start) / Memory.Offsets.chat_messageSize);
