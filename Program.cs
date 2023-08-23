@@ -23,6 +23,7 @@ namespace ssbot_6_cs {
         public static readonly string[] P2PLayers = new string[] { 
             "Perilous Space", "Kalthi Depths", "Subspace Dimension" 
         };
+        public static readonly string[] DoNotAttackTeams = new string[] { "Kalthi Armada" };
 
         public struct DPSSuperitem {
             public string name;
@@ -45,7 +46,6 @@ namespace ssbot_6_cs {
         public static readonly string[] SelfTranswarpNames = new string[] { "?" };
         public static readonly string[] ShieldRegenTweakGenNames = new string[] { "Super Shield Service", "Shield Salvation Device" };
         public static readonly string[] AfterburnerTweakGenNames = new string[] { "Oilheart's Best Supersonic Afterburner" };
-        public static readonly string[] DoNotAttackTeams = new string[] { "" };
         public static readonly string[] ElecTractors = new string[] { "Zeus' Energizing Beam", "Twisted Energizing Plasma Beam" };
         public static readonly string[] PullTractors = new string[] { "Flaming Snow Reign" };
         public static readonly string[] MissileNames = new string[] { "Large MIRV Rocket" };

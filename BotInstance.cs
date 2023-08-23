@@ -477,24 +477,26 @@ namespace ssbot_6_cs {
                 var p2p = msg.message.Contains("You must upgrade your account");
                 if(isp2p && p2p) isp2p = false;
                 var targetEntity = GetSelectedTargetEntity();
-                var dist = Vector2.Distance(playerEntity.position, targetEntity!.position);
-                if(targetEntity != null && targetEntity.type == Entity.EntityTypes.wormhole && dist < 1000) {
-                    var galName = UniverseMap.GetGalaxyNameFromWormhole(targetEntity!.name!);
-                    if(!inaccessibleGalaxies.Contains(galName)) {
-                        inaccessibleGalaxies.Add(galName);
-                    } else {
-                        LogError("Possible error with pathing");
+                if(targetEntity != null) {
+                    var dist = Vector2.Distance(playerEntity.position, targetEntity!.position);
+                    if(targetEntity.type == Entity.EntityTypes.wormhole && dist < 1000) {
+                        var galName = UniverseMap.GetGalaxyNameFromWormhole(targetEntity!.name!);
+                        if(!inaccessibleGalaxies.Contains(galName)) {
+                            inaccessibleGalaxies.Add(galName);
+                        } else {
+                            LogError("Possible error with pathing");
+                        }
+                        var targetGal = UniverseMap.GetGalaxyByName(galName);
+                        if(targetGal != null && !w4 && targetGal.requirements == "") {
+                            targetGal.requirements = msg.message;
+                            UniverseMap.Save();
+                        }
+                        // Repath
+                        if(currentPath?.isValid ?? false) {
+                            currentPath = UniverseMap.GetPath(currentLocation!, currentPath.GetLastNode(), inaccessibleGalaxies);
+                        }
+                        onCannotJump?.Invoke(targetEntity?.name ?? "", msg.message);
                     }
-                    var targetGal = UniverseMap.GetGalaxyByName(galName);
-                    if(targetGal != null && !w4 && targetGal.requirements == "") {
-                        targetGal.requirements = msg.message;
-                        UniverseMap.Save();
-                    }
-                    // Repath
-                    if(currentPath?.isValid ?? false) {
-                        currentPath = UniverseMap.GetPath(currentLocation!, currentPath.GetLastNode(), inaccessibleGalaxies);
-                    }
-                    onCannotJump?.Invoke(targetEntity?.name ?? "", msg.message);
                 }
             } else if(Program.time > tractorCheckCooldown && msg.tab == "Event" && ai is not AI_Assist && msg.message.Contains("equip your tractor")) {
                 tractorCheckCooldown = Program.time + 30000;
