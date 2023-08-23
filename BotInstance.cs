@@ -1311,6 +1311,7 @@ namespace ssbot_6_cs {
             updateWindowNameCooldown = Program.time + 1000;
             string str = (loginState == LoginState.InGame) ? playerEntity.name : name;
             if(lockToPositionToggle) str += " [P]";
+            if(scoopDrones) str += " [SD]";
 
             SetWindowText(hWindow, str);
         }
@@ -1435,7 +1436,9 @@ namespace ssbot_6_cs {
                         }
                     }
 
+                    // Scoop drones
                     if(scoopDrones) {
+                        LogAction("Scooping drones");
                         var ownDrones = entityList.GetOwnTempDrones();
                         if(ownDrones.Count == 0) scoopDrones = false;
                         else {

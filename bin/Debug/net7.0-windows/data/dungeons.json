@@ -25761,5 +25761,40 @@
     "depth": 13,
     "isFullyExplored": false,
     "levels": []
+  },
+  {
+    "name": "DG Haihabu 12.639",
+    "rootGalaxy": "Haihabu",
+    "depth": 12,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Dread 5.647",
+    "rootGalaxy": "Dread",
+    "depth": 5,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Ieyasu 6.555",
+    "rootGalaxy": "Ieyasu",
+    "depth": 6,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Glaze 10.571",
+    "rootGalaxy": "Glaze",
+    "depth": 10,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Octopus Games 8.581",
+    "rootGalaxy": "Octopus Games",
+    "depth": 8,
+    "isFullyExplored": false,
+    "levels": []
   }
 ]
