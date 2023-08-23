@@ -63,24 +63,24 @@
             public double score;
             public void SumMultipliers() {
                 totalMultipliers = new();
-                foreach (var weapon in inputWeapons) {
-                    if (weapon.multipliers != null) totalMultipliers += weapon.multipliers;
+                foreach(var weapon in inputWeapons) {
+                    if(weapon.multipliers != null) totalMultipliers += weapon.multipliers;
                 }
 
-                if (ship != null && ship.multipliers != null) totalMultipliers += ship.multipliers;
-                if (shield != null && shield.multipliers != null) totalMultipliers += shield.multipliers;
-                if (energy != null && energy.multipliers != null) totalMultipliers += energy.multipliers;
-                if (engine != null && engine.multipliers != null) totalMultipliers += engine.multipliers;
-                if (capacitor != null && capacitor.multipliers != null) totalMultipliers += capacitor.multipliers;
-                if (charger != null && charger.multipliers != null) totalMultipliers += charger.multipliers;
-                if (radar != null && radar.multipliers != null) totalMultipliers += radar.multipliers;
-                if (cloak != null && cloak.multipliers != null) totalMultipliers += cloak.multipliers;
-                if (augmenter1 != null && augmenter1.multipliers != null) totalMultipliers += augmenter1.multipliers;
-                if (augmenter2 != null && augmenter2.multipliers != null) totalMultipliers += augmenter2.multipliers;
-                if (augmenter3 != null && augmenter3.multipliers != null) totalMultipliers += augmenter3.multipliers;
-                if (augmenter4 != null && augmenter4.multipliers != null) totalMultipliers += augmenter4.multipliers;
-                if (augmenter5 != null && augmenter5.multipliers != null) totalMultipliers += augmenter5.multipliers;
-                if (augmenter6 != null && augmenter6.multipliers != null) totalMultipliers += augmenter6.multipliers;
+                if(ship != null && ship.multipliers != null) totalMultipliers += ship.multipliers;
+                if(shield != null && shield.multipliers != null) totalMultipliers += shield.multipliers;
+                if(energy != null && energy.multipliers != null) totalMultipliers += energy.multipliers;
+                if(engine != null && engine.multipliers != null) totalMultipliers += engine.multipliers;
+                if(capacitor != null && capacitor.multipliers != null) totalMultipliers += capacitor.multipliers;
+                if(charger != null && charger.multipliers != null) totalMultipliers += charger.multipliers;
+                if(radar != null && radar.multipliers != null) totalMultipliers += radar.multipliers;
+                if(cloak != null && cloak.multipliers != null) totalMultipliers += cloak.multipliers;
+                if(augmenter1 != null && augmenter1.multipliers != null) totalMultipliers += augmenter1.multipliers;
+                if(augmenter2 != null && augmenter2.multipliers != null) totalMultipliers += augmenter2.multipliers;
+                if(augmenter3 != null && augmenter3.multipliers != null) totalMultipliers += augmenter3.multipliers;
+                if(augmenter4 != null && augmenter4.multipliers != null) totalMultipliers += augmenter4.multipliers;
+                if(augmenter5 != null && augmenter5.multipliers != null) totalMultipliers += augmenter5.multipliers;
+                if(augmenter6 != null && augmenter6.multipliers != null) totalMultipliers += augmenter6.multipliers;
                 totalMultipliers.FinalizeMultipliers();
                 if(characterClassMultipliers != null) totalMultipliers *= characterClassMultipliers;
             }

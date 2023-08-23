@@ -32,10 +32,12 @@
             if(targetId == 0 || target == null) {
                 switch(targetMode) {
                     case TargetMode.Weakest:
-                        target = bot!.entityList.GetWeakest(bot.entityList.viableTargets, maxTargetRange);
+                        target = bot!.entityList.GetWeakest(bot.entityList.viableAndVisibleTargets, maxTargetRange);
+                        if(target == null) target = bot.entityList.GetWeakest(bot.entityList.viableTargets, maxTargetRange);
                         break;
                     case TargetMode.Nearest:
-                        target = bot!.entityList.GetNearest(bot.entityList.viableTargets, bot.playerEntity.position, maxTargetRange);
+                        target = bot!.entityList.GetNearest(bot.entityList.viableAndVisibleTargets, bot.playerEntity.position, maxTargetRange);
+                        if(target == null) target = bot.entityList.GetNearest(bot.entityList.viableTargets, bot.playerEntity.position, maxTargetRange);
                         break;
                     default:
                         break;

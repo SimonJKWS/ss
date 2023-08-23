@@ -145,6 +145,8 @@ namespace ssbot_6_cs {
 
         public string forceMoveToGalaxy = "";
         public bool movementBlocked;
+
+        public bool scoopDrones;
         #endregion
         #region ===== Bot settings
         public bool doUniverseMapping = true;
@@ -424,6 +426,7 @@ namespace ssbot_6_cs {
         }
         #endregion
         #region ===== Data processing
+        private long tractorCheckCooldown;
         private void ProcessNewChatMessage(GameChat.ChatMessage msg) {
             if(msg.tab == "Event" && msg.message.Contains("The owners of") && msg.message.Contains("prevent you from entering")) {
                 string startMarker = "owners of";
@@ -492,6 +495,12 @@ namespace ssbot_6_cs {
                         currentPath = UniverseMap.GetPath(currentLocation!, currentPath.GetLastNode(), inaccessibleGalaxies);
                     }
                     onCannotJump?.Invoke(targetEntity?.name ?? "", msg.message);
+                }
+            } else if(Program.time > tractorCheckCooldown && msg.tab == "Event" && ai is not AI_Assist && msg.message.Contains("equip your tractor")) {
+                tractorCheckCooldown = Program.time + 30000;
+                var tractorItem = inventory.GetItem(Program.PullTractors);
+                if(tractorItem != null) {
+                    inventory.UseItem(tractorItem);
                 }
             }
         }
@@ -681,7 +690,9 @@ namespace ssbot_6_cs {
             PostMessage(hWindow, WM_KEYDOWN, key, 0);
             await Task.Delay(100);
             PostMessage(hWindow, WM_KEYUP, key, 0);
-            mtxKeys.Remove(key);
+            lock(mtxKeys) {
+                mtxKeys.Remove(key);
+            }
         }
         public void SendKeyWithAlt(char key) {
             PostMessage(hWindow, WM_SYSKEYDOWN, VK_MENU, 0x20380001);
@@ -836,14 +847,14 @@ namespace ssbot_6_cs {
             PostMessage(hWindow, WM_KEYUP, 0x41, 0); // Release A
         }
         private long setTargetCooldown;
-        public void SelectTarget(uint id) {
-            if(Program.time < setTargetCooldown && id != 0) return;
+        public void SelectTarget(uint id, bool ignoreCooldown = false) {
+            if(!ignoreCooldown && Program.time < setTargetCooldown && id != 0) return;
             setTargetCooldown = Program.time + 500;
             memory.Write(id, memory.selectedTarget1.finalAddress);
             memory.Write(id, memory.selectedTarget2.finalAddress);
         }
-        public void SelectTarget(ref Entity entity) {
-            SelectTarget(entity.id);
+        public void SelectTarget(ref Entity entity, bool ignoreCooldown = false) {
+            SelectTarget(entity.id, ignoreCooldown);
         }
         private float lastJump;
         public void Jump() {
@@ -896,7 +907,7 @@ namespace ssbot_6_cs {
             }
             if(dist < playerEntity.size * 0.9f + wormhole.size * 0.75f) {
                 lastTargetWormhole = wormhole.name;
-                SelectTarget(ref wormhole);
+                SelectTarget(ref wormhole, true);
                 Jump();
                 Thread.Sleep(500);
                 UpdatePlayerData();
@@ -1264,8 +1275,12 @@ namespace ssbot_6_cs {
                 Thread.Sleep(50);
             }
             if(!tractorUsedThisFrame) {
-                SelectTarget(ref targetDebris);
-                Tractor(targetDebris);
+                if(playerEntity.speed > 100) StopShip();
+                else Unstop();
+                if(targetDebris != null) {
+                    SelectTarget(ref targetDebris);
+                    Tractor(targetDebris);
+                }
             }
             //bot.SelectTarget(0);
             isScooping = true;
@@ -1416,6 +1431,24 @@ namespace ssbot_6_cs {
                             var regenTweak = inventory.GetItem(Program.ShieldRegenTweakGenNames);
                             if(regenTweak != null) inventory.UseItem(regenTweak);
                         }
+                    }
+
+                    if(scoopDrones) {
+                        var ownDrones = entityList.GetOwnTempDrones();
+                        if(ownDrones.Count == 0) scoopDrones = false;
+                        else {
+                            var nearest = entityList.GetNearest(ownDrones, playerEntity.position, 9999999);
+                            var dist = Vector2.Distance(nearest.position, playerEntity.position);
+                            if(dist < 50) {
+                                SelectTarget(ref nearest, true);
+                                ScoopHold();
+                                StopShip();
+                            } else {
+                                Autopilot(ref nearest);
+                                TryUseSpeedUp(nearest);
+                            }
+                        }
+                        return;
                     }
 
                     // Handle position lock

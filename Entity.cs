@@ -32,6 +32,7 @@ namespace ssbot_6_cs {
         public byte stasisType;
         public int level;
         public int droneLevel;
+        public string? owner;
 
         public int hullUsed;
         public int hullMax;
@@ -126,6 +127,7 @@ namespace ssbot_6_cs {
             type = (ushort)BitConverter.ToInt16(buffer, Memory.Offsets.entity_type);
             id = BitConverter.ToUInt32(buffer, Memory.Offsets.entity_id);
             name = memory.ReadString(entityAddress + Memory.Offsets.entity_name);
+
             if(type == EntityTypes.ship || type == EntityTypes.drone || type == EntityTypes.playerbase || type == EntityTypes.aibase) {
                 teamname = memory.ReadString(entityAddress + Memory.Offsets.entity_teamname);
                 if(type == EntityTypes.ship) {
@@ -136,6 +138,7 @@ namespace ssbot_6_cs {
                 }
                 level = BitConverter.ToInt32(buffer, Memory.Offsets.entity_level);
                 droneLevel = BitConverter.ToInt32(buffer, Memory.Offsets.entity_droneLevel);
+                if(type == EntityTypes.ship || type == EntityTypes.drone || type == EntityTypes.playerbase) owner = memory.ReadString(entityAddress + Memory.Offsets.entity_owner);
 
                 hullUsed = BitConverter.ToInt32(buffer, Memory.Offsets.entity_hullUsed);
                 hullMax = BitConverter.ToInt32(buffer, Memory.Offsets.entity_hullMax);
@@ -240,6 +243,7 @@ namespace ssbot_6_cs {
         public List<Entity> hostile = new();
         public List<Entity> friendly = new();
         public List<Entity> viableTargets = new();
+        public List<Entity> viableAndVisibleTargets = new();
 
         public List<Entity> augmenters = new();
         public List<Entity> debris = new();
@@ -256,6 +260,8 @@ namespace ssbot_6_cs {
         public List<Entity> playerbases = new();
 
         public List<Entity> drones = new();
+
+        public List<Entity> lastFrameAsteroids = new();
 
         public object entityListLock = new();
         private Entity? playerEntity;
@@ -281,6 +287,7 @@ namespace ssbot_6_cs {
                 drones.Clear();
                 irradiatedShips.Clear();
                 viableTargets.Clear();
+                viableAndVisibleTargets.Clear();
                 solarbodies.Clear();
 
                 friendly.Clear();
@@ -293,11 +300,13 @@ namespace ssbot_6_cs {
                 stars.Clear();
                 planets.Clear();
                 moons.Clear();
-                asteroids.Clear();
                 wormholes.Clear();
                 bases.Clear();
                 aibases.Clear();
                 playerbases.Clear();
+
+                lastFrameAsteroids = new(asteroids);
+                asteroids.Clear();
 
                 int i = 0;
                 nint current = first;
@@ -329,7 +338,10 @@ namespace ssbot_6_cs {
                                 if(Program.DoNotAttackTeams.Contains(allRawEntities[i].teamname)) ok = false;
                                 if(allRawEntities[i].shipname == "Wasp Fighter") ok = false;
 
-                                if(ok) viableTargets.Add(allRawEntities[i]);
+                                if(ok) {
+                                    viableTargets.Add(allRawEntities[i]);
+                                    if(allRawEntities[i].isVisible) viableAndVisibleTargets.Add(allRawEntities[i]);
+                                }
                             }
 
                             // Handle irradiated ships
@@ -376,6 +388,7 @@ namespace ssbot_6_cs {
                             break;
                         case Entity.EntityTypes.debris:
                             if(!allRawEntities[i].isVisible) break;
+                            if(IsAsteroidLoot(allRawEntities[i])) break;
                             debris.Add(allRawEntities[i]);
                             loot.Add(allRawEntities[i]);
                             break;
@@ -520,6 +533,18 @@ namespace ssbot_6_cs {
                 return ret;
             }
         }
+        public int CountDebrisInRange(float range) {
+            lock(entityListLock) {
+                return allEntities.Count(e => (e.type == Entity.EntityTypes.debris || e.type == Entity.EntityTypes.augmenter) && e.Distance(playerEntity) <= range);
+            }
+        }
+        public bool IsAsteroidLoot(Entity entity) {
+            float a = 50 * 50;
+            foreach(var asteroid in lastFrameAsteroids) {
+                if(Vector2.SqrDistance(entity.position, asteroid.position) <= a && asteroids.Find(e => e == asteroid) == null) return true;
+            }
+            return false;
+        }
         public void FilterByRange(ref List<Entity> fromList, Vector2 position, double maxDistance) {
             lock(entityListLock) {
                 fromList = fromList.Where(e => e.Distance(position) <= maxDistance).ToList();
@@ -531,10 +556,13 @@ namespace ssbot_6_cs {
             }
         }
 
-        public int CountDebrisInRange(float range) {
-            lock(entityListLock) {
-                return allEntities.Count(e => (e.type == Entity.EntityTypes.debris || e.type == Entity.EntityTypes.augmenter) && e.Distance(playerEntity) <= range);
+
+        public List<Entity> GetOwnTempDrones() {
+            var ret = new List<Entity>();
+            foreach(var drone in drones) {
+                if(drone.owner == playerEntity!.name && drone.name!.StartsWith("TD")) ret.Add(drone);
             }
+            return ret;
         }
 
         public string Dump(Entity entity) {

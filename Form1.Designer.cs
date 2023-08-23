@@ -57,6 +57,7 @@
             button20 = new Button();
             button21 = new Button();
             button22 = new Button();
+            button23 = new Button();
             panel1.SuspendLayout();
             SuspendLayout();
             // 
@@ -89,7 +90,6 @@
             botStatusPanel.Padding = new Padding(1);
             botStatusPanel.Size = new Size(1115, 647);
             botStatusPanel.TabIndex = 2;
-            botStatusPanel.Paint += botStatusPanel_Paint;
             // 
             // panel1
             // 
@@ -417,6 +417,20 @@
             button22.UseVisualStyleBackColor = false;
             button22.Click += button22_Click;
             // 
+            // button23
+            // 
+            button23.BackColor = Color.DimGray;
+            button23.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            button23.FlatAppearance.CheckedBackColor = Color.White;
+            button23.ForeColor = Color.White;
+            button23.Location = new Point(1816, 560);
+            button23.Name = "button23";
+            button23.Size = new Size(185, 29);
+            button23.TabIndex = 27;
+            button23.Text = "Scoop drones";
+            button23.UseVisualStyleBackColor = false;
+            button23.Click += button23_Click;
+            // 
             // BotWindow
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
@@ -425,6 +439,7 @@
             AutoSizeMode = AutoSizeMode.GrowAndShrink;
             BackColor = SystemColors.InactiveCaptionText;
             ClientSize = new Size(2013, 678);
+            Controls.Add(button23);
             Controls.Add(button22);
             Controls.Add(button21);
             Controls.Add(button20);
@@ -492,5 +507,6 @@
         private Button button20;
         private Button button21;
         private Button button22;
+        private Button button23;
     }
 }

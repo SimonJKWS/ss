@@ -17,6 +17,7 @@ namespace ssbot_6_cs {
             comboBox1.Items.Clear();
             // Use reflection to get AI types
             var aiTypes = typeof(AI).Assembly.GetTypes().Where(t => t.IsSubclassOf(typeof(AI)));
+            comboBox1.Items.Add("None");
             foreach(var aiType in aiTypes) {
                 comboBox1.Items.Add(aiType.Name);
             }
@@ -50,12 +51,16 @@ namespace ssbot_6_cs {
                 generic.Invoke(targetBot, new object[] { false });
                 targetBot.Log("Set AI to " + aiType.Name);
                 if(comboBox2.SelectedItem != null) {
-                    var combatAiType = typeof(CombatAI).Assembly.GetTypes().Where(t => t.IsSubclassOf(typeof(CombatAI))).FirstOrDefault(t => t.Name == comboBox2.SelectedItem.ToString());
-                    if(combatAiType != null) {
-                        var method2 = typeof(BotInstance).GetMethod("SetCombatAI");
-                        var generic2 = method2.MakeGenericMethod(combatAiType);
-                        generic2.Invoke(targetBot, null);
-                        targetBot.Log("Set combat AI to " + combatAiType.Name);
+                    if(comboBox2.SelectedItem.ToString() == "None") {
+                        targetBot.UnsetCombatAI();
+                    } else {
+                        var combatAiType = typeof(CombatAI).Assembly.GetTypes().Where(t => t.IsSubclassOf(typeof(CombatAI))).FirstOrDefault(t => t.Name == comboBox2.SelectedItem.ToString());
+                        if(combatAiType != null) {
+                            var method2 = typeof(BotInstance).GetMethod("SetCombatAI");
+                            var generic2 = method2.MakeGenericMethod(combatAiType);
+                            generic2.Invoke(targetBot, null);
+                            targetBot.Log("Set combat AI to " + combatAiType.Name);
+                        }
                     }
                 }
             } else if(forAll) {
@@ -72,12 +77,16 @@ namespace ssbot_6_cs {
                         generic.Invoke(bot, new object[] { false });
                         bot.Log("Set AI to " + aiType.Name);
                         if(comboBox2.SelectedItem != null) {
-                            var combatAiType = typeof(CombatAI).Assembly.GetTypes().Where(t => t.IsSubclassOf(typeof(CombatAI))).FirstOrDefault(t => t.Name == comboBox2.SelectedItem.ToString());
-                            if(combatAiType != null) {
-                                var method2 = typeof(BotInstance).GetMethod("SetCombatAI");
-                                var generic2 = method2.MakeGenericMethod(combatAiType);
-                                generic2.Invoke(bot, null);
-                                bot.Log("Set combat AI to " + combatAiType.Name);
+                            if(comboBox2.SelectedItem.ToString() == "None") {
+                                targetBot.UnsetCombatAI();
+                            } else {
+                                var combatAiType = typeof(CombatAI).Assembly.GetTypes().Where(t => t.IsSubclassOf(typeof(CombatAI))).FirstOrDefault(t => t.Name == comboBox2.SelectedItem.ToString());
+                                if(combatAiType != null) {
+                                    var method2 = typeof(BotInstance).GetMethod("SetCombatAI");
+                                    var generic2 = method2.MakeGenericMethod(combatAiType);
+                                    generic2.Invoke(bot, null);
+                                    bot.Log("Set combat AI to " + combatAiType.Name);
+                                }
                             }
                         }
                     }

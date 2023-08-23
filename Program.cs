@@ -57,7 +57,7 @@ namespace ssbot_6_cs {
         public static readonly string[] AfterburnerTweakGenNames = new string[] { "Oilheart's Best Supersonic Afterburner" };
 
         public static readonly string[] ElecTractors = new string[] { "Zeus' Energizing Beam" };
-        public static readonly string[] PullTractors = new string[] { "Flaming Snow Reign" };
+        public static readonly string[] PullTractors = new string[] { "Flaming Snow Reign", "Hitchhiker Gamma" };
 
         // Prospecting (Temp: "Perilous Space", "Kalthi Depths", "Subspace Dimension"
         public static readonly string[] ProspectableLayers = new string[] { 

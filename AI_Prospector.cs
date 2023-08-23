@@ -358,6 +358,9 @@ namespace ssbot_6_cs {
 
             if(targetSolarbodyId == 0) {
                 LogError("No target solarbody found");
+                var resourcesStr = string.Join(", ", availableResources.Select(r => r.ToString()));
+                LogError("Failed to extract resources from system: " + resourcesStr);
+                SystemProspected();
                 return;
             }
 

@@ -305,7 +305,10 @@ namespace ssbot_6_cs {
                 return;
             }
             if(doRepair) {
-                if(bot.Repair()) doRepair = false;
+                if(bot.Repair()) {
+                    doRepair = false;
+                    bot.needRepair = false;
+                }
                 return;
             }
 
@@ -393,8 +396,8 @@ namespace ssbot_6_cs {
                                 }
                         } else {
                             var a = ScoopLoot(2000, out var _, true);
-                            bot.combatai.Update(false, false, out var _);
-                            if(!a) {
+                            bot.combatai.Update(target?.IsGateLocked ?? false, target?.IsGateLocked ?? false, out var _);
+                            if(!a && (!target?.IsGateLocked ?? true)) {
                                 SetPathTo(targetSplit);
                                 TraversePath();
                             }
@@ -465,7 +468,7 @@ namespace ssbot_6_cs {
                 if(fullClearMode) {
                     if(!noMobs || !noLoot) canProgress = false;
                 } else {
-                    if(!noLoot || targetWormhole.IsGateLocked || (UniverseMap.GetDungeonDepthLevel(currentLocation.name) == 0 && !noMobs)) canProgress = false;
+                    if(!noLoot || viableTargets.Count > 1 || (UniverseMap.GetDungeonDepthLevel(currentLocation.name) == 0 && !noMobs)) canProgress = false;
                 }
                 if(canProgress) {
                     if(!levelCleared) {
@@ -481,6 +484,7 @@ namespace ssbot_6_cs {
                         }
                         levelCleared = true;
                     }
+                    bot.combatai.Update(false, false, out var _, 2000);
                     if(traverseToNextSplit) {
                         if(targetSplit == "") {
                             if(queuedSplits.Count > 0) {
@@ -505,17 +509,26 @@ namespace ssbot_6_cs {
                     LogAction("Killing and pillaging");
                     var a = ScoopLoot(maxRange, out var moved, true);
                     var b = false;
+                    var currentDgLevel = UniverseMap.GetDungeonDepthLevel(currentLocation);
                     if(moved) b = bot.combatai.Update(false, false, out moved, maxRange);
                     else {
-                        if(viableTargets.Count != 0 && viableTargets.Count <= 2 && Vector2.Distance(player.position, targetWormhole.position) > 200) {
+                        if(currentDgLevel == 0 && viableTargets.Count != 0 && viableTargets.Count <= 2 && Vector2.Distance(player.position, targetWormhole.position) > 200) {
                             b = true;
                             bot.combatai.Update(false, false, out moved);
                             bot.Autopilot(ref targetWormhole);
                             bot.TryUseSpeedUp(targetWormhole);
-                        }else
+                        } else {
                             b = bot.combatai.Update(true, true, out moved, maxRange);
+
+                            if(bot.combatai is CombatAI_FC) {
+                                var nearestTarget = bot.entityList.GetNearest(viableTargets, player.position, 3000);
+                                if(currentDgLevel == 0 && nearestTarget != null) {
+                                    bot.Autopilot(ref nearestTarget);
+                                    bot.TryUseSpeedUp(nearestTarget);
+                                }
+                            }
+                        }
                     }
-                    if(!moved && !b) bot.StopShip();
                 }
             }
             //ScoopLoot(1500, out var _, true);

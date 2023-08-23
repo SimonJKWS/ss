@@ -18,6 +18,7 @@ namespace ssbot_6_cs {
             public float critDamage;
             public float transferencePower;
             public float transferenceEfficiency;
+            public Modifiers modifiers = new();
 
             public static Multipliers One() {
                 return new Multipliers {
@@ -41,40 +42,60 @@ namespace ssbot_6_cs {
             public static Multipliers operator +(Multipliers a, Multipliers b) {
                 if (b == null) return a;
                 return new Multipliers {
-                    shield = a.shield + ProcessMultiplier(b.shield),
-                    energy = a.energy + ProcessMultiplier(b.energy),
-                    shieldRegen = a.shieldRegen + ProcessMultiplier(b.shieldRegen),
-                    energyRegen = a.energyRegen + ProcessMultiplier(b.energyRegen),
-                    energyUseMultiplier = a.energyUseMultiplier + ProcessMultiplier(b.energyUseMultiplier),
-                    damage = a.damage + ProcessMultiplier(b.damage),
-                    range = a.range + ProcessMultiplier(b.range),
-                    rateOfFire = a.rateOfFire + ProcessMultiplier(b.rateOfFire),
-                    hostility = a.hostility + ProcessMultiplier(b.hostility),
-                    resistances = a.resistances + ProcessMultiplier(b.resistances),
+                    shield = a.shield + b.shield,
+                    energy = a.energy + b.energy,
+                    shieldRegen = a.shieldRegen + b.shieldRegen,
+                    energyRegen = a.energyRegen + b.energyRegen,
+                    energyUseMultiplier = a.energyUseMultiplier + b.energyUseMultiplier,
+                    damage = a.damage + b.damage,
+                    range = a.range + b.range,
+                    rateOfFire = a.rateOfFire + b.rateOfFire,
+                    hostility = a.hostility + b.hostility,
+                    resistances = a.resistances + b.resistances,
                     critChance = a.critChance + b.critChance,
-                    critDamage = a.critDamage + ProcessMultiplier(b.critDamage),
-                    transferencePower = a.transferencePower + ProcessMultiplier(b.transferencePower),
-                    transferenceEfficiency = a.transferenceEfficiency + ProcessMultiplier(b.transferenceEfficiency),
+                    critDamage = a.critDamage + b.critDamage,
+                    transferencePower = a.transferencePower + b.transferencePower,
+                    transferenceEfficiency = a.transferenceEfficiency + b.transferenceEfficiency,
+                };
+            }
+            public static Multipliers operator +(Multipliers a, Modifiers b) {
+                if (b == null) return a;
+                return new Multipliers {
+                    shield = a.shield + b.shield,
+                    energy = a.energy + b.energy,
+                    shieldRegen = a.shieldRegen + b.shieldRegen,
+                    energyRegen = a.energyRegen + b.energyRegen,
+                    energyUseMultiplier = a.energyUseMultiplier + b.energyUseMultiplier,
+                    damage = a.damage + b.damage,
+                    range = a.range + b.range,
+                    rateOfFire = a.rateOfFire + b.rateOfFire,
+                    hostility = a.hostility + b.hostility,
+                    resistances = a.resistances + b.resistances,
+                    critChance = a.critChance + b.critChance,
+                    critDamage = a.critDamage + b.critDamage,
+                    transferencePower = a.transferencePower + b.transferencePower,
+                    transferenceEfficiency = a.transferenceEfficiency + b.transferenceEfficiency,
+                    modifiers = a.modifiers + b
                 };
             }
 
             public static Multipliers operator *(Multipliers a, Multipliers b) {
                 if (b == null) return a;
                 return new Multipliers {
-                    shield = a.shield * ProcessMultiplier(b.shield),
-                    energy = a.energy * ProcessMultiplier(b.energy),
-                    shieldRegen = a.shieldRegen * ProcessMultiplier(b.shieldRegen),
-                    energyRegen = a.energyRegen * ProcessMultiplier(b.energyRegen),
-                    energyUseMultiplier = a.energyUseMultiplier * ProcessMultiplier(b.energyUseMultiplier),
-                    damage = a.damage * ProcessMultiplier(b.damage),
-                    range = a.range * ProcessMultiplier(b.range),
-                    rateOfFire = a.rateOfFire * ProcessMultiplier(b.rateOfFire),
-                    hostility = a.hostility * ProcessMultiplier(b.hostility),
-                    resistances = a.resistances * ProcessMultiplier(b.resistances),
+                    shield = a.shield * b.shield,
+                    energy = a.energy * b.energy,
+                    shieldRegen = a.shieldRegen * b.shieldRegen,
+                    energyRegen = a.energyRegen * b.energyRegen,
+                    energyUseMultiplier = a.energyUseMultiplier * b.energyUseMultiplier,
+                    damage = a.damage * b.damage,
+                    range = a.range * b.range,
+                    rateOfFire = a.rateOfFire * b.rateOfFire,
+                    hostility = a.hostility * b.hostility,
+                    resistances = a.resistances * b.resistances,
                     critChance = a.critChance * b.critChance,
-                    critDamage = a.critDamage * ProcessMultiplier(b.critDamage),
-                    transferencePower = a.transferencePower * ProcessMultiplier(b.transferencePower),
-                    transferenceEfficiency = a.transferenceEfficiency * ProcessMultiplier(b.transferenceEfficiency),
+                    critDamage = a.critDamage * b.critDamage,
+                    transferencePower = a.transferencePower * b.transferencePower,
+                    transferenceEfficiency = a.transferenceEfficiency * b.transferenceEfficiency,
                 };
             }
             private static float ProcessMultiplier(float value) {
@@ -84,26 +105,26 @@ namespace ssbot_6_cs {
                 return factor;
             }
             public void FinalizeMultipliers() {
-                void Convert(ref float value) {
-                    if(value > 0) value = 1 + value;
-                    else if(value == 0) value = 1;
-                    else value = -1 / (value - 1);
+                void Convert(ref float value, ref float modifierValue) {
+                    if(modifierValue > 0) value = 1 + modifierValue;
+                    else if(modifierValue == 0) value = 1;
+                    else modifierValue = -1 / (modifierValue - 1);
                     
                 }
-                Convert(ref shield);
-                Convert(ref range);
-                Convert(ref damage);
-                Convert(ref energy);
-                Convert(ref shieldRegen);
-                Convert(ref energyRegen);
-                Convert(ref energyUseMultiplier);
-                Convert(ref rateOfFire);
-                Convert(ref hostility);
-                Convert(ref resistances);
-                Convert(ref critChance);
-                Convert(ref critDamage);
-                Convert(ref transferencePower);
-                Convert(ref transferenceEfficiency);
+                Convert(ref shield, ref modifiers.shield);
+                Convert(ref range, ref modifiers.range);
+                Convert(ref damage, ref modifiers.damage);
+                Convert(ref energy, ref modifiers.energy);
+                Convert(ref shieldRegen, ref modifiers.shieldRegen);
+                Convert(ref energyRegen, ref modifiers.energyRegen);
+                Convert(ref energyUseMultiplier, ref modifiers.energyUseMultiplier);
+                Convert(ref rateOfFire, ref modifiers.rateOfFire);
+                Convert(ref hostility, ref modifiers.hostility);
+                Convert(ref resistances, ref modifiers.resistances);
+                Convert(ref critChance, ref modifiers.critChance);
+                Convert(ref critDamage, ref modifiers.critDamage);
+                Convert(ref transferencePower, ref modifiers.transferencePower);
+                Convert(ref transferenceEfficiency, ref modifiers.transferenceEfficiency);
             }
             public static Multipliers Parse(string modifiers) {
                 Multipliers ret = new();
@@ -132,11 +153,48 @@ namespace ssbot_6_cs {
             }
         }
 
+        public class Modifiers {
+            public float shield;
+            public float energy;
+            public float shieldRegen;
+            public float energyRegen;
+            public float energyUseMultiplier;
+            public float damage;
+            public float range;
+            public float rateOfFire;
+            public float hostility;
+            public float resistances;
+            public float critChance;
+            public float critDamage;
+            public float transferencePower;
+            public float transferenceEfficiency;
+
+            public static Modifiers operator +(Modifiers a, Modifiers b) {
+                if(b == null) return a;
+                return new Modifiers {
+                    shield = a.shield + b.shield,
+                    energy = a.energy + b.energy,
+                    shieldRegen = a.shieldRegen + b.shieldRegen,
+                    energyRegen = a.energyRegen + b.energyRegen,
+                    energyUseMultiplier = a.energyUseMultiplier + b.energyUseMultiplier,
+                    damage = a.damage + b.damage,
+                    range = a.range + b.range,
+                    rateOfFire = a.rateOfFire + b.rateOfFire,
+                    hostility = a.hostility + b.hostility,
+                    resistances = a.resistances + b.resistances,
+                    critChance = a.critChance + b.critChance,
+                    critDamage = a.critDamage + b.critDamage,
+                    transferencePower = a.transferencePower + b.transferencePower,
+                    transferenceEfficiency = a.transferenceEfficiency + b.transferenceEfficiency,
+                };
+            }
+        }
+
         public abstract class ItemData {
             public string name = "";
             public int size;
 
-            public Multipliers? multipliers;
+            public Modifiers? multipliers;
 
             public override string ToString() {
                 return name;

@@ -508,7 +508,7 @@ namespace ssbot_6_cs {
                         }
                     }
                 }
-                var perHour = (double)AI_Prospector.ProspectTimestamps.Count / (Program.time - oldestProspect) * 3600000;
+                var perHour = (double)AI_Prospector.ProspectTimestamps.Count * (Program.time - oldestProspect) / 3600;
                 var estimatedCompletion = DateTime.Now.AddSeconds((long)(remaining / perHour * 3600));
                 var estimatedCompletionTimeRemaining = estimatedCompletion - DateTime.Now;
 
@@ -640,23 +640,27 @@ namespace ssbot_6_cs {
             Process.Start("explorer.exe", $"/select,\"{appPath}\"");
         }
 
-        private void button20_Click(object sender, EventArgs e) {
+        private void button20_Click(object sender, EventArgs e) { // Toggle combat movement
             AI_Assist.allowCombatMovement = !AI_Assist.allowCombatMovement;
             button20.BackColor = AI_Assist.allowCombatMovement ? Color.DarkGreen : Color.FromArgb(80, 80, 80);
         }
 
-        private void button21_Click(object sender, EventArgs e) {
+        private void button21_Click(object sender, EventArgs e) { // Toggle fire at will
             AI_Assist.fireAtWill = !AI_Assist.fireAtWill;
             button21.BackColor = AI_Assist.fireAtWill ? Color.DarkGreen : Color.FromArgb(80, 80, 80);
         }
 
-        private void botStatusPanel_Paint(object sender, PaintEventArgs e) {
-
-        }
-
-        private void button22_Click(object sender, EventArgs e) {
+        private void button22_Click(object sender, EventArgs e) { // Toggle allow scooping
             AI_Assist.allowLootScooping = !AI_Assist.allowLootScooping;
             button22.BackColor = AI_Assist.allowLootScooping ? Color.DarkGreen : Color.FromArgb(80, 80, 80);
+        }
+
+        private void button23_Click(object sender, EventArgs e) {
+            lock(Program.bots) {
+                foreach(var bot in Program.bots) {
+                    bot.scoopDrones = true;
+                }
+            }
         }
     }
 

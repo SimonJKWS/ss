@@ -170,7 +170,7 @@ namespace ssbot_6_cs {
                 }
             }
 
-            if(!moved && autoBrake && !bot.IsAutopilotOn() && player.speed > 0) {
+            if(!bot.lockToPositionToggle && !moved && autoBrake && !bot.IsAutopilotOn() && player.speed > 0) {
                 bot.StopShip();
             }
         }
