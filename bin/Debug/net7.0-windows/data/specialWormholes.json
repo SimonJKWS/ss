@@ -122,5 +122,9 @@
   {
     "name": "Wormhole to Bila Dvarata",
     "leadsTo": "Bila Dve"
+  },
+  {
+    "name": "Wormhole to Akhara Katur",
+    "leadsTo": "Akhara Gupta"
   }
 ]

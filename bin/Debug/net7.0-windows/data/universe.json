@@ -1413,7 +1413,7 @@
     "id": 33319,
     "name": "Sol",
     "layer": "EarthForce Space",
-    "ownedBy": "",
+    "ownedBy": null,
     "dangerFactor": 0.0,
     "isInstance": false,
     "isDungeon": false,
@@ -11099,7 +11099,7 @@
     "id": 40799,
     "name": "Paxius",
     "layer": "EarthForce Space",
-    "ownedBy": "Paxius",
+    "ownedBy": "Earthforce",
     "dangerFactor": 0.1,
     "isInstance": false,
     "isDungeon": false,
@@ -11809,7 +11809,7 @@
     "id": 33295,
     "name": "Donatello",
     "layer": "EarthForce Space",
-    "ownedBy": "",
+    "ownedBy": "Paxius",
     "dangerFactor": 0.2,
     "isInstance": false,
     "isDungeon": false,
@@ -12660,7 +12660,7 @@
     "id": 41017,
     "name": "East Vindia",
     "layer": "EarthForce Space",
-    "ownedBy": "East Vindia Company",
+    "ownedBy": "",
     "dangerFactor": 0.3,
     "isInstance": false,
     "isDungeon": false,
@@ -13070,7 +13070,7 @@
     "id": 41090,
     "name": "Labyrinth",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "East Vindia Company",
     "dangerFactor": 0.4,
     "isInstance": false,
     "isDungeon": false,
@@ -14212,7 +14212,7 @@
     "id": 32923,
     "name": "Microscopium",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 0.5,
     "isInstance": false,
     "isDungeon": false,
@@ -14257,7 +14257,7 @@
     "id": 41192,
     "name": "Beta Antares",
     "layer": "EarthForce Space",
-    "ownedBy": "Blue Photon",
+    "ownedBy": "",
     "dangerFactor": 0.5,
     "isInstance": false,
     "isDungeon": false,
@@ -14797,7 +14797,7 @@
     "id": 41232,
     "name": "Hyperion",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "Kalthi League",
     "dangerFactor": 0.6,
     "isInstance": false,
     "isDungeon": false,
@@ -16026,7 +16026,7 @@
     "id": 32833,
     "name": "Gallun",
     "layer": "EarthForce Space",
-    "ownedBy": "",
+    "ownedBy": null,
     "dangerFactor": 0.6,
     "isInstance": false,
     "isDungeon": false,
@@ -16586,7 +16586,7 @@
     "id": 33091,
     "name": "Rajnar",
     "layer": "EarthForce Space",
-    "ownedBy": "",
+    "ownedBy": "Blue Photon",
     "dangerFactor": 0.4,
     "isInstance": false,
     "isDungeon": false,
@@ -18398,7 +18398,7 @@
     "id": 32839,
     "name": "Blaylock",
     "layer": "EarthForce Space",
-    "ownedBy": "",
+    "ownedBy": null,
     "dangerFactor": 0.7,
     "isInstance": false,
     "isDungeon": false,
@@ -18553,7 +18553,7 @@
     "id": 32985,
     "name": "Tweety Spy",
     "layer": "EarthForce Space",
-    "ownedBy": "",
+    "ownedBy": null,
     "dangerFactor": 0.6,
     "isInstance": false,
     "isDungeon": false,
@@ -22325,7 +22325,7 @@
     "id": 37120,
     "name": "Strike Force Zeta",
     "layer": "Subspace Dimension",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 0.0,
     "isInstance": false,
     "isDungeon": false,
@@ -22467,7 +22467,7 @@
     ]
   },
   {
-    "id": 204623,
+    "id": 204652,
     "name": "Subspace Tunnel",
     "layer": "Subspace Dimension",
     "ownedBy": null,
@@ -22476,12 +22476,12 @@
     "isDungeon": false,
     "wormholes": [
       {
-        "name": "Wormhole to Paxian Front",
-        "leadsTo": "Paxian Front"
+        "name": "Wormhole to Kumari",
+        "leadsTo": "Kumari"
       },
       {
-        "name": "Wormhole to Bhomyavasar Tra",
-        "leadsTo": "Bhomyavasar Tra"
+        "name": "Wormhole to Sthiravasara Sas",
+        "leadsTo": "Sthiravasara Sas"
       }
     ],
     "dungeons": 0,
@@ -22497,8 +22497,8 @@
     "scheduledForRemap": false,
     "isProto": false,
     "wormholeNames": [
-      "Wormhole to Paxian Front",
-      "Wormhole to Bhomyavasar Tra"
+      "Wormhole to Kumari",
+      "Wormhole to Sthiravasara Sas"
     ]
   },
   {
@@ -22540,7 +22540,7 @@
     "id": 36722,
     "name": "Atri Ekam",
     "layer": "Subspace Dimension",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 0.0,
     "isInstance": false,
     "isDungeon": false,
@@ -29444,7 +29444,7 @@
     "id": 36721,
     "name": "Vrishaba Ekam",
     "layer": "Subspace Dimension",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 0.0,
     "isInstance": false,
     "isDungeon": false,
@@ -47961,7 +47961,7 @@
     "id": 36818,
     "name": "Avakaza Tra",
     "layer": "Subspace Dimension",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 1.05,
     "isInstance": false,
     "isDungeon": false,
@@ -48006,7 +48006,7 @@
     "id": 36804,
     "name": "Mesha Tra",
     "layer": "Subspace Dimension",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 1.05,
     "isInstance": false,
     "isDungeon": false,
@@ -48076,7 +48076,7 @@
     "id": 36803,
     "name": "LACS S5945",
     "layer": "Subspace Dimension",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 1.1,
     "isInstance": false,
     "isDungeon": false,
@@ -48121,7 +48121,7 @@
     "id": 199895,
     "name": "LACS S2637",
     "layer": "Subspace Dimension",
-    "ownedBy": null,
+    "ownedBy": "Alien Defense Alliance",
     "dangerFactor": 1.1,
     "isInstance": false,
     "isDungeon": false,
@@ -48246,7 +48246,7 @@
     "id": 199888,
     "name": "LACS S1986",
     "layer": "Subspace Dimension",
-    "ownedBy": null,
+    "ownedBy": "Alien Defense Alliance",
     "dangerFactor": 1.1,
     "isInstance": false,
     "isDungeon": false,
@@ -48371,7 +48371,7 @@
     "id": 36791,
     "name": "Sthiravasara Tra",
     "layer": "Subspace Dimension",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 1.15,
     "isInstance": false,
     "isDungeon": false,
@@ -49366,7 +49366,7 @@
     "id": 36831,
     "name": "Virama Tra",
     "layer": "Subspace Dimension",
-    "ownedBy": "",
+    "ownedBy": null,
     "dangerFactor": 1.25,
     "isInstance": false,
     "isDungeon": false,
@@ -49406,7 +49406,7 @@
     "id": 204222,
     "name": "Akhara Dvarata",
     "layer": "Subspace Dimension",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 1.35,
     "isInstance": false,
     "isDungeon": false,
@@ -51481,7 +51481,7 @@
     "id": 36861,
     "name": "Meena Katur",
     "layer": "Subspace Dimension",
-    "ownedBy": "",
+    "ownedBy": null,
     "dangerFactor": 1.6,
     "isInstance": false,
     "isDungeon": false,
@@ -51791,7 +51791,7 @@
     "id": 36884,
     "name": "LACS S4728",
     "layer": "Subspace Dimension",
-    "ownedBy": "",
+    "ownedBy": null,
     "dangerFactor": 1.7,
     "isInstance": false,
     "isDungeon": false,
@@ -51991,7 +51991,7 @@
     "id": 36870,
     "name": "Bha Katur",
     "layer": "Subspace Dimension",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 1.7,
     "isInstance": false,
     "isDungeon": false,
@@ -52076,7 +52076,7 @@
     "id": 36871,
     "name": "Sthiti Katur",
     "layer": "Subspace Dimension",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 1.7,
     "isInstance": false,
     "isDungeon": false,
@@ -55386,7 +55386,7 @@
     "id": 200016,
     "name": "Paksapata Ekam",
     "layer": "Subspace Dimension",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 1.75,
     "isInstance": false,
     "isDungeon": false,
@@ -55601,7 +55601,7 @@
     "id": 204282,
     "name": "Vihara Dvarata",
     "layer": "Subspace Dimension",
-    "ownedBy": "Alien Defense Alliance",
+    "ownedBy": "",
     "dangerFactor": 1.85,
     "isInstance": false,
     "isDungeon": false,
@@ -55633,7 +55633,7 @@
     ]
   },
   {
-    "id": 137944588,
+    "id": 133575516,
     "name": "Vihara Dve",
     "layer": "Subspace",
     "ownedBy": "",
@@ -55668,10 +55668,10 @@
     ]
   },
   {
-    "id": 136943239,
+    "id": 132985128,
     "name": "Vihara Tra",
     "layer": "Subspace",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 0.2,
     "isInstance": false,
     "isDungeon": false,
@@ -55703,14 +55703,18 @@
     ]
   },
   {
-    "id": 137470736,
+    "id": 135561689,
     "name": "Vihara Ekam",
     "layer": "Subspace",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 0.1,
     "isInstance": false,
     "isDungeon": false,
     "wormholes": [
+      {
+        "name": "Wormhole to Vihara Tra",
+        "leadsTo": "Vihara Tra"
+      },
       {
         "name": "Wormhole to Vihara Dve",
         "leadsTo": "Vihara Dve"
@@ -55718,10 +55722,6 @@
       {
         "name": "Wormhole to Vihara Dvarata",
         "leadsTo": "Vihara Dvarata"
-      },
-      {
-        "name": "Wormhole to Vihara Tra",
-        "leadsTo": "Vihara Tra"
       }
     ],
     "dungeons": 0,
@@ -55737,9 +55737,9 @@
     "scheduledForRemap": false,
     "isProto": false,
     "wormholeNames": [
+      "Wormhole to Vihara Tra",
       "Wormhole to Vihara Dve",
-      "Wormhole to Vihara Dvarata",
-      "Wormhole to Vihara Tra"
+      "Wormhole to Vihara Dvarata"
     ]
   },
   {
@@ -56563,14 +56563,18 @@
     ]
   },
   {
-    "id": 145102690,
+    "id": 132049198,
     "name": "Devalaya Dve",
     "layer": "Subspace",
-    "ownedBy": "",
+    "ownedBy": null,
     "dangerFactor": 2.8,
     "isInstance": false,
     "isDungeon": false,
     "wormholes": [
+      {
+        "name": "Wormhole to Devalaya Pajca",
+        "leadsTo": "Devalaya Pajca"
+      },
       {
         "name": "Wormhole to Devalaya Tra",
         "leadsTo": "Devalaya Tra"
@@ -56578,10 +56582,6 @@
       {
         "name": "Wormhole to Devalaya Ekam",
         "leadsTo": "Devalaya Ekam"
-      },
-      {
-        "name": "Wormhole to Devalaya Pajca",
-        "leadsTo": "Devalaya Pajca"
       }
     ],
     "dungeons": 0,
@@ -56597,13 +56597,13 @@
     "scheduledForRemap": false,
     "isProto": false,
     "wormholeNames": [
+      "Wormhole to Devalaya Pajca",
       "Wormhole to Devalaya Tra",
-      "Wormhole to Devalaya Ekam",
-      "Wormhole to Devalaya Pajca"
+      "Wormhole to Devalaya Ekam"
     ]
   },
   {
-    "id": 136427697,
+    "id": 133444697,
     "name": "Devalaya Ekam",
     "layer": "Subspace",
     "ownedBy": null,
@@ -56612,12 +56612,12 @@
     "isDungeon": false,
     "wormholes": [
       {
-        "name": "Wormhole to Devalaya Dvarata",
+        "name": "Wormhole to Devalaya Dve",
         "leadsTo": "Devalaya Dve"
       },
       {
-        "name": "Wormhole to Devalaya Dve",
-        "leadsTo": "Devalaya Dve"
+        "name": "Wormhole to Devalaya Dvarata",
+        "leadsTo": "Devalaya Dvarata"
       }
     ],
     "dungeons": 0,
@@ -56633,8 +56633,8 @@
     "scheduledForRemap": false,
     "isProto": false,
     "wormholeNames": [
-      "Wormhole to Devalaya Dvarata",
-      "Wormhole to Devalaya Dve"
+      "Wormhole to Devalaya Dve",
+      "Wormhole to Devalaya Dvarata"
     ]
   },
   {
@@ -59170,14 +59170,18 @@
     ]
   },
   {
-    "id": 144822041,
+    "id": 132996928,
     "name": "Bila Dve",
     "layer": "Subspace",
-    "ownedBy": "Alien Defense Alliance",
+    "ownedBy": "",
     "dangerFactor": 0.0,
     "isInstance": false,
     "isDungeon": false,
     "wormholes": [
+      {
+        "name": "Wormhole to Bila Tra",
+        "leadsTo": "Bila Tra"
+      },
       {
         "name": "Wormhole to Bila Pajca",
         "leadsTo": "Bila Pajca"
@@ -59185,10 +59189,6 @@
       {
         "name": "Wormhole to Bila Ekam",
         "leadsTo": "Bila Ekam"
-      },
-      {
-        "name": "Wormhole to Bila Tra",
-        "leadsTo": "Bila Tra"
       }
     ],
     "dungeons": 0,
@@ -59204,23 +59204,23 @@
     "scheduledForRemap": false,
     "isProto": false,
     "wormholeNames": [
+      "Wormhole to Bila Tra",
       "Wormhole to Bila Pajca",
-      "Wormhole to Bila Ekam",
-      "Wormhole to Bila Tra"
+      "Wormhole to Bila Ekam"
     ]
   },
   {
-    "id": 136875866,
+    "id": 131782340,
     "name": "Bila Ekam",
     "layer": "Subspace",
-    "ownedBy": "Alien Defense Alliance",
+    "ownedBy": "",
     "dangerFactor": 0.0,
     "isInstance": false,
     "isDungeon": false,
     "wormholes": [
       {
         "name": "Wormhole to Bila Dvarata",
-        "leadsTo": "Bila Dve"
+        "leadsTo": "Bila Dvarata"
       },
       {
         "name": "Wormhole to Bila Dve",
@@ -59560,21 +59560,21 @@
     ]
   },
   {
-    "id": 136804549,
+    "id": 131885918,
     "name": "Akhara Dve",
     "layer": "Subspace",
-    "ownedBy": "",
+    "ownedBy": null,
     "dangerFactor": 0.0,
     "isInstance": false,
     "isDungeon": false,
     "wormholes": [
       {
-        "name": "Wormhole to Akhara Tra",
-        "leadsTo": "Akhara Tra"
-      },
-      {
         "name": "Wormhole to Akhara Ekam",
         "leadsTo": "Akhara Ekam"
+      },
+      {
+        "name": "Wormhole to Akhara Tra",
+        "leadsTo": "Akhara Tra"
       }
     ],
     "dungeons": 0,
@@ -59590,12 +59590,12 @@
     "scheduledForRemap": false,
     "isProto": false,
     "wormholeNames": [
-      "Wormhole to Akhara Tra",
-      "Wormhole to Akhara Ekam"
+      "Wormhole to Akhara Ekam",
+      "Wormhole to Akhara Tra"
     ]
   },
   {
-    "id": 136861054,
+    "id": 133618822,
     "name": "Akhara Ekam",
     "layer": "Subspace",
     "ownedBy": null,
@@ -67829,21 +67829,21 @@
     ]
   },
   {
-    "id": 137235349,
+    "id": 133200507,
     "name": "Devalaya Pajca",
     "layer": "Subspace",
-    "ownedBy": "",
+    "ownedBy": null,
     "dangerFactor": 2.8,
     "isInstance": false,
     "isDungeon": false,
     "wormholes": [
       {
-        "name": "Wormhole to Devalaya Dve",
-        "leadsTo": "Devalaya Dve"
-      },
-      {
         "name": "Wormhole to Devalaya Sas",
         "leadsTo": "Devalaya Sas"
+      },
+      {
+        "name": "Wormhole to Devalaya Dve",
+        "leadsTo": "Devalaya Dve"
       }
     ],
     "dungeons": 0,
@@ -67859,12 +67859,12 @@
     "scheduledForRemap": false,
     "isProto": false,
     "wormholeNames": [
-      "Wormhole to Devalaya Dve",
-      "Wormhole to Devalaya Sas"
+      "Wormhole to Devalaya Sas",
+      "Wormhole to Devalaya Dve"
     ]
   },
   {
-    "id": 137881741,
+    "id": 133242172,
     "name": "Devalaya Tra",
     "layer": "Subspace",
     "ownedBy": null,
@@ -67899,18 +67899,14 @@
     ]
   },
   {
-    "id": 136447714,
+    "id": 133452033,
     "name": "Devalaya Katur",
     "layer": "Subspace",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 2.8,
     "isInstance": false,
     "isDungeon": false,
     "wormholes": [
-      {
-        "name": "Wormhole to Devalaya Sas",
-        "leadsTo": "Devalaya Sas"
-      },
       {
         "name": "Wormhole to Devalaya Sahistha",
         "leadsTo": "Devalaya Sahistha"
@@ -67918,6 +67914,10 @@
       {
         "name": "Wormhole to Devalaya Tra",
         "leadsTo": "Devalaya Tra"
+      },
+      {
+        "name": "Wormhole to Devalaya Sas",
+        "leadsTo": "Devalaya Sas"
       }
     ],
     "dungeons": 0,
@@ -67933,13 +67933,13 @@
     "scheduledForRemap": false,
     "isProto": false,
     "wormholeNames": [
-      "Wormhole to Devalaya Sas",
       "Wormhole to Devalaya Sahistha",
-      "Wormhole to Devalaya Tra"
+      "Wormhole to Devalaya Tra",
+      "Wormhole to Devalaya Sas"
     ]
   },
   {
-    "id": 136452375,
+    "id": 132139623,
     "name": "Devalaya Sas",
     "layer": "Subspace",
     "ownedBy": null,
@@ -67952,12 +67952,12 @@
         "leadsTo": "Devalaya Deva"
       },
       {
-        "name": "Wormhole to Devalaya Katur",
-        "leadsTo": "Devalaya Katur"
-      },
-      {
         "name": "Wormhole to Devalaya Pajca",
         "leadsTo": "Devalaya Pajca"
+      },
+      {
+        "name": "Wormhole to Devalaya Katur",
+        "leadsTo": "Devalaya Katur"
       }
     ],
     "dungeons": 0,
@@ -67974,15 +67974,15 @@
     "isProto": false,
     "wormholeNames": [
       "Wormhole to Devalaya Deva",
-      "Wormhole to Devalaya Katur",
-      "Wormhole to Devalaya Pajca"
+      "Wormhole to Devalaya Pajca",
+      "Wormhole to Devalaya Katur"
     ]
   },
   {
-    "id": 137312549,
+    "id": 133546805,
     "name": "Devalaya Sahistha",
     "layer": "Subspace",
-    "ownedBy": "",
+    "ownedBy": null,
     "dangerFactor": 3.0,
     "isInstance": false,
     "isDungeon": false,
@@ -68009,10 +68009,10 @@
     ]
   },
   {
-    "id": 136550627,
+    "id": 4109173,
     "name": "Devalaya Deva",
     "layer": "Subspace",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 3.0,
     "isInstance": false,
     "isDungeon": false,
@@ -68332,7 +68332,7 @@
     "wormholeNames": []
   },
   {
-    "id": 152235055,
+    "id": 132594302,
     "name": "Akhara Tra",
     "layer": "Subspace",
     "ownedBy": null,
@@ -68341,12 +68341,12 @@
     "isDungeon": false,
     "wormholes": [
       {
-        "name": "Wormhole to Akhara Dve",
-        "leadsTo": "Akhara Dve"
-      },
-      {
         "name": "Wormhole to Akhara Katur Dvarata",
         "leadsTo": "Akhara Katur Dvarata"
+      },
+      {
+        "name": "Wormhole to Akhara Dve",
+        "leadsTo": "Akhara Dve"
       }
     ],
     "dungeons": 0,
@@ -68362,12 +68362,12 @@
     "scheduledForRemap": false,
     "isProto": false,
     "wormholeNames": [
-      "Wormhole to Akhara Dve",
-      "Wormhole to Akhara Katur Dvarata"
+      "Wormhole to Akhara Katur Dvarata",
+      "Wormhole to Akhara Dve"
     ]
   },
   {
-    "id": 136551459,
+    "id": 132591359,
     "name": "Akhara Katur Dvarata",
     "layer": "Subspace",
     "ownedBy": null,
@@ -68376,16 +68376,16 @@
     "isDungeon": false,
     "wormholes": [
       {
-        "name": "Wormhole to Akhara Katur",
-        "leadsTo": "Akhara Katur"
-      },
-      {
-        "name": "Wormhole to Akhara Katur",
-        "leadsTo": "Akhara Katur"
-      },
-      {
         "name": "Wormhole to Akhara Tra",
         "leadsTo": "Akhara Tra"
+      },
+      {
+        "name": "Wormhole to Akhara Katur",
+        "leadsTo": "Akhara Katur"
+      },
+      {
+        "name": "Wormhole to Akhara Katur",
+        "leadsTo": "Akhara Katur"
       }
     ],
     "dungeons": 0,
@@ -68401,13 +68401,13 @@
     "scheduledForRemap": false,
     "isProto": false,
     "wormholeNames": [
+      "Wormhole to Akhara Tra",
       "Wormhole to Akhara Katur",
-      "Wormhole to Akhara Katur",
-      "Wormhole to Akhara Tra"
+      "Wormhole to Akhara Katur"
     ]
   },
   {
-    "id": 137788997,
+    "id": 132322412,
     "name": "Akhara Katur",
     "layer": "Subspace",
     "ownedBy": null,
@@ -68416,12 +68416,12 @@
     "isDungeon": false,
     "wormholes": [
       {
-        "name": "Wormhole to Akhara Katur Dvarata",
-        "leadsTo": "Akhara Katur Dvarata"
+        "name": "Wormhole to Akhara Katur",
+        "leadsTo": "Akhara Gupta"
       },
       {
-        "name": "Wormhole to Akhara Katur",
-        "leadsTo": "Akhara Katur"
+        "name": "Wormhole to Akhara Katur Dvarata",
+        "leadsTo": "Akhara Katur Dvarata"
       },
       {
         "name": "Wormhole to Akhara Katur",
@@ -68441,16 +68441,16 @@
     "scheduledForRemap": false,
     "isProto": false,
     "wormholeNames": [
-      "Wormhole to Akhara Katur Dvarata",
       "Wormhole to Akhara Katur",
+      "Wormhole to Akhara Katur Dvarata",
       "Wormhole to Akhara Katur"
     ]
   },
   {
-    "id": 136711468,
+    "id": 133099106,
     "name": "Akhara Gupta",
     "layer": "Subspace",
-    "ownedBy": "",
+    "ownedBy": null,
     "dangerFactor": 0.0,
     "isInstance": false,
     "isDungeon": false,
@@ -68507,14 +68507,18 @@
     ]
   },
   {
-    "id": 3053811,
+    "id": 132728783,
     "name": "Vihara Katur",
     "layer": "Subspace",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 0.2,
     "isInstance": false,
     "isDungeon": false,
     "wormholes": [
+      {
+        "name": "Wormhole to Vihara Dve",
+        "leadsTo": "Vihara Dve"
+      },
       {
         "name": "Wormhole to Vihara Tra",
         "leadsTo": "Vihara Tra"
@@ -68522,10 +68526,6 @@
       {
         "name": "Wormhole to Vihara Pajca",
         "leadsTo": "Vihara Pajca"
-      },
-      {
-        "name": "Wormhole to Vihara Dve",
-        "leadsTo": "Vihara Dve"
       }
     ],
     "dungeons": 0,
@@ -68541,20 +68541,24 @@
     "scheduledForRemap": false,
     "isProto": false,
     "wormholeNames": [
+      "Wormhole to Vihara Dve",
       "Wormhole to Vihara Tra",
-      "Wormhole to Vihara Pajca",
-      "Wormhole to Vihara Dve"
+      "Wormhole to Vihara Pajca"
     ]
   },
   {
-    "id": 137232889,
+    "id": 4066107,
     "name": "Vihara Pajca",
     "layer": "Subspace",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 0.55,
     "isInstance": false,
     "isDungeon": false,
     "wormholes": [
+      {
+        "name": "Wormhole to Vihara Sas",
+        "leadsTo": "Vihara Sas"
+      },
       {
         "name": "Wormhole to Vihara Sapta",
         "leadsTo": "Vihara Sapta"
@@ -68562,10 +68566,6 @@
       {
         "name": "Wormhole to Vihara Katur",
         "leadsTo": "Vihara Katur"
-      },
-      {
-        "name": "Wormhole to Vihara Sas",
-        "leadsTo": "Vihara Sas"
       }
     ],
     "dungeons": 0,
@@ -68581,27 +68581,27 @@
     "scheduledForRemap": false,
     "isProto": false,
     "wormholeNames": [
+      "Wormhole to Vihara Sas",
       "Wormhole to Vihara Sapta",
-      "Wormhole to Vihara Katur",
-      "Wormhole to Vihara Sas"
+      "Wormhole to Vihara Katur"
     ]
   },
   {
-    "id": 137125390,
+    "id": 131947168,
     "name": "Vihara Sapta",
     "layer": "Subspace",
-    "ownedBy": "",
+    "ownedBy": null,
     "dangerFactor": 0.2,
     "isInstance": false,
     "isDungeon": false,
     "wormholes": [
       {
-        "name": "Wormhole to Vihara Sahvika",
-        "leadsTo": "Vihara Sahvika"
-      },
-      {
         "name": "Wormhole to Vihara Pajca",
         "leadsTo": "Vihara Pajca"
+      },
+      {
+        "name": "Wormhole to Vihara Sahvika",
+        "leadsTo": "Vihara Sahvika"
       }
     ],
     "dungeons": 0,
@@ -68617,12 +68617,12 @@
     "scheduledForRemap": false,
     "isProto": false,
     "wormholeNames": [
-      "Wormhole to Vihara Sahvika",
-      "Wormhole to Vihara Pajca"
+      "Wormhole to Vihara Pajca",
+      "Wormhole to Vihara Sahvika"
     ]
   },
   {
-    "id": 137916308,
+    "id": 132257513,
     "name": "Vihara Sas",
     "layer": "Subspace",
     "ownedBy": null,
@@ -68631,12 +68631,12 @@
     "isDungeon": false,
     "wormholes": [
       {
-        "name": "Wormhole to Vihara Vaidya",
-        "leadsTo": "Vihara Vaidya"
-      },
-      {
         "name": "Wormhole to Vihara Pajca",
         "leadsTo": "Vihara Pajca"
+      },
+      {
+        "name": "Wormhole to Vihara Vaidya",
+        "leadsTo": "Vihara Vaidya"
       }
     ],
     "dungeons": 0,
@@ -68652,15 +68652,15 @@
     "scheduledForRemap": false,
     "isProto": false,
     "wormholeNames": [
-      "Wormhole to Vihara Vaidya",
-      "Wormhole to Vihara Pajca"
+      "Wormhole to Vihara Pajca",
+      "Wormhole to Vihara Vaidya"
     ]
   },
   {
-    "id": 137449151,
+    "id": 3248993,
     "name": "Vihara Vaidya",
     "layer": "Subspace",
-    "ownedBy": null,
+    "ownedBy": "Alien Defense Alliance",
     "dangerFactor": 0.0,
     "isInstance": false,
     "isDungeon": false,
@@ -68687,10 +68687,10 @@
     ]
   },
   {
-    "id": 138081054,
+    "id": 132007494,
     "name": "Vihara Sahvika",
     "layer": "Subspace",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 0.0,
     "isInstance": false,
     "isDungeon": false,
@@ -68717,21 +68717,21 @@
     ]
   },
   {
-    "id": 136325251,
+    "id": 133274786,
     "name": "Bila Tra",
     "layer": "Subspace",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 0.0,
     "isInstance": false,
     "isDungeon": false,
     "wormholes": [
       {
-        "name": "Wormhole to Bila Dve",
-        "leadsTo": "Bila Dve"
-      },
-      {
         "name": "Wormhole to Bila Katur Namna",
         "leadsTo": "Bila Katur Namna"
+      },
+      {
+        "name": "Wormhole to Bila Dve",
+        "leadsTo": "Bila Dve"
       }
     ],
     "dungeons": 0,
@@ -68747,12 +68747,12 @@
     "scheduledForRemap": false,
     "isProto": false,
     "wormholeNames": [
-      "Wormhole to Bila Dve",
-      "Wormhole to Bila Katur Namna"
+      "Wormhole to Bila Katur Namna",
+      "Wormhole to Bila Dve"
     ]
   },
   {
-    "id": 144802963,
+    "id": 133275755,
     "name": "Bila Pajca",
     "layer": "Subspace",
     "ownedBy": null,
@@ -68787,21 +68787,21 @@
     ]
   },
   {
-    "id": 144928259,
+    "id": 4123672,
     "name": "Bila Katur Namna",
     "layer": "Subspace",
-    "ownedBy": "",
+    "ownedBy": null,
     "dangerFactor": 0.0,
     "isInstance": false,
     "isDungeon": false,
     "wormholes": [
       {
-        "name": "Wormhole to Bila Tra",
-        "leadsTo": "Bila Tra"
-      },
-      {
         "name": "Wormhole to Bila Katur Upari",
         "leadsTo": "Bila Katur Upari"
+      },
+      {
+        "name": "Wormhole to Bila Tra",
+        "leadsTo": "Bila Tra"
       }
     ],
     "dungeons": 0,
@@ -68817,12 +68817,12 @@
     "scheduledForRemap": false,
     "isProto": false,
     "wormholeNames": [
-      "Wormhole to Bila Tra",
-      "Wormhole to Bila Katur Upari"
+      "Wormhole to Bila Katur Upari",
+      "Wormhole to Bila Tra"
     ]
   },
   {
-    "id": 136648791,
+    "id": 132057244,
     "name": "Bila Katur Upari",
     "layer": "Subspace",
     "ownedBy": "",
@@ -68831,12 +68831,12 @@
     "isDungeon": false,
     "wormholes": [
       {
-        "name": "Wormhole to Bila Akara",
-        "leadsTo": "Bila Akara"
-      },
-      {
         "name": "Wormhole to Bila Katur Namna",
         "leadsTo": "Bila Katur Namna"
+      },
+      {
+        "name": "Wormhole to Bila Akara",
+        "leadsTo": "Bila Akara"
       }
     ],
     "dungeons": 0,
@@ -68852,15 +68852,15 @@
     "scheduledForRemap": false,
     "isProto": false,
     "wormholeNames": [
-      "Wormhole to Bila Akara",
-      "Wormhole to Bila Katur Namna"
+      "Wormhole to Bila Katur Namna",
+      "Wormhole to Bila Akara"
     ]
   },
   {
-    "id": 136823880,
+    "id": 135507648,
     "name": "Bila Akara",
     "layer": "Subspace",
-    "ownedBy": "",
+    "ownedBy": null,
     "dangerFactor": 0.0,
     "isInstance": false,
     "isDungeon": false,
@@ -68887,21 +68887,21 @@
     ]
   },
   {
-    "id": 144749717,
+    "id": 132509056,
     "name": "Bila Sas",
     "layer": "Subspace",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 0.0,
     "isInstance": false,
     "isDungeon": false,
     "wormholes": [
       {
-        "name": "Wormhole to Bila Pajca",
-        "leadsTo": "Bila Pajca"
-      },
-      {
         "name": "Wormhole to Bila Zarkara",
         "leadsTo": "Bila Zarkara"
+      },
+      {
+        "name": "Wormhole to Bila Pajca",
+        "leadsTo": "Bila Pajca"
       }
     ],
     "dungeons": 0,
@@ -68917,15 +68917,15 @@
     "scheduledForRemap": false,
     "isProto": false,
     "wormholeNames": [
-      "Wormhole to Bila Pajca",
-      "Wormhole to Bila Zarkara"
+      "Wormhole to Bila Zarkara",
+      "Wormhole to Bila Pajca"
     ]
   },
   {
-    "id": 137067523,
+    "id": 132462725,
     "name": "Bila Zarkara",
     "layer": "Subspace",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 0.0,
     "isInstance": false,
     "isDungeon": false,

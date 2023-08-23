@@ -1,14 +1,24 @@
 {
   "list": [
     {
-      "lockoutGalaxy": "Twisted Fate of Death Chamber",
-      "lockoutStart": 1692153851351,
-      "lockoutTime": 180949000
+      "lockoutGalaxy": "Vihara",
+      "lockoutStart": 1692686869974,
+      "lockoutTime": 252731000
     },
     {
-      "lockoutGalaxy": "Artillery Fleet",
-      "lockoutStart": 1692226120540,
-      "lockoutTime": 108681000
+      "lockoutGalaxy": "Vihara Sahvika",
+      "lockoutStart": 1692687467031,
+      "lockoutTime": 252134000
+    },
+    {
+      "lockoutGalaxy": "Vihara Vaidya",
+      "lockoutStart": 1692687819152,
+      "lockoutTime": 251782000
+    },
+    {
+      "lockoutGalaxy": "Devalaya",
+      "lockoutStart": 1692688483838,
+      "lockoutTime": 251117000
     }
   ]
 }

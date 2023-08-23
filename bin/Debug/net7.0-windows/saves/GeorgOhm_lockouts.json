@@ -2,33 +2,13 @@
   "list": [
     {
       "lockoutGalaxy": "Vihara",
-      "lockoutStart": 1692240240765,
-      "lockoutTime": 94560000
+      "lockoutStart": 1692686869945,
+      "lockoutTime": 252731000
     },
     {
-      "lockoutGalaxy": "Bila",
-      "lockoutStart": 1692242792380,
-      "lockoutTime": 92008000
-    },
-    {
-      "lockoutGalaxy": "Bila Zarkara",
-      "lockoutStart": 1692243405848,
-      "lockoutTime": 91395000
-    },
-    {
-      "lockoutGalaxy": "Kandara",
-      "lockoutStart": 1692243750136,
-      "lockoutTime": 91051000
-    },
-    {
-      "lockoutGalaxy": "Kandara Var",
-      "lockoutStart": 1692243961531,
-      "lockoutTime": 90839000
-    },
-    {
-      "lockoutGalaxy": "Akhara",
-      "lockoutStart": 1692244401501,
-      "lockoutTime": 90399000
+      "lockoutGalaxy": "Vihara Sahvika",
+      "lockoutStart": 1692687467047,
+      "lockoutTime": 252134000
     }
   ]
 }
