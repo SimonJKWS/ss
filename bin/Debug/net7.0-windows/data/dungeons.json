@@ -11,7 +11,19 @@
     "rootGalaxy": "Checkmark",
     "depth": 5,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Checkmark 5.251",
+        "mobs": [
+          {
+            "name": "Slimeball",
+            "ship": "Hotrod",
+            "level": 45,
+            "amount": 5
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Checkmark 9.418",
@@ -27398,5 +27410,47 @@
         ]
       }
     ]
+  },
+  {
+    "name": "DG Vincent Vega 9.702",
+    "rootGalaxy": "Vincent Vega",
+    "depth": 9,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Vincent Vega 8.774",
+    "rootGalaxy": "Vincent Vega",
+    "depth": 8,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Vincent Vega 11.833",
+    "rootGalaxy": "Vincent Vega",
+    "depth": 11,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Vincent Vega 12.895",
+    "rootGalaxy": "Vincent Vega",
+    "depth": 12,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Pitkin 4.922",
+    "rootGalaxy": "Pitkin",
+    "depth": 4,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Sine 9.860",
+    "rootGalaxy": "Sine",
+    "depth": 9,
+    "isFullyExplored": false,
+    "levels": []
   }
 ]

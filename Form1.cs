@@ -10,7 +10,7 @@ namespace ssbot_6_cs {
         private List<Label> statusLabels = new();
         private AddBotInstance? addBotInstance;
         private SetAiForm? setAiForm;
-        private SetCombatAiForm? setCombatAiForm;
+        private SingleDropdownForm? setCombatAiForm;
 
         private List<uint> processList = new();
         public BotWindow() {
@@ -131,12 +131,23 @@ namespace ssbot_6_cs {
                 };
                 contextMenu.Items.Add("Set combat AI").Click += (sender, args) => {
                     if(setCombatAiForm == null || setCombatAiForm.IsDisposed) {
-                        setCombatAiForm = new SetCombatAiForm();
-                        setCombatAiForm.SetBot(forBot);
+                        setCombatAiForm = new SingleDropdownForm();
+                        setCombatAiForm.SetMode(forBot, SingleDropdownForm.Mode.SetCombatAi);
                         setCombatAiForm.Show();
                     } else {
                         setCombatAiForm.Focus();
-                        setCombatAiForm.SetBot(forBot);
+                        setCombatAiForm.SetMode(forBot, SingleDropdownForm.Mode.SetCombatAi);
+                        setCombatAiForm.Show();
+                    }
+                };
+                contextMenu.Items.Add("Set squad role").Click += (sender, args) => {
+                    if(setCombatAiForm == null || setCombatAiForm.IsDisposed) {
+                        setCombatAiForm = new SingleDropdownForm();
+                        setCombatAiForm.SetMode(forBot, SingleDropdownForm.Mode.SetAssistRole);
+                        setCombatAiForm.Show();
+                    } else {
+                        setCombatAiForm.Focus();
+                        setCombatAiForm.SetMode(forBot, SingleDropdownForm.Mode.SetAssistRole);
                         setCombatAiForm.Show();
                     }
                 };
@@ -157,6 +168,11 @@ namespace ssbot_6_cs {
                             else bot.Unpause(unpauseColor);
                         }
                     }
+                };
+                contextMenu.Items.Add("Repair").Click += (sender, args) => {
+                    forBot.needRepair = true;
+                };
+                contextMenu.Items.Add("===").Click += (sender, args) => {
                 };
                 contextMenu.Items.Add("Inventory dump").Click += (sender, args) => {
                     forBot.DumpInventory();
@@ -307,9 +323,6 @@ namespace ssbot_6_cs {
                     } finally {
                         BotInstance.ResumeThread(forBot.hProcess);
                     }
-                };
-                contextMenu.Items.Add("Repair").Click += (sender, args) => {
-                    forBot.needRepair = true;
                 };
 
                 contextMenu.ForeColor = Color.Lime;

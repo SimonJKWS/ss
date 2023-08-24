@@ -8,6 +8,7 @@ using System.Xml.Linq;
 namespace ssbot_6_cs {
     internal class SSGuiElement {
         public nint address;
+        public bool enabled;
         public Vector2 position;
         public string text;
         public string dialogName;
@@ -22,12 +23,16 @@ namespace ssbot_6_cs {
         // 0x614 - ?
         // 89C - table?
 
+        public void Toggle(Memory memory, bool state) {
+            memory.Write(state, address + 0x98);
+        }
 
         public virtual void Read(Memory memory, nint address) {
             this.address = address;
             controlsOwned = memory.ReadVector(address + 0xC);
             owner = memory.Read<int>(address + 0x24);
             position = memory.ReadGUIPos(address + 0x38);
+            enabled = memory.Read<bool>(address + 0x98);
             text = memory.ReadWString(address + 0x9C);
             dialogName = memory.ReadControlName(address + 0x494);
         }

@@ -1,12 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Numerics;
-using System.Text;
-using System.Threading.Tasks;
-using static ssbot_6_cs.SingleInputForm;
-
-namespace ssbot_6_cs {
+﻿namespace ssbot_6_cs {
     internal class AI_Assist: AI {
         public override string? name => "Assist";
 
@@ -109,7 +101,7 @@ namespace ssbot_6_cs {
             bool hasLootTarget = false;
             bool moved = false;
             if(scoopLoots) {
-                var pos = leaderEntity == null? bot.playerEntity.position : leaderEntity.position;
+                var pos = leaderEntity == null ? bot.playerEntity.position : leaderEntity.position;
                 hasLootTarget = bot.ScoopLoot(combatDistance, out moved, true, null, pos);
                 if(hasLootTarget) state = State.Combat;
             }
@@ -124,6 +116,81 @@ namespace ssbot_6_cs {
                     Attack(ref moved);
                     break;
                 case Role.Healer:
+                    var primaryTarget = bot.entityList.FindByName(bot.botSettings.focusHeal, ref bot.entityList.allShips);
+                    var highestRangeWeapon = GetHealingWeaponWithHighestRange();
+                    if(highestRangeWeapon == null) {
+                        LogAction("No healing weapons");
+                        break;
+                    }
+                    Entity? secondaryTarget = null;
+                    if(primaryTarget == null || primaryTarget.shieldPercent > 0.9f) {
+                        Entity? lowestShield = null;
+                        double lowestShieldPercent = 0.5f;
+
+                        // Get secondary target with < 35% shield
+                        if(lowestShield == null) {
+                            lowestShieldPercent = 0.35f;
+                            bot.entityList.Enumerate(entity => {
+                                if(entity.shieldPercent < lowestShieldPercent && Vector2.Distance(player.position, entity.position) < highestRangeWeapon.range) {
+                                    lowestShieldPercent = entity.shieldPercent;
+                                    lowestShield = entity;
+                                }
+                                return true;
+                            }, bot.entityList.friendly);
+                        }
+                        // Get secondary target within healing range and <95% shield
+                        if(lowestShield == null) {
+                            lowestShieldPercent = 0.75f;
+                            bot.entityList.Enumerate(entity => {
+                                if(entity.shieldPercent < lowestShieldPercent && Vector2.Distance(player.position, entity.position) < highestRangeWeapon.range) {
+                                    lowestShieldPercent = entity.shieldPercent;
+                                    lowestShield = entity;
+                                }
+                                return true;
+                            }, bot.entityList.friendly);
+                        }
+                        // Get secondary target with < 70% shield
+                        if(lowestShield == null) {
+                            lowestShieldPercent = 0.7f;
+                            bot.entityList.Enumerate(entity => {
+                                if(entity.shieldPercent < lowestShieldPercent && Vector2.Distance(player.position, entity.position) < highestRangeWeapon.range) {
+                                    lowestShieldPercent = entity.shieldPercent;
+                                    lowestShield = entity;
+                                }
+                                return true;
+                            }, bot.entityList.friendly);
+                        }
+
+                        secondaryTarget = lowestShield;
+                    }
+
+                    void Heal(Entity entity) {
+                        var distance = Vector2.Distance(bot.playerEntity.position, entity.position);
+                        var bestWeapon = GetBestHealingWeapon()!;
+                        var bestWeaponInRange = GetBestHealingWeaponWithRange(distance)!;
+                        if(distance > bestWeapon.range * 0.99f) {
+                            bot.Autopilot(ref entity);
+                            moved = true;
+                        } else {
+                            bot.StopShip();
+                            bot.RotateTowards(ref entity);
+                            moved = true;
+                        }
+
+                        bot.SelectWeapon(bestWeaponInRange.id);
+                        bot.Shoot(true);
+                    }
+
+                    if(primaryTarget != null && primaryTarget.shieldPercent <= 0.9f) {
+                        Heal(primaryTarget);
+                    } else if(secondaryTarget != null) {
+                        Heal(secondaryTarget);
+                    } else if(primaryTarget != null && player.energyPercent > 0.5f) {
+                        Heal(primaryTarget);
+                    } else {
+                        bot.Shoot(false);
+                    }
+
                     break;
                 case Role.Engi:
                     bool shouldElec = true;
@@ -173,6 +240,40 @@ namespace ssbot_6_cs {
             if(!bot.lockToPositionToggle && !moved && autoBrake && !bot.IsAutopilotOn() && player.speed > 0) {
                 bot.StopShip();
             }
+        }
+
+        public Weapon? GetBestHealingWeapon() {
+            Weapon? ret = null;
+            double lowestDps = 0;
+            foreach(var weapon in bot!.weapons) {
+                if(weapon.dps > lowestDps) {
+                    lowestDps = weapon.dps;
+                    ret = weapon;
+                }
+            }
+            return ret;
+        }
+        public Weapon? GetBestHealingWeaponWithRange(double range) {
+            Weapon? ret = null;
+            double lowestDps = 0;
+            foreach(var weapon in bot!.weapons) {
+                if(weapon.dps > lowestDps && weapon.range > range) {
+                    lowestDps = weapon.dps;
+                    ret = weapon;
+                }
+            }
+            return ret;
+        }
+        public Weapon? GetHealingWeaponWithHighestRange() {
+            Weapon? ret = null;
+            double highestRange = 0;
+            foreach(var weapon in bot!.weapons) {
+                if(weapon.dps < 0 && weapon.range > highestRange) {
+                    highestRange = weapon.range;
+                    ret = weapon;
+                }
+            }
+            return ret;
         }
     }
 }
