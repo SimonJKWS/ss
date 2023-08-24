@@ -17,6 +17,7 @@ namespace ssbot_6_cs {
             InitializeComponent();
         }
         internal void SetMode(BotInstance bot, Mode mode) {
+            this.mode = mode;
             var cursorPos = Cursor.Position;
             this.Location = new Point(cursorPos.X - this.Width / 2, cursorPos.Y - this.Height / 2);
 
