@@ -1313,6 +1313,7 @@ namespace ssbot_6_cs {
                 if(ai != null) str += " " + ai.name + "/";
                 if(combatai != null) str += combatai.name + "/";
                 if(paused || Program.allBotsPaused) str += " (paused)";
+                if(ai is AI_Assist assist) str += botSettings.squadRole.ToString();
                 str += " " + ReadActionStack();
                 ThreadHelperClass.QueueSetText(this, BotWindow.instance, statusLabel, $"{name} ({playerEntity?.name}) {str}");
             }
