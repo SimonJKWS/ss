@@ -396,7 +396,7 @@ namespace ssbot_6_cs {
             //File.WriteAllText("fixed trade bay.txt", fixedStr);
 
             lock(UniverseMap.mtx) {
-                //int i = 0;
+                int i = 0;
                 //foreach(var gal in UniverseMap.galaxies) {
                 //    if(gal.layer != "Wild Space") continue;
                 //    gal.scheduledForRemap = true;
@@ -404,17 +404,24 @@ namespace ssbot_6_cs {
                 //}
                 //UniverseMap.Save();
                 //Program.Log("Scheduled " + i + " gals for remap");
-                //List<Galaxy> toDelete = new();
-                //foreach(var gal in UniverseMap.galaxies) {
-                //    if(gal.name.StartsWith("le to ")) {
-                //        toDelete.Add(gal);
-                //    }
-                //}
-                //foreach(var item in toDelete) {
-                //    UniverseMap.RemoveGalaxy(item);
-                //}
-                //UniverseMap.Save();
-                //Program.Log("Deleted " + toDelete.Count + " gals");
+
+                List<Galaxy> toDelete = new();
+                foreach(var gal in UniverseMap.galaxies) {
+                    foreach(var wormhole in gal.wormholes) {
+                        if(wormhole.leadsTo.StartsWith("le to")) {
+                            toDelete.Add(gal);
+                            break;
+                        }
+                    }
+                    //if(gal.name.StartsWith("le to ")) {
+                    //    toDelete.Add(gal);
+                    //}
+                }
+                foreach(var item in toDelete) {
+                    item.scheduledForRemap = true;
+                }
+                UniverseMap.Save();
+                Program.Log("Deleted " + toDelete.Count + " gals");
             }
         }
 
