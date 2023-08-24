@@ -10,8 +10,9 @@ using System.Windows.Forms;
 
 namespace ssbot_6_cs {
     public partial class SingleDropdownForm: Form {
-        public enum Mode { SetCombatAi, SetAssistRole }
+        public enum Mode { None, SetCombatAi, SetAssistRole }
         private Mode mode;
+        private Mode lastMode;
         private BotInstance? targetBot;
         public SingleDropdownForm() {
             InitializeComponent();
@@ -22,6 +23,8 @@ namespace ssbot_6_cs {
             this.Location = new Point(cursorPos.X - this.Width / 2, cursorPos.Y - this.Height / 2);
 
             targetBot = bot;
+            if(mode == lastMode) return;
+            lastMode = mode;
             comboBox1.Items.Clear();
             switch(mode) {
                 case Mode.SetCombatAi:
@@ -70,8 +73,6 @@ namespace ssbot_6_cs {
                     break;
                 default:
                     break;
-            }
-            if(mode == Mode.SetCombatAi) {
             }
             this.Hide();
         }
