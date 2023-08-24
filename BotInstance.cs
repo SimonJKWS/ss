@@ -332,6 +332,7 @@ namespace ssbot_6_cs {
                 //    await Task.Delay(500);
                 //    listAddress = memory.ReadAddress(weaponListAddress + 0x890);
                 //}
+                inventory.Update();
                 var weaponList = memory.ReadList(listAddress);
                 foreach(var weapon in weaponList) {
                     if(weapon == 0) continue;
@@ -1189,6 +1190,7 @@ namespace ssbot_6_cs {
                     //if(window.children[10].text.Contains("subscription expires")) isp2p = true;
                     List<string> characters = new();
                     for(int i = 17; i <= 25; i += 2) {
+                        if(i > window.children.Count) break;
                         // Extract text from start to \n
                         var text = window.children[i].text;
                         var index = text.IndexOf('\n');

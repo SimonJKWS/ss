@@ -131,7 +131,7 @@
                         if(lowestShield == null) {
                             lowestShieldPercent = 0.35f;
                             bot.entityList.Enumerate(entity => {
-                                if(entity.shieldPercent < lowestShieldPercent && Vector2.Distance(player.position, entity.position) < highestRangeWeapon.range) {
+                                if(entity.shieldMax > 0 && entity.shieldPercent < lowestShieldPercent && Vector2.Distance(player.position, entity.position) < highestRangeWeapon.range) {
                                     lowestShieldPercent = entity.shieldPercent;
                                     lowestShield = entity;
                                 }
@@ -142,24 +142,24 @@
                         if(lowestShield == null) {
                             lowestShieldPercent = 0.75f;
                             bot.entityList.Enumerate(entity => {
-                                if(entity.shieldPercent < lowestShieldPercent && Vector2.Distance(player.position, entity.position) < highestRangeWeapon.range) {
+                                if(entity.shieldMax > 0 && entity.shieldPercent < lowestShieldPercent && Vector2.Distance(player.position, entity.position) < highestRangeWeapon.range) {
                                     lowestShieldPercent = entity.shieldPercent;
                                     lowestShield = entity;
                                 }
                                 return true;
                             }, bot.entityList.friendly);
                         }
-                        // Get secondary target with < 70% shield
-                        if(lowestShield == null) {
-                            lowestShieldPercent = 0.7f;
-                            bot.entityList.Enumerate(entity => {
-                                if(entity.shieldPercent < lowestShieldPercent && Vector2.Distance(player.position, entity.position) < highestRangeWeapon.range) {
-                                    lowestShieldPercent = entity.shieldPercent;
-                                    lowestShield = entity;
-                                }
-                                return true;
-                            }, bot.entityList.friendly);
-                        }
+                        //// Get secondary target with < 70% shield
+                        //if(lowestShield == null) {
+                        //    lowestShieldPercent = 0.7f;
+                        //    bot.entityList.Enumerate(entity => {
+                        //        if(entity.shieldPercent < lowestShieldPercent && Vector2.Distance(player.position, entity.position) < highestRangeWeapon.range) {
+                        //            lowestShieldPercent = entity.shieldPercent;
+                        //            lowestShield = entity;
+                        //        }
+                        //        return true;
+                        //    }, bot.entityList.friendly);
+                        //}
 
                         secondaryTarget = lowestShield;
                     }
@@ -183,7 +183,8 @@
                             }
                         }
 
-                        bot.SelectWeapon(bestWeaponInRange.id);
+                        var weaponItem = bot.inventory.GetItem(bestWeaponInRange.name);
+                        if(weaponItem != null) bot.inventory.UseItem(weaponItem);
                         bot.Shoot(true);
                     }
 

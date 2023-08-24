@@ -342,7 +342,7 @@ namespace ssbot_6_cs {
                                 if(allRawEntities[i].teamname.StartsWith("DX") || allRawEntities[i].IsHostile) viableTargets.Add(allRawEntities[i]);
                             } else {
                                 bool ok = true;
-                                if(allRawEntities[i].IsFriend) ok = false;
+                                if(allRawEntities[i].IsFriend || (playerEntity.teamname != "" && allRawEntities[i].teamname == playerEntity.teamname)) ok = false;
                                 if(Program.DoNotAttackTeams.Contains(allRawEntities[i].teamname) && !allRawEntities[i].IsHostile) ok = false;
                                 if(allRawEntities[i].shipname == "Wasp Fighter") ok = false;
 

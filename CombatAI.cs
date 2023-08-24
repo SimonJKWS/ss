@@ -56,7 +56,7 @@
         }
 
         public Weapon GetOptimalWeapon(float range) {
-            return bot!.weapons!.Where(e => e.range > range).OrderByDescending(e => e.dps).FirstOrDefault()!;
+            return bot!.weapons!.Where(e => e.range > range && (range < 100 || e.range > 500)).OrderByDescending(e => e.dps).FirstOrDefault()!;
         }
 
         protected void MarkEnemy() {
@@ -339,7 +339,9 @@
             var weapon = GetOptimalWeapon(distance);
 
             if(weapon != null) {
-                bot.SelectWeapon(weapon.id);
+                var weaponItem = bot.inventory.GetItem(weapon.name);
+                bot.inventory.UseItem(weaponItem);
+                //bot.SelectWeapon(weapon.id);
                 if(distance < weapon.range)
                     bot.Shoot(true);
                 else

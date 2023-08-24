@@ -26,11 +26,6 @@
       "lockoutTime": 126098000
     },
     {
-      "lockoutGalaxy": "DG Brainchild 0.36A",
-      "lockoutStart": 1692816125862,
-      "lockoutTime": 37074000
-    },
-    {
       "lockoutGalaxy": "DG Zarss 0.31",
       "lockoutStart": 1692816369403,
       "lockoutTime": 123231000
@@ -41,73 +36,108 @@
       "lockoutTime": 3600000000
     },
     {
-      "lockoutGalaxy": "DG Silver Destiny 0.117A",
-      "lockoutStart": 1692832462808,
+      "lockoutGalaxy": "DG Vustaban 0.178",
+      "lockoutStart": 1692911718593,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Silver Destiny 3.117A",
-      "lockoutStart": 1692832467561,
+      "lockoutGalaxy": "DG Vustaban 3.178",
+      "lockoutStart": 1692911745215,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Silver Destiny 0.117B",
-      "lockoutStart": 1692832580674,
+      "lockoutGalaxy": "DG Brin 0.429",
+      "lockoutStart": 1692911861369,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Silver Destiny 2.117B",
-      "lockoutStart": 1692832606244,
+      "lockoutGalaxy": "DG Brin 4.429",
+      "lockoutStart": 1692911886224,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Silver Destiny 9.117",
-      "lockoutStart": 1692832606266,
+      "lockoutGalaxy": "DG Zarss 0.355B",
+      "lockoutStart": 1692911993172,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Kornbluth 0.518",
-      "lockoutStart": 1692832713712,
+      "lockoutGalaxy": "DG Zarss 2.355B",
+      "lockoutStart": 1692912000807,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Kornbluth 4.518",
-      "lockoutStart": 1692832718911,
+      "lockoutGalaxy": "DG Zarss 0.355A",
+      "lockoutStart": 1692912091266,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Black Haze 0.221",
-      "lockoutStart": 1692832963018,
+      "lockoutGalaxy": "DG Zarss 2.355A",
+      "lockoutStart": 1692912092485,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Black Haze 7.221",
-      "lockoutStart": 1692832973511,
+      "lockoutGalaxy": "DG Zarss 6.355",
+      "lockoutStart": 1692912092497,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Black Haze 0.267A",
-      "lockoutStart": 1692833094713,
+      "lockoutGalaxy": "DG Edmondson 0.371",
+      "lockoutStart": 1692912640263,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Black Haze 3.267A",
-      "lockoutStart": 1692833095183,
+      "lockoutGalaxy": "DG Edmondson 10.371",
+      "lockoutStart": 1692912643907,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Black Haze 11.267",
-      "lockoutStart": 1692833095199,
+      "lockoutGalaxy": "DG Tamawhock 0.127",
+      "lockoutStart": 1692912956312,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Muliphein 0.415A",
-      "lockoutStart": 1692833292137,
+      "lockoutGalaxy": "DG Tamawhock 3.127",
+      "lockoutStart": 1692912963181,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Muliphein 4.415A",
-      "lockoutStart": 1692833309211,
+      "lockoutGalaxy": "DG Tamawhock 0.310",
+      "lockoutStart": 1692913067824,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tamawhock 5.310",
+      "lockoutStart": 1692913088135,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tamawhock 0.366",
+      "lockoutStart": 1692913244466,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tamawhock 5.366",
+      "lockoutStart": 1692913256647,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Krochor 0.198",
+      "lockoutStart": 1692913398284,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Krochor 4.198",
+      "lockoutStart": 1692913412420,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Krochor 0.202A",
+      "lockoutStart": 1692913579259,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Krochor 2.202A",
+      "lockoutStart": 1692913586634,
       "lockoutTime": 3600000
     }
   ]
