@@ -38,11 +38,7 @@ namespace ssbot_6_cs {
             var json = Newtonsoft.Json.JsonConvert.SerializeObject(this, Formatting.Indented, jsonsettings);
             System.IO.File.WriteAllText(path, json);
         }
-        public void Save() {
-            var path = System.IO.Path.Combine(BOT_SETTINGS_FOLDER, bot.selectedCharacter + ".json"); 
-            var json = Newtonsoft.Json.JsonConvert.SerializeObject(this, Newtonsoft.Json.Formatting.Indented);
-            System.IO.File.WriteAllText(path, json);
-        }
+
         public void Load() {
             var path = System.IO.Path.Combine(BOT_SETTINGS_FOLDER, bot.selectedCharacter + ".json");
             if(!System.IO.File.Exists(path)) return;

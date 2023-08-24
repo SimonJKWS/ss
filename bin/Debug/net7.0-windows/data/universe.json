@@ -873,7 +873,7 @@
     "id": 32786,
     "name": "Furud",
     "layer": "EarthForce Space",
-    "ownedBy": "",
+    "ownedBy": "Earthforce",
     "dangerFactor": 0.1,
     "isInstance": false,
     "isDungeon": false,
@@ -1358,7 +1358,7 @@
     "id": 32777,
     "name": "Caffeine",
     "layer": "EarthForce Space",
-    "ownedBy": "Earthforce",
+    "ownedBy": "",
     "dangerFactor": 0.0,
     "isInstance": false,
     "isDungeon": false,
@@ -3810,7 +3810,7 @@
     "id": 36661,
     "name": "Earthforce Perilous Outpost",
     "layer": "Perilous Space",
-    "ownedBy": "Earthforce",
+    "ownedBy": "",
     "dangerFactor": 2.0,
     "isInstance": false,
     "isDungeon": false,
@@ -58417,59 +58417,27 @@
     ]
   },
   {
-    "id": 36478,
+    "id": 0,
     "name": "Vincent Vega",
-    "layer": "Perilous Space",
-    "ownedBy": "",
-    "dangerFactor": 2.6,
+    "layer": null,
+    "ownedBy": null,
+    "dangerFactor": 0.0,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [
-      {
-        "name": "Wormhole to Minelava",
-        "leadsTo": "Minelava"
-      },
-      {
-        "name": "Wormhole to Pitkin",
-        "leadsTo": "Pitkin"
-      },
-      {
-        "name": "Wormhole to DG Vincent Vega 9.702",
-        "leadsTo": "DG Vincent Vega 9.702"
-      },
-      {
-        "name": "Wormhole to DG Vincent Vega 8.774",
-        "leadsTo": "DG Vincent Vega 8.774"
-      },
-      {
-        "name": "Wormhole to DG Vincent Vega 11.833",
-        "leadsTo": "DG Vincent Vega 11.833"
-      },
-      {
-        "name": "Wormhole to DG Vincent Vega 12.895",
-        "leadsTo": "DG Vincent Vega 12.895"
-      }
-    ],
-    "dungeons": 4,
-    "stars": 3,
-    "planets": 9,
-    "moons": 9,
-    "asteroids": 40,
-    "aistations": 1,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": true,
+    "explored": false,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": [
-      "Wormhole to Minelava",
-      "Wormhole to Pitkin",
-      "Wormhole to DG Vincent Vega 9.702",
-      "Wormhole to DG Vincent Vega 8.774",
-      "Wormhole to DG Vincent Vega 11.833",
-      "Wormhole to DG Vincent Vega 12.895"
-    ]
+    "wormholeNames": []
   },
   {
     "id": 36444,
@@ -64457,44 +64425,27 @@
     ]
   },
   {
-    "id": 36590,
+    "id": 0,
     "name": "Sine",
-    "layer": "Perilous Space",
+    "layer": null,
     "ownedBy": null,
-    "dangerFactor": 2.8,
+    "dangerFactor": 0.0,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [
-      {
-        "name": "Wormhole to Pascal",
-        "leadsTo": "Pascal"
-      },
-      {
-        "name": "Wormhole to Pitkin",
-        "leadsTo": "Pitkin"
-      },
-      {
-        "name": "Wormhole to DG Sine 9.860",
-        "leadsTo": "DG Sine 9.860"
-      }
-    ],
-    "dungeons": 1,
-    "stars": 3,
-    "planets": 14,
-    "moons": 16,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
     "asteroids": 0,
-    "aistations": 3,
+    "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": true,
+    "explored": false,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": [
-      "Wormhole to Pascal",
-      "Wormhole to Pitkin",
-      "Wormhole to DG Sine 9.860"
-    ]
+    "wormholeNames": []
   },
   {
     "id": 157472,
@@ -75074,54 +75025,27 @@
     ]
   },
   {
-    "id": 36568,
+    "id": 0,
     "name": "Pitkin",
-    "layer": "Perilous Space",
+    "layer": "",
     "ownedBy": "",
-    "dangerFactor": 2.8,
+    "dangerFactor": 0.0,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [
-      {
-        "name": "Wormhole to Vincent Vega",
-        "leadsTo": "Vincent Vega"
-      },
-      {
-        "name": "Wormhole to Flowers",
-        "leadsTo": "Flowers"
-      },
-      {
-        "name": "Wormhole to Sine",
-        "leadsTo": "Sine"
-      },
-      {
-        "name": "Wormhole to The Mausoleum",
-        "leadsTo": "The Mausoleum"
-      },
-      {
-        "name": "Wormhole to DG Pitkin 4.922",
-        "leadsTo": "DG Pitkin 4.922"
-      }
-    ],
-    "dungeons": 1,
-    "stars": 3,
-    "planets": 9,
-    "moons": 10,
-    "asteroids": 113,
-    "aistations": 1,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": true,
+    "explored": false,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": [
-      "Wormhole to Vincent Vega",
-      "Wormhole to Flowers",
-      "Wormhole to Sine",
-      "Wormhole to The Mausoleum",
-      "Wormhole to DG Pitkin 4.922"
-    ]
+    "wormholeNames": []
   },
   {
     "id": 36498,
@@ -77465,29 +77389,6 @@
   },
   {
     "id": 0,
-    "name": "The Mausoleum",
-    "layer": "Perilous Space",
-    "ownedBy": "",
-    "dangerFactor": 0.0,
-    "isInstance": false,
-    "isDungeon": false,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
-    "moons": 0,
-    "asteroids": 0,
-    "aistations": 0,
-    "playerstations": 0,
-    "prospectingCooldown": 0,
-    "requirements": "",
-    "explored": false,
-    "scheduledForRemap": false,
-    "isProto": false,
-    "wormholeNames": []
-  },
-  {
-    "id": 0,
     "name": "DG Checkmark 9.166",
     "layer": null,
     "ownedBy": null,
@@ -77510,39 +77411,27 @@
     "wormholeNames": []
   },
   {
-    "id": 89610,
+    "id": 0,
     "name": "DG Checkmark 5.251",
-    "layer": "EarthForce Space",
+    "layer": null,
     "ownedBy": null,
-    "dangerFactor": 4.932832,
+    "dangerFactor": 0.0,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [
-      {
-        "name": "Wormhole to Checkmark",
-        "leadsTo": "Checkmark"
-      },
-      {
-        "name": "Wormhole to DG Checkmark 4.251",
-        "leadsTo": "DG Checkmark 4.251"
-      }
-    ],
-    "dungeons": 1,
-    "stars": 1,
-    "planets": 2,
-    "moons": 1,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
     "asteroids": 0,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": true,
+    "explored": false,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": [
-      "Wormhole to Checkmark",
-      "Wormhole to DG Checkmark 4.251"
-    ]
+    "wormholeNames": []
   },
   {
     "id": 0,
@@ -152651,166 +152540,5 @@
       "Wormhole to DG Booka 1.1088B",
       "Wormhole to Booka"
     ]
-  },
-  {
-    "id": 0,
-    "name": "DG Vincent Vega 9.702",
-    "layer": "Perilous Space",
-    "ownedBy": "",
-    "dangerFactor": 0.0,
-    "isInstance": false,
-    "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
-    "moons": 0,
-    "asteroids": 0,
-    "aistations": 0,
-    "playerstations": 0,
-    "prospectingCooldown": 0,
-    "requirements": "",
-    "explored": false,
-    "scheduledForRemap": false,
-    "isProto": false,
-    "wormholeNames": []
-  },
-  {
-    "id": 0,
-    "name": "DG Vincent Vega 8.774",
-    "layer": "Perilous Space",
-    "ownedBy": "",
-    "dangerFactor": 0.0,
-    "isInstance": false,
-    "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
-    "moons": 0,
-    "asteroids": 0,
-    "aistations": 0,
-    "playerstations": 0,
-    "prospectingCooldown": 0,
-    "requirements": "",
-    "explored": false,
-    "scheduledForRemap": false,
-    "isProto": false,
-    "wormholeNames": []
-  },
-  {
-    "id": 0,
-    "name": "DG Vincent Vega 11.833",
-    "layer": "Perilous Space",
-    "ownedBy": "",
-    "dangerFactor": 0.0,
-    "isInstance": false,
-    "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
-    "moons": 0,
-    "asteroids": 0,
-    "aistations": 0,
-    "playerstations": 0,
-    "prospectingCooldown": 0,
-    "requirements": "",
-    "explored": false,
-    "scheduledForRemap": false,
-    "isProto": false,
-    "wormholeNames": []
-  },
-  {
-    "id": 0,
-    "name": "DG Vincent Vega 12.895",
-    "layer": "Perilous Space",
-    "ownedBy": "",
-    "dangerFactor": 0.0,
-    "isInstance": false,
-    "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
-    "moons": 0,
-    "asteroids": 0,
-    "aistations": 0,
-    "playerstations": 0,
-    "prospectingCooldown": 0,
-    "requirements": "",
-    "explored": false,
-    "scheduledForRemap": false,
-    "isProto": false,
-    "wormholeNames": []
-  },
-  {
-    "id": 0,
-    "name": "DG Pitkin 4.922",
-    "layer": "Perilous Space",
-    "ownedBy": "",
-    "dangerFactor": 0.0,
-    "isInstance": false,
-    "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
-    "moons": 0,
-    "asteroids": 0,
-    "aistations": 0,
-    "playerstations": 0,
-    "prospectingCooldown": 0,
-    "requirements": "",
-    "explored": false,
-    "scheduledForRemap": false,
-    "isProto": false,
-    "wormholeNames": []
-  },
-  {
-    "id": 0,
-    "name": "DG Sine 9.860",
-    "layer": "Perilous Space",
-    "ownedBy": "",
-    "dangerFactor": 0.0,
-    "isInstance": false,
-    "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
-    "moons": 0,
-    "asteroids": 0,
-    "aistations": 0,
-    "playerstations": 0,
-    "prospectingCooldown": 0,
-    "requirements": "",
-    "explored": false,
-    "scheduledForRemap": false,
-    "isProto": false,
-    "wormholeNames": []
-  },
-  {
-    "id": 0,
-    "name": "DG Checkmark 4.251",
-    "layer": "EarthForce Space",
-    "ownedBy": "",
-    "dangerFactor": 0.0,
-    "isInstance": false,
-    "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
-    "moons": 0,
-    "asteroids": 0,
-    "aistations": 0,
-    "playerstations": 0,
-    "prospectingCooldown": 0,
-    "requirements": "",
-    "explored": false,
-    "scheduledForRemap": false,
-    "isProto": false,
-    "wormholeNames": []
   }
 ]

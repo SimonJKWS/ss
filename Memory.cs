@@ -96,7 +96,6 @@ namespace ssbot_6_cs {
             public const int entity_teamname = 0x488 + 0x8;
             public const int entity_shipname = 0x88C + 0x8;
             public const int entity_shiptype = 0x8A4 + 0x8;
-            public const int entity_relation = 0x430;
 
             public const int entity_posx = 0x288;
             public const int entity_posx2 = 0x2D0 + 0x8;

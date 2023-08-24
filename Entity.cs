@@ -40,7 +40,6 @@ namespace ssbot_6_cs {
         public double shield;
         public double shieldRegen;
         public double shieldMax;
-        public float shieldPercent => (float)(shield / shieldMax);
 
         public double energy;
         public double energyRegen;
@@ -58,7 +57,6 @@ namespace ssbot_6_cs {
 
         public bool isVisible;
         public bool isTractored;
-        public byte relation;
 
         public short size;
 
@@ -152,7 +150,6 @@ namespace ssbot_6_cs {
                 energy = BitConverter.ToDouble(buffer, Memory.Offsets.entity_energy);
                 energyRegen = BitConverter.ToDouble(buffer, Memory.Offsets.entity_energyRegen);
                 energyMax = BitConverter.ToInt32(buffer, Memory.Offsets.entity_energyMax);
-                relation = buffer[Memory.Offsets.entity_relation];
             }
 
             position.x = (float)BitConverter.ToDouble(buffer, Memory.Offsets.entity_posx2);
@@ -232,9 +229,6 @@ namespace ssbot_6_cs {
         public bool IsGateLocked => (offset308 & (1 << 6)) == 0;
 
         public bool IsIrradiated => name == "SpaceShip" || level == 0 ||shield == 0;
-
-        public bool IsFriend => relation == 2 || relation == 3;
-        public bool IsHostile => relation == 1;
 
         public override string ToString() {
             return $"{name} ({baseAddress.ToString("X")})";
@@ -336,14 +330,12 @@ namespace ssbot_6_cs {
                     switch(allRawEntities[i].type) {
                         case Entity.EntityTypes.ship:
                             allShips.Add(allRawEntities[i]);
-                            if(allRawEntities[i].IsFriend) friendly.Add(allRawEntities[i]);
-
                             if(bot.isInDungeon) {
-                                if(allRawEntities[i].teamname.StartsWith("DX") || allRawEntities[i].IsHostile) viableTargets.Add(allRawEntities[i]);
+                                if(allRawEntities[i].teamname.StartsWith("DX")) viableTargets.Add(allRawEntities[i]);
                             } else {
                                 bool ok = true;
-                                if(allRawEntities[i].IsFriend) ok = false;
-                                if(Program.DoNotAttackTeams.Contains(allRawEntities[i].teamname) && !allRawEntities[i].IsHostile) ok = false;
+                                if(allRawEntities[i].teamname == playerEntity.teamname) ok = false;
+                                if(Program.DoNotAttackTeams.Contains(allRawEntities[i].teamname)) ok = false;
                                 if(allRawEntities[i].shipname == "Wasp Fighter") ok = false;
 
                                 if(ok) {
