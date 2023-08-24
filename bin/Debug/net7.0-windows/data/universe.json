@@ -5860,7 +5860,7 @@
     "id": 33102,
     "name": "Vespucci",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 0.8,
     "isInstance": false,
     "isDungeon": false,
@@ -6777,7 +6777,7 @@
     "id": 32992,
     "name": "Duhr",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 0.8,
     "isInstance": false,
     "isDungeon": false,
@@ -46108,7 +46108,7 @@
     "id": 37223,
     "name": "Bones",
     "layer": "Kalthi Depths",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 4.3,
     "isInstance": false,
     "isDungeon": false,
@@ -46268,7 +46268,7 @@
     "id": 37240,
     "name": "Mole",
     "layer": "Kalthi Depths",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 4.4,
     "isInstance": false,
     "isDungeon": false,
@@ -46934,7 +46934,7 @@
     "id": 37251,
     "name": "Castor",
     "layer": "Kalthi Depths",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 4.6,
     "isInstance": false,
     "isDungeon": false,
@@ -71255,27 +71255,44 @@
     ]
   },
   {
-    "id": 0,
+    "id": 37276,
     "name": "Tierra del Fuego",
-    "layer": "",
+    "layer": "Kalthi Depths",
     "ownedBy": "",
-    "dangerFactor": 0.0,
+    "dangerFactor": 4.8,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
-    "moons": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Yuyu",
+        "leadsTo": "Yuyu"
+      },
+      {
+        "name": "Wormhole to Backwater",
+        "leadsTo": "Backwater"
+      },
+      {
+        "name": "Wormhole to DG Tierra del Fuego 7.1108",
+        "leadsTo": "DG Tierra del Fuego 7.1108"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 5,
+    "planets": 16,
+    "moons": 20,
     "asteroids": 0,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Yuyu",
+      "Wormhole to Backwater",
+      "Wormhole to DG Tierra del Fuego 7.1108"
+    ]
   },
   {
     "id": 0,
@@ -100581,7 +100598,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 2 enemies remain.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
@@ -103221,7 +103238,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
@@ -104561,7 +104578,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
@@ -105511,7 +105528,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
@@ -109956,7 +109973,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
@@ -112544,7 +112561,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 2 enemies remain.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
@@ -112754,7 +112771,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
@@ -138759,7 +138776,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
@@ -140409,7 +140426,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
@@ -145180,7 +145197,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 2 enemies remain.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
@@ -150574,7 +150591,7 @@
     "id": 152419463,
     "name": "DG Rutherford 2.979A",
     "layer": "Kalthi Depths",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 45.766895,
     "isInstance": false,
     "isDungeon": true,
@@ -152264,27 +152281,39 @@
     ]
   },
   {
-    "id": 0,
+    "id": 152440200,
     "name": "DG Leiber 2.1120B",
     "layer": "Kalthi Depths",
     "ownedBy": "",
-    "dangerFactor": 0.0,
+    "dangerFactor": 50.92537,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
-    "moons": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Leiber 6.1120",
+        "leadsTo": "DG Leiber 6.1120"
+      },
+      {
+        "name": "Wormhole to DG Leiber 1.1120B",
+        "leadsTo": "DG Leiber 1.1120B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 3,
+    "moons": 1,
     "asteroids": 0,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to DG Leiber 6.1120",
+      "Wormhole to DG Leiber 1.1120B"
+    ]
   },
   {
     "id": 152440171,
@@ -152861,8 +152890,43 @@
     ]
   },
   {
-    "id": 0,
+    "id": 152419482,
     "name": "DG Rutherford 0.979A",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 46.68244,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Rutherford 1.979A",
+        "leadsTo": "DG Rutherford 1.979A"
+      },
+      {
+        "name": "Wormhole to Rutherford",
+        "leadsTo": "Rutherford"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Rutherford 1.979A",
+      "Wormhole to Rutherford"
+    ]
+  },
+  {
+    "id": 0,
+    "name": "DG Tierra del Fuego 7.1108",
     "layer": "Kalthi Depths",
     "ownedBy": "",
     "dangerFactor": 0.0,
@@ -152882,5 +152946,75 @@
     "scheduledForRemap": false,
     "isProto": false,
     "wormholeNames": []
+  },
+  {
+    "id": 152440213,
+    "name": "DG Leiber 1.1120B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 51.35016,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Leiber 2.1120B",
+        "leadsTo": "DG Leiber 2.1120B"
+      },
+      {
+        "name": "Wormhole to DG Leiber 0.1120B",
+        "leadsTo": "DG Leiber 0.1120B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 3,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Leiber 2.1120B",
+      "Wormhole to DG Leiber 0.1120B"
+    ]
+  },
+  {
+    "id": 152440230,
+    "name": "DG Leiber 0.1120B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 51.928772,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Leiber 1.1120B",
+        "leadsTo": "DG Leiber 1.1120B"
+      },
+      {
+        "name": "Wormhole to Leiber",
+        "leadsTo": "Leiber"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 2,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Leiber 1.1120B",
+      "Wormhole to Leiber"
+    ]
   }
 ]

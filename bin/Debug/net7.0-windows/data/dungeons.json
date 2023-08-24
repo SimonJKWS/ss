@@ -2047,10 +2047,16 @@
         "galaxy": "DG Lamat 2.146A",
         "mobs": [
           {
-            "name": "S.B. Siniy",
+            "name": "S.B. Prussian Blue",
             "ship": "Space Blue Gamma",
-            "level": 515,
+            "level": 538,
             "amount": 2
+          },
+          {
+            "name": "Space Blue Alpha Prototype Fighter",
+            "ship": "Space Blue Alpha Fighter Hull",
+            "level": 515,
+            "amount": 1
           }
         ]
       },
@@ -5100,16 +5106,16 @@
         "galaxy": "DG Vustaban 1.443A",
         "mobs": [
           {
-            "name": "S.B. Polywhirl",
+            "name": "S.B. Obsidian Blues",
             "ship": "Space Blue Gamma",
-            "level": 543,
+            "level": 528,
             "amount": 4
           },
           {
             "name": "Space Blue Alpha Prototype Fighter",
             "ship": "Space Blue Alpha Fighter Hull",
             "level": 528,
-            "amount": 1
+            "amount": 3
           }
         ]
       },
@@ -5231,10 +5237,16 @@
         "galaxy": "DG Vustaban 1.544A",
         "mobs": [
           {
-            "name": "Roasted Nuts",
+            "name": "Nutvis has Left The Building",
             "ship": "Inequanimity",
-            "level": 494,
+            "level": 516,
             "amount": 3
+          },
+          {
+            "name": "Inequalization Missile",
+            "ship": "Tiny Nut Missile Hull",
+            "level": 461,
+            "amount": 2
           }
         ]
       },
@@ -10480,7 +10492,7 @@
         "galaxy": "DG Silver Destiny 1.117B",
         "mobs": [
           {
-            "name": "S.B. Null Ultramarine",
+            "name": "S.B. Ice 9",
             "ship": "Space Blue Gamma",
             "level": 520,
             "amount": 3
@@ -10488,8 +10500,8 @@
           {
             "name": "Space Blue Alpha Prototype Fighter",
             "ship": "Space Blue Alpha Fighter Hull",
-            "level": 520,
-            "amount": 1
+            "level": 528,
+            "amount": 2
           }
         ]
       },
@@ -26437,22 +26449,22 @@
         "galaxy": "DG Leiber 0.1086A",
         "mobs": [
           {
-            "name": "WhatIAMDoing",
-            "ship": "Jelly Mothership",
-            "level": 4024,
-            "amount": 1
+            "name": "Degenerate Doohickey",
+            "ship": "Conclusion",
+            "level": 3229,
+            "amount": 8
           },
           {
-            "name": "Kiss the Cup",
-            "ship": "Conclusion",
-            "level": 3239,
-            "amount": 8
+            "name": "Regular Celery",
+            "ship": "Jelly Mothership",
+            "level": 4010,
+            "amount": 1
           },
           {
             "name": "Jelly Spawn",
             "ship": "Jelly Spawn Fighter Hull",
-            "level": 4024,
-            "amount": 1
+            "level": 4010,
+            "amount": 4
           }
         ]
       }
@@ -26579,22 +26591,22 @@
         "galaxy": "DG Leiber 0.1099B",
         "mobs": [
           {
-            "name": "BriteCollegeYears",
-            "ship": "Crystal Abomination",
-            "level": 3818,
-            "amount": 1
-          },
-          {
-            "name": "sword gun",
+            "name": "Gentle Reader",
             "ship": "Conclusion",
-            "level": 3236,
+            "level": 3223,
             "amount": 8
           },
           {
             "name": "Crystal Shard Fighter",
             "ship": "Crystal Shard Fighter Hull",
-            "level": 3818,
-            "amount": 3
+            "level": 3823,
+            "amount": 4
+          },
+          {
+            "name": "Oldfactory Nerves",
+            "ship": "Crystal Abomination",
+            "level": 3823,
+            "amount": 1
           }
         ]
       }
@@ -26652,6 +26664,51 @@
             "name": "habari gani",
             "ship": "Frail Glaucopennia",
             "level": 3329,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Leiber 2.1120B",
+        "mobs": [
+          {
+            "name": "naval baste",
+            "ship": "Decrepit Phoenix",
+            "level": 3326,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Leiber 1.1120B",
+        "mobs": [
+          {
+            "name": "Whim Worshipping Honey I shrunk the wasp the Terrible",
+            "ship": "Loyal Hive",
+            "level": 3010,
+            "amount": 8
+          },
+          {
+            "name": "Wasp",
+            "ship": "Wasp Fighter",
+            "level": 3010,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Leiber 0.1120B",
+        "mobs": [
+          {
+            "name": "Papers Please",
+            "ship": "Partisan",
+            "level": 3926,
+            "amount": 1
+          },
+          {
+            "name": "Taurus",
+            "ship": "Stellation",
+            "level": 2860,
             "amount": 8
           }
         ]
@@ -27450,6 +27507,13 @@
     "name": "DG Sine 9.860",
     "rootGalaxy": "Sine",
     "depth": 9,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Tierra del Fuego 7.1108",
+    "rootGalaxy": "Tierra del Fuego",
+    "depth": 7,
     "isFullyExplored": false,
     "levels": []
   }

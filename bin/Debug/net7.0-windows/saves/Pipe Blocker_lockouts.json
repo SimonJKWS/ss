@@ -26,43 +26,73 @@
       "lockoutTime": 3600000000
     },
     {
-      "lockoutGalaxy": "DG Epitome 0.325",
-      "lockoutStart": 1692832687342,
+      "lockoutGalaxy": "DG Ossified 0.493B",
+      "lockoutStart": 1692911773096,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Epitome 6.325",
-      "lockoutStart": 1692832688569,
+      "lockoutGalaxy": "DG Ossified 5.493B",
+      "lockoutStart": 1692911787439,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Dumas 0.113C",
-      "lockoutStart": 1692832971825,
+      "lockoutGalaxy": "DG Ossified 0.493A",
+      "lockoutStart": 1692911923907,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Dumas 5.113C",
-      "lockoutStart": 1692832976434,
+      "lockoutGalaxy": "DG Ossified 5.493A",
+      "lockoutStart": 1692911924182,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Dumas 13.113",
-      "lockoutStart": 1692832976468,
+      "lockoutGalaxy": "DG Ossified 12.493",
+      "lockoutStart": 1692911924192,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Arkin 0.147A",
-      "lockoutStart": 1692833187812,
+      "lockoutGalaxy": "DG Auriga 0.162",
+      "lockoutStart": 1692912150667,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Arkin 2.147A",
-      "lockoutStart": 1692833203159,
+      "lockoutGalaxy": "DG Auriga 6.162",
+      "lockoutStart": 1692912153180,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Arkin 13.147",
-      "lockoutStart": 1692833203177,
+      "lockoutGalaxy": "DG Faulkner 0.536A",
+      "lockoutStart": 1692912841530,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Faulkner 5.536A",
+      "lockoutStart": 1692912848893,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Faulkner 13.536",
+      "lockoutStart": 1692912848902,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Bernott 0.112B",
+      "lockoutStart": 1692913013132,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Bernott 4.112B",
+      "lockoutStart": 1692913028064,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Bernott 0.112A",
+      "lockoutStart": 1692913224792,
+      "lockoutTime": 26376000
+    },
+    {
+      "lockoutGalaxy": "DG Bernott 6.112A",
+      "lockoutStart": 1692913230736,
       "lockoutTime": 3600000
     }
   ]
