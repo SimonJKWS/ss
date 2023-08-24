@@ -332,6 +332,7 @@ namespace ssbot_6_cs {
                 //    await Task.Delay(500);
                 //    listAddress = memory.ReadAddress(weaponListAddress + 0x890);
                 //}
+                inventory.Update();
                 var weaponList = memory.ReadList(listAddress);
                 foreach(var weapon in weaponList) {
                     if(weapon == 0) continue;

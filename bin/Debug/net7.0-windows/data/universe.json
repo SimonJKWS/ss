@@ -152826,8 +152826,43 @@
     "wormholeNames": []
   },
   {
-    "id": 0,
+    "id": 152419473,
     "name": "DG Rutherford 1.979A",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 46.192257,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Rutherford 2.979A",
+        "leadsTo": "DG Rutherford 2.979A"
+      },
+      {
+        "name": "Wormhole to DG Rutherford 0.979A",
+        "leadsTo": "DG Rutherford 0.979A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 5,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Rutherford 2.979A",
+      "Wormhole to DG Rutherford 0.979A"
+    ]
+  },
+  {
+    "id": 0,
+    "name": "DG Rutherford 0.979A",
     "layer": "Kalthi Depths",
     "ownedBy": "",
     "dangerFactor": 0.0,
