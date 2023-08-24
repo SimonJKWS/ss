@@ -19,6 +19,21 @@
       "lockoutGalaxy": "Devalaya",
       "lockoutStart": 1692688483838,
       "lockoutTime": 251117000
+    },
+    {
+      "lockoutGalaxy": "DG Leiber 0.1099A",
+      "lockoutStart": 1692840913377,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Leiber 0.1099B",
+      "lockoutStart": 1692841331019,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Leiber 0.1120A",
+      "lockoutStart": 1692841732811,
+      "lockoutTime": 3600000
     }
   ]
 }

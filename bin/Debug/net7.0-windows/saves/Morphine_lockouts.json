@@ -14,6 +14,31 @@
       "lockoutGalaxy": "Red Photon Research Complex",
       "lockoutStart": 1692817751555,
       "lockoutTime": 121849000
+    },
+    {
+      "lockoutGalaxy": "DG Leiber 0.1086B",
+      "lockoutStart": 1692840150184,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Leiber 0.1086A",
+      "lockoutStart": 1692840385449,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Leiber 0.1099A",
+      "lockoutStart": 1692840913408,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Leiber 0.1099B",
+      "lockoutStart": 1692841331019,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Leiber 0.1120A",
+      "lockoutStart": 1692841732811,
+      "lockoutTime": 3600000
     }
   ]
 }

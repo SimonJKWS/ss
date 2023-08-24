@@ -29,6 +29,36 @@
       "lockoutGalaxy": "Drake",
       "lockoutStart": 1692818982403,
       "lockoutTime": 120618000
+    },
+    {
+      "lockoutGalaxy": "DG Leiber 0.1086B",
+      "lockoutStart": 1692840150277,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Leiber 0.1086A",
+      "lockoutStart": 1692840385381,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Leiber 0.1099A",
+      "lockoutStart": 1692840913347,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Leiber 0.1099B",
+      "lockoutStart": 1692841331035,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Leiber 0.1120A",
+      "lockoutStart": 1692841732780,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Booka 0.1088B",
+      "lockoutStart": 1692842542576,
+      "lockoutTime": 3600000
     }
   ]
 }

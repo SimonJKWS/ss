@@ -273,7 +273,7 @@
     "id": 32806,
     "name": "Oltion",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 0.5,
     "isInstance": false,
     "isDungeon": false,
@@ -363,7 +363,7 @@
     "id": 32858,
     "name": "Checkmark",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 0.4,
     "isInstance": false,
     "isDungeon": false,
@@ -1198,7 +1198,7 @@
     "id": 40823,
     "name": "Wolf 359",
     "layer": "EarthForce Space",
-    "ownedBy": "",
+    "ownedBy": "Wolf 359",
     "dangerFactor": 0.1,
     "isInstance": false,
     "isDungeon": false,
@@ -1413,7 +1413,7 @@
     "id": 33319,
     "name": "Sol",
     "layer": "EarthForce Space",
-    "ownedBy": "",
+    "ownedBy": "Earthforce",
     "dangerFactor": 0.0,
     "isInstance": false,
     "isDungeon": false,
@@ -1503,7 +1503,7 @@
     "id": 32824,
     "name": "Linebarger",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 0.3,
     "isInstance": false,
     "isDungeon": false,
@@ -1548,7 +1548,7 @@
     "id": 32812,
     "name": "Aludra",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 0.6,
     "isInstance": false,
     "isDungeon": false,
@@ -1841,7 +1841,7 @@
     "id": 32784,
     "name": "Taane",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 0.2,
     "isInstance": false,
     "isDungeon": false,
@@ -2616,7 +2616,7 @@
     "id": 32771,
     "name": "Seba",
     "layer": "EarthForce Space",
-    "ownedBy": "",
+    "ownedBy": "Earthforce",
     "dangerFactor": 0.0,
     "isInstance": false,
     "isDungeon": false,
@@ -3890,7 +3890,7 @@
     "id": 32810,
     "name": "Ane",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 0.3,
     "isInstance": false,
     "isDungeon": false,
@@ -4361,7 +4361,7 @@
     "id": 32942,
     "name": "Piron",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 0.4,
     "isInstance": false,
     "isDungeon": false,
@@ -4699,7 +4699,7 @@
     "id": 32814,
     "name": "Wut",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 0.5,
     "isInstance": false,
     "isDungeon": false,
@@ -5167,7 +5167,7 @@
     "id": 32840,
     "name": "Frigga",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 0.6,
     "isInstance": false,
     "isDungeon": false,
@@ -5340,7 +5340,7 @@
     "id": 32852,
     "name": "Yeller",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 0.8,
     "isInstance": false,
     "isDungeon": false,
@@ -5905,7 +5905,7 @@
     "id": 32828,
     "name": "Aram",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 0.7,
     "isInstance": false,
     "isDungeon": false,
@@ -6880,7 +6880,7 @@
     "id": 32956,
     "name": "Senate",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 0.8,
     "isInstance": false,
     "isDungeon": false,
@@ -9444,7 +9444,7 @@
     "id": 41298,
     "name": "Vervaardiger Processing",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "Vervaardiger",
     "dangerFactor": 0.9,
     "isInstance": false,
     "isDungeon": false,
@@ -11099,7 +11099,7 @@
     "id": 40799,
     "name": "Paxius",
     "layer": "EarthForce Space",
-    "ownedBy": "",
+    "ownedBy": "Paxius",
     "dangerFactor": 0.1,
     "isInstance": false,
     "isDungeon": false,
@@ -11564,7 +11564,7 @@
     "id": 32910,
     "name": "Albali",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 0.6,
     "isInstance": false,
     "isDungeon": false,
@@ -12660,7 +12660,7 @@
     "id": 41017,
     "name": "East Vindia",
     "layer": "EarthForce Space",
-    "ownedBy": "",
+    "ownedBy": "East Vindia Company",
     "dangerFactor": 0.3,
     "isInstance": false,
     "isDungeon": false,
@@ -13070,7 +13070,7 @@
     "id": 41090,
     "name": "Labyrinth",
     "layer": "EarthForce Space",
-    "ownedBy": "",
+    "ownedBy": "Minos",
     "dangerFactor": 0.4,
     "isInstance": false,
     "isDungeon": false,
@@ -13645,7 +13645,7 @@
     "id": 32912,
     "name": "Bronte",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 0.7,
     "isInstance": false,
     "isDungeon": false,
@@ -14064,7 +14064,7 @@
     "id": 32918,
     "name": "Letham",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 0.6,
     "isInstance": false,
     "isDungeon": false,
@@ -14257,7 +14257,7 @@
     "id": 41192,
     "name": "Beta Antares",
     "layer": "EarthForce Space",
-    "ownedBy": "",
+    "ownedBy": "Blue Photon",
     "dangerFactor": 0.5,
     "isInstance": false,
     "isDungeon": false,
@@ -14347,7 +14347,7 @@
     "id": 32884,
     "name": "Kurhah",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 0.5,
     "isInstance": false,
     "isDungeon": false,
@@ -14797,7 +14797,7 @@
     "id": 41232,
     "name": "Hyperion",
     "layer": "EarthForce Space",
-    "ownedBy": "",
+    "ownedBy": "Kalthi League",
     "dangerFactor": 0.6,
     "isInstance": false,
     "isDungeon": false,
@@ -14837,7 +14837,7 @@
     "id": 41175,
     "name": "Fortress",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 0.5,
     "isInstance": false,
     "isDungeon": false,
@@ -15160,7 +15160,7 @@
     "id": 41214,
     "name": "Lyceum Wormhole Research",
     "layer": "EarthForce Space",
-    "ownedBy": "",
+    "ownedBy": "Alien Defense Alliance",
     "dangerFactor": 0.7,
     "isInstance": false,
     "isDungeon": false,
@@ -15205,7 +15205,7 @@
     "id": 41282,
     "name": "Lagrange",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "Lagrangians",
     "dangerFactor": 0.7,
     "isInstance": false,
     "isDungeon": false,
@@ -16026,7 +16026,7 @@
     "id": 32833,
     "name": "Gallun",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 0.6,
     "isInstance": false,
     "isDungeon": false,
@@ -16586,7 +16586,7 @@
     "id": 33091,
     "name": "Rajnar",
     "layer": "EarthForce Space",
-    "ownedBy": "Blue Photon",
+    "ownedBy": "",
     "dangerFactor": 0.4,
     "isInstance": false,
     "isDungeon": false,
@@ -18300,17 +18300,17 @@
     ]
   },
   {
-    "id": 55740,
+    "id": 53119,
     "name": "Graveyard",
-    "layer": "Holiday",
-    "ownedBy": null,
-    "dangerFactor": 0.4,
+    "layer": "EarthForce Space",
+    "ownedBy": "Rat Zombies",
+    "dangerFactor": 0.6,
     "isInstance": false,
     "isDungeon": false,
     "wormholes": [
       {
-        "name": "Wormhole to Holiday Hub",
-        "leadsTo": "Holiday Hub"
+        "name": "Wormhole to Beta Antares",
+        "leadsTo": "Beta Antares"
       },
       {
         "name": "Rift to Plaguespace",
@@ -18334,7 +18334,7 @@
     "scheduledForRemap": false,
     "isProto": false,
     "wormholeNames": [
-      "Wormhole to Holiday Hub",
+      "Wormhole to Beta Antares",
       "Rift to Plaguespace",
       "Rift to Broodmother's Lair"
     ]
@@ -21317,7 +21317,7 @@
     "id": 32915,
     "name": "Baade's Galaxy A",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 0.8,
     "isInstance": false,
     "isDungeon": false,
@@ -25090,7 +25090,7 @@
     "id": 33271,
     "name": "Higgins",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 1.1,
     "isInstance": false,
     "isDungeon": false,
@@ -28253,7 +28253,7 @@
     "id": 32995,
     "name": "Mafindo",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 1.5,
     "isInstance": false,
     "isDungeon": false,
@@ -32677,7 +32677,7 @@
     "id": 33116,
     "name": "Zelazny",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 2.2,
     "isInstance": false,
     "isDungeon": false,
@@ -33175,7 +33175,7 @@
     "id": 33136,
     "name": "Calypso",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 2.3,
     "isInstance": false,
     "isDungeon": false,
@@ -33425,7 +33425,7 @@
     "id": 33142,
     "name": "Olson",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 2.4,
     "isInstance": false,
     "isDungeon": false,
@@ -33465,7 +33465,7 @@
     "id": 33208,
     "name": "Sussex",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 2.4,
     "isInstance": false,
     "isDungeon": false,
@@ -33695,7 +33695,7 @@
     "id": 33240,
     "name": "Bronson",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 2.5,
     "isInstance": false,
     "isDungeon": false,
@@ -33988,7 +33988,7 @@
     "id": 33094,
     "name": "Frontier",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 2.4,
     "isInstance": false,
     "isDungeon": false,
@@ -34188,7 +34188,7 @@
     "id": 33082,
     "name": "Fuji Veil",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 2.3,
     "isInstance": false,
     "isDungeon": false,
@@ -34353,7 +34353,7 @@
     "id": 33202,
     "name": "Edasich",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 2.2,
     "isInstance": false,
     "isDungeon": false,
@@ -34398,7 +34398,7 @@
     "id": 33108,
     "name": "Cetus",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 2.3,
     "isInstance": false,
     "isDungeon": false,
@@ -36687,7 +36687,7 @@
     "id": 33168,
     "name": "Grey Wind",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 2.5,
     "isInstance": false,
     "isDungeon": false,
@@ -36847,7 +36847,7 @@
     "id": 33252,
     "name": "Galactic Infraction",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 2.6,
     "isInstance": false,
     "isDungeon": false,
@@ -36882,7 +36882,7 @@
     "id": 33158,
     "name": "Drunkula",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 2.7,
     "isInstance": false,
     "isDungeon": false,
@@ -38658,7 +38658,7 @@
     "id": 32965,
     "name": "Sclanwee",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 1.6,
     "isInstance": false,
     "isDungeon": false,
@@ -38788,7 +38788,7 @@
     "id": 33061,
     "name": "Lynn",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 1.6,
     "isInstance": false,
     "isDungeon": false,
@@ -46218,7 +46218,7 @@
     "id": 37239,
     "name": "Rutherford",
     "layer": "Kalthi Depths",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 4.4,
     "isInstance": false,
     "isDungeon": false,
@@ -46934,7 +46934,7 @@
     "id": 37251,
     "name": "Castor",
     "layer": "Kalthi Depths",
-    "ownedBy": "",
+    "ownedBy": null,
     "dangerFactor": 4.6,
     "isInstance": false,
     "isDungeon": false,
@@ -47481,7 +47481,7 @@
     "id": 212466,
     "name": "Prejudice",
     "layer": "Kalthi Depths",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 4.5,
     "isInstance": false,
     "isDungeon": false,
@@ -71161,27 +71161,49 @@
     ]
   },
   {
-    "id": 0,
+    "id": 37275,
     "name": "Black Pitch",
-    "layer": "",
-    "ownedBy": "",
-    "dangerFactor": 0.0,
+    "layer": "Kalthi Depths",
+    "ownedBy": null,
+    "dangerFactor": 4.8,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
-    "moons": 0,
-    "asteroids": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Yuyu",
+        "leadsTo": "Yuyu"
+      },
+      {
+        "name": "Wormhole to Leda",
+        "leadsTo": "Leda"
+      },
+      {
+        "name": "Wormhole to DG Black Pitch 3.1033",
+        "leadsTo": "DG Black Pitch 3.1033"
+      },
+      {
+        "name": "Wormhole to DG Black Pitch 13.1054",
+        "leadsTo": "DG Black Pitch 13.1054"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 3,
+    "planets": 12,
+    "moons": 17,
+    "asteroids": 138,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Yuyu",
+      "Wormhole to Leda",
+      "Wormhole to DG Black Pitch 3.1033",
+      "Wormhole to DG Black Pitch 13.1054"
+    ]
   },
   {
     "id": 0,
@@ -72805,27 +72827,49 @@
     ]
   },
   {
-    "id": 0,
+    "id": 37324,
     "name": "Booka",
-    "layer": "",
+    "layer": "Kalthi Depths",
     "ownedBy": "",
-    "dangerFactor": 0.0,
+    "dangerFactor": 5.0,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
-    "moons": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Skeet",
+        "leadsTo": "Skeet"
+      },
+      {
+        "name": "Wormhole to Pulsehaven",
+        "leadsTo": "Pulsehaven"
+      },
+      {
+        "name": "Wormhole to Sullep",
+        "leadsTo": "Sullep"
+      },
+      {
+        "name": "Wormhole to DG Booka 12.1088",
+        "leadsTo": "DG Booka 12.1088"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 2,
+    "planets": 11,
+    "moons": 9,
     "asteroids": 0,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Skeet",
+      "Wormhole to Pulsehaven",
+      "Wormhole to Sullep",
+      "Wormhole to DG Booka 12.1088"
+    ]
   },
   {
     "id": 37361,
@@ -86610,7 +86654,7 @@
     "id": 113245,
     "name": "DG Zoeth 12.466",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 18.8174,
     "isInstance": false,
     "isDungeon": true,
@@ -90512,7 +90556,7 @@
     "id": 64912,
     "name": "DG Lynn 4.28",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 16.438269,
     "isInstance": false,
     "isDungeon": true,
@@ -94224,27 +94268,44 @@
     "wormholeNames": []
   },
   {
-    "id": 0,
+    "id": 152419436,
     "name": "DG Rutherford 16.979",
-    "layer": null,
-    "ownedBy": null,
-    "dangerFactor": 0.0,
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 44.843662,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Rutherford",
+        "leadsTo": "Rutherford"
+      },
+      {
+        "name": "Wormhole to DG Rutherford 6.979A",
+        "leadsTo": "DG Rutherford 6.979A"
+      },
+      {
+        "name": "Wormhole to DG Rutherford 8.979C",
+        "leadsTo": "DG Rutherford 8.979C"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
     "planets": 0,
     "moons": 0,
-    "asteroids": 0,
+    "asteroids": 5,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Rutherford",
+      "Wormhole to DG Rutherford 6.979A",
+      "Wormhole to DG Rutherford 8.979C"
+    ]
   },
   {
     "id": 0,
@@ -99277,7 +99338,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
@@ -100654,7 +100715,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
@@ -104214,7 +104275,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
@@ -106179,7 +106240,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 2 enemies remain.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
@@ -106784,7 +106845,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 2 enemies remain.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
@@ -107204,7 +107265,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 2 enemies remain.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
@@ -107239,7 +107300,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
@@ -107944,7 +108005,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
@@ -108259,7 +108320,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 2 enemies remain.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
@@ -108364,7 +108425,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
@@ -108964,7 +109025,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
@@ -109214,7 +109275,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 2 enemies remain.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
@@ -109499,7 +109560,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
@@ -115670,7 +115731,7 @@
     "id": 113258,
     "name": "DG Zoeth 3.466A",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 19.193748,
     "isInstance": false,
     "isDungeon": true,
@@ -115705,7 +115766,7 @@
     "id": 113312,
     "name": "DG Zoeth 7.466B",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 19.193748,
     "isInstance": false,
     "isDungeon": true,
@@ -115885,7 +115946,7 @@
     "id": 113273,
     "name": "DG Zoeth 2.466A",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 19.577623,
     "isInstance": false,
     "isDungeon": true,
@@ -116060,7 +116121,7 @@
     "id": 113283,
     "name": "DG Zoeth 1.466A",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 19.969175,
     "isInstance": false,
     "isDungeon": true,
@@ -116310,7 +116371,7 @@
     "id": 113298,
     "name": "DG Zoeth 0.466A",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 20.368559,
     "isInstance": false,
     "isDungeon": true,
@@ -119512,7 +119573,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
@@ -119827,7 +119888,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 2 enemies remain.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
@@ -120195,7 +120256,7 @@
     "id": 115911,
     "name": "DG Ban 0.490",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 19.61073,
     "isInstance": false,
     "isDungeon": true,
@@ -120357,7 +120418,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 3 enemies remain.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
@@ -120392,7 +120453,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
@@ -120615,7 +120676,7 @@
     "id": 64924,
     "name": "DG Lynn 3.28",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 16.767033,
     "isInstance": false,
     "isDungeon": true,
@@ -120790,7 +120851,7 @@
     "id": 64938,
     "name": "DG Lynn 2.28",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 17.102373,
     "isInstance": false,
     "isDungeon": true,
@@ -120930,7 +120991,7 @@
     "id": 64952,
     "name": "DG Lynn 1.28",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 17.444422,
     "isInstance": false,
     "isDungeon": true,
@@ -121280,7 +121341,7 @@
     "id": 64961,
     "name": "DG Lynn 0.28",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 17.79331,
     "isInstance": false,
     "isDungeon": true,
@@ -121692,7 +121753,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
@@ -121867,7 +121928,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
@@ -122007,7 +122068,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
@@ -122217,7 +122278,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
@@ -122602,7 +122663,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 2 enemies remain.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
@@ -124047,7 +124108,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 2 enemies remain.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
@@ -124822,7 +124883,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
@@ -125242,7 +125303,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 2 enemies remain.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
@@ -125627,7 +125688,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
@@ -126467,7 +126528,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 2 enemies remain.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
@@ -126922,7 +126983,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
@@ -128427,7 +128488,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
@@ -128650,7 +128711,7 @@
     "id": 113321,
     "name": "DG Zoeth 6.466B",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 19.577623,
     "isInstance": false,
     "isDungeon": true,
@@ -128707,7 +128768,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
@@ -128755,7 +128816,7 @@
     "id": 113338,
     "name": "DG Zoeth 5.466B",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 19.969175,
     "isInstance": false,
     "isDungeon": true,
@@ -128790,7 +128851,7 @@
     "id": 113349,
     "name": "DG Zoeth 4.466B",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 20.368559,
     "isInstance": false,
     "isDungeon": true,
@@ -128812,7 +128873,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 2 enemies remain.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
@@ -128895,7 +128956,7 @@
     "id": 113361,
     "name": "DG Zoeth 3.466B",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 20.77593,
     "isInstance": false,
     "isDungeon": true,
@@ -128930,7 +128991,7 @@
     "id": 113372,
     "name": "DG Zoeth 2.466B",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 21.191448,
     "isInstance": false,
     "isDungeon": true,
@@ -129000,7 +129061,7 @@
     "id": 113382,
     "name": "DG Zoeth 1.466B",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 21.615278,
     "isInstance": false,
     "isDungeon": true,
@@ -129035,7 +129096,7 @@
     "id": 113393,
     "name": "DG Zoeth 0.466B",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 22.047583,
     "isInstance": false,
     "isDungeon": true,
@@ -130602,7 +130663,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
@@ -131382,7 +131443,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 2 enemies remain.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
@@ -131885,7 +131946,7 @@
     "id": 78375,
     "name": "DG Adhafera 0.150A",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 14.190026,
     "isInstance": false,
     "isDungeon": true,
@@ -133632,7 +133693,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
@@ -134202,7 +134263,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 2 enemies remain.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
@@ -135512,7 +135573,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
@@ -136677,7 +136738,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
@@ -137777,7 +137838,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
@@ -139217,7 +139278,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
@@ -141367,7 +141428,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
@@ -146286,7 +146347,7 @@
     "id": 89130,
     "name": "DG Bat 2.246B",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 15.231898,
     "isInstance": false,
     "isDungeon": true,
@@ -146318,27 +146379,39 @@
     ]
   },
   {
-    "id": 0,
+    "id": 89139,
     "name": "DG Bat 1.246B",
-    "layer": "",
+    "layer": "EarthForce Space",
     "ownedBy": "",
-    "dangerFactor": 0.0,
+    "dangerFactor": 15.536536,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Bat 2.246B",
+        "leadsTo": "DG Bat 2.246B"
+      },
+      {
+        "name": "Wormhole to DG Bat 0.246B",
+        "leadsTo": "DG Bat 0.246B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
     "planets": 0,
     "moons": 0,
     "asteroids": 0,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
-    "explored": false,
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to DG Bat 2.246B",
+      "Wormhole to DG Bat 0.246B"
+    ]
   },
   {
     "id": 104180,
@@ -148818,16 +148891,25 @@
     "wormholeNames": []
   },
   {
-    "id": 0,
+    "id": 152435059,
     "name": "DG Leiber 11.1086",
-    "layer": "",
+    "layer": "Kalthi Depths",
     "ownedBy": "",
-    "dangerFactor": 0.0,
+    "dangerFactor": 50.67826,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Leiber",
+        "leadsTo": "Leiber"
+      },
+      {
+        "name": "Wormhole to DG Leiber 10.1086",
+        "leadsTo": "DG Leiber 10.1086"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 2,
     "planets": 0,
     "moons": 0,
     "asteroids": 0,
@@ -148835,45 +148917,73 @@
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Leiber",
+      "Wormhole to DG Leiber 10.1086"
+    ]
   },
   {
-    "id": 0,
+    "id": 152436893,
     "name": "DG Leiber 9.1099",
-    "layer": "",
+    "layer": "Kalthi Depths",
     "ownedBy": "",
-    "dangerFactor": 0.0,
+    "dangerFactor": 50.35301,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Leiber",
+        "leadsTo": "Leiber"
+      },
+      {
+        "name": "Wormhole to DG Leiber 8.1099",
+        "leadsTo": "DG Leiber 8.1099"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 2,
     "moons": 0,
     "asteroids": 0,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Leiber",
+      "Wormhole to DG Leiber 8.1099"
+    ]
   },
   {
-    "id": 0,
+    "id": 152440149,
     "name": "DG Leiber 6.1120",
-    "layer": "",
+    "layer": "Kalthi Depths",
     "ownedBy": "",
-    "dangerFactor": 0.0,
+    "dangerFactor": 50.31757,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Leiber",
+        "leadsTo": "Leiber"
+      },
+      {
+        "name": "Wormhole to DG Leiber 2.1120A",
+        "leadsTo": "DG Leiber 2.1120A"
+      },
+      {
+        "name": "Wormhole to DG Leiber 2.1120B",
+        "leadsTo": "DG Leiber 2.1120B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 4,
     "planets": 0,
     "moons": 0,
     "asteroids": 0,
@@ -148881,10 +148991,14 @@
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Leiber",
+      "Wormhole to DG Leiber 2.1120A",
+      "Wormhole to DG Leiber 2.1120B"
+    ]
   },
   {
     "id": 0,
@@ -150234,5 +150348,2197 @@
     "scheduledForRemap": false,
     "isProto": false,
     "wormholeNames": []
+  },
+  {
+    "id": 89148,
+    "name": "DG Bat 0.246B",
+    "layer": "EarthForce Space",
+    "ownedBy": "",
+    "dangerFactor": 15.847267,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Bat 1.246B",
+        "leadsTo": "DG Bat 1.246B"
+      },
+      {
+        "name": "Wormhole to Bat",
+        "leadsTo": "Bat"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 3,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Bat 1.246B",
+      "Wormhole to Bat"
+    ]
+  },
+  {
+    "id": 152419450,
+    "name": "DG Rutherford 6.979A",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 45.266045,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Rutherford 16.979",
+        "leadsTo": "DG Rutherford 16.979"
+      },
+      {
+        "name": "Wormhole to DG Rutherford 2.979A",
+        "leadsTo": "DG Rutherford 2.979A"
+      },
+      {
+        "name": "Wormhole to DG Rutherford 2.979B",
+        "leadsTo": "DG Rutherford 2.979B"
+      }
+    ],
+    "dungeons": 3,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 5,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Rutherford 16.979",
+      "Wormhole to DG Rutherford 2.979A",
+      "Wormhole to DG Rutherford 2.979B"
+    ]
+  },
+  {
+    "id": 152419537,
+    "name": "DG Rutherford 8.979C",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 45.441032,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Rutherford 16.979",
+        "leadsTo": "DG Rutherford 16.979"
+      },
+      {
+        "name": "Wormhole to DG Rutherford 7.979C",
+        "leadsTo": "DG Rutherford 7.979C"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 4,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Rutherford 16.979",
+      "Wormhole to DG Rutherford 7.979C"
+    ]
+  },
+  {
+    "id": 0,
+    "name": "DG Rutherford 2.979A",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 152419496,
+    "name": "DG Rutherford 2.979B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 45.8299,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Rutherford 6.979A",
+        "leadsTo": "DG Rutherford 6.979A"
+      },
+      {
+        "name": "Wormhole to DG Rutherford 1.979B",
+        "leadsTo": "DG Rutherford 1.979B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 3,
+    "moons": 1,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Rutherford 6.979A",
+      "Wormhole to DG Rutherford 1.979B"
+    ]
+  },
+  {
+    "id": 152419509,
+    "name": "DG Rutherford 1.979B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 46.213997,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Rutherford 2.979B",
+        "leadsTo": "DG Rutherford 2.979B"
+      },
+      {
+        "name": "Wormhole to DG Rutherford 0.979B",
+        "leadsTo": "DG Rutherford 0.979B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 5,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Rutherford 2.979B",
+      "Wormhole to DG Rutherford 0.979B"
+    ]
+  },
+  {
+    "id": 152419520,
+    "name": "DG Rutherford 0.979B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 46.76691,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Rutherford 1.979B",
+        "leadsTo": "DG Rutherford 1.979B"
+      },
+      {
+        "name": "Wormhole to Rutherford",
+        "leadsTo": "Rutherford"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Rutherford 1.979B",
+      "Wormhole to Rutherford"
+    ]
+  },
+  {
+    "id": 152419548,
+    "name": "DG Rutherford 7.979C",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 45.84777,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Rutherford 8.979C",
+        "leadsTo": "DG Rutherford 8.979C"
+      },
+      {
+        "name": "Wormhole to DG Rutherford 6.979C",
+        "leadsTo": "DG Rutherford 6.979C"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Rutherford 8.979C",
+      "Wormhole to DG Rutherford 6.979C"
+    ]
+  },
+  {
+    "id": 152419564,
+    "name": "DG Rutherford 6.979C",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 46.261654,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Rutherford 7.979C",
+        "leadsTo": "DG Rutherford 7.979C"
+      },
+      {
+        "name": "Wormhole to DG Rutherford 2.979C",
+        "leadsTo": "DG Rutherford 2.979C"
+      },
+      {
+        "name": "Wormhole to DG Rutherford 2.979D",
+        "leadsTo": "DG Rutherford 2.979D"
+      }
+    ],
+    "dungeons": 3,
+    "stars": 1,
+    "planets": 2,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Rutherford 7.979C",
+      "Wormhole to DG Rutherford 2.979C",
+      "Wormhole to DG Rutherford 2.979D"
+    ]
+  },
+  {
+    "id": 152419576,
+    "name": "DG Rutherford 2.979C",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 46.755875,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Rutherford 6.979C",
+        "leadsTo": "DG Rutherford 6.979C"
+      },
+      {
+        "name": "Wormhole to DG Rutherford 1.979C",
+        "leadsTo": "DG Rutherford 1.979C"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Rutherford 6.979C",
+      "Wormhole to DG Rutherford 1.979C"
+    ]
+  },
+  {
+    "id": 152419620,
+    "name": "DG Rutherford 2.979D",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 46.7489,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Rutherford 6.979C",
+        "leadsTo": "DG Rutherford 6.979C"
+      },
+      {
+        "name": "Wormhole to DG Rutherford 1.979D",
+        "leadsTo": "DG Rutherford 1.979D"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 2,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Rutherford 6.979C",
+      "Wormhole to DG Rutherford 1.979D"
+    ]
+  },
+  {
+    "id": 152419588,
+    "name": "DG Rutherford 1.979C",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 47.31399,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Rutherford 2.979C",
+        "leadsTo": "DG Rutherford 2.979C"
+      },
+      {
+        "name": "Wormhole to DG Rutherford 0.979C",
+        "leadsTo": "DG Rutherford 0.979C"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 3,
+    "moons": 1,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Rutherford 2.979C",
+      "Wormhole to DG Rutherford 0.979C"
+    ]
+  },
+  {
+    "id": 152419606,
+    "name": "DG Rutherford 0.979C",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 47.87135,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Rutherford 1.979C",
+        "leadsTo": "DG Rutherford 1.979C"
+      },
+      {
+        "name": "Wormhole to Rutherford",
+        "leadsTo": "Rutherford"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 2,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Rutherford 1.979C",
+      "Wormhole to Rutherford"
+    ]
+  },
+  {
+    "id": 152419633,
+    "name": "DG Rutherford 1.979D",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 47.250675,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Rutherford 2.979D",
+        "leadsTo": "DG Rutherford 2.979D"
+      },
+      {
+        "name": "Wormhole to DG Rutherford 0.979D",
+        "leadsTo": "DG Rutherford 0.979D"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Rutherford 2.979D",
+      "Wormhole to DG Rutherford 0.979D"
+    ]
+  },
+  {
+    "id": 152419646,
+    "name": "DG Rutherford 0.979D",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 47.796356,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Rutherford 1.979D",
+        "leadsTo": "DG Rutherford 1.979D"
+      },
+      {
+        "name": "Wormhole to Rutherford",
+        "leadsTo": "Rutherford"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 3,
+    "moons": 1,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Rutherford 1.979D",
+      "Wormhole to Rutherford"
+    ]
+  },
+  {
+    "id": 0,
+    "name": "DG Black Pitch 3.1033",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 152430543,
+    "name": "DG Black Pitch 13.1054",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 48.95847,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to Black Pitch",
+        "leadsTo": "Black Pitch"
+      },
+      {
+        "name": "Wormhole to DG Black Pitch 2.1054A",
+        "leadsTo": "DG Black Pitch 2.1054A"
+      },
+      {
+        "name": "Wormhole to DG Black Pitch 9.1054B",
+        "leadsTo": "DG Black Pitch 9.1054B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to Black Pitch",
+      "Wormhole to DG Black Pitch 2.1054A",
+      "Wormhole to DG Black Pitch 9.1054B"
+    ]
+  },
+  {
+    "id": 152430556,
+    "name": "DG Black Pitch 2.1054A",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 49.547947,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Black Pitch 13.1054",
+        "leadsTo": "DG Black Pitch 13.1054"
+      },
+      {
+        "name": "Wormhole to DG Black Pitch 1.1054A",
+        "leadsTo": "DG Black Pitch 1.1054A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Black Pitch 13.1054",
+      "Wormhole to DG Black Pitch 1.1054A"
+    ]
+  },
+  {
+    "id": 152430598,
+    "name": "DG Black Pitch 9.1054B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 49.426994,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Black Pitch 13.1054",
+        "leadsTo": "DG Black Pitch 13.1054"
+      },
+      {
+        "name": "Wormhole to DG Black Pitch 8.1054B",
+        "leadsTo": "DG Black Pitch 8.1054B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Black Pitch 13.1054",
+      "Wormhole to DG Black Pitch 8.1054B"
+    ]
+  },
+  {
+    "id": 152430607,
+    "name": "DG Black Pitch 8.1054B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 49.95903,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Black Pitch 9.1054B",
+        "leadsTo": "DG Black Pitch 9.1054B"
+      },
+      {
+        "name": "Wormhole to DG Black Pitch 7.1054B",
+        "leadsTo": "DG Black Pitch 7.1054B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 3,
+    "moons": 1,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Black Pitch 9.1054B",
+      "Wormhole to DG Black Pitch 7.1054B"
+    ]
+  },
+  {
+    "id": 152430620,
+    "name": "DG Black Pitch 7.1054B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 50.50983,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Black Pitch 8.1054B",
+        "leadsTo": "DG Black Pitch 8.1054B"
+      },
+      {
+        "name": "Wormhole to DG Black Pitch 3.1054B",
+        "leadsTo": "DG Black Pitch 3.1054B"
+      },
+      {
+        "name": "Wormhole to DG Black Pitch 2.1054C",
+        "leadsTo": "DG Black Pitch 2.1054C"
+      }
+    ],
+    "dungeons": 3,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Black Pitch 8.1054B",
+      "Wormhole to DG Black Pitch 3.1054B",
+      "Wormhole to DG Black Pitch 2.1054C"
+    ]
+  },
+  {
+    "id": 152430629,
+    "name": "DG Black Pitch 3.1054B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 50.89128,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Black Pitch 7.1054B",
+        "leadsTo": "DG Black Pitch 7.1054B"
+      },
+      {
+        "name": "Wormhole to DG Black Pitch 2.1054B",
+        "leadsTo": "DG Black Pitch 2.1054B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Black Pitch 7.1054B",
+      "Wormhole to DG Black Pitch 2.1054B"
+    ]
+  },
+  {
+    "id": 152430678,
+    "name": "DG Black Pitch 2.1054C",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 51.05079,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Black Pitch 7.1054B",
+        "leadsTo": "DG Black Pitch 7.1054B"
+      },
+      {
+        "name": "Wormhole to DG Black Pitch 1.1054C",
+        "leadsTo": "DG Black Pitch 1.1054C"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Black Pitch 7.1054B",
+      "Wormhole to DG Black Pitch 1.1054C"
+    ]
+  },
+  {
+    "id": 152430640,
+    "name": "DG Black Pitch 2.1054B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 51.47786,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Black Pitch 3.1054B",
+        "leadsTo": "DG Black Pitch 3.1054B"
+      },
+      {
+        "name": "Wormhole to DG Black Pitch 1.1054B",
+        "leadsTo": "DG Black Pitch 1.1054B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
+    "moons": 1,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Black Pitch 3.1054B",
+      "Wormhole to DG Black Pitch 1.1054B"
+    ]
+  },
+  {
+    "id": 152430655,
+    "name": "DG Black Pitch 1.1054B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 52.09096,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Black Pitch 2.1054B",
+        "leadsTo": "DG Black Pitch 2.1054B"
+      },
+      {
+        "name": "Wormhole to DG Black Pitch 0.1054B",
+        "leadsTo": "DG Black Pitch 0.1054B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 3,
+    "moons": 1,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Black Pitch 2.1054B",
+      "Wormhole to DG Black Pitch 0.1054B"
+    ]
+  },
+  {
+    "id": 152430667,
+    "name": "DG Black Pitch 0.1054B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 52.665894,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Black Pitch 1.1054B",
+        "leadsTo": "DG Black Pitch 1.1054B"
+      },
+      {
+        "name": "Wormhole to Black Pitch",
+        "leadsTo": "Black Pitch"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Black Pitch 1.1054B",
+      "Wormhole to Black Pitch"
+    ]
+  },
+  {
+    "id": 152430688,
+    "name": "DG Black Pitch 1.1054C",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 51.51644,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Black Pitch 2.1054C",
+        "leadsTo": "DG Black Pitch 2.1054C"
+      },
+      {
+        "name": "Wormhole to DG Black Pitch 0.1054C",
+        "leadsTo": "DG Black Pitch 0.1054C"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 4,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Black Pitch 2.1054C",
+      "Wormhole to DG Black Pitch 0.1054C"
+    ]
+  },
+  {
+    "id": 152430700,
+    "name": "DG Black Pitch 0.1054C",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 52.132587,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Black Pitch 1.1054C",
+        "leadsTo": "DG Black Pitch 1.1054C"
+      },
+      {
+        "name": "Wormhole to Black Pitch",
+        "leadsTo": "Black Pitch"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Black Pitch 1.1054C",
+      "Wormhole to Black Pitch"
+    ]
+  },
+  {
+    "id": 152430571,
+    "name": "DG Black Pitch 1.1054A",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 49.986588,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Black Pitch 2.1054A",
+        "leadsTo": "DG Black Pitch 2.1054A"
+      },
+      {
+        "name": "Wormhole to DG Black Pitch 0.1054A",
+        "leadsTo": "DG Black Pitch 0.1054A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Black Pitch 2.1054A",
+      "Wormhole to DG Black Pitch 0.1054A"
+    ]
+  },
+  {
+    "id": 152430584,
+    "name": "DG Black Pitch 0.1054A",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 50.475685,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Black Pitch 1.1054A",
+        "leadsTo": "DG Black Pitch 1.1054A"
+      },
+      {
+        "name": "Wormhole to Black Pitch",
+        "leadsTo": "Black Pitch"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 2,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Black Pitch 1.1054A",
+      "Wormhole to Black Pitch"
+    ]
+  },
+  {
+    "id": 152435069,
+    "name": "DG Leiber 10.1086",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 51.24124,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Leiber 11.1086",
+        "leadsTo": "DG Leiber 11.1086"
+      },
+      {
+        "name": "Wormhole to DG Leiber 9.1086",
+        "leadsTo": "DG Leiber 9.1086"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Leiber 11.1086",
+      "Wormhole to DG Leiber 9.1086"
+    ]
+  },
+  {
+    "id": 152435085,
+    "name": "DG Leiber 9.1086",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 51.787647,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Leiber 10.1086",
+        "leadsTo": "DG Leiber 10.1086"
+      },
+      {
+        "name": "Wormhole to DG Leiber 8.1086",
+        "leadsTo": "DG Leiber 8.1086"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Leiber 10.1086",
+      "Wormhole to DG Leiber 8.1086"
+    ]
+  },
+  {
+    "id": 152435095,
+    "name": "DG Leiber 8.1086",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 52.16833,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Leiber 9.1086",
+        "leadsTo": "DG Leiber 9.1086"
+      },
+      {
+        "name": "Wormhole to DG Leiber 2.1086A",
+        "leadsTo": "DG Leiber 2.1086A"
+      },
+      {
+        "name": "Wormhole to DG Leiber 4.1086B",
+        "leadsTo": "DG Leiber 4.1086B"
+      }
+    ],
+    "dungeons": 3,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Leiber 9.1086",
+      "Wormhole to DG Leiber 2.1086A",
+      "Wormhole to DG Leiber 4.1086B"
+    ]
+  },
+  {
+    "id": 152435106,
+    "name": "DG Leiber 2.1086A",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 52.6637,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Leiber 8.1086",
+        "leadsTo": "DG Leiber 8.1086"
+      },
+      {
+        "name": "Wormhole to DG Leiber 1.1086A",
+        "leadsTo": "DG Leiber 1.1086A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Leiber 8.1086",
+      "Wormhole to DG Leiber 1.1086A"
+    ]
+  },
+  {
+    "id": 152435145,
+    "name": "DG Leiber 4.1086B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 52.681767,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Leiber 8.1086",
+        "leadsTo": "DG Leiber 8.1086"
+      },
+      {
+        "name": "Wormhole to DG Leiber 3.1086B",
+        "leadsTo": "DG Leiber 3.1086B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Leiber 8.1086",
+      "Wormhole to DG Leiber 3.1086B"
+    ]
+  },
+  {
+    "id": 152435160,
+    "name": "DG Leiber 3.1086B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 53.12973,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Leiber 4.1086B",
+        "leadsTo": "DG Leiber 4.1086B"
+      },
+      {
+        "name": "Wormhole to DG Leiber 2.1086B",
+        "leadsTo": "DG Leiber 2.1086B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 5,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Leiber 4.1086B",
+      "Wormhole to DG Leiber 2.1086B"
+    ]
+  },
+  {
+    "id": 152435171,
+    "name": "DG Leiber 2.1086B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 53.51153,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Leiber 3.1086B",
+        "leadsTo": "DG Leiber 3.1086B"
+      },
+      {
+        "name": "Wormhole to DG Leiber 1.1086B",
+        "leadsTo": "DG Leiber 1.1086B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 3,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Leiber 3.1086B",
+      "Wormhole to DG Leiber 1.1086B"
+    ]
+  },
+  {
+    "id": 152435182,
+    "name": "DG Leiber 1.1086B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 53.967064,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Leiber 2.1086B",
+        "leadsTo": "DG Leiber 2.1086B"
+      },
+      {
+        "name": "Wormhole to DG Leiber 0.1086B",
+        "leadsTo": "DG Leiber 0.1086B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Leiber 2.1086B",
+      "Wormhole to DG Leiber 0.1086B"
+    ]
+  },
+  {
+    "id": 152435194,
+    "name": "DG Leiber 0.1086B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 54.56304,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Leiber 1.1086B",
+        "leadsTo": "DG Leiber 1.1086B"
+      },
+      {
+        "name": "Wormhole to Leiber",
+        "leadsTo": "Leiber"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Leiber 1.1086B",
+      "Wormhole to Leiber"
+    ]
+  },
+  {
+    "id": 152435116,
+    "name": "DG Leiber 1.1086A",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 53.198956,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Leiber 2.1086A",
+        "leadsTo": "DG Leiber 2.1086A"
+      },
+      {
+        "name": "Wormhole to DG Leiber 0.1086A",
+        "leadsTo": "DG Leiber 0.1086A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Leiber 2.1086A",
+      "Wormhole to DG Leiber 0.1086A"
+    ]
+  },
+  {
+    "id": 152435131,
+    "name": "DG Leiber 0.1086A",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 53.589912,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Leiber 1.1086A",
+        "leadsTo": "DG Leiber 1.1086A"
+      },
+      {
+        "name": "Wormhole to Leiber",
+        "leadsTo": "Leiber"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 1,
+    "moons": 1,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Leiber 1.1086A",
+      "Wormhole to Leiber"
+    ]
+  },
+  {
+    "id": 152436903,
+    "name": "DG Leiber 8.1099",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 50.783203,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Leiber 9.1099",
+        "leadsTo": "DG Leiber 9.1099"
+      },
+      {
+        "name": "Wormhole to DG Leiber 2.1099A",
+        "leadsTo": "DG Leiber 2.1099A"
+      },
+      {
+        "name": "Wormhole to DG Leiber 4.1099B",
+        "leadsTo": "DG Leiber 4.1099B"
+      }
+    ],
+    "dungeons": 3,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 5,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Leiber 9.1099",
+      "Wormhole to DG Leiber 2.1099A",
+      "Wormhole to DG Leiber 4.1099B"
+    ]
+  },
+  {
+    "id": 152436912,
+    "name": "DG Leiber 2.1099A",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 51.394226,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Leiber 8.1099",
+        "leadsTo": "DG Leiber 8.1099"
+      },
+      {
+        "name": "Wormhole to DG Leiber 1.1099A",
+        "leadsTo": "DG Leiber 1.1099A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Leiber 8.1099",
+      "Wormhole to DG Leiber 1.1099A"
+    ]
+  },
+  {
+    "id": 152436954,
+    "name": "DG Leiber 4.1099B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 51.373684,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Leiber 8.1099",
+        "leadsTo": "DG Leiber 8.1099"
+      },
+      {
+        "name": "Wormhole to DG Leiber 3.1099B",
+        "leadsTo": "DG Leiber 3.1099B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 3,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Leiber 8.1099",
+      "Wormhole to DG Leiber 3.1099B"
+    ]
+  },
+  {
+    "id": 152436926,
+    "name": "DG Leiber 1.1099A",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 51.868958,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Leiber 2.1099A",
+        "leadsTo": "DG Leiber 2.1099A"
+      },
+      {
+        "name": "Wormhole to DG Leiber 0.1099A",
+        "leadsTo": "DG Leiber 0.1099A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Leiber 2.1099A",
+      "Wormhole to DG Leiber 0.1099A"
+    ]
+  },
+  {
+    "id": 152436940,
+    "name": "DG Leiber 0.1099A",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 52.342297,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Leiber 1.1099A",
+        "leadsTo": "DG Leiber 1.1099A"
+      },
+      {
+        "name": "Wormhole to Leiber",
+        "leadsTo": "Leiber"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Leiber 1.1099A",
+      "Wormhole to Leiber"
+    ]
+  },
+  {
+    "id": 152436965,
+    "name": "DG Leiber 3.1099B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 51.75152,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Leiber 4.1099B",
+        "leadsTo": "DG Leiber 4.1099B"
+      },
+      {
+        "name": "Wormhole to DG Leiber 2.1099B",
+        "leadsTo": "DG Leiber 2.1099B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 3,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Leiber 4.1099B",
+      "Wormhole to DG Leiber 2.1099B"
+    ]
+  },
+  {
+    "id": 152436979,
+    "name": "DG Leiber 2.1099B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 52.2941,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Leiber 3.1099B",
+        "leadsTo": "DG Leiber 3.1099B"
+      },
+      {
+        "name": "Wormhole to DG Leiber 1.1099B",
+        "leadsTo": "DG Leiber 1.1099B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 3,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Leiber 3.1099B",
+      "Wormhole to DG Leiber 1.1099B"
+    ]
+  },
+  {
+    "id": 152436996,
+    "name": "DG Leiber 1.1099B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 52.707684,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Leiber 2.1099B",
+        "leadsTo": "DG Leiber 2.1099B"
+      },
+      {
+        "name": "Wormhole to DG Leiber 0.1099B",
+        "leadsTo": "DG Leiber 0.1099B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Leiber 2.1099B",
+      "Wormhole to DG Leiber 0.1099B"
+    ]
+  },
+  {
+    "id": 152437006,
+    "name": "DG Leiber 0.1099B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 53.243694,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Leiber 1.1099B",
+        "leadsTo": "DG Leiber 1.1099B"
+      },
+      {
+        "name": "Wormhole to Leiber",
+        "leadsTo": "Leiber"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Leiber 1.1099B",
+      "Wormhole to Leiber"
+    ]
+  },
+  {
+    "id": 152440161,
+    "name": "DG Leiber 2.1120A",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 50.93483,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Leiber 6.1120",
+        "leadsTo": "DG Leiber 6.1120"
+      },
+      {
+        "name": "Wormhole to DG Leiber 1.1120A",
+        "leadsTo": "DG Leiber 1.1120A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Leiber 6.1120",
+      "Wormhole to DG Leiber 1.1120A"
+    ]
+  },
+  {
+    "id": 0,
+    "name": "DG Leiber 2.1120B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 152440171,
+    "name": "DG Leiber 1.1120A",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 51.487003,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Leiber 2.1120A",
+        "leadsTo": "DG Leiber 2.1120A"
+      },
+      {
+        "name": "Wormhole to DG Leiber 0.1120A",
+        "leadsTo": "DG Leiber 0.1120A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 3,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Leiber 2.1120A",
+      "Wormhole to DG Leiber 0.1120A"
+    ]
+  },
+  {
+    "id": 152440182,
+    "name": "DG Leiber 0.1120A",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 51.862114,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Leiber 1.1120A",
+        "leadsTo": "DG Leiber 1.1120A"
+      },
+      {
+        "name": "Wormhole to Leiber",
+        "leadsTo": "Leiber"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 2,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Leiber 1.1120A",
+      "Wormhole to Leiber"
+    ]
+  },
+  {
+    "id": 152435409,
+    "name": "DG Booka 12.1088",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 50.266865,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to Booka",
+        "leadsTo": "Booka"
+      },
+      {
+        "name": "Wormhole to DG Booka 4.1088A",
+        "leadsTo": "DG Booka 4.1088A"
+      },
+      {
+        "name": "Wormhole to DG Booka 6.1088B",
+        "leadsTo": "DG Booka 6.1088B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 2,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to Booka",
+      "Wormhole to DG Booka 4.1088A",
+      "Wormhole to DG Booka 6.1088B"
+    ]
+  },
+  {
+    "id": 0,
+    "name": "DG Booka 4.1088A",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 152435487,
+    "name": "DG Booka 6.1088B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 50.826538,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Booka 12.1088",
+        "leadsTo": "DG Booka 12.1088"
+      },
+      {
+        "name": "Wormhole to DG Booka 5.1088B",
+        "leadsTo": "DG Booka 5.1088B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 2,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Booka 12.1088",
+      "Wormhole to DG Booka 5.1088B"
+    ]
+  },
+  {
+    "id": 152435498,
+    "name": "DG Booka 5.1088B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 51.292305,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Booka 6.1088B",
+        "leadsTo": "DG Booka 6.1088B"
+      },
+      {
+        "name": "Wormhole to DG Booka 4.1088B",
+        "leadsTo": "DG Booka 4.1088B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Booka 6.1088B",
+      "Wormhole to DG Booka 4.1088B"
+    ]
+  },
+  {
+    "id": 152435510,
+    "name": "DG Booka 4.1088B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 51.739876,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Booka 5.1088B",
+        "leadsTo": "DG Booka 5.1088B"
+      },
+      {
+        "name": "Wormhole to DG Booka 3.1088B",
+        "leadsTo": "DG Booka 3.1088B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 3,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Booka 5.1088B",
+      "Wormhole to DG Booka 3.1088B"
+    ]
+  },
+  {
+    "id": 152435526,
+    "name": "DG Booka 3.1088B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 52.33019,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Booka 4.1088B",
+        "leadsTo": "DG Booka 4.1088B"
+      },
+      {
+        "name": "Wormhole to DG Booka 2.1088B",
+        "leadsTo": "DG Booka 2.1088B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 5,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Booka 4.1088B",
+      "Wormhole to DG Booka 2.1088B"
+    ]
+  },
+  {
+    "id": 152435535,
+    "name": "DG Booka 2.1088B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 52.90388,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Booka 3.1088B",
+        "leadsTo": "DG Booka 3.1088B"
+      },
+      {
+        "name": "Wormhole to DG Booka 1.1088B",
+        "leadsTo": "DG Booka 1.1088B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Booka 3.1088B",
+      "Wormhole to DG Booka 1.1088B"
+    ]
+  },
+  {
+    "id": 152435549,
+    "name": "DG Booka 1.1088B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 53.467827,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Booka 2.1088B",
+        "leadsTo": "DG Booka 2.1088B"
+      },
+      {
+        "name": "Wormhole to DG Booka 0.1088B",
+        "leadsTo": "DG Booka 0.1088B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
+    "moons": 1,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Booka 2.1088B",
+      "Wormhole to DG Booka 0.1088B"
+    ]
+  },
+  {
+    "id": 152435564,
+    "name": "DG Booka 0.1088B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 54.002846,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Booka 1.1088B",
+        "leadsTo": "DG Booka 1.1088B"
+      },
+      {
+        "name": "Wormhole to Booka",
+        "leadsTo": "Booka"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 2,
+    "moons": 1,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Booka 1.1088B",
+      "Wormhole to Booka"
+    ]
   }
 ]

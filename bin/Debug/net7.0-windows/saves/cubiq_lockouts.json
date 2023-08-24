@@ -39,6 +39,36 @@
       "lockoutGalaxy": "Ancalagon's Lair",
       "lockoutStart": 1692785888507,
       "lockoutTime": 153714000
+    },
+    {
+      "lockoutGalaxy": "DG Leiber 0.1086B",
+      "lockoutStart": 1692840150246,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Leiber 0.1086A",
+      "lockoutStart": 1692840385381,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Leiber 0.1099A",
+      "lockoutStart": 1692840913346,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Leiber 0.1099B",
+      "lockoutStart": 1692841331019,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Leiber 0.1120A",
+      "lockoutStart": 1692841732811,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Booka 0.1088B",
+      "lockoutStart": 1692842542600,
+      "lockoutTime": 3600000
     }
   ]
 }

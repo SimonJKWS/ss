@@ -21,58 +21,48 @@
       "lockoutTime": 126912000
     },
     {
-      "lockoutGalaxy": "DG Vustaban 0.443B",
-      "lockoutStart": 1692823547394,
+      "lockoutGalaxy": "DG Epitome 10.397",
+      "lockoutStart": 1692829718928,
+      "lockoutTime": 3600000000
+    },
+    {
+      "lockoutGalaxy": "DG Epitome 0.325",
+      "lockoutStart": 1692832687342,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Vustaban 3.443B",
-      "lockoutStart": 1692823559407,
+      "lockoutGalaxy": "DG Epitome 6.325",
+      "lockoutStart": 1692832688569,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Vustaban 0.443A",
-      "lockoutStart": 1692823632996,
+      "lockoutGalaxy": "DG Dumas 0.113C",
+      "lockoutStart": 1692832971825,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Vustaban 2.443A",
-      "lockoutStart": 1692823642697,
+      "lockoutGalaxy": "DG Dumas 5.113C",
+      "lockoutStart": 1692832976434,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Vustaban 7.443",
-      "lockoutStart": 1692823642714,
+      "lockoutGalaxy": "DG Dumas 13.113",
+      "lockoutStart": 1692832976468,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Cadenza 0.532A",
-      "lockoutStart": 1692823786880,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Cadenza 2.532A",
-      "lockoutStart": 1692823791612,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Cadenza 0.532B",
-      "lockoutStart": 1692823892314,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Cadenza 2.532B",
-      "lockoutStart": 1692823895838,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Cadenza 6.532",
-      "lockoutStart": 1692823895849,
+      "lockoutGalaxy": "DG Arkin 0.147A",
+      "lockoutStart": 1692833187812,
       "lockoutTime": 3600000
     },
     {
       "lockoutGalaxy": "DG Arkin 2.147A",
-      "lockoutStart": 1692824214520,
+      "lockoutStart": 1692833203159,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Arkin 13.147",
+      "lockoutStart": 1692833203177,
       "lockoutTime": 3600000
     }
   ]
