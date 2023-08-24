@@ -340,10 +340,7 @@ namespace ssbot_6_cs {
                     weapons.Add(newWeapon);
                 }
 
-                b = memory.Read<bool>(memory.shipInfoToggle.finalAddress);
-                if(b) {
-                    SendKey((char)Keys.L);
-                }
+                asdf.Toggle(memory, false);
             } catch(System.Exception e) {
                 Program.LogException(e);
             }
@@ -762,8 +759,9 @@ namespace ssbot_6_cs {
             PostMessage(hWindow, WM_KEYUP, 0x53, 0);
         }
         private bool mtxShoot;
+        private float shootCooldown;
         public async void Shoot(bool state) {
-            if(mtxShoot) return;
+            if(mtxShoot || Program.time < shootCooldown) return;
             mtxShoot = true;
             if(hWindow == IntPtr.Zero)
                 return;
@@ -873,6 +871,17 @@ namespace ssbot_6_cs {
 
         public void ScoopUnhold() {
             PostMessage(hWindow, WM_KEYUP, 0x43, 0);
+        }
+
+        private bool mtxScoop;
+        public async void Scoop() {
+            if(mtxScoop) return;
+            mtxScoop = true;
+            ScoopHold();
+            await Task.Delay(100);
+            ScoopUnhold();
+            await Task.Delay(100);
+            mtxScoop = false;
         }
 
         private bool mtxTractor;
@@ -1154,8 +1163,12 @@ namespace ssbot_6_cs {
             }
             return false;
         }
+        private int selectedWeaponId = 0;
         public void SelectWeapon(int weaponId) {
+            if(selectedWeaponId == weaponId || Program.time < shootCooldown + 500) return;
+            selectedWeaponId = weaponId;
             memory.Write(weaponId, memory.selectedWeaponID);
+            shootCooldown = Program.time + 1000;
         }
 
         public void LogIn() {
@@ -1419,7 +1432,6 @@ namespace ssbot_6_cs {
                     }
 
                     // Handle death
-
                     if(IsDead) {
                         LogAction("Dead");
                         UpdateLabel();
@@ -1437,23 +1449,29 @@ namespace ssbot_6_cs {
                     }
 
                     // Scoop drones
-                    if(scoopDrones) {
+                    if(scoopDrones && playerEntity != null) {
                         LogAction("Scooping drones");
                         var ownDrones = entityList.GetOwnTempDrones();
                         if(ownDrones.Count == 0) scoopDrones = false;
                         else {
                             var nearest = entityList.GetNearest(ownDrones, playerEntity.position, 9999999);
-                            var dist = Vector2.Distance(nearest.position, playerEntity.position);
-                            if(dist < 50) {
-                                SelectTarget(ref nearest, true);
-                                ScoopHold();
-                                StopShip();
+                            if(nearest != null) {
+                                var dist = Vector2.Distance(nearest.position, playerEntity.position);
+                                if(dist < playerEntity.size / 2 || dist < 50) {
+                                    SelectTarget(ref nearest, true);
+                                    Scoop();
+                                    StopShip();
+                                } else {
+                                    var direction = (nearest.position - playerEntity.position).normalized;
+                                    Autopilot(nearest.position + direction * playerEntity.size * 2);
+                                    TryUseSpeedUp(nearest);
+                                }
                             } else {
-                                Autopilot(ref nearest);
-                                TryUseSpeedUp(nearest);
+                                LogAction("wtf failed to find drone");
                             }
                         }
-                        return;
+                        Thread.Sleep(50);
+                        continue;
                     }
 
                     // Handle position lock
