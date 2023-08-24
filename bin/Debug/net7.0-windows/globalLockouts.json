@@ -1,91 +1,6 @@
 {
   "list": [
     {
-      "lockoutGalaxy": "DG Oscar IV 3.412A",
-      "lockoutStart": 1692911656973,
-      "lockoutTime": 1800000
-    },
-    {
-      "lockoutGalaxy": "DG Vendetta 4.336",
-      "lockoutStart": 1692911664344,
-      "lockoutTime": 1800000
-    },
-    {
-      "lockoutGalaxy": "DG Croddy 5.72B",
-      "lockoutStart": 1692911672050,
-      "lockoutTime": 1800000
-    },
-    {
-      "lockoutGalaxy": "DG Oscar IV 2.479B",
-      "lockoutStart": 1692911681289,
-      "lockoutTime": 1800000
-    },
-    {
-      "lockoutGalaxy": "DG Lamat 3.367",
-      "lockoutStart": 1692911704513,
-      "lockoutTime": 1800000
-    },
-    {
-      "lockoutGalaxy": "DG Ossified 4.175",
-      "lockoutStart": 1692911705560,
-      "lockoutTime": 1800000
-    },
-    {
-      "lockoutGalaxy": "DG Vendetta 5.364",
-      "lockoutStart": 1692911708260,
-      "lockoutTime": 1800000
-    },
-    {
-      "lockoutGalaxy": "DG Vendetta 2.422A",
-      "lockoutStart": 1692911708498,
-      "lockoutTime": 1800000
-    },
-    {
-      "lockoutGalaxy": "DG Ossified 4.390C",
-      "lockoutStart": 1692911733525,
-      "lockoutTime": 1800000
-    },
-    {
-      "lockoutGalaxy": "DG Ossified 12.390",
-      "lockoutStart": 1692911733532,
-      "lockoutTime": 1800000
-    },
-    {
-      "lockoutGalaxy": "DG Vustaban 3.178",
-      "lockoutStart": 1692911745215,
-      "lockoutTime": 1800000
-    },
-    {
-      "lockoutGalaxy": "DG Oscar IV 3.412B",
-      "lockoutStart": 1692911754976,
-      "lockoutTime": 1800000
-    },
-    {
-      "lockoutGalaxy": "DG Oscar IV 8.412",
-      "lockoutStart": 1692911754987,
-      "lockoutTime": 1800000
-    },
-    {
-      "lockoutGalaxy": "DG Croddy 3.72A",
-      "lockoutStart": 1692911778448,
-      "lockoutTime": 1800000
-    },
-    {
-      "lockoutGalaxy": "DG Croddy 10.72",
-      "lockoutStart": 1692911778454,
-      "lockoutTime": 1800000
-    },
-    {
-      "lockoutGalaxy": "DG Ossified 5.493B",
-      "lockoutStart": 1692911787440,
-      "lockoutTime": 1800000
-    },
-    {
-      "lockoutGalaxy": "DG Lamat 2.146B",
-      "lockoutStart": 1692911799095,
-      "lockoutTime": 1800000
-    },
-    {
       "lockoutGalaxy": "DG Vustaban 2.443A",
       "lockoutStart": 1692911824760,
       "lockoutTime": 1800000
@@ -763,6 +678,86 @@
     {
       "lockoutGalaxy": "DG Ka Lae 2.257A",
       "lockoutStart": 1692913455216,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Ka Lae 4.400",
+      "lockoutStart": 1692913483982,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Ka Lae 2.257B",
+      "lockoutStart": 1692913544276,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Ka Lae 6.257",
+      "lockoutStart": 1692913544285,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Leonardo 3.128",
+      "lockoutStart": 1692913551301,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Keauhou 4.334B",
+      "lockoutStart": 1692913554338,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Galvan 5.161B",
+      "lockoutStart": 1692913572023,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Galvan 10.161",
+      "lockoutStart": 1692913572035,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Krochor 2.202A",
+      "lockoutStart": 1692913586634,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Ka Lae 4.29A",
+      "lockoutStart": 1692913594743,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Ka Lae 11.29",
+      "lockoutStart": 1692913594750,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Keauhou 2.334A",
+      "lockoutStart": 1692913611745,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Keauhou 8.334",
+      "lockoutStart": 1692913611759,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Hamal 7.231B",
+      "lockoutStart": 1692913612688,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Aisi 2.320C",
+      "lockoutStart": 1692913612778,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Aisi 12.320",
+      "lockoutStart": 1692913612788,
+      "lockoutTime": 1800000
+    },
+    {
+      "lockoutGalaxy": "DG Milieu 6.287A",
+      "lockoutStart": 1692913617142,
       "lockoutTime": 1800000
     }
   ]

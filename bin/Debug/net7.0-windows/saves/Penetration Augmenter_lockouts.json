@@ -134,6 +134,16 @@
       "lockoutGalaxy": "DG Ka Lae 2.29B",
       "lockoutStart": 1692913449026,
       "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ka Lae 0.29A",
+      "lockoutStart": 1692913582996,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ka Lae 4.29A",
+      "lockoutStart": 1692913594742,
+      "lockoutTime": 3600000
     }
   ]
 }

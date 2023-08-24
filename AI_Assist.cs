@@ -131,7 +131,7 @@
                         if(lowestShield == null) {
                             lowestShieldPercent = 0.35f;
                             bot.entityList.Enumerate(entity => {
-                                if(entity.shieldPercent < lowestShieldPercent && Vector2.Distance(player.position, entity.position) < highestRangeWeapon.range) {
+                                if(entity.shieldMax > 0 && entity.shieldPercent < lowestShieldPercent && Vector2.Distance(player.position, entity.position) < highestRangeWeapon.range) {
                                     lowestShieldPercent = entity.shieldPercent;
                                     lowestShield = entity;
                                 }
@@ -142,7 +142,7 @@
                         if(lowestShield == null) {
                             lowestShieldPercent = 0.75f;
                             bot.entityList.Enumerate(entity => {
-                                if(entity.shieldPercent < lowestShieldPercent && Vector2.Distance(player.position, entity.position) < highestRangeWeapon.range) {
+                                if(entity.shieldMax > 0 && entity.shieldPercent < lowestShieldPercent && Vector2.Distance(player.position, entity.position) < highestRangeWeapon.range) {
                                     lowestShieldPercent = entity.shieldPercent;
                                     lowestShield = entity;
                                 }

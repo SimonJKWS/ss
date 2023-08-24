@@ -99,6 +99,21 @@
       "lockoutGalaxy": "DG Bitey-1125 0.407",
       "lockoutStart": 1692913352888,
       "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Bitey-1125 3.407",
+      "lockoutStart": 1692913371828,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Hamal 0.231B",
+      "lockoutStart": 1692913611862,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Hamal 7.231B",
+      "lockoutStart": 1692913612687,
+      "lockoutTime": 3600000
     }
   ]
 }

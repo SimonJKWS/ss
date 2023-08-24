@@ -139,6 +139,16 @@
       "lockoutGalaxy": "DG Galvan 2.161A",
       "lockoutStart": 1692913259389,
       "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Galvan 0.161B",
+      "lockoutStart": 1692913564545,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Galvan 5.161B",
+      "lockoutStart": 1692913572022,
+      "lockoutTime": 3600000
     }
   ]
 }

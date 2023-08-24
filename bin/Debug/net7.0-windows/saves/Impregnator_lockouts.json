@@ -169,6 +169,21 @@
       "lockoutGalaxy": "DG Bitey-1125 0.492",
       "lockoutStart": 1692913420451,
       "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Bitey-1125 5.492",
+      "lockoutStart": 1692913425839,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Aisi 0.320C",
+      "lockoutStart": 1692913603091,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Aisi 2.320C",
+      "lockoutStart": 1692913612777,
+      "lockoutTime": 3600000
     }
   ]
 }

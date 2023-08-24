@@ -126061,7 +126061,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 2 enemies remain.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,

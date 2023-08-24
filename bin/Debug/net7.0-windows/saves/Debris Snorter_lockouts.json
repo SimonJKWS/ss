@@ -124,6 +124,16 @@
       "lockoutGalaxy": "DG Blossom 2.510A",
       "lockoutStart": 1692913356144,
       "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Blossom 8.510",
+      "lockoutStart": 1692913356160,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ka Lae 0.400",
+      "lockoutStart": 1692913480104,
+      "lockoutTime": 3600000
     }
   ]
 }

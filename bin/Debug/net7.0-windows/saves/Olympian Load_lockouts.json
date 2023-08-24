@@ -124,6 +124,21 @@
       "lockoutGalaxy": "DG Krochor 0.198",
       "lockoutStart": 1692913398284,
       "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Krochor 4.198",
+      "lockoutStart": 1692913412420,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Krochor 0.202A",
+      "lockoutStart": 1692913579259,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Krochor 2.202A",
+      "lockoutStart": 1692913586634,
+      "lockoutTime": 3600000
     }
   ]
 }

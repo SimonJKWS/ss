@@ -94,6 +94,31 @@
       "lockoutGalaxy": "DG Bernott 6.112A",
       "lockoutStart": 1692913230736,
       "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Bernott 12.112",
+      "lockoutStart": 1692913230744,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Keauhou 0.334B",
+      "lockoutStart": 1692913550934,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Keauhou 4.334B",
+      "lockoutStart": 1692913554337,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Keauhou 0.334A",
+      "lockoutStart": 1692913609428,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Keauhou 2.334A",
+      "lockoutStart": 1692913611745,
+      "lockoutTime": 3600000
     }
   ]
 }
