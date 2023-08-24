@@ -16,16 +16,6 @@
       "lockoutTime": 153714000
     },
     {
-      "lockoutGalaxy": "Levasseur",
-      "lockoutStart": 1692818364507,
-      "lockoutTime": 34836000
-    },
-    {
-      "lockoutGalaxy": "Morgan",
-      "lockoutStart": 1692818419315,
-      "lockoutTime": 34781000
-    },
-    {
       "lockoutGalaxy": "Kalos Anthos",
       "lockoutStart": 1692818512099,
       "lockoutTime": 121089000
@@ -36,34 +26,14 @@
       "lockoutTime": 120618000
     },
     {
-      "lockoutGalaxy": "DG Leiber 0.1086B",
-      "lockoutStart": 1692840150192,
-      "lockoutTime": 3600000
+      "lockoutGalaxy": "Determination of Prejudice",
+      "lockoutStart": 1692911800665,
+      "lockoutTime": 27801000
     },
     {
-      "lockoutGalaxy": "DG Leiber 0.1086A",
-      "lockoutStart": 1692840385506,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Leiber 0.1099A",
-      "lockoutStart": 1692840913470,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Leiber 0.1099B",
-      "lockoutStart": 1692841331035,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Leiber 0.1120A",
-      "lockoutStart": 1692841732780,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Booka 0.1088B",
-      "lockoutStart": 1692842542569,
-      "lockoutTime": 3600000
+      "lockoutGalaxy": "Twisted Earth",
+      "lockoutStart": 1692912518047,
+      "lockoutTime": 27083000
     }
   ]
 }

@@ -1,3 +1,19 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "Determination of Prejudice",
+      "lockoutStart": 1692911800681,
+      "lockoutTime": 27801000
+    },
+    {
+      "lockoutGalaxy": "Twisted Fate of Death Chamber",
+      "lockoutStart": 1692912201309,
+      "lockoutTime": 27400000
+    },
+    {
+      "lockoutGalaxy": "Twisted Earth",
+      "lockoutStart": 1692912518038,
+      "lockoutTime": 27083000
+    }
+  ]
 }
