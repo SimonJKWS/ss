@@ -336,7 +336,7 @@ namespace ssbot_6_cs {
                 foreach(var weapon in weaponList) {
                     if(weapon == 0) continue;
                     var newWeapon = new Weapon();
-                    newWeapon.ReadFromGUI(memory, weapon);
+                    newWeapon.ReadFromGUI(this, weapon);
                     weapons.Add(newWeapon);
                 }
 
@@ -1163,7 +1163,7 @@ namespace ssbot_6_cs {
             }
             return false;
         }
-        private int selectedWeaponId = 0;
+        private int selectedWeaponId = -1;
         public void SelectWeapon(int weaponId) {
             if(selectedWeaponId == weaponId || Program.time < shootCooldown + 500) return;
             selectedWeaponId = weaponId;

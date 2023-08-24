@@ -150499,7 +150499,7 @@
     "id": 152419450,
     "name": "DG Rutherford 6.979A",
     "layer": "Kalthi Depths",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 45.266045,
     "isInstance": false,
     "isDungeon": true,
@@ -150571,27 +150571,39 @@
     ]
   },
   {
-    "id": 0,
+    "id": 152419463,
     "name": "DG Rutherford 2.979A",
     "layer": "Kalthi Depths",
-    "ownedBy": "",
-    "dangerFactor": 0.0,
+    "ownedBy": null,
+    "dangerFactor": 45.766895,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Rutherford 6.979A",
+        "leadsTo": "DG Rutherford 6.979A"
+      },
+      {
+        "name": "Wormhole to DG Rutherford 1.979A",
+        "leadsTo": "DG Rutherford 1.979A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
     "planets": 0,
     "moons": 0,
-    "asteroids": 0,
+    "asteroids": 5,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to DG Rutherford 6.979A",
+      "Wormhole to DG Rutherford 1.979A"
+    ]
   },
   {
     "id": 152419496,
@@ -152794,6 +152806,29 @@
     "id": 0,
     "name": "DG Checkmark 4.251",
     "layer": "EarthForce Space",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "DG Rutherford 1.979A",
+    "layer": "Kalthi Depths",
     "ownedBy": "",
     "dangerFactor": 0.0,
     "isInstance": false,

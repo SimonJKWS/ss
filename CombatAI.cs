@@ -337,6 +337,7 @@
             }
             var distance = Vector2.Distance(bot!.playerEntity.position, target.position);
             var weapon = GetOptimalWeapon(distance);
+
             if(weapon != null) {
                 bot.SelectWeapon(weapon.id);
                 if(distance < weapon.range)
