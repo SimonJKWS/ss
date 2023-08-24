@@ -168,13 +168,19 @@
                         var distance = Vector2.Distance(bot.playerEntity.position, entity.position);
                         var bestWeapon = GetBestHealingWeapon()!;
                         var bestWeaponInRange = GetBestHealingWeaponWithRange(distance)!;
-                        if(distance > bestWeapon.range * 0.99f) {
-                            bot.Autopilot(ref entity);
-                            moved = true;
-                        } else {
-                            bot.StopShip();
-                            bot.RotateTowards(ref entity);
-                            moved = true;
+
+                        if(bestWeaponInRange == null) bestWeaponInRange = highestRangeWeapon;
+
+                        bot.SelectTarget(ref entity);
+                        if(!bot.IsAutopilotOn()) {
+                            if(distance > bestWeapon.range * 0.99f) {
+                                bot.Autopilot(ref entity);
+                                moved = true;
+                            } else {
+                                bot.StopShip();
+                                bot.RotateTowards(ref entity);
+                                moved = true;
+                            }
                         }
 
                         bot.SelectWeapon(bestWeaponInRange.id);
