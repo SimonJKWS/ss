@@ -34,6 +34,16 @@ namespace ssbot_6_cs {
             debugLabel.Text = "";
             Program.LoadData();
 
+            // Get enum values as string
+            var enumNames = Enum.GetNames(typeof(Program.ClientRenderMode));
+            renderModeComboBox.Items.Clear();
+            renderModeComboBox.Items.AddRange(enumNames);
+            renderModeComboBox.SelectedValueChanged += (sender, e) => {
+                Program.clientRenderMode = (Program.ClientRenderMode)Enum.Parse(typeof(Program.ClientRenderMode), renderModeComboBox.SelectedItem.ToString());
+            };
+            renderModeComboBox.SelectedIndex = 0;
+
+
             Application.ApplicationExit += Application_ApplicationExit;
         }
 
@@ -721,8 +731,8 @@ namespace ssbot_6_cs {
         }
 
         private void button25_Click(object sender, EventArgs e) { // Update shop prices from mc
-            if(File.Exists("MCDataExtractor/shopdata.txt")) {
-                var text = File.ReadAllText("MCDataExtractor/shopdata.txt");
+            if(File.Exists("MCDataExtractor/shopexport.txt")) {
+                var text = File.ReadAllText("MCDataExtractor/shopexport.txt");
                 MCDataExtractor.ImportShopData(text);
             }
             if(File.Exists("MCDataExtractor/additional items.txt")) {
@@ -742,7 +752,7 @@ namespace ssbot_6_cs {
             lock(Program.bots) {
                 try {
                     Program.bots[0].updateMcPrices = true;
-                }catch(System.Exception ex) {
+                } catch(System.Exception ex) {
                     Program.LogException(ex);
                 }
             }

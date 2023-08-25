@@ -60,6 +60,8 @@
             button23 = new Button();
             button24 = new Button();
             button25 = new Button();
+            renderModeComboBox = new ComboBox();
+            label3 = new Label();
             panel1.SuspendLayout();
             SuspendLayout();
             // 
@@ -203,7 +205,7 @@
             // debugLabel
             // 
             debugLabel.AutoSize = true;
-            debugLabel.Location = new Point(1610, 403);
+            debugLabel.Location = new Point(1610, 415);
             debugLabel.Name = "debugLabel";
             debugLabel.Size = new Size(89, 20);
             debugLabel.TabIndex = 11;
@@ -461,6 +463,23 @@
             button25.UseVisualStyleBackColor = false;
             button25.Click += button25_Click;
             // 
+            // renderModeComboBox
+            // 
+            renderModeComboBox.FormattingEnabled = true;
+            renderModeComboBox.Location = new Point(1610, 372);
+            renderModeComboBox.Name = "renderModeComboBox";
+            renderModeComboBox.Size = new Size(151, 28);
+            renderModeComboBox.TabIndex = 30;
+            // 
+            // label3
+            // 
+            label3.AutoSize = true;
+            label3.Location = new Point(1610, 349);
+            label3.Name = "label3";
+            label3.Size = new Size(99, 20);
+            label3.TabIndex = 31;
+            label3.Text = "Render mode";
+            // 
             // BotWindow
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
@@ -469,6 +488,8 @@
             AutoSizeMode = AutoSizeMode.GrowAndShrink;
             BackColor = SystemColors.InactiveCaptionText;
             ClientSize = new Size(2013, 678);
+            Controls.Add(label3);
+            Controls.Add(renderModeComboBox);
             Controls.Add(button25);
             Controls.Add(button24);
             Controls.Add(button23);
@@ -542,5 +563,7 @@
         private Button button23;
         private Button button24;
         private Button button25;
+        private ComboBox renderModeComboBox;
+        public Label label3;
     }
 }

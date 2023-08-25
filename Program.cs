@@ -15,6 +15,8 @@ namespace ssbot_6_cs {
         public static Lockouts globalLockouts = new();
 
         public static bool allBotsPaused;
+        public enum ClientRenderMode { Fast, Slow, VerySlow }
+        public static ClientRenderMode clientRenderMode;
 
         public static string gameExecutablePath = "";
 

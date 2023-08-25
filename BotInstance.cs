@@ -668,7 +668,8 @@ namespace ssbot_6_cs {
             PostMessage(hWindow, 0x10, 0, 0);
         }
         public void RefreshRenderState() {
-            memory.Write<byte>(0, memory.renderState.finalAddress);
+            //if(Program.GetForegroundWindowBot() == this) return;
+            memory.Write<byte>((byte)Program.clientRenderMode, memory.renderState.finalAddress);
         }
         private HashSet<char> mtxKeys = new();
         private bool mtxSendKey;

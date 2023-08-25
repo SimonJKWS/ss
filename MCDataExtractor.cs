@@ -323,7 +323,7 @@ namespace ssbot_6_cs {
                     currentShopData[currentProgressIndex].sellPrice = buyData[1].price - 1;
                 }
 
-                if(currentShopData[currentProgressIndex].sellPrice < scrapValue - 1) {
+                if(scrapValue != long.MaxValue && currentShopData[currentProgressIndex].sellPrice < scrapValue - 1) {
                     currentShopData[currentProgressIndex].sellPrice = scrapValue - 1;
                 }
                 currentProgressIndex++;
