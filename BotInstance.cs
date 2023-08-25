@@ -147,6 +147,7 @@ namespace ssbot_6_cs {
         public bool movementBlocked;
 
         public bool scoopDrones;
+        public bool updateMcPrices;
         #endregion
         #region ===== Bot settings
         public bool doUniverseMapping = true;
@@ -179,7 +180,7 @@ namespace ssbot_6_cs {
                 hProcess = OpenProcess(ProcessAccessFlags.All, false, (int)processID);
                 hWindow = Program.GetProcessWindow(processID);
                 memory.Attach(hProcess, processID);
-                gameChat.Initialize(memory);
+                gameChat.Initialize(this);
 
                 if(!silent) {
                     Program.Log($"Attached {name} to process {processID:X}");
@@ -686,10 +687,11 @@ namespace ssbot_6_cs {
                     Program.LogException(e);
                 }
             }
-            mtxSendKey = false;
             PostMessage(hWindow, WM_KEYDOWN, key, 0);
             await Task.Delay(100);
             PostMessage(hWindow, WM_KEYUP, key, 0);
+            await Task.Delay(50);
+            mtxSendKey = false;
             lock(mtxKeys) {
                 mtxKeys.Remove(key);
             }
@@ -1432,6 +1434,19 @@ namespace ssbot_6_cs {
                     if(sysName != lastLocationName) {
                         SystemChanged();
                         lastLocationName = sysName;
+                    }
+
+                    // Handle updating prices
+                    if(updateMcPrices) {
+                        if(MCDataExtractor.HasFinished) {
+                            updateMcPrices = false;
+                            MCDataExtractor.GenerateOutputFiles();
+                        } else {
+                            MCDataExtractor.UpdateMCPrices(this);
+                        }
+                        UpdateLabel();
+                        Thread.Sleep(50);
+                        continue;
                     }
 
                     // Handle death

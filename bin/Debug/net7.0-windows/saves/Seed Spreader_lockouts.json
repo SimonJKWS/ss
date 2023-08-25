@@ -1,34 +1,9 @@
 {
   "list": [
     {
-      "lockoutGalaxy": "DG Feather Duster 0.20A",
-      "lockoutStart": 1692536668804,
-      "lockoutTime": 402932000
-    },
-    {
-      "lockoutGalaxy": "DG Auriga 0.48B",
-      "lockoutStart": 1692799072406,
-      "lockoutTime": 140528000
-    },
-    {
       "lockoutGalaxy": "DG Brainchild 3.36A",
       "lockoutStart": 1692813044129,
       "lockoutTime": 40157000000
-    },
-    {
-      "lockoutGalaxy": "DG Zarss 0.31",
-      "lockoutStart": 1692813321388,
-      "lockoutTime": 126279000
-    },
-    {
-      "lockoutGalaxy": "DG Ruchba 0.63",
-      "lockoutStart": 1692827573165,
-      "lockoutTime": 112028000
-    },
-    {
-      "lockoutGalaxy": "DG Aisi 0.73B",
-      "lockoutStart": 1692830071027,
-      "lockoutTime": 109530000
     },
     {
       "lockoutGalaxy": "DG Aisi 3.73B",
@@ -36,118 +11,78 @@
       "lockoutTime": 109530000000
     },
     {
-      "lockoutGalaxy": "DG Lamat 0.367",
-      "lockoutStart": 1692911696931,
+      "lockoutGalaxy": "DG Feather Duster 2.20A",
+      "lockoutStart": 1692918592159,
+      "lockoutTime": 21009000000
+    },
+    {
+      "lockoutGalaxy": "DG Auriga 0.48B",
+      "lockoutStart": 1692966899151,
+      "lockoutTime": 577502000
+    },
+    {
+      "lockoutGalaxy": "DG Ruchba 0.63",
+      "lockoutStart": 1692969341301,
+      "lockoutTime": 575059000
+    },
+    {
+      "lockoutGalaxy": "DG Galvan 0.434A",
+      "lockoutStart": 1692970605917,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Lamat 3.367",
-      "lockoutStart": 1692911704513,
+      "lockoutGalaxy": "DG Galvan 2.434A",
+      "lockoutStart": 1692970612630,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Chrona 0.90B",
-      "lockoutStart": 1692911825465,
+      "lockoutGalaxy": "DG Galvan 0.434B",
+      "lockoutStart": 1692970817423,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Chrona 2.90B",
-      "lockoutStart": 1692911855439,
+      "lockoutGalaxy": "DG Galvan 3.434B",
+      "lockoutStart": 1692970830861,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Chrona 0.90A",
-      "lockoutStart": 1692912010797,
+      "lockoutGalaxy": "DG Kribacta 0.378A",
+      "lockoutStart": 1692973131408,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Chrona 4.90A",
-      "lockoutStart": 1692912019479,
+      "lockoutGalaxy": "DG Kribacta 4.378A",
+      "lockoutStart": 1692973146334,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Chrona 9.90",
-      "lockoutStart": 1692912019489,
+      "lockoutGalaxy": "DG Kribacta 12.378",
+      "lockoutStart": 1692973146348,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Ruckbat 0.42",
-      "lockoutStart": 1692912251290,
+      "lockoutGalaxy": "DG Kribacta 0.541B",
+      "lockoutStart": 1692973326386,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Ruckbat 5.42",
-      "lockoutStart": 1692912269233,
+      "lockoutGalaxy": "DG Kribacta 3.541B",
+      "lockoutStart": 1692973332928,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Ruckbat 0.488A",
-      "lockoutStart": 1692912446648,
+      "lockoutGalaxy": "DG Kribacta 0.541A",
+      "lockoutStart": 1692973528198,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Ruckbat 4.488A",
-      "lockoutStart": 1692912448522,
+      "lockoutGalaxy": "DG Kribacta 5.541A",
+      "lockoutStart": 1692973540188,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Ruckbat 0.488B",
-      "lockoutStart": 1692912579349,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Ruckbat 3.488B",
-      "lockoutStart": 1692912579777,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Ruckbat 10.488",
-      "lockoutStart": 1692912579785,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Bragi 0.256A",
-      "lockoutStart": 1692912794725,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Bragi 2.256A",
-      "lockoutStart": 1692912799868,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Bragi 0.256B",
-      "lockoutStart": 1692912911878,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Bragi 3.256B",
-      "lockoutStart": 1692912927824,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Bragi 9.256",
-      "lockoutStart": 1692912927833,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Galvan 0.161A",
-      "lockoutStart": 1692913250273,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Galvan 2.161A",
-      "lockoutStart": 1692913259389,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Galvan 0.161B",
-      "lockoutStart": 1692913564545,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Galvan 5.161B",
-      "lockoutStart": 1692913572022,
+      "lockoutGalaxy": "DG Kribacta 10.541",
+      "lockoutStart": 1692973540202,
       "lockoutTime": 3600000
     }
   ]

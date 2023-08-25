@@ -1,6 +1,4 @@
 using System.Diagnostics;
-using System.IO;
-using static ssbot_6_cs.ShipPlanner;
 using Timer = System.Windows.Forms.Timer;
 
 namespace ssbot_6_cs {
@@ -418,24 +416,54 @@ namespace ssbot_6_cs {
                 //UniverseMap.Save();
                 //Program.Log("Scheduled " + i + " gals for remap");
 
-                List<Galaxy> toDelete = new();
-                foreach(var gal in UniverseMap.galaxies) {
-                    foreach(var wormhole in gal.wormholes) {
-                        if(wormhole.leadsTo.StartsWith("le to")) {
-                            toDelete.Add(gal);
-                            break;
-                        }
-                    }
-                    //if(gal.name.StartsWith("le to ")) {
-                    //    toDelete.Add(gal);
-                    //}
-                }
-                foreach(var item in toDelete) {
-                    item.scheduledForRemap = true;
-                }
-                UniverseMap.Save();
-                Program.Log("Deleted " + toDelete.Count + " gals");
+                //List<Galaxy> toDelete = new();
+                //foreach(var gal in UniverseMap.galaxies) {
+                //    foreach(var wormhole in gal.wormholes) {
+                //        if(wormhole.leadsTo.StartsWith("le to")) {
+                //            toDelete.Add(gal);
+                //            break;
+                //        }
+                //    }
+                //    //if(gal.name.StartsWith("le to ")) {
+                //    //    toDelete.Add(gal);
+                //    //}
+                //}
+                //foreach(var item in toDelete) {
+                //    item.scheduledForRemap = true;
+                //}
+                //UniverseMap.Save();
+                //Program.Log("Deleted " + toDelete.Count + " gals");
+
+                //                var text = @"
+                //Tech	Name	Size	Bonuses	Source	Restrictions
+                //0	Minor Aggravation Augmenter	1	Damage +16%, Hostility +40%	AI Drop	
+                //0	Minor Agility Augmenter	1	Speed +10%, Docking Speed +50%, Thrust +20%, Turning +80%	AI Drop	
+                //0	Minor Capacity Augmenter	1	Capacity +40%	AI Drop	
+                //0	Minor Damage Augmenter	1	Damage +20%	AI Drop	
+                //0	Minor Docking Augmenter	1	Docking Speed +200%, Capacity +20%	AI Drop	
+                //0	Minor Electric Augmenter	1	Energy Charge +40%	AI Drop	";
+
+                //                var asdf = text.Split('\t');
+
+                //                foreach(var item in asdf) {
+                //                    Program.Log(item.ToString());
+                //                }
+
             }
+            async void asdf() {
+                var bot = Program.bots[0];
+                SSGuiElement blackboxText = SSGuiElement.FindByName(bot.memory, "BlackBoxStaticText", 3, true);
+                if(blackboxText == null) {
+                    Program.Log("dialog not found");
+                    return;
+                }
+                bot.gameChat.SendMessage("Event", "/mc Twisted Torch");
+                await Task.Delay(2000);
+                blackboxText.Read(bot.memory, blackboxText.address);
+                MCDataExtractor.ExtractMCData(blackboxText.text, out var buyData, out var sellData);
+                //Program.Log(blackboxText.text);
+            }
+            asdf();
         }
 
         private void BotWindow_FormClosing(object sender, FormClosingEventArgs e) {
@@ -679,6 +707,43 @@ namespace ssbot_6_cs {
             lock(Program.bots) {
                 foreach(var bot in Program.bots) {
                     bot.scoopDrones = true;
+                }
+            }
+        }
+
+        private void button24_Click(object sender, EventArgs e) { // All return home and pause
+            lock(Program.bots) {
+                foreach(var bot in Program.bots) {
+                    bot.pauseAfterDumpingLoots = true;
+                    bot.dumpLoots = true;
+                }
+            }
+        }
+
+        private void button25_Click(object sender, EventArgs e) { // Update shop prices from mc
+            if(File.Exists("MCDataExtractor/shopdata.txt")) {
+                var text = File.ReadAllText("MCDataExtractor/shopdata.txt");
+                MCDataExtractor.ImportShopData(text);
+            }
+            if(File.Exists("MCDataExtractor/additional items.txt")) {
+                var text = File.ReadAllText("MCDataExtractor/additional items.txt");
+                MCDataExtractor.AddExtraItems(text);
+            }
+            if(File.Exists("MCDataExtractor/own shop data.txt")) {
+                var text = File.ReadAllText("MCDataExtractor/own shop data.txt");
+                var lines = text.Split('\n');
+                MCDataExtractor.ownShopName = lines[0].Split('=')[1].Trim();
+                MCDataExtractor.ownShopLocation = lines[1].Split('=')[1].Trim();
+            }
+            if(File.Exists("MCDataExtractor/ignored items.txt")) {
+                var lines = File.ReadAllLines("MCDataExtractor/own shop data.txt");
+                MCDataExtractor.ignoredItems = new(lines);
+            }
+            lock(Program.bots) {
+                try {
+                    Program.bots[0].updateMcPrices = true;
+                }catch(System.Exception ex) {
+                    Program.LogException(ex);
                 }
             }
         }

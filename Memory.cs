@@ -1,4 +1,5 @@
 ﻿using Newtonsoft.Json.Linq;
+using System;
 using System.Diagnostics;
 using System.Runtime.InteropServices;
 using System.Text;
@@ -65,6 +66,8 @@ namespace ssbot_6_cs {
         // == Chat ==
         public MemoryAddress chatMessageListBegin = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x8, 0xC, 0, 0x570, 0x10 }, 0);
         public MemoryAddress chatMessageListEnd = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x8, 0xC, 0, 0x570, 0x14 }, 0);
+        public MemoryAddress chatInput = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x8, 0xC, 0, 0x57C, 0 }, 0);
+        public MemoryAddress chatTabs = new(0x0069BD24, new List<int> { 0x0 }, 0x0); // also named "chat base"
         // == Location ==
         public MemoryAddress currentSystemID = new(0x6AFFF0, 0x0);
         public MemoryAddress currentSystemName = new(0x6AFFF4, 0x0);
@@ -87,6 +90,7 @@ namespace ssbot_6_cs {
         public MemoryAddress shipInfoToggle = new(GUI_BASE, new List<int> { 0x38, 0x4, 0x20, 0x0 }, 0x98);
 
         public MemoryAddress characterSelectionWindow = new(GUI_BASE, new List<int> { 0x40, 0x8, 0x14, 0x18 }, 0x0);
+        public MemoryAddress blackBoxStaticText = new(GUI_BASE, new List<int> { 0xC, 0xC, 0xC, 0x30, 0xC, 0x14 }, 0x0);
 
         public static class Offsets {
             // === Entity
@@ -167,6 +171,8 @@ namespace ssbot_6_cs {
             input_shipStopped.ResolveAddress(this);
             chatMessageListBegin.ResolveAddress(this);
             chatMessageListEnd.ResolveAddress(this);
+            chatInput.ResolveAddress(this);
+            chatTabs.ResolveAddress(this);
             currentSystemID.ResolveAddress(this);
             currentSystemName.ResolveAddress(this);
             currentSystemDF.ResolveAddress(this);
@@ -188,6 +194,7 @@ namespace ssbot_6_cs {
             shipInfoToggle.ResolveAddress(this);
 
             characterSelectionWindow.ResolveAddress(this);
+            blackBoxStaticText.ResolveAddress(this);
         }
 
         private void ResolveModuleBaseAddress() {
@@ -283,6 +290,15 @@ namespace ssbot_6_cs {
             string ret = Encoding.ASCII.GetString(buffer, 0, stringLength - 1);
             return ret;
         }
+        public string ReadStrangeWString(nint address) {
+            byte[] buffer = new byte[512];
+            ReadProcessMemory(hProcess, address, buffer, sizeof(uint), out var _);
+            var addressBuffer = (nint)BitConverter.ToUInt32(buffer, 0);
+            ReadProcessMemory(hProcess, addressBuffer, buffer, (uint)30, out var _);
+            string ret = Encoding.Unicode.GetString(buffer, 0, 30);
+            ret = ret.Substring(0, ret.IndexOf('\0'));
+            return ret;
+        }
 
         public nint ReadAddress(nint at) {
             return (nint)Read<uint>(at);
@@ -368,6 +384,25 @@ namespace ssbot_6_cs {
                 ret.Add(item);
                 currentItem = (nint)Read<uint>(currentItem + 0x0);
                 if(currentItem == listStart) break;
+            }
+
+            return ret;
+        }
+        public List<nint> ReadList2(nint listAddress) { // For some weird ass list like chat tabs
+            nint listStart = (nint)Read<uint>(listAddress);
+            nint listEnd = (nint)Read<uint>(listAddress + 0x4);
+            if(listStart == 0 || listEnd == 0) {
+                throw new System.Exception($"Invalid list address when trying to read from {listAddress.ToString("X")}: " + listAddress.ToString("X"));
+                return new();
+            }
+            List<nint> ret = new();
+
+            var currentItem = listStart;
+            while(currentItem != 0) {
+                var item = (nint)Read<uint>(currentItem);
+                ret.Add(item);
+                currentItem = (nint)Read<uint>(currentItem + 0x0);
+                if(currentItem == listStart || currentItem == listAddress) break;
             }
 
             return ret;

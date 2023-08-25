@@ -201,12 +201,12 @@ namespace ssbot_6_cs {
             }
         }
 
-        public class ShipData: ItemData {
+        public class Ship: ItemData {
             public int tech;
             public int augSlots;
         }
 
-        public class WeaponData: ItemData {
+        public class Weapon: ItemData {
             public float damage;
             public float rateOfFire;
             public float range;
@@ -224,7 +224,7 @@ namespace ssbot_6_cs {
             public float critHps;
             public float sustainableHps;
 
-            public WeaponData(string name, float damage, float rateOfFire, float range, float electricity) {
+            public Weapon(string name, float damage, float rateOfFire, float range, float electricity) {
                 this.name = name;
                 
                 this.damage = damage;
@@ -238,7 +238,7 @@ namespace ssbot_6_cs {
                 this.sustainableFor = 1;
             }
 
-            public WeaponData(WeaponData cloneFrom) {
+            public Weapon(Weapon cloneFrom) {
                 this.name = cloneFrom.name;
                 this.size = cloneFrom.size;
 
@@ -260,39 +260,39 @@ namespace ssbot_6_cs {
         }
 
 
-        public class ShieldData: ItemData {
+        public class Shield: ItemData {
             public double bank;
             public double regen;
             public double elec;
         }
 
-        public class EnergyData: ItemData {
+        public class Energy: ItemData {
             public double bank;
             public double regen;
         }
 
-        public class EngineData: ItemData {
+        public class Engine: ItemData {
 
         }
-        public class CapacitorData: ItemData {
+        public class Capacitor: ItemData {
             public double shieldBank;
             public double energyBank;
         }
-        public class ChargerData: ItemData {
+        public class Charger: ItemData {
             public double regen;
             public double elec;
         }
-        public class RadarData: ItemData {
+        public class Radar: ItemData {
 
         }
-        public class CloakData: ItemData {
+        public class Cloak: ItemData {
 
         }
-        public class AugmenterData: ItemData {
+        public class Augmenter: ItemData {
             public int tech;
         }
-        public static List<ShipData> ships = new() {
-            new ShipData() {
+        public static List<Ship> ships = new() {
+            new Ship() {
                 name = "Kalthi Wrathful Warrior",
                 tech = 22,
                 augSlots = 3,
@@ -302,7 +302,7 @@ namespace ssbot_6_cs {
                     hostility = 0.2f
                 }
             },
-            new ShipData() {
+            new Ship() {
                 name = "Isvas'ayu",
                 tech = 22,
                 augSlots = 3,
@@ -310,7 +310,7 @@ namespace ssbot_6_cs {
                     critDamage = 0.69f
                 }
             },
-            new ShipData() {
+            new Ship() {
                 name = "Prawn",
                 tech = 21,
                 augSlots = 3,
@@ -320,7 +320,7 @@ namespace ssbot_6_cs {
                     critDamage = 0.3f,
                 }
             },
-            new ShipData() {
+            new Ship() {
                 name = "Masala",
                 tech = 23,
                 augSlots = 3,
@@ -332,7 +332,7 @@ namespace ssbot_6_cs {
                     critChance = 0.2f
                 }
             },
-            new ShipData() {
+            new Ship() {
                 name = "Resistance",
                 tech = 23,
                 augSlots = 3,
@@ -344,14 +344,14 @@ namespace ssbot_6_cs {
                 }
             }
         };
-        public static List<WeaponData> weapons = new() {
-            new WeaponData("Mad Thorax", 1548, 1 / 2.9f, 450, 1190),
-            new WeaponData("Lustrous Focused Ordnance Assemblage", 1062*3, 1/3.2f, 600, 5297),
-            new WeaponData("Luminous Transmographic Nullification Wave", -2592, (1 / 3.1f), 300, 2540),
-            new WeaponData("Imperiled Shield Revitalizer", -1157, (1 / 2.3f), 360, 972),
-            new WeaponData("Luminous Transmographic Nullification Lineament", -1051, (1 / 2.1f), 470, 773)
+        public static List<Weapon> weapons = new() {
+            new Weapon("Mad Thorax", 1548, 1 / 2.9f, 450, 1190),
+            new Weapon("Lustrous Focused Ordnance Assemblage", 1062*3, 1/3.2f, 600, 5297),
+            new Weapon("Luminous Transmographic Nullification Wave", -2592, (1 / 3.1f), 300, 2540),
+            new Weapon("Imperiled Shield Revitalizer", -1157, (1 / 2.3f), 360, 972),
+            new Weapon("Luminous Transmographic Nullification Lineament", -1051, (1 / 2.1f), 470, 773)
         };
-        public static List<ShieldData> shields = new() {
+        public static List<Shield> shields = new() {
             new() {
                 name = "Lunarian Destructor Shield",
                 bank = 95100,
@@ -396,7 +396,7 @@ namespace ssbot_6_cs {
                 }
             }
         };
-        public static List<EnergyData> energies = new() {
+        public static List<Energy> energies = new() {
             new() {
                 name = "Amped Zeus Olympios Energy",
                 bank = 14800,
@@ -407,20 +407,20 @@ namespace ssbot_6_cs {
                 }
             }
         };
-        public static List<EngineData> engines = new() {
+        public static List<Engine> engines = new() {
             new() {
                 name = "Placeholder"
             }
         };
-        public static List<CapacitorData> capacitors = new() {
+        public static List<Capacitor> capacitors = new() {
             new() {
                 name = "Placeholder"
             }
         };
-        public static List<ChargerData> chargers = new() { new() { name = "Placeholder" } };
-        public static List<RadarData> radars = new() { new() { name = "Placeholder" } };
-        public static List<CloakData> cloaks = new() { new() { name = "Placeholder" } };
-        public static List<AugmenterData> augmenters = new() {
+        public static List<Charger> chargers = new() { new() { name = "Placeholder" } };
+        public static List<Radar> radars = new() { new() { name = "Placeholder" } };
+        public static List<Cloak> cloaks = new() { new() { name = "Placeholder" } };
+        public static List<Augmenter> augmenters = new() {
             new() {
                 name = "Selenite Augmenter",
                 tech = 22,

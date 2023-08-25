@@ -62,7 +62,7 @@ namespace ssbot_6_cs {
                         for(int i = 0; i < lines.Length; i++) {
                             var line = lines[i];
                             if(line == "") continue;
-                            run(line, i * 2000);
+                            run(line, i * 3000);
                         }
                     }
                     break;

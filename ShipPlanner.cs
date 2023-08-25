@@ -14,10 +14,10 @@
             public float hps;
             public float sustainableHps;
 
-            public List<ItemDatabase.WeaponData> weapons;
+            public List<ItemDatabase.Weapon> weapons;
         }
 
-        public static List<ItemDatabase.WeaponData> inputWeapons = new();
+        public static List<ItemDatabase.Weapon> inputWeapons = new();
         public static ItemDatabase.Multipliers? characterClassMultipliers = null;
         public static float score_shield;
         public static float score_shieldRegen;
@@ -44,21 +44,21 @@
         public class Build {
             public Stats stats;
             public ItemDatabase.Multipliers totalMultipliers = new();
-            private List<ItemDatabase.WeaponData> weapons = new();
-            public ItemDatabase.ShipData? ship;
-            public ItemDatabase.ShieldData? shield;
-            public ItemDatabase.EnergyData? energy;
-            public ItemDatabase.EngineData? engine;
-            public ItemDatabase.CapacitorData? capacitor;
-            public ItemDatabase.ChargerData? charger;
-            public ItemDatabase.RadarData? radar;
-            public ItemDatabase.CloakData? cloak;
-            public ItemDatabase.AugmenterData? augmenter1;
-            public ItemDatabase.AugmenterData? augmenter2;
-            public ItemDatabase.AugmenterData? augmenter3;
-            public ItemDatabase.AugmenterData? augmenter4;
-            public ItemDatabase.AugmenterData? augmenter5;
-            public ItemDatabase.AugmenterData? augmenter6;
+            private List<ItemDatabase.Weapon> weapons = new();
+            public ItemDatabase.Ship? ship;
+            public ItemDatabase.Shield? shield;
+            public ItemDatabase.Energy? energy;
+            public ItemDatabase.Engine? engine;
+            public ItemDatabase.Capacitor? capacitor;
+            public ItemDatabase.Charger? charger;
+            public ItemDatabase.Radar? radar;
+            public ItemDatabase.Cloak? cloak;
+            public ItemDatabase.Augmenter? augmenter1;
+            public ItemDatabase.Augmenter? augmenter2;
+            public ItemDatabase.Augmenter? augmenter3;
+            public ItemDatabase.Augmenter? augmenter4;
+            public ItemDatabase.Augmenter? augmenter5;
+            public ItemDatabase.Augmenter? augmenter6;
 
             public double score;
             public void SumMultipliers() {
@@ -100,7 +100,7 @@
                 float bestSustainableHps = 0;
                 weapons.Clear();
                 foreach (var weapon in inputWeapons) {
-                    ItemDatabase.WeaponData w = new(weapon);
+                    ItemDatabase.Weapon w = new(weapon);
                     weapons.Add(w);
                     w.electricity *= stats.energyEfficiency;
                     w.range *= totalMultipliers.range;

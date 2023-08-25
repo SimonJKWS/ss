@@ -58,6 +58,8 @@
             button21 = new Button();
             button22 = new Button();
             button23 = new Button();
+            button24 = new Button();
+            button25 = new Button();
             panel1.SuspendLayout();
             SuspendLayout();
             // 
@@ -201,7 +203,7 @@
             // debugLabel
             // 
             debugLabel.AutoSize = true;
-            debugLabel.Location = new Point(1610, 313);
+            debugLabel.Location = new Point(1610, 403);
             debugLabel.Name = "debugLabel";
             debugLabel.Size = new Size(89, 20);
             debugLabel.TabIndex = 11;
@@ -431,6 +433,34 @@
             button23.UseVisualStyleBackColor = false;
             button23.Click += button23_Click;
             // 
+            // button24
+            // 
+            button24.BackColor = Color.DimGray;
+            button24.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            button24.FlatAppearance.CheckedBackColor = Color.White;
+            button24.ForeColor = Color.White;
+            button24.Location = new Point(1610, 273);
+            button24.Name = "button24";
+            button24.Size = new Size(233, 29);
+            button24.TabIndex = 28;
+            button24.Text = "All return home and pause";
+            button24.UseVisualStyleBackColor = false;
+            button24.Click += button24_Click;
+            // 
+            // button25
+            // 
+            button25.BackColor = Color.DimGray;
+            button25.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            button25.FlatAppearance.CheckedBackColor = Color.White;
+            button25.ForeColor = Color.White;
+            button25.Location = new Point(1610, 308);
+            button25.Name = "button25";
+            button25.Size = new Size(233, 29);
+            button25.TabIndex = 29;
+            button25.Text = "Update MC prices";
+            button25.UseVisualStyleBackColor = false;
+            button25.Click += button25_Click;
+            // 
             // BotWindow
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
@@ -439,6 +469,8 @@
             AutoSizeMode = AutoSizeMode.GrowAndShrink;
             BackColor = SystemColors.InactiveCaptionText;
             ClientSize = new Size(2013, 678);
+            Controls.Add(button25);
+            Controls.Add(button24);
             Controls.Add(button23);
             Controls.Add(button22);
             Controls.Add(button21);
@@ -508,5 +540,7 @@
         private Button button21;
         private Button button22;
         private Button button23;
+        private Button button24;
+        private Button button25;
     }
 }
