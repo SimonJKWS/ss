@@ -284,6 +284,7 @@ namespace ssbot_6_cs {
             }
             // See if it's a not found message
             if(blackBoxText.text.Contains("was not found on the public market")) {
+                currentShopData[currentProgressIndex].sellPrice = ExtractScrapValue(blackBoxText.text) - 1;
                 currentProgressIndex++;
                 mtx = false;
                 outputLog += "Item not found on public market: " + currentItem + "\n";
