@@ -1,7 +1,7 @@
 {
   "dgDfRange": {
-    "x": 130.0,
-    "y": 200.0,
+    "x": 310.0,
+    "y": 400.0,
     "magnitude": 238.53722,
     "normalized": {
       "x": 0.54498833,
@@ -15,7 +15,7 @@
     }
   },
   "dgLayers": [
-    "EarthForce Space"
+    "Perilous Space"
   ],
   "ai": "",
   "combatAi": "",

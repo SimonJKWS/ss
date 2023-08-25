@@ -1,64 +1,64 @@
 {
   "list": [
     {
-      "lockoutGalaxy": "Vihara",
-      "lockoutStart": 1692686869945,
-      "lockoutTime": 252731000
-    },
-    {
       "lockoutGalaxy": "Vihara Sahvika",
-      "lockoutStart": 1692687467047,
-      "lockoutTime": 252134000
+      "lockoutStart": 1692952357142,
+      "lockoutTime": 592044000
     },
     {
-      "lockoutGalaxy": "Levasseur",
-      "lockoutStart": 1692818364476,
-      "lockoutTime": 34836000
+      "lockoutGalaxy": "Vihara Vaidya",
+      "lockoutStart": 1692952828538,
+      "lockoutTime": 591572000
     },
     {
-      "lockoutGalaxy": "Morgan",
-      "lockoutStart": 1692818419346,
-      "lockoutTime": 34781000
+      "lockoutGalaxy": "Bila Akara",
+      "lockoutStart": 1692953550833,
+      "lockoutTime": 590850000
     },
     {
-      "lockoutGalaxy": "Kalos Anthos",
-      "lockoutStart": 1692818512130,
-      "lockoutTime": 121089000
+      "lockoutGalaxy": "Bila Zarkara",
+      "lockoutStart": 1692953838471,
+      "lockoutTime": 590562000
     },
     {
-      "lockoutGalaxy": "Drake",
-      "lockoutStart": 1692818982403,
-      "lockoutTime": 120618000
+      "lockoutGalaxy": "Devalaya",
+      "lockoutStart": 1692954263292,
+      "lockoutTime": 590137000
     },
     {
-      "lockoutGalaxy": "DG Leiber 0.1086B",
-      "lockoutStart": 1692840150277,
-      "lockoutTime": 3600000
+      "lockoutGalaxy": "Devalaya Sahistha",
+      "lockoutStart": 1692954529830,
+      "lockoutTime": 589871000
     },
     {
-      "lockoutGalaxy": "DG Leiber 0.1086A",
-      "lockoutStart": 1692840385381,
-      "lockoutTime": 3600000
+      "lockoutGalaxy": "Akhara",
+      "lockoutStart": 1692955380205,
+      "lockoutTime": 589021000
     },
     {
-      "lockoutGalaxy": "DG Leiber 0.1099A",
-      "lockoutStart": 1692840913347,
-      "lockoutTime": 3600000
+      "lockoutGalaxy": "Rear Brawler Fleet",
+      "lockoutStart": 1692957221656,
+      "lockoutTime": 587179000
     },
     {
-      "lockoutGalaxy": "DG Leiber 0.1099B",
-      "lockoutStart": 1692841331035,
-      "lockoutTime": 3600000
+      "lockoutGalaxy": "Apex Fleet",
+      "lockoutStart": 1692957715130,
+      "lockoutTime": 586686000
     },
     {
-      "lockoutGalaxy": "DG Leiber 0.1120A",
-      "lockoutStart": 1692841732780,
-      "lockoutTime": 3600000
+      "lockoutGalaxy": "Protection Fleet",
+      "lockoutStart": 1692958239175,
+      "lockoutTime": 586162000
     },
     {
-      "lockoutGalaxy": "DG Booka 0.1088B",
-      "lockoutStart": 1692842542576,
-      "lockoutTime": 3600000
+      "lockoutGalaxy": "Artillery Fleet",
+      "lockoutStart": 1692958497575,
+      "lockoutTime": 585903000
+    },
+    {
+      "lockoutGalaxy": "Brawler Fleet",
+      "lockoutStart": 1692959190407,
+      "lockoutTime": 585210000
     }
   ]
 }

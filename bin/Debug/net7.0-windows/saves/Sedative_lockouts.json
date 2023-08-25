@@ -2,38 +2,78 @@
   "list": [
     {
       "lockoutGalaxy": "Vihara",
-      "lockoutStart": 1692686869974,
-      "lockoutTime": 252731000
+      "lockoutStart": 1692951837246,
+      "lockoutTime": 592564000
     },
     {
       "lockoutGalaxy": "Vihara Sahvika",
-      "lockoutStart": 1692687467031,
-      "lockoutTime": 252134000
+      "lockoutStart": 1692952357142,
+      "lockoutTime": 592044000
     },
     {
       "lockoutGalaxy": "Vihara Vaidya",
-      "lockoutStart": 1692687819152,
-      "lockoutTime": 251782000
+      "lockoutStart": 1692952828551,
+      "lockoutTime": 591572000
+    },
+    {
+      "lockoutGalaxy": "Bila",
+      "lockoutStart": 1692953395643,
+      "lockoutTime": 591005000
+    },
+    {
+      "lockoutGalaxy": "Bila Akara",
+      "lockoutStart": 1692953550833,
+      "lockoutTime": 590850000
+    },
+    {
+      "lockoutGalaxy": "Bila Zarkara",
+      "lockoutStart": 1692953838502,
+      "lockoutTime": 590562000
     },
     {
       "lockoutGalaxy": "Devalaya",
-      "lockoutStart": 1692688483838,
-      "lockoutTime": 251117000
+      "lockoutStart": 1692954263292,
+      "lockoutTime": 590137000
     },
     {
-      "lockoutGalaxy": "DG Leiber 0.1099A",
-      "lockoutStart": 1692840913377,
-      "lockoutTime": 3600000
+      "lockoutGalaxy": "Devalaya Sahistha",
+      "lockoutStart": 1692954529860,
+      "lockoutTime": 589871000
     },
     {
-      "lockoutGalaxy": "DG Leiber 0.1099B",
-      "lockoutStart": 1692841331019,
-      "lockoutTime": 3600000
+      "lockoutGalaxy": "Devalaya Deva",
+      "lockoutStart": 1692954879136,
+      "lockoutTime": 589522000
     },
     {
-      "lockoutGalaxy": "DG Leiber 0.1120A",
-      "lockoutStart": 1692841732811,
-      "lockoutTime": 3600000
+      "lockoutGalaxy": "Akhara",
+      "lockoutStart": 1692955380212,
+      "lockoutTime": 589021000
+    },
+    {
+      "lockoutGalaxy": "Rear Brawler Fleet",
+      "lockoutStart": 1692957221656,
+      "lockoutTime": 587179000
+    },
+    {
+      "lockoutGalaxy": "Apex Fleet",
+      "lockoutStart": 1692957715162,
+      "lockoutTime": 586686000
+    },
+    {
+      "lockoutGalaxy": "Artillery Fleet",
+      "lockoutStart": 1692958497544,
+      "lockoutTime": 585903000
+    },
+    {
+      "lockoutGalaxy": "Zenith Fleet",
+      "lockoutStart": 1692958940782,
+      "lockoutTime": 585460000
+    },
+    {
+      "lockoutGalaxy": "Brawler Fleet",
+      "lockoutStart": 1692959190376,
+      "lockoutTime": 585210000
     }
   ]
 }
