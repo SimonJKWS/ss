@@ -30,7 +30,7 @@ namespace ssbot_6_cs {
         public virtual void Read(Memory memory, nint address) {
             this.address = address;
             controlsOwned = memory.ReadVector(address + 0xC);
-            owner = memory.Read<int>(address + 0x24);
+            owner = memory.ReadAddress(address + 0x24);
             position = memory.ReadGUIPos(address + 0x38);
             enabled = memory.Read<bool>(address + 0x98);
             text = memory.ReadWString(address + 0x9C);
@@ -85,7 +85,7 @@ namespace ssbot_6_cs {
         public static SSGuiElement FindByName(Memory memory, string dialogName, int depth, bool ignoreSafety = false) {
             if(!ignoreSafety && Program.time < guiScanCooldown) return null;
             guiScanCooldown = Program.time + 3000;
-            var start = memory.Read<int>(memory.guiStart.finalAddress);
+            var start = memory.ReadAddress(memory.guiStart.finalAddress);
             SSGuiElement b = new();
             b.Read(memory, start);
 
@@ -94,7 +94,7 @@ namespace ssbot_6_cs {
         public static SSGuiElement FindByText(Memory memory, string text, int depth) {
             if(Program.time < guiScanCooldown) return null;
             guiScanCooldown = Program.time + 3000;
-            var start = memory.Read<int>(memory.guiStart.finalAddress);
+            var start = memory.ReadAddress(memory.guiStart.finalAddress);
             SSGuiElement b = new();
             b.Read(memory, start);
 
