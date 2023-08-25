@@ -1,19 +1,74 @@
 {
   "list": [
     {
-      "lockoutGalaxy": "Determination of Prejudice",
-      "lockoutStart": 1692911800678,
-      "lockoutTime": 27801000
+      "lockoutGalaxy": "Vihara",
+      "lockoutStart": 1692951837261,
+      "lockoutTime": 592564000
     },
     {
-      "lockoutGalaxy": "Twisted Fate of Death Chamber",
-      "lockoutStart": 1692912201285,
-      "lockoutTime": 27400000
+      "lockoutGalaxy": "Vihara Sahvika",
+      "lockoutStart": 1692952357142,
+      "lockoutTime": 592044000
     },
     {
-      "lockoutGalaxy": "Twisted Earth",
-      "lockoutStart": 1692912518040,
-      "lockoutTime": 27083000
+      "lockoutGalaxy": "Vihara Vaidya",
+      "lockoutStart": 1692952828538,
+      "lockoutTime": 591572000
+    },
+    {
+      "lockoutGalaxy": "Bila Zarkara",
+      "lockoutStart": 1692953838440,
+      "lockoutTime": 590562000
+    },
+    {
+      "lockoutGalaxy": "Devalaya",
+      "lockoutStart": 1692954263292,
+      "lockoutTime": 590137000
+    },
+    {
+      "lockoutGalaxy": "Devalaya Sahistha",
+      "lockoutStart": 1692954529830,
+      "lockoutTime": 589871000
+    },
+    {
+      "lockoutGalaxy": "Devalaya Deva",
+      "lockoutStart": 1692954879135,
+      "lockoutTime": 589522000
+    },
+    {
+      "lockoutGalaxy": "Akhara",
+      "lockoutStart": 1692955380212,
+      "lockoutTime": 589021000
+    },
+    {
+      "lockoutGalaxy": "Rear Brawler Fleet",
+      "lockoutStart": 1692957221656,
+      "lockoutTime": 587179000
+    },
+    {
+      "lockoutGalaxy": "Apex Fleet",
+      "lockoutStart": 1692957715146,
+      "lockoutTime": 586686000
+    },
+    {
+      "lockoutGalaxy": "Protection Fleet",
+      "lockoutStart": 1692958239190,
+      "lockoutTime": 586162000
+    },
+    {
+      "lockoutGalaxy": "Artillery Fleet",
+      "lockoutStart": 1692958497544,
+      "lockoutTime": 585903000
+    },
+    {
+      "lockoutGalaxy": "Zenith Fleet",
+      "lockoutStart": 1692958940758,
+      "lockoutTime": 585460000
+    },
+    {
+      "lockoutGalaxy": "Brawler Fleet",
+      "lockoutStart": 1692959190407,
+      "lockoutTime": 585210000
     }
   ]
 }

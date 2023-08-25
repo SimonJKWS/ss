@@ -1,24 +1,74 @@
 {
   "list": [
     {
-      "lockoutGalaxy": "Kalos Anthos",
-      "lockoutStart": 1692818512068,
-      "lockoutTime": 121089000
+      "lockoutGalaxy": "Vihara Sahvika",
+      "lockoutStart": 1692952357173,
+      "lockoutTime": 592044000
     },
     {
-      "lockoutGalaxy": "Drake",
-      "lockoutStart": 1692818982403,
-      "lockoutTime": 120618000
+      "lockoutGalaxy": "Vihara Vaidya",
+      "lockoutStart": 1692952828551,
+      "lockoutTime": 591572000
     },
     {
-      "lockoutGalaxy": "Twisted Fate of Death Chamber",
-      "lockoutStart": 1692912201264,
-      "lockoutTime": 27400000
+      "lockoutGalaxy": "Bila",
+      "lockoutStart": 1692953395643,
+      "lockoutTime": 591005000
     },
     {
-      "lockoutGalaxy": "Twisted Earth",
-      "lockoutStart": 1692912518076,
-      "lockoutTime": 27083000
+      "lockoutGalaxy": "Bila Akara",
+      "lockoutStart": 1692953550833,
+      "lockoutTime": 590850000
+    },
+    {
+      "lockoutGalaxy": "Bila Zarkara",
+      "lockoutStart": 1692953838440,
+      "lockoutTime": 590562000
+    },
+    {
+      "lockoutGalaxy": "Devalaya",
+      "lockoutStart": 1692954263292,
+      "lockoutTime": 590137000
+    },
+    {
+      "lockoutGalaxy": "Devalaya Sahistha",
+      "lockoutStart": 1692954529845,
+      "lockoutTime": 589871000
+    },
+    {
+      "lockoutGalaxy": "Devalaya Deva",
+      "lockoutStart": 1692954879135,
+      "lockoutTime": 589522000
+    },
+    {
+      "lockoutGalaxy": "Akhara",
+      "lockoutStart": 1692955380212,
+      "lockoutTime": 589021000
+    },
+    {
+      "lockoutGalaxy": "Rear Brawler Fleet",
+      "lockoutStart": 1692957221672,
+      "lockoutTime": 587179000
+    },
+    {
+      "lockoutGalaxy": "Protection Fleet",
+      "lockoutStart": 1692958239175,
+      "lockoutTime": 586162000
+    },
+    {
+      "lockoutGalaxy": "Artillery Fleet",
+      "lockoutStart": 1692958497575,
+      "lockoutTime": 585903000
+    },
+    {
+      "lockoutGalaxy": "Zenith Fleet",
+      "lockoutStart": 1692958940782,
+      "lockoutTime": 585460000
+    },
+    {
+      "lockoutGalaxy": "Brawler Fleet",
+      "lockoutStart": 1692959190376,
+      "lockoutTime": 585210000
     }
   ]
 }

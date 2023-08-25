@@ -1,89 +1,164 @@
 {
   "list": [
     {
-      "lockoutGalaxy": "Vihara",
-      "lockoutStart": 1692686869974,
-      "lockoutTime": 252731000
+      "lockoutGalaxy": "DG Parthibb 0.813",
+      "lockoutStart": 1692999397402,
+      "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "Vihara Sahvika",
-      "lockoutStart": 1692687467063,
-      "lockoutTime": 252134000
+      "lockoutGalaxy": "DG Parthibb 5.813",
+      "lockoutStart": 1692999412393,
+      "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "Vihara Vaidya",
-      "lockoutStart": 1692687819152,
-      "lockoutTime": 251782000
+      "lockoutGalaxy": "DG Forgotten Girl 0.775",
+      "lockoutStart": 1692999616976,
+      "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "Devalaya",
-      "lockoutStart": 1692688471379,
-      "lockoutTime": 251129000
+      "lockoutGalaxy": "DG Forgotten Girl 5.775",
+      "lockoutStart": 1692999627840,
+      "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "Devalaya Deva",
-      "lockoutStart": 1692689894771,
-      "lockoutTime": 249706000
+      "lockoutGalaxy": "DG Forgotten Girl 0.785C",
+      "lockoutStart": 1692999769551,
+      "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "Devalaya Sahistha",
-      "lockoutStart": 1692691122155,
-      "lockoutTime": 248479000
+      "lockoutGalaxy": "DG Forgotten Girl 2.785C",
+      "lockoutStart": 1692999770017,
+      "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "Bila",
-      "lockoutStart": 1692691964124,
-      "lockoutTime": 247637000
+      "lockoutGalaxy": "DG Forgotten Girl 12.785",
+      "lockoutStart": 1692999770023,
+      "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "Bila Akara",
-      "lockoutStart": 1692692186038,
-      "lockoutTime": 247415000
+      "lockoutGalaxy": "DG Schubert 0.670B",
+      "lockoutStart": 1693000491447,
+      "lockoutTime": 3330000
     },
     {
-      "lockoutGalaxy": "Bila Zarkara",
-      "lockoutStart": 1692692685975,
-      "lockoutTime": 246915000
+      "lockoutGalaxy": "DG Schubert 10.670B",
+      "lockoutStart": 1693000237407,
+      "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "Akhara",
-      "lockoutStart": 1692693271900,
-      "lockoutTime": 246329000
+      "lockoutGalaxy": "DG Schubert 0.670C",
+      "lockoutStart": 1693000411751,
+      "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "Akhara Gupta",
-      "lockoutStart": 1692693741430,
-      "lockoutTime": 245859000
+      "lockoutGalaxy": "DG Schubert 4.670C",
+      "lockoutStart": 1693000422149,
+      "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "Ancalagon's Lair",
-      "lockoutStart": 1692785888507,
-      "lockoutTime": 153714000
+      "lockoutGalaxy": "DG Schubert 4.670B",
+      "lockoutStart": 1693000490782,
+      "lockoutTime": 3600000000
     },
     {
-      "lockoutGalaxy": "Kalos Anthos",
-      "lockoutStart": 1692818512068,
-      "lockoutTime": 121089000
+      "lockoutGalaxy": "DG Schubert 0.670A",
+      "lockoutStart": 1693000598028,
+      "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "Drake",
-      "lockoutStart": 1692818982388,
-      "lockoutTime": 120618000
+      "lockoutGalaxy": "DG Schubert 2.670A",
+      "lockoutStart": 1693000602991,
+      "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "Determination of Prejudice",
-      "lockoutStart": 1692911800665,
-      "lockoutTime": 27801000
+      "lockoutGalaxy": "DG Schubert 14.670",
+      "lockoutStart": 1693000603005,
+      "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "Twisted Fate of Death Chamber",
-      "lockoutStart": 1692912201264,
-      "lockoutTime": 27400000
+      "lockoutGalaxy": "DG Schubert 0.732",
+      "lockoutStart": 1693000752086,
+      "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "Twisted Earth",
-      "lockoutStart": 1692912518076,
-      "lockoutTime": 27083000
+      "lockoutGalaxy": "DG Schubert 4.732",
+      "lockoutStart": 1693000756502,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Schubert 0.805B",
+      "lockoutStart": 1693000945010,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Schubert 7.805B",
+      "lockoutStart": 1693000979577,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Schubert 0.805A",
+      "lockoutStart": 1693001153149,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Schubert 7.805A",
+      "lockoutStart": 1693001168940,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Schubert 16.805",
+      "lockoutStart": 1693001169003,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Schubert 0.907",
+      "lockoutStart": 1693001266031,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Schubert 3.907",
+      "lockoutStart": 1693001279161,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Forgotten Girl 0.874B",
+      "lockoutStart": 1693001448808,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Forgotten Girl 2.874B",
+      "lockoutStart": 1693001455762,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Forgotten Girl 0.874A",
+      "lockoutStart": 1693001582025,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Forgotten Girl 3.874A",
+      "lockoutStart": 1693001606958,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Forgotten Girl 10.874",
+      "lockoutStart": 1693001607028,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ral X 0.741A",
+      "lockoutStart": 1693001837047,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ral X 12.741",
+      "lockoutStart": 1693001850019,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ral X 0.847B",
+      "lockoutStart": 1693002026281,
+      "lockoutTime": 3600000
     }
   ]
 }

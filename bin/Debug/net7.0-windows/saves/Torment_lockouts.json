@@ -1,34 +1,3 @@
 {
-  "list": [
-    {
-      "lockoutGalaxy": "Kidd's Hideaway",
-      "lockoutStart": 1692817407903,
-      "lockoutTime": 122193000
-    },
-    {
-      "lockoutGalaxy": "Red Photon Research Complex",
-      "lockoutStart": 1692817751555,
-      "lockoutTime": 121849000
-    },
-    {
-      "lockoutGalaxy": "Kalos Anthos",
-      "lockoutStart": 1692818512099,
-      "lockoutTime": 121089000
-    },
-    {
-      "lockoutGalaxy": "Determination of Prejudice",
-      "lockoutStart": 1692911800665,
-      "lockoutTime": 27801000
-    },
-    {
-      "lockoutGalaxy": "Twisted Fate of Death Chamber",
-      "lockoutStart": 1692912201264,
-      "lockoutTime": 27400000
-    },
-    {
-      "lockoutGalaxy": "Twisted Earth",
-      "lockoutStart": 1692912518075,
-      "lockoutTime": 27083000
-    }
-  ]
+  "list": []
 }

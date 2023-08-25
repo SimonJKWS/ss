@@ -2,58 +2,78 @@
   "list": [
     {
       "lockoutGalaxy": "Vihara",
-      "lockoutStart": 1692686869945,
-      "lockoutTime": 252731000
+      "lockoutStart": 1692951837261,
+      "lockoutTime": 592564000
+    },
+    {
+      "lockoutGalaxy": "Vihara Sahvika",
+      "lockoutStart": 1692952357142,
+      "lockoutTime": 592044000
     },
     {
       "lockoutGalaxy": "Vihara Vaidya",
-      "lockoutStart": 1692687819120,
-      "lockoutTime": 251782000
+      "lockoutStart": 1692952828530,
+      "lockoutTime": 591572000
     },
     {
-      "lockoutGalaxy": "Devalaya",
-      "lockoutStart": 1692688483807,
-      "lockoutTime": 251117000
-    },
-    {
-      "lockoutGalaxy": "Devalaya Deva",
-      "lockoutStart": 1692689894787,
-      "lockoutTime": 249706000
-    },
-    {
-      "lockoutGalaxy": "Devalaya Sahistha",
-      "lockoutStart": 1692691122176,
-      "lockoutTime": 248479000
+      "lockoutGalaxy": "Bila Akara",
+      "lockoutStart": 1692953550874,
+      "lockoutTime": 590850000
     },
     {
       "lockoutGalaxy": "Bila Zarkara",
-      "lockoutStart": 1692692685990,
-      "lockoutTime": 246915000
+      "lockoutStart": 1692953838471,
+      "lockoutTime": 590562000
+    },
+    {
+      "lockoutGalaxy": "Devalaya",
+      "lockoutStart": 1692954263324,
+      "lockoutTime": 590137000
+    },
+    {
+      "lockoutGalaxy": "Devalaya Sahistha",
+      "lockoutStart": 1692954529830,
+      "lockoutTime": 589871000
+    },
+    {
+      "lockoutGalaxy": "Devalaya Deva",
+      "lockoutStart": 1692954879135,
+      "lockoutTime": 589522000
     },
     {
       "lockoutGalaxy": "Akhara",
-      "lockoutStart": 1692693271918,
-      "lockoutTime": 246329000
+      "lockoutStart": 1692955380212,
+      "lockoutTime": 589021000
     },
     {
-      "lockoutGalaxy": "Ancalagon's Lair",
-      "lockoutStart": 1692785888507,
-      "lockoutTime": 153714000
+      "lockoutGalaxy": "Rear Brawler Fleet",
+      "lockoutStart": 1692957221640,
+      "lockoutTime": 587179000
     },
     {
-      "lockoutGalaxy": "Determination of Prejudice",
-      "lockoutStart": 1692911800665,
-      "lockoutTime": 27801000
+      "lockoutGalaxy": "Apex Fleet",
+      "lockoutStart": 1692957715161,
+      "lockoutTime": 586686000
     },
     {
-      "lockoutGalaxy": "Twisted Fate of Death Chamber",
-      "lockoutStart": 1692912201264,
-      "lockoutTime": 27400000
+      "lockoutGalaxy": "Protection Fleet",
+      "lockoutStart": 1692958239175,
+      "lockoutTime": 586162000
     },
     {
-      "lockoutGalaxy": "Twisted Earth",
-      "lockoutStart": 1692912518069,
-      "lockoutTime": 27083000
+      "lockoutGalaxy": "Artillery Fleet",
+      "lockoutStart": 1692958497575,
+      "lockoutTime": 585903000
+    },
+    {
+      "lockoutGalaxy": "Zenith Fleet",
+      "lockoutStart": 1692958940782,
+      "lockoutTime": 585460000
+    },
+    {
+      "lockoutGalaxy": "Brawler Fleet",
+      "lockoutStart": 1692959190407,
+      "lockoutTime": 585210000
     }
   ]
 }

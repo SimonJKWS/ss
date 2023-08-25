@@ -1,39 +1,24 @@
 {
   "list": [
     {
-      "lockoutGalaxy": "Vihara",
-      "lockoutStart": 1692686869945,
-      "lockoutTime": 252731000
+      "lockoutGalaxy": "DG Iroquois 0.788",
+      "lockoutStart": 1693000040977,
+      "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "Vihara Sahvika",
-      "lockoutStart": 1692687467047,
-      "lockoutTime": 252134000
+      "lockoutGalaxy": "DG Iroquois 4.788",
+      "lockoutStart": 1693000731171,
+      "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "Ancalagon's Lair",
-      "lockoutStart": 1692785888501,
-      "lockoutTime": 153714000
+      "lockoutGalaxy": "DG Iroquois 0.949C",
+      "lockoutStart": 1693002025258,
+      "lockoutTime": 2403000
     },
     {
-      "lockoutGalaxy": "Kalos Anthos",
-      "lockoutStart": 1692818512099,
-      "lockoutTime": 121089000
-    },
-    {
-      "lockoutGalaxy": "Drake",
-      "lockoutStart": 1692818982388,
-      "lockoutTime": 120618000
-    },
-    {
-      "lockoutGalaxy": "Determination of Prejudice",
-      "lockoutStart": 1692911800665,
-      "lockoutTime": 27801000
-    },
-    {
-      "lockoutGalaxy": "Twisted Earth",
-      "lockoutStart": 1692912518047,
-      "lockoutTime": 27083000
+      "lockoutGalaxy": "DG Iroquois 2.949C",
+      "lockoutStart": 1693002025259,
+      "lockoutTime": 2403000000
     }
   ]
 }
