@@ -16,6 +16,10 @@ namespace ssbot_6_cs {
                 return $"{jumps} | {priceStr} | price: {price} | amount: {amount} | {location} | {shopName}";
             }
             public static long ParsePrice(string priceStr) {
+                if(priceStr.Contains(',')) {
+                    priceStr = priceStr.Replace(",", CultureInfo.CurrentCulture.NumberFormat.NumberDecimalSeparator);
+                }
+
                 Match match = Regex.Match(priceStr, @"([\d.,]+)", RegexOptions.RightToLeft);
                 if(match.Success) {
                     string numberStr = match.Groups[1].Value;
@@ -26,7 +30,7 @@ namespace ssbot_6_cs {
 
                     if(lastLetter == 'b') v *= 1e9;
                     else if(lastLetter == 'm') v *= 1e6;
-                    else if(lastLetter == 'k') v *= 1e3;
+                    else v *= 1e3;
 
                     return (long)v;
                 }

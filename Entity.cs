@@ -338,6 +338,7 @@ namespace ssbot_6_cs {
                             allShips.Add(allRawEntities[i]);
                             if(allRawEntities[i].IsFriend) friendly.Add(allRawEntities[i]);
 
+                            if(allRawEntities[i].stasisType != 0) break;
                             if(bot.isInDungeon) {
                                 if(allRawEntities[i].teamname.StartsWith("DX") || allRawEntities[i].IsHostile) viableTargets.Add(allRawEntities[i]);
                             } else {
