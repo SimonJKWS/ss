@@ -233,7 +233,7 @@
     "id": 32796,
     "name": "Dosar",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 0.3,
     "isInstance": false,
     "isDungeon": false,
@@ -2561,7 +2561,7 @@
     "id": 32770,
     "name": "Tuvkhun",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "Earthforce",
     "dangerFactor": 0.0,
     "isInstance": false,
     "isDungeon": false,
@@ -3375,7 +3375,7 @@
     "id": 32802,
     "name": "Unuk",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 0.1,
     "isInstance": false,
     "isDungeon": false,
@@ -45102,7 +45102,7 @@
     "id": 36438,
     "name": "Crowbar",
     "layer": "Perilous Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 2.2,
     "isInstance": false,
     "isDungeon": false,
@@ -58420,7 +58420,7 @@
     "id": 36444,
     "name": "Wasat",
     "layer": "Perilous Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 2.4,
     "isInstance": false,
     "isDungeon": false,
@@ -58465,7 +58465,7 @@
     "id": 36460,
     "name": "Home",
     "layer": "Perilous Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 2.4,
     "isInstance": false,
     "isDungeon": false,
@@ -58500,7 +58500,7 @@
     "id": 36602,
     "name": "Robida",
     "layer": "Perilous Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 2.6,
     "isInstance": false,
     "isDungeon": false,
@@ -58545,7 +58545,7 @@
     "id": 36476,
     "name": "Corneria",
     "layer": "Perilous Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 2.8,
     "isInstance": false,
     "isDungeon": false,
@@ -58590,7 +58590,7 @@
     "id": 36450,
     "name": "Pippin",
     "layer": "Perilous Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 2.8,
     "isInstance": false,
     "isDungeon": false,
@@ -58670,7 +58670,7 @@
     "id": 36490,
     "name": "Beetle",
     "layer": "Perilous Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 3.0,
     "isInstance": false,
     "isDungeon": false,
@@ -58965,7 +58965,7 @@
     "id": 36538,
     "name": "Porrima",
     "layer": "Perilous Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 3.8,
     "isInstance": false,
     "isDungeon": false,
@@ -60055,7 +60055,7 @@
     "id": 36446,
     "name": "Krypton",
     "layer": "Perilous Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 2.6,
     "isInstance": false,
     "isDungeon": false,
@@ -60100,7 +60100,7 @@
     "id": 36458,
     "name": "Prankenstein",
     "layer": "Perilous Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 3.0,
     "isInstance": false,
     "isDungeon": false,
@@ -60240,7 +60240,7 @@
     "id": 36474,
     "name": "Parthibb",
     "layer": "Perilous Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 3.2,
     "isInstance": false,
     "isDungeon": false,
@@ -60280,7 +60280,7 @@
     "id": 36462,
     "name": "Forgotten Girl",
     "layer": "Perilous Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 3.4,
     "isInstance": false,
     "isDungeon": false,
@@ -60775,7 +60775,7 @@
     "id": 36512,
     "name": "Magni",
     "layer": "Perilous Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 3.8,
     "isInstance": false,
     "isDungeon": false,
@@ -60875,7 +60875,7 @@
     "id": 36614,
     "name": "Night Lantern",
     "layer": "Perilous Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 3.8,
     "isInstance": false,
     "isDungeon": false,
@@ -60915,7 +60915,7 @@
     "id": 36618,
     "name": "Paross",
     "layer": "Perilous Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 3.8,
     "isInstance": false,
     "isDungeon": false,
@@ -60955,7 +60955,7 @@
     "id": 36642,
     "name": "Outrush",
     "layer": "Perilous Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 3.8,
     "isInstance": false,
     "isDungeon": false,
@@ -60995,7 +60995,7 @@
     "id": 36596,
     "name": "Disch",
     "layer": "Perilous Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 3.8,
     "isInstance": false,
     "isDungeon": false,
@@ -61080,7 +61080,7 @@
     "id": 36530,
     "name": "Voldi",
     "layer": "Perilous Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 3.8,
     "isInstance": false,
     "isDungeon": false,
@@ -61170,7 +61170,7 @@
     "id": 36500,
     "name": "Archimedes",
     "layer": "Perilous Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 3.8,
     "isInstance": false,
     "isDungeon": false,
@@ -77444,6 +77444,29 @@
     "prospectingCooldown": 0,
     "requirements": "",
     "explored": false,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 152433197,
+    "name": "",
+    "layer": "",
+    "ownedBy": null,
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
     "wormholeNames": []
@@ -94979,39 +95002,65 @@
     "wormholeNames": []
   },
   {
-    "id": 0,
+    "id": 170757,
     "name": "DG Ral X 12.741",
-    "layer": null,
-    "ownedBy": null,
-    "dangerFactor": 0.0,
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 38.91981,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Ral X",
+        "leadsTo": "Ral X"
+      },
+      {
+        "name": "Wormhole to DG Ral X 4.741A",
+        "leadsTo": "DG Ral X 4.741A"
+      },
+      {
+        "name": "Wormhole to DG Ral X 6.741B",
+        "leadsTo": "DG Ral X 6.741B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
     "planets": 0,
     "moons": 0,
-    "asteroids": 0,
+    "asteroids": 6,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Ral X",
+      "Wormhole to DG Ral X 4.741A",
+      "Wormhole to DG Ral X 6.741B"
+    ]
   },
   {
-    "id": 0,
+    "id": 184439,
     "name": "DG Ral X 7.847",
-    "layer": null,
-    "ownedBy": null,
-    "dangerFactor": 0.0,
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 38.41264,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Ral X",
+        "leadsTo": "Ral X"
+      },
+      {
+        "name": "Wormhole to DG Ral X 6.847",
+        "leadsTo": "DG Ral X 6.847"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 4,
     "planets": 0,
     "moons": 0,
     "asteroids": 0,
@@ -95019,10 +95068,13 @@
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Ral X",
+      "Wormhole to DG Ral X 6.847"
+    ]
   },
   {
     "id": 0,
@@ -95853,16 +95905,25 @@
     "wormholeNames": []
   },
   {
-    "id": 0,
+    "id": 165567,
     "name": "DG Magni 11.703",
-    "layer": null,
-    "ownedBy": null,
-    "dangerFactor": 0.0,
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 38.97332,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Magni",
+        "leadsTo": "Magni"
+      },
+      {
+        "name": "Wormhole to DG Magni 10.703",
+        "leadsTo": "DG Magni 10.703"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 2,
     "planets": 0,
     "moons": 0,
     "asteroids": 0,
@@ -95870,68 +95931,113 @@
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Magni",
+      "Wormhole to DG Magni 10.703"
+    ]
   },
   {
-    "id": 0,
+    "id": 173445,
     "name": "DG Magni 10.762",
-    "layer": null,
-    "ownedBy": null,
-    "dangerFactor": 0.0,
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 38.704315,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Magni",
+        "leadsTo": "Magni"
+      },
+      {
+        "name": "Wormhole to DG Magni 2.762A",
+        "leadsTo": "DG Magni 2.762A"
+      },
+      {
+        "name": "Wormhole to DG Magni 6.762B",
+        "leadsTo": "DG Magni 6.762B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 3,
     "moons": 0,
     "asteroids": 0,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Magni",
+      "Wormhole to DG Magni 2.762A",
+      "Wormhole to DG Magni 6.762B"
+    ]
   },
   {
-    "id": 0,
+    "id": 170664,
     "name": "DG Night Lantern 7.740",
-    "layer": null,
-    "ownedBy": null,
-    "dangerFactor": 0.0,
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 38.3254,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
-    "moons": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Night Lantern",
+        "leadsTo": "Night Lantern"
+      },
+      {
+        "name": "Wormhole to DG Night Lantern 6.740",
+        "leadsTo": "DG Night Lantern 6.740"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 3,
+    "moons": 1,
     "asteroids": 0,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Night Lantern",
+      "Wormhole to DG Night Lantern 6.740"
+    ]
   },
   {
-    "id": 0,
+    "id": 176383,
     "name": "DG Paross 12.783",
-    "layer": null,
-    "ownedBy": null,
-    "dangerFactor": 0.0,
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 38.95373,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Paross",
+        "leadsTo": "Paross"
+      },
+      {
+        "name": "Wormhole to DG Paross 5.783A",
+        "leadsTo": "DG Paross 5.783A"
+      },
+      {
+        "name": "Wormhole to DG Paross 5.783B",
+        "leadsTo": "DG Paross 5.783B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
     "planets": 0,
     "moons": 0,
     "asteroids": 0,
@@ -95939,22 +96045,39 @@
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Paross",
+      "Wormhole to DG Paross 5.783A",
+      "Wormhole to DG Paross 5.783B"
+    ]
   },
   {
-    "id": 0,
+    "id": 168680,
     "name": "DG Disch 14.727",
-    "layer": null,
-    "ownedBy": null,
-    "dangerFactor": 0.0,
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 38.720387,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Disch",
+        "leadsTo": "Disch"
+      },
+      {
+        "name": "Wormhole to DG Disch 4.727A",
+        "leadsTo": "DG Disch 4.727A"
+      },
+      {
+        "name": "Wormhole to DG Disch 8.727B",
+        "leadsTo": "DG Disch 8.727B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 5,
     "planets": 0,
     "moons": 0,
     "asteroids": 0,
@@ -95962,91 +96085,145 @@
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Disch",
+      "Wormhole to DG Disch 4.727A",
+      "Wormhole to DG Disch 8.727B"
+    ]
   },
   {
-    "id": 0,
+    "id": 170525,
     "name": "DG Voldi 10.739",
-    "layer": null,
-    "ownedBy": null,
-    "dangerFactor": 0.0,
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 38.78615,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
-    "moons": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Voldi",
+        "leadsTo": "Voldi"
+      },
+      {
+        "name": "Wormhole to DG Voldi 9.739",
+        "leadsTo": "DG Voldi 9.739"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 3,
+    "moons": 1,
     "asteroids": 0,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Voldi",
+      "Wormhole to DG Voldi 9.739"
+    ]
   },
   {
-    "id": 0,
+    "id": 196340,
     "name": "DG Voldi 9.936",
-    "layer": null,
-    "ownedBy": null,
-    "dangerFactor": 0.0,
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 38.914707,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Voldi",
+        "leadsTo": "Voldi"
+      },
+      {
+        "name": "Wormhole to DG Voldi 8.936",
+        "leadsTo": "DG Voldi 8.936"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 1,
     "moons": 0,
     "asteroids": 0,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Voldi",
+      "Wormhole to DG Voldi 8.936"
+    ]
   },
   {
-    "id": 0,
+    "id": 178897,
     "name": "DG Porrima 16.803",
-    "layer": null,
-    "ownedBy": null,
-    "dangerFactor": 0.0,
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 38.997097,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Porrima",
+        "leadsTo": "Porrima"
+      },
+      {
+        "name": "Wormhole to DG Porrima 11.803A",
+        "leadsTo": "DG Porrima 11.803A"
+      },
+      {
+        "name": "Wormhole to DG Porrima 3.803C",
+        "leadsTo": "DG Porrima 3.803C"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 2,
     "moons": 0,
     "asteroids": 0,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Porrima",
+      "Wormhole to DG Porrima 11.803A",
+      "Wormhole to DG Porrima 3.803C"
+    ]
   },
   {
-    "id": 0,
+    "id": 185567,
     "name": "DG Porrima 10.856",
-    "layer": null,
-    "ownedBy": null,
-    "dangerFactor": 0.0,
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 38.766857,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Porrima",
+        "leadsTo": "Porrima"
+      },
+      {
+        "name": "Wormhole to DG Porrima 9.856",
+        "leadsTo": "DG Porrima 9.856"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
     "planets": 0,
     "moons": 0,
     "asteroids": 0,
@@ -96054,33 +96231,53 @@
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Porrima",
+      "Wormhole to DG Porrima 9.856"
+    ]
   },
   {
-    "id": 0,
+    "id": 196886,
     "name": "DG Porrima 15.940",
-    "layer": null,
-    "ownedBy": null,
-    "dangerFactor": 0.0,
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 38.399094,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Porrima",
+        "leadsTo": "Porrima"
+      },
+      {
+        "name": "Wormhole to DG Porrima 2.940A",
+        "leadsTo": "DG Porrima 2.940A"
+      },
+      {
+        "name": "Wormhole to DG Porrima 11.940B",
+        "leadsTo": "DG Porrima 11.940B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
     "moons": 0,
     "asteroids": 0,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Porrima",
+      "Wormhole to DG Porrima 2.940A",
+      "Wormhole to DG Porrima 11.940B"
+    ]
   },
   {
     "id": 0,
@@ -96152,39 +96349,64 @@
     "wormholeNames": []
   },
   {
-    "id": 0,
+    "id": 163940,
     "name": "DG Archimedes 9.690",
-    "layer": null,
-    "ownedBy": null,
-    "dangerFactor": 0.0,
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 38.82237,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Archimedes",
+        "leadsTo": "Archimedes"
+      },
+      {
+        "name": "Wormhole to DG Archimedes 8.690",
+        "leadsTo": "DG Archimedes 8.690"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
     "planets": 0,
     "moons": 0,
-    "asteroids": 0,
+    "asteroids": 6,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Archimedes",
+      "Wormhole to DG Archimedes 8.690"
+    ]
   },
   {
-    "id": 0,
+    "id": 189554,
     "name": "DG Archimedes 8.885",
-    "layer": null,
-    "ownedBy": null,
-    "dangerFactor": 0.0,
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 38.67067,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Archimedes",
+        "leadsTo": "Archimedes"
+      },
+      {
+        "name": "Wormhole to DG Archimedes 2.885A",
+        "leadsTo": "DG Archimedes 2.885A"
+      },
+      {
+        "name": "Wormhole to DG Archimedes 4.885B",
+        "leadsTo": "DG Archimedes 4.885B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 4,
     "planets": 0,
     "moons": 0,
     "asteroids": 0,
@@ -96192,10 +96414,14 @@
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Archimedes",
+      "Wormhole to DG Archimedes 2.885A",
+      "Wormhole to DG Archimedes 4.885B"
+    ]
   },
   {
     "id": 0,
@@ -147216,16 +147442,25 @@
     "wormholeNames": []
   },
   {
-    "id": 0,
+    "id": 164814,
     "name": "DG Flux 10.697",
-    "layer": "",
+    "layer": "Perilous Space",
     "ownedBy": "",
-    "dangerFactor": 0.0,
+    "dangerFactor": 36.57392,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Flux",
+        "leadsTo": "Flux"
+      },
+      {
+        "name": "Wormhole to DG Flux 9.697",
+        "leadsTo": "DG Flux 9.697"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
     "planets": 0,
     "moons": 0,
     "asteroids": 0,
@@ -147233,22 +147468,38 @@
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Flux",
+      "Wormhole to DG Flux 9.697"
+    ]
   },
   {
-    "id": 0,
+    "id": 179939,
     "name": "DG Flux 16.811",
-    "layer": "",
+    "layer": "Perilous Space",
     "ownedBy": "",
-    "dangerFactor": 0.0,
+    "dangerFactor": 36.687675,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Flux",
+        "leadsTo": "Flux"
+      },
+      {
+        "name": "Wormhole to DG Flux 2.811A",
+        "leadsTo": "DG Flux 2.811A"
+      },
+      {
+        "name": "Wormhole to DG Flux 12.811B",
+        "leadsTo": "DG Flux 12.811B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
     "planets": 0,
     "moons": 0,
     "asteroids": 0,
@@ -147256,22 +147507,39 @@
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Flux",
+      "Wormhole to DG Flux 2.811A",
+      "Wormhole to DG Flux 12.811B"
+    ]
   },
   {
-    "id": 0,
+    "id": 183656,
     "name": "DG Flux 11.840",
-    "layer": "",
+    "layer": "Perilous Space",
     "ownedBy": "",
-    "dangerFactor": 0.0,
+    "dangerFactor": 36.777283,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Flux",
+        "leadsTo": "Flux"
+      },
+      {
+        "name": "Wormhole to DG Flux 6.840A",
+        "leadsTo": "DG Flux 6.840A"
+      },
+      {
+        "name": "Wormhole to DG Flux 3.840B",
+        "leadsTo": "DG Flux 3.840B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 5,
     "planets": 0,
     "moons": 0,
     "asteroids": 0,
@@ -147279,10 +147547,14 @@
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Flux",
+      "Wormhole to DG Flux 6.840A",
+      "Wormhole to DG Flux 3.840B"
+    ]
   },
   {
     "id": 0,
@@ -147377,16 +147649,29 @@
     "wormholeNames": []
   },
   {
-    "id": 0,
+    "id": 161276,
     "name": "DG Schubert 14.670",
-    "layer": "",
+    "layer": "Perilous Space",
     "ownedBy": "",
-    "dangerFactor": 0.0,
+    "dangerFactor": 36.70419,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Schubert",
+        "leadsTo": "Schubert"
+      },
+      {
+        "name": "Wormhole to DG Schubert 2.670A",
+        "leadsTo": "DG Schubert 2.670A"
+      },
+      {
+        "name": "Wormhole to DG Schubert 10.670B",
+        "leadsTo": "DG Schubert 10.670B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
     "planets": 0,
     "moons": 0,
     "asteroids": 0,
@@ -147394,22 +147679,35 @@
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Schubert",
+      "Wormhole to DG Schubert 2.670A",
+      "Wormhole to DG Schubert 10.670B"
+    ]
   },
   {
-    "id": 0,
+    "id": 169608,
     "name": "DG Schubert 4.732",
-    "layer": "",
+    "layer": "Perilous Space",
     "ownedBy": "",
-    "dangerFactor": 0.0,
+    "dangerFactor": 36.45657,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Schubert",
+        "leadsTo": "Schubert"
+      },
+      {
+        "name": "Wormhole to DG Schubert 3.732",
+        "leadsTo": "DG Schubert 3.732"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 3,
     "planets": 0,
     "moons": 0,
     "asteroids": 0,
@@ -147417,45 +147715,74 @@
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Schubert",
+      "Wormhole to DG Schubert 3.732"
+    ]
   },
   {
-    "id": 0,
+    "id": 179156,
     "name": "DG Schubert 16.805",
-    "layer": "",
+    "layer": "Perilous Space",
     "ownedBy": "",
-    "dangerFactor": 0.0,
+    "dangerFactor": 36.75281,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Schubert",
+        "leadsTo": "Schubert"
+      },
+      {
+        "name": "Wormhole to DG Schubert 7.805A",
+        "leadsTo": "DG Schubert 7.805A"
+      },
+      {
+        "name": "Wormhole to DG Schubert 7.805B",
+        "leadsTo": "DG Schubert 7.805B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
     "planets": 0,
     "moons": 0,
-    "asteroids": 0,
+    "asteroids": 6,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Schubert",
+      "Wormhole to DG Schubert 7.805A",
+      "Wormhole to DG Schubert 7.805B"
+    ]
   },
   {
-    "id": 0,
+    "id": 192474,
     "name": "DG Schubert 3.907",
-    "layer": "",
+    "layer": "Perilous Space",
     "ownedBy": "",
-    "dangerFactor": 0.0,
+    "dangerFactor": 36.61836,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Schubert",
+        "leadsTo": "Schubert"
+      },
+      {
+        "name": "Wormhole to DG Schubert 2.907",
+        "leadsTo": "DG Schubert 2.907"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
     "planets": 0,
     "moons": 0,
     "asteroids": 0,
@@ -147463,10 +147790,13 @@
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Schubert",
+      "Wormhole to DG Schubert 2.907"
+    ]
   },
   {
     "id": 0,
@@ -152960,6 +153290,7205 @@
     "wormholeNames": [
       "Wormhole to DG Leiber 1.1120B",
       "Wormhole to Leiber"
+    ]
+  },
+  {
+    "id": 179949,
+    "name": "DG Flux 2.811A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 37.20202,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Flux 16.811",
+        "leadsTo": "DG Flux 16.811"
+      },
+      {
+        "name": "Wormhole to DG Flux 1.811A",
+        "leadsTo": "DG Flux 1.811A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Flux 16.811",
+      "Wormhole to DG Flux 1.811A"
+    ]
+  },
+  {
+    "id": 0,
+    "name": "DG Flux 12.811B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 179962,
+    "name": "DG Flux 1.811A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 37.644413,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Flux 2.811A",
+        "leadsTo": "DG Flux 2.811A"
+      },
+      {
+        "name": "Wormhole to DG Flux 0.811A",
+        "leadsTo": "DG Flux 0.811A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Flux 2.811A",
+      "Wormhole to DG Flux 0.811A"
+    ]
+  },
+  {
+    "id": 179975,
+    "name": "DG Flux 0.811A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 38.160587,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Flux 1.811A",
+        "leadsTo": "DG Flux 1.811A"
+      },
+      {
+        "name": "Wormhole to Flux",
+        "leadsTo": "Flux"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 2,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Flux 1.811A",
+      "Wormhole to Flux"
+    ]
+  },
+  {
+    "id": 164824,
+    "name": "DG Flux 9.697",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 37.0249,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Flux 10.697",
+        "leadsTo": "DG Flux 10.697"
+      },
+      {
+        "name": "Wormhole to DG Flux 5.697A",
+        "leadsTo": "DG Flux 5.697A"
+      },
+      {
+        "name": "Wormhole to DG Flux 2.697B",
+        "leadsTo": "DG Flux 2.697B"
+      }
+    ],
+    "dungeons": 3,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Flux 10.697",
+      "Wormhole to DG Flux 5.697A",
+      "Wormhole to DG Flux 2.697B"
+    ]
+  },
+  {
+    "id": 164842,
+    "name": "DG Flux 5.697A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 37.4327,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Flux 9.697",
+        "leadsTo": "DG Flux 9.697"
+      },
+      {
+        "name": "Wormhole to DG Flux 4.697A",
+        "leadsTo": "DG Flux 4.697A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 3,
+    "moons": 3,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Flux 9.697",
+      "Wormhole to DG Flux 4.697A"
+    ]
+  },
+  {
+    "id": 164928,
+    "name": "DG Flux 2.697B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 37.52504,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Flux 9.697",
+        "leadsTo": "DG Flux 9.697"
+      },
+      {
+        "name": "Wormhole to DG Flux 1.697B",
+        "leadsTo": "DG Flux 1.697B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 3,
+    "moons": 1,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Flux 9.697",
+      "Wormhole to DG Flux 1.697B"
+    ]
+  },
+  {
+    "id": 164858,
+    "name": "DG Flux 4.697A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 38.019463,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Flux 5.697A",
+        "leadsTo": "DG Flux 5.697A"
+      },
+      {
+        "name": "Wormhole to DG Flux 3.697A",
+        "leadsTo": "DG Flux 3.697A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 3,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Flux 5.697A",
+      "Wormhole to DG Flux 3.697A"
+    ]
+  },
+  {
+    "id": 183675,
+    "name": "DG Flux 6.840A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 37.33246,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Flux 11.840",
+        "leadsTo": "DG Flux 11.840"
+      },
+      {
+        "name": "Wormhole to DG Flux 5.840A",
+        "leadsTo": "DG Flux 5.840A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 6,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Flux 11.840",
+      "Wormhole to DG Flux 5.840A"
+    ]
+  },
+  {
+    "id": 0,
+    "name": "DG Flux 3.840B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 164868,
+    "name": "DG Flux 3.697A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 38.624638,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Flux 4.697A",
+        "leadsTo": "DG Flux 4.697A"
+      },
+      {
+        "name": "Wormhole to DG Flux 2.697A",
+        "leadsTo": "DG Flux 2.697A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 3,
+    "moons": 1,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Flux 4.697A",
+      "Wormhole to DG Flux 2.697A"
+    ]
+  },
+  {
+    "id": 183690,
+    "name": "DG Flux 5.840A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 37.934654,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Flux 6.840A",
+        "leadsTo": "DG Flux 6.840A"
+      },
+      {
+        "name": "Wormhole to DG Flux 4.840A",
+        "leadsTo": "DG Flux 4.840A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 4,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Flux 6.840A",
+      "Wormhole to DG Flux 4.840A"
+    ]
+  },
+  {
+    "id": 164882,
+    "name": "DG Flux 2.697A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.215675,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Flux 3.697A",
+        "leadsTo": "DG Flux 3.697A"
+      },
+      {
+        "name": "Wormhole to DG Flux 1.697A",
+        "leadsTo": "DG Flux 1.697A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Flux 3.697A",
+      "Wormhole to DG Flux 1.697A"
+    ]
+  },
+  {
+    "id": 183703,
+    "name": "DG Flux 4.840A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 38.36434,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Flux 5.840A",
+        "leadsTo": "DG Flux 5.840A"
+      },
+      {
+        "name": "Wormhole to DG Flux 3.840A",
+        "leadsTo": "DG Flux 3.840A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Flux 5.840A",
+      "Wormhole to DG Flux 3.840A"
+    ]
+  },
+  {
+    "id": 164902,
+    "name": "DG Flux 1.697A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.64781,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Flux 2.697A",
+        "leadsTo": "DG Flux 2.697A"
+      },
+      {
+        "name": "Wormhole to DG Flux 0.697A",
+        "leadsTo": "DG Flux 0.697A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Flux 2.697A",
+      "Wormhole to DG Flux 0.697A"
+    ]
+  },
+  {
+    "id": 183717,
+    "name": "DG Flux 3.840A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 38.872948,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Flux 4.840A",
+        "leadsTo": "DG Flux 4.840A"
+      },
+      {
+        "name": "Wormhole to DG Flux 2.840A",
+        "leadsTo": "DG Flux 2.840A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Flux 4.840A",
+      "Wormhole to DG Flux 2.840A"
+    ]
+  },
+  {
+    "id": 183727,
+    "name": "DG Flux 2.840A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.31748,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Flux 3.840A",
+        "leadsTo": "DG Flux 3.840A"
+      },
+      {
+        "name": "Wormhole to DG Flux 1.840A",
+        "leadsTo": "DG Flux 1.840A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 2,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Flux 3.840A",
+      "Wormhole to DG Flux 1.840A"
+    ]
+  },
+  {
+    "id": 164912,
+    "name": "DG Flux 0.697A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 40.087593,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Flux 1.697A",
+        "leadsTo": "DG Flux 1.697A"
+      },
+      {
+        "name": "Wormhole to Flux",
+        "leadsTo": "Flux"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 4,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Flux 1.697A",
+      "Wormhole to Flux"
+    ]
+  },
+  {
+    "id": 183737,
+    "name": "DG Flux 1.840A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.880703,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Flux 2.840A",
+        "leadsTo": "DG Flux 2.840A"
+      },
+      {
+        "name": "Wormhole to DG Flux 0.840A",
+        "leadsTo": "DG Flux 0.840A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Flux 2.840A",
+      "Wormhole to DG Flux 0.840A"
+    ]
+  },
+  {
+    "id": 183748,
+    "name": "DG Flux 0.840A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 40.29412,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Flux 1.840A",
+        "leadsTo": "DG Flux 1.840A"
+      },
+      {
+        "name": "Wormhole to Flux",
+        "leadsTo": "Flux"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Flux 1.840A",
+      "Wormhole to Flux"
+    ]
+  },
+  {
+    "id": 164941,
+    "name": "DG Flux 1.697B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 38.052116,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Flux 2.697B",
+        "leadsTo": "DG Flux 2.697B"
+      },
+      {
+        "name": "Wormhole to DG Flux 0.697B",
+        "leadsTo": "DG Flux 0.697B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 2,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Flux 2.697B",
+      "Wormhole to DG Flux 0.697B"
+    ]
+  },
+  {
+    "id": 164958,
+    "name": "DG Flux 0.697B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 38.472015,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Flux 1.697B",
+        "leadsTo": "DG Flux 1.697B"
+      },
+      {
+        "name": "Wormhole to Flux",
+        "leadsTo": "Flux"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Flux 1.697B",
+      "Wormhole to Flux"
+    ]
+  },
+  {
+    "id": 170766,
+    "name": "DG Ral X 4.741A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.497326,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Ral X 12.741",
+        "leadsTo": "DG Ral X 12.741"
+      },
+      {
+        "name": "Wormhole to DG Ral X 3.741A",
+        "leadsTo": "DG Ral X 3.741A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Ral X 12.741",
+      "Wormhole to DG Ral X 3.741A"
+    ]
+  },
+  {
+    "id": 170833,
+    "name": "DG Ral X 6.741B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.46119,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Ral X 12.741",
+        "leadsTo": "DG Ral X 12.741"
+      },
+      {
+        "name": "Wormhole to DG Ral X 5.741B",
+        "leadsTo": "DG Ral X 5.741B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Ral X 12.741",
+      "Wormhole to DG Ral X 5.741B"
+    ]
+  },
+  {
+    "id": 170779,
+    "name": "DG Ral X 3.741A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 40.007126,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Ral X 4.741A",
+        "leadsTo": "DG Ral X 4.741A"
+      },
+      {
+        "name": "Wormhole to DG Ral X 2.741A",
+        "leadsTo": "DG Ral X 2.741A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Ral X 4.741A",
+      "Wormhole to DG Ral X 2.741A"
+    ]
+  },
+  {
+    "id": 170792,
+    "name": "DG Ral X 2.741A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 40.62465,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Ral X 3.741A",
+        "leadsTo": "DG Ral X 3.741A"
+      },
+      {
+        "name": "Wormhole to DG Ral X 1.741A",
+        "leadsTo": "DG Ral X 1.741A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Ral X 3.741A",
+      "Wormhole to DG Ral X 1.741A"
+    ]
+  },
+  {
+    "id": 170801,
+    "name": "DG Ral X 1.741A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 41.20709,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Ral X 2.741A",
+        "leadsTo": "DG Ral X 2.741A"
+      },
+      {
+        "name": "Wormhole to DG Ral X 0.741A",
+        "leadsTo": "DG Ral X 0.741A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 3,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Ral X 2.741A",
+      "Wormhole to DG Ral X 0.741A"
+    ]
+  },
+  {
+    "id": 170812,
+    "name": "DG Ral X 0.741A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 41.666313,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Ral X 1.741A",
+        "leadsTo": "DG Ral X 1.741A"
+      },
+      {
+        "name": "Wormhole to Ral X",
+        "leadsTo": "Ral X"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 3,
+    "moons": 1,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Ral X 1.741A",
+      "Wormhole to Ral X"
+    ]
+  },
+  {
+    "id": 184450,
+    "name": "DG Ral X 6.847",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 38.867958,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Ral X 7.847",
+        "leadsTo": "DG Ral X 7.847"
+      },
+      {
+        "name": "Wormhole to DG Ral X 2.847A",
+        "leadsTo": "DG Ral X 2.847A"
+      },
+      {
+        "name": "Wormhole to DG Ral X 2.847B",
+        "leadsTo": "DG Ral X 2.847B"
+      }
+    ],
+    "dungeons": 3,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Ral X 7.847",
+      "Wormhole to DG Ral X 2.847A",
+      "Wormhole to DG Ral X 2.847B"
+    ]
+  },
+  {
+    "id": 184459,
+    "name": "DG Ral X 2.847A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.43231,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Ral X 6.847",
+        "leadsTo": "DG Ral X 6.847"
+      },
+      {
+        "name": "Wormhole to DG Ral X 1.847A",
+        "leadsTo": "DG Ral X 1.847A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Ral X 6.847",
+      "Wormhole to DG Ral X 1.847A"
+    ]
+  },
+  {
+    "id": 184498,
+    "name": "DG Ral X 2.847B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.430004,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Ral X 6.847",
+        "leadsTo": "DG Ral X 6.847"
+      },
+      {
+        "name": "Wormhole to DG Ral X 1.847B",
+        "leadsTo": "DG Ral X 1.847B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Ral X 6.847",
+      "Wormhole to DG Ral X 1.847B"
+    ]
+  },
+  {
+    "id": 184511,
+    "name": "DG Ral X 1.847B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.99579,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Ral X 2.847B",
+        "leadsTo": "DG Ral X 2.847B"
+      },
+      {
+        "name": "Wormhole to DG Ral X 0.847B",
+        "leadsTo": "DG Ral X 0.847B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 6,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Ral X 2.847B",
+      "Wormhole to DG Ral X 0.847B"
+    ]
+  },
+  {
+    "id": 184520,
+    "name": "DG Ral X 0.847B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 40.585407,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Ral X 1.847B",
+        "leadsTo": "DG Ral X 1.847B"
+      },
+      {
+        "name": "Wormhole to Ral X",
+        "leadsTo": "Ral X"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 6,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 2 enemies remain.",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Ral X 1.847B",
+      "Wormhole to Ral X"
+    ]
+  },
+  {
+    "id": 161285,
+    "name": "DG Schubert 2.670A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 37.262714,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Schubert 14.670",
+        "leadsTo": "DG Schubert 14.670"
+      },
+      {
+        "name": "Wormhole to DG Schubert 1.670A",
+        "leadsTo": "DG Schubert 1.670A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Schubert 14.670",
+      "Wormhole to DG Schubert 1.670A"
+    ]
+  },
+  {
+    "id": 161329,
+    "name": "DG Schubert 10.670B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 37.297108,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Schubert 14.670",
+        "leadsTo": "DG Schubert 14.670"
+      },
+      {
+        "name": "Wormhole to DG Schubert 4.670B",
+        "leadsTo": "DG Schubert 4.670B"
+      },
+      {
+        "name": "Wormhole to DG Schubert 4.670C",
+        "leadsTo": "DG Schubert 4.670C"
+      }
+    ],
+    "dungeons": 3,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Schubert 14.670",
+      "Wormhole to DG Schubert 4.670B",
+      "Wormhole to DG Schubert 4.670C"
+    ]
+  },
+  {
+    "id": 161298,
+    "name": "DG Schubert 1.670A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 37.784336,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Schubert 2.670A",
+        "leadsTo": "DG Schubert 2.670A"
+      },
+      {
+        "name": "Wormhole to DG Schubert 0.670A",
+        "leadsTo": "DG Schubert 0.670A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 4,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Schubert 2.670A",
+      "Wormhole to DG Schubert 0.670A"
+    ]
+  },
+  {
+    "id": 161311,
+    "name": "DG Schubert 0.670A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 38.368015,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Schubert 1.670A",
+        "leadsTo": "DG Schubert 1.670A"
+      },
+      {
+        "name": "Wormhole to Schubert",
+        "leadsTo": "Schubert"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 3,
+    "moons": 1,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Schubert 1.670A",
+      "Wormhole to Schubert"
+    ]
+  },
+  {
+    "id": 169620,
+    "name": "DG Schubert 3.732",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 37.044315,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Schubert 4.732",
+        "leadsTo": "DG Schubert 4.732"
+      },
+      {
+        "name": "Wormhole to DG Schubert 2.732",
+        "leadsTo": "DG Schubert 2.732"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Schubert 4.732",
+      "Wormhole to DG Schubert 2.732"
+    ]
+  },
+  {
+    "id": 169633,
+    "name": "DG Schubert 2.732",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 37.46209,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Schubert 3.732",
+        "leadsTo": "DG Schubert 3.732"
+      },
+      {
+        "name": "Wormhole to DG Schubert 1.732",
+        "leadsTo": "DG Schubert 1.732"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Schubert 3.732",
+      "Wormhole to DG Schubert 1.732"
+    ]
+  },
+  {
+    "id": 169641,
+    "name": "DG Schubert 1.732",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 38.083866,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Schubert 2.732",
+        "leadsTo": "DG Schubert 2.732"
+      },
+      {
+        "name": "Wormhole to DG Schubert 0.732",
+        "leadsTo": "DG Schubert 0.732"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Schubert 2.732",
+      "Wormhole to DG Schubert 0.732"
+    ]
+  },
+  {
+    "id": 169655,
+    "name": "DG Schubert 0.732",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 38.470074,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Schubert 1.732",
+        "leadsTo": "DG Schubert 1.732"
+      },
+      {
+        "name": "Wormhole to Schubert",
+        "leadsTo": "Schubert"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 6,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Schubert 1.732",
+      "Wormhole to Schubert"
+    ]
+  },
+  {
+    "id": 179167,
+    "name": "DG Schubert 7.805A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 37.354073,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Schubert 16.805",
+        "leadsTo": "DG Schubert 16.805"
+      },
+      {
+        "name": "Wormhole to DG Schubert 6.805A",
+        "leadsTo": "DG Schubert 6.805A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Schubert 16.805",
+      "Wormhole to DG Schubert 6.805A"
+    ]
+  },
+  {
+    "id": 179264,
+    "name": "DG Schubert 7.805B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 37.299698,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Schubert 16.805",
+        "leadsTo": "DG Schubert 16.805"
+      },
+      {
+        "name": "Wormhole to DG Schubert 6.805B",
+        "leadsTo": "DG Schubert 6.805B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 6,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Schubert 16.805",
+      "Wormhole to DG Schubert 6.805B"
+    ]
+  },
+  {
+    "id": 179176,
+    "name": "DG Schubert 6.805A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 37.883286,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Schubert 7.805A",
+        "leadsTo": "DG Schubert 7.805A"
+      },
+      {
+        "name": "Wormhole to DG Schubert 5.805A",
+        "leadsTo": "DG Schubert 5.805A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 3,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Schubert 7.805A",
+      "Wormhole to DG Schubert 5.805A"
+    ]
+  },
+  {
+    "id": 179187,
+    "name": "DG Schubert 5.805A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 38.424706,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Schubert 6.805A",
+        "leadsTo": "DG Schubert 6.805A"
+      },
+      {
+        "name": "Wormhole to DG Schubert 4.805A",
+        "leadsTo": "DG Schubert 4.805A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 3,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Schubert 6.805A",
+      "Wormhole to DG Schubert 4.805A"
+    ]
+  },
+  {
+    "id": 179200,
+    "name": "DG Schubert 4.805A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 38.935406,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Schubert 5.805A",
+        "leadsTo": "DG Schubert 5.805A"
+      },
+      {
+        "name": "Wormhole to DG Schubert 3.805A",
+        "leadsTo": "DG Schubert 3.805A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Schubert 5.805A",
+      "Wormhole to DG Schubert 3.805A"
+    ]
+  },
+  {
+    "id": 179212,
+    "name": "DG Schubert 3.805A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.339996,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Schubert 4.805A",
+        "leadsTo": "DG Schubert 4.805A"
+      },
+      {
+        "name": "Wormhole to DG Schubert 2.805A",
+        "leadsTo": "DG Schubert 2.805A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 3,
+    "moons": 1,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Schubert 4.805A",
+      "Wormhole to DG Schubert 2.805A"
+    ]
+  },
+  {
+    "id": 179225,
+    "name": "DG Schubert 2.805A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.93411,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Schubert 3.805A",
+        "leadsTo": "DG Schubert 3.805A"
+      },
+      {
+        "name": "Wormhole to DG Schubert 1.805A",
+        "leadsTo": "DG Schubert 1.805A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 6,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Schubert 3.805A",
+      "Wormhole to DG Schubert 1.805A"
+    ]
+  },
+  {
+    "id": 179235,
+    "name": "DG Schubert 1.805A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 40.40141,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Schubert 2.805A",
+        "leadsTo": "DG Schubert 2.805A"
+      },
+      {
+        "name": "Wormhole to DG Schubert 0.805A",
+        "leadsTo": "DG Schubert 0.805A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Schubert 2.805A",
+      "Wormhole to DG Schubert 0.805A"
+    ]
+  },
+  {
+    "id": 179248,
+    "name": "DG Schubert 0.805A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 40.994545,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Schubert 1.805A",
+        "leadsTo": "DG Schubert 1.805A"
+      },
+      {
+        "name": "Wormhole to Schubert",
+        "leadsTo": "Schubert"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 3,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Schubert 1.805A",
+      "Wormhole to Schubert"
+    ]
+  },
+  {
+    "id": 192482,
+    "name": "DG Schubert 2.907",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 37.0557,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Schubert 3.907",
+        "leadsTo": "DG Schubert 3.907"
+      },
+      {
+        "name": "Wormhole to DG Schubert 1.907",
+        "leadsTo": "DG Schubert 1.907"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Schubert 3.907",
+      "Wormhole to DG Schubert 1.907"
+    ]
+  },
+  {
+    "id": 192494,
+    "name": "DG Schubert 1.907",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 37.552544,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Schubert 2.907",
+        "leadsTo": "DG Schubert 2.907"
+      },
+      {
+        "name": "Wormhole to DG Schubert 0.907",
+        "leadsTo": "DG Schubert 0.907"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Schubert 2.907",
+      "Wormhole to DG Schubert 0.907"
+    ]
+  },
+  {
+    "id": 192507,
+    "name": "DG Schubert 0.907",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 38.105595,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Schubert 1.907",
+        "leadsTo": "DG Schubert 1.907"
+      },
+      {
+        "name": "Wormhole to Schubert",
+        "leadsTo": "Schubert"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Schubert 1.907",
+      "Wormhole to Schubert"
+    ]
+  },
+  {
+    "id": 184468,
+    "name": "DG Ral X 1.847A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.889008,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Ral X 2.847A",
+        "leadsTo": "DG Ral X 2.847A"
+      },
+      {
+        "name": "Wormhole to DG Ral X 0.847A",
+        "leadsTo": "DG Ral X 0.847A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Ral X 2.847A",
+      "Wormhole to DG Ral X 0.847A"
+    ]
+  },
+  {
+    "id": 184481,
+    "name": "DG Ral X 0.847A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 40.498825,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Ral X 1.847A",
+        "leadsTo": "DG Ral X 1.847A"
+      },
+      {
+        "name": "Wormhole to Ral X",
+        "leadsTo": "Ral X"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 3,
+    "moons": 1,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Ral X 1.847A",
+      "Wormhole to Ral X"
+    ]
+  },
+  {
+    "id": 165577,
+    "name": "DG Magni 10.703",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.36595,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Magni 11.703",
+        "leadsTo": "DG Magni 11.703"
+      },
+      {
+        "name": "Wormhole to DG Magni 2.703A",
+        "leadsTo": "DG Magni 2.703A"
+      },
+      {
+        "name": "Wormhole to DG Magni 6.703B",
+        "leadsTo": "DG Magni 6.703B"
+      }
+    ],
+    "dungeons": 3,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Magni 11.703",
+      "Wormhole to DG Magni 2.703A",
+      "Wormhole to DG Magni 6.703B"
+    ]
+  },
+  {
+    "id": 165585,
+    "name": "DG Magni 2.703A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.817852,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Magni 10.703",
+        "leadsTo": "DG Magni 10.703"
+      },
+      {
+        "name": "Wormhole to DG Magni 1.703A",
+        "leadsTo": "DG Magni 1.703A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 6,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Magni 10.703",
+      "Wormhole to DG Magni 1.703A"
+    ]
+  },
+  {
+    "id": 165622,
+    "name": "DG Magni 6.703B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.869347,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Magni 10.703",
+        "leadsTo": "DG Magni 10.703"
+      },
+      {
+        "name": "Wormhole to DG Magni 2.703B",
+        "leadsTo": "DG Magni 2.703B"
+      },
+      {
+        "name": "Wormhole to DG Magni 2.703C",
+        "leadsTo": "DG Magni 2.703C"
+      }
+    ],
+    "dungeons": 3,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Magni 10.703",
+      "Wormhole to DG Magni 2.703B",
+      "Wormhole to DG Magni 2.703C"
+    ]
+  },
+  {
+    "id": 165596,
+    "name": "DG Magni 1.703A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 40.241306,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Magni 2.703A",
+        "leadsTo": "DG Magni 2.703A"
+      },
+      {
+        "name": "Wormhole to DG Magni 0.703A",
+        "leadsTo": "DG Magni 0.703A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Magni 2.703A",
+      "Wormhole to DG Magni 0.703A"
+    ]
+  },
+  {
+    "id": 165605,
+    "name": "DG Magni 0.703A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 40.786938,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Magni 1.703A",
+        "leadsTo": "DG Magni 1.703A"
+      },
+      {
+        "name": "Wormhole to Magni",
+        "leadsTo": "Magni"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Magni 1.703A",
+      "Wormhole to Magni"
+    ]
+  },
+  {
+    "id": 173456,
+    "name": "DG Magni 2.762A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.304714,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Magni 10.762",
+        "leadsTo": "DG Magni 10.762"
+      },
+      {
+        "name": "Wormhole to DG Magni 1.762A",
+        "leadsTo": "DG Magni 1.762A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Magni 10.762",
+      "Wormhole to DG Magni 1.762A"
+    ]
+  },
+  {
+    "id": 173487,
+    "name": "DG Magni 6.762B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.161453,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Magni 10.762",
+        "leadsTo": "DG Magni 10.762"
+      },
+      {
+        "name": "Wormhole to DG Magni 5.762B",
+        "leadsTo": "DG Magni 5.762B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Magni 10.762",
+      "Wormhole to DG Magni 5.762B"
+    ]
+  },
+  {
+    "id": 165631,
+    "name": "DG Magni 2.703B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 40.392002,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Magni 6.703B",
+        "leadsTo": "DG Magni 6.703B"
+      },
+      {
+        "name": "Wormhole to DG Magni 1.703B",
+        "leadsTo": "DG Magni 1.703B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Magni 6.703B",
+      "Wormhole to DG Magni 1.703B"
+    ]
+  },
+  {
+    "id": 165675,
+    "name": "DG Magni 2.703C",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 40.464195,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Magni 6.703B",
+        "leadsTo": "DG Magni 6.703B"
+      },
+      {
+        "name": "Wormhole to DG Magni 1.703C",
+        "leadsTo": "DG Magni 1.703C"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Magni 6.703B",
+      "Wormhole to DG Magni 1.703C"
+    ]
+  },
+  {
+    "id": 165642,
+    "name": "DG Magni 1.703B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 40.865097,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Magni 2.703B",
+        "leadsTo": "DG Magni 2.703B"
+      },
+      {
+        "name": "Wormhole to DG Magni 0.703B",
+        "leadsTo": "DG Magni 0.703B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 3,
+    "moons": 3,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Magni 2.703B",
+      "Wormhole to DG Magni 0.703B"
+    ]
+  },
+  {
+    "id": 173465,
+    "name": "DG Magni 1.762A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.887753,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Magni 2.762A",
+        "leadsTo": "DG Magni 2.762A"
+      },
+      {
+        "name": "Wormhole to DG Magni 0.762A",
+        "leadsTo": "DG Magni 0.762A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Magni 2.762A",
+      "Wormhole to DG Magni 0.762A"
+    ]
+  },
+  {
+    "id": 165657,
+    "name": "DG Magni 0.703B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 41.441128,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Magni 1.703B",
+        "leadsTo": "DG Magni 1.703B"
+      },
+      {
+        "name": "Wormhole to Magni",
+        "leadsTo": "Magni"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Magni 1.703B",
+      "Wormhole to Magni"
+    ]
+  },
+  {
+    "id": 173473,
+    "name": "DG Magni 0.762A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 40.299965,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Magni 1.762A",
+        "leadsTo": "DG Magni 1.762A"
+      },
+      {
+        "name": "Wormhole to Magni",
+        "leadsTo": "Magni"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Magni 1.762A",
+      "Wormhole to Magni"
+    ]
+  },
+  {
+    "id": 165685,
+    "name": "DG Magni 1.703C",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 40.895786,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Magni 2.703C",
+        "leadsTo": "DG Magni 2.703C"
+      },
+      {
+        "name": "Wormhole to DG Magni 0.703C",
+        "leadsTo": "DG Magni 0.703C"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 4,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Magni 2.703C",
+      "Wormhole to DG Magni 0.703C"
+    ]
+  },
+  {
+    "id": 165703,
+    "name": "DG Magni 0.703C",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 41.28228,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Magni 1.703C",
+        "leadsTo": "DG Magni 1.703C"
+      },
+      {
+        "name": "Wormhole to Magni",
+        "leadsTo": "Magni"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 3,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Magni 1.703C",
+      "Wormhole to Magni"
+    ]
+  },
+  {
+    "id": 170678,
+    "name": "DG Night Lantern 6.740",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 38.85295,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Night Lantern 7.740",
+        "leadsTo": "DG Night Lantern 7.740"
+      },
+      {
+        "name": "Wormhole to DG Night Lantern 5.740",
+        "leadsTo": "DG Night Lantern 5.740"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 6,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Night Lantern 7.740",
+      "Wormhole to DG Night Lantern 5.740"
+    ]
+  },
+  {
+    "id": 170695,
+    "name": "DG Night Lantern 5.740",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.250816,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Night Lantern 6.740",
+        "leadsTo": "DG Night Lantern 6.740"
+      },
+      {
+        "name": "Wormhole to DG Night Lantern 4.740",
+        "leadsTo": "DG Night Lantern 4.740"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Night Lantern 6.740",
+      "Wormhole to DG Night Lantern 4.740"
+    ]
+  },
+  {
+    "id": 170707,
+    "name": "DG Night Lantern 4.740",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.84487,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Night Lantern 5.740",
+        "leadsTo": "DG Night Lantern 5.740"
+      },
+      {
+        "name": "Wormhole to DG Night Lantern 3.740",
+        "leadsTo": "DG Night Lantern 3.740"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Night Lantern 5.740",
+      "Wormhole to DG Night Lantern 3.740"
+    ]
+  },
+  {
+    "id": 170715,
+    "name": "DG Night Lantern 3.740",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 40.417084,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Night Lantern 4.740",
+        "leadsTo": "DG Night Lantern 4.740"
+      },
+      {
+        "name": "Wormhole to DG Night Lantern 2.740",
+        "leadsTo": "DG Night Lantern 2.740"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Night Lantern 4.740",
+      "Wormhole to DG Night Lantern 2.740"
+    ]
+  },
+  {
+    "id": 170724,
+    "name": "DG Night Lantern 2.740",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 40.999165,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Night Lantern 3.740",
+        "leadsTo": "DG Night Lantern 3.740"
+      },
+      {
+        "name": "Wormhole to DG Night Lantern 1.740",
+        "leadsTo": "DG Night Lantern 1.740"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Night Lantern 3.740",
+      "Wormhole to DG Night Lantern 1.740"
+    ]
+  },
+  {
+    "id": 170732,
+    "name": "DG Night Lantern 1.740",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 41.44998,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Night Lantern 2.740",
+        "leadsTo": "DG Night Lantern 2.740"
+      },
+      {
+        "name": "Wormhole to DG Night Lantern 0.740",
+        "leadsTo": "DG Night Lantern 0.740"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Night Lantern 2.740",
+      "Wormhole to DG Night Lantern 0.740"
+    ]
+  },
+  {
+    "id": 178907,
+    "name": "DG Porrima 11.803A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.525578,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Porrima 16.803",
+        "leadsTo": "DG Porrima 16.803"
+      },
+      {
+        "name": "Wormhole to DG Porrima 10.803A",
+        "leadsTo": "DG Porrima 10.803A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Porrima 16.803",
+      "Wormhole to DG Porrima 10.803A"
+    ]
+  },
+  {
+    "id": 179051,
+    "name": "DG Porrima 3.803C",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.51202,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Porrima 16.803",
+        "leadsTo": "DG Porrima 16.803"
+      },
+      {
+        "name": "Wormhole to DG Porrima 2.803C",
+        "leadsTo": "DG Porrima 2.803C"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Porrima 16.803",
+      "Wormhole to DG Porrima 2.803C"
+    ]
+  },
+  {
+    "id": 170743,
+    "name": "DG Night Lantern 0.740",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 42.035816,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Night Lantern 1.740",
+        "leadsTo": "DG Night Lantern 1.740"
+      },
+      {
+        "name": "Wormhole to Night Lantern",
+        "leadsTo": "Night Lantern"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 6,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Night Lantern 1.740",
+      "Wormhole to Night Lantern"
+    ]
+  },
+  {
+    "id": 178921,
+    "name": "DG Porrima 10.803A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.95586,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Porrima 11.803A",
+        "leadsTo": "DG Porrima 11.803A"
+      },
+      {
+        "name": "Wormhole to DG Porrima 9.803A",
+        "leadsTo": "DG Porrima 9.803A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 4,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Porrima 11.803A",
+      "Wormhole to DG Porrima 9.803A"
+    ]
+  },
+  {
+    "id": 178934,
+    "name": "DG Porrima 9.803A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 40.37619,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Porrima 10.803A",
+        "leadsTo": "DG Porrima 10.803A"
+      },
+      {
+        "name": "Wormhole to DG Porrima 8.803A",
+        "leadsTo": "DG Porrima 8.803A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 3,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Porrima 10.803A",
+      "Wormhole to DG Porrima 8.803A"
+    ]
+  },
+  {
+    "id": 178945,
+    "name": "DG Porrima 8.803A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 40.903606,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Porrima 9.803A",
+        "leadsTo": "DG Porrima 9.803A"
+      },
+      {
+        "name": "Wormhole to DG Porrima 3.803A",
+        "leadsTo": "DG Porrima 3.803A"
+      },
+      {
+        "name": "Wormhole to DG Porrima 3.803B",
+        "leadsTo": "DG Porrima 3.803B"
+      }
+    ],
+    "dungeons": 3,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Porrima 9.803A",
+      "Wormhole to DG Porrima 3.803A",
+      "Wormhole to DG Porrima 3.803B"
+    ]
+  },
+  {
+    "id": 178954,
+    "name": "DG Porrima 3.803A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 41.46877,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Porrima 8.803A",
+        "leadsTo": "DG Porrima 8.803A"
+      },
+      {
+        "name": "Wormhole to DG Porrima 2.803A",
+        "leadsTo": "DG Porrima 2.803A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Porrima 8.803A",
+      "Wormhole to DG Porrima 2.803A"
+    ]
+  },
+  {
+    "id": 179006,
+    "name": "DG Porrima 3.803B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 41.36496,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Porrima 8.803A",
+        "leadsTo": "DG Porrima 8.803A"
+      },
+      {
+        "name": "Wormhole to DG Porrima 2.803B",
+        "leadsTo": "DG Porrima 2.803B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 2,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Porrima 8.803A",
+      "Wormhole to DG Porrima 2.803B"
+    ]
+  },
+  {
+    "id": 178968,
+    "name": "DG Porrima 2.803A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 41.888855,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Porrima 3.803A",
+        "leadsTo": "DG Porrima 3.803A"
+      },
+      {
+        "name": "Wormhole to DG Porrima 1.803A",
+        "leadsTo": "DG Porrima 1.803A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Porrima 3.803A",
+      "Wormhole to DG Porrima 1.803A"
+    ]
+  },
+  {
+    "id": 178978,
+    "name": "DG Porrima 1.803A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 42.281197,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Porrima 2.803A",
+        "leadsTo": "DG Porrima 2.803A"
+      },
+      {
+        "name": "Wormhole to DG Porrima 0.803A",
+        "leadsTo": "DG Porrima 0.803A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Porrima 2.803A",
+      "Wormhole to DG Porrima 0.803A"
+    ]
+  },
+  {
+    "id": 178991,
+    "name": "DG Porrima 0.803A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 42.77658,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Porrima 1.803A",
+        "leadsTo": "DG Porrima 1.803A"
+      },
+      {
+        "name": "Wormhole to Porrima",
+        "leadsTo": "Porrima"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 3,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Porrima 1.803A",
+      "Wormhole to Porrima"
+    ]
+  },
+  {
+    "id": 179016,
+    "name": "DG Porrima 2.803B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 41.97701,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Porrima 3.803B",
+        "leadsTo": "DG Porrima 3.803B"
+      },
+      {
+        "name": "Wormhole to DG Porrima 1.803B",
+        "leadsTo": "DG Porrima 1.803B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Porrima 3.803B",
+      "Wormhole to DG Porrima 1.803B"
+    ]
+  },
+  {
+    "id": 179024,
+    "name": "DG Porrima 1.803B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 42.558334,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Porrima 2.803B",
+        "leadsTo": "DG Porrima 2.803B"
+      },
+      {
+        "name": "Wormhole to DG Porrima 0.803B",
+        "leadsTo": "DG Porrima 0.803B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Porrima 2.803B",
+      "Wormhole to DG Porrima 0.803B"
+    ]
+  },
+  {
+    "id": 179037,
+    "name": "DG Porrima 0.803B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 43.128727,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Porrima 1.803B",
+        "leadsTo": "DG Porrima 1.803B"
+      },
+      {
+        "name": "Wormhole to Porrima",
+        "leadsTo": "Porrima"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 6,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Porrima 1.803B",
+      "Wormhole to Porrima"
+    ]
+  },
+  {
+    "id": 185576,
+    "name": "DG Porrima 9.856",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.23205,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Porrima 10.856",
+        "leadsTo": "DG Porrima 10.856"
+      },
+      {
+        "name": "Wormhole to DG Porrima 8.856",
+        "leadsTo": "DG Porrima 8.856"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 4,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Porrima 10.856",
+      "Wormhole to DG Porrima 8.856"
+    ]
+  },
+  {
+    "id": 185588,
+    "name": "DG Porrima 8.856",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.810806,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Porrima 9.856",
+        "leadsTo": "DG Porrima 9.856"
+      },
+      {
+        "name": "Wormhole to DG Porrima 7.856",
+        "leadsTo": "DG Porrima 7.856"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Porrima 9.856",
+      "Wormhole to DG Porrima 7.856"
+    ]
+  },
+  {
+    "id": 185601,
+    "name": "DG Porrima 7.856",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 40.366985,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Porrima 8.856",
+        "leadsTo": "DG Porrima 8.856"
+      },
+      {
+        "name": "Wormhole to DG Porrima 2.856A",
+        "leadsTo": "DG Porrima 2.856A"
+      },
+      {
+        "name": "Wormhole to DG Porrima 3.856B",
+        "leadsTo": "DG Porrima 3.856B"
+      }
+    ],
+    "dungeons": 3,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Porrima 8.856",
+      "Wormhole to DG Porrima 2.856A",
+      "Wormhole to DG Porrima 3.856B"
+    ]
+  },
+  {
+    "id": 185614,
+    "name": "DG Porrima 2.856A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 40.878826,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Porrima 7.856",
+        "leadsTo": "DG Porrima 7.856"
+      },
+      {
+        "name": "Wormhole to DG Porrima 1.856A",
+        "leadsTo": "DG Porrima 1.856A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Porrima 7.856",
+      "Wormhole to DG Porrima 1.856A"
+    ]
+  },
+  {
+    "id": 185661,
+    "name": "DG Porrima 3.856B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 40.915035,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Porrima 7.856",
+        "leadsTo": "DG Porrima 7.856"
+      },
+      {
+        "name": "Wormhole to DG Porrima 2.856B",
+        "leadsTo": "DG Porrima 2.856B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Porrima 7.856",
+      "Wormhole to DG Porrima 2.856B"
+    ]
+  },
+  {
+    "id": 185673,
+    "name": "DG Porrima 2.856B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 41.52601,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Porrima 3.856B",
+        "leadsTo": "DG Porrima 3.856B"
+      },
+      {
+        "name": "Wormhole to DG Porrima 1.856B",
+        "leadsTo": "DG Porrima 1.856B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 2,
+    "moons": 1,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Porrima 3.856B",
+      "Wormhole to DG Porrima 1.856B"
+    ]
+  },
+  {
+    "id": 185687,
+    "name": "DG Porrima 1.856B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 41.94986,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Porrima 2.856B",
+        "leadsTo": "DG Porrima 2.856B"
+      },
+      {
+        "name": "Wormhole to DG Porrima 0.856B",
+        "leadsTo": "DG Porrima 0.856B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Porrima 2.856B",
+      "Wormhole to DG Porrima 0.856B"
+    ]
+  },
+  {
+    "id": 185696,
+    "name": "DG Porrima 0.856B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 42.339073,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Porrima 1.856B",
+        "leadsTo": "DG Porrima 1.856B"
+      },
+      {
+        "name": "Wormhole to Porrima",
+        "leadsTo": "Porrima"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Porrima 1.856B",
+      "Wormhole to Porrima"
+    ]
+  },
+  {
+    "id": 176391,
+    "name": "DG Paross 5.783A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.42268,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Paross 12.783",
+        "leadsTo": "DG Paross 12.783"
+      },
+      {
+        "name": "Wormhole to DG Paross 4.783A",
+        "leadsTo": "DG Paross 4.783A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Paross 12.783",
+      "Wormhole to DG Paross 4.783A"
+    ]
+  },
+  {
+    "id": 176462,
+    "name": "DG Paross 5.783B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.529446,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Paross 12.783",
+        "leadsTo": "DG Paross 12.783"
+      },
+      {
+        "name": "Wormhole to DG Paross 4.783B",
+        "leadsTo": "DG Paross 4.783B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
+    "moons": 1,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Paross 12.783",
+      "Wormhole to DG Paross 4.783B"
+    ]
+  },
+  {
+    "id": 176400,
+    "name": "DG Paross 4.783A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.929253,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Paross 5.783A",
+        "leadsTo": "DG Paross 5.783A"
+      },
+      {
+        "name": "Wormhole to DG Paross 3.783A",
+        "leadsTo": "DG Paross 3.783A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Paross 5.783A",
+      "Wormhole to DG Paross 3.783A"
+    ]
+  },
+  {
+    "id": 176408,
+    "name": "DG Paross 3.783A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 40.51277,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Paross 4.783A",
+        "leadsTo": "DG Paross 4.783A"
+      },
+      {
+        "name": "Wormhole to DG Paross 2.783A",
+        "leadsTo": "DG Paross 2.783A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Paross 4.783A",
+      "Wormhole to DG Paross 2.783A"
+    ]
+  },
+  {
+    "id": 176421,
+    "name": "DG Paross 2.783A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 40.952457,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Paross 3.783A",
+        "leadsTo": "DG Paross 3.783A"
+      },
+      {
+        "name": "Wormhole to DG Paross 1.783A",
+        "leadsTo": "DG Paross 1.783A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Paross 3.783A",
+      "Wormhole to DG Paross 1.783A"
+    ]
+  },
+  {
+    "id": 176434,
+    "name": "DG Paross 1.783A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 41.565193,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Paross 2.783A",
+        "leadsTo": "DG Paross 2.783A"
+      },
+      {
+        "name": "Wormhole to DG Paross 0.783A",
+        "leadsTo": "DG Paross 0.783A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 4,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Paross 2.783A",
+      "Wormhole to DG Paross 0.783A"
+    ]
+  },
+  {
+    "id": 185624,
+    "name": "DG Porrima 1.856A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 41.455055,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Porrima 2.856A",
+        "leadsTo": "DG Porrima 2.856A"
+      },
+      {
+        "name": "Wormhole to DG Porrima 0.856A",
+        "leadsTo": "DG Porrima 0.856A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 4,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Porrima 2.856A",
+      "Wormhole to DG Porrima 0.856A"
+    ]
+  },
+  {
+    "id": 185635,
+    "name": "DG Porrima 0.856A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 42.00985,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Porrima 1.856A",
+        "leadsTo": "DG Porrima 1.856A"
+      },
+      {
+        "name": "Wormhole to Porrima",
+        "leadsTo": "Porrima"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Porrima 1.856A",
+      "Wormhole to Porrima"
+    ]
+  },
+  {
+    "id": 176447,
+    "name": "DG Paross 0.783A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 42.145046,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Paross 1.783A",
+        "leadsTo": "DG Paross 1.783A"
+      },
+      {
+        "name": "Wormhole to Paross",
+        "leadsTo": "Paross"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 1,
+    "moons": 1,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Paross 1.783A",
+      "Wormhole to Paross"
+    ]
+  },
+  {
+    "id": 176477,
+    "name": "DG Paross 4.783B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.973145,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Paross 5.783B",
+        "leadsTo": "DG Paross 5.783B"
+      },
+      {
+        "name": "Wormhole to DG Paross 3.783B",
+        "leadsTo": "DG Paross 3.783B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Paross 5.783B",
+      "Wormhole to DG Paross 3.783B"
+    ]
+  },
+  {
+    "id": 176488,
+    "name": "DG Paross 3.783B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 40.507725,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Paross 4.783B",
+        "leadsTo": "DG Paross 4.783B"
+      },
+      {
+        "name": "Wormhole to DG Paross 2.783B",
+        "leadsTo": "DG Paross 2.783B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 6,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Paross 4.783B",
+      "Wormhole to DG Paross 2.783B"
+    ]
+  },
+  {
+    "id": 176498,
+    "name": "DG Paross 2.783B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 41.128716,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Paross 3.783B",
+        "leadsTo": "DG Paross 3.783B"
+      },
+      {
+        "name": "Wormhole to DG Paross 1.783B",
+        "leadsTo": "DG Paross 1.783B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Paross 3.783B",
+      "Wormhole to DG Paross 1.783B"
+    ]
+  },
+  {
+    "id": 176510,
+    "name": "DG Paross 1.783B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 41.57397,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Paross 2.783B",
+        "leadsTo": "DG Paross 2.783B"
+      },
+      {
+        "name": "Wormhole to DG Paross 0.783B",
+        "leadsTo": "DG Paross 0.783B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 3,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Paross 2.783B",
+      "Wormhole to DG Paross 0.783B"
+    ]
+  },
+  {
+    "id": 176521,
+    "name": "DG Paross 0.783B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 42.044823,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Paross 1.783B",
+        "leadsTo": "DG Paross 1.783B"
+      },
+      {
+        "name": "Wormhole to Paross",
+        "leadsTo": "Paross"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 3,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Paross 1.783B",
+      "Wormhole to Paross"
+    ]
+  },
+  {
+    "id": 170843,
+    "name": "DG Ral X 5.741B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.949917,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Ral X 6.741B",
+        "leadsTo": "DG Ral X 6.741B"
+      },
+      {
+        "name": "Wormhole to DG Ral X 4.741B",
+        "leadsTo": "DG Ral X 4.741B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Ral X 6.741B",
+      "Wormhole to DG Ral X 4.741B"
+    ]
+  },
+  {
+    "id": 170853,
+    "name": "DG Ral X 4.741B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 40.53706,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Ral X 5.741B",
+        "leadsTo": "DG Ral X 5.741B"
+      },
+      {
+        "name": "Wormhole to DG Ral X 3.741B",
+        "leadsTo": "DG Ral X 3.741B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Ral X 5.741B",
+      "Wormhole to DG Ral X 3.741B"
+    ]
+  },
+  {
+    "id": 170862,
+    "name": "DG Ral X 3.741B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 41.137287,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Ral X 4.741B",
+        "leadsTo": "DG Ral X 4.741B"
+      },
+      {
+        "name": "Wormhole to DG Ral X 2.741B",
+        "leadsTo": "DG Ral X 2.741B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Ral X 4.741B",
+      "Wormhole to DG Ral X 2.741B"
+    ]
+  },
+  {
+    "id": 170873,
+    "name": "DG Ral X 2.741B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 41.752792,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Ral X 3.741B",
+        "leadsTo": "DG Ral X 3.741B"
+      },
+      {
+        "name": "Wormhole to DG Ral X 1.741B",
+        "leadsTo": "DG Ral X 1.741B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 3,
+    "moons": 1,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 3 enemies remain.",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Ral X 3.741B",
+      "Wormhole to DG Ral X 1.741B"
+    ]
+  },
+  {
+    "id": 170887,
+    "name": "DG Ral X 1.741B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 42.218822,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Ral X 2.741B",
+        "leadsTo": "DG Ral X 2.741B"
+      },
+      {
+        "name": "Wormhole to DG Ral X 0.741B",
+        "leadsTo": "DG Ral X 0.741B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Ral X 2.741B",
+      "Wormhole to DG Ral X 0.741B"
+    ]
+  },
+  {
+    "id": 170898,
+    "name": "DG Ral X 0.741B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 42.630455,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Ral X 1.741B",
+        "leadsTo": "DG Ral X 1.741B"
+      },
+      {
+        "name": "Wormhole to Ral X",
+        "leadsTo": "Ral X"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Ral X 1.741B",
+      "Wormhole to Ral X"
+    ]
+  },
+  {
+    "id": 161342,
+    "name": "DG Schubert 4.670B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 37.75785,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Schubert 10.670B",
+        "leadsTo": "DG Schubert 10.670B"
+      },
+      {
+        "name": "Wormhole to DG Schubert 3.670B",
+        "leadsTo": "DG Schubert 3.670B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Schubert 10.670B",
+      "Wormhole to DG Schubert 3.670B"
+    ]
+  },
+  {
+    "id": 161403,
+    "name": "DG Schubert 4.670C",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 37.788357,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Schubert 10.670B",
+        "leadsTo": "DG Schubert 10.670B"
+      },
+      {
+        "name": "Wormhole to DG Schubert 3.670C",
+        "leadsTo": "DG Schubert 3.670C"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Schubert 10.670B",
+      "Wormhole to DG Schubert 3.670C"
+    ]
+  },
+  {
+    "id": 161354,
+    "name": "DG Schubert 3.670B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 38.23896,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Schubert 4.670B",
+        "leadsTo": "DG Schubert 4.670B"
+      },
+      {
+        "name": "Wormhole to DG Schubert 2.670B",
+        "leadsTo": "DG Schubert 2.670B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Schubert 4.670B",
+      "Wormhole to DG Schubert 2.670B"
+    ]
+  },
+  {
+    "id": 161364,
+    "name": "DG Schubert 2.670B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 38.82047,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Schubert 3.670B",
+        "leadsTo": "DG Schubert 3.670B"
+      },
+      {
+        "name": "Wormhole to DG Schubert 1.670B",
+        "leadsTo": "DG Schubert 1.670B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Schubert 3.670B",
+      "Wormhole to DG Schubert 1.670B"
+    ]
+  },
+  {
+    "id": 161379,
+    "name": "DG Schubert 1.670B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.218704,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Schubert 2.670B",
+        "leadsTo": "DG Schubert 2.670B"
+      },
+      {
+        "name": "Wormhole to DG Schubert 0.670B",
+        "leadsTo": "DG Schubert 0.670B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Schubert 2.670B",
+      "Wormhole to DG Schubert 0.670B"
+    ]
+  },
+  {
+    "id": 161389,
+    "name": "DG Schubert 0.670B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.778725,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Schubert 1.670B",
+        "leadsTo": "DG Schubert 1.670B"
+      },
+      {
+        "name": "Wormhole to Schubert",
+        "leadsTo": "Schubert"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Schubert 1.670B",
+      "Wormhole to Schubert"
+    ]
+  },
+  {
+    "id": 161416,
+    "name": "DG Schubert 3.670C",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 38.18761,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Schubert 4.670C",
+        "leadsTo": "DG Schubert 4.670C"
+      },
+      {
+        "name": "Wormhole to DG Schubert 2.670C",
+        "leadsTo": "DG Schubert 2.670C"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 3,
+    "moons": 2,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Schubert 4.670C",
+      "Wormhole to DG Schubert 2.670C"
+    ]
+  },
+  {
+    "id": 161429,
+    "name": "DG Schubert 2.670C",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 38.73396,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Schubert 3.670C",
+        "leadsTo": "DG Schubert 3.670C"
+      },
+      {
+        "name": "Wormhole to DG Schubert 1.670C",
+        "leadsTo": "DG Schubert 1.670C"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 3,
+    "moons": 2,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Schubert 3.670C",
+      "Wormhole to DG Schubert 1.670C"
+    ]
+  },
+  {
+    "id": 161448,
+    "name": "DG Schubert 1.670C",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.26549,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Schubert 2.670C",
+        "leadsTo": "DG Schubert 2.670C"
+      },
+      {
+        "name": "Wormhole to DG Schubert 0.670C",
+        "leadsTo": "DG Schubert 0.670C"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Schubert 2.670C",
+      "Wormhole to DG Schubert 0.670C"
+    ]
+  },
+  {
+    "id": 161457,
+    "name": "DG Schubert 0.670C",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.695385,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Schubert 1.670C",
+        "leadsTo": "DG Schubert 1.670C"
+      },
+      {
+        "name": "Wormhole to Schubert",
+        "leadsTo": "Schubert"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Schubert 1.670C",
+      "Wormhole to Schubert"
+    ]
+  },
+  {
+    "id": 168692,
+    "name": "DG Disch 4.727A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.16069,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Disch 14.727",
+        "leadsTo": "DG Disch 14.727"
+      },
+      {
+        "name": "Wormhole to DG Disch 3.727A",
+        "leadsTo": "DG Disch 3.727A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 2,
+    "moons": 1,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Disch 14.727",
+      "Wormhole to DG Disch 3.727A"
+    ]
+  },
+  {
+    "id": 168763,
+    "name": "DG Disch 8.727B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.248344,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Disch 14.727",
+        "leadsTo": "DG Disch 14.727"
+      },
+      {
+        "name": "Wormhole to DG Disch 2.727B",
+        "leadsTo": "DG Disch 2.727B"
+      },
+      {
+        "name": "Wormhole to DG Disch 4.727C",
+        "leadsTo": "DG Disch 4.727C"
+      }
+    ],
+    "dungeons": 3,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 6,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Disch 14.727",
+      "Wormhole to DG Disch 2.727B",
+      "Wormhole to DG Disch 4.727C"
+    ]
+  },
+  {
+    "id": 168708,
+    "name": "DG Disch 3.727A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.601116,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Disch 4.727A",
+        "leadsTo": "DG Disch 4.727A"
+      },
+      {
+        "name": "Wormhole to DG Disch 2.727A",
+        "leadsTo": "DG Disch 2.727A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Disch 4.727A",
+      "Wormhole to DG Disch 2.727A"
+    ]
+  },
+  {
+    "id": 168726,
+    "name": "DG Disch 2.727A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 40.22486,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Disch 3.727A",
+        "leadsTo": "DG Disch 3.727A"
+      },
+      {
+        "name": "Wormhole to DG Disch 1.727A",
+        "leadsTo": "DG Disch 1.727A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 2,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Disch 3.727A",
+      "Wormhole to DG Disch 1.727A"
+    ]
+  },
+  {
+    "id": 168738,
+    "name": "DG Disch 1.727A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 40.67602,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Disch 2.727A",
+        "leadsTo": "DG Disch 2.727A"
+      },
+      {
+        "name": "Wormhole to DG Disch 0.727A",
+        "leadsTo": "DG Disch 0.727A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Disch 2.727A",
+      "Wormhole to DG Disch 0.727A"
+    ]
+  },
+  {
+    "id": 168748,
+    "name": "DG Disch 0.727A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 41.267887,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Disch 1.727A",
+        "leadsTo": "DG Disch 1.727A"
+      },
+      {
+        "name": "Wormhole to Disch",
+        "leadsTo": "Disch"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Disch 1.727A",
+      "Wormhole to Disch"
+    ]
+  },
+  {
+    "id": 179274,
+    "name": "DG Schubert 6.805B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 37.851357,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Schubert 7.805B",
+        "leadsTo": "DG Schubert 7.805B"
+      },
+      {
+        "name": "Wormhole to DG Schubert 5.805B",
+        "leadsTo": "DG Schubert 5.805B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Schubert 7.805B",
+      "Wormhole to DG Schubert 5.805B"
+    ]
+  },
+  {
+    "id": 170537,
+    "name": "DG Voldi 9.739",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.24772,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Voldi 10.739",
+        "leadsTo": "DG Voldi 10.739"
+      },
+      {
+        "name": "Wormhole to DG Voldi 4.739A",
+        "leadsTo": "DG Voldi 4.739A"
+      },
+      {
+        "name": "Wormhole to DG Voldi 3.739B",
+        "leadsTo": "DG Voldi 3.739B"
+      }
+    ],
+    "dungeons": 3,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Voldi 10.739",
+      "Wormhole to DG Voldi 4.739A",
+      "Wormhole to DG Voldi 3.739B"
+    ]
+  },
+  {
+    "id": 179287,
+    "name": "DG Schubert 5.805B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 38.231186,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Schubert 6.805B",
+        "leadsTo": "DG Schubert 6.805B"
+      },
+      {
+        "name": "Wormhole to DG Schubert 4.805B",
+        "leadsTo": "DG Schubert 4.805B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Schubert 6.805B",
+      "Wormhole to DG Schubert 4.805B"
+    ]
+  },
+  {
+    "id": 179297,
+    "name": "DG Schubert 4.805B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 38.84719,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Schubert 5.805B",
+        "leadsTo": "DG Schubert 5.805B"
+      },
+      {
+        "name": "Wormhole to DG Schubert 3.805B",
+        "leadsTo": "DG Schubert 3.805B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Schubert 5.805B",
+      "Wormhole to DG Schubert 3.805B"
+    ]
+  },
+  {
+    "id": 179305,
+    "name": "DG Schubert 3.805B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.288837,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Schubert 4.805B",
+        "leadsTo": "DG Schubert 4.805B"
+      },
+      {
+        "name": "Wormhole to DG Schubert 2.805B",
+        "leadsTo": "DG Schubert 2.805B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 4 enemies remain.",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Schubert 4.805B",
+      "Wormhole to DG Schubert 2.805B"
+    ]
+  },
+  {
+    "id": 179315,
+    "name": "DG Schubert 2.805B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.73492,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Schubert 3.805B",
+        "leadsTo": "DG Schubert 3.805B"
+      },
+      {
+        "name": "Wormhole to DG Schubert 1.805B",
+        "leadsTo": "DG Schubert 1.805B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 6,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Schubert 3.805B",
+      "Wormhole to DG Schubert 1.805B"
+    ]
+  },
+  {
+    "id": 179324,
+    "name": "DG Schubert 1.805B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 40.354694,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Schubert 2.805B",
+        "leadsTo": "DG Schubert 2.805B"
+      },
+      {
+        "name": "Wormhole to DG Schubert 0.805B",
+        "leadsTo": "DG Schubert 0.805B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Schubert 2.805B",
+      "Wormhole to DG Schubert 0.805B"
+    ]
+  },
+  {
+    "id": 170546,
+    "name": "DG Voldi 4.739A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.868546,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Voldi 9.739",
+        "leadsTo": "DG Voldi 9.739"
+      },
+      {
+        "name": "Wormhole to DG Voldi 3.739A",
+        "leadsTo": "DG Voldi 3.739A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 2,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Voldi 9.739",
+      "Wormhole to DG Voldi 3.739A"
+    ]
+  },
+  {
+    "id": 170615,
+    "name": "DG Voldi 3.739B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.632664,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Voldi 9.739",
+        "leadsTo": "DG Voldi 9.739"
+      },
+      {
+        "name": "Wormhole to DG Voldi 2.739B",
+        "leadsTo": "DG Voldi 2.739B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Voldi 9.739",
+      "Wormhole to DG Voldi 2.739B"
+    ]
+  },
+  {
+    "id": 179334,
+    "name": "DG Schubert 0.805B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 40.958855,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Schubert 1.805B",
+        "leadsTo": "DG Schubert 1.805B"
+      },
+      {
+        "name": "Wormhole to Schubert",
+        "leadsTo": "Schubert"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Schubert 1.805B",
+      "Wormhole to Schubert"
+    ]
+  },
+  {
+    "id": 170556,
+    "name": "DG Voldi 3.739A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 40.35525,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Voldi 4.739A",
+        "leadsTo": "DG Voldi 4.739A"
+      },
+      {
+        "name": "Wormhole to DG Voldi 2.739A",
+        "leadsTo": "DG Voldi 2.739A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 4,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Voldi 4.739A",
+      "Wormhole to DG Voldi 2.739A"
+    ]
+  },
+  {
+    "id": 170569,
+    "name": "DG Voldi 2.739A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 40.845486,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Voldi 3.739A",
+        "leadsTo": "DG Voldi 3.739A"
+      },
+      {
+        "name": "Wormhole to DG Voldi 1.739A",
+        "leadsTo": "DG Voldi 1.739A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Voldi 3.739A",
+      "Wormhole to DG Voldi 1.739A"
+    ]
+  },
+  {
+    "id": 170579,
+    "name": "DG Voldi 1.739A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 41.358604,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Voldi 2.739A",
+        "leadsTo": "DG Voldi 2.739A"
+      },
+      {
+        "name": "Wormhole to DG Voldi 0.739A",
+        "leadsTo": "DG Voldi 0.739A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 3,
+    "moons": 2,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Voldi 2.739A",
+      "Wormhole to DG Voldi 0.739A"
+    ]
+  },
+  {
+    "id": 170598,
+    "name": "DG Voldi 0.739A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 41.879875,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Voldi 1.739A",
+        "leadsTo": "DG Voldi 1.739A"
+      },
+      {
+        "name": "Wormhole to Voldi",
+        "leadsTo": "Voldi"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Voldi 1.739A",
+      "Wormhole to Voldi"
+    ]
+  },
+  {
+    "id": 170627,
+    "name": "DG Voldi 2.739B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 40.081875,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Voldi 3.739B",
+        "leadsTo": "DG Voldi 3.739B"
+      },
+      {
+        "name": "Wormhole to DG Voldi 1.739B",
+        "leadsTo": "DG Voldi 1.739B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 6,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Voldi 3.739B",
+      "Wormhole to DG Voldi 1.739B"
+    ]
+  },
+  {
+    "id": 170638,
+    "name": "DG Voldi 1.739B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 40.542126,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Voldi 2.739B",
+        "leadsTo": "DG Voldi 2.739B"
+      },
+      {
+        "name": "Wormhole to DG Voldi 0.739B",
+        "leadsTo": "DG Voldi 0.739B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 3,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Voldi 2.739B",
+      "Wormhole to DG Voldi 0.739B"
+    ]
+  },
+  {
+    "id": 170650,
+    "name": "DG Voldi 0.739B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 40.987476,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Voldi 1.739B",
+        "leadsTo": "DG Voldi 1.739B"
+      },
+      {
+        "name": "Wormhole to Voldi",
+        "leadsTo": "Voldi"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 6,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Voldi 1.739B",
+      "Wormhole to Voldi"
+    ]
+  },
+  {
+    "id": 173497,
+    "name": "DG Magni 5.762B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.74074,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Magni 6.762B",
+        "leadsTo": "DG Magni 6.762B"
+      },
+      {
+        "name": "Wormhole to DG Magni 4.762B",
+        "leadsTo": "DG Magni 4.762B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 4,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Magni 6.762B",
+      "Wormhole to DG Magni 4.762B"
+    ]
+  },
+  {
+    "id": 173509,
+    "name": "DG Magni 4.762B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 40.14865,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Magni 5.762B",
+        "leadsTo": "DG Magni 5.762B"
+      },
+      {
+        "name": "Wormhole to DG Magni 3.762B",
+        "leadsTo": "DG Magni 3.762B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 2,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Magni 5.762B",
+      "Wormhole to DG Magni 3.762B"
+    ]
+  },
+  {
+    "id": 173520,
+    "name": "DG Magni 3.762B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 40.722916,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Magni 4.762B",
+        "leadsTo": "DG Magni 4.762B"
+      },
+      {
+        "name": "Wormhole to DG Magni 2.762B",
+        "leadsTo": "DG Magni 2.762B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 3,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Magni 4.762B",
+      "Wormhole to DG Magni 2.762B"
+    ]
+  },
+  {
+    "id": 173533,
+    "name": "DG Magni 2.762B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 41.11397,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Magni 3.762B",
+        "leadsTo": "DG Magni 3.762B"
+      },
+      {
+        "name": "Wormhole to DG Magni 1.762B",
+        "leadsTo": "DG Magni 1.762B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Magni 3.762B",
+      "Wormhole to DG Magni 1.762B"
+    ]
+  },
+  {
+    "id": 173542,
+    "name": "DG Magni 1.762B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 41.641804,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Magni 2.762B",
+        "leadsTo": "DG Magni 2.762B"
+      },
+      {
+        "name": "Wormhole to DG Magni 0.762B",
+        "leadsTo": "DG Magni 0.762B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Magni 2.762B",
+      "Wormhole to DG Magni 0.762B"
+    ]
+  },
+  {
+    "id": 173552,
+    "name": "DG Magni 0.762B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 42.16221,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Magni 1.762B",
+        "leadsTo": "DG Magni 1.762B"
+      },
+      {
+        "name": "Wormhole to Magni",
+        "leadsTo": "Magni"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Magni 1.762B",
+      "Wormhole to Magni"
+    ]
+  },
+  {
+    "id": 168778,
+    "name": "DG Disch 2.727B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.792316,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Disch 8.727B",
+        "leadsTo": "DG Disch 8.727B"
+      },
+      {
+        "name": "Wormhole to DG Disch 1.727B",
+        "leadsTo": "DG Disch 1.727B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Disch 8.727B",
+      "Wormhole to DG Disch 1.727B"
+    ]
+  },
+  {
+    "id": 168810,
+    "name": "DG Disch 4.727C",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.64549,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Disch 8.727B",
+        "leadsTo": "DG Disch 8.727B"
+      },
+      {
+        "name": "Wormhole to DG Disch 3.727C",
+        "leadsTo": "DG Disch 3.727C"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Disch 8.727B",
+      "Wormhole to DG Disch 3.727C"
+    ]
+  },
+  {
+    "id": 168787,
+    "name": "DG Disch 1.727B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 40.318024,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Disch 2.727B",
+        "leadsTo": "DG Disch 2.727B"
+      },
+      {
+        "name": "Wormhole to DG Disch 0.727B",
+        "leadsTo": "DG Disch 0.727B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Disch 2.727B",
+      "Wormhole to DG Disch 0.727B"
+    ]
+  },
+  {
+    "id": 168796,
+    "name": "DG Disch 0.727B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 40.89883,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Disch 1.727B",
+        "leadsTo": "DG Disch 1.727B"
+      },
+      {
+        "name": "Wormhole to Disch",
+        "leadsTo": "Disch"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 2,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Disch 1.727B",
+      "Wormhole to Disch"
+    ]
+  },
+  {
+    "id": 168819,
+    "name": "DG Disch 3.727C",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 40.051636,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Disch 4.727C",
+        "leadsTo": "DG Disch 4.727C"
+      },
+      {
+        "name": "Wormhole to DG Disch 2.727C",
+        "leadsTo": "DG Disch 2.727C"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Disch 4.727C",
+      "Wormhole to DG Disch 2.727C"
+    ]
+  },
+  {
+    "id": 168829,
+    "name": "DG Disch 2.727C",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 40.636425,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Disch 3.727C",
+        "leadsTo": "DG Disch 3.727C"
+      },
+      {
+        "name": "Wormhole to DG Disch 1.727C",
+        "leadsTo": "DG Disch 1.727C"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Disch 3.727C",
+      "Wormhole to DG Disch 1.727C"
+    ]
+  },
+  {
+    "id": 168842,
+    "name": "DG Disch 1.727C",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 41.12756,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Disch 2.727C",
+        "leadsTo": "DG Disch 2.727C"
+      },
+      {
+        "name": "Wormhole to DG Disch 0.727C",
+        "leadsTo": "DG Disch 0.727C"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 6,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Disch 2.727C",
+      "Wormhole to DG Disch 0.727C"
+    ]
+  },
+  {
+    "id": 168851,
+    "name": "DG Disch 0.727C",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 41.61966,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Disch 1.727C",
+        "leadsTo": "DG Disch 1.727C"
+      },
+      {
+        "name": "Wormhole to Disch",
+        "leadsTo": "Disch"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Disch 1.727C",
+      "Wormhole to Disch"
+    ]
+  },
+  {
+    "id": 196350,
+    "name": "DG Voldi 8.936",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.354942,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Voldi 9.936",
+        "leadsTo": "DG Voldi 9.936"
+      },
+      {
+        "name": "Wormhole to DG Voldi 3.936A",
+        "leadsTo": "DG Voldi 3.936A"
+      },
+      {
+        "name": "Wormhole to DG Voldi 3.936B",
+        "leadsTo": "DG Voldi 3.936B"
+      }
+    ],
+    "dungeons": 3,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Voldi 9.936",
+      "Wormhole to DG Voldi 3.936A",
+      "Wormhole to DG Voldi 3.936B"
+    ]
+  },
+  {
+    "id": 196360,
+    "name": "DG Voldi 3.936A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.92693,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Voldi 8.936",
+        "leadsTo": "DG Voldi 8.936"
+      },
+      {
+        "name": "Wormhole to DG Voldi 2.936A",
+        "leadsTo": "DG Voldi 2.936A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Voldi 8.936",
+      "Wormhole to DG Voldi 2.936A"
+    ]
+  },
+  {
+    "id": 196409,
+    "name": "DG Voldi 3.936B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.90952,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Voldi 8.936",
+        "leadsTo": "DG Voldi 8.936"
+      },
+      {
+        "name": "Wormhole to DG Voldi 2.936B",
+        "leadsTo": "DG Voldi 2.936B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Voldi 8.936",
+      "Wormhole to DG Voldi 2.936B"
+    ]
+  },
+  {
+    "id": 196420,
+    "name": "DG Voldi 2.936B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 40.365913,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Voldi 3.936B",
+        "leadsTo": "DG Voldi 3.936B"
+      },
+      {
+        "name": "Wormhole to DG Voldi 1.936B",
+        "leadsTo": "DG Voldi 1.936B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 3,
+    "moons": 1,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Voldi 3.936B",
+      "Wormhole to DG Voldi 1.936B"
+    ]
+  },
+  {
+    "id": 196433,
+    "name": "DG Voldi 1.936B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 40.88963,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Voldi 2.936B",
+        "leadsTo": "DG Voldi 2.936B"
+      },
+      {
+        "name": "Wormhole to DG Voldi 0.936B",
+        "leadsTo": "DG Voldi 0.936B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Voldi 2.936B",
+      "Wormhole to DG Voldi 0.936B"
+    ]
+  },
+  {
+    "id": 196442,
+    "name": "DG Voldi 0.936B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 41.498455,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Voldi 1.936B",
+        "leadsTo": "DG Voldi 1.936B"
+      },
+      {
+        "name": "Wormhole to Voldi",
+        "leadsTo": "Voldi"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 2,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Voldi 1.936B",
+      "Wormhole to Voldi"
+    ]
+  },
+  {
+    "id": 196373,
+    "name": "DG Voldi 2.936A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 40.40268,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Voldi 3.936A",
+        "leadsTo": "DG Voldi 3.936A"
+      },
+      {
+        "name": "Wormhole to DG Voldi 1.936A",
+        "leadsTo": "DG Voldi 1.936A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 2,
+    "moons": 1,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Voldi 3.936A",
+      "Wormhole to DG Voldi 1.936A"
+    ]
+  },
+  {
+    "id": 196385,
+    "name": "DG Voldi 1.936A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 40.873642,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Voldi 2.936A",
+        "leadsTo": "DG Voldi 2.936A"
+      },
+      {
+        "name": "Wormhole to DG Voldi 0.936A",
+        "leadsTo": "DG Voldi 0.936A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Voldi 2.936A",
+      "Wormhole to DG Voldi 0.936A"
+    ]
+  },
+  {
+    "id": 196394,
+    "name": "DG Voldi 0.936A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 41.352737,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Voldi 1.936A",
+        "leadsTo": "DG Voldi 1.936A"
+      },
+      {
+        "name": "Wormhole to Voldi",
+        "leadsTo": "Voldi"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 2,
+    "moons": 1,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Voldi 1.936A",
+      "Wormhole to Voldi"
+    ]
+  },
+  {
+    "id": 179064,
+    "name": "DG Porrima 2.803C",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.908264,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Porrima 3.803C",
+        "leadsTo": "DG Porrima 3.803C"
+      },
+      {
+        "name": "Wormhole to DG Porrima 1.803C",
+        "leadsTo": "DG Porrima 1.803C"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 2,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Porrima 3.803C",
+      "Wormhole to DG Porrima 1.803C"
+    ]
+  },
+  {
+    "id": 179076,
+    "name": "DG Porrima 1.803C",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 40.53269,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Porrima 2.803C",
+        "leadsTo": "DG Porrima 2.803C"
+      },
+      {
+        "name": "Wormhole to DG Porrima 0.803C",
+        "leadsTo": "DG Porrima 0.803C"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Porrima 2.803C",
+      "Wormhole to DG Porrima 0.803C"
+    ]
+  },
+  {
+    "id": 179086,
+    "name": "DG Porrima 0.803C",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 41.07282,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Porrima 1.803C",
+        "leadsTo": "DG Porrima 1.803C"
+      },
+      {
+        "name": "Wormhole to Porrima",
+        "leadsTo": "Porrima"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 6,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 2 enemies remain.",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Porrima 1.803C",
+      "Wormhole to Porrima"
+    ]
+  },
+  {
+    "id": 196896,
+    "name": "DG Porrima 2.940A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 38.967484,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Porrima 15.940",
+        "leadsTo": "DG Porrima 15.940"
+      },
+      {
+        "name": "Wormhole to DG Porrima 1.940A",
+        "leadsTo": "DG Porrima 1.940A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 2 enemies remain.",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Porrima 15.940",
+      "Wormhole to DG Porrima 1.940A"
+    ]
+  },
+  {
+    "id": 196935,
+    "name": "DG Porrima 11.940B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 38.926517,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Porrima 15.940",
+        "leadsTo": "DG Porrima 15.940"
+      },
+      {
+        "name": "Wormhole to DG Porrima 10.940B",
+        "leadsTo": "DG Porrima 10.940B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Porrima 15.940",
+      "Wormhole to DG Porrima 10.940B"
+    ]
+  },
+  {
+    "id": 196910,
+    "name": "DG Porrima 1.940A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.379883,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Porrima 2.940A",
+        "leadsTo": "DG Porrima 2.940A"
+      },
+      {
+        "name": "Wormhole to DG Porrima 0.940A",
+        "leadsTo": "DG Porrima 0.940A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Porrima 2.940A",
+      "Wormhole to DG Porrima 0.940A"
+    ]
+  },
+  {
+    "id": 196919,
+    "name": "DG Porrima 0.940A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.940445,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Porrima 1.940A",
+        "leadsTo": "DG Porrima 1.940A"
+      },
+      {
+        "name": "Wormhole to Porrima",
+        "leadsTo": "Porrima"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 4,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Porrima 1.940A",
+      "Wormhole to Porrima"
+    ]
+  },
+  {
+    "id": 196943,
+    "name": "DG Porrima 10.940B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.442703,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Porrima 11.940B",
+        "leadsTo": "DG Porrima 11.940B"
+      },
+      {
+        "name": "Wormhole to DG Porrima 4.940B",
+        "leadsTo": "DG Porrima 4.940B"
+      },
+      {
+        "name": "Wormhole to DG Porrima 4.940C",
+        "leadsTo": "DG Porrima 4.940C"
+      }
+    ],
+    "dungeons": 3,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Porrima 11.940B",
+      "Wormhole to DG Porrima 4.940B",
+      "Wormhole to DG Porrima 4.940C"
+    ]
+  },
+  {
+    "id": 196951,
+    "name": "DG Porrima 4.940B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.916412,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Porrima 10.940B",
+        "leadsTo": "DG Porrima 10.940B"
+      },
+      {
+        "name": "Wormhole to DG Porrima 3.940B",
+        "leadsTo": "DG Porrima 3.940B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Porrima 10.940B",
+      "Wormhole to DG Porrima 3.940B"
+    ]
+  },
+  {
+    "id": 197007,
+    "name": "DG Porrima 4.940C",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 40.038708,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Porrima 10.940B",
+        "leadsTo": "DG Porrima 10.940B"
+      },
+      {
+        "name": "Wormhole to DG Porrima 3.940C",
+        "leadsTo": "DG Porrima 3.940C"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 3,
+    "moons": 2,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Porrima 10.940B",
+      "Wormhole to DG Porrima 3.940C"
+    ]
+  },
+  {
+    "id": 196961,
+    "name": "DG Porrima 3.940B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 40.40133,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Porrima 4.940B",
+        "leadsTo": "DG Porrima 4.940B"
+      },
+      {
+        "name": "Wormhole to DG Porrima 2.940B",
+        "leadsTo": "DG Porrima 2.940B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Porrima 4.940B",
+      "Wormhole to DG Porrima 2.940B"
+    ]
+  },
+  {
+    "id": 196969,
+    "name": "DG Porrima 2.940B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 40.992638,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Porrima 3.940B",
+        "leadsTo": "DG Porrima 3.940B"
+      },
+      {
+        "name": "Wormhole to DG Porrima 1.940B",
+        "leadsTo": "DG Porrima 1.940B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 3,
+    "moons": 1,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Porrima 3.940B",
+      "Wormhole to DG Porrima 1.940B"
+    ]
+  },
+  {
+    "id": 196981,
+    "name": "DG Porrima 1.940B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 41.4527,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Porrima 2.940B",
+        "leadsTo": "DG Porrima 2.940B"
+      },
+      {
+        "name": "Wormhole to DG Porrima 0.940B",
+        "leadsTo": "DG Porrima 0.940B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Porrima 2.940B",
+      "Wormhole to DG Porrima 0.940B"
+    ]
+  },
+  {
+    "id": 196990,
+    "name": "DG Porrima 0.940B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 42.04029,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Porrima 1.940B",
+        "leadsTo": "DG Porrima 1.940B"
+      },
+      {
+        "name": "Wormhole to Porrima",
+        "leadsTo": "Porrima"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Porrima 1.940B",
+      "Wormhole to Porrima"
+    ]
+  },
+  {
+    "id": 197021,
+    "name": "DG Porrima 3.940C",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 40.45941,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Porrima 4.940C",
+        "leadsTo": "DG Porrima 4.940C"
+      },
+      {
+        "name": "Wormhole to DG Porrima 2.940C",
+        "leadsTo": "DG Porrima 2.940C"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 6,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Porrima 4.940C",
+      "Wormhole to DG Porrima 2.940C"
+    ]
+  },
+  {
+    "id": 197032,
+    "name": "DG Porrima 2.940C",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 40.900272,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Porrima 3.940C",
+        "leadsTo": "DG Porrima 3.940C"
+      },
+      {
+        "name": "Wormhole to DG Porrima 1.940C",
+        "leadsTo": "DG Porrima 1.940C"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Porrima 3.940C",
+      "Wormhole to DG Porrima 1.940C"
+    ]
+  },
+  {
+    "id": 197041,
+    "name": "DG Porrima 1.940C",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 41.508617,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Porrima 2.940C",
+        "leadsTo": "DG Porrima 2.940C"
+      },
+      {
+        "name": "Wormhole to DG Porrima 0.940C",
+        "leadsTo": "DG Porrima 0.940C"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Porrima 2.940C",
+      "Wormhole to DG Porrima 0.940C"
+    ]
+  },
+  {
+    "id": 197060,
+    "name": "DG Porrima 0.940C",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 42.10455,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Porrima 1.940C",
+        "leadsTo": "DG Porrima 1.940C"
+      },
+      {
+        "name": "Wormhole to Porrima",
+        "leadsTo": "Porrima"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Porrima 1.940C",
+      "Wormhole to Porrima"
+    ]
+  },
+  {
+    "id": 163950,
+    "name": "DG Archimedes 8.690",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.330685,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Archimedes 9.690",
+        "leadsTo": "DG Archimedes 9.690"
+      },
+      {
+        "name": "Wormhole to DG Archimedes 2.690A",
+        "leadsTo": "DG Archimedes 2.690A"
+      },
+      {
+        "name": "Wormhole to DG Archimedes 4.690B",
+        "leadsTo": "DG Archimedes 4.690B"
+      }
+    ],
+    "dungeons": 3,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Archimedes 9.690",
+      "Wormhole to DG Archimedes 2.690A",
+      "Wormhole to DG Archimedes 4.690B"
+    ]
+  },
+  {
+    "id": 163964,
+    "name": "DG Archimedes 2.690A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.78458,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Archimedes 8.690",
+        "leadsTo": "DG Archimedes 8.690"
+      },
+      {
+        "name": "Wormhole to DG Archimedes 1.690A",
+        "leadsTo": "DG Archimedes 1.690A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Archimedes 8.690",
+      "Wormhole to DG Archimedes 1.690A"
+    ]
+  },
+  {
+    "id": 163995,
+    "name": "DG Archimedes 4.690B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.858196,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Archimedes 8.690",
+        "leadsTo": "DG Archimedes 8.690"
+      },
+      {
+        "name": "Wormhole to DG Archimedes 3.690B",
+        "leadsTo": "DG Archimedes 3.690B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Archimedes 8.690",
+      "Wormhole to DG Archimedes 3.690B"
+    ]
+  },
+  {
+    "id": 163976,
+    "name": "DG Archimedes 1.690A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 40.370113,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Archimedes 2.690A",
+        "leadsTo": "DG Archimedes 2.690A"
+      },
+      {
+        "name": "Wormhole to DG Archimedes 0.690A",
+        "leadsTo": "DG Archimedes 0.690A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Archimedes 2.690A",
+      "Wormhole to DG Archimedes 0.690A"
+    ]
+  },
+  {
+    "id": 163984,
+    "name": "DG Archimedes 0.690A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 40.787163,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Archimedes 1.690A",
+        "leadsTo": "DG Archimedes 1.690A"
+      },
+      {
+        "name": "Wormhole to Archimedes",
+        "leadsTo": "Archimedes"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Archimedes 1.690A",
+      "Wormhole to Archimedes"
+    ]
+  },
+  {
+    "id": 164013,
+    "name": "DG Archimedes 3.690B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 40.289486,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Archimedes 4.690B",
+        "leadsTo": "DG Archimedes 4.690B"
+      },
+      {
+        "name": "Wormhole to DG Archimedes 2.690B",
+        "leadsTo": "DG Archimedes 2.690B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Archimedes 4.690B",
+      "Wormhole to DG Archimedes 2.690B"
+    ]
+  },
+  {
+    "id": 164024,
+    "name": "DG Archimedes 2.690B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 40.86848,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Archimedes 3.690B",
+        "leadsTo": "DG Archimedes 3.690B"
+      },
+      {
+        "name": "Wormhole to DG Archimedes 1.690B",
+        "leadsTo": "DG Archimedes 1.690B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Archimedes 3.690B",
+      "Wormhole to DG Archimedes 1.690B"
+    ]
+  },
+  {
+    "id": 164034,
+    "name": "DG Archimedes 1.690B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 41.456303,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Archimedes 2.690B",
+        "leadsTo": "DG Archimedes 2.690B"
+      },
+      {
+        "name": "Wormhole to DG Archimedes 0.690B",
+        "leadsTo": "DG Archimedes 0.690B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 3,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Archimedes 2.690B",
+      "Wormhole to DG Archimedes 0.690B"
+    ]
+  },
+  {
+    "id": 164050,
+    "name": "DG Archimedes 0.690B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 41.976254,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Archimedes 1.690B",
+        "leadsTo": "DG Archimedes 1.690B"
+      },
+      {
+        "name": "Wormhole to Archimedes",
+        "leadsTo": "Archimedes"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Archimedes 1.690B",
+      "Wormhole to Archimedes"
+    ]
+  },
+  {
+    "id": 189571,
+    "name": "DG Archimedes 2.885A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.13757,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Archimedes 8.885",
+        "leadsTo": "DG Archimedes 8.885"
+      },
+      {
+        "name": "Wormhole to DG Archimedes 1.885A",
+        "leadsTo": "DG Archimedes 1.885A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 2,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Archimedes 8.885",
+      "Wormhole to DG Archimedes 1.885A"
+    ]
+  },
+  {
+    "id": 0,
+    "name": "DG Archimedes 4.885B",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 189583,
+    "name": "DG Archimedes 1.885A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 39.644608,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Archimedes 2.885A",
+        "leadsTo": "DG Archimedes 2.885A"
+      },
+      {
+        "name": "Wormhole to DG Archimedes 0.885A",
+        "leadsTo": "DG Archimedes 0.885A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 3,
+    "moons": 1,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Archimedes 2.885A",
+      "Wormhole to DG Archimedes 0.885A"
+    ]
+  },
+  {
+    "id": 189595,
+    "name": "DG Archimedes 0.885A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 40.060505,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Archimedes 1.885A",
+        "leadsTo": "DG Archimedes 1.885A"
+      },
+      {
+        "name": "Wormhole to Archimedes",
+        "leadsTo": "Archimedes"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Archimedes 1.885A",
+      "Wormhole to Archimedes"
     ]
   }
 ]

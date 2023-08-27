@@ -37,6 +37,10 @@ namespace ssbot_6_cs {
             dialogName = memory.ReadControlName(address + 0x494);
         }
 
+        public void Refresh(Memory memory) {
+            Read(memory, this.address);
+        }
+
         public void GetChildren(Memory memory) {
             children.Clear();
             foreach(var item in controlsOwned) {
@@ -109,7 +113,7 @@ namespace ssbot_6_cs {
         }
 
         public static async void Click(SSGuiElement element, BotInstance bot) {
-            await bot.LeftClick(element.position + new Vector2(5, 5));
+            await bot.LeftClick(element.position + new Vector2(10, 10));
         }
     }
 }

@@ -294,6 +294,9 @@ namespace ssbot_6_cs {
             // Black box should be valid now, get data
             ExtractMCData(blackBoxText.text, out var buyData, out var sellData);
             var scrapValue = ExtractScrapValue(blackBoxText.text);
+            long minimumPrice = scrapValue;
+            if(sellData.Count > 0) minimumPrice = (long)(sellData[0].price * 1.1f);
+
             // If there's no buy data, continue because can't find price
             if(buyData.Count == 0) {
                 currentProgressIndex++;
@@ -305,7 +308,7 @@ namespace ssbot_6_cs {
             if(buyData.Count == 1 && buyData[0].shopName != ownShopName && buyData[0].location != ownShopLocation) {
                 currentShopData[currentProgressIndex].sellPrice = buyData[0].price - 1;
                 if(currentShopData[currentProgressIndex].sellPrice < scrapValue - 1) {
-                    currentShopData[currentProgressIndex].sellPrice = scrapValue - 1;
+                    currentShopData[currentProgressIndex].sellPrice = minimumPrice - 1;
                 }
                 currentProgressIndex++;
                 mtx = false;
@@ -324,8 +327,8 @@ namespace ssbot_6_cs {
                     currentShopData[currentProgressIndex].sellPrice = buyData[1].price - 1;
                 }
 
-                if(scrapValue != long.MaxValue && currentShopData[currentProgressIndex].sellPrice < scrapValue - 1) {
-                    currentShopData[currentProgressIndex].sellPrice = scrapValue - 1;
+                if(minimumPrice != long.MaxValue && currentShopData[currentProgressIndex].sellPrice < minimumPrice - 1) {
+                    currentShopData[currentProgressIndex].sellPrice = minimumPrice - 1;
                 }
                 currentProgressIndex++;
                 mtx = false;

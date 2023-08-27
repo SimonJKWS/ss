@@ -318,12 +318,16 @@ namespace ssbot_6_cs {
                 bool b = memory.Read<bool>(memory.shipInfoToggle.finalAddress);
                 // Send L key
                 if(!b) {
-                    await SendKey((char)Keys.L);
-                    await Task.Delay(1000);
+                    SendKey((char)Keys.L);
+                    await Task.Delay(500);
                     memory.UpdateAddresses();
                 }
                 await Task.Delay(500);
                 var asdf = SSGuiElement.FindByName(memory, "shipInfoDialog", 3, true);
+                if(asdf == null) {
+                    LogError("Could not find shipInfoDialog");
+                    return;
+                }
                 asdf.GetChildren(memory);
                 var asdf2 = asdf.FindChildByName(memory, "weaponStatList", 3);
                 //nint weaponListAddress = (nint)memory.Read<uint>(memory.weaponStatList.finalAddress);
@@ -503,6 +507,9 @@ namespace ssbot_6_cs {
                 if(tractorItem != null) {
                     inventory.UseItem(tractorItem);
                 }
+            }else if(msg.message.Contains("Not enough credits to do the repairs")) {
+                Program.LogError("Not enough credits for repair");
+                paused = true;
             }
         }
 
@@ -567,7 +574,8 @@ namespace ssbot_6_cs {
                     var radishTorches = inventory.GetItem(Program.TorchNames);
                     if(radishTorches != null) {
                         inventory.UseItem(radishTorches);
-                        SelectTarget(0);
+                        memory.Write(0, memory.selectedTarget1.finalAddress);
+                        memory.Write(0, memory.selectedTarget2.finalAddress);
                         Shoot(true);
                     }
                 }
@@ -1110,6 +1118,7 @@ namespace ssbot_6_cs {
             }
         }
         private string repairAt = "";
+        private SSGuiElement repairButton;
         public bool Repair() {
             LogAction("Repairing");
             try {
@@ -1147,17 +1156,20 @@ namespace ssbot_6_cs {
                         if(item == null) {
                             LogAction("No items to repair");
                             needRepair = false;
+                            repairAt = "";
                             Undock();
                             Thread.Sleep(500);
                             return true;
                         } else {
-                            var repairAll = SSGuiElement.FindByName(Program.bots[0].memory, "generalButtonRepairAll", 4);
-                            if(repairAll != null) {
-                                SSGuiElement.Click(repairAll, Program.bots[0]);
+                            if(repairButton == null) {
+                                repairButton = SSGuiElement.FindByName(memory, "generalButtonRepairAll", 4);
+                            } else {
+                                repairButton.Refresh(memory);
+                                SSGuiElement.Click(repairButton, this);
                                 Thread.Sleep(500);
                                 Program.bots[0].SendKey((char)0x0D);
                                 Thread.Sleep(500);
-                                return true;
+                                //return true;
                             }
                         }
                     }

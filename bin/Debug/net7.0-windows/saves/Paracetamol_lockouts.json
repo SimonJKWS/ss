@@ -1,163 +1,208 @@
 {
   "list": [
     {
-      "lockoutGalaxy": "DG Parthibb 0.813",
-      "lockoutStart": 1692999397402,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Parthibb 5.813",
-      "lockoutStart": 1692999412393,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Forgotten Girl 0.775",
-      "lockoutStart": 1692999616976,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Forgotten Girl 5.775",
-      "lockoutStart": 1692999627840,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Forgotten Girl 0.785C",
-      "lockoutStart": 1692999769551,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Forgotten Girl 2.785C",
-      "lockoutStart": 1692999770017,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Forgotten Girl 12.785",
-      "lockoutStart": 1692999770023,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Schubert 0.670B",
-      "lockoutStart": 1693000491447,
-      "lockoutTime": 3330000
-    },
-    {
-      "lockoutGalaxy": "DG Schubert 10.670B",
-      "lockoutStart": 1693000237407,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Schubert 0.670C",
-      "lockoutStart": 1693000411751,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Schubert 4.670C",
-      "lockoutStart": 1693000422149,
-      "lockoutTime": 3600000
-    },
-    {
       "lockoutGalaxy": "DG Schubert 4.670B",
       "lockoutStart": 1693000490782,
       "lockoutTime": 3600000000
     },
     {
-      "lockoutGalaxy": "DG Schubert 0.670A",
-      "lockoutStart": 1693000598028,
-      "lockoutTime": 3600000
+      "lockoutGalaxy": "DG Magni 2.703B",
+      "lockoutStart": 1693049829688,
+      "lockoutTime": 3376000000
     },
     {
-      "lockoutGalaxy": "DG Schubert 2.670A",
-      "lockoutStart": 1693000602991,
-      "lockoutTime": 3600000
+      "lockoutGalaxy": "DG Disch 2.727B",
+      "lockoutStart": 1693056906022,
+      "lockoutTime": 3356000000
     },
     {
-      "lockoutGalaxy": "DG Schubert 14.670",
-      "lockoutStart": 1693000603005,
-      "lockoutTime": 3600000
+      "lockoutGalaxy": "DG Ral X 2.847A",
+      "lockoutStart": 1693059691277,
+      "lockoutTime": 3444000000
     },
     {
-      "lockoutGalaxy": "DG Schubert 0.732",
-      "lockoutStart": 1693000752086,
-      "lockoutTime": 3600000
+      "lockoutGalaxy": "DG Disch 4.727A",
+      "lockoutStart": 1693063024099,
+      "lockoutTime": 3437000000
     },
     {
-      "lockoutGalaxy": "DG Schubert 4.732",
-      "lockoutStart": 1693000756502,
-      "lockoutTime": 3600000
+      "lockoutGalaxy": "DG Porrima 2.856A",
+      "lockoutStart": 1693065706694,
+      "lockoutTime": 3484000000
     },
     {
-      "lockoutGalaxy": "DG Schubert 0.805B",
-      "lockoutStart": 1693000945010,
-      "lockoutTime": 3600000
+      "lockoutGalaxy": "DG Porrima 4.940B",
+      "lockoutStart": 1693066546689,
+      "lockoutTime": 3600000000
+    },
+    {
+      "lockoutGalaxy": "DG Ral X 4.741A",
+      "lockoutStart": 1693067230709,
+      "lockoutTime": 3421000000
     },
     {
       "lockoutGalaxy": "DG Schubert 7.805B",
-      "lockoutStart": 1693000979577,
+      "lockoutStart": 1693070158906,
+      "lockoutTime": 3373000000
+    },
+    {
+      "lockoutGalaxy": "DG Voldi 4.739A",
+      "lockoutStart": 1693075001504,
+      "lockoutTime": 3445000000
+    },
+    {
+      "lockoutGalaxy": "DG Voldi 3.936A",
+      "lockoutStart": 1693076212068,
+      "lockoutTime": 2868000000
+    },
+    {
+      "lockoutGalaxy": "DG Voldi 3.936B",
+      "lockoutStart": 1693082279204,
+      "lockoutTime": 3600000000
+    },
+    {
+      "lockoutGalaxy": "DG Magni 2.703A",
+      "lockoutStart": 1693090654747,
+      "lockoutTime": 3110000000
+    },
+    {
+      "lockoutGalaxy": "DG Magni 2.762A",
+      "lockoutStart": 1693091002587,
+      "lockoutTime": 3436000000
+    },
+    {
+      "lockoutGalaxy": "DG Paross 0.783B",
+      "lockoutStart": 1693092646003,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Schubert 0.805A",
-      "lockoutStart": 1693001153149,
+      "lockoutGalaxy": "DG Paross 5.783B",
+      "lockoutStart": 1693092653479,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Schubert 7.805A",
-      "lockoutStart": 1693001168940,
+      "lockoutGalaxy": "DG Paross 0.783A",
+      "lockoutStart": 1693092859493,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Schubert 16.805",
-      "lockoutStart": 1693001169003,
+      "lockoutGalaxy": "DG Paross 5.783A",
+      "lockoutStart": 1693092877313,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Schubert 0.907",
-      "lockoutStart": 1693001266031,
+      "lockoutGalaxy": "DG Paross 12.783",
+      "lockoutStart": 1693092877350,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Schubert 3.907",
-      "lockoutStart": 1693001279161,
+      "lockoutGalaxy": "DG Disch 0.727A",
+      "lockoutStart": 1693093134973,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Forgotten Girl 0.874B",
-      "lockoutStart": 1693001448808,
+      "lockoutGalaxy": "DG Disch 14.727",
+      "lockoutStart": 1693093160010,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Forgotten Girl 2.874B",
-      "lockoutStart": 1693001455762,
+      "lockoutGalaxy": "DG Voldi 0.739B",
+      "lockoutStart": 1693093496891,
+      "lockoutTime": 3479000
+    },
+    {
+      "lockoutGalaxy": "DG Voldi 3.739B",
+      "lockoutStart": 1693093496892,
+      "lockoutTime": 3479000000
+    },
+    {
+      "lockoutGalaxy": "DG Voldi 10.739",
+      "lockoutStart": 1693093497610,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Forgotten Girl 0.874A",
-      "lockoutStart": 1693001582025,
+      "lockoutGalaxy": "DG Porrima 0.803C",
+      "lockoutStart": 1693093715775,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Forgotten Girl 3.874A",
-      "lockoutStart": 1693001606958,
+      "lockoutGalaxy": "DG Porrima 3.803C",
+      "lockoutStart": 1693093730850,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Forgotten Girl 10.874",
-      "lockoutStart": 1693001607028,
+      "lockoutGalaxy": "DG Porrima 16.803",
+      "lockoutStart": 1693093730862,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Ral X 0.741A",
-      "lockoutStart": 1693001837047,
+      "lockoutGalaxy": "DG Porrima 0.856B",
+      "lockoutStart": 1693094160576,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Porrima 3.856B",
+      "lockoutStart": 1693094166976,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Porrima 10.856",
+      "lockoutStart": 1693094166990,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ral X 0.741B",
+      "lockoutStart": 1693094613380,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ral X 6.741B",
+      "lockoutStart": 1693094661762,
       "lockoutTime": 3600000
     },
     {
       "lockoutGalaxy": "DG Ral X 12.741",
-      "lockoutStart": 1693001850019,
+      "lockoutStart": 1693094661780,
       "lockoutTime": 3600000
     },
     {
       "lockoutGalaxy": "DG Ral X 0.847B",
-      "lockoutStart": 1693002026281,
+      "lockoutStart": 1693094890980,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ral X 2.847B",
+      "lockoutStart": 1693094908276,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ral X 7.847",
+      "lockoutStart": 1693094908318,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Schubert 0.670A",
+      "lockoutStart": 1693095109574,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Schubert 2.670A",
+      "lockoutStart": 1693095126425,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Schubert 14.670",
+      "lockoutStart": 1693095126437,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Schubert 0.732",
+      "lockoutStart": 1693095269139,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Schubert 4.732",
+      "lockoutStart": 1693095285456,
       "lockoutTime": 3600000
     }
   ]

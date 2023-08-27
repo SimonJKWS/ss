@@ -253,15 +253,19 @@ namespace ssbot_6_cs {
             if(bot.isInDungeon && bot.shieldPercent < 0.3f && 
                 (bot.previousLocation == null ||
                 UniverseMap.GetDungeonDepthLevel(currentLocation?.name!) < UniverseMap.GetDungeonDepthLevel(bot.previousLocation?.name!))) {
+                bool scoopedLoot = bot.ScoopLoot(2000, out var _, true); // Die for loot
+                if(scoopedLoot) return;
                 // Retreat
                 waitingForRegen = true;
+                if(bot.needRepair) doRepair = true;
+
                 LogAction("Retreating");
                 // Find previous level
                 string highestName = "";
                 int highestLevel = 0;
                 foreach(var item in bot.entityList.wormholes) {
                     var thisLevel = UniverseMap.GetDungeonDepthLevel(item.name);
-                    if(thisLevel == -1) {
+                    if(thisLevel != -1) {
                         highestName = item.name;
                         break;
                     }
@@ -291,7 +295,7 @@ namespace ssbot_6_cs {
                 if(bot.shieldPercent > 0.9f) waitingForRegen = false;
                 ScoopLoot(5000, out var moved, true);
                 var a = bot.combatai.Update(!moved, !moved, out moved);
-                if(!a) bot.StopShip();
+                if(!moved) bot.StopShip();
                 return;
             }
 
@@ -450,7 +454,7 @@ namespace ssbot_6_cs {
                 bot.combatai.Update(false, false, out var _);
                 bot.TryUseSpeedUp(targetWormhole);
                 if(!moved) bot.Autopilot(ref targetWormhole);
-                if(Vector2.Distance(player.position, targetWormhole.position) < 200) hasReachedNextGate = true;
+                if(Vector2.Distance(player.position, targetWormhole.position) < MathF.Max(200, player.size)) hasReachedNextGate = true;
                 return;
             } else {
                 var shipRange = UniverseMap.GetDungeonDepthLevel(currentLocation.name) == 0 ? 10000 : 2000;
@@ -459,9 +463,19 @@ namespace ssbot_6_cs {
                 List<Entity> irradiatedShips = bot.entityList.irradiatedShips;
                 bot.entityList.FilterByRange(ref viableTargets, player.position, shipRange);
                 bot.entityList.FilterByRange(ref irradiatedShips, player.position, shipRange);
+
+                var weaponItem = bot.inventory.GetItem(Program.MainWeapons);
+                if(weaponItem == null) {
+                    foreach(var item in irradiatedShips) {
+                        viableTargets.Remove(item);
+                    }
+                    irradiatedShips.Clear();
+                }
+
                 bool noMobs = viableTargets.Count == 0 && irradiatedShips.Count == 0;
                 float maxRange = UniverseMap.GetDungeonDepthLevel(currentLocation.name) == 0 ? 5000 : 2000;
                 bool noLoot = bot.entityList.CountDebrisInRange(maxRange) == 0;
+
 
                 var totalMobs = viableTargets.Count + irradiatedShips.Count;
                 bool canProgress = true;
@@ -514,9 +528,9 @@ namespace ssbot_6_cs {
                     else {
                         if(currentDgLevel == 0 && viableTargets.Count != 0 && viableTargets.Count <= 2 && Vector2.Distance(player.position, targetWormhole.position) > 200) {
                             b = true;
-                            bot.combatai.Update(false, false, out moved);
-                            bot.Autopilot(ref targetWormhole);
-                            bot.TryUseSpeedUp(targetWormhole);
+                            bot.combatai.Update(true, true, out moved);
+                            //bot.Autopilot(ref targetWormhole);
+                            //bot.TryUseSpeedUp(targetWormhole);
                         } else {
                             b = bot.combatai.Update(true, true, out moved, maxRange);
 

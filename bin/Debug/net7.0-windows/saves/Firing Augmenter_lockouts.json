@@ -1,34 +1,3 @@
 {
-  "list": [
-    {
-      "lockoutGalaxy": "Vihara Sahvika",
-      "lockoutStart": 1692952357142,
-      "lockoutTime": 592044000
-    },
-    {
-      "lockoutGalaxy": "Bila Zarkara",
-      "lockoutStart": 1692953838502,
-      "lockoutTime": 590562000
-    },
-    {
-      "lockoutGalaxy": "Devalaya",
-      "lockoutStart": 1692954263324,
-      "lockoutTime": 590137000
-    },
-    {
-      "lockoutGalaxy": "Devalaya Sahistha",
-      "lockoutStart": 1692954529881,
-      "lockoutTime": 589871000
-    },
-    {
-      "lockoutGalaxy": "Akhara",
-      "lockoutStart": 1692955380205,
-      "lockoutTime": 589021000
-    },
-    {
-      "lockoutGalaxy": "Rear Brawler Fleet",
-      "lockoutStart": 1692957221672,
-      "lockoutTime": 587179000
-    }
-  ]
+  "list": []
 }

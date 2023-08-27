@@ -269,40 +269,42 @@
                 moved = true;
             }
 
+            var weaponItem = bot.inventory.GetItem(Program.MainWeapons);
             // Firing on irradiated ships
-            if(targetIsIrradiated && !bot.weaponUsedThisFrame) {
-                var weaponItem = bot.inventory.GetItem(Program.MainWeapons);
-                if(weaponItem == null) {
-                    lastTargetId = targetId;
-                    return false;
-                } else {
-                    bot.inventory.UseItem(weaponItem);
-                }
-                var mask = new List<int>() { Entity.EntityTypes.star, Entity.EntityTypes.planet, Entity.EntityTypes.wormhole };
-                if(allowMovement && bot.Raycast(bot.playerEntity.position, target.position, mask, 0) != null) {
-                    bot.Autopilot(ref target);
-                    bot.Shoot(true);
-                    moved = true;
-                } else {
-                    bot.SelectTarget(ref target);
-                    bot.Shoot(true);
-                    if(allowMovement) {
-                        if(bot.playerEntity.Distance(target) > 1200) { // Replace with weapon range
-                            bot.TryUseSpeedUp(target);
-                            bot.Autopilot(ref target);
-                            moved = true;
-                        } else {
-                            bot.StopShip();
-                            bot.RotateTowards(ref target);
-                            moved = true;
+            if(weaponItem != null) {
+                if(targetIsIrradiated && !bot.weaponUsedThisFrame) {
+                    if(weaponItem == null) {
+                        lastTargetId = targetId;
+                        return false;
+                    } else {
+                        bot.inventory.UseItem(weaponItem);
+                    }
+                    var mask = new List<int>() { Entity.EntityTypes.star, Entity.EntityTypes.planet, Entity.EntityTypes.wormhole };
+                    if(allowMovement && bot.Raycast(bot.playerEntity.position, target.position, mask, 0) != null) {
+                        bot.Autopilot(ref target);
+                        bot.Shoot(true);
+                        moved = true;
+                    } else {
+                        bot.SelectTarget(ref target);
+                        bot.Shoot(true);
+                        if(allowMovement) {
+                            if(bot.playerEntity.Distance(target) > 1200) { // Replace with weapon range
+                                bot.TryUseSpeedUp(target);
+                                bot.Autopilot(ref target);
+                                moved = true;
+                            } else {
+                                bot.StopShip();
+                                bot.RotateTowards(ref target);
+                                moved = true;
+                            }
                         }
                     }
+                } else if(allowMovement) {
+                    if(target != null && Vector2.Distance(bot.playerEntity.position, target.position) > 2000) {
+                        bot.Autopilot(ref target);
+                        moved = true;
+                    } else bot.StopShip();
                 }
-            } else if(allowMovement) {
-                if(target != null && Vector2.Distance(bot.playerEntity.position, target.position) > 2000) {
-                    bot.Autopilot(ref target);
-                    moved = true;
-                } else bot.StopShip();
             }
             lastTargetId = targetId;
             return true;
