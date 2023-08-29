@@ -718,7 +718,7 @@
     "id": 40932,
     "name": "Ring",
     "layer": "EarthForce Space",
-    "ownedBy": "",
+    "ownedBy": null,
     "dangerFactor": 0.2,
     "isInstance": false,
     "isDungeon": false,

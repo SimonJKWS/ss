@@ -967,7 +967,7 @@ unregistersymbol(_playerBase)
           <ShowAsHex>1</ShowAsHex>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>4 Bytes</VariableType>
-          <Address>"Star Sonata.exe"+69BE74</Address>
+          <Address>"Star Sonata.exe"+6AAF30</Address>
         </CheatEntry>
         <CheatEntry>
           <ID>58</ID>
@@ -2494,6 +2494,7 @@ unregistersymbol(_playerBase)
       <ID>7944</ID>
       <Description>"No description"</Description>
       <ShowAsHex>1</ShowAsHex>
+      <ShowAsSigned>0</ShowAsSigned>
       <VariableType>4 Bytes</VariableType>
       <Address>"Star Sonata.exe"+6AAE9C</Address>
     </CheatEntry>
@@ -2514,6 +2515,42 @@ unregistersymbol(_playerBase)
       <CodePage>0</CodePage>
       <ZeroTerminate>1</ZeroTerminate>
       <Address>"Star Sonata.exe"+67D94C</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>7947</ID>
+      <Description>"No description"</Description>
+      <ShowAsHex>1</ShowAsHex>
+      <VariableType>4 Bytes</VariableType>
+      <Address>"Star Sonata.exe"+7739F4</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>7948</ID>
+      <Description>"No description"</Description>
+      <ShowAsHex>1</ShowAsHex>
+      <ShowAsSigned>0</ShowAsSigned>
+      <VariableType>4 Bytes</VariableType>
+      <Address>"Star Sonata.exe"+6AAF30</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>7949</ID>
+      <Description>"No description"</Description>
+      <ShowAsHex>1</ShowAsHex>
+      <VariableType>4 Bytes</VariableType>
+      <Address>"Star Sonata.exe"+773A00</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>7950</ID>
+      <Description>"No description"</Description>
+      <ShowAsHex>1</ShowAsHex>
+      <VariableType>4 Bytes</VariableType>
+      <Address>"Star Sonata.exe"+6AAF30</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>7951</ID>
+      <Description>"No description"</Description>
+      <ShowAsHex>1</ShowAsHex>
+      <VariableType>4 Bytes</VariableType>
+      <Address>"Star Sonata.exe"+773A00</Address>
     </CheatEntry>
   </CheatEntries>
   <UserdefinedSymbols/>
@@ -36517,6 +36554,7 @@ unregistersymbol(_playerBase)
           </Structure>
         </Element>
         <Element Offset="8" Vartype="String" Bytesize="6" OffsetHex="00000008" DisplayMethod="unsigned integer"/>
+        <Element Offset="12" Vartype="Pointer" Bytesize="4" OffsetHex="0000000C" DisplayMethod="unsigned integer"/>
         <Element Offset="12" Vartype="Pointer" Bytesize="4" OffsetHex="0000000C" DisplayMethod="unsigned integer">
           <Structure Name="Autocreated from 16881738" AutoFill="0" AutoCreate="1" DefaultHex="0" AutoDestroy="0" DoNotSaveLocal="0" RLECompression="1" AutoCreateStructsize="4096">
             <Elements>
@@ -36929,7 +36967,6 @@ unregistersymbol(_playerBase)
             </Elements>
           </Structure>
         </Element>
-        <Element Offset="12" Vartype="Pointer" Bytesize="4" OffsetHex="0000000C" DisplayMethod="unsigned integer"/>
         <Element Offset="14" Vartype="Byte" Bytesize="1" RLECount="2" OffsetHex="0000000E" DisplayMethod="unsigned integer"/>
         <Element Offset="16" Vartype="4 Bytes" Bytesize="4" RLECount="2" OffsetHex="00000010" DisplayMethod="unsigned integer"/>
         <Element Offset="24" Vartype="Pointer" Bytesize="4" OffsetHex="00000018" DisplayMethod="unsigned integer">
@@ -112845,7 +112882,7 @@ unregistersymbol(_playerBase)
                         </Elements>
                       </Structure>
                     </Element>
-                    <Element Offset="12" Vartype="Pointer" Bytesize="4" RLECount="2" OffsetHex="0000000C" DisplayMethod="unsigned integer"/>
+                    <Element Offset="12" Vartype="Pointer" Bytesize="4" RLECount="3" OffsetHex="0000000C" DisplayMethod="unsigned integer"/>
                     <Element Offset="20" Vartype="Pointer" Bytesize="4" OffsetHex="00000014" DisplayMethod="unsigned integer">
                       <Structure Name="Autocreated from 00CC6EB4" AutoFill="0" AutoCreate="1" DefaultHex="0" AutoDestroy="0" DoNotSaveLocal="0" RLECompression="1" AutoCreateStructsize="4096">
                         <Elements>
@@ -112915,7 +112952,7 @@ unregistersymbol(_playerBase)
                         </Elements>
                       </Structure>
                     </Element>
-                    <Element Offset="20" Vartype="Pointer" Bytesize="4" RLECount="3" OffsetHex="00000014" DisplayMethod="unsigned integer"/>
+                    <Element Offset="24" Vartype="Pointer" Bytesize="4" RLECount="2" OffsetHex="00000018" DisplayMethod="unsigned integer"/>
                     <Element Offset="32" Vartype="Pointer" Bytesize="4" OffsetHex="00000020" DisplayMethod="unsigned integer">
                       <Structure Name="Autocreated from 155BD8B8" AutoFill="0" AutoCreate="1" DefaultHex="0" AutoDestroy="0" DoNotSaveLocal="0" RLECompression="1" AutoCreateStructsize="4096">
                         <Elements>
@@ -114208,8 +114245,8 @@ unregistersymbol(_playerBase)
         <Element Offset="260" Vartype="Pointer" Bytesize="4" RLECount="2" OffsetHex="00000104" Description="Pointer to instance of irr::video::CD3D9Texture" DisplayMethod="unsigned integer"/>
         <Element Offset="264" Vartype="Pointer" Bytesize="4" RLECount="2" OffsetHex="00000108" Description="Pointer to instance of irr::video::CD3D9Texture" DisplayMethod="unsigned integer"/>
         <Element Offset="268" Vartype="Pointer" Bytesize="4" OffsetHex="0000010C" Description="Pointer to instance of irr::video::CD3D9Texture" DisplayMethod="unsigned integer"/>
-        <Element Offset="272" Vartype="4 Bytes" Bytesize="4" OffsetHex="00000110" DisplayMethod="unsigned integer"/>
         <Element Offset="272" Vartype="Double" Bytesize="8" OffsetHex="00000110" DisplayMethod="unsigned integer"/>
+        <Element Offset="272" Vartype="4 Bytes" Bytesize="4" OffsetHex="00000110" DisplayMethod="unsigned integer"/>
         <Element Offset="276" Vartype="4 Bytes" Bytesize="4" OffsetHex="00000114" DisplayMethod="hexadecimal"/>
         <Element Offset="280" Vartype="Double" Bytesize="8" OffsetHex="00000118" DisplayMethod="unsigned integer"/>
         <Element Offset="280" Vartype="Double" Bytesize="8" OffsetHex="00000118" DisplayMethod="unsigned integer"/>

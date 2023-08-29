@@ -45,10 +45,10 @@ namespace ssbot_6_cs {
         public MemoryAddress isp2p = new(0x6C100B, 0x0);
         // == Objects ==
         public MemoryAddress object_list_first = new(0x7739F4, 0x0);
-        public MemoryAddress object_list_last = new(0x7739F40 + 0x4, 0x0);
+        public MemoryAddress object_list_last = new(0x7739F4 + 0x4, 0x0);
         // == Target ==
-        public MemoryAddress selectedTarget1 = new(0x773A00, 0x0);
-        public MemoryAddress selectedTarget2 = new(0x773A00, 0x0);
+        public MemoryAddress selectedTarget1 = new(0x6AAF30, 0x0);
+        public MemoryAddress selectedTarget2 = new(0x6AAF30, 0x0);
         // == Weapon ==
         public MemoryAddress selectedWeaponRange = new(GUI_BASE, new List<int> { 0x38, 0x4, 0x0, 0x4, 0x20, 0xC, 0xC, 0x640 }, 0x0);
         public MemoryAddress selectedWeaponID = new(0x006AAF00, 0x0);
