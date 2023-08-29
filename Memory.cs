@@ -41,7 +41,7 @@ namespace ssbot_6_cs {
         public MemoryAddress gui2Start = new(GUI_BASE, new List<int> { 0x40, 0x8, 0x14 }, 0x0);
         public MemoryAddress isLoggedOn = new(0x6FE038, 0x0);
         public MemoryAddress isCharacterSelected = new(0x70262C, 0x0);
-        public MemoryAddress selectedCharacter = new(0x66E91C, 0x0);
+        public MemoryAddress selectedCharacter = new(0x67D94C, 0x0);
         public MemoryAddress isp2p = new(0x6C100B, 0x0);
         // == Objects ==
         public MemoryAddress object_list_first = new(0x7739F4, 0x0);

@@ -255,7 +255,7 @@ define(ap_SelectedWeaponID, _scan17)
 registersymbol(ap_SelectedWeaponID)
 
 // ADDRESS
-define(_SelectedWeaponID, "Star Sonata.exe"+009DD10F)
+define(_SelectedWeaponID, "Star Sonata.exe"+6AAF00)
 registersymbol(_SelectedWeaponID)
 
 // ===== Offsets =====
@@ -2345,7 +2345,7 @@ unregistersymbol(_playerBase)
           <Unicode>0</Unicode>
           <CodePage>0</CodePage>
           <ZeroTerminate>1</ZeroTerminate>
-          <Address>"Star Sonata.exe"+70262C</Address>
+          <Address>"Star Sonata.exe"+67D94C</Address>
         </CheatEntry>
         <CheatEntry>
           <ID>7936</ID>
@@ -2483,17 +2483,37 @@ unregistersymbol(_playerBase)
       </CheatEntries>
     </CheatEntry>
     <CheatEntry>
-      <ID>7938</ID>
+      <ID>7943</ID>
       <Description>"No description"</Description>
+      <ShowAsHex>1</ShowAsHex>
       <ShowAsSigned>0</ShowAsSigned>
-      <VariableType>Byte</VariableType>
-      <Address>"Star Sonata.exe"+6C100B</Address>
+      <VariableType>4 Bytes</VariableType>
+      <Address>"Star Sonata.exe"+6AAF00</Address>
     </CheatEntry>
     <CheatEntry>
-      <ID>7939</ID>
+      <ID>7944</ID>
       <Description>"No description"</Description>
-      <VariableType>Byte</VariableType>
-      <Address>"Star Sonata.exe"+6C1334</Address>
+      <ShowAsHex>1</ShowAsHex>
+      <VariableType>4 Bytes</VariableType>
+      <Address>"Star Sonata.exe"+6AAE9C</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>7945</ID>
+      <Description>"No description"</Description>
+      <ShowAsHex>1</ShowAsHex>
+      <ShowAsSigned>0</ShowAsSigned>
+      <VariableType>4 Bytes</VariableType>
+      <Address>"Star Sonata.exe"+6AAF04</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>7946</ID>
+      <Description>"No description"</Description>
+      <VariableType>String</VariableType>
+      <Length>7</Length>
+      <Unicode>0</Unicode>
+      <CodePage>0</CodePage>
+      <ZeroTerminate>1</ZeroTerminate>
+      <Address>"Star Sonata.exe"+67D94C</Address>
     </CheatEntry>
   </CheatEntries>
   <UserdefinedSymbols/>
