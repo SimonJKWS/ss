@@ -70,7 +70,7 @@ namespace ssbot_6_cs {
         public MemoryAddress chatTabs = new(0x006AAD54, new List<int> { 0x0 }, 0x0); // also named "chat base"
         // == Location ==
         public MemoryAddress currentSystemID = new(0x702110, 0x0);
-        public MemoryAddress currentSystemName = new(0x702110, 0x0);
+        public MemoryAddress currentSystemName = new(0x702114, 0x0);
         public MemoryAddress currentSystemDF = new(0x702140, 0x0);
         public MemoryAddress currentSystemLayer = new(GUI_BASE, new List<int> { 0x38, 0x0, 0x20, 0x24, 0xC, 0x8, 0xC, 0x28, 0x608, 0x0 }, 0x9C);
         // == GUI ==
@@ -104,7 +104,7 @@ namespace ssbot_6_cs {
 
             public const int entity_posx = 0x288;
             public const int entity_posx2 = 0x2D0 + 0x8;
-            public const int entity_posy = 0x290 + 0x8;
+            public const int entity_posy = 0x290;
             public const int entity_posy2 = 0x2D8 + 0x8;
             public const int entity_velocityx = 0x2E0 + 0x8;
             public const int entity_velocityy = 0x2E0 + 0x8 + 0x8;
