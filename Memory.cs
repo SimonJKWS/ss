@@ -51,7 +51,7 @@ namespace ssbot_6_cs {
         public MemoryAddress selectedTarget2 = new(0x773A00, 0x0);
         // == Weapon ==
         public MemoryAddress selectedWeaponRange = new(GUI_BASE, new List<int> { 0x38, 0x4, 0x0, 0x4, 0x20, 0xC, 0xC, 0x640 }, 0x0);
-        public MemoryAddress selectedWeaponID = new(0x009DD10F, 0x0);
+        public MemoryAddress selectedWeaponID = new(0x006AAF00, 0x0);
         // == Autopilot ==
         public MemoryAddress autopilotOn = new(0x6AAEB8, 0x0);
         public MemoryAddress autopilotPosX = new(0x788BC8 + 0x0, 0x0);
