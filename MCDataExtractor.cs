@@ -208,6 +208,7 @@ namespace ssbot_6_cs {
         }
 
         private static string outputLog = "";
+        private static string updatedLog = "";
         private static string currentItem = "";
         private static SSGuiElement? blackBoxText;
         private static bool mtx;
@@ -312,6 +313,7 @@ namespace ssbot_6_cs {
             if(buyData.Count == 1 && buyData[0].shopName != ownShopName && buyData[0].location != ownShopLocation) {
                 currentShopData[currentProgressIndex].sellPrice = buyData[0].price - 1;
                 if(currentShopData[currentProgressIndex].sellPrice < scrapValue - 1) {
+                    updatedLog += "Item price too low: " + currentItem + " " + currentShopData[currentProgressIndex].sellPrice + " < " + (scrapValue - 1) + "\n";
                     currentShopData[currentProgressIndex].sellPrice = minimumPrice - 1;
                 }
                 currentProgressIndex++;
@@ -323,6 +325,7 @@ namespace ssbot_6_cs {
                 var firstItemQuantity = buyData[0].amount;
                 var secondItemQuantity = buyData[1].amount;
 
+                var previousPrice = currentShopData[currentProgressIndex].sellPrice;
                 if(firstItemQuantity < 10 && secondItemQuantity > 10) {
                     currentShopData[currentProgressIndex].sellPrice = buyData[1].price - 1;
                 } else if(buyData[0].shopName != ownShopName && buyData[0].location != ownShopLocation) {
@@ -334,6 +337,9 @@ namespace ssbot_6_cs {
                 if(minimumPrice != long.MaxValue && currentShopData[currentProgressIndex].sellPrice < minimumPrice - 1) {
                     currentShopData[currentProgressIndex].sellPrice = minimumPrice - 1;
                 }
+
+                if(previousPrice != currentShopData[currentProgressIndex].sellPrice) updatedLog += $"Updated price for {currentItem} from {previousPrice} to {currentShopData[currentProgressIndex].sellPrice}\n";
+
                 currentProgressIndex++;
                 mtx = false;
                 return;
@@ -354,6 +360,7 @@ namespace ssbot_6_cs {
                 if(item.itemName == null || item.itemName == "") continue;
                 exportString += item.GenerateExportString() + "\n";
             }
+            File.WriteAllText("MCDataExtractor\\_output_changes.txt", updatedLog);
             File.WriteAllText("MCDataExtractor\\_output_export.txt", exportString);
         }
     }

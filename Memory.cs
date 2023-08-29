@@ -29,7 +29,7 @@ namespace ssbot_6_cs {
         }
 
         #region POINTERS and OFFSETS
-        public const int GUI_BASE = 0x0069BD10;
+        public const int GUI_BASE = 0x006AADB4;
         public const int INVENTORY_WINDOW_BASE = 0x006B0084;
         // == Main ==
         public MemoryAddress playerData = new(0x6AAE9C, 0x0);
@@ -37,7 +37,7 @@ namespace ssbot_6_cs {
         public MemoryAddress renderState = new(0x6AAD20, 0x0);
         public MemoryAddress isDocked = new(0x6FE02C, 0x0);
         public MemoryAddress dockedAt = new(0x0067D804, new List<int> { 0x0, 0x8, 0x4, 0x9C }, 0x0);
-        public MemoryAddress guiStart = new(GUI_BASE, new List<int> { 0x38, 0x4 }, 0x0);
+        public MemoryAddress guiStart = new(GUI_BASE, new List<int> { 0x38, 0x20 }, 0x0);
         public MemoryAddress gui2Start = new(GUI_BASE, new List<int> { 0x40, 0x8, 0x14 }, 0x0);
         public MemoryAddress isLoggedOn = new(0x6FE038, 0x0);
         public MemoryAddress isCharacterSelected = new(0x70262C, 0x0);
@@ -296,7 +296,11 @@ namespace ssbot_6_cs {
             var addressBuffer = (nint)BitConverter.ToUInt32(buffer, 0);
             ReadProcessMemory(hProcess, addressBuffer, buffer, (uint)30, out var _);
             string ret = Encoding.Unicode.GetString(buffer, 0, 30);
-            ret = ret.Substring(0, ret.IndexOf('\0'));
+            try {
+                ret = ret.Substring(0, ret.IndexOf('\0'));
+            }catch(System.Exception e) {
+                Program.LogException(e);
+            }
             return ret;
         }
 

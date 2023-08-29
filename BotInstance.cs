@@ -1454,6 +1454,7 @@ namespace ssbot_6_cs {
                         if(MCDataExtractor.HasFinished) {
                             updateMcPrices = false;
                             MCDataExtractor.GenerateOutputFiles();
+                            MCDataExtractor.Reset();
                         } else {
                             MCDataExtractor.UpdateMCPrices(this);
                         }

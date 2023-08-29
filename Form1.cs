@@ -746,7 +746,7 @@ namespace ssbot_6_cs {
                 MCDataExtractor.ownShopLocation = lines[1].Split('=')[1].Trim();
             }
             if(File.Exists("MCDataExtractor/ignored items.txt")) {
-                var lines = File.ReadAllLines("MCDataExtractor/own shop data.txt");
+                var lines = File.ReadAllLines("MCDataExtractor/ignored items.txt");
                 MCDataExtractor.ignoredItems = new(lines);
             }
             lock(Program.bots) {
