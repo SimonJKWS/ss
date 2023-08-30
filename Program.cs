@@ -21,24 +21,26 @@ namespace ssbot_6_cs {
         public static string gameExecutablePath = "";
 
         #region ===== Semi constants
+
+        public static List<SuperItem> superItems = new() {
+            new() { itemName = "Forerunner's Shelling Focus" },
+            new() { itemName = "Voulge Charge Drone Device" },
+            new() { itemName = "Large Shield Battery", useConditions = (BotInstance bot) => { return bot.shieldPercent < 0.7f; } },
+            new() { itemName = "Wrathful Commander's Fabricated Armada", useConditions = (BotInstance bot) => {
+                return bot.combatai != null && bot.GetSelectedTargetID() == bot.combatai.targetId;
+            } }
+        };
         public const string EarthforceLayerName = "EarthForce Space";
         public static readonly string[] P2PLayers = new string[] { 
             "Perilous Space", "Kalthi Depths", "Subspace Dimension" 
         };
         public static readonly string[] DoNotAttackTeams = new string[] { "Kalthi Armada" };
 
-        public struct DPSSuperitem {
-            public string name;
-            public bool mustFaceTarget;
-        }
         public static readonly string[] MainWeapons = new string[] {
             "Advanced Red Photon Asteroid Drill", "Capital Armageddon Laser Core", "Capital Armageddon Laser Prototype", "Hermes Fire Starter"
         };
         public static readonly string[] FighterNames = new string[] {
             "Qokuji'qii", "Panther Kitten Fighter", "Delquad Spawn", "Cerberus Fighter", "Honey Striker", "Twisted Striker", 
-        };
-        public static readonly DPSSuperitem[] DPSSuperitems = new DPSSuperitem[] {
-            new(){ name = "Mini Mass Driver Device", mustFaceTarget = true },
         };
         public static readonly string[] TorchNames = new string[] { "Radish Torch", "Twisted Torch", "Nectar Torch" };
         public static readonly string[] DPEAuraNames = new string[] { "Commander's Enlightenment" };

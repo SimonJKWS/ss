@@ -62,6 +62,7 @@
             button25 = new Button();
             renderModeComboBox = new ComboBox();
             label3 = new Label();
+            button26 = new Button();
             panel1.SuspendLayout();
             SuspendLayout();
             // 
@@ -480,6 +481,20 @@
             label3.TabIndex = 31;
             label3.Text = "Render mode";
             // 
+            // button26
+            // 
+            button26.BackColor = Color.DimGray;
+            button26.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            button26.FlatAppearance.CheckedBackColor = Color.White;
+            button26.ForeColor = Color.White;
+            button26.Location = new Point(1610, 525);
+            button26.Name = "button26";
+            button26.Size = new Size(200, 29);
+            button26.TabIndex = 32;
+            button26.Text = "Use superitems";
+            button26.UseVisualStyleBackColor = false;
+            button26.Click += button26_Click;
+            // 
             // BotWindow
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
@@ -488,6 +503,7 @@
             AutoSizeMode = AutoSizeMode.GrowAndShrink;
             BackColor = SystemColors.InactiveCaptionText;
             ClientSize = new Size(2013, 678);
+            Controls.Add(button26);
             Controls.Add(label3);
             Controls.Add(renderModeComboBox);
             Controls.Add(button25);
@@ -565,5 +581,6 @@
         private Button button25;
         private ComboBox renderModeComboBox;
         public Label label3;
+        private Button button26;
     }
 }

@@ -757,6 +757,11 @@ namespace ssbot_6_cs {
                 }
             }
         }
+
+        private void button26_Click(object sender, EventArgs e) { // Use superitems
+            AI_Assist.useSuperitems = !AI_Assist.useSuperitems;
+            button26.BackColor = AI_Assist.useSuperitems ? Color.DarkGreen : Color.FromArgb(80, 80, 80);
+        }
     }
 
     public static class ThreadHelperClass {
