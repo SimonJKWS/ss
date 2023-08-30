@@ -1167,7 +1167,7 @@ namespace ssbot_6_cs {
                                 repairButton.Refresh(memory);
                                 SSGuiElement.Click(repairButton, this);
                                 Thread.Sleep(500);
-                                Program.bots[0].SendKey((char)0x0D);
+                                SendKey((char)0x0D);
                                 Thread.Sleep(500);
                                 //return true;
                             }
