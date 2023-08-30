@@ -183,7 +183,7 @@
 
                         bot.SelectTarget(ref entity);
                         if(!bot.IsAutopilotOn()) {
-                            if(distance > bestWeapon.range * 0.99f) {
+                            if(distance > bestWeapon.range * 99999f) {
                                 bot.Autopilot(ref entity);
                                 moved = true;
                             } else {
