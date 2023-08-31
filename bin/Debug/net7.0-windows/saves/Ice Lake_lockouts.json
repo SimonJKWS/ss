@@ -1,9 +1,14 @@
 {
   "list": [
     {
-      "lockoutGalaxy": "The Plat",
-      "lockoutStart": 1693361528210,
-      "lockoutTime": 10072000
+      "lockoutGalaxy": "DG Leiber 0.1086A",
+      "lockoutStart": 1693485501311,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Leiber 0.1086B",
+      "lockoutStart": 1693485726534,
+      "lockoutTime": 3600000
     }
   ]
 }

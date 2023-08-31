@@ -360,12 +360,12 @@
 
             bool facingTarget = bot.IsFacing(target.position);
 
-            Inventory.Item? dpsSuperitem;
-            if(!facingTarget) dpsSuperitem = bot.inventory.GetItem(Program.DPSSuperitems.Where(e => !e.mustFaceTarget).Select(e => e.name).ToArray());
-            else dpsSuperitem = bot.inventory.GetItem(Program.DPSSuperitems.Select(e => e.name).ToArray());
-            if(dpsSuperitem != null) {
-                bot.inventory.UseItem(dpsSuperitem);
-            }
+            //Inventory.Item? dpsSuperitem;
+            //if(!facingTarget) dpsSuperitem = bot.inventory.GetItem(Program.DPSSuperitems.Where(e => !e.mustFaceTarget).Select(e => e.name).ToArray());
+            //else dpsSuperitem = bot.inventory.GetItem(Program.DPSSuperitems.Select(e => e.name).ToArray());
+            //if(dpsSuperitem != null) {
+            //    bot.inventory.UseItem(dpsSuperitem);
+            //}
 
             lastTargetId = target.id;
             return true;

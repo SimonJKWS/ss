@@ -375,6 +375,8 @@ namespace ssbot_6_cs {
             return memory.Read<long>(memory.credits);
         }
         public float shieldPercent => (float)(playerEntity.shield / playerEntity.shieldMax);
+
+        public float energyPercent => (float)(playerEntity.energy / playerEntity.energyMax);
         public string DockedAt() {
             return memory.ReadWString(memory.dockedAt);
         }

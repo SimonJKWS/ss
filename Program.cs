@@ -25,7 +25,26 @@ namespace ssbot_6_cs {
         public static List<SuperItem> superItems = new() {
             new() { itemName = "Forerunner's Shelling Focus" },
             new() { itemName = "Voulge Charge Drone Device" },
-            new() { itemName = "Large Shield Battery", useConditions = (BotInstance bot) => { return bot.shieldPercent < 0.7f; } },
+            new() { itemName = "Coordinator Gemini Support Platform" },
+            new() { itemName = "Bunkered Offense Protocol" },
+            new() { itemName = "Armored Deployer Platform Device" },
+            new() { itemName = "Kalthi Capital Repulsion Blast" },
+            new() { itemName = "Inferior Foundaries" },
+            new() { itemName = "Temporal Field Emitter" },
+            new() { itemName = "Chelonic Call" },
+            new() { itemName = "Crystalline Shell" },
+            new() { itemName = "Nanotech Enhancing Beam" },
+            new() { itemName = "Heavy Repair Rejigger Drone Device" },
+            new() { itemName = "Heavy Thunder Drone Device" },
+            new() { itemName = "Skilled Spotter Device" },
+            new() { itemName = "Skilled Sniper Blind Device" },
+            new() { itemName = "Amplified Field Amplification Device", useConditions = (BotInstance bot) => { return bot.energyPercent > 0.5f; }  },
+            new() { itemName = "Captain's Offensive Protocol", useConditions = (BotInstance bot) => { return bot.energyPercent > 0.5f; }   },
+            new() { itemName = "Captain's Aggressive Protocol", useConditions = (BotInstance bot) => { return bot.energyPercent > 0.5f; }   },
+            new() { itemName = "Hull Regeneration", },
+            new() { itemName = "Nest Drone Device" },
+            new() { itemName = "Large Field Hospital", useConditions = (BotInstance bot) => { return bot.shieldPercent < 0.9f; } },
+            new() { itemName = "Large Shield Battery", useConditions = (BotInstance bot) => { return bot.shieldPercent < 0.8f; } },
             new() { itemName = "Wrathful Commander's Fabricated Armada", useConditions = (BotInstance bot) => {
                 return bot.combatai != null && bot.GetSelectedTargetID() == bot.combatai.targetId;
             } }

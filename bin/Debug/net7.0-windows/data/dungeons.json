@@ -32652,7 +32652,47 @@
     "rootGalaxy": "Osier",
     "depth": 4,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Osier 4.986",
+        "mobs": [
+          {
+            "name": "Task failed Successfully",
+            "ship": "Hawk",
+            "level": 3128,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Osier 3.986",
+        "mobs": [
+          {
+            "name": "Wasp",
+            "ship": "Wasp Fighter",
+            "level": 3029,
+            "amount": 16
+          },
+          {
+            "name": "Evader Willow the Wasp the Twisted",
+            "ship": "Loyal Hive",
+            "level": 3037,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Osier 2.986",
+        "mobs": [
+          {
+            "name": "SixpackShakur",
+            "ship": "Decrepit Phoenix",
+            "level": 3325,
+            "amount": 8
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Osier 12.1110",
@@ -32842,16 +32882,16 @@
         "galaxy": "DG Leiber 2.1086A",
         "mobs": [
           {
-            "name": "Eriquili the Lost",
+            "name": "Londandaquet the Corrupt",
             "ship": "Icepick Assassin",
-            "level": 3176,
+            "level": 3173,
             "amount": 8
           },
           {
             "name": "Ice Hunter Missile",
             "ship": "Ice Hunter Shard",
-            "level": 3217,
-            "amount": 4
+            "level": 3173,
+            "amount": 5
           }
         ]
       },

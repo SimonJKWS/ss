@@ -233,7 +233,7 @@
     "id": 32796,
     "name": "Dosar",
     "layer": "EarthForce Space",
-    "ownedBy": "",
+    "ownedBy": null,
     "dangerFactor": 0.3,
     "isInstance": false,
     "isDungeon": false,
@@ -718,7 +718,7 @@
     "id": 40932,
     "name": "Ring",
     "layer": "EarthForce Space",
-    "ownedBy": "",
+    "ownedBy": null,
     "dangerFactor": 0.2,
     "isInstance": false,
     "isDungeon": false,
@@ -1413,7 +1413,7 @@
     "id": 33319,
     "name": "Sol",
     "layer": "EarthForce Space",
-    "ownedBy": "Earthforce",
+    "ownedBy": null,
     "dangerFactor": 0.0,
     "isInstance": false,
     "isDungeon": false,
@@ -78123,7 +78123,7 @@
     "id": 33761,
     "name": "Additional Pylons",
     "layer": "Wild Space",
-    "ownedBy": null,
+    "ownedBy": "Trawlers",
     "dangerFactor": 1.999,
     "isInstance": false,
     "isDungeon": false,
@@ -154015,27 +154015,39 @@
     "wormholeNames": []
   },
   {
-    "id": 0,
+    "id": 152420535,
     "name": "DG Osier 4.986",
-    "layer": "",
+    "layer": "Kalthi Depths",
     "ownedBy": "",
-    "dangerFactor": 0.0,
+    "dangerFactor": 50.809868,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
-    "moons": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Osier",
+        "leadsTo": "Osier"
+      },
+      {
+        "name": "Wormhole to DG Osier 3.986",
+        "leadsTo": "DG Osier 3.986"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 3,
+    "moons": 1,
     "asteroids": 0,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Osier",
+      "Wormhole to DG Osier 3.986"
+    ]
   },
   {
     "id": 152438655,
@@ -167888,6 +167900,99 @@
     "id": 0,
     "name": "DG Misnomer 9.649",
     "layer": "Wild Space",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 152420548,
+    "name": "DG Osier 3.986",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 51.20264,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Osier 4.986",
+        "leadsTo": "DG Osier 4.986"
+      },
+      {
+        "name": "Wormhole to DG Osier 2.986",
+        "leadsTo": "DG Osier 2.986"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 4,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Osier 4.986",
+      "Wormhole to DG Osier 2.986"
+    ]
+  },
+  {
+    "id": 152420561,
+    "name": "DG Osier 2.986",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 51.628822,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Osier 3.986",
+        "leadsTo": "DG Osier 3.986"
+      },
+      {
+        "name": "Wormhole to DG Osier 1.986",
+        "leadsTo": "DG Osier 1.986"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Osier 3.986",
+      "Wormhole to DG Osier 1.986"
+    ]
+  },
+  {
+    "id": 0,
+    "name": "DG Osier 1.986",
+    "layer": "Kalthi Depths",
     "ownedBy": "",
     "dangerFactor": 0.0,
     "isInstance": false,
