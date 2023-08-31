@@ -8,6 +8,7 @@
         public static bool allowCombatMovement = false;
         public static bool fireAtWill;
         public static bool allowLootScooping = false;
+        public static bool useSuperitems = false;
 
         private const float idleDistance = 99999999f;
         private const float combatDistance = 99999999f;
@@ -105,6 +106,15 @@
                 hasLootTarget = bot.ScoopLoot(combatDistance, out moved, true, null, pos);
                 if(hasLootTarget) state = State.Combat;
             }
+
+            if(useSuperitems) {
+                var superitemnames = Program.superItems.Where(item => item.useConditions?.Invoke(bot) ?? true).Select(item => item.itemName).ToArray();
+                var availableSuperitem = bot.inventory.GetItemNoCooldown(superitemnames);
+                if(availableSuperitem != null) {
+                    bot.inventory.UseItem(availableSuperitem);
+                }
+            }
+
             if(bot.combatai != null) bot.combatai.targetMode = CombatAI.TargetMode.Nearest;
             switch(bot.botSettings.squadRole) {
                 case Role.None:
