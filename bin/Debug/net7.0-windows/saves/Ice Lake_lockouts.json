@@ -1,39 +1,9 @@
 {
   "list": [
     {
-      "lockoutGalaxy": "DG Iroquois 2.949C",
-      "lockoutStart": 1693002025259,
-      "lockoutTime": 2403000000
-    },
-    {
-      "lockoutGalaxy": "DG Ral X 2.847B",
-      "lockoutStart": 1693048805734,
-      "lockoutTime": 2904000000
-    },
-    {
-      "lockoutGalaxy": "DG Paross 5.783B",
-      "lockoutStart": 1693052855372,
-      "lockoutTime": 2813000000
-    },
-    {
-      "lockoutGalaxy": "DG Paross 5.783A",
-      "lockoutStart": 1693053073696,
-      "lockoutTime": 1700000000
-    },
-    {
-      "lockoutGalaxy": "DG Voldi 3.739B",
-      "lockoutStart": 1693068429644,
-      "lockoutTime": 3600000000
-    },
-    {
-      "lockoutGalaxy": "DG Voldi 4.739A",
-      "lockoutStart": 1693070173562,
-      "lockoutTime": 2766000000
-    },
-    {
-      "lockoutGalaxy": "DG Voldi 3.936A",
-      "lockoutStart": 1693072120970,
-      "lockoutTime": 2530000000
+      "lockoutGalaxy": "The Plat",
+      "lockoutStart": 1693361528210,
+      "lockoutTime": 10072000
     }
   ]
 }

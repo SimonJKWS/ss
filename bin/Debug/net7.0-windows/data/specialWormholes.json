@@ -126,5 +126,17 @@
   {
     "name": "Wormhole to Akhara Katur",
     "leadsTo": "Akhara Gupta"
+  },
+  {
+    "name": "Wormhole to Earthforce Perilous Outpost",
+    "leadsTo": "Planck's Plank"
+  },
+  {
+    "name": "Rift to Mechanical Hound",
+    "leadsTo": "The Platform of Prejudice"
+  },
+  {
+    "name": "Rift to Twisted Eyeballs",
+    "leadsTo": "Twisted Earth"
   }
 ]

@@ -1035,7 +1035,7 @@ namespace ssbot_6_cs {
                             mtxDumpLoots = false;
                             return false;
                         }
-                        var posY = indexOfAll * 14 + 5;
+                        var posY = indexOfAll * 13 + 5;
                         pos = memory.ReadVector2Int(memory.itemOptionsPosition);
                         pos += new Vector2(10, posY);
                         pos *= Program.GetDPIScaling();

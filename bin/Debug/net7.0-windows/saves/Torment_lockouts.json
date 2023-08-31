@@ -1,3 +1,14 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "The Plat",
+      "lockoutStart": 1693361528210,
+      "lockoutTime": 10072000
+    },
+    {
+      "lockoutGalaxy": "The Platform of Prejudice",
+      "lockoutStart": 1693364362427,
+      "lockoutTime": 7531000
+    }
+  ]
 }

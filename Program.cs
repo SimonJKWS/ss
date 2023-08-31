@@ -35,7 +35,7 @@ namespace ssbot_6_cs {
             "Advanced Red Photon Asteroid Drill", "Capital Armageddon Laser Core", "Capital Armageddon Laser Prototype", "Hermes Fire Starter"
         };
         public static readonly string[] FighterNames = new string[] {
-            "Qokuji'qii", "Panther Kitten Fighter", "Delquad Spawn", "Cerberus Fighter", "Honey Striker", "Twisted Striker", 
+            "Ayudhin Fighter",  "Nightfury Hatchling", "Pax Cosmologica Fighter",  "Kidd's Henchman",  "Hawk Hatchling", "Harrier Hatchling", "Zeus Chair", "Qokuji'qii", "Panther Kitten Fighter", "Delquad Spawn", "Cerberus Fighter", "Honey Striker", "Twisted Striker" 
         };
         public static readonly DPSSuperitem[] DPSSuperitems = new DPSSuperitem[] {
             new(){ name = "Mini Mass Driver Device", mustFaceTarget = true },
