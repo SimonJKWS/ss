@@ -138,5 +138,17 @@
   {
     "name": "Rift to Twisted Eyeballs",
     "leadsTo": "Twisted Earth"
+  },
+  {
+    "name": "Wormhole to Alula Borealis",
+    "leadsTo": "Black Depths"
+  },
+  {
+    "name": "Wormhole to Ruined Sanctuary",
+    "leadsTo": "Fallen Flames"
+  },
+  {
+    "name": "Wormhole to Ruined Sanctuary",
+    "leadsTo": "Fallen Minefields"
   }
 ]

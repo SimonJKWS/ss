@@ -33,11 +33,11 @@ namespace ssbot_6_cs {
             new() { itemName = "Temporal Field Emitter" },
             new() { itemName = "Chelonic Call" },
             new() { itemName = "Crystalline Shell" },
-            new() { itemName = "Nanotech Enhancing Beam" },
+            //new() { itemName = "Nanotech Enhancing Beam" },
             new() { itemName = "Heavy Repair Rejigger Drone Device" },
             new() { itemName = "Heavy Thunder Drone Device" },
             new() { itemName = "Skilled Spotter Device" },
-            new() { itemName = "Skilled Sniper Blind Device" },
+            //new() { itemName = "Skilled Sniper Blind Device" },
             new() { itemName = "Amplified Field Amplification Device", useConditions = (BotInstance bot) => { return bot.energyPercent > 0.5f; }  },
             new() { itemName = "Captain's Offensive Protocol", useConditions = (BotInstance bot) => { return bot.energyPercent > 0.5f; }   },
             new() { itemName = "Captain's Aggressive Protocol", useConditions = (BotInstance bot) => { return bot.energyPercent > 0.5f; }   },
@@ -45,9 +45,9 @@ namespace ssbot_6_cs {
             new() { itemName = "Nest Drone Device" },
             new() { itemName = "Large Field Hospital", useConditions = (BotInstance bot) => { return bot.shieldPercent < 0.9f; } },
             new() { itemName = "Large Shield Battery", useConditions = (BotInstance bot) => { return bot.shieldPercent < 0.8f; } },
-            new() { itemName = "Wrathful Commander's Fabricated Armada", useConditions = (BotInstance bot) => {
-                return bot.combatai != null && bot.GetSelectedTargetID() == bot.combatai.targetId;
-            } }
+            new() { itemName = "Wrathful Commander's Fabricated Armada" }, //useConditions = (BotInstance bot) => {
+                //return bot.combatai != null && bot.GetSelectedTargetID() == bot.combatai.targetId;
+            //} }
         };
         public const string EarthforceLayerName = "EarthForce Space";
         public static readonly string[] P2PLayers = new string[] { 
@@ -76,7 +76,7 @@ namespace ssbot_6_cs {
 
         // Prospecting (Temp: "Perilous Space", "Kalthi Depths", "Subspace Dimension"
         public static readonly string[] ProspectableLayers = new string[] { 
-            "Earthforce Space", "Wild Space",
+            "EarthForce Space", "Wild Space",
         };
 
         public static readonly string[] SystemScanners = new string[] { "EDVAC Intensive Prospecting Scanner" };

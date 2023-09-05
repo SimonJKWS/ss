@@ -30286,7 +30286,141 @@
     "rootGalaxy": "Zaphod's Star",
     "depth": 10,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Zaphod's Star 10.1073",
+        "mobs": [
+          {
+            "name": "CAFEBABE",
+            "ship": "Roc",
+            "level": 3225,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Zaphod's Star 9.1073",
+        "mobs": [
+          {
+            "name": "Procyon",
+            "ship": "Stellation",
+            "level": 2873,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Zaphod's Star 8.1073",
+        "mobs": [
+          {
+            "name": "ceteris paribus",
+            "ship": "Roc",
+            "level": 3226,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Zaphod's Star 7.1073",
+        "mobs": [
+          {
+            "name": "no more viruses",
+            "ship": "Omega BattleStation",
+            "level": 2925,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Zaphod's Star 6.1073",
+        "mobs": [
+          {
+            "name": "False Guru",
+            "ship": "Hawk",
+            "level": 3131,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Zaphod's Star 2.1073A",
+        "mobs": [
+          {
+            "name": "Liparfanet the Lost",
+            "ship": "Icepick Assassin",
+            "level": 3176,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Zaphod's Star 1.1073A",
+        "mobs": [
+          {
+            "name": "lurching lemon",
+            "ship": "Frail Glaucopennia",
+            "level": 3336,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Zaphod's Star 0.1073A",
+        "mobs": [
+          {
+            "name": "yearOFhipster",
+            "ship": "Roc",
+            "level": 3239,
+            "amount": 8
+          },
+          {
+            "name": "WhoIsThere?",
+            "ship": "Badger Queen",
+            "level": 3960,
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Zaphod's Star 2.1073B",
+        "mobs": [
+          {
+            "name": "0.5535",
+            "ship": "Hawk",
+            "level": 3144,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Zaphod's Star 1.1073B",
+        "mobs": [
+          {
+            "name": "Liparfanet the Socialist",
+            "ship": "Icepick Assassin",
+            "level": 3192,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Zaphod's Star 0.1073B",
+        "mobs": [
+          {
+            "name": "Loves Milk in Bags",
+            "ship": "Conclusion",
+            "level": 3210,
+            "amount": 8
+          },
+          {
+            "name": "Clar Innis",
+            "ship": "Badger Queen",
+            "level": 3992,
+            "amount": 1
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Fast Fortune 16.983",
@@ -32691,6 +32825,34 @@
             "amount": 8
           }
         ]
+      },
+      {
+        "galaxy": "DG Osier 1.986",
+        "mobs": [
+          {
+            "name": "?",
+            "ship": "Hawk",
+            "level": 3126,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Osier 0.986",
+        "mobs": [
+          {
+            "name": "stringCheezeTheory",
+            "ship": "Crystal Shard",
+            "level": 3731,
+            "amount": 1
+          },
+          {
+            "name": "Charlie Horse",
+            "ship": "Omega BattleStation",
+            "level": 2915,
+            "amount": 8
+          }
+        ]
       }
     ]
   },
@@ -33565,7 +33727,198 @@
     "rootGalaxy": "Skeet",
     "depth": 13,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Skeet 13.1129",
+        "mobs": [
+          {
+            "name": "faded scar",
+            "ship": "Decrepit Phoenix",
+            "level": 3315,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Skeet 2.1129A",
+        "mobs": [
+          {
+            "name": "head honcho",
+            "ship": "Frail Glaucopennia",
+            "level": 3336,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Skeet 1.1129A",
+        "mobs": [
+          {
+            "name": "SpeechTherapy",
+            "ship": "Conclusion",
+            "level": 3205,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Skeet 0.1129A",
+        "mobs": [
+          {
+            "name": "Number 2",
+            "ship": "Lucerne",
+            "level": 3802,
+            "amount": 1
+          },
+          {
+            "name": "Vice",
+            "ship": "Delquadrakimdan",
+            "level": 2823,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Skeet 9.1129B",
+        "mobs": [
+          {
+            "name": "Atari-Connect",
+            "ship": "Delquadrakimdan",
+            "level": 2833,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Skeet 5.1129C",
+        "mobs": [
+          {
+            "name": "1gun1hart",
+            "ship": "Red Wattage",
+            "level": 2912,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Skeet 4.1129C",
+        "mobs": [
+          {
+            "name": "Lethal f34r my buzz the Vengeful",
+            "ship": "Loyal Hive",
+            "level": 3020,
+            "amount": 8
+          },
+          {
+            "name": "Wasp",
+            "ship": "Wasp Fighter",
+            "level": 3031,
+            "amount": 22
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Skeet 3.1129C",
+        "mobs": [
+          {
+            "name": "Rows",
+            "ship": "Delquadrakimdan",
+            "level": 2845,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Skeet 2.1129C",
+        "mobs": [
+          {
+            "name": "0.5535",
+            "ship": "Omega BattleStation",
+            "level": 2929,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Skeet 1.1129C",
+        "mobs": [
+          {
+            "name": "Siouxpersizeme",
+            "ship": "Delquadrakimdan",
+            "level": 2823,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Skeet 0.1129C",
+        "mobs": [
+          {
+            "name": "Tractor Repo Tank",
+            "ship": "Badger Queen",
+            "level": 3955,
+            "amount": 1
+          },
+          {
+            "name": "Deadly Buzzing in the Vegetarian",
+            "ship": "Loyal Hive",
+            "level": 3036,
+            "amount": 8
+          },
+          {
+            "name": "Wasp",
+            "ship": "Wasp Fighter",
+            "level": 3000,
+            "amount": 14
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Skeet 2.1129B",
+        "mobs": [
+          {
+            "name": "Whim Worshipping I Bee Hive the Lost",
+            "ship": "Loyal Hive",
+            "level": 3015,
+            "amount": 8
+          },
+          {
+            "name": "Wasp",
+            "ship": "Wasp Fighter",
+            "level": 3010,
+            "amount": 48
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Skeet 1.1129B",
+        "mobs": [
+          {
+            "name": "CrustBurnedUnder",
+            "ship": "Decrepit Phoenix",
+            "level": 3333,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Skeet 0.1129B",
+        "mobs": [
+          {
+            "name": "Fatal Conceit",
+            "ship": "Crystal Shard",
+            "level": 3723,
+            "amount": 1
+          },
+          {
+            "name": "The Senior Notebooks",
+            "ship": "Hawk",
+            "level": 3121,
+            "amount": 8
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG DDO 53 11.699",
@@ -34374,6 +34727,34 @@
     "name": "DG Misnomer 9.649",
     "rootGalaxy": "Misnomer",
     "depth": 9,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Orchestral 6.566",
+    "rootGalaxy": "Orchestral",
+    "depth": 6,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Cephalus 9.989",
+    "rootGalaxy": "Cephalus",
+    "depth": 9,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Seyfert 11.1009",
+    "rootGalaxy": "Seyfert",
+    "depth": 11,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG New Greenland 16.978",
+    "rootGalaxy": "New Greenland",
+    "depth": 16,
     "isFullyExplored": false,
     "levels": []
   }
