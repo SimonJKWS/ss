@@ -33,6 +33,8 @@ namespace ssbot_6_cs {
             new() { itemName = "Temporal Field Emitter" },
             new() { itemName = "Chelonic Call" },
             new() { itemName = "Crystalline Shell" },
+            new() { itemName = "Fallen Shelling Focus" },
+            new() { itemName = "Ruined Shujaa Cannon" },
             //new() { itemName = "Nanotech Enhancing Beam" },
             new() { itemName = "Heavy Repair Rejigger Drone Device" },
             new() { itemName = "Heavy Thunder Drone Device" },
@@ -41,11 +43,11 @@ namespace ssbot_6_cs {
             new() { itemName = "Amplified Field Amplification Device", useConditions = (BotInstance bot) => { return bot.energyPercent > 0.5f; }  },
             new() { itemName = "Captain's Offensive Protocol", useConditions = (BotInstance bot) => { return bot.energyPercent > 0.5f; }   },
             new() { itemName = "Captain's Aggressive Protocol", useConditions = (BotInstance bot) => { return bot.energyPercent > 0.5f; }   },
-            new() { itemName = "Hull Regeneration", },
-            new() { itemName = "Nest Drone Device" },
+            //new() { itemName = "Hull Regeneration", },
+            //new() { itemName = "Nest Drone Device" },
             new() { itemName = "Large Field Hospital", useConditions = (BotInstance bot) => { return bot.shieldPercent < 0.9f; } },
             new() { itemName = "Large Shield Battery", useConditions = (BotInstance bot) => { return bot.shieldPercent < 0.8f; } },
-            new() { itemName = "Wrathful Commander's Fabricated Armada" }, //useConditions = (BotInstance bot) => {
+            //new() { itemName = "Wrathful Commander's Fabricated Armada" }, //useConditions = (BotInstance bot) => {
                 //return bot.combatai != null && bot.GetSelectedTargetID() == bot.combatai.targetId;
             //} }
         };
@@ -59,7 +61,7 @@ namespace ssbot_6_cs {
             "Advanced Red Photon Asteroid Drill", "Capital Armageddon Laser Core", "Capital Armageddon Laser Prototype", "Hermes Fire Starter"
         };
         public static readonly string[] FighterNames = new string[] {
-            "Ayudhin Fighter",  "Nightfury Hatchling", "Pax Cosmologica Fighter",  "Kidd's Henchman",  "Hawk Hatchling", "Harrier Hatchling", "Zeus Chair", "Qokuji'qii", "Panther Kitten Fighter", "Delquad Spawn", "Cerberus Fighter", "Honey Striker", "Twisted Striker" 
+            "Delquad Spawn", "Ayudhin Fighter",  "Nightfury Hatchling", "Pax Cosmologica Fighter",  "Kidd's Henchman",  "Hawk Hatchling", "Harrier Hatchling", "Zeus Chair", "Qokuji'qii", "Panther Kitten Fighter", "Cerberus Fighter", "Honey Striker", "Twisted Striker" 
         };
         public static readonly string[] TorchNames = new string[] { "Radish Torch", "Twisted Torch", "Nectar Torch" };
         public static readonly string[] DPEAuraNames = new string[] { "Commander's Enlightenment" };
@@ -71,8 +73,8 @@ namespace ssbot_6_cs {
         public static readonly string[] AfterburnerTweakGenNames = new string[] { "Oilheart's Best Supersonic Afterburner" };
         public static readonly string[] ElecTractors = new string[] { "Twisted Energizing Plasma Beam", "Zeus' Energizing Beam" };
         public static readonly string[] PullTractors = new string[] { "Flaming Snow Reign" };
-        public static readonly string[] MissileNames = new string[] { "Ksaravis'ayu", "Large MIRV Rocket" };
-        public static readonly string[] MissileCrateNames = new string[] { "Ksaravis'ayu Pod", "Ammo Crate - Large MIRV Rocket" };
+        public static readonly string[] MissileNames = new string[] { "Visphotakapad Ksaravis'ayu", "Ksaravis'ayu", "Large MIRV Rocket", "Large Paxian Missile", "Medium Paxian Missile", "Large Disintergrator Missile" };
+        public static readonly string[] MissileCrateNames = new string[] { "Visphotakapad Ksaravis'ayu Pod", "Ksaravis'ayu Pod", "Ammo Crate - Large MIRV Rocket", "Ammo Crate - Large Paxian Missile", "Ammo Crate - Medium Paxian Missile", "Ammo Crate - Large Disintergrator Missile" };
 
         // Prospecting (Temp: "Perilous Space", "Kalthi Depths", "Subspace Dimension"
         public static readonly string[] ProspectableLayers = new string[] { 
@@ -165,6 +167,7 @@ namespace ssbot_6_cs {
                         if(leader == null) {
                             Program.LogSpecial("Leader not found");
                             goto ret;
+                            
                         }
                         lock(Program.bots) {
                             foreach(var bot in Program.bots) {

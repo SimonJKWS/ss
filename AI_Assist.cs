@@ -182,14 +182,19 @@
                         if(bestWeaponInRange == null) bestWeaponInRange = highestRangeWeapon;
 
                         bot.SelectTarget(ref entity);
-                        if(!bot.IsAutopilotOn()) {
-                            if(distance > bestWeapon.range * 99999f) {
+                        if (!bot.IsAutopilotOn())
+                        {
+                            if (distance > bestWeapon.range * 9999999f)
+                            {
                                 bot.Autopilot(ref entity);
                                 moved = true;
-                            } else {
+                            }
+                            else
+                            {
                                 bot.StopShip();
                                 bot.RotateTowards(ref entity);
                                 moved = true;
+
                             }
                         }
 
