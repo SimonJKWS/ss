@@ -259,6 +259,21 @@ registersymbol(ap_SelectedWeaponID)
 define(_SelectedWeaponID, "Star Sonata.exe"+6B5EA8)
 registersymbol(_SelectedWeaponID)
 
+// ===== ClientFocus
+// AOB
+alloc(_scan18, 4)
+registersymbol(_scan18)
+aobscan(_aobresult18, 0F 94 05 ?? ?? ?? ?? 80)
+_scan18:
+readMem(_aobresult18+3, 4)
+
+define(ap_ClientFocus, _scan18)
+registersymbol(ap_ClientFocus)
+
+// ADDRESS
+define(_ClientFocus, "Star Sonata.exe"+6887FC)
+registersymbol(_ClientFocus)
+
 // ===== Offsets =====
 // === Ship
 define(OFF_ID,0x1C)
@@ -491,6 +506,14 @@ unregistersymbol(_playerBase)
           <Offsets>
             <Offset>0</Offset>
           </Offsets>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>7956</ID>
+          <Description>"ClientFocus (nop address)"</Description>
+          <ShowAsHex>1</ShowAsHex>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>ap_ClientFocus</Address>
         </CheatEntry>
       </CheatEntries>
     </CheatEntry>
@@ -2226,6 +2249,13 @@ unregistersymbol(_playerBase)
       <GroupHeader>1</GroupHeader>
       <Address/>
       <CheatEntries>
+        <CheatEntry>
+          <ID>7951</ID>
+          <Description>"ClientFocus"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>Byte</VariableType>
+          <Address>"Star Sonata.exe"+6887FC</Address>
+        </CheatEntry>
         <CheatEntry>
           <ID>4863</ID>
           <Description>"Radar On/Off"</Description>
@@ -23478,4 +23508,21 @@ unregistersymbol(_playerBase)
   </Structures>
   <Comments>Info about this table:
 </Comments>
+  <DisassemblerComments>
+    <DisassemblerComment>
+      <Address>"textinputframework.dll"+9CCFD</Address>
+      <Comment>1
+</Comment>
+    </DisassemblerComment>
+    <DisassemblerComment>
+      <Address>"textinputframework.dll"+9CD17</Address>
+      <Comment>1
+</Comment>
+    </DisassemblerComment>
+    <DisassemblerComment>
+      <Address>"textinputframework.dll"+9CD7C</Address>
+      <Comment>1
+</Comment>
+    </DisassemblerComment>
+  </DisassemblerComments>
 </CheatTable>
