@@ -29,49 +29,49 @@ namespace ssbot_6_cs {
         }
 
         #region POINTERS and OFFSETS
-        public const int GUI_BASE = 0x006B5D48;
-        public const int INVENTORY_WINDOW_BASE = 0x0070D1C4;
+        public const int GUI_BASE = 0x006B4DC8;
+        public const int INVENTORY_WINDOW_BASE = 0x0070C1E4;
         // == Main ==
-        public MemoryAddress playerData = new(0x6B5E58, 0x0);
-        public MemoryAddress credits = new(0x6B5EC0, 0x0);
-        public MemoryAddress renderState = new(0x6B5CD0, 0x0);
-        public MemoryAddress isDocked = new(0x708FFC, 0x0);
-        public MemoryAddress dockedAt = new(0x006887F4, new List<int> { 0x0, 0x8, 0x4, 0x9C }, 0x0);
+        public MemoryAddress playerData = new(0x6B4E90, 0x0);
+        public MemoryAddress credits = new(0x6B4F10, 0x0);
+        public MemoryAddress renderState = new(0x6B4D24, 0x0);
+        public MemoryAddress isDocked = new(0x70803C, 0x0);
+        public MemoryAddress dockedAt = new(0x006877F4, new List<int> { 0x0, 0x8, 0x4, 0x9C }, 0x0);
         public MemoryAddress guiStart = new(GUI_BASE, new List<int> { 0x38, 0x20 }, 0x0);
         public MemoryAddress gui2Start = new(GUI_BASE, new List<int> { 0x40, 0x8, 0x14 }, 0x0);
-        public MemoryAddress isLoggedOn = new(0x709014, 0x0);
+        public MemoryAddress isLoggedOn = new(0x708054, 0x0);
         public MemoryAddress isCharacterSelected = new(0x70D248, 0x0);
-        public MemoryAddress selectedCharacter = new(0x68890C, 0x0);
-        public MemoryAddress isp2p = new(0x70D14C, 0x0);
+        public MemoryAddress selectedCharacter = new(0x68790C, 0x0);
+        public MemoryAddress isp2p = new(0x70C186, 0x0);
         // == Objects ==
-        public MemoryAddress object_list_first = new(0x77EA60, 0x0);
-        public MemoryAddress object_list_last = new(0x77EA60 + 0x4, 0x0);
+        public MemoryAddress object_list_first = new(0x79DAC4, 0x0);
+        public MemoryAddress object_list_last = new(0x79DAC4 + 0x4, 0x0);
         // == Target ==
-        public MemoryAddress selectedTarget1 = new(0x6B5ED8, 0x0);
-        public MemoryAddress selectedTarget2 = new(0x6B5ED8, 0x0);
+        public MemoryAddress selectedTarget1 = new(0x6B4F28, 0x0);
+        public MemoryAddress selectedTarget2 = new(0x6B4F28, 0x0);
         // == Weapon ==
         public MemoryAddress selectedWeaponRange = new(GUI_BASE, new List<int> { 0x38, 0x4, 0x0, 0x4, 0x20, 0xC, 0xC, 0x640 }, 0x0);
-        public MemoryAddress selectedWeaponID = new(0x6B5EA8, 0x0);
+        public MemoryAddress selectedWeaponID = new(0x6B4EF4, 0x0);
         // == Autopilot ==
-        public MemoryAddress autopilotOn = new(0x6B5E48, 0x0);
-        public MemoryAddress autopilotPosX = new(0x793BF4 + 0x0, 0x0);
-        public MemoryAddress autopilotPosY = new(0x793BF4 - 0x4, 0x0);
-        public MemoryAddress autopilotTargetEntityID = new(0x793BF4 - 0x8, 0x0);
+        public MemoryAddress autopilotOn = new(0x6B4EB0, 0x0);
+        public MemoryAddress autopilotPosX = new(0x7B2BF8 + 0x0, 0x0);
+        public MemoryAddress autopilotPosY = new(0x7B2BF8 - 0x4, 0x0);
+        public MemoryAddress autopilotTargetEntityID = new(0x7B2BF8 - 0x8, 0x0);
         // == Input ==
-        public MemoryAddress hotkey0itemID1 = new(0x70D224, new List<int> { 0x4, 0, 0x8, 0, 0x18 }, 0x0);
-        public MemoryAddress hotkey0itemID2 = new(0x70D224, new List<int> { 0x4, 0, 0x8, 0, 0x14 }, 0x0);
-        public MemoryAddress input_spacebar = new(0x6B5F00, 0x0);
-        public MemoryAddress input_shipStopped = new(0x793B3D, 0x0);
-        public MemoryAddress loginInput = new(0x006B5D64, new List<int> { 0x40, 0x0, 0x0, 0x4, 0x1C, 0x1CC }, 0x0);
+        public MemoryAddress hotkey0itemID1 = new(0x70C254, new List<int> { 0x4, 0, 0x8, 0, 0x18 }, 0x0);
+        public MemoryAddress hotkey0itemID2 = new(0x70C254, new List<int> { 0x4, 0, 0x8, 0, 0x14 }, 0x0);
+        public MemoryAddress input_spacebar = new(0x6B4F40, 0x0);
+        public MemoryAddress input_shipStopped = new(0x6B4F56, 0x0);
+        public MemoryAddress loginInput = new(0x006B4D50, new List<int> { 0x40, 0x0, 0x0, 0x4, 0x1C, 0x1CC }, 0x0);
         // == Chat ==
         public MemoryAddress chatMessageListBegin = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x8, 0xC, 0, 0x570, 0x10 }, 0);
         public MemoryAddress chatMessageListEnd = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x8, 0xC, 0, 0x570, 0x14 }, 0);
         public MemoryAddress chatInput = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x8, 0xC, 0, 0x57C, 0 }, 0);
-        public MemoryAddress chatTabs = new(0x006B5D7C, new List<int> { 0x0 }, 0x0); // also named "chat base"
+        public MemoryAddress chatTabs = new(0x006B4D4C, new List<int> { 0x0 }, 0x0); // also named "chat base"
         // == Location ==
-        public MemoryAddress currentSystemID = new(0x70D130, 0x0);
-        public MemoryAddress currentSystemName = new(0x70D134, 0x0);
-        public MemoryAddress currentSystemDF = new(0x70D160, 0x0);
+        public MemoryAddress currentSystemID = new(0x70C150, 0x0);
+        public MemoryAddress currentSystemName = new(0x70C154, 0x0);
+        public MemoryAddress currentSystemDF = new(0x70C180, 0x0);
         public MemoryAddress currentSystemLayer = new(GUI_BASE, new List<int> { 0x38, 0x0, 0x20, 0x24, 0xC, 0x8, 0xC, 0x28, 0x608, 0x0 }, 0x9C);
         // == GUI ==
         public MemoryAddress inventoryWindowPosition = new(INVENTORY_WINDOW_BASE, new List<int> { 0x48, 0x0, 0x8, 0xC, 0x38 }, 0x0);

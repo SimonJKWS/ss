@@ -10085,16 +10085,16 @@
         "galaxy": "DG Kornbluth 1.165A",
         "mobs": [
           {
-            "name": "S.B. Lapis Lazuli",
+            "name": "S.B. Polywhirl",
             "ship": "Space Blue Gamma",
-            "level": 520,
+            "level": 535,
             "amount": 5
           },
           {
             "name": "Space Blue Alpha Prototype Fighter",
             "ship": "Space Blue Alpha Fighter Hull",
-            "level": 515,
-            "amount": 2
+            "level": 546,
+            "amount": 3
           }
         ]
       },
@@ -15536,15 +15536,21 @@
         "galaxy": "DG Feather Duster 0.20A",
         "mobs": [
           {
-            "name": "Wrinkley Old Wizened Walnut",
+            "name": "I'm just Nutty about you!",
             "ship": "Equanimity",
-            "level": 409,
+            "level": 359,
             "amount": 7
           },
           {
             "name": "Black Bart",
             "ship": "Dark Freighter",
-            "level": 2224,
+            "level": 2219,
+            "amount": 1
+          },
+          {
+            "name": "Dark Fighter Defender",
+            "ship": "Dark Fighter",
+            "level": 2219,
             "amount": 1
           }
         ]
