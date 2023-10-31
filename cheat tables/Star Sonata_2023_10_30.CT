@@ -2254,7 +2254,7 @@ unregistersymbol(_playerBase)
           <Description>"ClientFocus"</Description>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>Byte</VariableType>
-          <Address>"Star Sonata.exe"+6887FC</Address>
+          <Address>_ClientFocus</Address>
         </CheatEntry>
         <CheatEntry>
           <ID>4863</ID>
@@ -2519,6 +2519,13 @@ unregistersymbol(_playerBase)
           </Offsets>
         </CheatEntry>
       </CheatEntries>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>7969</ID>
+      <Description>"ClientFocus &lt;&lt; Access (Sete byte Ptr Instruction)"</Description>
+      <ShowAsSigned>0</ShowAsSigned>
+      <VariableType>Byte</VariableType>
+      <Address>_ClientFocus</Address>
     </CheatEntry>
   </CheatEntries>
   <CheatCodes>
