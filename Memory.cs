@@ -35,6 +35,7 @@ namespace ssbot_6_cs {
         public MemoryAddress playerData = new(0x6B4E90, 0x0);
         public MemoryAddress credits = new(0x6B4F10, 0x0);
         public MemoryAddress renderState = new(0x6B4D24, 0x0);
+        public MemoryAddress clientFocused = new(0x6877FC, 0x0);
         public MemoryAddress isDocked = new(0x70803C, 0x0);
         public MemoryAddress dockedAt = new(0x006877F4, new List<int> { 0x0, 0x8, 0x4, 0x9C }, 0x0);
         public MemoryAddress guiStart = new(GUI_BASE, new List<int> { 0x38, 0x20 }, 0x0);
@@ -144,6 +145,7 @@ namespace ssbot_6_cs {
             playerData.ResolveAddress(this);
             credits.ResolveAddress(this);
             renderState.ResolveAddress(this);
+            clientFocused.ResolveAddress(this);
             isDocked.ResolveAddress(this);
             dockedAt.ResolveAddress(this);
             guiStart.ResolveAddress(this);

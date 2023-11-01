@@ -192,6 +192,7 @@ namespace ssbot_6_cs {
 
                 var addr = memory.AoBScan("0F 94 05 ?? ?? ?? ?? 80 3D");
                 memory.Write<byte>(0x70, addr);
+                memory.Write<byte>(1, memory.clientFocused);
                 //Log($"AoBScan: {addr:X}");
             } catch(System.Exception e) {
                 LogError(e.Message);
