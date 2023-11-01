@@ -225,7 +225,7 @@ namespace ssbot_6_cs {
                 ReadProcessMemory(process.Handle, address, buffer, patternLength, out _);
 
                 if(CompareByteArrays(buffer, pattern, mask)) {
-                    Program.Log($"Found pattern at: 0x{address.ToInt64():X} and bytes are: {BitConverter.ToString(buffer)}");
+                    //Program.Log($"Found pattern at: 0x{address.ToInt64():X} and bytes are: {BitConverter.ToString(buffer)}");
                     return (nint)address;
                 }
             }
@@ -249,18 +249,6 @@ namespace ssbot_6_cs {
                 }
             }
 
-            //for(int i = 0; i < hexPattern.Length; i += 3) {
-            //    if(hexPattern.Substring(i, 2) == "??") {
-            //        pattern[i / 2] = 0x00;
-            //        mask[i / 2] = 0xFF;
-            //    } else {
-            //        var s = "0x" + hexPattern.Substring(i, 2);
-            //        Program.Log(s);
-            //        pattern[i / 2] = Convert.ToByte(s, 16);
-            //        mask[i / 2] = 0x00;
-            //    }
-            //}
-
             return (pattern, mask);
         }
         static bool CompareByteArrays(byte[] a, byte[] b, byte[] mask) {
@@ -273,9 +261,9 @@ namespace ssbot_6_cs {
             }
 
             // log bytes
-            Program.Log($"Bytes: {BitConverter.ToString(a)}");
-            Program.Log($"Bytes2: {BitConverter.ToString(b)}");
-            Program.Log($"mask: {BitConverter.ToString(mask)}");
+            //Program.Log($"Bytes: {BitConverter.ToString(a)}");
+            //Program.Log($"Bytes2: {BitConverter.ToString(b)}");
+            //Program.Log($"mask: {BitConverter.ToString(mask)}");
 
             return true;
         }

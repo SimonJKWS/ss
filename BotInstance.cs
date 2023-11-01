@@ -191,7 +191,8 @@ namespace ssbot_6_cs {
                     thread.Start();
 
                 var addr = memory.AoBScan("0F 94 05 ?? ?? ?? ?? 80 3D");
-                Log($"AoBScan: {addr:X}");
+                memory.Write<byte>(0x70, addr);
+                //Log($"AoBScan: {addr:X}");
             } catch(System.Exception e) {
                 LogError(e.Message);
             }
