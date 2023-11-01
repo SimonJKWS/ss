@@ -210,6 +210,76 @@ namespace ssbot_6_cs {
                 }
             }
         }
+        public nint AoBScan(string strPattern) {
+            var process = Process.GetProcessById((int)processId);
+            IntPtr baseAddress = process.MainModule.BaseAddress;
+            IntPtr endAddress = IntPtr.Add(baseAddress, (int)process.MainModule.ModuleMemorySize);
+
+            (byte[] pattern, byte[] mask) = ParsePatternWithMask(strPattern);
+            uint patternLength = (uint)pattern.Length;
+
+            byte[] buffer = new byte[patternLength];
+
+            for(IntPtr address = baseAddress; address.ToInt64() < endAddress.ToInt64() - patternLength; address = IntPtr.Add(address, 1)) {
+                process.Refresh();
+                ReadProcessMemory(process.Handle, address, buffer, patternLength, out _);
+
+                if(CompareByteArrays(buffer, pattern, mask)) {
+                    Program.Log($"Found pattern at: 0x{address.ToInt64():X} and bytes are: {BitConverter.ToString(buffer)}");
+                    return (nint)address;
+                }
+            }
+            return 0;
+        }
+
+        static (byte[] pattern, byte[] mask) ParsePatternWithMask(string hexPattern) {
+            var parts = hexPattern.Split(' ');
+            byte[] pattern = new byte[parts.Length];
+            byte[] mask = new byte[parts.Length];
+
+
+            for(int i = 0; i < parts.Length; i++) {
+                if(parts[i] == "??") {
+                    pattern[i] = 0x00;
+                    mask[i] = 0xFF;
+                } else {
+                    var s = "0x" + parts[i];
+                    pattern[i] = Convert.ToByte(s, 16);
+                    mask[i] = 0x00;
+                }
+            }
+
+            //for(int i = 0; i < hexPattern.Length; i += 3) {
+            //    if(hexPattern.Substring(i, 2) == "??") {
+            //        pattern[i / 2] = 0x00;
+            //        mask[i / 2] = 0xFF;
+            //    } else {
+            //        var s = "0x" + hexPattern.Substring(i, 2);
+            //        Program.Log(s);
+            //        pattern[i / 2] = Convert.ToByte(s, 16);
+            //        mask[i / 2] = 0x00;
+            //    }
+            //}
+
+            return (pattern, mask);
+        }
+        static bool CompareByteArrays(byte[] a, byte[] b, byte[] mask) {
+            if(a.Length != b.Length || a.Length != mask.Length)
+                return false;
+
+            for(int i = 0; i < a.Length; i++) {
+                if(mask[i] == 0x00 && a[i] != b[i])
+                    return false;
+            }
+
+            // log bytes
+            Program.Log($"Bytes: {BitConverter.ToString(a)}");
+            Program.Log($"Bytes2: {BitConverter.ToString(b)}");
+            Program.Log($"mask: {BitConverter.ToString(mask)}");
+
+            return true;
+        }
+
         public void ReadMemoryChunk(nint address, ref byte[] receiver, out int bytesRead) {
             ReadProcessMemory(hProcess, address, receiver, (uint)receiver.Length, out bytesRead);
         }

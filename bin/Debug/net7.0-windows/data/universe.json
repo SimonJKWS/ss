@@ -758,7 +758,7 @@
     "id": 32772,
     "name": "Kasar",
     "layer": "EarthForce Space",
-    "ownedBy": "Earthforce",
+    "ownedBy": null,
     "dangerFactor": 0.0,
     "isInstance": false,
     "isDungeon": false,

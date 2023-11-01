@@ -189,6 +189,9 @@ namespace ssbot_6_cs {
 
                 if(thread != null && thread.ThreadState == System.Threading.ThreadState.Unstarted)
                     thread.Start();
+
+                var addr = memory.AoBScan("0F 94 05 ?? ?? ?? ?? 80 3D");
+                Log($"AoBScan: {addr:X}");
             } catch(System.Exception e) {
                 LogError(e.Message);
             }
