@@ -1,8 +1,10 @@
 using System.Diagnostics;
 using Timer = System.Windows.Forms.Timer;
 
-namespace ssbot_6_cs {
-    public partial class BotWindow: Form {
+namespace ssbot_6_cs
+{
+    public partial class BotWindow : Form
+    {
         public static BotWindow? instance { get; private set; }
         public static bool exiting { get; private set; }
         private List<Label> statusLabels = new();
@@ -10,8 +12,11 @@ namespace ssbot_6_cs {
         private SetAiForm? setAiForm;
         private SingleDropdownForm? setCombatAiForm;
 
+
+
         private List<uint> processList = new();
-        public BotWindow() {
+        public BotWindow()
+        {
             instance = this;
             InitializeComponent();
 
@@ -24,8 +29,10 @@ namespace ssbot_6_cs {
 
             consoleText.ScrollBars = RichTextBoxScrollBars.Vertical;
             consoleText.WordWrap = true;
-            consoleText.VisibleChanged += (sender, e) => {
-                if(consoleText.Visible) {
+            consoleText.VisibleChanged += (sender, e) =>
+            {
+                if (consoleText.Visible)
+                {
                     consoleText.SelectionStart = consoleText.TextLength;
                     consoleText.ScrollToCaret();
                 }
@@ -38,7 +45,8 @@ namespace ssbot_6_cs {
             var enumNames = Enum.GetNames(typeof(Program.ClientRenderMode));
             renderModeComboBox.Items.Clear();
             renderModeComboBox.Items.AddRange(enumNames);
-            renderModeComboBox.SelectedValueChanged += (sender, e) => {
+            renderModeComboBox.SelectedValueChanged += (sender, e) =>
+            {
                 Program.clientRenderMode = (Program.ClientRenderMode)Enum.Parse(typeof(Program.ClientRenderMode), renderModeComboBox.SelectedItem.ToString());
             };
             renderModeComboBox.SelectedIndex = 0;
@@ -47,8 +55,10 @@ namespace ssbot_6_cs {
             Application.ApplicationExit += Application_ApplicationExit;
         }
 
-        private void Application_ApplicationExit(object? sender, EventArgs e) {
-            foreach(var bot in Program.bots) {
+        private void Application_ApplicationExit(object? sender, EventArgs e)
+        {
+            foreach (var bot in Program.bots)
+            {
                 bot.SaveData(bot.playerEntity.name);
                 bot.running = false;
             }
@@ -57,20 +67,26 @@ namespace ssbot_6_cs {
         }
 
         private long textClearCd = 0;
-        private void Tick(object? sender, EventArgs e) {
+        private void Tick(object? sender, EventArgs e)
+        {
             GalaxyClaim.UpdateClaims();
 
-            if(Program.time > textClearCd) {
+            if (Program.time > textClearCd)
+            {
                 textClearCd = Program.time + 10000;
-                if(consoleText.TextLength > 100000) {
+                if (consoleText.TextLength > 100000)
+                {
                     consoleText.ResetText();
                 }
             }
 
-            lock(ThreadHelperClass.queue) {
-                if(ThreadHelperClass.queue.Count > 0) {
+            lock (ThreadHelperClass.queue)
+            {
+                if (ThreadHelperClass.queue.Count > 0)
+                {
                     var asdf = ThreadHelperClass.queue.Dequeue();
-                    if(asdf != null) {
+                    if (asdf != null)
+                    {
                         ThreadHelperClass.SetTextInternal(asdf.form, asdf.control, asdf.text);
                     }
                 }
@@ -89,28 +105,33 @@ namespace ssbot_6_cs {
             //debugLabel.Text = botStatus;
         }
 
-        private void Form1_Load(object sender, EventArgs e) {
+        private void Form1_Load(object sender, EventArgs e)
+        {
 
         }
 
         private object lockObj = new();
-        internal Label AddStatusLabel(BotInstance forBot) {
-            lock(lockObj) {
+        internal Label AddStatusLabel(BotInstance forBot)
+        {
+            lock (lockObj)
+            {
                 var pos = botStatusPanel.Location;
                 var newLabel = new Label();
                 newLabel.Text = "New bot label";
                 newLabel.Location = new Point(0, 10 + statusLabels.Count * 20);
                 newLabel.Width = botStatusPanel.Width;
                 SetLabelBackColor(newLabel);
-                lock(statusLabels) statusLabels.Add(newLabel);
+                lock (statusLabels) statusLabels.Add(newLabel);
                 botStatusPanel.Controls.Add(newLabel);
                 var color = new Color();
                 newLabel.ForeColor = Color.LightGreen;
                 var unpauseColor = Color.LightGreen;
 
                 ContextMenuStrip contextMenu = new ContextMenuStrip();
-                contextMenu.Items.Add("Remove bot instance").Click += (sender, args) => {
-                    lock(Program.bots) lock(statusLabels) {
+                contextMenu.Items.Add("Remove bot instance").Click += (sender, args) =>
+                {
+                    lock (Program.bots) lock (statusLabels)
+                        {
                             forBot.running = false;
                             statusLabels.Remove(newLabel);
                             newLabel.Parent.Controls.Remove(newLabel);
@@ -119,96 +140,128 @@ namespace ssbot_6_cs {
                         }
                     Program.Log("Removed bot instance " + forBot.name);
                     // Reposition all labels
-                    lock(statusLabels) {
-                        for(int i = 0; i < statusLabels.Count; i++) {
+                    lock (statusLabels)
+                    {
+                        for (int i = 0; i < statusLabels.Count; i++)
+                        {
                             statusLabels[i].Location = new Point(0, 10 + i * 20);
                             SetLabelBackColor(statusLabels[i]);
                         }
                     }
                 };
-                contextMenu.Items.Add("Set AI").Click += (sender, args) => {
-                    if(setAiForm == null || setAiForm.IsDisposed) {
+                contextMenu.Items.Add("Set AI").Click += (sender, args) =>
+                {
+                    if (setAiForm == null || setAiForm.IsDisposed)
+                    {
                         setAiForm = new SetAiForm();
                         setAiForm.SetBot(forBot);
                         setAiForm.Show();
-                    } else {
+                    }
+                    else
+                    {
                         setAiForm.Focus();
                         setAiForm.SetBot(forBot);
                         setAiForm.Show();
                     }
                 };
-                contextMenu.Items.Add("Set combat AI").Click += (sender, args) => {
-                    if(setCombatAiForm == null || setCombatAiForm.IsDisposed) {
+                contextMenu.Items.Add("Set combat AI").Click += (sender, args) =>
+                {
+                    if (setCombatAiForm == null || setCombatAiForm.IsDisposed)
+                    {
                         setCombatAiForm = new SingleDropdownForm();
                         setCombatAiForm.SetMode(forBot, SingleDropdownForm.Mode.SetCombatAi);
                         setCombatAiForm.Show();
-                    } else {
+                    }
+                    else
+                    {
                         setCombatAiForm.Focus();
                         setCombatAiForm.SetMode(forBot, SingleDropdownForm.Mode.SetCombatAi);
                         setCombatAiForm.Show();
                     }
                 };
-                contextMenu.Items.Add("Set squad role").Click += (sender, args) => {
-                    if(setCombatAiForm == null || setCombatAiForm.IsDisposed) {
+                contextMenu.Items.Add("Set squad role").Click += (sender, args) =>
+                {
+                    if (setCombatAiForm == null || setCombatAiForm.IsDisposed)
+                    {
                         setCombatAiForm = new SingleDropdownForm();
                         setCombatAiForm.SetMode(forBot, SingleDropdownForm.Mode.SetAssistRole);
                         setCombatAiForm.Show();
-                    } else {
+                    }
+                    else
+                    {
                         setCombatAiForm.Focus();
                         setCombatAiForm.SetMode(forBot, SingleDropdownForm.Mode.SetAssistRole);
                         setCombatAiForm.Show();
                     }
                 };
-                contextMenu.Items.Add("Unset AI").Click += (sender, args) => {
+                contextMenu.Items.Add("Unset AI").Click += (sender, args) =>
+                {
                     forBot.UnsetAI();
                 };
-                contextMenu.Items.Add("Unset combat AI").Click += (sender, args) => {
+                contextMenu.Items.Add("Unset combat AI").Click += (sender, args) =>
+                {
                     forBot.UnsetCombatAI();
                 };
-                contextMenu.Items.Add("Pause/Unpause").Click += (sender, args) => {
-                    if(forBot.paused) forBot.Unpause(unpauseColor);
+                contextMenu.Items.Add("Pause/Unpause").Click += (sender, args) =>
+                {
+                    if (forBot.paused) forBot.Unpause(unpauseColor);
                     else forBot.Pause();
                 };
-                contextMenu.Items.Add("Pause all but this").Click += (sender, args) => {
-                    lock(Program.bots) {
-                        foreach(var bot in Program.bots) {
-                            if(bot != forBot) bot.Pause();
+                contextMenu.Items.Add("Pause all but this").Click += (sender, args) =>
+                {
+                    lock (Program.bots)
+                    {
+                        foreach (var bot in Program.bots)
+                        {
+                            if (bot != forBot) bot.Pause();
                             else bot.Unpause(unpauseColor);
                         }
                     }
                 };
-                contextMenu.Items.Add("Repair").Click += (sender, args) => {
+                contextMenu.Items.Add("Repair").Click += (sender, args) =>
+                {
                     forBot.needRepair = true;
                 };
-                contextMenu.Items.Add("===").Click += (sender, args) => {
+                contextMenu.Items.Add("===").Click += (sender, args) =>
+                {
                 };
-                contextMenu.Items.Add("Inventory dump").Click += (sender, args) => {
+                contextMenu.Items.Add("Inventory dump").Click += (sender, args) =>
+                {
                     forBot.DumpInventory();
                 };
-                contextMenu.Items.Add("Entity dump").Click += (sender, args) => {
+                contextMenu.Items.Add("Entity dump").Click += (sender, args) =>
+                {
                     forBot.DumpEntities();
                 };
-                contextMenu.Items.Add("Cancel target").Click += (sender, args) => {
+                contextMenu.Items.Add("Cancel target").Click += (sender, args) =>
+                {
                     forBot.ai?.CancelCurrentTarget();
                 };
-                contextMenu.Items.Add("Toggle boss running").Click += (sender, args) => {
-                    if(forBot.autoRunBosses) {
+                contextMenu.Items.Add("Toggle boss running").Click += (sender, args) =>
+                {
+                    if (forBot.autoRunBosses)
+                    {
                         forBot.autoRunBosses = false;
                         forBot.Log("Disabled boss running");
-                    } else {
+                    }
+                    else
+                    {
                         forBot.autoRunBosses = true;
                         forBot.Log("Enabled boss running");
                     }
                 };
-                contextMenu.Items.Add("Go dump loots to base").Click += (sender, args) => {
+                contextMenu.Items.Add("Go dump loots to base").Click += (sender, args) =>
+                {
                     forBot.dumpLoots = true;
                 };
-                contextMenu.Items.Add("Go dump loots to base and pause").Click += (sender, args) => {
+                contextMenu.Items.Add("Go dump loots to base and pause").Click += (sender, args) =>
+                {
                     forBot.dumpLoots = true;
                     forBot.pauseAfterDumpingLoots = true;
                 };
-                contextMenu.Items.Add("Grab base sale data").Click += (sender, args) => {
-                    lock(Utils.itemPriceData) Utils.itemPriceData.Clear();
+                contextMenu.Items.Add("Grab base sale data").Click += (sender, args) =>
+                {
+                    lock (Utils.itemPriceData) Utils.itemPriceData.Clear();
                     var tradeTable = SSGuiElement.FindByName(forBot.memory, "tradeTableTradeItems", 5, true);
                     //var address = forBot.memory.Read<int>(forBot.memory.tradeTableTradeItems);
                     var address = tradeTable.address;
@@ -218,9 +271,12 @@ namespace ssbot_6_cs {
                     string str = "";
                     string str2 = "";
                     string str3 = "";
-                    lock(Utils.itemPriceData) {
-                        foreach(var item in list) {
-                            try {
+                    lock (Utils.itemPriceData)
+                    {
+                        foreach (var item in list)
+                        {
+                            try
+                            {
                                 string owned = forBot.memory.ReadWString(item + 0x0);
                                 string name = forBot.memory.ReadWString(item + 0x80);
                                 string tech = forBot.memory.ReadWString(item + 0x90);
@@ -235,19 +291,22 @@ namespace ssbot_6_cs {
                                 buy = buy.Trim();
                                 sell = sell.Trim();
                                 str += $"owned[{owned}] name[{name}] tech[{tech}] size[{size}] buy[{buy}] sell[{sell}]\r\n";
-                                if(buy == "" || sell == "") continue;
+                                if (buy == "" || sell == "") continue;
                                 var buyParsed = buy.Replace(",", "");
                                 var sellParsed = sell.Replace(",", "");
                                 long lbuy = buy != "-" ? long.Parse(buyParsed) : 0;
                                 long lsell = sell != "-" ? long.Parse(sellParsed) : 0;
-                                if(lbuy == 0 || lsell == 0) {
+                                if (lbuy == 0 || lsell == 0)
+                                {
                                     str3 += "Skipped " + name + " due to 0 buy or sell\r\n";
                                     continue;
                                 }
-                                if(name == "Rations" || name == "Space Oats") continue;
+                                if (name == "Rations" || name == "Space Oats") continue;
                                 str2 += Utils.GenerateTradeImport(lbuy - 1, 1, 2147483646, 0, 9999999, name) + "\r\n";
                                 Utils.itemPriceData.Add(name, lbuy);
-                            } catch(System.Exception e) {
+                            }
+                            catch (System.Exception e)
+                            {
                                 Program.LogException(e);
                             }
                         }
@@ -257,7 +316,8 @@ namespace ssbot_6_cs {
                     // 
                     Utils.SaveItemPriceData();
                 };
-                contextMenu.Items.Add("Map GUI").Click += (sender, args) => {
+                contextMenu.Items.Add("Map GUI").Click += (sender, args) =>
+                {
                     var start = forBot.memory.Read<int>(forBot.memory.guiStart.finalAddress);
                     SSGuiElement a = new();
                     a.Read(forBot.memory, start);
@@ -278,29 +338,37 @@ namespace ssbot_6_cs {
 
                     File.WriteAllText("dump.txt", dumpStr);
                 };
-                contextMenu.Items.Add("Get trade items list").Click += (sender, args) => {
+                contextMenu.Items.Add("Get trade items list").Click += (sender, args) =>
+                {
                     var address = forBot.memory.Read<int>(forBot.memory.tradeTableTradeItems);
                     var start = forBot.memory.Read<int>(address + 0x890);
                     var list = forBot.memory.ReadList(start);
 
                     string str = "";
-                    lock(Utils.itemPriceData) {
-                        foreach(var item in list) {
-                            try {
+                    lock (Utils.itemPriceData)
+                    {
+                        foreach (var item in list)
+                        {
+                            try
+                            {
                                 string name = forBot.memory.ReadWString(item + 0x80);
                                 name = name.Trim();
-                                if(name == "Rations" || name == "Space Oats") continue;
+                                if (name == "Rations" || name == "Space Oats") continue;
                                 str += $"{name}\r\n";
-                            } catch(System.Exception e) {
+                            }
+                            catch (System.Exception e)
+                            {
                                 Program.LogException(e);
                             }
                         }
                     }
                     File.WriteAllText("extracted_allTradeItems.txt", str);
                 };
-                contextMenu.Items.Add("Get station items list").Click += (sender, args) => {
+                contextMenu.Items.Add("Get station items list").Click += (sender, args) =>
+                {
                     BotInstance.SuspendThread(forBot.hProcess);
-                    try {
+                    try
+                    {
                         var start = forBot.memory.Read<int>(forBot.memory.guiStart.finalAddress);
                         SSGuiElement b = new();
                         b.Read(forBot.memory, start);
@@ -311,7 +379,8 @@ namespace ssbot_6_cs {
                         var list = forBot.memory.ReadList(listAddress);
                         var baseItems = new List<string>();
                         string dumpStr = "";
-                        foreach(var item in list) {
+                        foreach (var item in list)
+                        {
                             var name = forBot.memory.ReadWString(item + 0xC0);
                             name = name.Trim('*');
                             baseItems.Add(name);
@@ -324,11 +393,14 @@ namespace ssbot_6_cs {
                         // Get strings that are in baseItems but are not in tradeItems
                         var missingItems = baseItems.Except(lines).ToList();
                         string missingStr = "";
-                        foreach(var item in missingItems) {
+                        foreach (var item in missingItems)
+                        {
                             missingStr += item + "\r\n";
                         }
                         File.WriteAllText("extracted_itemsNotInTradeBay.txt", missingStr);
-                    } finally {
+                    }
+                    finally
+                    {
                         BotInstance.ResumeThread(forBot.hProcess);
                     }
                 };
@@ -339,8 +411,10 @@ namespace ssbot_6_cs {
                 // Attach the context menu to the label
                 newLabel.ContextMenuStrip = contextMenu;
 
-                newLabel.MouseDown += (sender, args) => {
-                    if(args.Button == MouseButtons.Right) {
+                newLabel.MouseDown += (sender, args) =>
+                {
+                    if (args.Button == MouseButtons.Right)
+                    {
                         contextMenu.Show(label1, args.Location);
                     }
                 };
@@ -348,15 +422,18 @@ namespace ssbot_6_cs {
                 return newLabel;
             }
         }
-        private void SetLabelBackColor(Label label) {
+        private void SetLabelBackColor(Label label)
+        {
             int index = statusLabels.IndexOf(label);
-            if(index == -1) label.BackColor = (statusLabels.Count() % 2 == 0) ? Color.FromArgb(50, 50, 50) : Color.FromArgb(35, 35, 35);
-            else {
+            if (index == -1) label.BackColor = (statusLabels.Count() % 2 == 0) ? Color.FromArgb(50, 50, 50) : Color.FromArgb(35, 35, 35);
+            else
+            {
                 label.BackColor = (index % 2 == 0) ? Color.FromArgb(50, 50, 50) : Color.FromArgb(35, 35, 35);
             }
         }
 
-        private void button_test_Click(object sender, EventArgs e) {
+        private void button_test_Click(object sender, EventArgs e)
+        {
             //lock(Program.bots) {
             //    ShipPlanner.maxShipTech = 22;
             //    ShipPlanner.extraElec = 2000;
@@ -416,7 +493,8 @@ namespace ssbot_6_cs {
             //}
             //File.WriteAllText("fixed trade bay.txt", fixedStr);
 
-            lock(UniverseMap.mtx) {
+            lock (UniverseMap.mtx)
+            {
                 int i = 0;
                 //foreach(var gal in UniverseMap.galaxies) {
                 //    if(gal.layer != "Wild Space") continue;
@@ -460,10 +538,12 @@ namespace ssbot_6_cs {
                 //                }
 
             }
-            async void asdf() {
+            async void asdf()
+            {
                 var bot = Program.bots[0];
                 SSGuiElement blackboxText = SSGuiElement.FindByName(bot.memory, "BlackBoxStaticText", 3, true);
-                if(blackboxText == null) {
+                if (blackboxText == null)
+                {
                     Program.Log("dialog not found");
                     return;
                 }
@@ -476,11 +556,14 @@ namespace ssbot_6_cs {
             asdf();
         }
 
-        private void BotWindow_FormClosing(object sender, FormClosingEventArgs e) {
+        private void BotWindow_FormClosing(object sender, FormClosingEventArgs e)
+        {
             exiting = true;
             Program.SaveData();
-            lock(Program.bots) {
-                foreach(var item in Program.bots) {
+            lock (Program.bots)
+            {
+                foreach (var item in Program.bots)
+                {
                     item.SaveData(item.playerEntity.name);
                     item.running = false;
                 }
@@ -488,31 +571,40 @@ namespace ssbot_6_cs {
             Thread.Sleep(100);
         }
 
-        private void button_pauseAll_Click(object sender, EventArgs e) {
+        private void button_pauseAll_Click(object sender, EventArgs e)
+        {
             Button targetButton = (Button)sender;
 
             Program.allBotsPaused = !Program.allBotsPaused;
 
-            if(Program.allBotsPaused) {
+            if (Program.allBotsPaused)
+            {
                 targetButton.Text = "Unpause bots";
                 targetButton.BackColor = Color.Green;
-            } else {
+            }
+            else
+            {
                 targetButton.Text = "Pause all bots";
                 targetButton.BackColor = Color.DarkGray;
             }
         }
 
-        private void button4_clearConsole_Click(object sender, EventArgs e) {
+        private void button4_clearConsole_Click(object sender, EventArgs e)
+        {
             consoleText.Clear();
         }
 
-        private void button5_unexploredGalaxiesLeft_Click(object sender, EventArgs e) {
+        private void button5_unexploredGalaxiesLeft_Click(object sender, EventArgs e)
+        {
             int remaining = UniverseMap.GetViableUnexploredGalaxies(null, new()).Count;
 
             int w4gals = 0;
-            lock(UniverseMap.mtx) {
-                foreach(var gal in UniverseMap.galaxies) {
-                    if(UniverseMap.IsWarp4(gal.name)) {
+            lock (UniverseMap.mtx)
+            {
+                foreach (var gal in UniverseMap.galaxies)
+                {
+                    if (UniverseMap.IsWarp4(gal.name))
+                    {
                         w4gals++;
                     }
                 }
@@ -521,26 +613,35 @@ namespace ssbot_6_cs {
             MessageBox.Show($"There are {remaining} unexplored galaxies left, out of which {w4gals} are juxtas.", "Unexplored galaxies", MessageBoxButtons.OK);
         }
 
-        private void button6_resetProspectingCooldowns_Click(object sender, EventArgs e) {
-            lock(UniverseMap.mtx) {
-                foreach(var gal in UniverseMap.galaxies) {
+        private void button6_resetProspectingCooldowns_Click(object sender, EventArgs e)
+        {
+            lock (UniverseMap.mtx)
+            {
+                foreach (var gal in UniverseMap.galaxies)
+                {
                     gal.prospectingCooldown = 0;
                 }
                 UniverseMap.Save();
             }
         }
 
-        private void button7_prospectableGalsLeft_Click(object sender, EventArgs e) {
-            try {
+        private void button7_prospectableGalsLeft_Click(object sender, EventArgs e)
+        {
+            try
+            {
                 var remaining = UniverseMap.GetViableProspectableGalaxies(null, new()).Count;
                 var totalAcceptable = 0;
                 long longestCooldown = 0;
-                lock(UniverseMap.mtx) {
-                    foreach(var gal in UniverseMap.galaxies) {
-                        if(UniverseMap.IsViableForProspecting(gal, null, new(), true)) {
+                lock (UniverseMap.mtx)
+                {
+                    foreach (var gal in UniverseMap.galaxies)
+                    {
+                        if (UniverseMap.IsViableForProspecting(gal, null, new(), true))
+                        {
                             totalAcceptable++;
                         }
-                        if(gal.prospectingCooldown > longestCooldown) {
+                        if (gal.prospectingCooldown > longestCooldown)
+                        {
                             longestCooldown = gal.prospectingCooldown;
                         }
                     }
@@ -550,18 +651,24 @@ namespace ssbot_6_cs {
                 var cooldownEnd = DateTime.Now.AddSeconds((Program.time - longestCooldown) / 1000);
                 var cooldownEndStr = cooldownEnd.ToString("yyyy-MM-dd HH:mm:ss");
                 var cooldownStr = "Longest cooldown ends at " + cooldownEndStr;
-                if(Program.time < longestCooldown) {
+                if (Program.time < longestCooldown)
+                {
                     cooldownStr += " (" + (cooldownEnd - DateTime.Now).ToString(@"hh\:mm\:ss") + " left)";
-                } else {
+                }
+                else
+                {
                     cooldownStr += "(it already ended)";
                 }
 
                 // Get prospecting speed
                 long oldestProspect = 0;
                 AI_Prospector.UpdateProspectTimestamps();
-                lock(AI_Prospector.ProspectTimestamps) {
-                    foreach(var item in AI_Prospector.ProspectTimestamps) {
-                        if(item > oldestProspect) {
+                lock (AI_Prospector.ProspectTimestamps)
+                {
+                    foreach (var item in AI_Prospector.ProspectTimestamps)
+                    {
+                        if (item > oldestProspect)
+                        {
                             oldestProspect = item;
                         }
                     }
@@ -576,82 +683,110 @@ namespace ssbot_6_cs {
 
                 MessageBox.Show($"There are {remaining} / {totalAcceptable} prospectable galaxies left. {cooldownStr}. \r\n" +
                     $"Doing {perHour:F1}/h, estimated completion at {estimatedCompletionStr} (in {estimatedCompletionTimeRemainingStr})", "Prospectable galaxies", MessageBoxButtons.OK);
-            } catch(System.Exception exc) {
+            }
+            catch (System.Exception exc)
+            {
                 Program.LogError(exc.Message);
             }
         }
 
-        private void button8_Click(object sender, EventArgs e) { // Resume all
-            lock(Program.bots) {
-                foreach(var bot in Program.bots) {
+        private void button8_Click(object sender, EventArgs e)
+        { // Resume all
+            lock (Program.bots)
+            {
+                foreach (var bot in Program.bots)
+                {
                     bot.Unpause(Color.LightGreen);
                 }
             }
         }
 
-        private void button9_stopAllShips_Click(object sender, EventArgs e) {
-            lock(Program.bots) {
-                foreach(var bot in Program.bots) {
+        private void button9_stopAllShips_Click(object sender, EventArgs e)
+        {
+            lock (Program.bots)
+            {
+                foreach (var bot in Program.bots)
+                {
                     bot.StopShip();
                 }
             }
         }
 
-        private void button10_Click(object sender, EventArgs e) {
+        private void button10_Click(object sender, EventArgs e)
+        {
             Program.GetProcessList("Star Sonata.exe", ref processList);
             // Iterate through the list and see if any of the processes don't belong to any bot
-            lock(processList) {
-                foreach(var process in processList) {
+            lock (processList)
+            {
+                foreach (var process in processList)
+                {
                     bool attached = false;
-                    lock(Program.bots) {
+                    lock (Program.bots)
+                    {
                         attached = Program.bots.Any(bot => bot.processID == process);
                     }
 
-                    if(!attached) {
+                    if (!attached)
+                    {
                         var instance = Program.CreateNewBotInstance(process);
                     }
                 }
             }
         }
 
-        private void button11_Click(object sender, EventArgs e) {
-            if(addBotInstance == null || addBotInstance.IsDisposed) {
+        private void button11_Click(object sender, EventArgs e)
+        {
+            if (addBotInstance == null || addBotInstance.IsDisposed)
+            {
                 // Show addBotInstance
                 var addBotInstance = new AddBotInstance();
                 addBotInstance.Show();
-            } else {
+            }
+            else
+            {
                 addBotInstance.Focus();
             }
         }
 
-        private void button12_Click(object sender, EventArgs e) { // Set AI for all
-            if(setAiForm == null || setAiForm.IsDisposed) {
+        private void button12_Click(object sender, EventArgs e)
+        { // Set AI for all
+            if (setAiForm == null || setAiForm.IsDisposed)
+            {
                 setAiForm = new();
                 setAiForm.SetForAll();
                 setAiForm.Show();
-            } else {
+            }
+            else
+            {
                 setAiForm.SetForAll();
                 setAiForm.Show();
             }
         }
 
-        private void button13_Click(object sender, EventArgs e) { // Autopilot all assist to
+        private void button13_Click(object sender, EventArgs e)
+        { // Autopilot all assist to
             SingleInputForm.Prompt(SingleInputForm.Mode.SetAssistApTarget);
         }
 
-        private void button14_Click(object sender, EventArgs e) { // Dock
-            lock(Program.bots) {
-                foreach(var bot in Program.bots) {
-                    if(bot.ai is not AI_Assist) continue;
+        private void button14_Click(object sender, EventArgs e)
+        { // Dock
+            lock (Program.bots)
+            {
+                foreach (var bot in Program.bots)
+                {
+                    if (bot.ai is not AI_Assist) continue;
                     bot.SendKey((char)Keys.R);
                 }
             }
         }
 
-        private void button15_Click(object sender, EventArgs e) { // Undock
-            lock(Program.bots) {
-                foreach(var bot in Program.bots) {
-                    if(bot.ai is not AI_Assist) continue;
+        private void button15_Click(object sender, EventArgs e)
+        { // Undock
+            lock (Program.bots)
+            {
+                foreach (var bot in Program.bots)
+                {
+                    if (bot.ai is not AI_Assist) continue;
                     //async void Do() {
                     //    while(bot.IsDocked()) {
                     //        bot.Undock();
@@ -663,19 +798,24 @@ namespace ssbot_6_cs {
             }
         }
 
-        private void button16_Click(object sender, EventArgs e) { // Open alts
+        private void button16_Click(object sender, EventArgs e)
+        { // Open alts
             SingleInputForm.Prompt(SingleInputForm.Mode.OpenAlts);
         }
 
-        private void button17_Click(object sender, EventArgs e) { // Toggle autobrake
+        private void button17_Click(object sender, EventArgs e)
+        { // Toggle autobrake
             bool state = AI_Assist.autoBrake;
             AI_Assist.autoBrake = !state;
             button17.BackColor = AI_Assist.autoBrake ? Color.DarkGreen : Color.FromArgb(80, 80, 80);
         }
 
-        private void button18_Click(object sender, EventArgs e) { // Close alts
-            lock(Program.bots) {
-                for(int i = Program.bots.Count - 1; i >= 0; i--) {
+        private void button18_Click(object sender, EventArgs e)
+        { // Close alts
+            lock (Program.bots)
+            {
+                for (int i = Program.bots.Count - 1; i >= 0; i--)
+                {
                     var bot = Program.bots[i];
                     bot.running = false;
                     bot.CloseClient();
@@ -685,89 +825,114 @@ namespace ssbot_6_cs {
             }
         }
 
-        private void button2_Click(object sender, EventArgs e) { // Load settings
-            lock(Program.bots) {
-                foreach(var bot in Program.bots) {
+        private void button2_Click(object sender, EventArgs e)
+        { // Load settings
+            lock (Program.bots)
+            {
+                foreach (var bot in Program.bots)
+                {
                     bot.botSettings.Load();
                 }
             }
         }
 
-        private void button19_Click(object sender, EventArgs e) { // Open explorer
+        private void button19_Click(object sender, EventArgs e)
+        { // Open explorer
             string appPath = System.Reflection.Assembly.GetExecutingAssembly().Location;
             Process.Start("explorer.exe", $"/select,\"{appPath}\"");
         }
 
-        private void button20_Click(object sender, EventArgs e) { // Toggle combat movement
+        private void button20_Click(object sender, EventArgs e)
+        { // Toggle combat movement
             AI_Assist.allowCombatMovement = !AI_Assist.allowCombatMovement;
             button20.BackColor = AI_Assist.allowCombatMovement ? Color.DarkGreen : Color.FromArgb(80, 80, 80);
         }
 
-        private void button21_Click(object sender, EventArgs e) { // Toggle fire at will
+        private void button21_Click(object sender, EventArgs e)
+        { // Toggle fire at will
             AI_Assist.fireAtWill = !AI_Assist.fireAtWill;
             button21.BackColor = AI_Assist.fireAtWill ? Color.DarkGreen : Color.FromArgb(80, 80, 80);
         }
 
-        private void button22_Click(object sender, EventArgs e) { // Toggle allow scooping
+        private void button22_Click(object sender, EventArgs e)
+        { // Toggle allow scooping
             AI_Assist.allowLootScooping = !AI_Assist.allowLootScooping;
             button22.BackColor = AI_Assist.allowLootScooping ? Color.DarkGreen : Color.FromArgb(80, 80, 80);
         }
 
-        private void button23_Click(object sender, EventArgs e) {
-            lock(Program.bots) {
-                foreach(var bot in Program.bots) {
+        private void button23_Click(object sender, EventArgs e)
+        {
+            lock (Program.bots)
+            {
+                foreach (var bot in Program.bots)
+                {
                     bot.scoopDrones = true;
                 }
             }
         }
 
-        private void button24_Click(object sender, EventArgs e) { // All return home and pause
-            lock(Program.bots) {
-                foreach(var bot in Program.bots) {
+        private void button24_Click(object sender, EventArgs e)
+        { // All return home and pause
+            lock (Program.bots)
+            {
+                foreach (var bot in Program.bots)
+                {
                     bot.pauseAfterDumpingLoots = true;
                     bot.dumpLoots = true;
                 }
             }
         }
 
-        private void button25_Click(object sender, EventArgs e) { // Update shop prices from mc
-            if(File.Exists("MCDataExtractor/shopexport.txt")) {
+        private void button25_Click(object sender, EventArgs e)
+        { // Update shop prices from mc
+            if (File.Exists("MCDataExtractor/shopexport.txt"))
+            {
                 var text = File.ReadAllText("MCDataExtractor/shopexport.txt");
                 MCDataExtractor.ImportShopData(text);
             }
-            if(File.Exists("MCDataExtractor/additional items.txt")) {
+            if (File.Exists("MCDataExtractor/additional items.txt"))
+            {
                 var text = File.ReadAllText("MCDataExtractor/additional items.txt");
                 MCDataExtractor.AddExtraItems(text);
             }
-            if(File.Exists("MCDataExtractor/own shop data.txt")) {
+            if (File.Exists("MCDataExtractor/own shop data.txt"))
+            {
                 var text = File.ReadAllText("MCDataExtractor/own shop data.txt");
                 var lines = text.Split('\n');
                 MCDataExtractor.ownShopName = lines[0].Split('=')[1].Trim();
                 MCDataExtractor.ownShopLocation = lines[1].Split('=')[1].Trim();
             }
-            if(File.Exists("MCDataExtractor/ignored items.txt")) {
+            if (File.Exists("MCDataExtractor/ignored items.txt"))
+            {
                 var lines = File.ReadAllLines("MCDataExtractor/ignored items.txt");
                 MCDataExtractor.ignoredItems = new(lines);
             }
-            lock(Program.bots) {
-                try {
+            lock (Program.bots)
+            {
+                try
+                {
                     Program.bots[0].updateMcPrices = true;
-                } catch(System.Exception ex) {
+                }
+                catch (System.Exception ex)
+                {
                     Program.LogException(ex);
                 }
             }
         }
 
-        private void button26_Click(object sender, EventArgs e) { // Use superitems
+        private void button26_Click(object sender, EventArgs e)
+        { // Use superitems
             AI_Assist.useSuperitems = !AI_Assist.useSuperitems;
             button26.BackColor = AI_Assist.useSuperitems ? Color.DarkGreen : Color.FromArgb(80, 80, 80);
         }
     }
 
-    public static class ThreadHelperClass {
+    public static class ThreadHelperClass
+    {
         private static object loggingLock = new();
 
-        internal class SetTextCallbackQueue {
+        internal class SetTextCallbackQueue
+        {
             internal BotInstance bot;
             internal Form form;
             internal Control control;
@@ -780,49 +945,67 @@ namespace ssbot_6_cs {
         private static long appendTextCooldown = 0;
 
         public delegate void SetTextCallback(Form f, Control ctrl, string text);
-        internal static void QueueSetText(BotInstance forBot, Form form, Control control, string text) {
-            lock(queue) {
-                if(queue.FirstOrDefault(e => e.bot == forBot) != default) return;
+        internal static void QueueSetText(BotInstance forBot, Form form, Control control, string text)
+        {
+            lock (queue)
+            {
+                if (queue.FirstOrDefault(e => e.bot == forBot) != default) return;
                 queue.Enqueue(new SetTextCallbackQueue() { bot = forBot, form = form, control = control, text = text });
             }
         }
-        internal static void SetTextInternal(Form form, Control ctrl, string text) {
-            if(BotWindow.exiting) return;
-            if(ctrl.InvokeRequired) {
-                try {
-                    if(Program.time < setTextCooldown) return;
+        internal static void SetTextInternal(Form form, Control ctrl, string text)
+        {
+            if (BotWindow.exiting) return;
+            if (ctrl.InvokeRequired)
+            {
+                try
+                {
+                    if (Program.time < setTextCooldown) return;
                     setTextCooldown = Program.time + 10;
                     SetTextCallback d = new SetTextCallback(SetTextInternal);
                     form.Invoke(d, new object[] { form, ctrl, text });
-                } catch(Exception e) { }
-            } else {
+                }
+                catch (Exception e) { }
+            }
+            else
+            {
                 ctrl.Text = text;
             }
         }
         delegate void AppendTextCallback(Form f, RichTextBox ctrl, string text);
-        public static void AppendText(Form form, RichTextBox ctrl, string text) {
-            if(BotWindow.exiting) return;
-            if(ctrl.InvokeRequired) {
+        public static void AppendText(Form form, RichTextBox ctrl, string text)
+        {
+            if (BotWindow.exiting) return;
+            if (ctrl.InvokeRequired)
+            {
                 //if(Program.time < appendTextCooldown) return;
                 //appendTextCooldown = Program.time + 10;
                 AppendTextCallback d = new AppendTextCallback(AppendText);
                 form.Invoke(d, new object[] { form, ctrl, text });
-            } else {
-                lock(loggingLock) {
+            }
+            else
+            {
+                lock (loggingLock)
+                {
                     ctrl.AppendText(text);
                 }
             }
         }
         delegate void AppendTextCallback2(Form f, RichTextBox ctrl, string text, Color c);
-        public static void AppendText(Form form, RichTextBox ctrl, string text, Color c) {
-            if(BotWindow.exiting) return;
-            if(ctrl.InvokeRequired) {
+        public static void AppendText(Form form, RichTextBox ctrl, string text, Color c)
+        {
+            if (BotWindow.exiting) return;
+            if (ctrl.InvokeRequired)
+            {
                 //if(Program.time < appendTextCooldown) return;
                 //appendTextCooldown = Program.time + 10;
                 AppendTextCallback2 d = new AppendTextCallback2(AppendText);
                 form.Invoke(d, new object[] { form, ctrl, text, c });
-            } else {
-                lock(loggingLock) {
+            }
+            else
+            {
+                lock (loggingLock)
+                {
                     ctrl.SelectionStart = ctrl.TextLength;
                     ctrl.SelectionLength = 0;
 
@@ -833,25 +1016,35 @@ namespace ssbot_6_cs {
             }
         }
         delegate void ScrollToCaretCallback(Form f, RichTextBox ctrl);
-        public static void ScrollToCaret(Form form, RichTextBox ctrl) {
-            if(BotWindow.exiting) return;
-            if(ctrl.InvokeRequired) {
+        public static void ScrollToCaret(Form form, RichTextBox ctrl)
+        {
+            if (BotWindow.exiting) return;
+            if (ctrl.InvokeRequired)
+            {
                 ScrollToCaretCallback d = new ScrollToCaretCallback(ScrollToCaret);
                 form.Invoke(d, new object[] { form, ctrl });
-            } else {
-                lock(loggingLock) {
+            }
+            else
+            {
+                lock (loggingLock)
+                {
                     ctrl.ScrollToCaret();
                 }
             }
         }
         delegate void ForceColorCallback(Form f, Control ctrl, Color c);
-        public static void ForceColor(Form form, Control ctrl, Color c) {
-            if(BotWindow.exiting) return;
-            if(ctrl.InvokeRequired) {
+        public static void ForceColor(Form form, Control ctrl, Color c)
+        {
+            if (BotWindow.exiting) return;
+            if (ctrl.InvokeRequired)
+            {
                 ForceColorCallback d = new ForceColorCallback(ForceColor);
                 form.Invoke(d, new object[] { form, ctrl, c });
-            } else {
-                lock(loggingLock) {
+            }
+            else
+            {
+                lock (loggingLock)
+                {
                     ctrl.ForeColor = c;
                 }
             }

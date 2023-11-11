@@ -212,42 +212,68 @@ namespace ssbot_6_cs {
                 }
             }
         }
-        public nint AoBScan(string strPattern) {
+        public nint AoBScan(string strPattern)
+        {
             var process = Process.GetProcessById((int)processId);
             IntPtr baseAddress = process.MainModule.BaseAddress;
-            IntPtr endAddress = IntPtr.Add(baseAddress, (int)process.MainModule.ModuleMemorySize);
+            IntPtr endAddress = IntPtr.Add(baseAddress, process.MainModule.ModuleMemorySize);
 
             (byte[] pattern, byte[] mask) = ParsePatternWithMask(strPattern);
             uint patternLength = (uint)pattern.Length;
+            uint chunkSize = 0x4096; // Adjust the chunk size as appropriate for your use case.
 
-            byte[] buffer = new byte[patternLength];
+            // Calculate the maximum readable chunk, taking into account the pattern length.
+            byte[] buffer = new byte[chunkSize + patternLength - 1];
 
-            for(IntPtr address = baseAddress; address.ToInt64() < endAddress.ToInt64() - patternLength; address = IntPtr.Add(address, 1)) {
-                process.Refresh();
-                ReadProcessMemory(process.Handle, address, buffer, patternLength, out _);
+            for (IntPtr currentAddress = baseAddress; currentAddress.ToInt64() < endAddress.ToInt64() - patternLength + 1; currentAddress = IntPtr.Add(currentAddress, (int)chunkSize))
+            {
+                // Read memory in blocks (chunks) rather than byte by byte.
+                uint bytesToRead = (uint)Math.Min(buffer.Length, endAddress.ToInt64() - currentAddress.ToInt64());
+                ReadProcessMemory(process.Handle, currentAddress, buffer, bytesToRead, out _);
 
-                if(CompareByteArrays(buffer, pattern, mask)) {
-                    //Program.Log($"Found pattern at: 0x{address.ToInt64():X} and bytes are: {BitConverter.ToString(buffer)}");
-                    return (nint)address;
+                for (int i = 0; i < bytesToRead - patternLength + 1; i++)
+                {
+                    if (CompareByteArrays(buffer, i, pattern, mask))
+                    {
+                        return (nint)(currentAddress + i);
+                    }
                 }
             }
-            return 0;
+
+            return IntPtr.Zero;
         }
 
-        static (byte[] pattern, byte[] mask) ParsePatternWithMask(string hexPattern) {
+        // This assumes CompareByteArrays is a method that compares a section of 'buffer' with 'pattern' starting from 'index'
+        private bool CompareByteArrays(byte[] buffer, int index, byte[] pattern, byte[] mask)
+        {
+            for (int i = 0; i < pattern.Length; i++)
+            {
+                // mask[i] == 0xFF means this byte must match the pattern
+                if (mask[i] == 0xFF && buffer[index + i] != pattern[i])
+                {
+                    return false;
+                }
+            }
+            return true;
+        }
+
+        static (byte[] pattern, byte[] mask) ParsePatternWithMask(string hexPattern)
+        {
             var parts = hexPattern.Split(' ');
             byte[] pattern = new byte[parts.Length];
             byte[] mask = new byte[parts.Length];
 
-
-            for(int i = 0; i < parts.Length; i++) {
-                if(parts[i] == "??") {
-                    pattern[i] = 0x00;
-                    mask[i] = 0xFF;
-                } else {
-                    var s = "0x" + parts[i];
-                    pattern[i] = Convert.ToByte(s, 16);
-                    mask[i] = 0x00;
+            for (int i = 0; i < parts.Length; i++)
+            {
+                if (parts[i] == "??")
+                {
+                    pattern[i] = 0x00; // Placeholder for '??' as its value is ignored
+                    mask[i] = 0x00; // 0x00 in mask means ignore this byte
+                }
+                else
+                {
+                    pattern[i] = Convert.ToByte(parts[i], 16);
+                    mask[i] = 0xFF; // 0xFF in mask means this byte must match
                 }
             }
 

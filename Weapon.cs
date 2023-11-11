@@ -1,41 +1,175 @@
-﻿using System.Text.RegularExpressions;
+﻿using System;
+using System.IO;
+using System.Text.Json;
+using System.Text.RegularExpressions;
 
-namespace ssbot_6_cs {
-    internal class Weapon {
-        public int id;
-        public string? name;
-        public float range;
-        public float dps;
+namespace ssbot_6_cs
+{
+    internal static class FileCacheHelper
+    {
+        private static readonly string CacheDirectory = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Weapon Data");
 
-        public void Update(Memory memory) {
-            id = memory.Read<int>(memory.selectedWeaponID.finalAddress);
-            name = "UNDEFINED NAME";
-            range = memory.Read<float>(memory.selectedWeaponRange.finalAddress);
+        static FileCacheHelper()
+        {
+            if (!Directory.Exists(CacheDirectory))
+            {
+                Directory.CreateDirectory(CacheDirectory);
+            }
         }
-        public void ReadFromGUI(BotInstance bot, nint address) {
-            try {
-                name = bot.memory.ReadWString(address + 0x40); 
-                string pattern = @"^\d+x\s+";
-                name = Regex.Replace(name, pattern, "");
-                name = Regex.Replace(name, @"\((s|h)\)$", "").Trim();
 
-                var weaponDps = bot.memory.ReadWString(address + 0x80);
-                dps = float.Parse(weaponDps);
-                var weaponRange = bot.memory.ReadWString(address + 0x180);
-                range = float.Parse(weaponRange);
-                bot.Log($"Equipped Weapons: '{name}'");
-                //bot.Log($"Weapon DPS: '{dps}'");
-                //bot.Log($"Weapon Range: '{range}'");
+        public static void WriteWeaponsToFile(string selectedCharacter, List<Weapon> weapons)
+        {
+            var filePath = GetCacheFilePath(selectedCharacter);
+            var options = new JsonSerializerOptions { WriteIndented = true, PropertyNamingPolicy = JsonNamingPolicy.CamelCase };
+            var json = JsonSerializer.Serialize(weapons, options);
+            File.WriteAllText(filePath, json);
+        }
 
-                var w = bot.inventory.GetItem(name);
-                if(w == null) {
-                    bot.LogError($"Weird error: failed to find weapon '{name}' in inventory");
-                } else {
-                    id = (int)w.id1;
+        // Change the method signature to ReadWeaponsFromFile to indicate it returns a list
+        public static List<Weapon> ReadWeaponsFromFile(string selectedCharacter)
+        {
+            try
+            {
+                var filePath = GetCacheFilePath(selectedCharacter);
+                if (File.Exists(filePath))
+                {
+                    var json = File.ReadAllText(filePath);
+                    var weapons = JsonSerializer.Deserialize<List<Weapon>>(json) ?? new List<Weapon>();
+                    // Log each weapon's details for verification
+                    foreach (var weapon in weapons)
+                    {
+                        //Program.Log($"Weapon: {weapon.name}, DPS: {weapon.dps}, Range: {weapon.range}");
+                    }
+                    return weapons;
                 }
-            } catch(System.Exception e) {
+                Program.Log($"No weapon file exists for {selectedCharacter}, returning an empty list.");
+                return new List<Weapon>();
+            }
+            catch (Exception e)
+            {
+                Program.Log($"Error reading weapon data for {selectedCharacter}: {e.Message}");
+                Program.LogException(e);
+                return new List<Weapon>(); // Return an empty list or handle accordingly
+            }
+        }
+        // Helper method to construct the file path
+        private static string GetCacheFilePath(string selectedCharacter)
+            {
+                return Path.Combine(CacheDirectory, $"{selectedCharacter}.json");
+            }
+
+        
+    }
+internal class Weapon
+    {
+        // Private fields are capitalized
+        private int Id;
+        private string Name;
+        private float Range;
+        private float Dps;
+
+        // Public properties to expose fields with lowercase names
+        public int id { get => Id; set => Id = value; }
+        public string name { get => Name; set => Name = value; }
+        public float range { get => Range; set => Range = value; }
+        public float dps { get => Dps; set => Dps = value; }
+
+        // Compiled regex for performance
+        private static readonly Regex namePattern = new Regex(@"^\d+x\s+", RegexOptions.Compiled);
+        private static readonly Regex trimPattern = new Regex(@"\((s|h)\)$", RegexOptions.Compiled);
+
+        public Weapon() { }
+
+        //public Weapon(int id, string name, float range, float dps)
+        //{
+        //    this.Id = id;
+        //    this.Name = name;
+        //    this.Range = range;
+        //    this.Dps = dps;
+        //}
+
+        //public void Update(Memory memory, string selectedCharacter)
+        //{
+                //Use clientName to identify cache
+        //        Weapon cachedWeapon = FileCacheHelper.ReadWeaponFromFile(selectedCharacter);
+        //        if (cachedWeapon != null)
+        //    {
+                // Use cached data
+        //       this.Id = cachedWeapon.id;
+        //       this.Name = cachedWeapon.name;
+        //        this.Range = cachedWeapon.range;
+        //        this.Dps = cachedWeapon.dps;
+        //    }
+        //        else
+        //    {
+         //           Id = memory.Read<int>(memory.selectedWeaponID.finalAddress);
+        //            Name = "UNDEFINED NAME"; // Placeholder, assuming you'll implement this
+         //           Range = memory.Read<float>(memory.selectedWeaponRange.finalAddress);
+               // Implement DPS update logic if necessary
+
+                    //After updating, save to cache
+         //           FileCacheHelper.WriteWeaponToFile(selectedCharacter, this);
+          //  }
+        //}
+
+        public void ReadFromGUI(BotInstance bot, nint address)
+        {
+            try
+            {
+                string rawName = bot.memory.ReadWString(address + 0x40);
+                if (rawName.Contains("Anti-Transmographic Decombulator(s)"))
+                {
+                    bot.Log("Ignored weapon 'Anti-Transmographic Decombulator(s)'");
+                    return; // Exit the method early if this weapon should be ignored
+                }
+                // Process the weapon name, DPS, and range from the GUI data
+                Name = ProcessName(rawName);
+                Dps = ProcessDps(bot.memory.ReadWString(address + 0x80));
+                Range = ProcessRange(bot.memory.ReadWString(address + 0x180));
+                bot.Log($"Equipped Weapons: '{Name}' DPS: '{Dps}' Range: '{Range}'");
+                // The weapon object is now populated and can be added to the weapons list managed by BotInstance
+            }
+            catch (Exception e)
+            {
                 Program.LogException(e);
             }
         }
+        
+        private string ProcessName(string rawName)
+        {
+            var processedName = namePattern.Replace(rawName, "");
+            processedName = trimPattern.Replace(processedName, "").Trim();
+            return processedName;
+        }
+
+        private float ProcessDps(string rawDps)
+        {
+            if (float.TryParse(rawDps, out float parsedDps))
+            {
+                return parsedDps;
+            }
+            else
+            {
+                Program.LogError($"Failed to parse DPS from '{rawDps}'");
+                return 0f; // Default or error value
+            }
+        }
+
+        public float ProcessRange(string rawRange)
+        {
+            Program.Log($"Raw range input: '{rawRange}'"); // Log the raw input for debugging
+            if (float.TryParse(rawRange, out float parsedRange))
+            {
+                Program.Log($"Parsed range: {parsedRange}"); // Log the parsed value for debugging
+                return parsedRange;
+            }
+            else
+            {
+                Program.LogError($"Failed to parse range from '{rawRange}'"); // Log the error for debugging
+                return 0f; // Return a default or error value
+            }
+        }
+
+
     }
 }

@@ -91,9 +91,9 @@ namespace ssbot_6_cs {
         // Bases
         public static readonly string[] PlanetScanners = new string[] { "Armada Planet Scanner" };
         // Base
-        public static string homeGalaxy = "Checkmark";
+        public static string homeGalaxy = "Lychee"; //  "Lychee" "Suyoto"
         public static string dumpBase = "Dump";
-        public static string team = "Trawlers";
+        public static string team = "Eminence Front";     // "Eminence Front"  "Trawlers"
 
         public static List<string> forbiddenSystems = new();
         public static List<string> bossSystems = new();
@@ -214,7 +214,7 @@ namespace ssbot_6_cs {
                                 assistAI.priorityTargetId = targetId;
                             }
                         }
-                    } else if((Keys)vkCode == Keys.F4) { // Warp all except leader
+                    } else if((Keys)vkCode == Keys.F5) { // Warp all except leader
                         var leaderBot = AI_Assist.GetLeaderBot();
                         lock(bots) {
                             foreach(var bot in bots) {
@@ -222,10 +222,36 @@ namespace ssbot_6_cs {
                                 bot.SendKey((char)Keys.F);
                             }
                         }
-                    } else if((Keys)vkCode == Keys.F5) { // Lock to position
-                        var selectedBot = GetForegroundWindowBot();
-                        if(selectedBot == null) goto ret;
-                        selectedBot.LockCharacterPosition();
+                    } else if ((Keys)vkCode == Keys.F4) { // Ap to leader's target in the same location
+                        var leader = AI_Assist.GetLeaderBot();
+                        lock (Program.bots)
+                        {
+                            if (leader == null)
+                            {
+                                Program.LogSpecial("Leader not found");
+                                goto ret;
+                            }
+                            var leadersTarget = leader.entityList.GetEntityByID(leader.GetSelectedTargetID());
+                            if (leadersTarget == null)
+                            {
+                                Program.LogSpecial("Leader's target not found");
+                                goto ret;
+                            }
+
+                            foreach (var bot in Program.bots)
+                            {
+                                if (bot == leader || bot.IsDead) continue;
+                                if (bot.currentLocation != leader.currentLocation) continue;
+                                if (bot.ai is AI_Assist) bot.Autopilot(leadersTarget.position);
+                                bot.TryUseSpeedUp(leadersTarget.position);
+                            }
+                        }
+
+                        //else if((Keys)vkCode == Keys.F5) { // Lock to position
+                        //var selectedBot = GetForegroundWindowBot();
+                        //if(selectedBot == null) goto ret;
+                        //selectedBot.LockCharacterPosition();
+
                     } else if((Keys)vkCode == Keys.F6) { // Unset priority target
                         lock(bots) {
                             foreach(var bot in bots) {

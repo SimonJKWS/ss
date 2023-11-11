@@ -150,5 +150,57 @@
   {
     "name": "Wormhole to Ruined Sanctuary",
     "leadsTo": "Fallen Minefields"
+  },
+  {
+    "name": "Wormhole to Ortygia",
+    "leadsTo": "Arena Lobby"
+  },
+  {
+    "name": "Rift to Rumble Colosseum",
+    "leadsTo": "The Rumble Colosseum"
+  },
+  {
+    "name": "To the Queen",
+    "leadsTo": "IQ'Qus"
+  },
+  {
+    "name": "Calypso Burial Chamber",
+    "leadsTo": "Calypso burial chamber"
+  },
+  {
+    "name": "Helro Burial Chamber",
+    "leadsTo": "Helro burial chamber"
+  },
+  {
+    "name": "Jey123456 Burial Chamber",
+    "leadsTo": "Jey123456 burial chamber"
+  },
+  {
+    "name": "Code Herder Burial Chamber",
+    "leadsTo": "Code Herder burial chamber"
+  },
+  {
+    "name": "Voom Burial Chamber",
+    "leadsTo": "Voom burial chamber"
+  },
+  {
+    "name": "Rift to Captain Kidd",
+    "leadsTo": "Kidd's Hideaway"
+  },
+  {
+    "name": "Wormhole to Anatolia",
+    "leadsTo": "Troad"
+  },
+  {
+    "name": "Wormhole to Ngorongoro Crater",
+    "leadsTo": "The Emperor's Peak"
+  },
+  {
+    "name": "Wormhole to Anatolia",
+    "leadsTo": "Aeolis"
+  },
+  {
+    "name": "Wormhole to Anatolia",
+    "leadsTo": "Ionia"
   }
 ]

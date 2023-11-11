@@ -1,5 +1,6 @@
 ﻿using Newtonsoft.Json;
 using System.Diagnostics;
+using System.Diagnostics.CodeAnalysis;
 using System.Runtime.InteropServices;
 
 namespace ssbot_6_cs {
@@ -134,6 +135,7 @@ namespace ssbot_6_cs {
         public long bossScriptRescanCooldown;
         private long adminScanCooldown;
 
+
         public enum LoginState { NotLoggedIn, CharacterSelection, InGame }
         public LoginState loginState { get; private set; } = LoginState.NotLoggedIn;
         public LoginState lastLoginState { get; private set; } = LoginState.NotLoggedIn;
@@ -189,15 +191,27 @@ namespace ssbot_6_cs {
 
                 if(thread != null && thread.ThreadState == System.Threading.ThreadState.Unstarted)
                     thread.Start();
-
-                var addr = memory.AoBScan("0F 94 05 ?? ?? ?? ?? 80 3D");
+                
+                    var addr = memory.AoBScan("0F 94 05 ?? ?? ?? ?? 80 3D");
                 if(addr != 0) memory.Write<byte>(0x70, addr);
                 memory.Write<byte>(1, memory.clientFocused);
+                byte clientFocusedValue = memory.Read<byte>(memory.clientFocused); // Verify the clientFocused value
+                if (clientFocusedValue == 1)
+                {
+                    Program.Log($"clientFocused set to 1 successfully.");
+                }
+                else
+                {
+                    Program.Log($"Failed to set clientFocused to 1, found {clientFocusedValue} instead.");
+                }
+
                 //Log($"AoBScan: {addr:X}");
             } catch(System.Exception e) {
                 LogError(e.Message);
             }
         }
+
+        
         public void UpdateWindowText() {
             SetWindowText(hWindow, name);
         }
@@ -317,45 +331,70 @@ namespace ssbot_6_cs {
             var playerAddress = (nint)memory.Read<uint>(memory.playerData.finalAddress);
             playerEntity.Update(playerAddress, memory);
         }
-        public async void UpdateWeaponData() {
-            weapons.Clear();
-            try {
+        public void InitializeWeaponsData()
+        {
+            // Attempt to load existing weapon data from file
+            weapons = FileCacheHelper.ReadWeaponsFromFile(selectedCharacter);
+            Log($"Initialized weapons data for '{selectedCharacter}', loaded {weapons.Count} weapons.");
+
+            // If the weapon list is empty, it means either there is no file or it's empty; update weapon data
+            if (!weapons.Any())
+            {
+                Log($"No weapon data found for '{selectedCharacter}', updating weapon data.");
+                UpdateWeaponData(); // Your method that updates weapon data
+                                    // Save the new weapon data to file
+                FileCacheHelper.WriteWeaponsToFile(selectedCharacter, weapons);
+            }
+            else
+            {
+                Log($"Using cached weapon data for '{selectedCharacter}'.");
+            }
+        }
+
+        public async void UpdateWeaponData()
+        {
+            List<Weapon> weapons = new List<Weapon>();
+            try
+            {
                 bool b = memory.Read<bool>(memory.shipInfoToggle.finalAddress);
                 // Send L key
-                if(!b) {
+                if (!b)
+                {
                     SendKey((char)Keys.L);
                     await Task.Delay(500);
                     memory.UpdateAddresses();
                 }
                 await Task.Delay(500);
                 var asdf = SSGuiElement.FindByName(memory, "shipInfoDialog", 3, true);
-                if(asdf == null) {
+                if (asdf == null)
+                {
                     LogError("Could not find shipInfoDialog");
                     return;
                 }
                 asdf.GetChildren(memory);
                 var asdf2 = asdf.FindChildByName(memory, "weaponStatList", 3);
-                //nint weaponListAddress = (nint)memory.Read<uint>(memory.weaponStatList.finalAddress);
                 nint listAddress = (nint)memory.Read<uint>(asdf2.address + 0x890);
-                //long maxTime = Program.time + 5000;
-                //while(listAddress == 0 && Program.time < maxTime) {
-                //    await Task.Delay(500);
-                //    listAddress = memory.ReadAddress(weaponListAddress + 0x890);
-                //}
                 inventory.Update();
                 var weaponList = memory.ReadList(listAddress);
-                foreach(var weapon in weaponList) {
-                    if(weapon == 0) continue;
+                foreach (var weaponAddress in weaponList)
+                {
+                    if (weaponAddress == 0) continue;
                     var newWeapon = new Weapon();
-                    newWeapon.ReadFromGUI(this, weapon);
+                    newWeapon.ReadFromGUI(this, weaponAddress);
                     weapons.Add(newWeapon);
                 }
 
+                // Cache the updated weapons list
+                FileCacheHelper.WriteWeaponsToFile(this.selectedCharacter, weapons);
+
                 asdf.Toggle(memory, false);
-            } catch(System.Exception e) {
+            }
+            catch (System.Exception e)
+            {
                 Program.LogException(e);
             }
         }
+
         public uint GetSelectedTargetID() {
             return memory.Read<uint>(memory.selectedTarget1.finalAddress);
         }
@@ -429,8 +468,8 @@ namespace ssbot_6_cs {
         public float AngleTo(Entity entity) {
             return AngleTo(entity.position);
         }
-
-        public bool IsDead => playerEntity.shipname.Contains("Spirit") || playerEntity.shipname.Contains("Escape") || playerEntity.shipname == "Pod" || playerEntity.hullMax == 0;
+        public bool IsCharacterSelected => !string.IsNullOrEmpty(selectedCharacter);
+        public bool IsDead => IsCharacterSelected && (playerEntity.shipname.Contains("Spirit") || playerEntity.shipname.Contains("Escape") || playerEntity.shipname == "Pod" || playerEntity.hullMax == 0);
         public bool IsDocked() {
             return memory.Read<bool>(memory.isDocked.finalAddress);
         }
@@ -572,7 +611,7 @@ namespace ssbot_6_cs {
             //    }
             //} else
             // If far from wormhole, use radish torches
-            if(!weaponUsedThisFrame && dist > maxTorchDist && playerEntity.energyPercent > 0.9f) {
+            if(!weaponUsedThisFrame && dist > maxTorchDist && playerEntity.energyPercent > 0.7f) {
                 bool useTorches = false;
                 var aboveMaxSpeed = playerEntity.speed > playerEntity.speedMax * 1.99f;
                 if(!aboveMaxSpeed && forwardDot > 0f) useTorches = true;
@@ -1399,7 +1438,7 @@ namespace ssbot_6_cs {
                         } else {
                             botSettings.Load();
                         }
-                        UpdateWeaponData();
+                        InitializeWeaponsData();
                         Log("Logged in");
                     }
                     lastLoginState = loginState;
