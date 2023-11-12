@@ -14997,5 +14997,12 @@
         ]
       }
     ]
+  },
+  {
+    "name": "DG Adon 6.1110",
+    "rootGalaxy": "Adon",
+    "depth": 6,
+    "isFullyExplored": false,
+    "levels": []
   }
 ]

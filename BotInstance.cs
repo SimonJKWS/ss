@@ -1,4 +1,5 @@
 ﻿using Newtonsoft.Json;
+using System.Collections.Generic;
 using System.Diagnostics;
 using System.Diagnostics.CodeAnalysis;
 using System.Runtime.InteropServices;
@@ -594,8 +595,9 @@ namespace ssbot_6_cs {
             return ret;
         }
 
-        public void TryUseSpeedUp(Vector2 target, float maxTorchDist = 50) {
-            if(maxTorchDist == 0) maxTorchDist = playerEntity.size;
+        public void TryUseSpeedUp(Vector2 target, float maxTorchDist = 50)
+        {
+            if (maxTorchDist == 0) maxTorchDist = playerEntity.size;
             var dist = playerEntity.Distance(target);
             bool useVelocity = playerEntity.velocity.magnitude > 10f;
             Vector2 forward = playerEntity.Forward();
@@ -611,14 +613,19 @@ namespace ssbot_6_cs {
             //    }
             //} else
             // If far from wormhole, use radish torches
-            if(!weaponUsedThisFrame && dist > maxTorchDist && playerEntity.energyPercent > 0.7f) {
+            if (!weaponUsedThisFrame && dist > maxTorchDist && playerEntity.energyPercent > 0.5f)
+            {
                 bool useTorches = false;
                 var aboveMaxSpeed = playerEntity.speed > playerEntity.speedMax * 1.99f;
-                if(!aboveMaxSpeed && forwardDot > 0f) useTorches = true;
+                if (!aboveMaxSpeed && forwardDot > 0f) useTorches = true;
 
-                if(useTorches) {
-                    var radishTorches = inventory.GetItem(Program.TorchNames);
-                    if(radishTorches != null) {
+                if (useTorches)
+                {
+                    // Get a copy of torch names to avoid modifying the original collection
+                    var torchNamesCopy = Program.TorchNames.ToArray(); // Assuming TorchNames is a collection that can be enumerated
+                    var radishTorches = inventory.GetItem(torchNamesCopy); // Pass the copy instead
+                    if (radishTorches != null)
+                    {
                         inventory.UseItem(radishTorches);
                         memory.Write(0, memory.selectedTarget1.finalAddress);
                         memory.Write(0, memory.selectedTarget2.finalAddress);
@@ -828,11 +835,11 @@ namespace ssbot_6_cs {
                 weaponUsedThisFrame = true;
                 if(isShooting && GetSelectedTargetID() != shootAtTargetID) {
                     PostMessage(hWindow, WM_KEYUP, VK_SPACE, 0);
-                    await Task.Delay(500);
+                    await Task.Delay(300);
                     isShooting = false;
                 }
                 PostMessage(hWindow, WM_KEYDOWN, VK_SPACE, 0);
-                await Task.Delay(200);
+                await Task.Delay(50);
                 PostMessage(hWindow, WM_KEYUP, VK_SPACE, 0);
                 isShooting = true;
                 shootAtTargetID = GetSelectedTargetID();
@@ -859,6 +866,7 @@ namespace ssbot_6_cs {
             if(playerEntity.speed > playerEntity.speedMax) {
                 if(dot <= 0) StopShip();
                 else Unstop();
+
             }
         }
         public void Autopilot(ref Entity entity) {
@@ -1567,7 +1575,7 @@ namespace ssbot_6_cs {
                             SetPathTo(forceMoveToGalaxy);
                             TraversePath();
                             //combatai?.Update(false);
-                            Thread.Sleep(50);
+                            Thread.Sleep(30);
                             continue;
                         } else {
                             forceMoveToGalaxy = "";

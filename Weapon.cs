@@ -157,15 +157,15 @@ internal class Weapon
 
         public float ProcessRange(string rawRange)
         {
-            Program.Log($"Raw range input: '{rawRange}'"); // Log the raw input for debugging
+            //Program.Log($"Raw range input: '{rawRange}'"); // Log the raw input for debugging
             if (float.TryParse(rawRange, out float parsedRange))
             {
-                Program.Log($"Parsed range: {parsedRange}"); // Log the parsed value for debugging
+                //Program.Log($"Parsed range: {parsedRange}"); // Log the parsed value for debugging
                 return parsedRange;
             }
             else
             {
-                Program.LogError($"Failed to parse range from '{rawRange}'"); // Log the error for debugging
+                //Program.LogError($"Failed to parse range from '{rawRange}'"); // Log the error for debugging
                 return 0f; // Return a default or error value
             }
         }

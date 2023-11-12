@@ -925,6 +925,11 @@ namespace ssbot_6_cs
             AI_Assist.useSuperitems = !AI_Assist.useSuperitems;
             button26.BackColor = AI_Assist.useSuperitems ? Color.DarkGreen : Color.FromArgb(80, 80, 80);
         }
+
+        private void panel1_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
     }
 
     public static class ThreadHelperClass

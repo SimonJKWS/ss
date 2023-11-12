@@ -124,7 +124,7 @@
     "asteroids": 0,
     "aistations": 1,
     "playerstations": 1,
-    "prospectingCooldown": 1699382665779,
+    "prospectingCooldown": 1699977072877,
     "requirements": "",
     "explored": true,
     "scheduledForRemap": false,
@@ -658,7 +658,7 @@
     "id": 32819,
     "name": "Nerf",
     "layer": "EarthForce Space",
-    "ownedBy": "",
+    "ownedBy": null,
     "dangerFactor": 0.4,
     "isInstance": false,
     "isDungeon": false,
@@ -39448,27 +39448,39 @@
     ]
   },
   {
-    "id": 0,
+    "id": 154216,
     "name": "Blue Photon Processing",
     "layer": "Perilous Space",
-    "ownedBy": "",
-    "dangerFactor": 0.0,
+    "ownedBy": "Blue Photon",
+    "dangerFactor": 2.2,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
+    "wormholes": [
+      {
+        "name": "Wormhole to Kisum",
+        "leadsTo": "Kisum"
+      },
+      {
+        "name": "Wormhole to Earthforce Perilous Outpost",
+        "leadsTo": "Earthforce Perilous Outpost"
+      }
+    ],
     "dungeons": 0,
-    "stars": 0,
+    "stars": 1,
     "planets": 0,
     "moons": 0,
-    "asteroids": 0,
-    "aistations": 0,
+    "asteroids": 300,
+    "aistations": 1,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Kisum",
+      "Wormhole to Earthforce Perilous Outpost"
+    ]
   },
   {
     "id": 36754,
@@ -39779,7 +39791,7 @@
     "id": 36573,
     "name": "Stableford",
     "layer": "Perilous Space",
-    "ownedBy": "",
+    "ownedBy": "Olympians",
     "dangerFactor": 2.4,
     "isInstance": false,
     "isDungeon": false,
@@ -39866,24 +39878,24 @@
     ]
   },
   {
-    "id": 0,
+    "id": 160981,
     "name": "Olympus Entrance",
-    "layer": "Perilous Space",
-    "ownedBy": "",
-    "dangerFactor": 0.0,
+    "layer": "Olympus",
+    "ownedBy": "Olympians",
+    "dangerFactor": 2.6,
     "isInstance": false,
     "isDungeon": false,
     "wormholes": [],
     "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
+    "stars": 1,
+    "planets": 5,
     "moons": 0,
     "asteroids": 0,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
     "wormholeNames": []
@@ -50764,27 +50776,54 @@
     "wormholeNames": []
   },
   {
-    "id": 0,
+    "id": 37328,
     "name": "Adon",
     "layer": "Kalthi Depths",
     "ownedBy": "",
-    "dangerFactor": 0.0,
+    "dangerFactor": 4.1,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
-    "moons": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Paxian Stronghold",
+        "leadsTo": "Paxian Stronghold"
+      },
+      {
+        "name": "Wormhole to Persiflage",
+        "leadsTo": "Persiflage"
+      },
+      {
+        "name": "Wormhole to Phobia",
+        "leadsTo": "Phobia"
+      },
+      {
+        "name": "Wormhole to Britten",
+        "leadsTo": "Britten"
+      },
+      {
+        "name": "Wormhole to DG Adon 6.1110",
+        "leadsTo": "DG Adon 6.1110"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 3,
+    "planets": 16,
+    "moons": 22,
     "asteroids": 0,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Paxian Stronghold",
+      "Wormhole to Persiflage",
+      "Wormhole to Phobia",
+      "Wormhole to Britten",
+      "Wormhole to DG Adon 6.1110"
+    ]
   },
   {
     "id": 0,
@@ -52547,6 +52586,925 @@
     "wormholeNames": [
       "Wormhole to Galatia",
       "Wormhole to Lydia"
+    ]
+  },
+  {
+    "id": 0,
+    "name": "Persiflage",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "Phobia",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "Tartarus Entrance",
+    "layer": "Olympus",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "Tidepool",
+    "layer": "Olympus",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "The Pilot Farm",
+    "layer": "Olympus",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "Guardian Hideout",
+    "layer": "Olympus",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "Electric Plant",
+    "layer": "Olympus",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "Path to Tartarus",
+    "layer": "Olympus",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 161405,
+    "name": "Staff Quarters",
+    "layer": "Olympus",
+    "ownedBy": "Olympians",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Olympus Entrance",
+        "leadsTo": "Olympus Entrance"
+      },
+      {
+        "name": "Rift to Tartarus Entrance",
+        "leadsTo": "Tartarus Entrance"
+      },
+      {
+        "name": "Rift to Tidepool",
+        "leadsTo": "Tidepool"
+      },
+      {
+        "name": "Rift to The Pilot Farm",
+        "leadsTo": "The Pilot Farm"
+      },
+      {
+        "name": "Rift to Guardian Hideout",
+        "leadsTo": "Guardian Hideout"
+      },
+      {
+        "name": "Rift to Electric Plant",
+        "leadsTo": "Electric Plant"
+      },
+      {
+        "name": "Rift to Path to Tartarus",
+        "leadsTo": "Path to Tartarus"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 12,
+    "moons": 1,
+    "asteroids": 150,
+    "aistations": 8,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to Olympus Entrance",
+      "Rift to Tartarus Entrance",
+      "Rift to Tidepool",
+      "Rift to The Pilot Farm",
+      "Rift to Guardian Hideout",
+      "Rift to Electric Plant",
+      "Rift to Path to Tartarus"
+    ]
+  },
+  {
+    "id": 161039,
+    "name": "Lemnian Foothills",
+    "layer": "Olympus",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Fiery Lemnian Plains",
+        "leadsTo": "Fiery Lemnian Plains"
+      },
+      {
+        "name": "Mount Lemnos",
+        "leadsTo": "Mount Lemnos"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 0,
+    "moons": 2,
+    "asteroids": 180,
+    "aistations": 1,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Fiery Lemnian Plains",
+      "Mount Lemnos"
+    ]
+  },
+  {
+    "id": 161004,
+    "name": "Fiery Lemnian Plains",
+    "layer": "Olympus",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Lemnian Foothills",
+        "leadsTo": "Lemnian Foothills"
+      },
+      {
+        "name": "The Plughole",
+        "leadsTo": "The Plughole"
+      },
+      {
+        "name": "The Track",
+        "leadsTo": "The Track"
+      },
+      {
+        "name": "Wormhole to Olympus Entrance",
+        "leadsTo": "Olympus Entrance"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 3,
+    "planets": 3,
+    "moons": 0,
+    "asteroids": 176,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to Lemnian Foothills",
+      "The Plughole",
+      "The Track",
+      "Wormhole to Olympus Entrance"
+    ]
+  },
+  {
+    "id": 140861643,
+    "name": "Mount Lemnos",
+    "layer": "Olympus",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Forge of Hephaestus",
+        "leadsTo": "Forge of Hephaestus"
+      },
+      {
+        "name": "Lemnian Foothills",
+        "leadsTo": "Lemnian Foothills"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 10,
+    "planets": 3,
+    "moons": 0,
+    "asteroids": 250,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Forge of Hephaestus",
+      "Lemnian Foothills"
+    ]
+  },
+  {
+    "id": 140450261,
+    "name": "Forge of Hephaestus",
+    "layer": "Olympus",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Mount Lemnos",
+        "leadsTo": "Mount Lemnos"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 152,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to Mount Lemnos"
+    ]
+  },
+  {
+    "id": 161356,
+    "name": "Hermes' Track Start",
+    "layer": "Olympus",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Rift to Hermes",
+        "leadsTo": "Hermes"
+      },
+      {
+        "name": "Wormhole to Fiery Lemnian Plains",
+        "leadsTo": "Fiery Lemnian Plains"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 137,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Rift to Hermes",
+      "Wormhole to Fiery Lemnian Plains"
+    ]
+  },
+  {
+    "id": 139797010,
+    "name": "Hermes' Track End",
+    "layer": "Olympus",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Hermes' Track",
+        "leadsTo": "Hermes' Track"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to Hermes' Track"
+    ]
+  },
+  {
+    "id": 140151100,
+    "name": "Hermes' Track",
+    "layer": "Olympus",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Hermes' Track End",
+        "leadsTo": "Hermes' Track End"
+      },
+      {
+        "name": "Wormhole to Hermes' Track Start",
+        "leadsTo": "Hermes' Track Start"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to Hermes' Track End",
+      "Wormhole to Hermes' Track Start"
+    ]
+  },
+  {
+    "id": 161086,
+    "name": "Arena 1",
+    "layer": "Olympus",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Arena 2",
+        "leadsTo": "Arena 2"
+      },
+      {
+        "name": "Wormhole to Small Whirlpool",
+        "leadsTo": "Small Whirlpool"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 4,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to Arena 2",
+      "Wormhole to Small Whirlpool"
+    ]
+  },
+  {
+    "id": 161069,
+    "name": "Small Whirlpool",
+    "layer": "Olympus",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Rift to Poseidon",
+        "leadsTo": "Poseidon"
+      },
+      {
+        "name": "Wormhole to Arena 1",
+        "leadsTo": "Arena 1"
+      },
+      {
+        "name": "Wormhole to Fiery Lemnian Plains",
+        "leadsTo": "Fiery Lemnian Plains"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Rift to Poseidon",
+      "Wormhole to Arena 1",
+      "Wormhole to Fiery Lemnian Plains"
+    ]
+  },
+  {
+    "id": 140339052,
+    "name": "Poseidon's Pool",
+    "layer": "Olympus",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Medium Whirlpool",
+        "leadsTo": "Medium Whirlpool"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to Medium Whirlpool"
+    ]
+  },
+  {
+    "id": 2405042,
+    "name": "Medium Whirlpool",
+    "layer": "Olympus",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Small Whirlpool",
+        "leadsTo": "Small Whirlpool"
+      },
+      {
+        "name": "Wormhole to Poseidon's Pool",
+        "leadsTo": "Poseidon's Pool"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to Small Whirlpool",
+      "Wormhole to Poseidon's Pool"
+    ]
+  },
+  {
+    "id": 161159,
+    "name": "Arena 2",
+    "layer": "Olympus",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Arena Gate",
+        "leadsTo": "Arena Gate"
+      },
+      {
+        "name": "Arena Gate",
+        "leadsTo": "Arena Gate"
+      },
+      {
+        "name": "Rift to Zeus",
+        "leadsTo": "Zeus"
+      },
+      {
+        "name": "Wormhole to Arena 1",
+        "leadsTo": "Arena 1"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 4,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Arena Gate",
+      "Arena Gate",
+      "Rift to Zeus",
+      "Wormhole to Arena 1"
+    ]
+  },
+  {
+    "id": 140294522,
+    "name": "Far Jupiter Orbit",
+    "layer": "Olympus",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Medium Jupiter Orbit",
+        "leadsTo": "Medium Jupiter Orbit"
+      },
+      {
+        "name": "Wormhole to Arena 2",
+        "leadsTo": "Arena 2"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 5,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to Medium Jupiter Orbit",
+      "Wormhole to Arena 2"
+    ]
+  },
+  {
+    "id": 140888006,
+    "name": "Near Jupiter Orbit",
+    "layer": "Olympus",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Medium Jupiter Orbit",
+        "leadsTo": "Medium Jupiter Orbit"
+      },
+      {
+        "name": "Wormhole to Jupiter Orbit",
+        "leadsTo": "Jupiter Orbit"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 11,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to Medium Jupiter Orbit",
+      "Wormhole to Jupiter Orbit"
+    ]
+  },
+  {
+    "id": 139420591,
+    "name": "Medium Jupiter Orbit",
+    "layer": "Olympus",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Near Jupiter Orbit",
+        "leadsTo": "Near Jupiter Orbit"
+      },
+      {
+        "name": "Wormhole to Far Jupiter Orbit",
+        "leadsTo": "Far Jupiter Orbit"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 8,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to Near Jupiter Orbit",
+      "Wormhole to Far Jupiter Orbit"
+    ]
+  },
+  {
+    "id": 139582061,
+    "name": "Jupiter Orbit",
+    "layer": "Olympus",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Near Jupiter Orbit",
+        "leadsTo": "Near Jupiter Orbit"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 16,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to Near Jupiter Orbit"
+    ]
+  },
+  {
+    "id": 141128338,
+    "name": "Arena 3",
+    "layer": "Olympus",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Arena 2",
+        "leadsTo": "Arena 2"
+      },
+      {
+        "name": "Arena Gate",
+        "leadsTo": "Arena Gate"
+      },
+      {
+        "name": "Arena Gate",
+        "leadsTo": "Arena Gate"
+      },
+      {
+        "name": "Arena Gate",
+        "leadsTo": "Arena Gate"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to Arena 2",
+      "Arena Gate",
+      "Arena Gate",
+      "Arena Gate"
+    ]
+  },
+  {
+    "id": 139591570,
+    "name": "Ares Arena",
+    "layer": "Olympus",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Arena 4",
+        "leadsTo": "Arena 4"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to Arena 4"
+    ]
+  },
+  {
+    "id": 139431202,
+    "name": "Arena 4",
+    "layer": "Olympus",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Arena 3",
+        "leadsTo": "Arena 3"
+      },
+      {
+        "name": "Wormhole to Ares Arena",
+        "leadsTo": "Ares Arena"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to Arena 3",
+      "Wormhole to Ares Arena"
     ]
   },
   {
@@ -96523,6 +97481,29 @@
     "id": 0,
     "name": "DG Stross 1.525",
     "layer": "EarthForce Space",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "DG Adon 6.1110",
+    "layer": "Kalthi Depths",
     "ownedBy": "",
     "dangerFactor": 0.0,
     "isInstance": false,

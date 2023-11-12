@@ -244,6 +244,7 @@ namespace ssbot_6_cs {
                                 if (bot.currentLocation != leader.currentLocation) continue;
                                 if (bot.ai is AI_Assist) bot.Autopilot(leadersTarget.position);
                                 bot.TryUseSpeedUp(leadersTarget.position);
+                                
                             }
                         }
 

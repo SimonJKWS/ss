@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "id": 0,
+    "name": "Twisted Torch",
+    "range": 66,
+    "dps": 390
+  },
+  {
+    "id": 0,
+    "name": "Bunny Resurrection",
+    "range": 998,
+    "dps": -668.241
+  }
+]
