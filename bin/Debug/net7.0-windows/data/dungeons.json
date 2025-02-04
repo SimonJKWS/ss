@@ -13741,14 +13741,206 @@
     "rootGalaxy": "Singularity",
     "depth": 6,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Singularity 6.664",
+        "mobs": [
+          {
+            "name": "Lyra",
+            "ship": "Stella",
+            "level": 2227,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Singularity 2.664B",
+        "mobs": [
+          {
+            "name": "Starsea",
+            "ship": "Hawk",
+            "level": 3139,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Singularity 1.664B",
+        "mobs": [
+          {
+            "name": "bite the plasma",
+            "ship": "Hawk",
+            "level": 3139,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Singularity 0.664B",
+        "mobs": [
+          {
+            "name": "Cetus",
+            "ship": "Stellation",
+            "level": 2255,
+            "amount": 1
+          },
+          {
+            "name": "Oldfactory Nerves",
+            "ship": "Vulture",
+            "level": 1744,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Singularity 2.664A",
+        "mobs": [
+          {
+            "name": "Altair",
+            "ship": "Stella",
+            "level": 2250,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Singularity 1.664A",
+        "mobs": [
+          {
+            "name": "Gulendablid the Snake",
+            "ship": "Icepick Hunter",
+            "level": 3010,
+            "amount": 2
+          },
+          {
+            "name": "Ice Hunter Missile",
+            "ship": "Ice Hunter Shard",
+            "level": 3010,
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Singularity 0.664A",
+        "mobs": [
+          {
+            "name": "Agamemnon Fighter",
+            "ship": "Agamemnon Fighter Hull",
+            "level": 2010,
+            "amount": 4
+          },
+          {
+            "name": "Georg Ohm",
+            "ship": "Ohm",
+            "level": 3658,
+            "amount": 1
+          },
+          {
+            "name": "Whim Worshipping Mega G the Snake",
+            "ship": "Green Battleship",
+            "level": 2010,
+            "amount": 2
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Singularity 6.879",
     "rootGalaxy": "Singularity",
     "depth": 6,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Singularity 6.879",
+        "mobs": [
+          {
+            "name": "Capella",
+            "ship": "Stella",
+            "level": 2247,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Singularity 2.879B",
+        "mobs": [
+          {
+            "name": "Deneb",
+            "ship": "Stella",
+            "level": 2232,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Singularity 1.879B",
+        "mobs": [
+          {
+            "name": "Buy Enlarge",
+            "ship": "Ohm",
+            "level": 3244,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Singularity 0.879B",
+        "mobs": [
+          {
+            "name": "Madenfamird the Lost",
+            "ship": "Angry Icepick",
+            "level": 1834,
+            "amount": 5
+          },
+          {
+            "name": "For Great Justice",
+            "ship": "Ohm",
+            "level": 3257,
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Singularity 2.879A",
+        "mobs": [
+          {
+            "name": "Deneb",
+            "ship": "Stella",
+            "level": 2267,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Singularity 1.879A",
+        "mobs": [
+          {
+            "name": "tatered my tots",
+            "ship": "Hawk",
+            "level": 3123,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Singularity 0.879A",
+        "mobs": [
+          {
+            "name": "TangerineTangent",
+            "ship": "Vulture",
+            "level": 1739,
+            "amount": 4
+          },
+          {
+            "name": "Mah Map Colors",
+            "ship": "ARoused Slumberchrome",
+            "level": 3336,
+            "amount": 1
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Inentaa 14.684",
@@ -15002,6 +15194,13 @@
     "name": "DG Adon 6.1110",
     "rootGalaxy": "Adon",
     "depth": 6,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Cillar 5.1061",
+    "rootGalaxy": "Cillar",
+    "depth": 5,
     "isFullyExplored": false,
     "levels": []
   }

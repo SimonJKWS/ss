@@ -20,15 +20,15 @@ namespace ssbot_6_cs {
                 bot.StopSilent();
                 return;
             }
-            if(bot.currentLocation.name != "The Dark") {
-                bot.SetPathTo("The Dark");
-                bot.TraversePath();
-                return;
-            }
+            //if(bot.currentLocation.name != "The Dark") {
+            //    bot.SetPathTo("The Dark");
+            //    bot.TraversePath();
+            //    return;
+            //}
             bot.ScoopLoot(10000, out var moved, true);
             // Find ships of type darkhole or darkerhole
             var filteredShips = bot!.entityList.allShips.Where(e => e.shipname == "Darkhole" || e.shipname == "Darkerhole").ToList();
-            var nearest = bot.entityList.GetNearest(filteredShips, player.position, 5000);
+            var nearest = bot.entityList.GetNearest(filteredShips, player.position, 10000);
             if(nearest == null) {
                 LogAction("Waiting for AI");
                 if(!moved) bot.StopSilent();

@@ -202,5 +202,49 @@
   {
     "name": "Wormhole to Anatolia",
     "leadsTo": "Ionia"
+  },
+  {
+    "name": "Wormhole to Novum",
+    "leadsTo": "Red Photon Research Complex"
+  },
+  {
+    "name": "Wormhole to Nostalgia",
+    "leadsTo": "Kidd's Hideaway"
+  },
+  {
+    "name": "Wormhole to Singularity",
+    "leadsTo": "DG Singularity 2.879A"
+  },
+  {
+    "name": "Wormhole to Singularity",
+    "leadsTo": "DG Singularity 2.879A"
+  },
+  {
+    "name": "Wormhole to Singularity",
+    "leadsTo": "DG Singularity 2.664A"
+  },
+  {
+    "name": "Wormhole to Singularity",
+    "leadsTo": "DG Singularity 2.664A"
+  },
+  {
+    "name": "Wormhole to Kumari",
+    "leadsTo": "Bhisaj Ekam"
+  },
+  {
+    "name": "Wormhole to Bonnet",
+    "leadsTo": "Chappeau"
+  },
+  {
+    "name": "Wormhole to Bonnet",
+    "leadsTo": "Chappeau"
+  },
+  {
+    "name": "Wormhole to Bonnet",
+    "leadsTo": "Chappeau"
+  },
+  {
+    "name": "Wormhole to Bonnet",
+    "leadsTo": "Chappeau"
   }
 ]

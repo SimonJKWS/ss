@@ -363,3 +363,90 @@ FodyWeavers.xsd
 *.exe
 *.dll
 *.dll
+cheat tables/1.PTR
+cheat tables/1.PTR.results.0
+cheat tables/1.PTR.results.1
+cheat tables/1.PTR.results.10
+cheat tables/1.PTR.results.11
+cheat tables/1.PTR.results.2
+cheat tables/1.PTR.results.3
+cheat tables/1.PTR.results.4
+cheat tables/1.PTR.results.5
+cheat tables/1.PTR.results.6
+cheat tables/1.PTR.results.7
+cheat tables/1.PTR.results.8
+cheat tables/1.PTR.results.9
+cheat tables/1.PTR.sptr
+cheat tables/1.PTR.sptr.results.0
+cheat tables/2.PTR
+cheat tables/2.PTR.results.0
+cheat tables/2.PTR.sptr
+cheat tables/2.PTR.sptr.results.0
+cheat tables/2.PTR.sptr.results.1
+cheat tables/2.PTR.sptr.results.10
+cheat tables/2.PTR.sptr.results.11
+cheat tables/2.PTR.sptr.results.2
+cheat tables/2.PTR.sptr.results.3
+cheat tables/2.PTR.sptr.results.4
+cheat tables/2.PTR.sptr.results.5
+cheat tables/2.PTR.sptr.results.6
+cheat tables/2.PTR.sptr.results.7
+cheat tables/2.PTR.sptr.results.9
+cheat tables/3.PTR
+cheat tables/3.PTR.results.0
+cheat tables/3.PTR.results.1
+cheat tables/3.PTR.results.2
+cheat tables/3.PTR.results.3
+cheat tables/3.PTR.results.4
+cheat tables/3.PTR.results.5
+cheat tables/3.PTR.results.6
+cheat tables/3.PTR.results.7
+cheat tables/3.PTR.results.8
+cheat tables/4.PTR
+cheat tables/4.PTR.results.0
+cheat tables/4.PTR.results.1
+cheat tables/4.PTR.results.2
+cheat tables/4.PTR.results.3
+cheat tables/4.PTR.results.4
+cheat tables/4.PTR.results.5
+cheat tables/4.PTR.results.6
+cheat tables/4.PTR.results.7
+cheat tables/4.PTR.results.8
+cheat tables/5.PTR
+cheat tables/5.PTR.results.0
+cheat tables/5.PTR.results.1
+cheat tables/5.PTR.results.2
+cheat tables/5.PTR.results.3
+cheat tables/5.PTR.results.4
+cheat tables/5.PTR.results.5
+cheat tables/5.PTR.results.6
+cheat tables/5.PTR.results.7
+cheat tables/5.PTR.results.8
+cheat tables/REE.CDC
+cheat tables/REE.CEM
+cheat tables/Star Sonata_04_02_25.CT
+cheat tables/Star Sonata_2023_111_27.CT
+cheat tables/Star Sonata_AOBReFind.CT
+cheat tables/Star Sonata_LATEST.CT
+cheat tables/Star Sonata_MessingWIthSymbols.CT
+cheat tables/Star Sonata_NEWLAYOUT.CT
+cheat tables/Star Sonata_PLAYERUPDATED.CT
+cheat tables/Star Sonata_TEST.CT
+cheat tables/Star Sonata_TEST2.CT
+cheat tables/Star Sonata_TestBed010225.CT
+cheat tables/SymbolFinder.CT
+cheat tables/SymbolsFound.LUA
+cheat tables/PlayerMemoryRegion.CEM
+cheat tables/player_memory_dump_pointer.bin
+cheat tables/player_memory_dump.bin
+cheat tables/Player Memory Region.m0000
+bin/Debug/net7.0-windows/Weapon Data/Torment.json
+bin/Debug/net7.0-windows/Weapon Data/Suicidal Sid.json
+bin/Debug/net7.0-windows/Weapon Data/Sedative.json
+bin/Debug/net7.0-windows/Weapon Data/Paracetamol.json
+bin/Debug/net7.0-windows/Weapon Data/Morphine.json
+bin/Debug/net7.0-windows/Weapon Data/Ion Cannon.json
+bin/Debug/net7.0-windows/Weapon Data/Ice Lake.json
+bin/Debug/net7.0-windows/Weapon Data/GeorgOhm.json
+bin/Debug/net7.0-windows/Weapon Data/Curse.json
+bin/Debug/net7.0-windows/Weapon Data/cubiq.json

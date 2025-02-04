@@ -10,6 +10,8 @@ namespace ssbot_6_cs {
             public ChatMessage(nint address, Memory memory) {
                 try {
                     this.tab = memory.ReadString(address + Memory.Offsets.chat_tab);
+                    if (this.tab == "Team") return;
+                    
                     // Read chat tokens
                     nint addrstart = (nint)memory.Read<uint>(address + Memory.Offsets.chat_message);
                     nint addrend = (nint)memory.Read<uint>(address + Memory.Offsets.chat_message + 0x4);

@@ -1,3 +1,14 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "Red Photon Research Complex",
+      "lockoutStart": 1701495273326,
+      "lockoutTime": 516328000
+    },
+    {
+      "lockoutGalaxy": "Kidd's Hideaway",
+      "lockoutStart": 1701495707271,
+      "lockoutTime": 515894000
+    }
+  ]
 }

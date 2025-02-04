@@ -1,4 +1,7 @@
-﻿namespace ssbot_6_cs {
+﻿using System.Xml.Linq;
+using Microsoft.VisualBasic.Logging;
+
+namespace ssbot_6_cs {
     internal class Inventory {
         private const long updateInterval = 1000;
         public BotInstance? bot;

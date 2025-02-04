@@ -29,51 +29,51 @@ namespace ssbot_6_cs {
         }
 
         #region POINTERS and OFFSETS
-        public const int GUI_BASE = 0x006B4DC8;
-        public const int INVENTORY_WINDOW_BASE = 0x0070C1E4;
+        public const int GUI_BASE = 0x0087D0D8;
+        public const int INVENTORY_WINDOW_BASE = 0x008D26E4;
         // == Main ==
-        public MemoryAddress playerData = new(0x6B4E90, 0x0);
-        public MemoryAddress credits = new(0x6B4F10, 0x0);
-        public MemoryAddress renderState = new(0x6B4D24, 0x0);
-        public MemoryAddress clientFocused = new(0x6877FC, 0x0);
-        public MemoryAddress isDocked = new(0x70803C, 0x0);
-        public MemoryAddress dockedAt = new(0x006877F4, new List<int> { 0x0, 0x8, 0x4, 0x9C }, 0x0);
+        public MemoryAddress playerData = new(0x87D1C8, 0x0);
+        public MemoryAddress credits = new(0x87D238, 0x0);
+        public MemoryAddress renderState = new(0x69C970, 0x0);
+        public MemoryAddress clientFocused = new(0x87D044, 0x0);
+        public MemoryAddress isDocked = new(0x8D03E4, 0x0);
+        public MemoryAddress dockedAt = new(0x00852714, new List<int> { 0x0, 0x8, 0x4, 0x9C }, 0x0);
         public MemoryAddress guiStart = new(GUI_BASE, new List<int> { 0x38, 0x20 }, 0x0);
         public MemoryAddress gui2Start = new(GUI_BASE, new List<int> { 0x40, 0x8, 0x14 }, 0x0);
-        public MemoryAddress isLoggedOn = new(0x708054, 0x0);
-        public MemoryAddress isCharacterSelected = new(0x70D248, 0x0);
-        public MemoryAddress selectedCharacter = new(0x68790C, 0x0);
+        public MemoryAddress isLoggedOn = new(0x852E7C, 0x0);
+        public MemoryAddress isCharacterSelected = new(0x8D27B0, 0x0);
+        public MemoryAddress selectedCharacter = new(0x851778, 0x0);
         public MemoryAddress isp2p = new(0x70C186, 0x0);
         // == Objects ==
-        public MemoryAddress object_list_first = new(0x79DAC4, 0x0);
-        public MemoryAddress object_list_last = new(0x79DAC4 + 0x4, 0x0);
+        public MemoryAddress object_list_first = new(0x781360, 0x0);
+        public MemoryAddress object_list_last = new(0x781360 + 0x4, 0x0);
         // == Target ==
-        public MemoryAddress selectedTarget1 = new(0x6B4F28, 0x0);
-        public MemoryAddress selectedTarget2 = new(0x6B4F28, 0x0);
+        public MemoryAddress selectedTarget1 = new(0x87D264, 0x0);
+        public MemoryAddress selectedTarget2 = new(0x69CB54, 0x0);
         // == Weapon ==
         public MemoryAddress selectedWeaponRange = new(GUI_BASE, new List<int> { 0x38, 0x4, 0x0, 0x4, 0x20, 0xC, 0xC, 0x640 }, 0x0);
-        public MemoryAddress selectedWeaponID = new(0x6B4EF4, 0x0);
+        public MemoryAddress selectedWeaponID = new(0x87D1FC, 0x0);
         // == Autopilot ==
-        public MemoryAddress autopilotOn = new(0x6B4EB0, 0x0);
-        public MemoryAddress autopilotPosX = new(0x7B2BF8 + 0x0, 0x0);
-        public MemoryAddress autopilotPosY = new(0x7B2BF8 - 0x4, 0x0);
-        public MemoryAddress autopilotTargetEntityID = new(0x7B2BF8 - 0x8, 0x0);
+        public MemoryAddress autopilotOn = new(0x87D1B0, 0x0);
+        public MemoryAddress autopilotPosX = new(0x87D1B0 + 0x38, 0x0);
+        public MemoryAddress autopilotPosY = new(0x87D1B0 + 0x3C, 0x0);
+        public MemoryAddress autopilotTargetEntityID = new(0x87D1B0 + 0x1C, 0x0);
         // == Input ==
-        public MemoryAddress hotkey0itemID1 = new(0x70C254, new List<int> { 0x4, 0, 0x8, 0, 0x18 }, 0x0);
-        public MemoryAddress hotkey0itemID2 = new(0x70C254, new List<int> { 0x4, 0, 0x8, 0, 0x14 }, 0x0);
-        public MemoryAddress input_spacebar = new(0x6B4F40, 0x0);
-        public MemoryAddress input_shipStopped = new(0x6B4F56, 0x0);
-        public MemoryAddress loginInput = new(0x006B4D50, new List<int> { 0x40, 0x0, 0x0, 0x4, 0x1C, 0x1CC }, 0x0);
+        public MemoryAddress hotkey0itemID1 = new(0x6F0DF4, new List<int> { 0x4, 0, 0x8, 0, 0x18 }, 0x0);
+        public MemoryAddress hotkey0itemID2 = new(0x6F0DF4, new List<int> { 0x4, 0, 0x8, 0, 0x14 }, 0x0);
+        public MemoryAddress input_spacebar = new(0x87D285, 0x0);
+        public MemoryAddress input_shipStopped = new(0x87D284, 0x0);
+        public MemoryAddress loginInput = new(0x006F1258, new List<int> { 0x40, 0x0, 0x0, 0x4, 0x1C, 0x1CC }, 0x0);
         // == Chat ==
         public MemoryAddress chatMessageListBegin = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x8, 0xC, 0, 0x570, 0x10 }, 0);
         public MemoryAddress chatMessageListEnd = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x8, 0xC, 0, 0x570, 0x14 }, 0);
         public MemoryAddress chatInput = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x8, 0xC, 0, 0x57C, 0 }, 0);
-        public MemoryAddress chatTabs = new(0x006B4D4C, new List<int> { 0x0 }, 0x0); // also named "chat base"
+        public MemoryAddress chatTabs = new(0x69C9A0, new List<int> { 0x0 }, 0x0); // also named "chat base"
         // == Location ==
-        public MemoryAddress currentSystemID = new(0x70C150, 0x0);
-        public MemoryAddress currentSystemName = new(0x70C154, 0x0);
-        public MemoryAddress currentSystemDF = new(0x70C180, 0x0);
-        public MemoryAddress currentSystemLayer = new(GUI_BASE, new List<int> { 0x38, 0x0, 0x20, 0x24, 0xC, 0x8, 0xC, 0x28, 0x608, 0x0 }, 0x9C);
+        public MemoryAddress currentSystemID = new(0x852818, 0x0);
+        public MemoryAddress currentSystemName = new(0x852818 + 0x4, 0x0);
+        public MemoryAddress currentSystemDF = new(0x852848, 0x0);
+        public MemoryAddress currentSystemLayer = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x4, 0xC, 0x8, 0xC, 0x28, 0xC, 0x4 }, 0x9C);
         // == GUI ==
         public MemoryAddress inventoryWindowPosition = new(INVENTORY_WINDOW_BASE, new List<int> { 0x48, 0x0, 0x8, 0xC, 0x38 }, 0x0);
         public MemoryAddress itemOptionsPosition = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x20, 0xC, 0x10, 0x38 }, 0x0);
@@ -97,43 +97,43 @@ namespace ssbot_6_cs {
             // === Entity
             public const int entity_type = 0x8;
             public const int entity_id = 0x1C;
-            public const int entity_name = 0x264;
-            public const int entity_teamname = 0x488 + 0x8;
-            public const int entity_shipname = 0x88C + 0x8;
-            public const int entity_shiptype = 0x8A4 + 0x8;
-            public const int entity_relation = 0x430;
+            public const int entity_name = 0x26C;
+            public const int entity_teamname = 0x4A0 + 0x8;
+            public const int entity_shipname = 0x8C4 + 0x8;
+            public const int entity_shiptype = 0x8DC + 0x8;
+            public const int entity_relation = 0x438;
 
-            public const int entity_posx = 0x288;
-            public const int entity_posx2 = 0x2D0 + 0x8;
-            public const int entity_posy = 0x290;
-            public const int entity_posy2 = 0x2D8 + 0x8;
-            public const int entity_velocityx = 0x2E0 + 0x8;
-            public const int entity_velocityy = 0x2E0 + 0x8 + 0x8;
-            public const int entity_rotation = 0x2F8 + 0x8;
+            public const int entity_posx = 0x290;
+            public const int entity_posx2 = 0x2E0;
+            public const int entity_posy = 0x298;
+            public const int entity_posy2 = 0x2E8;
+            public const int entity_velocityx = 0x2F0;
+            public const int entity_velocityy = 0x2F0 + 0x8;
+            public const int entity_rotation = 0x308;
             public const int entity_rotation2 = 0x110;
-            public const int entity_speed = 0x2F0 + 0x8;
-            public const int entity_speedMax = 0x910 + 0x8;
+            public const int entity_speed = 0x300;
+            public const int entity_speedMax = 0x948;
 
             public const int entity_isVisible = 0xE8;
             public const int entity_isTractored = 0x190;
-            public const int entity_stasisType = 0x4DB + 0x8;
+            public const int entity_stasisType = 0x4F3;
 
-            public const int entity_inventory = 0x450 + 0x8;
-            public const int entity_size = 0x30A + 0x8;
-            public const int entity_hullUsed = 0x458 + 0x8;
-            public const int entity_hullMax = 0x588 + 0x8;
+            public const int entity_inventory = 0x460;
+            public const int entity_size = 0x31A;
+            public const int entity_hullUsed = 0x468;
+            public const int entity_hullMax = 0x5A0;
 
-            public const int entity_level = 0x87C + 0x8;
-            public const int entity_droneLevel = 0x900 + 0x8;
-            public const int entity_owner = 0x904 + 0x8;
+            public const int entity_level = 0x8B4;
+            public const int entity_droneLevel = 0x930;
+            public const int entity_owner = 0x934;
 
-            public const int entity_shield = 0x538 + 0x8;
-            public const int entity_shieldRegen = 0x480 + 0x8;
-            public const int entity_shieldMax = 0x580 + 0x8;
+            public const int entity_shield = 0x550;
+            public const int entity_shieldRegen = 0x498;
+            public const int entity_shieldMax = 0x598;
 
-            public const int entity_energy = 0x540 + 0x8;
-            public const int entity_energyRegen = 0x478 + 0x8;
-            public const int entity_energyMax = 0x58C + 0x8;
+            public const int entity_energy = 0x58;
+            public const int entity_energyRegen = 0x490;
+            public const int entity_energyMax = 0x5A4;
             // === Chat
             public const int chat_tab = 0x0;
             public const int chat_message = 0x18;
@@ -339,11 +339,11 @@ namespace ssbot_6_cs {
             int stringLength = Read<int>(address + 0x8);
             if(stringLength == 0) return "";
             if(stringLength < 0) {
-                Program.Log($"FAILED TO READ STRING , returned length: {stringLength} at address: {address:X}");
+                //Program.Log($"FAILED TO READ STRING , returned length: {stringLength} at address: {address:X}");
                 return string.Empty;
             }
             if(stringLength > 1e4) {
-                Program.LogError($"Unusually long string: {stringLength} at address: {address:X}");
+                //Program.LogError($"Unusually long string: {stringLength} at address: {address:X}");
                 return string.Empty;
             }
             stringLength *= 2;
