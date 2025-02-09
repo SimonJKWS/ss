@@ -34,8 +34,8 @@ namespace ssbot_6_cs {
         // == Main ==
         public MemoryAddress playerData = new(0x87D1C8, 0x0);
         public MemoryAddress credits = new(0x87D238, 0x0);
-        public MemoryAddress renderState = new(0x69C970, 0x0);
-        public MemoryAddress clientFocused = new(0x87D044, 0x0);
+        public MemoryAddress renderState = new(0x87D044, 0x0);
+        public MemoryAddress clientFocused = new(0x850DFC, 0x0); //Both this and RenderState have been set to the same for testing, Old ClientFocus is 0=Rendering,1=Half,2=None. The new pointer (renderstate) is 0=True,1=False). Only the same for testing purposes
         public MemoryAddress isDocked = new(0x8D03E4, 0x0);
         public MemoryAddress dockedAt = new(0x00852714, new List<int> { 0x0, 0x8, 0x4, 0x9C }, 0x0);
         public MemoryAddress guiStart = new(GUI_BASE, new List<int> { 0x38, 0x20 }, 0x0);
@@ -45,11 +45,11 @@ namespace ssbot_6_cs {
         public MemoryAddress selectedCharacter = new(0x851778, 0x0);
         public MemoryAddress isp2p = new(0x70C186, 0x0);
         // == Objects ==
-        public MemoryAddress object_list_first = new(0x781360, 0x0);
-        public MemoryAddress object_list_last = new(0x781360 + 0x4, 0x0);
+        public MemoryAddress object_list_first = new(0x8D26B0, 0x0);
+        public MemoryAddress object_list_last = new(0x8D26B0 + 0x4, 0x0);
         // == Target ==
         public MemoryAddress selectedTarget1 = new(0x87D264, 0x0);
-        public MemoryAddress selectedTarget2 = new(0x69CB54, 0x0);
+        public MemoryAddress selectedTarget2 = new(0x87D264, 0x0);
         // == Weapon ==
         public MemoryAddress selectedWeaponRange = new(GUI_BASE, new List<int> { 0x38, 0x4, 0x0, 0x4, 0x20, 0xC, 0xC, 0x640 }, 0x0);
         public MemoryAddress selectedWeaponID = new(0x87D1FC, 0x0);
@@ -68,12 +68,13 @@ namespace ssbot_6_cs {
         public MemoryAddress chatMessageListBegin = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x8, 0xC, 0, 0x570, 0x10 }, 0);
         public MemoryAddress chatMessageListEnd = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x8, 0xC, 0, 0x570, 0x14 }, 0);
         public MemoryAddress chatInput = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x8, 0xC, 0, 0x57C, 0 }, 0);
-        public MemoryAddress chatTabs = new(0x69C9A0, new List<int> { 0x0 }, 0x0); // also named "chat base"
+        public MemoryAddress chatTabs = new(0x87D0EC, new List<int> { 0x0 }, 0x0); // also named "chat base"
         // == Location ==
         public MemoryAddress currentSystemID = new(0x852818, 0x0);
         public MemoryAddress currentSystemName = new(0x852818 + 0x4, 0x0);
         public MemoryAddress currentSystemDF = new(0x852848, 0x0);
-        public MemoryAddress currentSystemLayer = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x4, 0xC, 0x8, 0xC, 0x28, 0xC, 0x4 }, 0x9C);
+        public MemoryAddress currentSystemLayer = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x4, 0xC, 0x8, 0xC, 0x28, 0xC, 0x4, 0x0 }, 0x9C);
+        //public MemoryAddress currentSystemLayer = new(GUI_BASE, new List<int> { 0x38, 0x0, 0x20, 0x24, 0xC, 0x8, 0xC, 0x28, 0x608, 0x0 }, 0x9C); // OLD
         // == GUI ==
         public MemoryAddress inventoryWindowPosition = new(INVENTORY_WINDOW_BASE, new List<int> { 0x48, 0x0, 0x8, 0xC, 0x38 }, 0x0);
         public MemoryAddress itemOptionsPosition = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x20, 0xC, 0x10, 0x38 }, 0x0);
@@ -87,8 +88,10 @@ namespace ssbot_6_cs {
         public MemoryAddress itemTransferAllOptionsToggle = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x20, 0xC, 0x10, 0xC, 0xC, 0x98 }, 0x0);
 
         public MemoryAddress tradeTableTradeItems = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0xC, 0xC, 0x3C, 0xC, 0x4C, 0xC, 0x18 }, 0x0);
-        public MemoryAddress weaponStatList = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0xC, 0xC, 0x3C, 0xC, 0xAC }, 0x0);
+        public MemoryAddress weaponStatList = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0xC, 0xC, 0x3C, 0xC, 0xB4, }, 0x0);
+        //public MemoryAddress weaponStatList = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0xC, 0xC, 0x3C, 0xC, 0xB4, }, 0x0); // OLD
         public MemoryAddress shipInfoToggle = new(GUI_BASE, new List<int> { 0x38, 0x4, 0x20, 0x0 }, 0x98);
+        public MemoryAddress shipBonusToggle = new(GUI_BASE, new List<int> { 0x38, 0x4, 0x20, 0x0 }, 0x98);
 
         public MemoryAddress characterSelectionWindow = new(GUI_BASE, new List<int> { 0x40, 0x8, 0x14, 0x18 }, 0x0);
         public MemoryAddress blackBoxStaticText = new(GUI_BASE, new List<int> { 0xC, 0xC, 0xC, 0x30, 0xC, 0x14 }, 0x0);
@@ -98,9 +101,10 @@ namespace ssbot_6_cs {
             public const int entity_type = 0x8;
             public const int entity_id = 0x1C;
             public const int entity_name = 0x26C;
-            public const int entity_teamname = 0x4A0 + 0x8;
-            public const int entity_shipname = 0x8C4 + 0x8;
-            public const int entity_shiptype = 0x8DC + 0x8;
+
+            public const int entity_teamname = 0x4A0;
+            public const int entity_shipname = 0x8C4;
+            public const int entity_shiptype = 0x8DC;
             public const int entity_relation = 0x438;
 
             public const int entity_posx = 0x290;
@@ -194,6 +198,7 @@ namespace ssbot_6_cs {
             tradeTableTradeItems.ResolveAddress(this);
             weaponStatList.ResolveAddress(this);
             shipInfoToggle.ResolveAddress(this);
+            shipBonusToggle.ResolveAddress(this);
 
             characterSelectionWindow.ResolveAddress(this);
             blackBoxStaticText.ResolveAddress(this);

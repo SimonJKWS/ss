@@ -930,6 +930,15 @@ namespace ssbot_6_cs
         {
 
         }
+
+        private void button28_Click(object sender, EventArgs e)
+        {
+            
+            {
+                
+            }
+;
+        }
     }
 
     public static class ThreadHelperClass

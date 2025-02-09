@@ -125,20 +125,21 @@ namespace ssbot_6_cs {
 
             public float charge => (chargeRequired == -1) ? 1 : (float)chargeProgress / (float)chargeRequired;
 
-            public void Read(nint address, BotInstance? bot) {
+            public void Read(nint address, BotInstance? bot)
+            {
                 this.address = address;
                 name = bot!.memory.ReadString(address + 0x10);
                 id1 = bot!.memory.Read<int>(address + 0x68);
                 id2 = bot!.memory.Read<short>(address + 0x6C);
-                int bitset = bot!.memory.Read<int>(address + 0x78);
+                int bitset = bot!.memory.Read<int>(address + 0x6AC);
                 isEquipped = (bitset & 0x1) != 0;
                 size = bot!.memory.Read<int>(address + 0x50);
-                quantity = bot!.memory.Read<int>(address + 0x7C);
+                quantity = bot!.memory.Read<int>(address + 0x98);
                 tech = bot!.memory.Read<short>(address + 0x48);
-                chargeRequired = bot!.memory.Read<double>(address + 0xC0);
-                chargeProgress = bot!.memory.Read<double>(address + 0xD0);
+                chargeRequired = bot!.memory.Read<double>(address + 0xE0);
+                chargeProgress = bot!.memory.Read<double>(address + 0xF0);
                 currentDurability = bot!.memory.Read<int>(address + 0xA0);
-                maxDurability = bot!.memory.Read<int>(address + 0xA4);
+                maxDurability = bot!.memory.Read<int>(address + 0xC0);
             }
 
             public override string ToString() {

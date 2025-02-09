@@ -1,24 +1,3 @@
 {
-  "list": [
-    {
-      "lockoutGalaxy": "Kidd's Hideaway",
-      "lockoutStart": 1701495707265,
-      "lockoutTime": 515894000
-    },
-    {
-      "lockoutGalaxy": "King Rathos Rhak'kai",
-      "lockoutStart": 1701773703504,
-      "lockoutTime": 65147000
-    },
-    {
-      "lockoutGalaxy": "Emperor Sharahn Rhak'kai IV",
-      "lockoutStart": 1701774805286,
-      "lockoutTime": 237262000
-    },
-    {
-      "lockoutGalaxy": "High Vizir Rakhnis Grahad'rhi",
-      "lockoutStart": 1701775270565,
-      "lockoutTime": 63530000
-    }
-  ]
+  "list": []
 }

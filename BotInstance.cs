@@ -177,42 +177,53 @@ namespace ssbot_6_cs {
             }
         }
 
-        public void Attach(uint processID, bool silent = false) {
-            try {
+        public void Attach(uint processID, bool silent = false)
+        {
+            try
+            {
                 this.processID = processID;
                 hProcess = OpenProcess(ProcessAccessFlags.All, false, (int)processID);
                 hWindow = Program.GetProcessWindow(processID);
                 memory.Attach(hProcess, processID);
                 gameChat.Initialize(this);
 
-                if(!silent) {
+                if (!silent)
+                {
                     Program.Log($"Attached {name} to process {processID:X}");
                     UpdateWindowText();
                 }
 
-                if(thread != null && thread.ThreadState == System.Threading.ThreadState.Unstarted)
+                if (thread != null && thread.ThreadState == System.Threading.ThreadState.Unstarted)
                     thread.Start();
-                
-                    var addr = memory.AoBScan("0F 94 05 ?? ?? ?? ?? 80 3D");
-                if(addr != 0) memory.Write<byte>(0x70, addr);
+
+                //// CODE FOR ClientFocus 
+                var addr = memory.AoBScan("0F 94 05 ?? ?? ?? ?? 80 3D");
+                if (addr != 0)
+                    for (int i = 0; i < 7; i++)
+                    {
+                        memory.Write<byte>(0x90, addr + i); // 0x90 is the opcode for NOP
+                    }
+               
                 memory.Write<byte>(1, memory.clientFocused);
                 byte clientFocusedValue = memory.Read<byte>(memory.clientFocused); // Verify the clientFocused value
                 if (clientFocusedValue == 1)
                 {
-                    Program.Log($"clientFocused set to 1 successfully.");
+                    Program.Log("clientFocused set successfully.");
                 }
                 else
                 {
-                    Program.Log($"Failed to set clientFocused to 1, found {clientFocusedValue} instead.");
+                    Program.Log($"Failed to set clientFocused, found {clientFocusedValue} instead.");
                 }
-
-                //Log($"AoBScan: {addr:X}");
-            } catch(System.Exception e) {
-                LogError(e.Message);
+            }
+            catch (System.Exception e)
+            {
+                LogError($"Error in Attach: {e.Message}");
             }
         }
 
-        
+
+
+
         public void UpdateWindowText() {
             SetWindowText(hWindow, name);
         }
@@ -358,12 +369,23 @@ namespace ssbot_6_cs {
             try
             {
                 bool b = memory.Read<bool>(memory.shipInfoToggle.finalAddress);
+                bool c = memory.Read<bool>(memory.shipBonusToggle.finalAddress);
                 // Send L key
                 if (!b)
                 {
                     SendKey((char)Keys.L);
                     await Task.Delay(500);
                     memory.UpdateAddresses();
+                    
+                }
+                if (!c)
+                {
+                    
+                    SendKey((char)Keys.T);
+                    await Task.Delay(500);
+                    memory.UpdateAddresses();
+
+                    
                 }
                 await Task.Delay(500);
                 var asdf = SSGuiElement.FindByName(memory, "shipInfoDialog", 3, true);
