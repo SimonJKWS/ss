@@ -9,18 +9,18 @@ namespace ssbot_6_cs {
     internal class Entity {
         public static class EntityTypes
         {
-            public const ushort ship = 0x9FE8;
-            public const ushort planet = 0x7F9C;
-            public const ushort star = 0xA0B4;
-            public const ushort moon = 0x7980;
-            public const ushort asteroid = 0x5F78;
-            public const ushort wormhole = 0xA798;
-            public const ushort credits = 0x6418;
-            public const ushort drone = 0x7D48;
-            public const ushort debris = 0x6410;
-            public const ushort augmenter = 0x6408;
-            public const ushort playerbase = 0xA618;
-            public const ushort aibase = 0x8E30;
+            public const ushort ship = 0xC058;
+            public const ushort planet = 0x9FF8;
+            public const ushort star = 0xC134;
+            public const ushort moon = 0x9A04;
+            public const ushort asteroid = 0x8000;
+            public const ushort wormhole = 0xC818;
+            public const ushort credits = 0x84A8;
+            public const ushort drone = 0x9DBC;
+            public const ushort debris = 0x84A0;
+            public const ushort augmenter = 0x8498;
+            public const ushort playerbase = 0xC4B4;
+            public const ushort aibase = 0xAEB4;
         }
         public bool isValid;
         public nint baseAddress;

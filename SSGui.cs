@@ -60,7 +60,6 @@ namespace ssbot_6_cs {
                 dumpStr += thisStr + " = " + item.address.ToString("X") + ", " + item.dialogName + " / " + item.text + "\r\n";
                 a++;
             }
-
         }
 
         public SSGuiElement FindChildByName(Memory memory, string dialogName, int depth) {

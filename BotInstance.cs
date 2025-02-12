@@ -378,16 +378,15 @@ namespace ssbot_6_cs {
                     memory.UpdateAddresses();
                     
                 }
-                if (!c)
-                {
-                    
-                    SendKey((char)Keys.T);
-                    await Task.Delay(500);
-                    memory.UpdateAddresses();
+                // Toggle for TempoaryBonusWindow If needed
+                //if (!c)
+                //{                   
+                //    SendKey((char)Keys.T);
+                //    await Task.Delay(500);
+                //    memory.UpdateAddresses();                  
+                //}
+                //await Task.Delay(500);
 
-                    
-                }
-                await Task.Delay(500);
                 var asdf = SSGuiElement.FindByName(memory, "shipInfoDialog", 3, true);
                 if (asdf == null)
                 {
@@ -396,8 +395,14 @@ namespace ssbot_6_cs {
                 }
                 asdf.GetChildren(memory);
                 var asdf2 = asdf.FindChildByName(memory, "weaponStatList", 3);
-                nint listAddress = (nint)memory.Read<uint>(asdf2.address + 0x890);
-                inventory.Update();
+                nint listAddress = (nint)memory.Read<uint>(asdf2.address + 0x894);
+                try
+                {
+                    inventory.Update();
+                } catch( System.Exception e2)
+                {
+                    Program.LogException(e2);
+                }
                 var weaponList = memory.ReadList(listAddress);
                 foreach (var weaponAddress in weaponList)
                 {

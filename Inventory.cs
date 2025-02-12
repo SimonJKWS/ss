@@ -131,15 +131,15 @@ namespace ssbot_6_cs {
                 name = bot!.memory.ReadString(address + 0x10);
                 id1 = bot!.memory.Read<int>(address + 0x68);
                 id2 = bot!.memory.Read<short>(address + 0x6C);
-                int bitset = bot!.memory.Read<int>(address + 0x6AC);
-                isEquipped = (bitset & 0x1) != 0;
+                int bitset = bot!.memory.Read<int>(address + 0x94);
+                isEquipped = (bitset & 0x8) != 0;
                 size = bot!.memory.Read<int>(address + 0x50);
                 quantity = bot!.memory.Read<int>(address + 0x98);
                 tech = bot!.memory.Read<short>(address + 0x48);
                 chargeRequired = bot!.memory.Read<double>(address + 0xE0);
                 chargeProgress = bot!.memory.Read<double>(address + 0xF0);
-                currentDurability = bot!.memory.Read<int>(address + 0xA0);
-                maxDurability = bot!.memory.Read<int>(address + 0xC0);
+                currentDurability = bot!.memory.Read<int>(address + 0xC0);
+                maxDurability = bot!.memory.Read<int>(address + 0xC4);
             }
 
             public override string ToString() {

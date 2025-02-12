@@ -81,8 +81,8 @@ namespace ssbot_6_cs {
             "EarthForce Space", "Wild Space",
         };
 
-        public static readonly string[] SystemScanners = new string[] { "EDVAC Intensive Prospecting Scanner" };
-        public static readonly string[] SurfaceScanners = new string[] { "Assayer's Scanner" };
+        public static readonly string[] SystemScanners = new string[] { "EDVAC Intensive Prospecting Scanner", "Test Prospect Scanner" };
+        public static readonly string[] SurfaceScanners = new string[] { "Assayer's Scanner", "Test Scanner" };
         public static readonly string[] ProspectorBeams = new string[] { "Drilling Beam", "Deeper Core Drilling Beam", "Precision Drilling Beam", "Sensitive Drilling Beam" };
         public static readonly string[] IgnoredProspectableNodes = new string[] { "Silicon", "Metals", "Nuclear Waste", "Xeno Isotope", "Pyrite" };
 
