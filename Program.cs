@@ -91,7 +91,7 @@ namespace ssbot_6_cs {
         // Bases
         public static readonly string[] PlanetScanners = new string[] { "Armada Planet Scanner" };
         // Base
-        public static string homeGalaxy = "Lychee"; //  "Lychee" "Suyoto"
+        public static string homeGalaxy = "Mizar"; //  "Lychee" "Suyoto"
         public static string dumpBase = "Dump";
         public static string team = "Eminence Front";     // "Eminence Front"  "Trawlers"
 
