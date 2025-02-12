@@ -120,6 +120,7 @@ namespace ssbot_6_cs {
 
             public const int entity_isVisible = 0xE8;
             public const int entity_isTractored = 0x198;
+            public const int entity_isCloaked = 0x5C0;
             public const int entity_stasisType = 0x4F3;
 
             public const int entity_inventory = 0x460;
