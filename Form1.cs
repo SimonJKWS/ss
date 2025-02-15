@@ -265,7 +265,7 @@ namespace ssbot_6_cs
                     var tradeTable = SSGuiElement.FindByName(forBot.memory, "tradeTableTradeItems", 5, true);
                     //var address = forBot.memory.Read<int>(forBot.memory.tradeTableTradeItems);
                     var address = tradeTable.address;
-                    var start = forBot.memory.Read<int>(address + 0x890);
+                    var start = forBot.memory.Read<int>(address + 0x894);
                     var list = forBot.memory.ReadList(start);
 
                     string str = "";
@@ -341,7 +341,7 @@ namespace ssbot_6_cs
                 contextMenu.Items.Add("Get trade items list").Click += (sender, args) =>
                 {
                     var address = forBot.memory.Read<int>(forBot.memory.tradeTableTradeItems);
-                    var start = forBot.memory.Read<int>(address + 0x890);
+                    var start = forBot.memory.Read<int>(address + 0x894);
                     var list = forBot.memory.ReadList(start);
 
                     string str = "";
@@ -375,7 +375,7 @@ namespace ssbot_6_cs
                         var e = SSGuiElement.FindByName(forBot.memory, "itemsTableBaseItems", 4);
 
 
-                        nint listAddress = forBot.memory.Read<int>(e.address + 0x890);
+                        nint listAddress = forBot.memory.Read<int>(e.address + 0x894);
                         var list = forBot.memory.ReadList(listAddress);
                         var baseItems = new List<string>();
                         string dumpStr = "";

@@ -48,7 +48,6 @@ Shrinkonium
 Cyanure
 Gold Bar
 Titanium Sheet
-Laconia Sheet
 Honorary Mention
 Honorary Diploma
 Zaphragi Research Diploma
@@ -73,6 +72,7 @@ Umbra
 Combonite
 Warpwnium
 Bindomite
+Unstabilized Plasma Fusion Core
 Ngorongoro key
 Olduvai Gorge key
 Serengeti Nebula key
@@ -172,7 +172,9 @@ Primal Lion Ship Remains
 Honey
 F Cell
 Metallic Shard
+Sticky Organic Webbing
 Gloopy Organic Webbing
+Gunky Organic Webbing
 Twisted Death Remains
 Nutter Sputters
 Astronomica Boomerangs
@@ -184,7 +186,10 @@ Destroyed Dark Cloak
 Barbe Noire
 Primal Jungle Powercore
 Emperor's Launch Tubes
+Empyreal Fragment
+Celestial Shard
 Shattered Celestial Core
+Shard of Empowerment
 Salvaged Equipment
 Temporal Quirk
 Causal Anomaly
@@ -198,6 +203,7 @@ Locust Fighter Pack
 Stormcloud Fighter Pack
 Promethium Crystals
 Promethium Matrix Crystal
+Industrial Promethium Crystals
 Adamantium Plate
 Laconia Plate
 Titanium Plate
@@ -218,6 +224,7 @@ Rubicite Crystal
 Diamond Shard
 Tin Granules
 Eridium Ore
+Imperial Chest
 Tarnished Imperial Chest
 Kromelite Crate
 Kromatico Crate
@@ -256,7 +263,6 @@ Backstab Crate
 Ambush Crate
 Assassination Crate
 Blitz Turbo Crate
-Ace in a Pill I Crate
 Ace in a Pill III Crate
 Source of Energon Crate
 Laconia Plating Crate
@@ -327,17 +333,27 @@ Phunka.dll
 Coalfurnace
 Dark Goblin Mining Laser Blueprint
 Dark Goblin Augmenter
+Unclear Qi'Uka BluePrint
+Sniper Stabilitron
+Sniper Stabilizator
+Sniper Stabilizer
+Sniper Aptitude Augmenter
+Sniper Prowess Augmenter
+Sniper Mastery Augmenter
 Junkyard Scrapnote
 Junkyard Scrap
 Ion Caipirinha
 Shield Salve
 Power Doughnut
 Ace in a Pill I
-The Crucible by Jon Zebedi
+Zaphragi Communique I
+Zaphragi Communique II
+Zaphragi Communique III
 Black Nightfury Hunting Flyer
+Sniper Analyzer
 Base Demolition Kit
 Solar Panel
-Sniper Analyzer
+Gunner Targeting Computer
 Black Box
 Station Black Box
 Black Box Report
@@ -398,18 +414,15 @@ Escape Pod
 Scoop
 Metal Drill
 Gold Extractor
-Alien Bacteria Extractor
+Adamantium Extractor
 Harvester
-Rovert Nanobotics Facility
-Station Extensor
-Station Extension X
+Station Expansion Unit
 Hydroponics
 Harvesting Dynamo
 Trading Bay
 Core Power
 Flux Capacitor
 Ande Radar
-Volcom Radar
 Minicoat
 Pest Drone
 Enforcer Scout Augmenter
@@ -443,9 +456,7 @@ Dark Lead
 Bellarmine's Cathedral Remains
 Very Dark Matter
 Impossibly Dark Matter
-Unstabilized Plasma Fusion Core
 Capital Turret
-Super Phunka Keys
 Sup. Hostile Augmenter Remains
 Hellfire Plasma
 Chrome Armor Scraps
@@ -570,7 +581,6 @@ Combat Engine I
 String Displacer
 Quick Attack
 Sub Space Anchor
-Ace in a Pill II
 Laconia Shielding
 Caramel Apples
 Salted Pumpkin Seeds
@@ -578,7 +588,7 @@ Prototype Blue Photon Stock Missile
 Overloader Rapid
 Crazy Option
 Berserker Way
-Sniper Stabilitron
+Ranger Stabilitron
 Transference Targeter
 Transference Economizer
 Targeting Focuser
@@ -647,6 +657,7 @@ Escape Pod III
 Hitchhiker Gamma
 Reindeer Harness Tractor
 Arcadian Crest Blueprint
+Junkyard Middling Hydroponics
 Ares Energy
 Flapping Wings
 Bule LightBank
@@ -687,7 +698,6 @@ Inferno Drone
 Zombie Rat Queen's Augmenter
 Hue Augmenter
 Sapphire Augmenter
-Calcite Augmenter
 Plum Jux
 Rinduan Missilecannon
 Shockwave
@@ -706,7 +716,6 @@ Winsblatt
 Winsblatt+
 Liberty Shield Capacitor III
 Adamantium Plating
-The Were Rabbit
 Banu Urk'qi'qii
 Infernal Panel
 Swabbies Suntan
@@ -739,6 +748,7 @@ Sacrificial Rebirth
 Shield Soother
 Backstab
 Indira Hull Expander
+Red Docking Lights Station Ring
 Super Capacitor Device
 Shield Inversion Device
 Ion Missile Device
@@ -748,6 +758,8 @@ Deimos Blockade Blueprint
 Bile Displacer Blueprint
 Axum Radar Blueprint
 Luxurious Liberty Shield Capacitor III Blueprint
+Space Oat Hydroponics Planetary Blueprint
+Pre-Fabricated Space Oat Hydroponics Project
 Absolution Blueprint
 Adonis Crest Blueprint
 Advanced Metal Drill
@@ -789,10 +801,9 @@ Chocolate Covered Raisins
 Indian Candy Corn
 Medium Chocolate Egg
 Berserker Method
-Sniper Stabilizator
+Ranger Stabilizator
 Transference Concentrator
 Transference Qualitator
-Offensive Drone Ops Manager
 Precision Precizor
 Neutralizing Focusator
 Targeting Scanners
@@ -801,11 +812,9 @@ Indira Hull Enlargement
 Earthforce Frigate Cargo Bay
 Oversized Zirconium Charger
 Sponge Charger
-Sponge Charger Udu
 Planetscanner Y
 Surface Scanner Z
 Armada Base Scanner
-Massif Trader Controlbot
 Ace Pest Control
 Physical Dampener
 Laser Diffuser Kali
@@ -819,6 +828,7 @@ Drilling Beam
 Mythos Energizer Blueprint
 Multi Mythos Energizer Blueprint
 Dionysis+ Augmenter Blueprint
+Station Mechanic's Augmenter Blueprint
 Solid Rock Augmenter Blueprint
 Platform Augmentation Gamma Blueprint
 Laconia Extractor Blueprint
@@ -863,7 +873,6 @@ Ship Mastery Augmenter 10
 Std. Resistance Augmenter
 Seer Aptitude Augmenter
 Speed Demon Aptitude Augmenter
-Sniper Aptitude Augmenter
 Berserker Aptitude Augmenter
 Shield Monkey Aptitude Augmenter
 Fleet Commander Aptitude Augmenter
@@ -903,6 +912,7 @@ Var Bhisaj Dve
 Vervaardiger Lance Drone Mk II
 Spacy Std. Agility Augmenter
 Speedy Std. Agility Augmenter
+Spacy Std. Docking Augmenter
 Speedy Std. Docking Augmenter
 Speedy Std. Stealth Augmenter
 Spacy Std. Capacity Augmenter
@@ -973,6 +983,8 @@ Slate Thorax Blueprint
 Lunar Blockade Blueprint
 Streamlined Freighter Fighter Bay IV Blueprint
 Luxurious Ono Energy Capacitor III Blueprint
+Spirit of the Leopard Blueprint
+Spirit of the Bear Blueprint
 Dhatrilaghu Bhisaj Blueprint
 Ayudhinlaghu Akrama Blueprint
 Apollo's Collector Blueprint
@@ -1004,11 +1016,13 @@ Agent Drone
 Orb Drone
 Qafir Drone
 Plasmite Drone
+Spirit of the Elephant
 Gonzales Augmenter
 Ship Mastery Augmenter 12
 Serenity Augmenter
 Aspect of the Elephant
 Excommunicator
+Cardinal's Excommunicator
 Liposuction
 Burning Petals
 Heavenly Laser
@@ -1089,6 +1103,7 @@ Diamond Sheath
 Gigantic Diamond Sheath
 ZombieStop
 Blizzard Gate
+Avalon Protector
 Dime Motion
 Ambrosia Energy Capacitor
 Ono Energy Capacitor IV
@@ -1164,6 +1179,7 @@ Speedy Good Shield Augmenter
 Spacy Good Electric Augmenter
 Speedy Good Electric Augmenter
 Ship Mastery Augmenter 14
+Ambrosia Damage Augmenter
 Thorn Augmenter
 Fist of Light
 Delayed Blast Hunleyite
@@ -1201,10 +1217,9 @@ Large Chocolate Egg
 Lice Fighter
 Medium Paxian Missile
 Crazy Settings
-Sniper Stabilizer
+Ranger Stabilizer
 Transference Focusor
 Transference Efficienator
-Offensive Drone Ops Configurator
 Precision Accurator
 Neutralizing Focalizator
 Targeting Computer
@@ -1218,6 +1233,7 @@ Decidedly Fierce Combat Controlbot
 Parasitic Governor
 Mzungu Cleaner
 UrQa Uka Uzu
+Plasma Conduits Overcharger
 Berserker Pod
 Fighter Ace Pod
 Station Master Pod
@@ -1264,7 +1280,7 @@ Blue Gamma Augmenter
 Ship Mastery Augmenter 15
 Seer Prowess Augmenter
 Speed Demon Prowess Augmenter
-Sniper Prowess Augmenter
+Ranger Prowess Augmenter
 Berserker Prowess Augmenter
 Engineer Prowess Augmenter
 Shield Monkey Prowess Augmenter
@@ -1282,7 +1298,6 @@ Death Warmed Over
 Overdone Liposuction
 Metal Decapitator
 Metal Decapitator+
-Snipers Fire
 Anti-Capital System Mk II
 Point Defense Epsilon
 Reach of Prometheus
@@ -1297,8 +1312,8 @@ Liberty Shield Capacitor V
 Capital Ship Traveling Field 3
 Mega Warmth
 Rabbit Hair Brush
-Dark Fighter Defender
 Locust Fighter
+Andaman Overloader
 Overloader Stable 5
 Oversized Cowboy Charger
 Shipscanner Laslo
@@ -1336,6 +1351,7 @@ Ares+ Augmenter Blueprint
 Executive Conductor Blueprint
 Monkey Preservation Field Blueprint
 Particle Brake Blueprint
+Advanced Pirating Drone Blueprint
 Rackham's Parsley Blueprint
 Dark Fighter Blueprint
 Sidrat Station Extension Blueprint
@@ -1378,6 +1394,8 @@ Exc. Damage Augmenter
 Exc. Shield Augmenter
 Exc. Electric Augmenter
 Ship Mastery Augmenter 16
+Andaman Firing Augmenter
+Andaman Electric Augmenter
 Exc. Resistance Augmenter
 Slumber Augmenter
 Uu Quu
@@ -1595,7 +1613,6 @@ Superior Spacious Trader Controlbot
 Weevil Exterminator
 Anti-Graviton Shield
 Venusian Fighter Bay
-Swifty-Spry Onslaught
 Crazy Bug-Eyed Scoop
 Dharv'alasa
 Levasseur's Scoop
@@ -1687,6 +1704,7 @@ Titan Pulse Gun
 Titan Pulse Gun+
 Panther Paws
 Primal Panther Paws
+Lion Breath
 Primal Lion Breath
 Titan MagCannon
 Titan MagCannon+2
@@ -1737,9 +1755,9 @@ Rhino Restructuranter
 Primal Rhino Restructuranter
 Armada Wand
 The Emperor's Wand
-Armada Chain Gatling Transfer
 Brackish Poseidon Shield Transference
 Bunny Resurrection
+Armada Chain Gatling Transfer
 Annihilator Beam X
 Radish Torch
 Anaconda Protoarmor
@@ -1772,6 +1790,7 @@ Super Phunka
 Jujuso'rka
 Panther
 Zebra
+Dark Freighter
 Riftjumper
 Bunny Legs
 Lion Thruster
@@ -1844,7 +1863,6 @@ Primal Zebra Panel
 Primal Emperor Panel
 Tinkerer Panel
 Squishy Panel
-Advanced Targeting Computer: Deathblossom
 Alien Hull Expander
 Primal Zebra Expander
 Primal Panther Expander
@@ -1876,6 +1894,7 @@ Titan Armor
 Ar'hath's Stripes
 Takhagha's Rosettes
 Rathos' Mane
+Rakhnis' Horn
 Sharahn's Tusks
 Bunny Warren
 Qu'ishi Quu Qa
@@ -1886,6 +1905,7 @@ Broadsword Class Launcher Mark V
 Privateer's Missile Launcher
 Rear Missile Launcher
 Starboard Missile Launcher
+Corsair's Missile Launcher
 Apollo's Glow
 Super Shield Service
 Enraged Shield Redistribution Device
@@ -1963,7 +1983,7 @@ Mattock Augmenter Blueprint
 Astranomologica Augmenter Blueprint
 Vulture Augmenter Blueprint
 Navigator's Augmenter Blueprint
-Unclear Qi'Uka BluePrint
+Unclear Qi'Uka Blueprint
 Mad Expander Blueprint
 Ancient Drone Blueprint
 Frozen Scale Mail Blueprint
@@ -2037,6 +2057,7 @@ Fine Tuned Qua Vazuk Blueprint
 Fine Tuned Titan Engine+ Blueprint
 Fine Tuned Titan Radar+ Blueprint
 Fine Tuned Iiuqok Blueprint
+Fine Tuned Mercurian Pharos Blueprint
 Adamantiumized Station Solar Panel Blueprint
 Adamantiumized Station Solar Anti-Panel Blueprint
 Crystalline Station Hybrid Solar Panel Blueprint
@@ -2050,7 +2071,7 @@ Selenium Blueprint
 Apollo's Glow Blueprint
 Unidyne Core Drain Blueprint
 Unidyne Core Dump Blueprint
-Laconia Station Kit IX
+Gaia Station Kit IX
 Advanced Team HQ
 Advanced Team Outpost
 Industrial Promethium Crystallizer
@@ -2058,6 +2079,7 @@ Red Photon Plasma Missile Factory
 Titan Energy
 Mercurian Zeal
 Quantumum Zeal
+Giant Space Alien Heart
 Zebra Life
 Primal Zebra Life
 Panther Will
@@ -2107,6 +2129,8 @@ Double Agent Drone
 Vervaardiger Lance Drone Mk V
 Advanced Command & Control Drone
 The Emperor's Augmenter
+Combined Aspect of the Panther
+Combined Aspect of the Lion
 Aspect of the Panther
 Aspect of the Zebra
 Aspect of the Lion
@@ -2146,11 +2170,9 @@ Speedy Sup. Shield Augmenter
 Spacy Sup. Electric Augmenter
 Speedy Sup. Electric Augmenter
 Ship Mastery Augmenter 20
-Adv. Sup. Racer Augmenter
 Adamanturized Patrol Augmenter
 Seer Mastery Augmenter
 Speed Demon Mastery Augmenter
-Sniper Mastery Augmenter
 Berserker Mastery Augmenter
 Engineer Mastery Augmenter
 Shield Monkey Mastery Augmenter
@@ -2161,8 +2183,8 @@ Equalaugmenter
 Greener Augmenter
 Astralogica Augmenter
 Forgone Augmenter
+Conclusion Augmenter
 Pick Augmenter
-Vulture Augmenter
 Cara Psu
 Ayudhin Sattva
 Dhatri Bhava
@@ -2203,6 +2225,7 @@ Hermes Shield
 Scopic Hermes Shield
 Hermes Quicksilver Shield
 Kidd's Resilient Shielding
+Ares War Chariot
 Zebu Titan
 Solarian Flare
 Zeus Engine
@@ -2258,6 +2281,7 @@ Twisted Pest Exterminator
 Dark Maelstrom Translocator
 Poseidon Space Barnacles
 Ares Heavy Armor
+Ares Very Heavy Armor
 Divine Protection of Zeus
 Void Armor
 Zeus Fighter Bay
@@ -2301,7 +2325,6 @@ Tarkin's Augmenter Blueprint
 Hawk Augmenter Blueprint
 Mobile MagCannon IX Drone Blueprint
 Solarian Drone Blueprint
-Twisted Advance Command & Control Drone Blueprint
 Mad Kidd Drone Blueprint
 Honey Badger Drone Blueprint
 Captain Bling Drone Blueprint
@@ -2311,6 +2334,7 @@ Prawn Blueprint
 Death Obliterator Blueprint
 Death Obliterator+ Upgrade Blueprint
 Hephaestus Shield Blueprint
+Hephaestus Coppersmith Shield Blueprint
 Heavy Hephaestus Coppersmith Shield Blueprint
 Hephaestus Coppersmith Expander Blueprint
 Hephaestus' Flashing Mallet Blueprint
@@ -2318,13 +2342,16 @@ Hephaestus' Flashing Hammer Blueprint
 Hephaestus' Flashing Maul Blueprint
 Hephaestus' Burning Mallet Blueprint
 Hephaestus' Burning Hammer Blueprint
+Hephaestus' Burning Striker Blueprint
 Hephaestus' Paring Mallet Blueprint
 Hephaestus' Paring Striker Blueprint
 Hephaestus' Paring Maul Blueprint
 Hephaestus' Forging Mallet Blueprint
 Hephaestus' Forging Hammer Blueprint
+Hephaestus' Forging Striker Blueprint
 Hephaestus' Blazing Hammer Blueprint
 Hephaestus' Blazing Striker Blueprint
+Hephaestus' Blazing Maul Blueprint
 Hephaestus' Glowing Mallet Blueprint
 Hephaestus' Glowing Hammer Blueprint
 Hephaestus' Glowing Maul Blueprint
@@ -2342,6 +2369,8 @@ Poseidon Radar Blueprint
 Poseidon Hippios Radar Blueprint
 Surging Poseidon Hippios Radar Blueprint
 Surging Poseidon Engine Blueprint
+Distilled Poseidon Engine Blueprint
+Poseidon Hippios Engine Blueprint
 Surging Poseidon Hippios Engine Blueprint
 Poseidon Hippios Expander Blueprint
 Poseidon Current Blueprint
@@ -2361,6 +2390,7 @@ Nanite Ares Shield Blueprint
 Bloodstained Ares Shield Blueprint
 Heavy Bloodstained Ares Shield Blueprint
 Pretender Ares Energy Blueprint
+Nanite Pretender Ares Energy Blueprint
 Bloodstained Ares Energy Blueprint
 Heavy Bloodstained Ares Energy Blueprint
 Pretender Ares Radar Blueprint
@@ -2368,6 +2398,7 @@ Heavy Pretender Ares Radar Blueprint
 Bloodstained Ares Radar Blueprint
 Ares War Horses Blueprint
 Heavy Ares War Horses Blueprint
+Ares War Ponies Blueprint
 Charging Ares War Horses Blueprint
 High Powered Knocker Blueprint
 High Powered Knockers Blueprint
@@ -2377,13 +2408,16 @@ Ares War Chariot Blueprint
 Zeus Shield Blueprint
 Voluminous Zeus Shield Blueprint
 Zeus Olympios Shield Blueprint
+Voluminous Zeus Olympios Shield Blueprint
 Zeus Energy Blueprint
 Singular Zeus Energy Blueprint
 Amped Zeus Energy Blueprint
 Zeus Olympios Energy Blueprint
+Amped Zeus Olympios Energy Blueprint
 Zeus Radar Blueprint
 Singular Zeus Radar Blueprint
 Zeus Olympios Radar Blueprint
+Amped Zeus Olympios Radar Blueprint
 Zeus Engine Blueprint
 Singular Zeus Engine Blueprint
 Zeus Olympios Engine Blueprint
@@ -2395,11 +2429,13 @@ Chain Lightning Blueprint
 Zeus Chain Lightning Drone Blueprint
 Amped Chain Lightning Blueprint
 Ball Lightning Blueprint
+Zeus Olympios Expander Blueprint
 Zeus' Planar Field+ Augmenter Blueprint
 Amped Zeus Olympios Missile Launcher Blueprint
 Zeus Throne Blueprint
 Hermes Shield Blueprint
 Hermes Quicksilver Shield Blueprint
+Tapered Hermes Shield Blueprint
 Scopic Hermes Quicksilver Shield Blueprint
 Hermes Engine Blueprint
 Tapered Hermes Engine Blueprint
@@ -2410,12 +2446,14 @@ Tapered Hermes Energy Blueprint
 Hermes Fire Starter Blueprint
 Hermes Caduceus Blueprint
 Hermes Radar Blueprint
+Scopic Hermes Radar Blueprint
 Hermes Quicksilver Radar Blueprint
 Scopic Hermes Quicksilver Radar Blueprint
 Hermes Black Cape Blueprint
 Hermes Tapered Black Cape Blueprint
 Hermes Black Cloak Blueprint
 Hermes Quicksilver Black Cape Blueprint
+Cunning of Hermes+ Augmenter Blueprint
 Argeiphontes Hermes Blueprint
 Pax Levitas Blueprint
 Eridium Furnace Blueprint
@@ -2564,6 +2602,7 @@ Pax Cosmologica Fighter
 Twisted Striker
 Harrier Hatchling
 Cara Fighter
+Ayudhin Fighter
 Ksaravis'ayu
 Zarkara Kostha
 Isvasa Kostha
@@ -2626,7 +2665,6 @@ Samgrahaka Dhraka
 Antu Dharka
 Rajanicaravizvadrz Saahistha Dhraka
 Samgrahaka Saahistha Dhraka
-Skilled Sniper Blind Device
 Supreme Super Nuke
 Damaged Kalthi Envelope Device
 Corrupted Backstab Device
@@ -2671,6 +2709,7 @@ Samgrahaka Bhava Blueprint
 Vazi Zavas Blueprint
 Janayitri Zavas Blueprint
 Capital Lipo Driver Blueprint
+Twisted Quadruple Thruster Blueprint
 Burning Blossom Blueprint
 Cirdan's Proton Stream Blueprint
 Grizzly Tackle Blueprint
@@ -2683,6 +2722,7 @@ Cygnus Augmenter Blueprint
 Ohm Augmenter Blueprint
 Grand Navigator's Augmenter Blueprint
 Ult. Artillery Augmenter Fabrication Module
+Twisted Death Augmenter Blueprint
 Vervaardiger Lance Drone Mk VI Blueprint
 Mad Kidd+ Drone Blueprint
 Hybrid Kidd Drone Blueprint
@@ -2775,6 +2815,7 @@ Perilous Shrouding
 Perilous Concealing
 Mythic Defender
 Samgrahaka Akramavar
+Indrakoza Amzuchidvar
 Samgrahaka Bhisajvar
 Triple Agent Drone
 Vervaardiger Lance Drone Mk VI
@@ -2786,7 +2827,6 @@ Ayudhinatiguru Sattva
 Dhatriatiguru Bhava
 Antuatiguru Zavas
 Saluna Psu
-Zarkara Sattva
 Ult. Traction Augmenter
 Ult. Aggravation Augmenter
 Ult. Fading Augmenter
@@ -2842,6 +2882,7 @@ Empyreal Bastion
 Empyreal Bulwark
 Empyreal Buckler
 Empyreal Heater
+Empyreal Pavise
 Psionic Ward
 Psionic Aegis
 Aberrant Stream
@@ -2899,6 +2940,7 @@ Celestial Thruster Blueprint
 Celestial Wither Blueprint
 Celestial Trebuchet Blueprint
 Celestial Defiler Blueprint
+Celestial Surge Transference Blueprint
 Celestial Tampering Drone Controller Blueprint
 Celestial Retooling Drone Controller Blueprint
 Celestial Tinkering Drone Controller Blueprint

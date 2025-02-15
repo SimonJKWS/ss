@@ -19,7 +19,7 @@ namespace ssbot_6_cs {
                     while(current < addrend) {
                         var textToken = memory.ReadWString(current);
                         message += textToken;
-                        current += 0x70;
+                        current += 0x98;
                     }
 
                     // Extract sender name from buffer

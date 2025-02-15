@@ -84,7 +84,7 @@ namespace ssbot_6_cs {
         public static readonly string[] SystemScanners = new string[] { "EDVAC Intensive Prospecting Scanner", "Test Prospect Scanner" };
         public static readonly string[] SurfaceScanners = new string[] { "Assayer's Scanner", "Test Scanner" };
         public static readonly string[] ProspectorBeams = new string[] { "Drilling Beam", "Deeper Core Drilling Beam", "Precision Drilling Beam", "Sensitive Drilling Beam" };
-        public static readonly string[] IgnoredProspectableNodes = new string[] { "Silicon", "Metals", "Nuclear Waste", "Xeno Isotope", "Pyrite" };
+        public static readonly string[] IgnoredProspectableNodes = new string[] { "Silicon", "Metals", "Nuclear Waste", "Xeno Isotope", "Pyrite", "Tin" };
 
         public const long ProspectingCooldown = 48 * 60 * 60 * 1000; // 48 hours
 
@@ -93,7 +93,7 @@ namespace ssbot_6_cs {
         // Base
         public static string homeGalaxy = "Mizar"; //  "Lychee" "Suyoto"
         public static string dumpBase = "Dump";
-        public static string team = "Eminence Front";     // "Eminence Front"  "Trawlers"
+        public static string team = "Trawlers";     // "Eminence Front"  "Trawlers"
 
         public static List<string> forbiddenSystems = new();
         public static List<string> bossSystems = new();

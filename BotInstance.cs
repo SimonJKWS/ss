@@ -369,7 +369,7 @@ namespace ssbot_6_cs {
             try
             {
                 bool b = memory.Read<bool>(memory.shipInfoToggle.finalAddress);
-                bool c = memory.Read<bool>(memory.shipBonusToggle.finalAddress);
+                //bool c = memory.Read<bool>(memory.shipBonusToggle.finalAddress);
                 // Send L key
                 if (!b)
                 {
@@ -1019,7 +1019,7 @@ namespace ssbot_6_cs {
             }
         }
         public void MarkAsEnemy() {
-            SendKey((char)0x54);
+            SendKey((char)Keys.T);
         }
 
         public void DockAt(Entity e) {
@@ -1109,14 +1109,14 @@ namespace ssbot_6_cs {
                             }
                         }
                         var itemOptions = memory.ReadWString(memory.itemOptionsList).Split("|");
-                        var indexOfAll = Array.FindIndex(itemOptions, x => x.Contains("Transfer all"));
+                        var indexOfAll = Array.FindIndex(itemOptions, x => x.Contains("Transfer all..."));
                         if(indexOfAll == -1) {
                             ai?.LogAction("Failed to find 'Transfer all' option");
                             await Task.Delay(1000);
                             mtxDumpLoots = false;
                             return false;
                         }
-                        var posY = indexOfAll * 13 + 5;
+                        var posY = indexOfAll * 14 + 5;
                         pos = memory.ReadVector2Int(memory.itemOptionsPosition);
                         pos += new Vector2(10, posY);
                         pos *= Program.GetDPIScaling();

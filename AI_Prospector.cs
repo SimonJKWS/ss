@@ -89,18 +89,21 @@ namespace ssbot_6_cs {
             if(message.message.Contains("Scanning [")){
                 waitingForScanToFinish = true;
             }
-            if(message.message.Contains("Prospectable nodes detected in scan of") && message.message.Contains(targetGalaxy.name)) {
+            if (message.message.Contains("Prospectable nodes detected in scan of") && message.message.Contains(targetGalaxy.name))
+            {
                 // Extract resources from string, resources start after the last : and are separated by comma
                 var resources = message.message.Split(':').Last().Split(',');
-                foreach(var resource in resources) {
+                foreach (var resource in resources)
+                {
                     var res = resource.Trim();
                     res = res.TrimEnd('.');
                     res = res.TrimStart('[').TrimEnd(']');
-                    if(res == "") continue;
+                    if (res == "") continue;
                     availableResources.Add(res);
                 }
                 // Remove ignored resources from available resources
-                foreach(var ignoredResource in Program.IgnoredProspectableNodes) {
+                foreach (var ignoredResource in Program.IgnoredProspectableNodes)
+                {
                     availableResources.RemoveAll(e => e.Contains(ignoredResource));
                 }
                 availableResources.Remove(".");
@@ -108,7 +111,7 @@ namespace ssbot_6_cs {
                 waitingForScanToFinish = false;
                 return;
             }
-            if(message.message.Contains("Nothing detected in scan") || message.message.Contains("Droppable items on Comet")) {
+            if (message.message.Contains("Nothing detected in scan") || message.message.Contains("Droppable items on Comet")) {
                 isTargetScanned = true;
             }
             if(message.message.Contains("Scanning failed")) {
@@ -359,7 +362,7 @@ namespace ssbot_6_cs {
             if(targetSolarbodyId == 0) {
                 LogError("No target solarbody found");
                 var resourcesStr = string.Join(", ", availableResources.Select(r => r.ToString()));
-                LogError("Failed to extract resources from system: " + resourcesStr);
+                //LogError("Failed to extract resources from system: " + resourcesStr);
                 SystemProspected();
                 return;
             }
