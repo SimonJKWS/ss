@@ -338,6 +338,86 @@ readMem(_aobresult18+3, 4)
 define(ap_ClientFocus, _scan18)
 registersymbol(ap_ClientFocus)
 
+// ===== ObjectList
+// AOB
+alloc(_scan30, 4)
+registersymbol(_scan30)
+aobscan(_aobresult30, 8B 7D D0 8B 0D ?? ?? ?? ?? 8B)
+_scan30:
+readMem(_aobresult30+5, 4)
+define(ap_ObjectList, _scan30)
+registersymbol(ap_ObjectList)
+
+// ===== Selected target ID
+// AOB
+alloc(_scan3, 4)
+registersymbol(_scan3)
+aobscan(_aobresult3, 74 22 3B 05 ?? ?? ?? ?? 74 1A)
+_scan3:
+readMem(_aobresult3+4, 4)
+define(ap_selectedTargetID, _scan3)
+registersymbol(ap_selectedTargetID)
+
+// ===== Selected Target Data
+// AOB
+alloc(_scan5, 4)
+registersymbol(_scan5)
+aobscan(_aobresult5, 39 1D ?? ?? ?? ?? 75 38 8B 0D )
+_scan5:
+readMem(_aobresult5+2, 4)
+define(ap_selectedTargetData, _scan5)
+registersymbol(ap_selectedTargetData)
+
+// ===== Autopilot
+// AOB
+alloc(_scan4, 4)
+registersymbol(_scan4)
+aobscan(_aobresult4, EB 06 8B 0D ?? ?? ?? ?? 8B 3D)
+_scan4:
+readMem(_aobresult4+4, 4)
+define(ap_autopilot, _scan4)
+registersymbol(ap_autopilot)
+
+// ===== GUI Base
+// AOB
+alloc(_scan6, 4)
+registersymbol(_scan6)
+aobscan(_aobresult6, 32 DB 8B 3D ?? ?? ?? ?? 85 FF)
+_scan6:
+readMem(_aobresult6+4, 4)
+define(ap_GUIBase, _scan6)
+registersymbol(ap_GUIBase)
+
+// ===== Chat Base
+// AOB
+alloc(_scan7, 4)
+registersymbol(_scan7)
+aobscan(_aobresult7, A1 ?? ?? ?? ?? 85 C0 74 0D 80 B8)
+_scan7:
+readMem(_aobresult7+1, 4)
+define(ap_ChatBase, _scan7)
+registersymbol(ap_ChatBase)
+
+// ===== Location Base
+// AOB
+alloc(_scan11, 4)
+registersymbol(_scan11)
+aobscan(_aobresult11, 73 6C A1 ?? ?? ?? ?? 0F 57 C0)
+_scan11:
+readMem(_aobresult11+3, 4)
+define(ap_LocationBase, _scan11)
+registersymbol(ap_LocationBase)
+// ===== SelectedWeaponID
+// AOB
+alloc(_scan17, 4)
+registersymbol(_scan17)
+aobscan(_aobresult17, A1 ?? ?? ?? ?? 56 8B F1 8B 56 38)
+_scan17:
+readMem(_aobresult17+1, 4)
+define(ap_SelectedWeaponID, _scan17)
+registersymbol(ap_SelectedWeaponID)
+
+
 //============= ADDRESSES ===============
 // _playerBase ***
 define(_playerBase, "Star Sonata.exe"+87F2CC)
@@ -532,24 +612,13 @@ unregistersymbol(_playerBase)
         </CheatEntry>
         <CheatEntry>
           <ID>4835</ID>
-          <Description>"Autopilot (-8 from Static Address After Scan)"</Description>
+          <Description>"Autopilot (Take 8 away from the static pointer for true base)"</Description>
           <ShowAsHex>1</ShowAsHex>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>4 Bytes</VariableType>
           <Address>ap_autopilot</Address>
           <Offsets>
             <Offset>8</Offset>
-          </Offsets>
-        </CheatEntry>
-        <CheatEntry>
-          <ID>4886</ID>
-          <Description>"Autopilot2 (X,Y,ID)"</Description>
-          <ShowAsHex>1</ShowAsHex>
-          <ShowAsSigned>0</ShowAsSigned>
-          <VariableType>4 Bytes</VariableType>
-          <Address>ap_autopilot2</Address>
-          <Offsets>
-            <Offset>0</Offset>
           </Offsets>
         </CheatEntry>
         <CheatEntry>
@@ -575,17 +644,6 @@ unregistersymbol(_playerBase)
           </Offsets>
         </CheatEntry>
         <CheatEntry>
-          <ID>4854</ID>
-          <Description>"BG Rendering Base (-4 from Static Address after scan)"</Description>
-          <ShowAsHex>1</ShowAsHex>
-          <ShowAsSigned>0</ShowAsSigned>
-          <VariableType>4 Bytes</VariableType>
-          <Address>ap_BGRenderingBase</Address>
-          <Offsets>
-            <Offset>8</Offset>
-          </Offsets>
-        </CheatEntry>
-        <CheatEntry>
           <ID>4877</ID>
           <Description>"Location Base"</Description>
           <ShowAsHex>1</ShowAsHex>
@@ -598,13 +656,13 @@ unregistersymbol(_playerBase)
         </CheatEntry>
         <CheatEntry>
           <ID>4922</ID>
-          <Description>"Danger Factor (try the bottom Static Address -MUST NOT BE IN 0DF GAL)"</Description>
+          <Description>"Danger Factor (Just +30 the static From Location Base)"</Description>
           <ShowAsHex>1</ShowAsHex>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>4 Bytes</VariableType>
-          <Address>ap_DangerFactor</Address>
+          <Address>ap_LocationBase</Address>
           <Offsets>
-            <Offset>0</Offset>
+            <Offset>30</Offset>
           </Offsets>
         </CheatEntry>
         <CheatEntry>
@@ -684,14 +742,6 @@ unregistersymbol(_playerBase)
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>4 Bytes</VariableType>
           <Address>_autopilot</Address>
-        </CheatEntry>
-        <CheatEntry>
-          <ID>8039</ID>
-          <Description>"Autopilot2 (X,Y,ID)"</Description>
-          <ShowAsHex>1</ShowAsHex>
-          <ShowAsSigned>0</ShowAsSigned>
-          <VariableType>4 Bytes</VariableType>
-          <Address>_autopilot2</Address>
         </CheatEntry>
         <CheatEntry>
           <ID>8040</ID>
@@ -3053,6 +3103,23 @@ unregistersymbol(_playerBase)
       <Offsets>
         <Offset>OFF_NAME</Offset>
       </Offsets>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>8140</ID>
+      <Description>"Max Speed"</Description>
+      <ShowAsSigned>0</ShowAsSigned>
+      <VariableType>Double</VariableType>
+      <Address>_playerBase</Address>
+      <Offsets>
+        <Offset>OFF_SPEEDMAX</Offset>
+      </Offsets>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>8139</ID>
+      <Description>"No description"</Description>
+      <ShowAsHex>1</ShowAsHex>
+      <VariableType>4 Bytes</VariableType>
+      <Address>"Star Sonata.exe"+87F2F0</Address>
     </CheatEntry>
   </CheatEntries>
   <CheatCodes>

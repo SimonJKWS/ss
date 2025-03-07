@@ -1,8 +1,15 @@
 [
   {
     "id": 0,
-    "name": "",
-    "range": 0,
-    "dps": 0
+    "name": "Radish Torch",
+    "range": 172,
+    "dps": 2382.979
+  },
+  {
+    "id": 0,
+    "name": "Anti-Transmographic Decombulator",
+    "range": 2004,
+    "dps": -73133.55
   }
+  
 ]

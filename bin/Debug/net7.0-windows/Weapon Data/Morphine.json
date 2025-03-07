@@ -1,20 +1,14 @@
 [
   {
     "id": 0,
-    "name": "Radish Torch",
-    "range": 66,
-    "dps": 603.175
+    "name": "Twisted Torch",
+    "range": 160,
+    "dps": 660
   },
   {
     "id": 0,
-    "name": "Excommunicator",
-    "range": 998,
-    "dps": 493.685
-  },
-  {
-    "id": 0,
-    "name": "Neutron Laser III",
-    "range": 154,
-    "dps": 505.376
+    "name": "Anti-Transmographic Decombulator",
+    "range": 1650,
+    "dps": -27591.133
   }
 ]

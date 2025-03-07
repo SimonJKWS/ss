@@ -246,5 +246,17 @@
   {
     "name": "Wormhole to Bonnet",
     "leadsTo": "Chappeau"
+  },
+  {
+    "name": "Rift to Trials of adum",
+    "leadsTo": "Lobby of adum"
+  },
+  {
+    "name": "Wormhole to Serengeti Blockade",
+    "leadsTo": "Ngorongoro"
+  },
+  {
+    "name": "Wormhole to The Serengeti",
+    "leadsTo": "Serengeti Nebula"
   }
 ]
