@@ -1,5 +1,7 @@
-﻿namespace ssbot_6_cs {
-    internal class AI_Assist: AI {
+﻿namespace ssbot_6_cs
+{
+    internal class AI_Assist : AI
+    {
         public override string? name => "Assist";
 
         // ===== Settings
@@ -33,90 +35,109 @@
         private State state;
 
         // ===== Overrides
-        public override void Start(BotInstance bot) {
+        public override void Start(BotInstance bot)
+        {
             base.Start(bot);
             bot.onSystemChangedAndLoaded += Bot_onSystemChangedAndLoaded;
             //role = Role.DPS;
-            if(leaderName == "") {
+            if (leaderName == "")
+            {
                 Program.Log("Warning: AI assist has no leader set");
             }
         }
-        public override bool End() {
+        public override bool End()
+        {
             bot!.onSystemChangedAndLoaded -= Bot_onSystemChangedAndLoaded;
             return base.End();
         }
 
         // ===== Callbacks
-        private void Bot_onSystemChangedAndLoaded() {
-            if(checkingGalForLeader) {
+        private void Bot_onSystemChangedAndLoaded()
+        {
+            if (checkingGalForLeader)
+            {
                 leaderEntity = bot!.entityList.FindByName(leaderName, ref bot.entityList.allShips);
-                if(leaderEntity == null) lookForLeaderState = LookForLeaderState.ProbablyDocked;
+                if (leaderEntity == null) lookForLeaderState = LookForLeaderState.ProbablyDocked;
                 checkingGalForLeader = false;
             }
         }
 
         #region ===== Utils
-        public static BotInstance? GetLeaderBot() {
-            if(leaderName == "") {
+        public static BotInstance? GetLeaderBot()
+        {
+            if (leaderName == "")
+            {
                 return null;
             }
-            lock(Program.bots) {
-                foreach(var bot in Program.bots) {
-                    if(bot.playerEntity != null && bot.playerEntity.name == leaderName) return bot;
+            lock (Program.bots)
+            {
+                foreach (var bot in Program.bots)
+                {
+                    if (bot.playerEntity != null && bot.playerEntity.name == leaderName) return bot;
                 }
             }
             return null;
         }
         #endregion
 
-        private void Attack(ref bool moved) {
-            if(bot.combatai == null) return;
+        private void Attack(ref bool moved)
+        {
+            if (bot.combatai == null) return;
             Entity? priorityTarget = null;
-            if(priorityTargetId != 0) {
+            if (priorityTargetId != 0)
+            {
                 bot!.combatai!.SetPriorityTarget(priorityTargetId);
                 priorityTarget = bot.entityList.GetEntityByID(priorityTargetId);
-                if(priorityTarget != null && bot.combatai.Update(!moved && allowCombatMovement, true, out moved, combatDistance)) state = State.Combat;
+                if (priorityTarget != null && bot.combatai.Update(!moved && allowCombatMovement, true, out moved, combatDistance)) state = State.Combat;
             }
-            if(fireAtWill && priorityTarget == null) {
+            if (fireAtWill && priorityTarget == null)
+            {
                 bot!.combatai!.Update(!moved && allowCombatMovement, true, out moved, combatDistance);
             }
         }
         // ===== Update
-        public override void Update() {
+        public override void Update()
+        {
             base.Update();
 
-            if(bot!.IsDead) {
+            if (bot!.IsDead)
+            {
                 LogAction("Dead");
                 bot.StopShip();
                 return;
             }
             state = State.Idle;
 
-            if(GetLeaderBot() == bot) return;
+            if (GetLeaderBot() == bot) return;
 
             leaderEntity = bot!.entityList.FindByName(leaderName, ref bot.entityList.allShips);
-            if(leaderEntity != null) {
+            if (leaderEntity != null)
+            {
                 leaderLastPosition = leaderEntity.position;
             }
 
             bool hasLootTarget = false;
             bool moved = false;
-            if(scoopLoots) {
+            if (scoopLoots)
+            {
                 var pos = leaderEntity == null ? bot.playerEntity.position : leaderEntity.position;
                 hasLootTarget = bot.ScoopLoot(combatDistance, out moved, true, null, pos);
-                if(hasLootTarget) state = State.Combat;
+                if (hasLootTarget) state = State.Combat;
             }
 
-            if(useSuperitems) {
+            if (useSuperitems)
+            {
                 var superitemnames = Program.superItems.Where(item => item.useConditions?.Invoke(bot) ?? true).Select(item => item.itemName).ToArray();
                 var availableSuperitem = bot.inventory.GetItemNoCooldown(superitemnames);
-                if(availableSuperitem != null) {
+                if (availableSuperitem != null)
+                {
                     bot.inventory.UseItem(availableSuperitem);
                 }
             }
 
-            if(bot.combatai != null) bot.combatai.targetMode = CombatAI.TargetMode.Nearest;
-            switch(bot.botSettings.squadRole) {
+            if (bot.combatai != null) bot.combatai.targetMode = CombatAI.TargetMode.Nearest;
+            switch (bot.botSettings.squadRole)
+            {
                 case Role.None:
                     // Just do nothing
                     break;
@@ -128,20 +149,25 @@
                 case Role.Healer:
                     var primaryTarget = bot.entityList.FindByName(bot.botSettings.focusHeal, ref bot.entityList.allShips);
                     var highestRangeWeapon = GetHealingWeaponWithHighestRange();
-                    if(highestRangeWeapon == null) {
+                    if (highestRangeWeapon == null)
+                    {
                         LogAction("No healing weapons");
                         break;
                     }
                     Entity? secondaryTarget = null;
-                    if(primaryTarget == null || primaryTarget.shieldPercent > 0.9f) {
+                    if (primaryTarget == null || primaryTarget.shieldPercent > 0.9f)
+                    {
                         Entity? lowestShield = null;
                         double lowestShieldPercent = 0.5f;
 
                         // Get secondary target with < 35% shield
-                        if(lowestShield == null) {
+                        if (lowestShield == null)
+                        {
                             lowestShieldPercent = 0.35f;
-                            bot.entityList.Enumerate(entity => {
-                                if(entity.shieldMax > 0 && entity.shieldPercent < lowestShieldPercent && Vector2.Distance(player.position, entity.position) < highestRangeWeapon.range) {
+                            bot.entityList.Enumerate(entity =>
+                            {
+                                if (entity.shieldMax > 0 && entity.shieldPercent < lowestShieldPercent && Vector2.Distance(player.position, entity.position) < highestRangeWeapon.range)
+                                {
                                     lowestShieldPercent = entity.shieldPercent;
                                     lowestShield = entity;
                                 }
@@ -149,10 +175,13 @@
                             }, bot.entityList.friendly);
                         }
                         // Get secondary target within healing range and <95% shield
-                        if(lowestShield == null) {
+                        if (lowestShield == null)
+                        {
                             lowestShieldPercent = 0.75f;
-                            bot.entityList.Enumerate(entity => {
-                                if(entity.shieldMax > 0 && entity.shieldPercent < lowestShieldPercent && Vector2.Distance(player.position, entity.position) < highestRangeWeapon.range) {
+                            bot.entityList.Enumerate(entity =>
+                            {
+                                if (entity.shieldMax > 0 && entity.shieldPercent < lowestShieldPercent && Vector2.Distance(player.position, entity.position) < highestRangeWeapon.range)
+                                {
                                     lowestShieldPercent = entity.shieldPercent;
                                     lowestShield = entity;
                                 }
@@ -174,12 +203,13 @@
                         secondaryTarget = lowestShield;
                     }
 
-                    void Heal(Entity entity) {
+                    void Heal(Entity entity)
+                    {
                         var distance = Vector2.Distance(bot.playerEntity.position, entity.position);
                         var bestWeapon = GetBestHealingWeapon()!;
                         var bestWeaponInRange = GetBestHealingWeaponWithRange(distance)!;
 
-                        if(bestWeaponInRange == null) bestWeaponInRange = highestRangeWeapon;
+                        if (bestWeaponInRange == null) bestWeaponInRange = highestRangeWeapon;
 
                         bot.SelectTarget(ref entity);
                         if (!bot.IsAutopilotOn())
@@ -199,17 +229,24 @@
                         }
 
                         var weaponItem = bot.inventory.GetItem(bestWeaponInRange.name);
-                        if(weaponItem != null) bot.inventory.UseItem(weaponItem);
+                        if (weaponItem != null) bot.inventory.UseItem(weaponItem);
                         bot.Shoot(true);
                     }
 
-                    if(primaryTarget != null && primaryTarget.shieldPercent <= 0.9f) {
+                    if (primaryTarget != null && primaryTarget.shieldPercent <= 0.9f)
+                    {
                         Heal(primaryTarget);
-                    } else if(secondaryTarget != null) {
+                    }
+                    else if (secondaryTarget != null)
+                    {
                         Heal(secondaryTarget);
-                    } else if(primaryTarget != null && player.energyPercent > 0.5f) {
+                    }
+                    else if (primaryTarget != null && player.energyPercent > 0.5f)
+                    {
                         Heal(primaryTarget);
-                    } else {
+                    }
+                    else
+                    {
                         bot.Shoot(false);
                     }
 
@@ -218,23 +255,27 @@
                     bool shouldElec = true;
                     bool hasLoot = bot.entityList.loot.Count > 0;
                     var elecTractor = bot.inventory.GetItem(Program.ElecTractors);
-                    if(elecTractor != null && bot.botSettings.focusElec != "" && (!elecTractor.isEquipped || !bot.playerEntity.isTractored)) {
+                    if (elecTractor != null && bot.botSettings.focusElec != "" && (!elecTractor.isEquipped || !bot.playerEntity.isTractored))
+                    {
                         // Equip elec tractor
-                        if(elecTractor == null) break;
-                        if(!elecTractor.isEquipped) {
+                        if (elecTractor == null) break;
+                        if (!elecTractor.isEquipped)
+                        {
                             bot.inventory.UseItem(elecTractor);
                             break;
                         }
 
                         var target = bot.entityList.FindByName(bot.botSettings.focusElec, ref bot.entityList.allShips);
-                        if(target == null) break;
-                        if(target.energy / target.energyMax > 0.9f && hasLoot) shouldElec = false;
-                        if(shouldElec) bot.Tractor(target);
+                        if (target == null) break;
+                        if (target.energy / target.energyMax > 0.9f && hasLoot) shouldElec = false;
+                        if (shouldElec) bot.Tractor(target);
                     }
-                    if(allowLootScooping) {
-                        if(!bot.tractorUsedThisFrame && hasLoot) {
+                    if (allowLootScooping)
+                    {
+                        if (!bot.tractorUsedThisFrame && hasLoot)
+                        {
                             var pullTractor = bot.inventory.GetItem(Program.PullTractors);
-                            if(pullTractor != null && !pullTractor.isEquipped) bot.inventory.UseItem(pullTractor);
+                            if (pullTractor != null && !pullTractor.isEquipped) bot.inventory.UseItem(pullTractor);
                         }
                         bot.ScoopLoot(idleDistance, out moved, allowCombatMovement);
                     }
@@ -249,48 +290,62 @@
                     break;
             }
 
-            if(leaderEntity != null) {
-                if(state == State.Idle && Vector2.Distance(bot.playerEntity.position, leaderEntity.position) > idleDistance) {
+            if (leaderEntity != null)
+            {
+                if (state == State.Idle && Vector2.Distance(bot.playerEntity.position, leaderEntity.position) > idleDistance)
+                {
                     bot.Autopilot(ref leaderEntity);
                     moved = true;
-                } else if(state == State.Combat && Vector2.Distance(bot.playerEntity.position, leaderEntity.position) > combatDistance) {
+                }
+                else if (state == State.Combat && Vector2.Distance(bot.playerEntity.position, leaderEntity.position) > combatDistance)
+                {
                     bot.Autopilot(ref leaderEntity);
                     moved = true;
                 }
             }
 
-            if(!bot.lockToPositionToggle && !moved && autoBrake && !bot.IsAutopilotOn() && player.speed > 0) {
+            if (!bot.lockToPositionToggle && !moved && autoBrake && !bot.IsAutopilotOn() && player.speed > 0)
+            {
                 bot.StopShip();
             }
         }
 
-        public Weapon? GetBestHealingWeapon() {
+        public Weapon? GetBestHealingWeapon()
+        {
             Weapon? ret = null;
             double lowestDps = 0;
-            foreach(var weapon in bot!.weapons) {
-                if(weapon.dps > lowestDps) {
+            foreach (var weapon in bot!.weapons)
+            {
+                if (weapon.dps > lowestDps)
+                {
                     lowestDps = weapon.dps;
                     ret = weapon;
                 }
             }
             return ret;
         }
-        public Weapon? GetBestHealingWeaponWithRange(double range) {
+        public Weapon? GetBestHealingWeaponWithRange(double range)
+        {
             Weapon? ret = null;
             double lowestDps = 0;
-            foreach(var weapon in bot!.weapons) {
-                if(weapon.dps > lowestDps && weapon.range > range) {
+            foreach (var weapon in bot!.weapons)
+            {
+                if (weapon.dps > lowestDps && weapon.range > range)
+                {
                     lowestDps = weapon.dps;
                     ret = weapon;
                 }
             }
             return ret;
         }
-        public Weapon? GetHealingWeaponWithHighestRange() {
+        public Weapon? GetHealingWeaponWithHighestRange()
+        {
             Weapon? ret = null;
             double highestRange = 0;
-            foreach(var weapon in bot!.weapons) {
-                if(weapon.dps < 0 && weapon.range > highestRange) {
+            foreach (var weapon in bot!.weapons)
+            {
+                if (weapon.dps < 0 && weapon.range > highestRange)
+                {
                     highestRange = weapon.range;
                     ret = weapon;
                 }

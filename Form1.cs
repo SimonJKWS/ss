@@ -1,4 +1,5 @@
 using System.Diagnostics;
+using static ssbot_6_cs.AI_Assist;
 using Timer = System.Windows.Forms.Timer;
 
 namespace ssbot_6_cs
@@ -933,12 +934,70 @@ namespace ssbot_6_cs
 
         private void button28_Click(object sender, EventArgs e)
         {
-            
+
             {
-                
+
             }
 ;
         }
+        // BOTTOM BUTTONS
+        private void btnOpenCommands_Click(object sender, EventArgs e)
+        {
+            // Create and show a new instance of CommandPanelForm.
+            CommandPanelForm commandPanel = new CommandPanelForm();
+            commandPanel.Show();
+        }
+        private void btnAllAiAssist_Click(object sender, EventArgs e)
+        {
+            // Lock the bots list while iterating.
+            lock (Program.bots)
+            {
+                foreach (var bot in Program.bots)
+                {
+                    // Set each bot's AI to AI_Assist.
+                    bot.SetAI<AI_Assist>(true);
+                    bot.Log("Set AI to AI_Assist");
+                }
+            }
+            Program.LogSpecial("ALL AI_ASSIST command executed for all bots.");
+        }
+        private void btnSetCombatAiByRole_Click(object sender, EventArgs e)
+        {
+            lock (Program.bots)
+            {
+                foreach (var bot in Program.bots)
+                {
+                    // Only consider bots using AI_Assist.
+                    if (!(bot.ai is AI_Assist))
+                        continue;
+
+                    // Set Combat AI based on the bot's role.
+                    switch (bot.botSettings.squadRole)
+                    {
+                        case Role.DPS:
+                            // Assuming you have a CombatAI_Sniper class.
+                            bot.SetCombatAI<CombatAI_Sniper>();
+                            bot.Log("Set Combat AI to Sniper for DPS role");
+                            break;
+                        case Role.Gunner:
+                            bot.SetCombatAI<CombatAI_Gunner>();
+                            bot.Log("Set Combat AI to Gunner for Gunner role");
+                            break;
+                        case Role.FC:
+                            bot.SetCombatAI<CombatAI_FC>();
+                            bot.Log("Set Combat AI to FC for FC role");
+                            break;
+                        // Add additional cases if desired.
+                        default:
+                            // Optionally, set a default combat AI or do nothing.
+                            break;
+                    }
+                }
+            }
+            Program.LogSpecial("Combat AI set based on roles for all bots.");
+        }
+        
+
     }
 
     public static class ThreadHelperClass
@@ -1063,5 +1122,6 @@ namespace ssbot_6_cs
                 }
             }
         }
+
     }
 }

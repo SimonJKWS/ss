@@ -35,6 +35,12 @@
         ///  Required method for Designer support - do not modify
         ///  the contents of this method with the code editor.
         /// </summary>
+        /// 
+
+        // Defining Bottom Buttons
+        private Button btnOpenCommands;
+        private Button btnAllAiAssist;
+        private Button btnSetCombatAiByRole;       
         private void InitializeComponent()
         {
             consoleText = new RichTextBox();
@@ -70,6 +76,9 @@
             button13 = new Button();
             button15 = new Button();
             button14 = new Button();
+            btnOpenCommands = new Button();
+            btnAllAiAssist = new Button();
+            btnSetCombatAiByRole = new Button();
             panel1.SuspendLayout();
             SuspendLayout();
             // 
@@ -562,6 +571,42 @@
             button14.UseVisualStyleBackColor = false;
             button14.Click += button14_Click;
             // 
+            // btnOpenCommands
+            // 
+            btnOpenCommands.BackColor = Color.DimGray;
+            btnOpenCommands.ForeColor = Color.DarkBlue;
+            btnOpenCommands.Location = new Point(10, 520);
+            btnOpenCommands.Name = "btnOpenCommands";
+            btnOpenCommands.Size = new Size(150, 30);
+            btnOpenCommands.TabIndex = 5;
+            btnOpenCommands.Text = "Open Commands";
+            btnOpenCommands.UseVisualStyleBackColor = true;
+            btnOpenCommands.Click += btnOpenCommands_Click;
+            // 
+            // btnAllAiAssist
+            // 
+            btnAllAiAssist.BackColor = Color.DimGray;
+            btnAllAiAssist.ForeColor = Color.DarkBlue;
+            btnAllAiAssist.Location = new Point(955, 502);
+            btnAllAiAssist.Name = "btnAllAiAssist";
+            btnAllAiAssist.Size = new Size(133, 29);
+            btnAllAiAssist.TabIndex = 6;
+            btnAllAiAssist.Text = "ALL AI_ASSIST";
+            btnAllAiAssist.UseVisualStyleBackColor = true;
+            btnAllAiAssist.Click += btnAllAiAssist_Click;
+            // 
+            // btnSetCombatAiByRole
+            // 
+            btnSetCombatAiByRole.BackColor = Color.DimGray;
+            btnSetCombatAiByRole.ForeColor = Color.DarkBlue;
+            btnSetCombatAiByRole.Location = new Point(1094, 502);
+            btnSetCombatAiByRole.Name = "btnSetCombatAiByRole";
+            btnSetCombatAiByRole.Size = new Size(133, 29);
+            btnSetCombatAiByRole.TabIndex = 7;
+            btnSetCombatAiByRole.Text = "Set Combat AI by Role";
+            btnSetCombatAiByRole.UseVisualStyleBackColor = true;
+            btnSetCombatAiByRole.Click += btnSetCombatAiByRole_Click;
+            // 
             // BotWindow
             // 
             AutoScaleMode = AutoScaleMode.None;
@@ -573,6 +618,9 @@
             Controls.Add(label1);
             Controls.Add(consoleText);
             Controls.Add(panel1);
+            Controls.Add(btnOpenCommands);
+            Controls.Add(btnSetCombatAiByRole);
+            Controls.Add(btnAllAiAssist);
             ForeColor = Color.Aqua;
             Margin = new Padding(3, 2, 3, 2);
             MaximumSize = new Size(87501, 75009);

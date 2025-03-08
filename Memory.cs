@@ -61,9 +61,9 @@ namespace ssbot_6_cs {
         // == Input ==
         public MemoryAddress hotkey0itemID1 = new(0x8D48AC, new List<int> { 0x4, 0x0, 0x8, 0x0, 0x1C }, 0x0);
         public MemoryAddress hotkey0itemID2 = new(0x8D48AC, new List<int> { 0x4, 0x0, 0x8, 0x0, 0x18 }, 0x0);
-        public MemoryAddress input_spacebar = new(0x87F3A5, 0x0);
+        public MemoryAddress input_spacebar = new(0x87F3B0, 0x0);
         public MemoryAddress input_shipStopped = new(0x87F3A4, 0x0);
-        public MemoryAddress loginInput = new(0x006F1258, new List<int> { 0x40, 0x0, 0x0, 0x4, 0x1C, 0x1CC }, 0x0);
+        public MemoryAddress loginInput = new(0x0087F1B8, new List<int> { 0x40, 0x0, 0x0, 0x4, 0x1C, 0x1CC }, 0x0);
         // == Chat ==
         public MemoryAddress chatMessageListBegin = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x8, 0xC, 0, 0x570, 0x10 }, 0);
         public MemoryAddress chatMessageListEnd = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x8, 0xC, 0, 0x570, 0x14 }, 0);
@@ -82,6 +82,7 @@ namespace ssbot_6_cs {
         public MemoryAddress itemTransferOptionsList = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x20, 0xC, 0x10, 0xC, 0xC, 0x9C }, 0x0);
         public MemoryAddress itemTransferAllOptionsPosition = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x20, 0xC, 0x10, 0xC, 0xC, 0x38 }, 0x0);
         public MemoryAddress undockButtonPos = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x4, 0xC, 0x8, 0xC, 0x2C, 0x38 }, 0x0);
+        public MemoryAddress characterSelection = new(GUI_BASE, new List<int> { 0x40, 0x8, 0x59C, 0xC, 0x18, 0xC }, 0x0);
 
         public MemoryAddress inventoryToggle = new(INVENTORY_WINDOW_BASE, new List<int> { 0x48, 0x0, 0x8, 0xC, 0x98 }, 0x0);
         public MemoryAddress itemOptionsToggle = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x20, 0xC, 0x10, 0x98 }, 0x0);
@@ -136,7 +137,7 @@ namespace ssbot_6_cs {
             public const int entity_shieldRegen = 0x498;
             public const int entity_shieldMax = 0x598;
 
-            public const int entity_energy = 0x58;
+            public const int entity_energy = 0x558;
             public const int entity_energyRegen = 0x490;
             public const int entity_energyMax = 0x5A4;
             // === Chat
@@ -191,6 +192,7 @@ namespace ssbot_6_cs {
             itemTransferOptionsList.ResolveAddress(this);
             itemTransferAllOptionsPosition.ResolveAddress(this);
             undockButtonPos.ResolveAddress(this);
+            characterSelection.ResolveAddress(this);
 
             inventoryToggle.ResolveAddress(this);
             itemOptionsToggle.ResolveAddress(this);

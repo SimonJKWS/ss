@@ -1,6 +1,7 @@
 using Newtonsoft.Json;
 using System.Diagnostics;
 using System.Runtime.InteropServices;
+using System.Windows.Forms.VisualStyles;
 
 namespace ssbot_6_cs {
     internal static class Program {
@@ -64,8 +65,10 @@ namespace ssbot_6_cs {
             "Delquad Spawn", "Ayudhin Fighter",  "Nightfury Hatchling", "Pax Cosmologica Fighter",  "Kidd's Henchman",  "Hawk Hatchling", "Harrier Hatchling", "Zeus Chair", "Qokuji'qii", "Panther Kitten Fighter", "Cerberus Fighter", "Honey Striker", "Twisted Striker" 
         };
         public static readonly string[] TorchNames = new string[] { "Radish Torch", "Twisted Torch", "Nectar Torch" };
-        public static readonly string[] DPEAuraNames = new string[] { "Commander's Enlightenment" };
-        public static readonly string[] TravelAuraNames = new string[] { "Capital Ship Traveling Field 6" };
+        public static readonly string[] DPEAuraNames = new string[] { "Celestial Offensive Order", "Celestial Devastation Order" };
+
+
+        public static readonly string[] TravelAuraNames = new string[] { "Capital Ship Traveling Field 6", "Capital Ship Traveling Field 7", "Capital Ship Traveling Field 8" };
         public static readonly string[] FieldAmplifierNames = new string[] { "Amplified Field Amplification Device" };
         public static readonly string[] GroupTranswarpNames = new string[] { "Blue Photon Armada Transwarp" };
         public static readonly string[] SelfTranswarpNames = new string[] { "?" };
@@ -75,7 +78,7 @@ namespace ssbot_6_cs {
         public static readonly string[] PullTractors = new string[] { "Flaming Snow Reign" };
         public static readonly string[] MissileNames = new string[] { "Visphotakapad Ksaravis'ayu", "Ksaravis'ayu", "Large MIRV Rocket", "Large Paxian Missile", "Medium Paxian Missile", "Large Disintergrator Missile" };
         public static readonly string[] MissileCrateNames = new string[] { "Visphotakapad Ksaravis'ayu Pod", "Ksaravis'ayu Pod", "Ammo Crate - Large MIRV Rocket", "Ammo Crate - Large Paxian Missile", "Ammo Crate - Medium Paxian Missile", "Ammo Crate - Large Disintergrator Missile" };
-
+        public static readonly string[] HPSDrones = new string[] { "Red Medic", "Twisted Extensive Charge Drone", "Samgrahaka Bhisajvar", "Heavy Kidd Drone" };
         // Prospecting (Temp: ,"Perilous Space", "Kalthi Depths", "Subspace Dimension"
         public static readonly string[] ProspectableLayers = new string[] { 
             "EarthForce Space", "Wild Space","Perilous Space",
@@ -158,164 +161,23 @@ namespace ssbot_6_cs {
         }
 
 
-        private static IntPtr HookCallback(int nCode, IntPtr wParam, IntPtr lParam) {
-            if(nCode >= 0 && wParam == (IntPtr)WM_KEYDOWN) {
+        private static IntPtr HookCallback(int nCode, IntPtr wParam, IntPtr lParam)
+        {
+            if (nCode >= 0 && wParam == (IntPtr)WM_KEYDOWN)
+            {
                 int vkCode = Marshal.ReadInt32(lParam);
-                try {
-                    if((Keys)vkCode == Keys.F1) { // Ap to leader in the same location
-                        var leader = AI_Assist.GetLeaderBot();
-                        if(leader == null) {
-                            Program.LogSpecial("Leader not found");
-                            goto ret;
-                            
-                        }
-                        lock(Program.bots) {
-                            foreach(var bot in Program.bots) {
-                                if(bot == leader || bot.IsDead) continue;
-                                if(bot.currentLocation != leader.currentLocation) continue;
-                                if(bot.ai is AI_Assist) {
-                                    bot.Autopilot(leader.playerEntity.position);
-                                }
-                            }
-                        }
-                    } else if((Keys)vkCode == Keys.F2) { // Ap to leader's target in the same location
-                        var leader = AI_Assist.GetLeaderBot();
-                        lock(Program.bots) {
-                            if(leader == null) {
-                                Program.LogSpecial("Leader not found");
-                                goto ret;
-                            }
-                            var leadersTarget = leader.entityList.GetEntityByID(leader.GetSelectedTargetID());
-                            if(leadersTarget == null) {
-                                Program.LogSpecial("Leader's target not found");
-                                goto ret;
-                            }
-
-                            foreach(var bot in Program.bots) {
-                                if(bot == leader || bot.IsDead) continue;
-                                if(bot.currentLocation != leader.currentLocation) continue;
-                                if(bot.ai is AI_Assist) bot.Autopilot(leadersTarget.position);
-                            }
-                        }
-                    } else if((Keys)vkCode == Keys.F3) { // Set as priority target
-                        var leader = AI_Assist.GetLeaderBot();
-                        if(leader == null) {
-                            Program.LogSpecial("Leader not found");
-                            goto ret;
-                        }
-                        var targetId = leader.GetSelectedTargetID();
-                        if(targetId == 0) {
-                            Program.LogSpecial("Leader's target not found");
-                            goto ret;
-                        }
-                        lock(bots) {
-                            foreach(var bot in bots) {
-                                if(bot.ai is not AI_Assist assistAI) continue;
-                                assistAI.priorityTargetId = targetId;
-                            }
-                        }
-                    } else if((Keys)vkCode == Keys.F5) { // Warp all except leader
-                        var leaderBot = AI_Assist.GetLeaderBot();
-                        lock(bots) {
-                            foreach(var bot in bots) {
-                                if(bot == leaderBot || bot.IsDead) continue;
-                                bot.SendKey((char)Keys.F);
-                            }
-                        }
-                    } else if ((Keys)vkCode == Keys.F4) { // Ap to leader's target in the same location
-                        var leader = AI_Assist.GetLeaderBot();
-                        lock (Program.bots)
-                        {
-                            if (leader == null)
-                            {
-                                Program.LogSpecial("Leader not found");
-                                goto ret;
-                            }
-                            var leadersTarget = leader.entityList.GetEntityByID(leader.GetSelectedTargetID());
-                            if (leadersTarget == null)
-                            {
-                                Program.LogSpecial("Leader's target not found");
-                                goto ret;
-                            }
-
-                            foreach (var bot in Program.bots)
-                            {
-                                if (bot == leader || bot.IsDead) continue;
-                                if (bot.currentLocation != leader.currentLocation) continue;
-                                if (bot.ai is AI_Assist) bot.Autopilot(leadersTarget.position);
-                                bot.TryUseSpeedUp(leadersTarget.position);
-                                
-                            }
-                        }
-
-                        //else if((Keys)vkCode == Keys.F5) { // Lock to position
-                        //var selectedBot = GetForegroundWindowBot();
-                        //if(selectedBot == null) goto ret;
-                        //selectedBot.LockCharacterPosition();
-
-                    } else if((Keys)vkCode == Keys.F6) { // Unset priority target
-                        lock(bots) {
-                            foreach(var bot in bots) {
-                                if(bot.ai is not AI_Assist assistAI) continue;
-                                assistAI.priorityTargetId = 0;
-                            }
-                        }
-                    } else if((Keys)vkCode == Keys.F7) { // Unset forced galaxy on selected bot
-                        var selectedBot = GetForegroundWindowBot();
-                        if(selectedBot == null) goto ret;
-                        selectedBot.forceMoveToGalaxy = "";
-
-                    } else if((Keys)vkCode == Keys.F8) {
-
-                    } else if((Keys)vkCode == Keys.F9) {
-
-                    } else if((Keys)vkCode == Keys.F10) { // Stop all ships in the same gal as leader
-                        var leader = AI_Assist.GetLeaderBot();
-                        if(leader == null) {
-                            Program.LogSpecial("Leader not found");
-                            goto ret;
-                        }
-                        lock(Program.bots) {
-                            foreach(var bot in bots) {
-                                if(bot == leader) continue;
-                                if(bot.currentLocation != leader.currentLocation) continue;
-                                bot.StopShip();
-                                bot.forceMoveToGalaxy = "";
-                            }
-                        }
-                    } else if((Keys)vkCode == Keys.F11) { // Get to leader's gal
-                        var leader = AI_Assist.GetLeaderBot();
-                        if(leader == null) {
-                            Program.LogSpecial("Leader not found");
-                            goto ret;
-                        }
-                        var leaderGalaxy = leader.currentLocation;
-                        if(leaderGalaxy == null) {
-                            Program.LogSpecial("Leader's galaxy not found");
-                            goto ret;
-                        }
-                        lock(Program.bots) {
-                            foreach(var bot in bots) {
-                                if(bot == leader) continue;
-                                bot.forceMoveToGalaxy = leaderGalaxy;
-                            }
-                        }
-                    } else if((Keys)vkCode == Keys.F12) { // Set leader
-                        var bot = GetForegroundWindowBot();
-                        if(bot == null) {
-                            LogSpecial("Can't set leader: no bot is in focus");
-                            goto ret;
-                        }
-                        var character = bot.playerEntity?.name;
-                        if(character == null) {
-                            LogSpecial("Can't set leader: no character is selected");
-                            goto ret;
-                        }
-                        AI_Assist.leaderName = character;
-                        LogSpecial($"Set leader to {character}");
+                Keys pressedKey = (Keys)vkCode;
+                try
+                {
+                    if (CommandRegistry.HotkeyCommands.ContainsKey(pressedKey))
+                    {
+                        CommandRegistry.HotkeyCommands[pressedKey].Invoke();
+                        goto ret;
                     }
-                } catch(System.Exception e) {
-                    LogException(e);
+                }
+                catch (Exception e)
+                {
+                    Program.LogException(e);
                 }
             }
         ret:

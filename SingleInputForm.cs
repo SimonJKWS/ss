@@ -48,14 +48,17 @@ namespace ssbot_6_cs {
                     }
                     break;
                 case Mode.OpenAlts:
-                    async void run(string alt, int delay) {
+                    async void run(string alt, int delay)
+                    {
                         await Task.Delay(delay);
                         var p = Process.Start(Program.gameExecutablePath);
                         await Task.Delay(5000);
                         var bot = Program.CreateNewBotInstance((uint)p.Id);
+                        await Task.Delay(5000);
                         bot.memory.UpdateAddresses();
                         bot.memory.WriteWString(alt, bot.memory.loginInput);
-                        bot.SendKey((char)Keys.Enter);
+                        bot.SendKey((char)Keys.Enter);                       
+
                     }
                     lock(Program.bots) {
                         var lines = textBox1.Text.Split('\n');

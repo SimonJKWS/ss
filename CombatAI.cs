@@ -253,9 +253,9 @@
                 return false;
             }
             // Tractor
-            if(!bot.tractorUsedThisFrame) {
-                bot.Tractor(target);
-            }
+            //if(!bot.tractorUsedThisFrame) {
+            //    bot.Tractor(target);
+            //}
             // Fighters
             float targetDistance = bot.playerEntity.Distance(target);
             Inventory.Item fighterItem = bot.inventory.GetItem(fighters.Select(e => e.Key).ToArray());
