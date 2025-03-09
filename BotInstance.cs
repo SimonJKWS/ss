@@ -622,12 +622,13 @@ namespace ssbot_6_cs {
             return ret;
         }
 
-        public bool isUsingSpeedUp = false;
+
 
         // Modify TryUseSpeedUp to set the flag appropriately.
+        public bool isUsingSpeedUp = false;
+
         public async Task TryUseSpeedUp(Vector2 target, float maxTorchDist = 50)
         {
-            isUsingSpeedUp = true;
             if (maxTorchDist == 0) maxTorchDist = playerEntity.size;
             var dist = playerEntity.Distance(target);
             bool useVelocity = playerEntity.velocity.magnitude > 10f;
@@ -637,15 +638,18 @@ namespace ssbot_6_cs {
             var forwardDot = Vector2.Dot(forward, direction);
             var velocityDot = (!useVelocity) ? 1 : Vector2.Dot(direction, playerEntity.velocity.normalized);
 
+            bool useTorches = false;
             if (!weaponUsedThisFrame && dist > maxTorchDist && playerEntity.energyPercent > 0.5f)
             {
-                bool useTorches = false;
                 var aboveMaxSpeed = playerEntity.speed > playerEntity.speedMax * 1.99f;
                 if (!aboveMaxSpeed && forwardDot > 0f)
                     useTorches = true;
 
                 if (useTorches)
                 {
+                    // Set the flag indicating that torches (speed-up) are being used.
+                    isUsingSpeedUp = true;
+
                     var torchNamesCopy = Program.TorchNames.ToArray();
                     var torchItem = inventory.GetItem(torchNamesCopy);
                     if (torchItem != null)
@@ -657,23 +661,14 @@ namespace ssbot_6_cs {
                     }
                 }
             }
-            // Assume torches stop being used when the bot is near the target.
-            isUsingSpeedUp = false;
-        }
-        public async Task WaitForSpeedUpCompletion(int checkIntervalMs = 100, int maxWaitMs = 3000)
-        {
-            int waited = 0;
-            // Continue waiting until either the torch flag is false OR the speed is at max, or until max wait time is reached.
-            while (waited < maxWaitMs)
+
+            // Clear the flag if we are not using torches.
+            if (!useTorches)
             {
-                if (!isUsingSpeedUp || playerEntity.speed >= playerEntity.speedMax)
-                {
-                    break;
-                }
-                await Task.Delay(checkIntervalMs);
-                waited += checkIntervalMs;
+                isUsingSpeedUp = false;
             }
         }
+
 
         public void TryUseSpeedUp(Entity target) => TryUseSpeedUp(target.position);
 
@@ -890,52 +885,74 @@ namespace ssbot_6_cs {
             }
             mtxShoot = false;
         }
-        public bool IsAutopilotOn() {
-            return memory.Read<byte>(memory.autopilotOn) != 0;
-        }
         private Vector2 currentTarget;
+        private Vector2 lastAutopilotTarget;  // New field to store the active target for the current autopilot command.
         private const float targetThreshold = 5f; // Define how close is "close enough"
 
-        public void Autopilot(bool state) {
+        public bool IsAutopilotOn()
+        {
+            return memory.Read<byte>(memory.autopilotOn) != 0;
+        }
+
+        public void Autopilot(bool state)
+        {
             Unstop();
             ReleaseRotation();
             memory.Write<bool>(state, memory.autopilotOn.finalAddress);
         }
-        public void Autopilot(Vector2 position) {
+
+        public void Autopilot(Vector2 position)
+        {
+            // Store the target into both variables.
             currentTarget = position;
+            lastAutopilotTarget = position; // This preserves the target for the current autopilot command.
+
             memory.Write<int>((int)position.x, memory.autopilotPosX.finalAddress);
             memory.Write<int>((int)position.y, memory.autopilotPosY.finalAddress);
             Autopilot(true);
+
             var direction = (position - playerEntity.position).normalized;
             var dot = Vector2.Dot(direction, playerEntity.velocity.normalized);
-            if(playerEntity.speed > playerEntity.speedMax) {
-                if(dot <= 0) StopShip();
-                else Unstop();
-
+            if (playerEntity.speed > playerEntity.speedMax)
+            {
+                if (dot <= 0)
+                    StopShip();
+                else
+                    Unstop();
             }
         }
+
         public void AutopilotOff()
         {
             StopShip();
             memory.Write<byte>(0, memory.autopilotOn.finalAddress);
+            isUsingSpeedUp = false;
         }
 
-        // Update method to monitor progress towards the autopilot target
+        // Update method to monitor progress toward the active autopilot target.
         public void UpdateAutopilot()
         {
-            if (IsAutopilotOn())
+            if (!IsAutopilotOn())
             {
-                float distance = Vector2.Distance(playerEntity.position, currentTarget);
-                if (distance <= targetThreshold)
-                {
-                    AutopilotOff();
-                }
+                // If autopilot is off, ensure the speed-up flag is cleared.
+                isUsingSpeedUp = false;
+                return;
+            }
+
+            float distance = Vector2.Distance(playerEntity.position, lastAutopilotTarget);
+            if (distance <= targetThreshold)
+            {
+                AutopilotOff(); // This call now clears the flag.
             }
         }
-        public void Autopilot(ref Entity entity) {
+
+        public void Autopilot(ref Entity entity)
+        {
             Autopilot(entity.position);
         }
-        public void Autopilot(Entity entity) {
+
+        public void Autopilot(Entity entity)
+        {
             Autopilot(entity.position);
         }
         public void SetRotation(float rotation) {

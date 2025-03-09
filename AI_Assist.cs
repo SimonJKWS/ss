@@ -208,31 +208,39 @@
                         var distance = Vector2.Distance(bot.playerEntity.position, entity.position);
                         var bestWeapon = GetHealingWeaponWithHighestRange()!;
                         var bestWeaponInRange = GetBestHealingWeaponWithRange(distance)!;
-
-                        if (bestWeaponInRange == null) bestWeaponInRange = highestRangeWeapon;                        
+                        if (bestWeaponInRange == null)
+                            bestWeaponInRange = highestRangeWeapon;
 
                         bot.SelectTarget(ref entity);
-
                         bot.UpdateAutopilot();
+
+                        // If the bot is currently using torches for speed-up, skip healing actions.
+                        if (bot.isUsingSpeedUp)
+                        {
+                            //bot.Log("Healing skipped: speed-up in progress.");
+                            return;
+                        }
+
+                        // Proceed with healing if autopilot is off.
                         if (!bot.IsAutopilotOn())
                         {
                             if (distance > bestWeapon.range * 9999999f)
                             {
                                 bot.Autopilot(ref entity);
-                                moved = true;
                             }
                             if (bot.playerEntity.speed > 0)
-                            {                              
-                                bot.StopShip();                                
-                                moved = true;                          
+                            {
+                                bot.StopShip();
                             }
-                        bot.RotateTowards(ref entity);
-                        moved = true;
+                            bot.RotateTowards(ref entity);
                         }
-                        
+
                         var weaponItem = bot.inventory.GetItem(bestWeaponInRange.name);
-                        if (weaponItem != null) bot.inventory.UseItem(weaponItem);
-                        bot.Shoot(true);
+                        if (weaponItem != null)
+                        {
+                            bot.inventory.UseItem(weaponItem);
+                            bot.Shoot(true);
+                        }
                     }
 
                     if (primaryTarget != null && primaryTarget.shieldPercent <= 0.9f)
