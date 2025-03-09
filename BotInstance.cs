@@ -622,8 +622,12 @@ namespace ssbot_6_cs {
             return ret;
         }
 
-        public void TryUseSpeedUp(Vector2 target, float maxTorchDist = 50)
+        public bool isUsingSpeedUp = false;
+
+        // Modify TryUseSpeedUp to set the flag appropriately.
+        public async Task TryUseSpeedUp(Vector2 target, float maxTorchDist = 50)
         {
+            isUsingSpeedUp = true;
             if (maxTorchDist == 0) maxTorchDist = playerEntity.size;
             var dist = playerEntity.Distance(target);
             bool useVelocity = playerEntity.velocity.magnitude > 10f;
@@ -632,35 +636,45 @@ namespace ssbot_6_cs {
             var direction = (target - playerEntity.position).normalized;
             var forwardDot = Vector2.Dot(forward, direction);
             var velocityDot = (!useVelocity) ? 1 : Vector2.Dot(direction, playerEntity.velocity.normalized);
-            // If very far from wormhole, use OBA
-            //if(dist > 1500) {
-            //    if(forwardDot > 0.999f && velocityDot > 0.99f) {
-            //        var item = inventory.GetItem(Program.AfterburnerTweakGenNames);
-            //        if(item != null) inventory.UseItem(item);
-            //    }
-            //} else
-            // If far from wormhole, use radish torches
+
             if (!weaponUsedThisFrame && dist > maxTorchDist && playerEntity.energyPercent > 0.5f)
             {
                 bool useTorches = false;
                 var aboveMaxSpeed = playerEntity.speed > playerEntity.speedMax * 1.99f;
-                if (!aboveMaxSpeed && forwardDot > 0f) useTorches = true;
+                if (!aboveMaxSpeed && forwardDot > 0f)
+                    useTorches = true;
 
                 if (useTorches)
                 {
-                    // Get a copy of torch names to avoid modifying the original collection
-                    var torchNamesCopy = Program.TorchNames.ToArray(); // Assuming TorchNames is a collection that can be enumerated
-                    var radishTorches = inventory.GetItem(torchNamesCopy); // Pass the copy instead
-                    if (radishTorches != null)
+                    var torchNamesCopy = Program.TorchNames.ToArray();
+                    var torchItem = inventory.GetItem(torchNamesCopy);
+                    if (torchItem != null)
                     {
-                        inventory.UseItem(radishTorches);
+                        inventory.UseItem(torchItem);
                         memory.Write(0, memory.selectedTarget1.finalAddress);
                         memory.Write(0, memory.selectedTarget2.finalAddress);
                         Shoot(true);
                     }
                 }
             }
+            // Assume torches stop being used when the bot is near the target.
+            isUsingSpeedUp = false;
         }
+        public async Task WaitForSpeedUpCompletion(int checkIntervalMs = 100, int maxWaitMs = 3000)
+        {
+            int waited = 0;
+            // Continue waiting until either the torch flag is false OR the speed is at max, or until max wait time is reached.
+            while (waited < maxWaitMs)
+            {
+                if (!isUsingSpeedUp || playerEntity.speed >= playerEntity.speedMax)
+                {
+                    break;
+                }
+                await Task.Delay(checkIntervalMs);
+                waited += checkIntervalMs;
+            }
+        }
+
         public void TryUseSpeedUp(Entity target) => TryUseSpeedUp(target.position);
 
         public bool TraversePath() {
@@ -879,12 +893,16 @@ namespace ssbot_6_cs {
         public bool IsAutopilotOn() {
             return memory.Read<byte>(memory.autopilotOn) != 0;
         }
+        private Vector2 currentTarget;
+        private const float targetThreshold = 5f; // Define how close is "close enough"
+
         public void Autopilot(bool state) {
             Unstop();
             ReleaseRotation();
             memory.Write<bool>(state, memory.autopilotOn.finalAddress);
         }
         public void Autopilot(Vector2 position) {
+            currentTarget = position;
             memory.Write<int>((int)position.x, memory.autopilotPosX.finalAddress);
             memory.Write<int>((int)position.y, memory.autopilotPosY.finalAddress);
             Autopilot(true);
@@ -894,6 +912,24 @@ namespace ssbot_6_cs {
                 if(dot <= 0) StopShip();
                 else Unstop();
 
+            }
+        }
+        public void AutopilotOff()
+        {
+            StopShip();
+            memory.Write<byte>(0, memory.autopilotOn.finalAddress);
+        }
+
+        // Update method to monitor progress towards the autopilot target
+        public void UpdateAutopilot()
+        {
+            if (IsAutopilotOn())
+            {
+                float distance = Vector2.Distance(playerEntity.position, currentTarget);
+                if (distance <= targetThreshold)
+                {
+                    AutopilotOff();
+                }
             }
         }
         public void Autopilot(ref Entity entity) {
@@ -1510,7 +1546,7 @@ namespace ssbot_6_cs {
                     }
                     gameChat.Update();
                     inventory.Update();
-
+                    
                     // Scan for admins
                     if(Program.time > adminScanCooldown) {
                         adminScanCooldown = Program.time + 10000;

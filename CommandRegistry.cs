@@ -65,7 +65,7 @@ namespace ssbot_6_cs
             lock (Program.bots)
             {
                 foreach (var bot in Program.bots)
-                {
+                {                   
                     if (bot == leader || bot.IsDead) continue;
                     if (bot.currentLocation != leader.currentLocation) continue;
                     if (bot.ai is AI_Assist)
@@ -94,12 +94,13 @@ namespace ssbot_6_cs
                     return;
                 }
                 foreach (var bot in Program.bots)
-                {
+                {                       
                     if (bot == leader || bot.IsDead) continue;
                     if (bot.currentLocation != leader.currentLocation) continue;
                     if (bot.ai is AI_Assist)
                     {
                         bot.Autopilot(leadersTarget.position);
+                        return;
                     }
                 }
             }
@@ -134,8 +135,8 @@ namespace ssbot_6_cs
         private static async Task TrySpeedUpUntilMaxOrDestination(BotInstance bot, Vector2 targetPos)
         {
             // Continue calling TryUseSpeedUp until the bot is within 50 units of target or its speed reaches 2x max.
-            while (bot.playerEntity.Distance(targetPos) > 50 &&
-                   bot.playerEntity.speed < bot.playerEntity.speedMax * 2)
+            while (bot.IsAutopilotOn() && (bot.playerEntity.Distance(targetPos) > 50 &&
+                   bot.playerEntity.speed < bot.playerEntity.speedMax * 2))
             {
                 bot.TryUseSpeedUp(targetPos);
                 await Task.Delay(100);
@@ -176,6 +177,27 @@ namespace ssbot_6_cs
                         _ = TrySpeedUpUntilMaxOrDestination(bot, leadersTarget.position);
                         // Start a check to see if the bot is actually moving.
                         _ = CheckBotMovement(bot, leadersTarget.position, initialDistance);
+                    }
+                }
+            }
+
+            
+            lock (Program.bots)
+            {
+                foreach (var bot in Program.bots)
+                {
+                    if (bot == leader || bot.IsDead) continue;
+                    if (bot.currentLocation != leader.currentLocation) continue;
+                    if (bot.ai is AI_Assist)
+                    {
+                        if (!bot.IsAutopilotOn())
+                        {
+                            //bot.Log("Autopilot is off; reissuing command and tasks.");
+                            float initialDistance = bot.playerEntity.Distance(leadersTarget.position);
+                            bot.Autopilot(leadersTarget.position);
+                            _ = TrySpeedUpUntilMaxOrDestination(bot, leadersTarget.position);
+                            _ = CheckBotMovement(bot, leadersTarget.position, initialDistance);
+                        }
                     }
                 }
             }

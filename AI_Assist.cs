@@ -206,12 +206,14 @@
                     void Heal(Entity entity)
                     {
                         var distance = Vector2.Distance(bot.playerEntity.position, entity.position);
-                        var bestWeapon = GetBestHealingWeapon()!;
+                        var bestWeapon = GetHealingWeaponWithHighestRange()!;
                         var bestWeaponInRange = GetBestHealingWeaponWithRange(distance)!;
 
-                        if (bestWeaponInRange == null) bestWeaponInRange = highestRangeWeapon;
+                        if (bestWeaponInRange == null) bestWeaponInRange = highestRangeWeapon;                        
 
                         bot.SelectTarget(ref entity);
+
+                        bot.UpdateAutopilot();
                         if (!bot.IsAutopilotOn())
                         {
                             if (distance > bestWeapon.range * 9999999f)
@@ -219,15 +221,15 @@
                                 bot.Autopilot(ref entity);
                                 moved = true;
                             }
-                            else
-                            {
-                                bot.StopShip();
-                                bot.RotateTowards(ref entity);
-                                moved = true;
-
+                            if (bot.playerEntity.speed > 0)
+                            {                              
+                                bot.StopShip();                                
+                                moved = true;                          
                             }
+                        bot.RotateTowards(ref entity);
+                        moved = true;
                         }
-
+                        
                         var weaponItem = bot.inventory.GetItem(bestWeaponInRange.name);
                         if (weaponItem != null) bot.inventory.UseItem(weaponItem);
                         bot.Shoot(true);
@@ -327,12 +329,12 @@
         public Weapon? GetBestHealingWeaponWithRange(double range)
         {
             Weapon? ret = null;
-            double lowestDps = 0;
+            double highestRange = 0;
             foreach (var weapon in bot!.weapons)
             {
-                if (weapon.dps > lowestDps && weapon.range > range)
+                if (weapon.dps < 0 && weapon.range > highestRange)
                 {
-                    lowestDps = weapon.dps;
+                    highestRange = weapon.range;
                     ret = weapon;
                 }
             }
