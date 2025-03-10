@@ -66,10 +66,7 @@ namespace ssbot_6_cs {
         };
         public static readonly string[] TorchNames = new string[] { "Radish Torch", "Twisted Torch", "Nectar Torch" };
         public static readonly string[] DPEAuraNames = new string[] { "Celestial Offensive Order", "Celestial Devastation Order" };
-
-
         public static readonly string[] HealingWeapons = new string[] { "Anti-Transmographic Decombulator" };
-
         public static readonly string[] TravelAuraNames = new string[] { "Capital Ship Traveling Field 6", "Capital Ship Traveling Field 7", "Capital Ship Traveling Field 8" };
         public static readonly string[] FieldAmplifierNames = new string[] { "Amplified Field Amplification Device" };
         public static readonly string[] GroupTranswarpNames = new string[] { "Blue Photon Armada Transwarp" };
