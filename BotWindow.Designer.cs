@@ -52,6 +52,18 @@
         private System.Windows.Forms.Button btnScoopOwnedDrones;
         private System.Windows.Forms.Button btnEnableTravelAura;
         private System.Windows.Forms.Button btnCombatAuras;
+        private System.Windows.Forms.Button btnCommandAPToLeader;
+        private System.Windows.Forms.Button btnCommandAPToLeaderTarget;
+        private System.Windows.Forms.Button btnCommandSetPriorityTarget;
+        private System.Windows.Forms.Button btnCommandAPToLeaderTargetSpeedUp;
+        private System.Windows.Forms.Button btnCommandWarpAllExceptLeader;
+        private System.Windows.Forms.Button btnCommandUnsetPriorityTarget;
+        private System.Windows.Forms.Button btnCommandUnsetForcedGalaxy;
+        private System.Windows.Forms.Button btnCommandRoleBasedFormation;
+        private System.Windows.Forms.Button btnCommandF9;
+        private System.Windows.Forms.Button btnCommandStopShipsInSameGalAsLeader;
+        private System.Windows.Forms.Button btnCommandGetToLeadersGal;
+        private System.Windows.Forms.Button btnCommandSetLeader;
 
         // New TabControl and TabPages
         private TabControl tabControlUI;
@@ -240,6 +252,18 @@
             CommandsTabPanel.Controls.Add(btnScoopOwnedDrones);
             CommandsTabPanel.Controls.Add(btnEnableTravelAura);
             CommandsTabPanel.Controls.Add(btnCombatAuras);
+            CommandsTabPanel.Controls.Add(btnCommandAPToLeader);
+            CommandsTabPanel.Controls.Add(btnCommandAPToLeaderTarget);
+            CommandsTabPanel.Controls.Add(btnCommandSetPriorityTarget);
+            CommandsTabPanel.Controls.Add(btnCommandAPToLeaderTargetSpeedUp);
+            CommandsTabPanel.Controls.Add(btnCommandWarpAllExceptLeader);
+            CommandsTabPanel.Controls.Add(btnCommandUnsetPriorityTarget);
+            CommandsTabPanel.Controls.Add(btnCommandUnsetForcedGalaxy);
+            CommandsTabPanel.Controls.Add(btnCommandRoleBasedFormation);
+            CommandsTabPanel.Controls.Add(btnCommandF9);
+            CommandsTabPanel.Controls.Add(btnCommandStopShipsInSameGalAsLeader);
+            CommandsTabPanel.Controls.Add(btnCommandGetToLeadersGal);
+            CommandsTabPanel.Controls.Add(btnCommandSetLeader);
 
             // 
             // MiscTabPanel
@@ -783,7 +807,149 @@
             btnCombatAuras.Text = "Combat Auras";
             btnCombatAuras.UseVisualStyleBackColor = true;
             btnCombatAuras.Click += new System.EventHandler(btnCombatAuras_Click);
+            // Initialize btnCommandAPToLeader
+            this.btnCommandAPToLeader = new System.Windows.Forms.Button();
+            btnCommandAPToLeader.BackColor = System.Drawing.Color.DimGray;
+            btnCommandAPToLeader.ForeColor = System.Drawing.Color.White;
+            btnCommandAPToLeader.Location = new System.Drawing.Point(10, 10);
+            btnCommandAPToLeader.Name = "btnCommandAPToLeader";
+            btnCommandAPToLeader.Size = new System.Drawing.Size(150, 30);
+            btnCommandAPToLeader.TabIndex = 0;
+            btnCommandAPToLeader.Text = "AP To Leader";
+            btnCommandAPToLeader.UseVisualStyleBackColor = true;
+            btnCommandAPToLeader.Click += btnCommandAPToLeader_Click;
 
+            // Initialize btnCommandAPToLeaderTarget
+            this.btnCommandAPToLeaderTarget = new System.Windows.Forms.Button();
+            btnCommandAPToLeaderTarget.BackColor = System.Drawing.Color.DimGray;
+            btnCommandAPToLeaderTarget.ForeColor = System.Drawing.Color.White;
+            btnCommandAPToLeaderTarget.Location = new System.Drawing.Point(10, 50);
+            btnCommandAPToLeaderTarget.Name = "btnCommandAPToLeaderTarget";
+            btnCommandAPToLeaderTarget.Size = new System.Drawing.Size(150, 30);
+            btnCommandAPToLeaderTarget.TabIndex = 1;
+            btnCommandAPToLeaderTarget.Text = "AP To Leader Target";
+            btnCommandAPToLeaderTarget.UseVisualStyleBackColor = true;
+            btnCommandAPToLeaderTarget.Click += btnCommandAPToLeaderTarget_Click;
+
+            // Initialize btnCommandSetPriorityTarget
+            this.btnCommandSetPriorityTarget = new System.Windows.Forms.Button();
+            btnCommandSetPriorityTarget.BackColor = System.Drawing.Color.DimGray;
+            btnCommandSetPriorityTarget.ForeColor = System.Drawing.Color.White;
+            btnCommandSetPriorityTarget.Location = new System.Drawing.Point(10, 90);
+            btnCommandSetPriorityTarget.Name = "btnCommandSetPriorityTarget";
+            btnCommandSetPriorityTarget.Size = new System.Drawing.Size(150, 30);
+            btnCommandSetPriorityTarget.TabIndex = 2;
+            btnCommandSetPriorityTarget.Text = "Set Priority Target";
+            btnCommandSetPriorityTarget.UseVisualStyleBackColor = true;
+            btnCommandSetPriorityTarget.Click += btnCommandSetPriorityTarget_Click;
+
+            // Initialize btnCommandAPToLeaderTargetSpeedUp
+            this.btnCommandAPToLeaderTargetSpeedUp = new System.Windows.Forms.Button();
+            btnCommandAPToLeaderTargetSpeedUp.BackColor = System.Drawing.Color.DimGray;
+            btnCommandAPToLeaderTargetSpeedUp.ForeColor = System.Drawing.Color.White;
+            btnCommandAPToLeaderTargetSpeedUp.Location = new System.Drawing.Point(10, 130);
+            btnCommandAPToLeaderTargetSpeedUp.Name = "btnCommandAPToLeaderTargetSpeedUp";
+            btnCommandAPToLeaderTargetSpeedUp.Size = new System.Drawing.Size(150, 30);
+            btnCommandAPToLeaderTargetSpeedUp.TabIndex = 3;
+            btnCommandAPToLeaderTargetSpeedUp.Text = "AP to Leader Target + Speed";
+            btnCommandAPToLeaderTargetSpeedUp.UseVisualStyleBackColor = true;
+            btnCommandAPToLeaderTargetSpeedUp.Click += btnCommandAPToLeaderTargetSpeedUp_Click;
+
+            // Initialize btnCommandWarpAllExceptLeader
+            this.btnCommandWarpAllExceptLeader = new System.Windows.Forms.Button();
+            btnCommandWarpAllExceptLeader.BackColor = System.Drawing.Color.DimGray;
+            btnCommandWarpAllExceptLeader.ForeColor = System.Drawing.Color.White;
+            btnCommandWarpAllExceptLeader.Location = new System.Drawing.Point(10, 170);
+            btnCommandWarpAllExceptLeader.Name = "btnCommandWarpAllExceptLeader";
+            btnCommandWarpAllExceptLeader.Size = new System.Drawing.Size(150, 30);
+            btnCommandWarpAllExceptLeader.TabIndex = 4;
+            btnCommandWarpAllExceptLeader.Text = "Warp All Except Leader";
+            btnCommandWarpAllExceptLeader.UseVisualStyleBackColor = true;
+            btnCommandWarpAllExceptLeader.Click += btnCommandWarpAllExceptLeader_Click;
+
+            // Initialize btnCommandUnsetPriorityTarget
+            this.btnCommandUnsetPriorityTarget = new System.Windows.Forms.Button();
+            btnCommandUnsetPriorityTarget.BackColor = System.Drawing.Color.DimGray;
+            btnCommandUnsetPriorityTarget.ForeColor = System.Drawing.Color.White;
+            btnCommandUnsetPriorityTarget.Location = new System.Drawing.Point(10, 210);
+            btnCommandUnsetPriorityTarget.Name = "btnCommandUnsetPriorityTarget";
+            btnCommandUnsetPriorityTarget.Size = new System.Drawing.Size(150, 30);
+            btnCommandUnsetPriorityTarget.TabIndex = 5;
+            btnCommandUnsetPriorityTarget.Text = "Unset Priority Target";
+            btnCommandUnsetPriorityTarget.UseVisualStyleBackColor = true;
+            btnCommandUnsetPriorityTarget.Click += btnCommandUnsetPriorityTarget_Click;
+
+            // Initialize btnCommandUnsetForcedGalaxy
+            this.btnCommandUnsetForcedGalaxy = new System.Windows.Forms.Button();
+            btnCommandUnsetForcedGalaxy.BackColor = System.Drawing.Color.DimGray;
+            btnCommandUnsetForcedGalaxy.ForeColor = System.Drawing.Color.White;
+            btnCommandUnsetForcedGalaxy.Location = new System.Drawing.Point(10, 250);
+            btnCommandUnsetForcedGalaxy.Name = "btnCommandUnsetForcedGalaxy";
+            btnCommandUnsetForcedGalaxy.Size = new System.Drawing.Size(150, 30);
+            btnCommandUnsetForcedGalaxy.TabIndex = 6;
+            btnCommandUnsetForcedGalaxy.Text = "Unset Forced Galaxy";
+            btnCommandUnsetForcedGalaxy.UseVisualStyleBackColor = true;
+            btnCommandUnsetForcedGalaxy.Click += btnCommandUnsetForcedGalaxy_Click;
+
+            // Initialize btnCommandRoleBasedFormation
+            this.btnCommandRoleBasedFormation = new System.Windows.Forms.Button();
+            btnCommandRoleBasedFormation.BackColor = System.Drawing.Color.DimGray;
+            btnCommandRoleBasedFormation.ForeColor = System.Drawing.Color.White;
+            btnCommandRoleBasedFormation.Location = new System.Drawing.Point(10, 290);
+            btnCommandRoleBasedFormation.Name = "btnCommandRoleBasedFormation";
+            btnCommandRoleBasedFormation.Size = new System.Drawing.Size(150, 30);
+            btnCommandRoleBasedFormation.TabIndex = 7;
+            btnCommandRoleBasedFormation.Text = "Role-Based Formation";
+            btnCommandRoleBasedFormation.UseVisualStyleBackColor = true;
+            btnCommandRoleBasedFormation.Click += btnCommandRoleBasedFormation_Click;
+
+            // Initialize btnCommandF9
+            this.btnCommandF9 = new System.Windows.Forms.Button();
+            btnCommandF9.BackColor = System.Drawing.Color.DimGray;
+            btnCommandF9.ForeColor = System.Drawing.Color.White;
+            btnCommandF9.Location = new System.Drawing.Point(10, 330);
+            btnCommandF9.Name = "btnCommandF9";
+            btnCommandF9.Size = new System.Drawing.Size(150, 30);
+            btnCommandF9.TabIndex = 8;
+            btnCommandF9.Text = "F9 Command";
+            btnCommandF9.UseVisualStyleBackColor = true;
+            btnCommandF9.Click += btnCommandF9_Click;
+
+            // Initialize btnCommandStopShipsInSameGalAsLeader
+            this.btnCommandStopShipsInSameGalAsLeader = new System.Windows.Forms.Button();
+            btnCommandStopShipsInSameGalAsLeader.BackColor = System.Drawing.Color.DimGray;
+            btnCommandStopShipsInSameGalAsLeader.ForeColor = System.Drawing.Color.White;
+            btnCommandStopShipsInSameGalAsLeader.Location = new System.Drawing.Point(10, 370);
+            btnCommandStopShipsInSameGalAsLeader.Name = "btnCommandStopShipsInSameGalAsLeader";
+            btnCommandStopShipsInSameGalAsLeader.Size = new System.Drawing.Size(150, 30);
+            btnCommandStopShipsInSameGalAsLeader.TabIndex = 9;
+            btnCommandStopShipsInSameGalAsLeader.Text = "Stop Ships in Leader's Gal";
+            btnCommandStopShipsInSameGalAsLeader.UseVisualStyleBackColor = true;
+            btnCommandStopShipsInSameGalAsLeader.Click += btnCommandStopShipsInSameGalAsLeader_Click;
+
+            // Initialize btnCommandGetToLeadersGal
+            this.btnCommandGetToLeadersGal = new System.Windows.Forms.Button();
+            btnCommandGetToLeadersGal.BackColor = System.Drawing.Color.DimGray;
+            btnCommandGetToLeadersGal.ForeColor = System.Drawing.Color.White;
+            btnCommandGetToLeadersGal.Location = new System.Drawing.Point(10, 410);
+            btnCommandGetToLeadersGal.Name = "btnCommandGetToLeadersGal";
+            btnCommandGetToLeadersGal.Size = new System.Drawing.Size(150, 30);
+            btnCommandGetToLeadersGal.TabIndex = 10;
+            btnCommandGetToLeadersGal.Text = "Get to Leader's Gal";
+            btnCommandGetToLeadersGal.UseVisualStyleBackColor = true;
+            btnCommandGetToLeadersGal.Click += btnCommandGetToLeadersGal_Click;
+
+            // Initialize btnCommandSetLeader
+            this.btnCommandSetLeader = new System.Windows.Forms.Button();
+            btnCommandSetLeader.BackColor = System.Drawing.Color.DimGray;
+            btnCommandSetLeader.ForeColor = System.Drawing.Color.White;
+            btnCommandSetLeader.Location = new System.Drawing.Point(10, 450);
+            btnCommandSetLeader.Name = "btnCommandSetLeader";
+            btnCommandSetLeader.Size = new System.Drawing.Size(150, 30);
+            btnCommandSetLeader.TabIndex = 11;
+            btnCommandSetLeader.Text = "Set Leader";
+            btnCommandSetLeader.UseVisualStyleBackColor = true;
+            btnCommandSetLeader.Click += btnCommandSetLeader_Click;
 
             ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
             //////////////////////////////////////////////////////////////////////////////////////// TAB CONTROLS ETC ////////////////////////////////////////////////////////////////////////////////////////

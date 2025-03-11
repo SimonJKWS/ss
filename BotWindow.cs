@@ -964,6 +964,66 @@ namespace ssbot_6_cs
         {
             CommandRegistry.CommandCombatAuras();
         }
+        private void btnCommandAPToLeader_Click(object sender, EventArgs e)
+        {
+            // Execute the command associated with F1:
+            CommandRegistry.ExecuteCommand(Keys.F1);
+        }
+
+        private void btnCommandAPToLeaderTarget_Click(object sender, EventArgs e)
+        {
+            CommandRegistry.ExecuteCommand(Keys.F2);
+        }
+
+        private void btnCommandSetPriorityTarget_Click(object sender, EventArgs e)
+        {
+            CommandRegistry.ExecuteCommand(Keys.F3);
+        }
+
+        private void btnCommandAPToLeaderTargetSpeedUp_Click(object sender, EventArgs e)
+        {
+            CommandRegistry.ExecuteCommand(Keys.F4);
+        }
+
+        private void btnCommandWarpAllExceptLeader_Click(object sender, EventArgs e)
+        {
+            CommandRegistry.ExecuteCommand(Keys.F5);
+        }
+
+        private void btnCommandUnsetPriorityTarget_Click(object sender, EventArgs e)
+        {
+            CommandRegistry.ExecuteCommand(Keys.F6);
+        }
+
+        private void btnCommandUnsetForcedGalaxy_Click(object sender, EventArgs e)
+        {
+            CommandRegistry.ExecuteCommand(Keys.F7);
+        }
+
+        private void btnCommandRoleBasedFormation_Click(object sender, EventArgs e)
+        {
+            CommandRegistry.ExecuteCommand(Keys.F8);
+        }
+
+        private void btnCommandF9_Click(object sender, EventArgs e)
+        {
+            CommandRegistry.ExecuteCommand(Keys.F9);
+        }
+
+        private void btnCommandStopShipsInSameGalAsLeader_Click(object sender, EventArgs e)
+        {
+            CommandRegistry.ExecuteCommand(Keys.F10);
+        }
+
+        private void btnCommandGetToLeadersGal_Click(object sender, EventArgs e)
+        {
+            CommandRegistry.ExecuteCommand(Keys.F11);
+        }
+
+        private void btnCommandSetLeader_Click(object sender, EventArgs e)
+        {
+            CommandRegistry.ExecuteCommand(Keys.F12);
+        }
 
 
 
