@@ -223,6 +223,7 @@
             MainTabPanel.Controls.Add(CloseAltsButton);
             MainTabPanel.Controls.Add(CreateBotInstance);
             MainTabPanel.Controls.Add(OpenAltsButton);
+            MainTabPanel.Controls.Add(SetAIAllButton);
 
 
             // 
@@ -241,7 +242,6 @@
             CommandsTabPanel.Controls.Add(QuickSetAssistButton);
             CommandsTabPanel.Controls.Add(FireAtWillButton);
             CommandsTabPanel.Controls.Add(AutobrakeButton);
-            CommandsTabPanel.Controls.Add(SetAIAllButton);
             CommandsTabPanel.Controls.Add(AutoPilotAllButton);
             CommandsTabPanel.Controls.Add(UndockButton);
             CommandsTabPanel.Controls.Add(DockButton);
@@ -1043,6 +1043,8 @@
             tabPageMain.ResumeLayout(false);
             ResumeLayout(false);
             PerformLayout();
+
+
         }
 
         #endregion
