@@ -235,6 +235,11 @@
             CommandsTabPanel.Controls.Add(DockButton);
             CommandsTabPanel.Controls.Add(AllowCombatMovementButton);
             CommandsTabPanel.Controls.Add(AllowLootingButton);
+            CommandsTabPanel.Controls.Add(btnToggleFCAmplifier);
+            CommandsTabPanel.Controls.Add(btnLayDrones);
+            CommandsTabPanel.Controls.Add(btnScoopOwnedDrones);
+            CommandsTabPanel.Controls.Add(btnEnableTravelAura);
+            CommandsTabPanel.Controls.Add(btnCombatAuras);
 
             // 
             // MiscTabPanel
