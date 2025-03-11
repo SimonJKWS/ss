@@ -416,7 +416,7 @@ namespace ssbot_6_cs
                 {
                     if (args.Button == MouseButtons.Right)
                     {
-                        contextMenu.Show(label1, args.Location);
+                        contextMenu.Show(ConsoleLabel, args.Location);
                     }
                 };
 
@@ -808,7 +808,7 @@ namespace ssbot_6_cs
         { // Toggle autobrake
             bool state = AI_Assist.autoBrake;
             AI_Assist.autoBrake = !state;
-            button17.BackColor = AI_Assist.autoBrake ? Color.DarkGreen : Color.FromArgb(80, 80, 80);
+            AutobrakeButton.BackColor = AI_Assist.autoBrake ? Color.DarkGreen : Color.FromArgb(80, 80, 80);
         }
 
         private void button18_Click(object sender, EventArgs e)
@@ -846,19 +846,19 @@ namespace ssbot_6_cs
         private void button20_Click(object sender, EventArgs e)
         { // Toggle combat movement
             AI_Assist.allowCombatMovement = !AI_Assist.allowCombatMovement;
-            button20.BackColor = AI_Assist.allowCombatMovement ? Color.DarkGreen : Color.FromArgb(80, 80, 80);
+            AllowCombatMovementButton.BackColor = AI_Assist.allowCombatMovement ? Color.DarkGreen : Color.FromArgb(80, 80, 80);
         }
 
         private void button21_Click(object sender, EventArgs e)
         { // Toggle fire at will
             AI_Assist.fireAtWill = !AI_Assist.fireAtWill;
-            button21.BackColor = AI_Assist.fireAtWill ? Color.DarkGreen : Color.FromArgb(80, 80, 80);
+            FireAtWillButton.BackColor = AI_Assist.fireAtWill ? Color.DarkGreen : Color.FromArgb(80, 80, 80);
         }
 
         private void button22_Click(object sender, EventArgs e)
         { // Toggle allow scooping
             AI_Assist.allowLootScooping = !AI_Assist.allowLootScooping;
-            button22.BackColor = AI_Assist.allowLootScooping ? Color.DarkGreen : Color.FromArgb(80, 80, 80);
+            AllowLootingButton.BackColor = AI_Assist.allowLootScooping ? Color.DarkGreen : Color.FromArgb(80, 80, 80);
         }
 
         private void button23_Click(object sender, EventArgs e)
@@ -924,7 +924,7 @@ namespace ssbot_6_cs
         private void button26_Click(object sender, EventArgs e)
         { // Use superitems
             AI_Assist.useSuperitems = !AI_Assist.useSuperitems;
-            button26.BackColor = AI_Assist.useSuperitems ? Color.DarkGreen : Color.FromArgb(80, 80, 80);
+            UseSuperitemButton.BackColor = AI_Assist.useSuperitems ? Color.DarkGreen : Color.FromArgb(80, 80, 80);
         }
 
         private void panel1_Paint(object sender, PaintEventArgs e)
@@ -996,8 +996,16 @@ namespace ssbot_6_cs
             }
             Program.LogSpecial("Combat AI set based on roles for all bots.");
         }
-        
 
+        private void tabPageMain_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void consoleText_TextChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 
     public static class ThreadHelperClass

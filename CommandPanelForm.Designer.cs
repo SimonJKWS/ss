@@ -8,8 +8,7 @@
         private System.ComponentModel.IContainer components = null;
 
         // Panel for dynamic F1–F12 command buttons.
-        private System.Windows.Forms.Panel pnlDynamicCommands;
-        // Fixed command buttons.
+        private System.Windows.Forms.Panel pnlDynamicCommands;      
         private System.Windows.Forms.Button btnToggleFCAmplifier;
         private System.Windows.Forms.Button btnLayDrones;
         private System.Windows.Forms.Button btnScoopOwnedDrones;

@@ -641,7 +641,7 @@
     "id": 32803,
     "name": "Mizar",
     "layer": "EarthForce Space",
-    "ownedBy": "",
+    "ownedBy": null,
     "dangerFactor": 0.1,
     "isInstance": false,
     "isDungeon": false,

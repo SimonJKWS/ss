@@ -3,12 +3,63 @@
     partial class BotWindow
     {
         /// <summary>
-        ///  Required designer variable.
+        /// Required designer variable.
         /// </summary>
         private System.ComponentModel.IContainer components = null;
 
-        /// <summary>
-        ///  Clean up any resources being used.
+        // Existing control declarations
+        public RichTextBox consoleText;
+        private Label ConsoleLabel;
+        public Panel botStatusPanel;
+
+        // Panels
+        private Panel MainTabPanel;
+        private Panel CommandsTabPanel;
+        private Panel MiscTabPanel;
+        private Panel ProspectingTabPanel;
+
+        // Buttons
+        private Button TestButton;
+        private Button LoadSettingsButton;
+        private Button PauseAllButton;
+        private Button ClearConsoleButton;
+        private Button UnexploredGalsButton;
+        private Button ResetProspectCooldownsButton;
+        private Button ProsectableGalsButton;
+        private Button ResumeAllButton;
+        public Label debugLabel;
+        private Button StopShipsButton;
+        private Button button10;
+        private Button AddBotInstanceButton;
+        private Button SetAIAllButton;
+        private Button AutoPilotAllButton;
+        private Button DockButton;
+        private Button UndockButton;
+        private Button OpenAltsButton;
+        private Button AutobrakeButton;
+        private Button CloseAltsButton;
+        private Button OpenFolderButton;
+        private Button AllowCombatMovementButton;
+        private Button FireAtWillButton;
+        private Button AllowLootingButton;
+        private Button ReturnAndPauseButton;
+        private Button UpdateMCButton;
+        private ComboBox renderModeComboBox;
+        public Label RenderModeLabel;
+        private Button UseSuperitemButton;
+
+        // New TabControl and TabPages
+        private TabControl tabControlUI;
+        private TabPage tabPageMain;
+        private TabPage tabPageCommands;
+        private TabPage tabPageMisc;
+        private TabPage tabPageProspecting;
+
+        // Bottom buttons
+        private Button OpenCommandsButton;
+        private Button QuickSetAssistButton;
+        private Button QuickSetCombatAIButton;
+
         /// </summary>
         /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
         protected override void Dispose(bool disposing)
@@ -31,581 +82,689 @@
 
         #region Windows Form Designer generated code
 
-        /// <summary>
-        ///  Required method for Designer support - do not modify
-        ///  the contents of this method with the code editor.
-        /// </summary>
         /// 
-
-        // Defining Bottom Buttons
-        private Button btnOpenCommands;
-        private Button btnAllAiAssist;
-        private Button btnSetCombatAiByRole;       
+        /// </summary>
         private void InitializeComponent()
         {
+            // Add new Panel, Tabs, Buttons, Labels, etc - HERE
             consoleText = new RichTextBox();
-            label1 = new Label();
+            ConsoleLabel = new Label();
             botStatusPanel = new Panel();
-            panel1 = new Panel();
-            button26 = new Button();
-            label3 = new Label();
-            button11 = new Button();
+            MainTabPanel = new Panel();
+            UseSuperitemButton = new Button();
+            QuickSetCombatAIButton = new Button();
+            QuickSetAssistButton = new Button();
+            OpenCommandsButton = new Button();
+            RenderModeLabel = new Label();
+            AddBotInstanceButton = new Button();
             renderModeComboBox = new ComboBox();
-            button1 = new Button();
-            button25 = new Button();
-            button3 = new Button();
-            button24 = new Button();
-            button4 = new Button();
-            button23 = new Button();
-            button5 = new Button();
-            button22 = new Button();
-            button6 = new Button();
-            button21 = new Button();
-            button7 = new Button();
-            button20 = new Button();
-            button8 = new Button();
-            button19 = new Button();
+            TestButton = new Button();
+            UpdateMCButton = new Button();
+            PauseAllButton = new Button();
+            ReturnAndPauseButton = new Button();
+            ClearConsoleButton = new Button();
+            UnexploredGalsButton = new Button();
+            AllowLootingButton = new Button();
+            ResetProspectCooldownsButton = new Button();
+            FireAtWillButton = new Button();
+            ProsectableGalsButton = new Button();
+            AllowCombatMovementButton = new Button();
+            ResumeAllButton = new Button();
+            OpenFolderButton = new Button();
             debugLabel = new Label();
-            button2 = new Button();
-            button9 = new Button();
-            button18 = new Button();
-            button10 = new Button();
-            button17 = new Button();
-            button12 = new Button();
-            button16 = new Button();
-            button13 = new Button();
-            button15 = new Button();
-            button14 = new Button();
-            btnOpenCommands = new Button();
-            btnAllAiAssist = new Button();
-            btnSetCombatAiByRole = new Button();
-            panel1.SuspendLayout();
+            LoadSettingsButton = new Button();
+            StopShipsButton = new Button();
+            CloseAltsButton = new Button();
+            CreateBotInstance = new Button();
+            AutobrakeButton = new Button();
+            SetAIAllButton = new Button();
+            OpenAltsButton = new Button();
+            AutoPilotAllButton = new Button();
+            UndockButton = new Button();
+            DockButton = new Button();
+            tabControlUI = new TabControl();
+            tabPageMain = new TabPage();
+            tabPageCommands = new TabPage();
+            tabPageMisc = new TabPage();
+            tabPageProspecting = new TabPage();
+            MainTabPanel.SuspendLayout();
+            tabControlUI.SuspendLayout();
+            tabPageMain.SuspendLayout();
             SuspendLayout();
+
+
+            ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+            //////////////////////////////////////////////////////////////////////////////////////// ESSENTIAL UI ELEMENTS ///////////////////////////////////////////////////////////////////////////////
+            ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
             // 
             // consoleText
             // 
             consoleText.AccessibleName = "ConsoleText";
             consoleText.BackColor = Color.FromArgb(64, 64, 64);
             consoleText.ForeColor = Color.GreenYellow;
-            consoleText.Location = new Point(10, 9);
+            consoleText.Location = new Point(9, 9);
             consoleText.Margin = new Padding(3, 2, 3, 2);
             consoleText.Name = "consoleText";
             consoleText.ReadOnly = true;
-            consoleText.Size = new Size(375, 488);
+            consoleText.Size = new Size(375, 525);
             consoleText.TabIndex = 0;
             consoleText.Text = "";
+            consoleText.TextChanged += consoleText_TextChanged;
             // 
-            // label1
+            // ConsoleLabel
             // 
-            label1.AutoSize = true;
-            label1.Location = new Point(150, 0);
-            label1.Name = "label1";
-            label1.Size = new Size(50, 15);
-            label1.TabIndex = 1;
-            label1.Text = "Console";
+            ConsoleLabel.AutoSize = true;
+            ConsoleLabel.Location = new Point(150, 0);
+            ConsoleLabel.Name = "ConsoleLabel";
+            ConsoleLabel.Size = new Size(50, 15);
+            ConsoleLabel.TabIndex = 0;
+            ConsoleLabel.Text = "Console";
             // 
             // botStatusPanel
             // 
             botStatusPanel.BackColor = Color.FromArgb(64, 64, 64);
-            botStatusPanel.Location = new Point(3, 2);
+            botStatusPanel.BorderStyle = BorderStyle.Fixed3D;
+            botStatusPanel.Location = new Point(390, 9);
             botStatusPanel.Margin = new Padding(3, 2, 3, 2);
             botStatusPanel.Name = "botStatusPanel";
             botStatusPanel.Padding = new Padding(1);
-            botStatusPanel.Size = new Size(491, 485);
-            botStatusPanel.TabIndex = 2;
+            botStatusPanel.Size = new Size(491, 525);
+            botStatusPanel.TabIndex = 0;
             // 
-            // panel1
+            // MainTabPanel
             // 
-            panel1.BackColor = SystemColors.Desktop;
-            panel1.Controls.Add(button26);
-            panel1.Controls.Add(botStatusPanel);
-            panel1.Controls.Add(label3);
-            panel1.Controls.Add(button11);
-            panel1.Controls.Add(renderModeComboBox);
-            panel1.Controls.Add(button1);
-            panel1.Controls.Add(button25);
-            panel1.Controls.Add(button3);
-            panel1.Controls.Add(button24);
-            panel1.Controls.Add(button4);
-            panel1.Controls.Add(button23);
-            panel1.Controls.Add(button5);
-            panel1.Controls.Add(button22);
-            panel1.Controls.Add(button6);
-            panel1.Controls.Add(button21);
-            panel1.Controls.Add(button7);
-            panel1.Controls.Add(button20);
-            panel1.Controls.Add(button8);
-            panel1.Controls.Add(button19);
-            panel1.Controls.Add(debugLabel);
-            panel1.Controls.Add(button2);
-            panel1.Controls.Add(button9);
-            panel1.Controls.Add(button18);
-            panel1.Controls.Add(button10);
-            panel1.Controls.Add(button17);
-            panel1.Controls.Add(button12);
-            panel1.Controls.Add(button16);
-            panel1.Controls.Add(button13);
-            panel1.Controls.Add(button15);
-            panel1.Controls.Add(button14);
-            panel1.Location = new Point(401, 7);
-            panel1.Margin = new Padding(3, 2, 3, 2);
-            panel1.Name = "panel1";
-            panel1.Size = new Size(873, 490);
-            panel1.TabIndex = 3;
-            panel1.Paint += panel1_Paint;
+            MainTabPanel.BackColor = SystemColors.Desktop;          
+            MainTabPanel.Location = new Point(0, 0);
+            MainTabPanel.Margin = new Padding(3, 2, 3, 2);
+            MainTabPanel.Name = "MainTabPanel";
+            MainTabPanel.Size = new Size(355, 494);
+            MainTabPanel.TabIndex = 0;
+            MainTabPanel.Paint += panel1_Paint;
+            tabPageMain.Controls.Add(MainTabPanel);
+
+            MainTabPanel.Controls.Add(UseSuperitemButton);
+            MainTabPanel.Controls.Add(RenderModeLabel);
+            MainTabPanel.Controls.Add(AddBotInstanceButton);
+            MainTabPanel.Controls.Add(renderModeComboBox);
+            MainTabPanel.Controls.Add(TestButton);
+            MainTabPanel.Controls.Add(UpdateMCButton);
+            MainTabPanel.Controls.Add(PauseAllButton);
+            MainTabPanel.Controls.Add(ReturnAndPauseButton);
+            MainTabPanel.Controls.Add(ClearConsoleButton);
+            MainTabPanel.Controls.Add(ResumeAllButton);
+            MainTabPanel.Controls.Add(OpenFolderButton);
+            MainTabPanel.Controls.Add(debugLabel);
+            MainTabPanel.Controls.Add(LoadSettingsButton);
+            MainTabPanel.Controls.Add(StopShipsButton);
+            MainTabPanel.Controls.Add(CloseAltsButton);
+            MainTabPanel.Controls.Add(CreateBotInstance);
+            MainTabPanel.Controls.Add(OpenAltsButton);
+
+
             // 
-            // button26
+            // CommandsTabPanel
             // 
-            button26.BackColor = Color.DimGray;
-            button26.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
-            button26.FlatAppearance.CheckedBackColor = Color.White;
-            button26.ForeColor = Color.White;
-            button26.Location = new Point(513, 389);
-            button26.Margin = new Padding(3, 2, 3, 2);
-            button26.Name = "button26";
-            button26.Size = new Size(175, 22);
-            button26.TabIndex = 32;
-            button26.Text = "Use superitems";
-            button26.UseVisualStyleBackColor = false;
-            button26.Click += button26_Click;
+            CommandsTabPanel = new Panel();
+            CommandsTabPanel.BackColor = SystemColors.Desktop;
+            CommandsTabPanel.Location = new Point(0, 0);
+            CommandsTabPanel.Margin = new Padding(3, 2, 3, 2);
+            CommandsTabPanel.Name = "CommandsTabPanel";
+            CommandsTabPanel.Size = new Size(355, 494);
+            CommandsTabPanel.TabIndex = 0;
+            tabPageCommands.Controls.Add(CommandsTabPanel);
+            CommandsTabPanel.Controls.Add(OpenCommandsButton);
+            CommandsTabPanel.Controls.Add(QuickSetCombatAIButton);
+            CommandsTabPanel.Controls.Add(QuickSetAssistButton);
+            CommandsTabPanel.Controls.Add(FireAtWillButton);
+            CommandsTabPanel.Controls.Add(AutobrakeButton);
+            CommandsTabPanel.Controls.Add(SetAIAllButton);
+            CommandsTabPanel.Controls.Add(AutoPilotAllButton);
+            CommandsTabPanel.Controls.Add(UndockButton);
+            CommandsTabPanel.Controls.Add(DockButton);
+            CommandsTabPanel.Controls.Add(AllowCombatMovementButton);
+            CommandsTabPanel.Controls.Add(AllowLootingButton);
+
             // 
-            // label3
+            // MiscTabPanel
             // 
-            label3.AutoSize = true;
-            label3.Location = new Point(513, 257);
-            label3.Name = "label3";
-            label3.Size = new Size(78, 15);
-            label3.TabIndex = 31;
-            label3.Text = "Render mode";
+            MiscTabPanel = new Panel();
+            MiscTabPanel.BackColor = SystemColors.Desktop;
+            MiscTabPanel.Location = new Point(0, 0);
+            MiscTabPanel.Margin = new Padding(3, 2, 3, 2);
+            MiscTabPanel.Name = "MiscTabPanel";
+            MiscTabPanel.Size = new Size(355, 494);
+            MiscTabPanel.TabIndex = 0;
+            tabPageMisc.Controls.Add(MiscTabPanel);
+
             // 
-            // button11
+            // ProspectingTabPanel
             // 
-            button11.BackColor = Color.DimGray;
-            button11.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
-            button11.FlatAppearance.CheckedBackColor = Color.White;
-            button11.ForeColor = Color.White;
-            button11.Location = new Point(513, 30);
-            button11.Margin = new Padding(3, 2, 3, 2);
-            button11.Name = "button11";
-            button11.Size = new Size(342, 22);
-            button11.TabIndex = 14;
-            button11.Text = "Add a bot instance";
-            button11.UseVisualStyleBackColor = false;
-            button11.Click += button11_Click;
+            ProspectingTabPanel = new Panel();
+            ProspectingTabPanel.BackColor = SystemColors.Desktop;
+            ProspectingTabPanel.Location = new Point(0, 0);
+            ProspectingTabPanel.Margin = new Padding(3, 2, 3, 2);
+            ProspectingTabPanel.Name = "ProspectingTabPanel";
+            ProspectingTabPanel.Size = new Size(355, 494);
+            ProspectingTabPanel.TabIndex = 0;
+            tabPageProspecting.Controls.Add(ProspectingTabPanel);
+            ProspectingTabPanel.Controls.Add(ResetProspectCooldownsButton);
+            ProspectingTabPanel.Controls.Add(ProsectableGalsButton);
+            ProspectingTabPanel.Controls.Add(UnexploredGalsButton);
+
+
+
+            ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+            //////////////////////////////////////////////////////////////////////////////////////// BUTTONS ////////////////////////////////////////////////////////////////////////////////////////
+            ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+
+
+            // UseSuperitemButton
+            // 
+            UseSuperitemButton.BackColor = Color.DimGray;
+            UseSuperitemButton.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            UseSuperitemButton.FlatAppearance.CheckedBackColor = Color.White;
+            UseSuperitemButton.ForeColor = Color.White;
+            UseSuperitemButton.Location = new Point(10, 390);
+            UseSuperitemButton.Margin = new Padding(3, 2, 3, 2);
+            UseSuperitemButton.Name = "UseSuperitemButton";
+            UseSuperitemButton.Size = new Size(175, 22);
+            UseSuperitemButton.TabIndex = 32;
+            UseSuperitemButton.Text = "Use superitems";
+            UseSuperitemButton.UseVisualStyleBackColor = false;
+            UseSuperitemButton.Click += button26_Click;
+            // 
+            // QuickSetCombatAIButton
+            // 
+            QuickSetCombatAIButton.BackColor = Color.DimGray;
+            QuickSetCombatAIButton.ForeColor = Color.White;
+            QuickSetCombatAIButton.Location = new Point(172, 330);
+            QuickSetCombatAIButton.Name = "QuickSetCombatAIButton";
+            QuickSetCombatAIButton.Size = new Size(150, 30);
+            QuickSetCombatAIButton.TabIndex = 7;
+            QuickSetCombatAIButton.Text = "Set Combat AI by Role";
+            QuickSetCombatAIButton.UseVisualStyleBackColor = false;
+            QuickSetCombatAIButton.Click += btnSetCombatAiByRole_Click;
+            // 
+            // QuickSetAssistButton
+            // 
+            QuickSetAssistButton.BackColor = Color.DimGray;
+            QuickSetAssistButton.ForeColor = Color.White;
+            QuickSetAssistButton.Location = new Point(190, 294);
+            QuickSetAssistButton.Name = "QuickSetAssistButton";
+            QuickSetAssistButton.Size = new Size(133, 30);
+            QuickSetAssistButton.TabIndex = 6;
+            QuickSetAssistButton.Text = "ALL AI_ASSIST";
+            QuickSetAssistButton.UseVisualStyleBackColor = false;
+            QuickSetAssistButton.Click += btnAllAiAssist_Click;
+            // 
+            // OpenCommandsButton
+            // 
+            OpenCommandsButton.BackColor = Color.DimGray;
+            OpenCommandsButton.ForeColor = Color.White;
+            OpenCommandsButton.Location = new Point(174, 258);
+            OpenCommandsButton.Name = "OpenCommandsButton";
+            OpenCommandsButton.Size = new Size(150, 30);
+            OpenCommandsButton.TabIndex = 5;
+            OpenCommandsButton.Text = "Open Commands";
+            OpenCommandsButton.UseVisualStyleBackColor = false;
+            OpenCommandsButton.Click += btnOpenCommands_Click;
+            // 
+            // RenderModeLabel
+            // 
+            RenderModeLabel.AutoSize = true;
+            RenderModeLabel.Location = new Point(10, 258);
+            RenderModeLabel.Name = "RenderModeLabel";
+            RenderModeLabel.Size = new Size(78, 15);
+            RenderModeLabel.TabIndex = 31;
+            RenderModeLabel.Text = "Render mode";
+            // 
+            // AddBotInstanceButton
+            // 
+            AddBotInstanceButton.BackColor = Color.DimGray;
+            AddBotInstanceButton.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            AddBotInstanceButton.FlatAppearance.CheckedBackColor = Color.White;
+            AddBotInstanceButton.ForeColor = Color.White;
+            AddBotInstanceButton.Location = new Point(10, 31);
+            AddBotInstanceButton.Margin = new Padding(3, 2, 3, 2);
+            AddBotInstanceButton.Name = "AddBotInstanceButton";
+            AddBotInstanceButton.Size = new Size(342, 22);
+            AddBotInstanceButton.TabIndex = 14;
+            AddBotInstanceButton.Text = "Add a bot instance";
+            AddBotInstanceButton.UseVisualStyleBackColor = false;
+            AddBotInstanceButton.Click += button11_Click;
             // 
             // renderModeComboBox
             // 
             renderModeComboBox.FormattingEnabled = true;
-            renderModeComboBox.Location = new Point(513, 274);
+            renderModeComboBox.Location = new Point(10, 275);
             renderModeComboBox.Margin = new Padding(3, 2, 3, 2);
             renderModeComboBox.Name = "renderModeComboBox";
             renderModeComboBox.Size = new Size(133, 23);
             renderModeComboBox.TabIndex = 30;
             // 
-            // button1
+            // TestButton
             // 
-            button1.BackColor = Color.DimGray;
-            button1.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
-            button1.FlatAppearance.CheckedBackColor = Color.White;
-            button1.ForeColor = Color.White;
-            button1.Location = new Point(513, 67);
-            button1.Margin = new Padding(3, 2, 3, 2);
-            button1.Name = "button1";
-            button1.Size = new Size(82, 22);
-            button1.TabIndex = 4;
-            button1.Text = "Test";
-            button1.UseVisualStyleBackColor = false;
-            button1.Click += button_test_Click;
+            TestButton.BackColor = Color.DimGray;
+            TestButton.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            TestButton.FlatAppearance.CheckedBackColor = Color.White;
+            TestButton.ForeColor = Color.White;
+            TestButton.Location = new Point(10, 68);
+            TestButton.Margin = new Padding(3, 2, 3, 2);
+            TestButton.Name = "TestButton";
+            TestButton.Size = new Size(82, 22);
+            TestButton.TabIndex = 4;
+            TestButton.Text = "Test";
+            TestButton.UseVisualStyleBackColor = false;
+            TestButton.Click += button_test_Click;
             // 
-            // button25
+            // UpdateMCButton
             // 
-            button25.BackColor = Color.DimGray;
-            button25.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
-            button25.FlatAppearance.CheckedBackColor = Color.White;
-            button25.ForeColor = Color.White;
-            button25.Location = new Point(513, 226);
-            button25.Margin = new Padding(3, 2, 3, 2);
-            button25.Name = "button25";
-            button25.Size = new Size(204, 22);
-            button25.TabIndex = 29;
-            button25.Text = "Update MC prices";
-            button25.UseVisualStyleBackColor = false;
-            button25.Click += button25_Click;
+            UpdateMCButton.BackColor = Color.DimGray;
+            UpdateMCButton.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            UpdateMCButton.FlatAppearance.CheckedBackColor = Color.White;
+            UpdateMCButton.ForeColor = Color.White;
+            UpdateMCButton.Location = new Point(10, 227);
+            UpdateMCButton.Margin = new Padding(3, 2, 3, 2);
+            UpdateMCButton.Name = "UpdateMCButton";
+            UpdateMCButton.Size = new Size(204, 22);
+            UpdateMCButton.TabIndex = 29;
+            UpdateMCButton.Text = "Update MC prices";
+            UpdateMCButton.UseVisualStyleBackColor = false;
+            UpdateMCButton.Click += button25_Click;
             // 
-            // button3
+            // PauseAllButton
             // 
-            button3.BackColor = Color.DimGray;
-            button3.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
-            button3.FlatAppearance.CheckedBackColor = Color.White;
-            button3.ForeColor = Color.White;
-            button3.Location = new Point(600, 67);
-            button3.Margin = new Padding(3, 2, 3, 2);
-            button3.Name = "button3";
-            button3.Size = new Size(105, 22);
-            button3.TabIndex = 5;
-            button3.Text = "Pause all bots";
-            button3.UseVisualStyleBackColor = false;
-            button3.Click += button_pauseAll_Click;
+            PauseAllButton.BackColor = Color.DimGray;
+            PauseAllButton.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            PauseAllButton.FlatAppearance.CheckedBackColor = Color.White;
+            PauseAllButton.ForeColor = Color.White;
+            PauseAllButton.Location = new Point(97, 68);
+            PauseAllButton.Margin = new Padding(3, 2, 3, 2);
+            PauseAllButton.Name = "PauseAllButton";
+            PauseAllButton.Size = new Size(105, 22);
+            PauseAllButton.TabIndex = 5;
+            PauseAllButton.Text = "Pause all bots";
+            PauseAllButton.UseVisualStyleBackColor = false;
+            PauseAllButton.Click += button_pauseAll_Click;
             // 
-            // button24
+            // ReturnAndPauseButton
             // 
-            button24.BackColor = Color.DimGray;
-            button24.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
-            button24.FlatAppearance.CheckedBackColor = Color.White;
-            button24.ForeColor = Color.White;
-            button24.Location = new Point(513, 200);
-            button24.Margin = new Padding(3, 2, 3, 2);
-            button24.Name = "button24";
-            button24.Size = new Size(204, 22);
-            button24.TabIndex = 28;
-            button24.Text = "All return home and pause";
-            button24.UseVisualStyleBackColor = false;
-            button24.Click += button24_Click;
+            ReturnAndPauseButton.BackColor = Color.DimGray;
+            ReturnAndPauseButton.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            ReturnAndPauseButton.FlatAppearance.CheckedBackColor = Color.White;
+            ReturnAndPauseButton.ForeColor = Color.White;
+            ReturnAndPauseButton.Location = new Point(10, 201);
+            ReturnAndPauseButton.Margin = new Padding(3, 2, 3, 2);
+            ReturnAndPauseButton.Name = "ReturnAndPauseButton";
+            ReturnAndPauseButton.Size = new Size(204, 22);
+            ReturnAndPauseButton.TabIndex = 28;
+            ReturnAndPauseButton.Text = "All return home and pause";
+            ReturnAndPauseButton.UseVisualStyleBackColor = false;
+            ReturnAndPauseButton.Click += button24_Click;
             // 
-            // button4
+            // ClearConsoleButton
             // 
-            button4.BackColor = Color.DimGray;
-            button4.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
-            button4.FlatAppearance.CheckedBackColor = Color.White;
-            button4.ForeColor = Color.White;
-            button4.Location = new Point(612, 95);
-            button4.Margin = new Padding(3, 2, 3, 2);
-            button4.Name = "button4";
-            button4.Size = new Size(93, 22);
-            button4.TabIndex = 6;
-            button4.Text = "Clear console";
-            button4.UseVisualStyleBackColor = false;
-            button4.Click += button4_clearConsole_Click;
+            ClearConsoleButton.BackColor = Color.DimGray;
+            ClearConsoleButton.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            ClearConsoleButton.FlatAppearance.CheckedBackColor = Color.White;
+            ClearConsoleButton.ForeColor = Color.White;
+            ClearConsoleButton.Location = new Point(109, 96);
+            ClearConsoleButton.Margin = new Padding(3, 2, 3, 2);
+            ClearConsoleButton.Name = "ClearConsoleButton";
+            ClearConsoleButton.Size = new Size(93, 22);
+            ClearConsoleButton.TabIndex = 6;
+            ClearConsoleButton.Text = "Clear console";
+            ClearConsoleButton.UseVisualStyleBackColor = false;
+            ClearConsoleButton.Click += button4_clearConsole_Click;
             // 
-            // button23
+            // UnexploredGalsButton
             // 
-            button23.BackColor = Color.DimGray;
-            button23.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
-            button23.FlatAppearance.CheckedBackColor = Color.White;
-            button23.ForeColor = Color.White;
-            button23.Location = new Point(693, 415);
-            button23.Margin = new Padding(3, 2, 3, 2);
-            button23.Name = "button23";
-            button23.Size = new Size(162, 22);
-            button23.TabIndex = 27;
-            button23.Text = "Scoop drones";
-            button23.UseVisualStyleBackColor = false;
-            button23.Click += button23_Click;
+            UnexploredGalsButton.BackColor = Color.DimGray;
+            UnexploredGalsButton.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            UnexploredGalsButton.FlatAppearance.CheckedBackColor = Color.White;
+            UnexploredGalsButton.ForeColor = Color.White;
+            UnexploredGalsButton.Location = new Point(10, 122);
+            UnexploredGalsButton.Margin = new Padding(3, 2, 3, 2);
+            UnexploredGalsButton.Name = "UnexploredGalsButton";
+            UnexploredGalsButton.Size = new Size(158, 22);
+            UnexploredGalsButton.TabIndex = 7;
+            UnexploredGalsButton.Text = "Unexplored gals left";
+            UnexploredGalsButton.UseVisualStyleBackColor = false;
+            UnexploredGalsButton.Click += button5_unexploredGalaxiesLeft_Click;
             // 
-            // button5
+            // AllowLootingButton
             // 
-            button5.BackColor = Color.DimGray;
-            button5.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
-            button5.FlatAppearance.CheckedBackColor = Color.White;
-            button5.ForeColor = Color.White;
-            button5.Location = new Point(513, 121);
-            button5.Margin = new Padding(3, 2, 3, 2);
-            button5.Name = "button5";
-            button5.Size = new Size(158, 22);
-            button5.TabIndex = 7;
-            button5.Text = "Unexplored gals left";
-            button5.UseVisualStyleBackColor = false;
-            button5.Click += button5_unexploredGalaxiesLeft_Click;
+            AllowLootingButton.BackColor = Color.DimGray;
+            AllowLootingButton.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            AllowLootingButton.FlatAppearance.CheckedBackColor = Color.White;
+            AllowLootingButton.ForeColor = Color.White;
+            AllowLootingButton.Location = new Point(10, 416);
+            AllowLootingButton.Margin = new Padding(3, 2, 3, 2);
+            AllowLootingButton.Name = "AllowLootingButton";
+            AllowLootingButton.Size = new Size(175, 22);
+            AllowLootingButton.TabIndex = 26;
+            AllowLootingButton.Text = "Allow looting";
+            AllowLootingButton.UseVisualStyleBackColor = false;
+            AllowLootingButton.Click += button22_Click;
             // 
-            // button22
+            // ResetProspectCooldownsButton
             // 
-            button22.BackColor = Color.DimGray;
-            button22.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
-            button22.FlatAppearance.CheckedBackColor = Color.White;
-            button22.ForeColor = Color.White;
-            button22.Location = new Point(513, 415);
-            button22.Margin = new Padding(3, 2, 3, 2);
-            button22.Name = "button22";
-            button22.Size = new Size(175, 22);
-            button22.TabIndex = 26;
-            button22.Text = "Allow looting";
-            button22.UseVisualStyleBackColor = false;
-            button22.Click += button22_Click;
+            ResetProspectCooldownsButton.BackColor = Color.DimGray;
+            ResetProspectCooldownsButton.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            ResetProspectCooldownsButton.FlatAppearance.CheckedBackColor = Color.White;
+            ResetProspectCooldownsButton.ForeColor = Color.White;
+            ResetProspectCooldownsButton.Location = new Point(10, 148);
+            ResetProspectCooldownsButton.Margin = new Padding(3, 2, 3, 2);
+            ResetProspectCooldownsButton.Name = "ResetProspectCooldownsButton";
+            ResetProspectCooldownsButton.Size = new Size(204, 22);
+            ResetProspectCooldownsButton.TabIndex = 8;
+            ResetProspectCooldownsButton.Text = "Reset prospecting cooldowns";
+            ResetProspectCooldownsButton.UseVisualStyleBackColor = false;
+            ResetProspectCooldownsButton.Click += button6_resetProspectingCooldowns_Click;
             // 
-            // button6
+            // FireAtWillButton
             // 
-            button6.BackColor = Color.DimGray;
-            button6.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
-            button6.FlatAppearance.CheckedBackColor = Color.White;
-            button6.ForeColor = Color.White;
-            button6.Location = new Point(513, 147);
-            button6.Margin = new Padding(3, 2, 3, 2);
-            button6.Name = "button6";
-            button6.Size = new Size(204, 22);
-            button6.TabIndex = 8;
-            button6.Text = "Reset prospecting cooldowns";
-            button6.UseVisualStyleBackColor = false;
-            button6.Click += button6_resetProspectingCooldowns_Click;
+            FireAtWillButton.BackColor = Color.DimGray;
+            FireAtWillButton.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            FireAtWillButton.FlatAppearance.CheckedBackColor = Color.White;
+            FireAtWillButton.ForeColor = Color.White;
+            FireAtWillButton.Location = new Point(190, 442);
+            FireAtWillButton.Margin = new Padding(3, 2, 3, 2);
+            FireAtWillButton.Name = "FireAtWillButton";
+            FireAtWillButton.Size = new Size(162, 22);
+            FireAtWillButton.TabIndex = 25;
+            FireAtWillButton.Text = "Fire at will";
+            FireAtWillButton.UseVisualStyleBackColor = false;
+            FireAtWillButton.Click += button21_Click;
             // 
-            // button21
+            // ProsectableGalsButton
             // 
-            button21.BackColor = Color.DimGray;
-            button21.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
-            button21.FlatAppearance.CheckedBackColor = Color.White;
-            button21.ForeColor = Color.White;
-            button21.Location = new Point(693, 441);
-            button21.Margin = new Padding(3, 2, 3, 2);
-            button21.Name = "button21";
-            button21.Size = new Size(162, 22);
-            button21.TabIndex = 25;
-            button21.Text = "Fire at will";
-            button21.UseVisualStyleBackColor = false;
-            button21.Click += button21_Click;
+            ProsectableGalsButton.BackColor = Color.DimGray;
+            ProsectableGalsButton.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            ProsectableGalsButton.FlatAppearance.CheckedBackColor = Color.White;
+            ProsectableGalsButton.ForeColor = Color.White;
+            ProsectableGalsButton.Location = new Point(172, 122);
+            ProsectableGalsButton.Margin = new Padding(3, 2, 3, 2);
+            ProsectableGalsButton.Name = "ProsectableGalsButton";
+            ProsectableGalsButton.Size = new Size(152, 22);
+            ProsectableGalsButton.TabIndex = 9;
+            ProsectableGalsButton.Text = "Prospectable gals left";
+            ProsectableGalsButton.UseVisualStyleBackColor = false;
+            ProsectableGalsButton.Click += button7_prospectableGalsLeft_Click;
             // 
-            // button7
+            // AllowCombatMovementButton
             // 
-            button7.BackColor = Color.DimGray;
-            button7.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
-            button7.FlatAppearance.CheckedBackColor = Color.White;
-            button7.ForeColor = Color.White;
-            button7.Location = new Point(675, 121);
-            button7.Margin = new Padding(3, 2, 3, 2);
-            button7.Name = "button7";
-            button7.Size = new Size(152, 22);
-            button7.TabIndex = 9;
-            button7.Text = "Prospectable gals left";
-            button7.UseVisualStyleBackColor = false;
-            button7.Click += button7_prospectableGalsLeft_Click;
+            AllowCombatMovementButton.BackColor = Color.DimGray;
+            AllowCombatMovementButton.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            AllowCombatMovementButton.FlatAppearance.CheckedBackColor = Color.White;
+            AllowCombatMovementButton.ForeColor = Color.White;
+            AllowCombatMovementButton.Location = new Point(10, 442);
+            AllowCombatMovementButton.Margin = new Padding(3, 2, 3, 2);
+            AllowCombatMovementButton.Name = "AllowCombatMovementButton";
+            AllowCombatMovementButton.Size = new Size(175, 22);
+            AllowCombatMovementButton.TabIndex = 24;
+            AllowCombatMovementButton.Text = "Allow combat movement";
+            AllowCombatMovementButton.UseVisualStyleBackColor = false;
+            AllowCombatMovementButton.Click += button20_Click;
             // 
-            // button20
+            // ResumeAllButton
             // 
-            button20.BackColor = Color.DimGray;
-            button20.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
-            button20.FlatAppearance.CheckedBackColor = Color.White;
-            button20.ForeColor = Color.White;
-            button20.Location = new Point(513, 441);
-            button20.Margin = new Padding(3, 2, 3, 2);
-            button20.Name = "button20";
-            button20.Size = new Size(175, 22);
-            button20.TabIndex = 24;
-            button20.Text = "Allow combat movement";
-            button20.UseVisualStyleBackColor = false;
-            button20.Click += button20_Click;
+            ResumeAllButton.BackColor = Color.DimGray;
+            ResumeAllButton.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            ResumeAllButton.FlatAppearance.CheckedBackColor = Color.White;
+            ResumeAllButton.ForeColor = Color.White;
+            ResumeAllButton.Location = new Point(207, 68);
+            ResumeAllButton.Margin = new Padding(3, 2, 3, 2);
+            ResumeAllButton.Name = "ResumeAllButton";
+            ResumeAllButton.Size = new Size(82, 22);
+            ResumeAllButton.TabIndex = 10;
+            ResumeAllButton.Text = "Resume all";
+            ResumeAllButton.UseVisualStyleBackColor = false;
+            ResumeAllButton.Click += button8_Click;
             // 
-            // button8
+            // OpenFolderButton
             // 
-            button8.BackColor = Color.DimGray;
-            button8.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
-            button8.FlatAppearance.CheckedBackColor = Color.White;
-            button8.ForeColor = Color.White;
-            button8.Location = new Point(710, 67);
-            button8.Margin = new Padding(3, 2, 3, 2);
-            button8.Name = "button8";
-            button8.Size = new Size(82, 22);
-            button8.TabIndex = 10;
-            button8.Text = "Resume all";
-            button8.UseVisualStyleBackColor = false;
-            button8.Click += button8_Click;
-            // 
-            // button19
-            // 
-            button19.BackColor = Color.DimGray;
-            button19.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
-            button19.FlatAppearance.CheckedBackColor = Color.White;
-            button19.ForeColor = Color.White;
-            button19.Location = new Point(729, 200);
-            button19.Margin = new Padding(3, 2, 3, 2);
-            button19.Name = "button19";
-            button19.Size = new Size(98, 22);
-            button19.TabIndex = 23;
-            button19.Text = "Open folder";
-            button19.UseVisualStyleBackColor = false;
-            button19.Click += button19_Click;
+            OpenFolderButton.BackColor = Color.DimGray;
+            OpenFolderButton.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            OpenFolderButton.FlatAppearance.CheckedBackColor = Color.White;
+            OpenFolderButton.ForeColor = Color.White;
+            OpenFolderButton.Location = new Point(226, 201);
+            OpenFolderButton.Margin = new Padding(3, 2, 3, 2);
+            OpenFolderButton.Name = "OpenFolderButton";
+            OpenFolderButton.Size = new Size(98, 22);
+            OpenFolderButton.TabIndex = 23;
+            OpenFolderButton.Text = "Open folder";
+            OpenFolderButton.UseVisualStyleBackColor = false;
+            OpenFolderButton.Click += button19_Click;
             // 
             // debugLabel
             // 
             debugLabel.AutoSize = true;
-            debugLabel.Location = new Point(513, 306);
+            debugLabel.Location = new Point(10, 307);
             debugLabel.Name = "debugLabel";
             debugLabel.Size = new Size(69, 15);
             debugLabel.TabIndex = 11;
             debugLabel.Text = "debug label";
             // 
-            // button2
+            // LoadSettingsButton
             // 
-            button2.BackColor = Color.DimGray;
-            button2.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
-            button2.FlatAppearance.CheckedBackColor = Color.White;
-            button2.ForeColor = Color.White;
-            button2.Location = new Point(513, 173);
-            button2.Margin = new Padding(3, 2, 3, 2);
-            button2.Name = "button2";
-            button2.Size = new Size(204, 22);
-            button2.TabIndex = 22;
-            button2.Text = "Load settings for all";
-            button2.UseVisualStyleBackColor = false;
-            button2.Click += button2_Click;
+            LoadSettingsButton.BackColor = Color.DimGray;
+            LoadSettingsButton.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            LoadSettingsButton.FlatAppearance.CheckedBackColor = Color.White;
+            LoadSettingsButton.ForeColor = Color.White;
+            LoadSettingsButton.Location = new Point(10, 174);
+            LoadSettingsButton.Margin = new Padding(3, 2, 3, 2);
+            LoadSettingsButton.Name = "LoadSettingsButton";
+            LoadSettingsButton.Size = new Size(204, 22);
+            LoadSettingsButton.TabIndex = 22;
+            LoadSettingsButton.Text = "Load settings for all";
+            LoadSettingsButton.UseVisualStyleBackColor = false;
+            LoadSettingsButton.Click += button2_Click;
             // 
-            // button9
+            // StopShipsButton
             // 
-            button9.BackColor = Color.DimGray;
-            button9.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
-            button9.FlatAppearance.CheckedBackColor = Color.White;
-            button9.ForeColor = Color.White;
-            button9.Location = new Point(513, 95);
-            button9.Margin = new Padding(3, 2, 3, 2);
-            button9.Name = "button9";
-            button9.Size = new Size(93, 22);
-            button9.TabIndex = 12;
-            button9.Text = "Stop all ships";
-            button9.UseVisualStyleBackColor = false;
-            button9.Click += button9_stopAllShips_Click;
+            StopShipsButton.BackColor = Color.DimGray;
+            StopShipsButton.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            StopShipsButton.FlatAppearance.CheckedBackColor = Color.White;
+            StopShipsButton.ForeColor = Color.White;
+            StopShipsButton.Location = new Point(10, 96);
+            StopShipsButton.Margin = new Padding(3, 2, 3, 2);
+            StopShipsButton.Name = "StopShipsButton";
+            StopShipsButton.Size = new Size(93, 22);
+            StopShipsButton.TabIndex = 12;
+            StopShipsButton.Text = "Stop all ships";
+            StopShipsButton.UseVisualStyleBackColor = false;
+            StopShipsButton.Click += button9_stopAllShips_Click;
             // 
-            // button18
+            // CloseAltsButton
             // 
-            button18.BackColor = Color.DimGray;
-            button18.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
-            button18.FlatAppearance.CheckedBackColor = Color.White;
-            button18.ForeColor = Color.White;
-            button18.Location = new Point(729, 173);
-            button18.Margin = new Padding(3, 2, 3, 2);
-            button18.Name = "button18";
-            button18.Size = new Size(98, 22);
-            button18.TabIndex = 21;
-            button18.Text = "Close alts";
-            button18.UseVisualStyleBackColor = false;
-            button18.Click += button18_Click;
+            CloseAltsButton.BackColor = Color.DimGray;
+            CloseAltsButton.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            CloseAltsButton.FlatAppearance.CheckedBackColor = Color.White;
+            CloseAltsButton.ForeColor = Color.White;
+            CloseAltsButton.Location = new Point(226, 174);
+            CloseAltsButton.Margin = new Padding(3, 2, 3, 2);
+            CloseAltsButton.Name = "CloseAltsButton";
+            CloseAltsButton.Size = new Size(98, 22);
+            CloseAltsButton.TabIndex = 21;
+            CloseAltsButton.Text = "Close alts";
+            CloseAltsButton.UseVisualStyleBackColor = false;
+            CloseAltsButton.Click += button18_Click;
             // 
-            // button10
+            // CreateBotInstance
             // 
-            button10.BackColor = Color.DimGray;
-            button10.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
-            button10.FlatAppearance.CheckedBackColor = Color.White;
-            button10.ForeColor = Color.White;
-            button10.Location = new Point(513, 4);
-            button10.Margin = new Padding(3, 2, 3, 2);
-            button10.Name = "button10";
-            button10.Size = new Size(342, 22);
-            button10.TabIndex = 13;
-            button10.Text = "Create bot instances for unlinked processes";
-            button10.UseVisualStyleBackColor = false;
-            button10.Click += button10_Click;
+            CreateBotInstance.BackColor = Color.DimGray;
+            CreateBotInstance.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            CreateBotInstance.FlatAppearance.CheckedBackColor = Color.White;
+            CreateBotInstance.ForeColor = Color.White;
+            CreateBotInstance.Location = new Point(10, 6);
+            CreateBotInstance.Margin = new Padding(3, 2, 3, 2);
+            CreateBotInstance.Name = "CreateBotInstance";
+            CreateBotInstance.Size = new Size(342, 22);
+            CreateBotInstance.TabIndex = 13;
+            CreateBotInstance.Text = "Create bot instances for unlinked processes";
+            CreateBotInstance.UseVisualStyleBackColor = false;
+            CreateBotInstance.Click += button10_Click;
             // 
-            // button17
+            // AutobrakeButton
             // 
-            button17.BackColor = Color.DimGray;
-            button17.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
-            button17.FlatAppearance.CheckedBackColor = Color.White;
-            button17.ForeColor = Color.White;
-            button17.Location = new Point(760, 467);
-            button17.Margin = new Padding(3, 2, 3, 2);
-            button17.Name = "button17";
-            button17.Size = new Size(94, 22);
-            button17.TabIndex = 20;
-            button17.Text = "Auto brake";
-            button17.UseVisualStyleBackColor = false;
-            button17.Click += button17_Click;
+            AutobrakeButton.BackColor = Color.DimGray;
+            AutobrakeButton.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            AutobrakeButton.FlatAppearance.CheckedBackColor = Color.White;
+            AutobrakeButton.ForeColor = Color.White;
+            AutobrakeButton.Location = new Point(257, 468);
+            AutobrakeButton.Margin = new Padding(3, 2, 3, 2);
+            AutobrakeButton.Name = "AutobrakeButton";
+            AutobrakeButton.Size = new Size(94, 22);
+            AutobrakeButton.TabIndex = 20;
+            AutobrakeButton.Text = "Auto brake";
+            AutobrakeButton.UseVisualStyleBackColor = false;
+            AutobrakeButton.Click += button17_Click;
             // 
-            // button12
+            // SetAIAllButton
             // 
-            button12.BackColor = Color.DimGray;
-            button12.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
-            button12.FlatAppearance.CheckedBackColor = Color.White;
-            button12.ForeColor = Color.White;
-            button12.Location = new Point(710, 93);
-            button12.Margin = new Padding(3, 2, 3, 2);
-            button12.Name = "button12";
-            button12.Size = new Size(93, 22);
-            button12.TabIndex = 15;
-            button12.Text = "Set AI for all";
-            button12.UseVisualStyleBackColor = false;
-            button12.Click += button12_Click;
+            SetAIAllButton.BackColor = Color.DimGray;
+            SetAIAllButton.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            SetAIAllButton.FlatAppearance.CheckedBackColor = Color.White;
+            SetAIAllButton.ForeColor = Color.White;
+            SetAIAllButton.Location = new Point(207, 94);
+            SetAIAllButton.Margin = new Padding(3, 2, 3, 2);
+            SetAIAllButton.Name = "SetAIAllButton";
+            SetAIAllButton.Size = new Size(93, 22);
+            SetAIAllButton.TabIndex = 15;
+            SetAIAllButton.Text = "Set AI for all";
+            SetAIAllButton.UseVisualStyleBackColor = false;
+            SetAIAllButton.Click += button12_Click;
             // 
-            // button16
+            // OpenAltsButton
             // 
-            button16.BackColor = Color.DimGray;
-            button16.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
-            button16.FlatAppearance.CheckedBackColor = Color.White;
-            button16.ForeColor = Color.White;
-            button16.Location = new Point(729, 147);
-            button16.Margin = new Padding(3, 2, 3, 2);
-            button16.Name = "button16";
-            button16.Size = new Size(98, 22);
-            button16.TabIndex = 19;
-            button16.Text = "Open alts";
-            button16.UseVisualStyleBackColor = false;
-            button16.Click += button16_Click;
+            OpenAltsButton.BackColor = Color.DimGray;
+            OpenAltsButton.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            OpenAltsButton.FlatAppearance.CheckedBackColor = Color.White;
+            OpenAltsButton.ForeColor = Color.White;
+            OpenAltsButton.Location = new Point(226, 148);
+            OpenAltsButton.Margin = new Padding(3, 2, 3, 2);
+            OpenAltsButton.Name = "OpenAltsButton";
+            OpenAltsButton.Size = new Size(98, 22);
+            OpenAltsButton.TabIndex = 19;
+            OpenAltsButton.Text = "Open alts";
+            OpenAltsButton.UseVisualStyleBackColor = false;
+            OpenAltsButton.Click += button16_Click;
             // 
-            // button13
+            // AutoPilotAllButton
             // 
-            button13.BackColor = Color.DimGray;
-            button13.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
-            button13.FlatAppearance.CheckedBackColor = Color.White;
-            button13.ForeColor = Color.White;
-            button13.Location = new Point(513, 467);
-            button13.Margin = new Padding(3, 2, 3, 2);
-            button13.Name = "button13";
-            button13.Size = new Size(108, 22);
-            button13.TabIndex = 16;
-            button13.Text = "Autopilot all to";
-            button13.UseVisualStyleBackColor = false;
-            button13.Click += button13_Click;
+            AutoPilotAllButton.BackColor = Color.DimGray;
+            AutoPilotAllButton.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            AutoPilotAllButton.FlatAppearance.CheckedBackColor = Color.White;
+            AutoPilotAllButton.ForeColor = Color.White;
+            AutoPilotAllButton.Location = new Point(10, 468);
+            AutoPilotAllButton.Margin = new Padding(3, 2, 3, 2);
+            AutoPilotAllButton.Name = "AutoPilotAllButton";
+            AutoPilotAllButton.Size = new Size(108, 22);
+            AutoPilotAllButton.TabIndex = 16;
+            AutoPilotAllButton.Text = "Autopilot all to";
+            AutoPilotAllButton.UseVisualStyleBackColor = false;
+            AutoPilotAllButton.Click += button13_Click;
             // 
-            // button15
+            // UndockButton
             // 
-            button15.BackColor = Color.DimGray;
-            button15.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
-            button15.FlatAppearance.CheckedBackColor = Color.White;
-            button15.ForeColor = Color.White;
-            button15.Location = new Point(693, 467);
-            button15.Margin = new Padding(3, 2, 3, 2);
-            button15.Name = "button15";
-            button15.Size = new Size(62, 22);
-            button15.TabIndex = 18;
-            button15.Text = "Undock";
-            button15.UseVisualStyleBackColor = false;
-            button15.Click += button15_Click;
+            UndockButton.BackColor = Color.DimGray;
+            UndockButton.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            UndockButton.FlatAppearance.CheckedBackColor = Color.White;
+            UndockButton.ForeColor = Color.White;
+            UndockButton.Location = new Point(190, 468);
+            UndockButton.Margin = new Padding(3, 2, 3, 2);
+            UndockButton.Name = "UndockButton";
+            UndockButton.Size = new Size(62, 22);
+            UndockButton.TabIndex = 18;
+            UndockButton.Text = "Undock";
+            UndockButton.UseVisualStyleBackColor = false;
+            UndockButton.Click += button15_Click;
             // 
-            // button14
+            // DockButton
             // 
-            button14.BackColor = Color.DimGray;
-            button14.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
-            button14.FlatAppearance.CheckedBackColor = Color.White;
-            button14.ForeColor = Color.White;
-            button14.Location = new Point(626, 467);
-            button14.Margin = new Padding(3, 2, 3, 2);
-            button14.Name = "button14";
-            button14.Size = new Size(62, 22);
-            button14.TabIndex = 17;
-            button14.Text = "Dock";
-            button14.UseVisualStyleBackColor = false;
-            button14.Click += button14_Click;
+            DockButton.BackColor = Color.DimGray;
+            DockButton.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            DockButton.FlatAppearance.CheckedBackColor = Color.White;
+            DockButton.ForeColor = Color.White;
+            DockButton.Location = new Point(123, 468);
+            DockButton.Margin = new Padding(3, 2, 3, 2);
+            DockButton.Name = "DockButton";
+            DockButton.Size = new Size(62, 22);
+            DockButton.TabIndex = 17;
+            DockButton.Text = "Dock";
+            DockButton.UseVisualStyleBackColor = false;
+            DockButton.Click += button14_Click;
+
+
+            ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+            //////////////////////////////////////////////////////////////////////////////////////// TAB CONTROLS ETC ////////////////////////////////////////////////////////////////////////////////////////
+            ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+
+
+
             // 
-            // btnOpenCommands
+            // tabControlUI
             // 
-            btnOpenCommands.BackColor = Color.DimGray;
-            btnOpenCommands.ForeColor = Color.DarkBlue;
-            btnOpenCommands.Location = new Point(10, 520);
-            btnOpenCommands.Name = "btnOpenCommands";
-            btnOpenCommands.Size = new Size(150, 30);
-            btnOpenCommands.TabIndex = 5;
-            btnOpenCommands.Text = "Open Commands";
-            btnOpenCommands.UseVisualStyleBackColor = true;
-            btnOpenCommands.Click += btnOpenCommands_Click;
+            tabControlUI.Controls.Add(tabPageMain);
+            tabControlUI.Controls.Add(tabPageCommands);
+            tabControlUI.Controls.Add(tabPageMisc);
+            tabControlUI.Controls.Add(tabPageProspecting);
+            tabControlUI.Location = new Point(887, 12);
+            tabControlUI.Name = "tabControlUI";
+            tabControlUI.SelectedIndex = 0;
+            tabControlUI.Size = new Size(363, 522);
+            tabControlUI.TabIndex = 3;
             // 
-            // btnAllAiAssist
+            // tabPageMain
             // 
-            btnAllAiAssist.BackColor = Color.DimGray;
-            btnAllAiAssist.ForeColor = Color.DarkBlue;
-            btnAllAiAssist.Location = new Point(955, 502);
-            btnAllAiAssist.Name = "btnAllAiAssist";
-            btnAllAiAssist.Size = new Size(133, 29);
-            btnAllAiAssist.TabIndex = 6;
-            btnAllAiAssist.Text = "ALL AI_ASSIST";
-            btnAllAiAssist.UseVisualStyleBackColor = true;
-            btnAllAiAssist.Click += btnAllAiAssist_Click;
+            tabPageMain.Location = new Point(4, 24);
+            tabPageMain.Name = "tabPageMain";
+            tabPageMain.Padding = new Padding(3);
+            tabPageMain.Size = new Size(355, 494);
+            tabPageMain.TabIndex = 1;
+            tabPageMain.Text = "Main";
+            tabPageMain.UseVisualStyleBackColor = true;
+            tabPageMain.Click += tabPageMain_Click;
             // 
-            // btnSetCombatAiByRole
+            // tabPageCommands
             // 
-            btnSetCombatAiByRole.BackColor = Color.DimGray;
-            btnSetCombatAiByRole.ForeColor = Color.DarkBlue;
-            btnSetCombatAiByRole.Location = new Point(1094, 502);
-            btnSetCombatAiByRole.Name = "btnSetCombatAiByRole";
-            btnSetCombatAiByRole.Size = new Size(133, 29);
-            btnSetCombatAiByRole.TabIndex = 7;
-            btnSetCombatAiByRole.Text = "Set Combat AI by Role";
-            btnSetCombatAiByRole.UseVisualStyleBackColor = true;
-            btnSetCombatAiByRole.Click += btnSetCombatAiByRole_Click;
+            tabPageCommands.Location = new Point(4, 24);
+            tabPageCommands.Name = "tabPageCommands";
+            tabPageCommands.Padding = new Padding(3);
+            tabPageCommands.Size = new Size(355, 494);
+            tabPageCommands.TabIndex = 2;
+            tabPageCommands.Text = "Commands";
+            tabPageCommands.UseVisualStyleBackColor = true;
+            // 
+            // tabPageMisc
+            // 
+            tabPageMisc.Location = new Point(4, 24);
+            tabPageMisc.Name = "tabPageMisc";
+            tabPageMisc.Padding = new Padding(3);
+            tabPageMisc.Size = new Size(355, 494);
+            tabPageMisc.TabIndex = 3;
+            tabPageMisc.Text = "Misc";
+            tabPageMisc.UseVisualStyleBackColor = true;
+            // 
+            // tabPageProspecting
+            // 
+            tabPageProspecting.Location = new Point(4, 24);
+            tabPageProspecting.Name = "tabPageProspecting";
+            tabPageProspecting.Padding = new Padding(3);
+            tabPageProspecting.Size = new Size(355, 494);
+            tabPageProspecting.TabIndex = 4;
+            tabPageProspecting.Text = "Prospecting";
+            tabPageProspecting.UseVisualStyleBackColor = true;
+
+
+            ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+            //////////////////////////////////////////////////////////////////////////////////////// BOT WINDOW ////////////////////////////////////////////////////////////////////////////////////////
+            ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
             // 
             // BotWindow
             // 
@@ -614,13 +773,11 @@
             AutoSize = true;
             AutoSizeMode = AutoSizeMode.GrowAndShrink;
             BackColor = SystemColors.InactiveCaptionText;
-            ClientSize = new Size(1292, 661);
-            Controls.Add(label1);
+            ClientSize = new Size(1292, 664);
+            Controls.Add(ConsoleLabel);
             Controls.Add(consoleText);
-            Controls.Add(panel1);
-            Controls.Add(btnOpenCommands);
-            Controls.Add(btnSetCombatAiByRole);
-            Controls.Add(btnAllAiAssist);
+            Controls.Add(tabControlUI);
+            Controls.Add(botStatusPanel);
             ForeColor = Color.Aqua;
             Margin = new Padding(3, 2, 3, 2);
             MaximumSize = new Size(87501, 75009);
@@ -628,48 +785,16 @@
             Text = "SS bot";
             FormClosing += BotWindow_FormClosing;
             Load += Form1_Load;
-            panel1.ResumeLayout(false);
-            panel1.PerformLayout();
+            MainTabPanel.ResumeLayout(false);
+            MainTabPanel.PerformLayout();
+            tabControlUI.ResumeLayout(false);
+            tabPageMain.ResumeLayout(false);
             ResumeLayout(false);
             PerformLayout();
         }
 
         #endregion
 
-        public RichTextBox consoleText;
-        private Label label1;
-        public Panel botStatusPanel;
-        private Label label2;
-        private Panel panel1;
-        private Button button1;
-        private Button button2;
-        private Button button3;
-        private Button button4;
-        private Button button5;
-        private Button button6;
-        private Button button7;
-        private Button button8;
-        public Label debugLabel;
-        private Button button9;
-        private Button button10;
-        private Button button11;
-        private Button button12;
-        private Button button13;
-        private Button button14;
-        private Button button15;
-        private Button button16;
-        private Button button17;
-        private Button button18;
-        private Button button19;
-        private Button button20;
-        private Button button21;
-        private Button button22;
-        private Button button23;
-        private Button button24;
-        private Button button25;
-        private ComboBox renderModeComboBox;
-        public Label label3;
-        private Button button26;
-        private Button button27;
+        private Button CreateBotInstance;
     }
 }
