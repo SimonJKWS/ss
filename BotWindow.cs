@@ -42,7 +42,7 @@ namespace ssbot_6_cs
             debugLabel.Text = "";
             Program.LoadData();
 
-            // Get enum values as string
+
             var enumNames = Enum.GetNames(typeof(Program.ClientRenderMode));
             renderModeComboBox.Items.Clear();
             renderModeComboBox.Items.AddRange(enumNames);
@@ -55,6 +55,63 @@ namespace ssbot_6_cs
 
             Application.ApplicationExit += Application_ApplicationExit;
         }
+
+        private bool isDarkTheme = true;
+
+
+        private enum Theme
+        {
+            Light,
+            Dark
+        }
+
+
+        private void ThemeSwitchButton_Click(object sender, EventArgs e)
+        {
+            if (isDarkTheme)
+            {
+
+                ApplyTheme(this, Theme.Light);
+                isDarkTheme = false;
+                ThemeSwitchButton.Text = "Switch to Dark Theme";
+            }
+            else
+            {
+
+                ApplyTheme(this, Theme.Dark);
+                isDarkTheme = true;
+                ThemeSwitchButton.Text = "Switch to Light Theme";
+            }
+        }
+
+
+        private void ApplyTheme(Control control, Theme theme)
+        {
+            Color backColor;
+            Color foreColor;
+
+            if (theme == Theme.Light)
+            {
+                backColor = Color.White;
+                foreColor = Color.Black;
+            }
+            else
+            {
+                backColor = Color.FromArgb(45, 45, 48);
+                foreColor = Color.White;
+            }
+
+
+            control.BackColor = backColor;
+            control.ForeColor = foreColor;
+
+
+            foreach (Control child in control.Controls)
+            {
+                ApplyTheme(child, theme);
+            }
+        }
+        
 
         private void Application_ApplicationExit(object? sender, EventArgs e)
         {
