@@ -111,7 +111,7 @@ namespace ssbot_6_cs
                 ApplyTheme(child, theme);
             }
         }
-        
+
 
         private void Application_ApplicationExit(object? sender, EventArgs e)
         {

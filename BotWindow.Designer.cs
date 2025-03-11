@@ -718,7 +718,7 @@ namespace ssbot_6_cs
             btnCommandAPToLeaderTargetSpeedUp.Name = "btnCommandAPToLeaderTargetSpeedUp";
             btnCommandAPToLeaderTargetSpeedUp.Size = new Size(150, 30);
             btnCommandAPToLeaderTargetSpeedUp.TabIndex = 3;
-            btnCommandAPToLeaderTargetSpeedUp.Text = "AP To Leader Target + Speed";
+            btnCommandAPToLeaderTargetSpeedUp.Text = "Fast AP to Target";
             toolTip.SetToolTip(btnCommandAPToLeaderTargetSpeedUp, "Autopilot to target with increased speed");
             btnCommandAPToLeaderTargetSpeedUp.UseVisualStyleBackColor = false;
             btnCommandAPToLeaderTargetSpeedUp.Click += btnCommandAPToLeaderTargetSpeedUp_Click;
