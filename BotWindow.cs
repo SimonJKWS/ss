@@ -996,7 +996,7 @@ namespace ssbot_6_cs
         }
 
         private void btnCommandUnsetForcedGalaxy_Click(object sender, EventArgs e)
-        {          
+        {
             CommandRegistry.ExecuteCommand(Keys.F7);
         }
 

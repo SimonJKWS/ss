@@ -47,23 +47,23 @@
         private ComboBox renderModeComboBox;
         public Label RenderModeLabel;
         private Button UseSuperitemButton;
-        private System.Windows.Forms.Button btnToggleFCAmplifier;
-        private System.Windows.Forms.Button btnLayDrones;
-        private System.Windows.Forms.Button btnScoopOwnedDrones;
-        private System.Windows.Forms.Button btnEnableTravelAura;
-        private System.Windows.Forms.Button btnCombatAuras;
-        private System.Windows.Forms.Button btnCommandAPToLeader;
-        private System.Windows.Forms.Button btnCommandAPToLeaderTarget;
-        private System.Windows.Forms.Button btnCommandSetPriorityTarget;
-        private System.Windows.Forms.Button btnCommandAPToLeaderTargetSpeedUp;
-        private System.Windows.Forms.Button btnCommandWarpAllExceptLeader;
-        private System.Windows.Forms.Button btnCommandUnsetPriorityTarget;
-        private System.Windows.Forms.Button btnCommandUnsetForcedGalaxy;
-        private System.Windows.Forms.Button btnCommandRoleBasedFormation;
-        private System.Windows.Forms.Button btnCommandF9;
-        private System.Windows.Forms.Button btnCommandStopShipsInSameGalAsLeader;
-        private System.Windows.Forms.Button btnCommandGetToLeadersGal;
-        private System.Windows.Forms.Button btnCommandSetLeader;
+        private Button btnToggleFCAmplifier;
+        private Button btnLayDrones;
+        private Button btnScoopOwnedDrones;
+        private Button btnEnableTravelAura;
+        private Button btnCombatAuras;
+        private Button btnCommandAPToLeader;
+        private Button btnCommandAPToLeaderTarget;
+        private Button btnCommandSetPriorityTarget;
+        private Button btnCommandAPToLeaderTargetSpeedUp;
+        private Button btnCommandWarpAllExceptLeader;
+        private Button btnCommandUnsetPriorityTarget;
+        private Button btnCommandUnsetForcedGalaxy;
+        private Button btnCommandRoleBasedFormation;
+        private Button btnCommandF9;
+        private Button btnCommandStopShipsInSameGalAsLeader;
+        private Button btnCommandGetToLeadersGal;
+        private Button btnCommandSetLeader;
 
         // New TabControl and TabPages
         private TabControl tabControlUI;
@@ -71,9 +71,6 @@
         private TabPage tabPageCommands;
         private TabPage tabPageMisc;
         private TabPage tabPageProspecting;
-
-        // Bottom buttons
-        private Button OpenCommandsButton;
         private Button QuickSetAssistButton;
         private Button QuickSetCombatAIButton;
 
@@ -103,15 +100,10 @@
         /// </summary>
         private void InitializeComponent()
         {
-            // Add new Panel, Tabs, Buttons, Labels, etc - HERE
             consoleText = new RichTextBox();
             ConsoleLabel = new Label();
             botStatusPanel = new Panel();
             MainTabPanel = new Panel();
-            UseSuperitemButton = new Button();
-            QuickSetCombatAIButton = new Button();
-            QuickSetAssistButton = new Button();
-            OpenCommandsButton = new Button();
             RenderModeLabel = new Label();
             AddBotInstanceButton = new Button();
             renderModeComboBox = new ComboBox();
@@ -120,12 +112,6 @@
             PauseAllButton = new Button();
             ReturnAndPauseButton = new Button();
             ClearConsoleButton = new Button();
-            UnexploredGalsButton = new Button();
-            AllowLootingButton = new Button();
-            ResetProspectCooldownsButton = new Button();
-            FireAtWillButton = new Button();
-            ProsectableGalsButton = new Button();
-            AllowCombatMovementButton = new Button();
             ResumeAllButton = new Button();
             OpenFolderButton = new Button();
             debugLabel = new Label();
@@ -133,33 +119,56 @@
             StopShipsButton = new Button();
             CloseAltsButton = new Button();
             CreateBotInstance = new Button();
-            AutobrakeButton = new Button();
-            SetAIAllButton = new Button();
             OpenAltsButton = new Button();
+            SetAIAllButton = new Button();
+            UseSuperitemButton = new Button();
+            QuickSetCombatAIButton = new Button();
+            QuickSetAssistButton = new Button();
+            UnexploredGalsButton = new Button();
+            AllowLootingButton = new Button();
+            ResetProspectCooldownsButton = new Button();
+            FireAtWillButton = new Button();
+            ProsectableGalsButton = new Button();
+            AllowCombatMovementButton = new Button();
+            AutobrakeButton = new Button();
             AutoPilotAllButton = new Button();
             UndockButton = new Button();
             DockButton = new Button();
-            this.btnToggleFCAmplifier = new System.Windows.Forms.Button();
-            this.btnLayDrones = new System.Windows.Forms.Button();
-            this.btnScoopOwnedDrones = new System.Windows.Forms.Button();
-            this.btnEnableTravelAura = new System.Windows.Forms.Button();
-            this.btnCombatAuras = new System.Windows.Forms.Button();
-
+            btnToggleFCAmplifier = new Button();
+            btnLayDrones = new Button();
+            btnScoopOwnedDrones = new Button();
+            btnEnableTravelAura = new Button();
+            btnCombatAuras = new Button();
             tabControlUI = new TabControl();
             tabPageMain = new TabPage();
             tabPageCommands = new TabPage();
+            CommandsTabPanel = new Panel();
+            btnCommandAPToLeader = new Button();
+            btnCommandAPToLeaderTarget = new Button();
+            btnCommandSetPriorityTarget = new Button();
+            btnCommandAPToLeaderTargetSpeedUp = new Button();
+            btnCommandWarpAllExceptLeader = new Button();
+            btnCommandUnsetPriorityTarget = new Button();
+            btnCommandUnsetForcedGalaxy = new Button();
+            btnCommandRoleBasedFormation = new Button();
+            btnCommandF9 = new Button();
+            btnCommandStopShipsInSameGalAsLeader = new Button();
+            btnCommandGetToLeadersGal = new Button();
+            btnCommandSetLeader = new Button();
             tabPageMisc = new TabPage();
+            MiscTabPanel = new Panel();
             tabPageProspecting = new TabPage();
+            ProspectingTabPanel = new Panel();
+            OpenCommandsButton = new Button();
             MainTabPanel.SuspendLayout();
             tabControlUI.SuspendLayout();
             tabPageMain.SuspendLayout();
+            tabPageCommands.SuspendLayout();
+            CommandsTabPanel.SuspendLayout();
+            tabPageMisc.SuspendLayout();
+            tabPageProspecting.SuspendLayout();
+            ProspectingTabPanel.SuspendLayout();
             SuspendLayout();
-
-
-            ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
-            //////////////////////////////////////////////////////////////////////////////////////// ESSENTIAL UI ELEMENTS ///////////////////////////////////////////////////////////////////////////////
-            ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
-
             // 
             // consoleText
             // 
@@ -198,15 +207,6 @@
             // MainTabPanel
             // 
             MainTabPanel.BackColor = SystemColors.Desktop;
-            MainTabPanel.Location = new Point(0, 0);
-            MainTabPanel.Margin = new Padding(3, 2, 3, 2);
-            MainTabPanel.Name = "MainTabPanel";
-            MainTabPanel.Size = new Size(355, 494);
-            MainTabPanel.TabIndex = 0;
-            MainTabPanel.Paint += panel1_Paint;
-            tabPageMain.Controls.Add(MainTabPanel);
-
-            MainTabPanel.Controls.Add(UseSuperitemButton);
             MainTabPanel.Controls.Add(RenderModeLabel);
             MainTabPanel.Controls.Add(AddBotInstanceButton);
             MainTabPanel.Controls.Add(renderModeComboBox);
@@ -224,132 +224,12 @@
             MainTabPanel.Controls.Add(CreateBotInstance);
             MainTabPanel.Controls.Add(OpenAltsButton);
             MainTabPanel.Controls.Add(SetAIAllButton);
-
-
-            // 
-            // CommandsTabPanel
-            // 
-            CommandsTabPanel = new Panel();
-            CommandsTabPanel.BackColor = SystemColors.Desktop;
-            CommandsTabPanel.Location = new Point(0, 0);
-            CommandsTabPanel.Margin = new Padding(3, 2, 3, 2);
-            CommandsTabPanel.Name = "CommandsTabPanel";
-            CommandsTabPanel.Size = new Size(355, 494);
-            CommandsTabPanel.TabIndex = 0;
-            tabPageCommands.Controls.Add(CommandsTabPanel);
-            CommandsTabPanel.Controls.Add(OpenCommandsButton);
-            CommandsTabPanel.Controls.Add(QuickSetCombatAIButton);
-            CommandsTabPanel.Controls.Add(QuickSetAssistButton);
-            CommandsTabPanel.Controls.Add(FireAtWillButton);
-            CommandsTabPanel.Controls.Add(AutobrakeButton);
-            CommandsTabPanel.Controls.Add(AutoPilotAllButton);
-            CommandsTabPanel.Controls.Add(UndockButton);
-            CommandsTabPanel.Controls.Add(DockButton);
-            CommandsTabPanel.Controls.Add(AllowCombatMovementButton);
-            CommandsTabPanel.Controls.Add(AllowLootingButton);
-            CommandsTabPanel.Controls.Add(btnToggleFCAmplifier);
-            CommandsTabPanel.Controls.Add(btnLayDrones);
-            CommandsTabPanel.Controls.Add(btnScoopOwnedDrones);
-            CommandsTabPanel.Controls.Add(btnEnableTravelAura);
-            CommandsTabPanel.Controls.Add(btnCombatAuras);
-            CommandsTabPanel.Controls.Add(btnCommandAPToLeader);
-            CommandsTabPanel.Controls.Add(btnCommandAPToLeaderTarget);
-            CommandsTabPanel.Controls.Add(btnCommandSetPriorityTarget);
-            CommandsTabPanel.Controls.Add(btnCommandAPToLeaderTargetSpeedUp);
-            CommandsTabPanel.Controls.Add(btnCommandWarpAllExceptLeader);
-            CommandsTabPanel.Controls.Add(btnCommandUnsetPriorityTarget);
-            CommandsTabPanel.Controls.Add(btnCommandUnsetForcedGalaxy);
-            CommandsTabPanel.Controls.Add(btnCommandRoleBasedFormation);
-            CommandsTabPanel.Controls.Add(btnCommandF9);
-            CommandsTabPanel.Controls.Add(btnCommandStopShipsInSameGalAsLeader);
-            CommandsTabPanel.Controls.Add(btnCommandGetToLeadersGal);
-            CommandsTabPanel.Controls.Add(btnCommandSetLeader);
-
-            // 
-            // MiscTabPanel
-            // 
-            MiscTabPanel = new Panel();
-            MiscTabPanel.BackColor = SystemColors.Desktop;
-            MiscTabPanel.Location = new Point(0, 0);
-            MiscTabPanel.Margin = new Padding(3, 2, 3, 2);
-            MiscTabPanel.Name = "MiscTabPanel";
-            MiscTabPanel.Size = new Size(355, 494);
-            MiscTabPanel.TabIndex = 0;
-            tabPageMisc.Controls.Add(MiscTabPanel);
-
-            // 
-            // ProspectingTabPanel
-            // 
-            ProspectingTabPanel = new Panel();
-            ProspectingTabPanel.BackColor = SystemColors.Desktop;
-            ProspectingTabPanel.Location = new Point(0, 0);
-            ProspectingTabPanel.Margin = new Padding(3, 2, 3, 2);
-            ProspectingTabPanel.Name = "ProspectingTabPanel";
-            ProspectingTabPanel.Size = new Size(355, 494);
-            ProspectingTabPanel.TabIndex = 0;
-            tabPageProspecting.Controls.Add(ProspectingTabPanel);
-            ProspectingTabPanel.Controls.Add(ResetProspectCooldownsButton);
-            ProspectingTabPanel.Controls.Add(ProsectableGalsButton);
-            ProspectingTabPanel.Controls.Add(UnexploredGalsButton);
-
-
-
-            ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
-            //////////////////////////////////////////////////////////////////////////////////////// BUTTONS ////////////////////////////////////////////////////////////////////////////////////////
-            ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
-
-
-
-            // UseSuperitemButton
-            // 
-            UseSuperitemButton.BackColor = Color.DimGray;
-            UseSuperitemButton.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
-            UseSuperitemButton.FlatAppearance.CheckedBackColor = Color.White;
-            UseSuperitemButton.ForeColor = Color.White;
-            UseSuperitemButton.Location = new Point(10, 390);
-            UseSuperitemButton.Margin = new Padding(3, 2, 3, 2);
-            UseSuperitemButton.Name = "UseSuperitemButton";
-            UseSuperitemButton.Size = new Size(175, 22);
-            UseSuperitemButton.TabIndex = 32;
-            UseSuperitemButton.Text = "Use superitems";
-            UseSuperitemButton.UseVisualStyleBackColor = false;
-            UseSuperitemButton.Click += UseSuperitem_Click;
-            // 
-            // QuickSetCombatAIButton
-            // 
-            QuickSetCombatAIButton.BackColor = Color.DimGray;
-            QuickSetCombatAIButton.ForeColor = Color.White;
-            QuickSetCombatAIButton.Location = new Point(172, 330);
-            QuickSetCombatAIButton.Name = "QuickSetCombatAIButton";
-            QuickSetCombatAIButton.Size = new Size(150, 30);
-            QuickSetCombatAIButton.TabIndex = 7;
-            QuickSetCombatAIButton.Text = "Set Combat AI by Role";
-            QuickSetCombatAIButton.UseVisualStyleBackColor = false;
-            QuickSetCombatAIButton.Click += btnSetCombatAiByRole_Click;
-            // 
-            // QuickSetAssistButton
-            // 
-            QuickSetAssistButton.BackColor = Color.DimGray;
-            QuickSetAssistButton.ForeColor = Color.White;
-            QuickSetAssistButton.Location = new Point(190, 294);
-            QuickSetAssistButton.Name = "QuickSetAssistButton";
-            QuickSetAssistButton.Size = new Size(133, 30);
-            QuickSetAssistButton.TabIndex = 6;
-            QuickSetAssistButton.Text = "ALL AI_ASSIST";
-            QuickSetAssistButton.UseVisualStyleBackColor = false;
-            QuickSetAssistButton.Click += btnAllAiAssist_Click;
-            // 
-            // OpenCommandsButton
-            // 
-            OpenCommandsButton.BackColor = Color.DimGray;
-            OpenCommandsButton.ForeColor = Color.White;
-            OpenCommandsButton.Location = new Point(174, 258);
-            OpenCommandsButton.Name = "OpenCommandsButton";
-            OpenCommandsButton.Size = new Size(150, 30);
-            OpenCommandsButton.TabIndex = 5;
-            OpenCommandsButton.Text = "Open Commands";
-            OpenCommandsButton.UseVisualStyleBackColor = false;
-            OpenCommandsButton.Click += btnOpenCommands_Click;
+            MainTabPanel.Location = new Point(0, 0);
+            MainTabPanel.Margin = new Padding(3, 2, 3, 2);
+            MainTabPanel.Name = "MainTabPanel";
+            MainTabPanel.Size = new Size(355, 494);
+            MainTabPanel.TabIndex = 0;
+            MainTabPanel.Paint += panel1_Paint;
             // 
             // RenderModeLabel
             // 
@@ -459,96 +339,6 @@
             ClearConsoleButton.UseVisualStyleBackColor = false;
             ClearConsoleButton.Click += button4_clearConsole_Click;
             // 
-            // UnexploredGalsButton
-            // 
-            UnexploredGalsButton.BackColor = Color.DimGray;
-            UnexploredGalsButton.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
-            UnexploredGalsButton.FlatAppearance.CheckedBackColor = Color.White;
-            UnexploredGalsButton.ForeColor = Color.White;
-            UnexploredGalsButton.Location = new Point(10, 122);
-            UnexploredGalsButton.Margin = new Padding(3, 2, 3, 2);
-            UnexploredGalsButton.Name = "UnexploredGalsButton";
-            UnexploredGalsButton.Size = new Size(158, 22);
-            UnexploredGalsButton.TabIndex = 7;
-            UnexploredGalsButton.Text = "Unexplored gals left";
-            UnexploredGalsButton.UseVisualStyleBackColor = false;
-            UnexploredGalsButton.Click += button5_unexploredGalaxiesLeft_Click;
-            // 
-            // AllowLootingButton
-            // 
-            AllowLootingButton.BackColor = Color.DimGray;
-            AllowLootingButton.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
-            AllowLootingButton.FlatAppearance.CheckedBackColor = Color.White;
-            AllowLootingButton.ForeColor = Color.White;
-            AllowLootingButton.Location = new Point(10, 416);
-            AllowLootingButton.Margin = new Padding(3, 2, 3, 2);
-            AllowLootingButton.Name = "AllowLootingButton";
-            AllowLootingButton.Size = new Size(175, 22);
-            AllowLootingButton.TabIndex = 26;
-            AllowLootingButton.Text = "Allow looting";
-            AllowLootingButton.UseVisualStyleBackColor = false;
-            AllowLootingButton.Click += button22_Click;
-            // 
-            // ResetProspectCooldownsButton
-            // 
-            ResetProspectCooldownsButton.BackColor = Color.DimGray;
-            ResetProspectCooldownsButton.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
-            ResetProspectCooldownsButton.FlatAppearance.CheckedBackColor = Color.White;
-            ResetProspectCooldownsButton.ForeColor = Color.White;
-            ResetProspectCooldownsButton.Location = new Point(10, 148);
-            ResetProspectCooldownsButton.Margin = new Padding(3, 2, 3, 2);
-            ResetProspectCooldownsButton.Name = "ResetProspectCooldownsButton";
-            ResetProspectCooldownsButton.Size = new Size(204, 22);
-            ResetProspectCooldownsButton.TabIndex = 8;
-            ResetProspectCooldownsButton.Text = "Reset prospecting cooldowns";
-            ResetProspectCooldownsButton.UseVisualStyleBackColor = false;
-            ResetProspectCooldownsButton.Click += button6_resetProspectingCooldowns_Click;
-            // 
-            // FireAtWillButton
-            // 
-            FireAtWillButton.BackColor = Color.DimGray;
-            FireAtWillButton.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
-            FireAtWillButton.FlatAppearance.CheckedBackColor = Color.White;
-            FireAtWillButton.ForeColor = Color.White;
-            FireAtWillButton.Location = new Point(190, 442);
-            FireAtWillButton.Margin = new Padding(3, 2, 3, 2);
-            FireAtWillButton.Name = "FireAtWillButton";
-            FireAtWillButton.Size = new Size(162, 22);
-            FireAtWillButton.TabIndex = 25;
-            FireAtWillButton.Text = "Fire at will";
-            FireAtWillButton.UseVisualStyleBackColor = false;
-            FireAtWillButton.Click += button21_Click;
-            // 
-            // ProsectableGalsButton
-            // 
-            ProsectableGalsButton.BackColor = Color.DimGray;
-            ProsectableGalsButton.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
-            ProsectableGalsButton.FlatAppearance.CheckedBackColor = Color.White;
-            ProsectableGalsButton.ForeColor = Color.White;
-            ProsectableGalsButton.Location = new Point(172, 122);
-            ProsectableGalsButton.Margin = new Padding(3, 2, 3, 2);
-            ProsectableGalsButton.Name = "ProsectableGalsButton";
-            ProsectableGalsButton.Size = new Size(152, 22);
-            ProsectableGalsButton.TabIndex = 9;
-            ProsectableGalsButton.Text = "Prospectable gals left";
-            ProsectableGalsButton.UseVisualStyleBackColor = false;
-            ProsectableGalsButton.Click += button7_prospectableGalsLeft_Click;
-            // 
-            // AllowCombatMovementButton
-            // 
-            AllowCombatMovementButton.BackColor = Color.DimGray;
-            AllowCombatMovementButton.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
-            AllowCombatMovementButton.FlatAppearance.CheckedBackColor = Color.White;
-            AllowCombatMovementButton.ForeColor = Color.White;
-            AllowCombatMovementButton.Location = new Point(10, 442);
-            AllowCombatMovementButton.Margin = new Padding(3, 2, 3, 2);
-            AllowCombatMovementButton.Name = "AllowCombatMovementButton";
-            AllowCombatMovementButton.Size = new Size(175, 22);
-            AllowCombatMovementButton.TabIndex = 24;
-            AllowCombatMovementButton.Text = "Allow combat movement";
-            AllowCombatMovementButton.UseVisualStyleBackColor = false;
-            AllowCombatMovementButton.Click += button20_Click;
-            // 
             // ResumeAllButton
             // 
             ResumeAllButton.BackColor = Color.DimGray;
@@ -648,20 +438,20 @@
             CreateBotInstance.UseVisualStyleBackColor = false;
             CreateBotInstance.Click += button10_Click;
             // 
-            // AutobrakeButton
+            // OpenAltsButton
             // 
-            AutobrakeButton.BackColor = Color.DimGray;
-            AutobrakeButton.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
-            AutobrakeButton.FlatAppearance.CheckedBackColor = Color.White;
-            AutobrakeButton.ForeColor = Color.White;
-            AutobrakeButton.Location = new Point(257, 468);
-            AutobrakeButton.Margin = new Padding(3, 2, 3, 2);
-            AutobrakeButton.Name = "AutobrakeButton";
-            AutobrakeButton.Size = new Size(94, 22);
-            AutobrakeButton.TabIndex = 20;
-            AutobrakeButton.Text = "Auto brake";
-            AutobrakeButton.UseVisualStyleBackColor = false;
-            AutobrakeButton.Click += button17_Click;
+            OpenAltsButton.BackColor = Color.DimGray;
+            OpenAltsButton.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            OpenAltsButton.FlatAppearance.CheckedBackColor = Color.White;
+            OpenAltsButton.ForeColor = Color.White;
+            OpenAltsButton.Location = new Point(226, 148);
+            OpenAltsButton.Margin = new Padding(3, 2, 3, 2);
+            OpenAltsButton.Name = "OpenAltsButton";
+            OpenAltsButton.Size = new Size(98, 22);
+            OpenAltsButton.TabIndex = 19;
+            OpenAltsButton.Text = "Open alts";
+            OpenAltsButton.UseVisualStyleBackColor = false;
+            OpenAltsButton.Click += button16_Click;
             // 
             // SetAIAllButton
             // 
@@ -678,20 +468,149 @@
             SetAIAllButton.UseVisualStyleBackColor = false;
             SetAIAllButton.Click += button12_Click;
             // 
-            // OpenAltsButton
+            // UseSuperitemButton
             // 
-            OpenAltsButton.BackColor = Color.DimGray;
-            OpenAltsButton.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
-            OpenAltsButton.FlatAppearance.CheckedBackColor = Color.White;
-            OpenAltsButton.ForeColor = Color.White;
-            OpenAltsButton.Location = new Point(226, 148);
-            OpenAltsButton.Margin = new Padding(3, 2, 3, 2);
-            OpenAltsButton.Name = "OpenAltsButton";
-            OpenAltsButton.Size = new Size(98, 22);
-            OpenAltsButton.TabIndex = 19;
-            OpenAltsButton.Text = "Open alts";
-            OpenAltsButton.UseVisualStyleBackColor = false;
-            OpenAltsButton.Click += button16_Click;
+            UseSuperitemButton.BackColor = Color.DimGray;
+            UseSuperitemButton.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            UseSuperitemButton.FlatAppearance.CheckedBackColor = Color.White;
+            UseSuperitemButton.ForeColor = Color.White;
+            UseSuperitemButton.Location = new Point(190, 330);
+            UseSuperitemButton.Margin = new Padding(3, 2, 3, 2);
+            UseSuperitemButton.Name = "UseSuperitemButton";
+            UseSuperitemButton.Size = new Size(150, 22);
+            UseSuperitemButton.TabIndex = 32;
+            UseSuperitemButton.Text = "Use superitems";
+            UseSuperitemButton.UseVisualStyleBackColor = false;
+            UseSuperitemButton.Click += UseSuperitem_Click;
+            // 
+            // QuickSetCombatAIButton
+            // 
+            QuickSetCombatAIButton.BackColor = Color.DimGray;
+            QuickSetCombatAIButton.ForeColor = Color.White;
+            QuickSetCombatAIButton.Location = new Point(321, 539);
+            QuickSetCombatAIButton.Name = "QuickSetCombatAIButton";
+            QuickSetCombatAIButton.Size = new Size(150, 30);
+            QuickSetCombatAIButton.TabIndex = 7;
+            QuickSetCombatAIButton.Text = "Set Combat AI by Role";
+            QuickSetCombatAIButton.UseVisualStyleBackColor = false;
+            QuickSetCombatAIButton.Click += btnSetCombatAiByRole_Click;
+            // 
+            // QuickSetAssistButton
+            // 
+            QuickSetAssistButton.BackColor = Color.DimGray;
+            QuickSetAssistButton.ForeColor = Color.White;
+            QuickSetAssistButton.Location = new Point(165, 539);
+            QuickSetAssistButton.Name = "QuickSetAssistButton";
+            QuickSetAssistButton.Size = new Size(150, 30);
+            QuickSetAssistButton.TabIndex = 6;
+            QuickSetAssistButton.Text = "ALL AI_ASSIST";
+            QuickSetAssistButton.UseVisualStyleBackColor = false;
+            QuickSetAssistButton.Click += btnAllAiAssist_Click;
+            // 
+            // UnexploredGalsButton
+            // 
+            UnexploredGalsButton.BackColor = Color.DimGray;
+            UnexploredGalsButton.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            UnexploredGalsButton.FlatAppearance.CheckedBackColor = Color.White;
+            UnexploredGalsButton.ForeColor = Color.White;
+            UnexploredGalsButton.Location = new Point(191, 5);
+            UnexploredGalsButton.Margin = new Padding(3, 2, 3, 2);
+            UnexploredGalsButton.Name = "UnexploredGalsButton";
+            UnexploredGalsButton.Size = new Size(158, 22);
+            UnexploredGalsButton.TabIndex = 7;
+            UnexploredGalsButton.Text = "Unexplored gals left";
+            UnexploredGalsButton.UseVisualStyleBackColor = false;
+            UnexploredGalsButton.Click += button5_unexploredGalaxiesLeft_Click;
+            // 
+            // AllowLootingButton
+            // 
+            AllowLootingButton.BackColor = Color.DimGray;
+            AllowLootingButton.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            AllowLootingButton.FlatAppearance.CheckedBackColor = Color.White;
+            AllowLootingButton.ForeColor = Color.White;
+            AllowLootingButton.Location = new Point(190, 408);
+            AllowLootingButton.Margin = new Padding(3, 2, 3, 2);
+            AllowLootingButton.Name = "AllowLootingButton";
+            AllowLootingButton.Size = new Size(150, 22);
+            AllowLootingButton.TabIndex = 26;
+            AllowLootingButton.Text = "Allow looting";
+            AllowLootingButton.UseVisualStyleBackColor = false;
+            AllowLootingButton.Click += button22_Click;
+            // 
+            // ResetProspectCooldownsButton
+            // 
+            ResetProspectCooldownsButton.BackColor = Color.DimGray;
+            ResetProspectCooldownsButton.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            ResetProspectCooldownsButton.FlatAppearance.CheckedBackColor = Color.White;
+            ResetProspectCooldownsButton.ForeColor = Color.White;
+            ResetProspectCooldownsButton.Location = new Point(23, 31);
+            ResetProspectCooldownsButton.Margin = new Padding(3, 2, 3, 2);
+            ResetProspectCooldownsButton.Name = "ResetProspectCooldownsButton";
+            ResetProspectCooldownsButton.Size = new Size(204, 22);
+            ResetProspectCooldownsButton.TabIndex = 8;
+            ResetProspectCooldownsButton.Text = "Reset prospecting cooldowns";
+            ResetProspectCooldownsButton.UseVisualStyleBackColor = false;
+            ResetProspectCooldownsButton.Click += button6_resetProspectingCooldowns_Click;
+            // 
+            // FireAtWillButton
+            // 
+            FireAtWillButton.BackColor = Color.DimGray;
+            FireAtWillButton.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            FireAtWillButton.FlatAppearance.CheckedBackColor = Color.White;
+            FireAtWillButton.ForeColor = Color.White;
+            FireAtWillButton.Location = new Point(190, 232);
+            FireAtWillButton.Margin = new Padding(3, 2, 3, 2);
+            FireAtWillButton.Name = "FireAtWillButton";
+            FireAtWillButton.Size = new Size(150, 22);
+            FireAtWillButton.TabIndex = 25;
+            FireAtWillButton.Text = "Fire at will";
+            FireAtWillButton.UseVisualStyleBackColor = false;
+            FireAtWillButton.Click += button21_Click;
+            // 
+            // ProsectableGalsButton
+            // 
+            ProsectableGalsButton.BackColor = Color.DimGray;
+            ProsectableGalsButton.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            ProsectableGalsButton.FlatAppearance.CheckedBackColor = Color.White;
+            ProsectableGalsButton.ForeColor = Color.White;
+            ProsectableGalsButton.Location = new Point(23, 5);
+            ProsectableGalsButton.Margin = new Padding(3, 2, 3, 2);
+            ProsectableGalsButton.Name = "ProsectableGalsButton";
+            ProsectableGalsButton.Size = new Size(152, 22);
+            ProsectableGalsButton.TabIndex = 9;
+            ProsectableGalsButton.Text = "Prospectable gals left";
+            ProsectableGalsButton.UseVisualStyleBackColor = false;
+            ProsectableGalsButton.Click += button7_prospectableGalsLeft_Click;
+            // 
+            // AllowCombatMovementButton
+            // 
+            AllowCombatMovementButton.BackColor = Color.DimGray;
+            AllowCombatMovementButton.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            AllowCombatMovementButton.FlatAppearance.CheckedBackColor = Color.White;
+            AllowCombatMovementButton.ForeColor = Color.White;
+            AllowCombatMovementButton.Location = new Point(190, 382);
+            AllowCombatMovementButton.Margin = new Padding(3, 2, 3, 2);
+            AllowCombatMovementButton.Name = "AllowCombatMovementButton";
+            AllowCombatMovementButton.Size = new Size(150, 22);
+            AllowCombatMovementButton.TabIndex = 24;
+            AllowCombatMovementButton.Text = "Allow combat movement";
+            AllowCombatMovementButton.UseVisualStyleBackColor = false;
+            AllowCombatMovementButton.Click += button20_Click;
+            // 
+            // AutobrakeButton
+            // 
+            AutobrakeButton.BackColor = Color.DimGray;
+            AutobrakeButton.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            AutobrakeButton.FlatAppearance.CheckedBackColor = Color.White;
+            AutobrakeButton.ForeColor = Color.White;
+            AutobrakeButton.Location = new Point(190, 258);
+            AutobrakeButton.Margin = new Padding(3, 2, 3, 2);
+            AutobrakeButton.Name = "AutobrakeButton";
+            AutobrakeButton.Size = new Size(150, 22);
+            AutobrakeButton.TabIndex = 20;
+            AutobrakeButton.Text = "Auto brake";
+            AutobrakeButton.UseVisualStyleBackColor = false;
+            AutobrakeButton.Click += button17_Click;
             // 
             // AutoPilotAllButton
             // 
@@ -699,10 +618,10 @@
             AutoPilotAllButton.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
             AutoPilotAllButton.FlatAppearance.CheckedBackColor = Color.White;
             AutoPilotAllButton.ForeColor = Color.White;
-            AutoPilotAllButton.Location = new Point(10, 468);
+            AutoPilotAllButton.Location = new Point(190, 458);
             AutoPilotAllButton.Margin = new Padding(3, 2, 3, 2);
             AutoPilotAllButton.Name = "AutoPilotAllButton";
-            AutoPilotAllButton.Size = new Size(108, 22);
+            AutoPilotAllButton.Size = new Size(150, 22);
             AutoPilotAllButton.TabIndex = 16;
             AutoPilotAllButton.Text = "Autopilot all to";
             AutoPilotAllButton.UseVisualStyleBackColor = false;
@@ -714,10 +633,10 @@
             UndockButton.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
             UndockButton.FlatAppearance.CheckedBackColor = Color.White;
             UndockButton.ForeColor = Color.White;
-            UndockButton.Location = new Point(190, 468);
+            UndockButton.Location = new Point(267, 356);
             UndockButton.Margin = new Padding(3, 2, 3, 2);
             UndockButton.Name = "UndockButton";
-            UndockButton.Size = new Size(62, 22);
+            UndockButton.Size = new Size(73, 22);
             UndockButton.TabIndex = 18;
             UndockButton.Text = "Undock";
             UndockButton.UseVisualStyleBackColor = false;
@@ -729,10 +648,10 @@
             DockButton.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
             DockButton.FlatAppearance.CheckedBackColor = Color.White;
             DockButton.ForeColor = Color.White;
-            DockButton.Location = new Point(123, 468);
+            DockButton.Location = new Point(190, 356);
             DockButton.Margin = new Padding(3, 2, 3, 2);
             DockButton.Name = "DockButton";
-            DockButton.Size = new Size(62, 22);
+            DockButton.Size = new Size(74, 22);
             DockButton.TabIndex = 17;
             DockButton.Text = "Dock";
             DockButton.UseVisualStyleBackColor = false;
@@ -744,13 +663,13 @@
             btnToggleFCAmplifier.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
             btnToggleFCAmplifier.FlatAppearance.CheckedBackColor = Color.White;
             btnToggleFCAmplifier.ForeColor = Color.White;
-            btnToggleFCAmplifier.Location = new Point(300, 10); // Adjust location as needed
+            btnToggleFCAmplifier.Location = new Point(190, 170);
             btnToggleFCAmplifier.Name = "btnToggleFCAmplifier";
             btnToggleFCAmplifier.Size = new Size(150, 30);
             btnToggleFCAmplifier.TabIndex = 1;
             btnToggleFCAmplifier.Text = "FC Amplifier: OFF";
-            btnToggleFCAmplifier.UseVisualStyleBackColor = true;
-            btnToggleFCAmplifier.Click += new System.EventHandler(btnToggleFCAmplifier_Click);
+            btnToggleFCAmplifier.UseVisualStyleBackColor = false;
+            btnToggleFCAmplifier.Click += btnToggleFCAmplifier_Click;
             // 
             // btnLayDrones
             // 
@@ -758,13 +677,13 @@
             btnLayDrones.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
             btnLayDrones.FlatAppearance.CheckedBackColor = Color.White;
             btnLayDrones.ForeColor = Color.White;
-            btnLayDrones.Location = new Point(300, 50); // Adjust location as needed
+            btnLayDrones.Location = new Point(190, 10);
             btnLayDrones.Name = "btnLayDrones";
             btnLayDrones.Size = new Size(150, 30);
             btnLayDrones.TabIndex = 2;
             btnLayDrones.Text = "Lay Drones";
-            btnLayDrones.UseVisualStyleBackColor = true;
-            btnLayDrones.Click += new System.EventHandler(btnLayDrones_Click);
+            btnLayDrones.UseVisualStyleBackColor = false;
+            btnLayDrones.Click += btnLayDrones_Click;
             // 
             // btnScoopOwnedDrones
             // 
@@ -772,13 +691,13 @@
             btnScoopOwnedDrones.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
             btnScoopOwnedDrones.FlatAppearance.CheckedBackColor = Color.White;
             btnScoopOwnedDrones.ForeColor = Color.White;
-            btnScoopOwnedDrones.Location = new Point(300, 90); // Adjust location as needed
+            btnScoopOwnedDrones.Location = new Point(190, 50);
             btnScoopOwnedDrones.Name = "btnScoopOwnedDrones";
             btnScoopOwnedDrones.Size = new Size(150, 30);
             btnScoopOwnedDrones.TabIndex = 3;
             btnScoopOwnedDrones.Text = "Scoop Owned Drones";
-            btnScoopOwnedDrones.UseVisualStyleBackColor = true;
-            btnScoopOwnedDrones.Click += new System.EventHandler(btnScoopOwnedDrones_Click);
+            btnScoopOwnedDrones.UseVisualStyleBackColor = false;
+            btnScoopOwnedDrones.Click += btnScoopOwnedDrones_Click;
             // 
             // btnEnableTravelAura
             // 
@@ -786,13 +705,13 @@
             btnEnableTravelAura.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
             btnEnableTravelAura.FlatAppearance.CheckedBackColor = Color.White;
             btnEnableTravelAura.ForeColor = Color.White;
-            btnEnableTravelAura.Location = new Point(300, 130); // Adjust location as needed
+            btnEnableTravelAura.Location = new Point(190, 130);
             btnEnableTravelAura.Name = "btnEnableTravelAura";
             btnEnableTravelAura.Size = new Size(150, 30);
             btnEnableTravelAura.TabIndex = 4;
             btnEnableTravelAura.Text = "Enable Travel Aura";
-            btnEnableTravelAura.UseVisualStyleBackColor = true;
-            btnEnableTravelAura.Click += new System.EventHandler(btnEnableTravelAura_Click);
+            btnEnableTravelAura.UseVisualStyleBackColor = false;
+            btnEnableTravelAura.Click += btnEnableTravelAura_Click;
             // 
             // btnCombatAuras
             // 
@@ -800,164 +719,13 @@
             btnCombatAuras.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
             btnCombatAuras.FlatAppearance.CheckedBackColor = Color.White;
             btnCombatAuras.ForeColor = Color.White;
-            btnCombatAuras.Location = new Point(300, 170); // Adjust location as needed
+            btnCombatAuras.Location = new Point(190, 90);
             btnCombatAuras.Name = "btnCombatAuras";
             btnCombatAuras.Size = new Size(150, 30);
             btnCombatAuras.TabIndex = 5;
             btnCombatAuras.Text = "Combat Auras";
-            btnCombatAuras.UseVisualStyleBackColor = true;
-            btnCombatAuras.Click += new System.EventHandler(btnCombatAuras_Click);
-            // Initialize btnCommandAPToLeader
-            this.btnCommandAPToLeader = new System.Windows.Forms.Button();
-            btnCommandAPToLeader.BackColor = System.Drawing.Color.DimGray;
-            btnCommandAPToLeader.ForeColor = System.Drawing.Color.White;
-            btnCommandAPToLeader.Location = new System.Drawing.Point(10, 10);
-            btnCommandAPToLeader.Name = "btnCommandAPToLeader";
-            btnCommandAPToLeader.Size = new System.Drawing.Size(150, 30);
-            btnCommandAPToLeader.TabIndex = 0;
-            btnCommandAPToLeader.Text = "AP To Leader";
-            btnCommandAPToLeader.UseVisualStyleBackColor = true;
-            btnCommandAPToLeader.Click += btnCommandAPToLeader_Click;
-
-            // Initialize btnCommandAPToLeaderTarget
-            this.btnCommandAPToLeaderTarget = new System.Windows.Forms.Button();
-            btnCommandAPToLeaderTarget.BackColor = System.Drawing.Color.DimGray;
-            btnCommandAPToLeaderTarget.ForeColor = System.Drawing.Color.White;
-            btnCommandAPToLeaderTarget.Location = new System.Drawing.Point(10, 50);
-            btnCommandAPToLeaderTarget.Name = "btnCommandAPToLeaderTarget";
-            btnCommandAPToLeaderTarget.Size = new System.Drawing.Size(150, 30);
-            btnCommandAPToLeaderTarget.TabIndex = 1;
-            btnCommandAPToLeaderTarget.Text = "AP To Leader Target";
-            btnCommandAPToLeaderTarget.UseVisualStyleBackColor = true;
-            btnCommandAPToLeaderTarget.Click += btnCommandAPToLeaderTarget_Click;
-
-            // Initialize btnCommandSetPriorityTarget
-            this.btnCommandSetPriorityTarget = new System.Windows.Forms.Button();
-            btnCommandSetPriorityTarget.BackColor = System.Drawing.Color.DimGray;
-            btnCommandSetPriorityTarget.ForeColor = System.Drawing.Color.White;
-            btnCommandSetPriorityTarget.Location = new System.Drawing.Point(10, 90);
-            btnCommandSetPriorityTarget.Name = "btnCommandSetPriorityTarget";
-            btnCommandSetPriorityTarget.Size = new System.Drawing.Size(150, 30);
-            btnCommandSetPriorityTarget.TabIndex = 2;
-            btnCommandSetPriorityTarget.Text = "Set Priority Target";
-            btnCommandSetPriorityTarget.UseVisualStyleBackColor = true;
-            btnCommandSetPriorityTarget.Click += btnCommandSetPriorityTarget_Click;
-
-            // Initialize btnCommandAPToLeaderTargetSpeedUp
-            this.btnCommandAPToLeaderTargetSpeedUp = new System.Windows.Forms.Button();
-            btnCommandAPToLeaderTargetSpeedUp.BackColor = System.Drawing.Color.DimGray;
-            btnCommandAPToLeaderTargetSpeedUp.ForeColor = System.Drawing.Color.White;
-            btnCommandAPToLeaderTargetSpeedUp.Location = new System.Drawing.Point(10, 130);
-            btnCommandAPToLeaderTargetSpeedUp.Name = "btnCommandAPToLeaderTargetSpeedUp";
-            btnCommandAPToLeaderTargetSpeedUp.Size = new System.Drawing.Size(150, 30);
-            btnCommandAPToLeaderTargetSpeedUp.TabIndex = 3;
-            btnCommandAPToLeaderTargetSpeedUp.Text = "AP to Leader Target + Speed";
-            btnCommandAPToLeaderTargetSpeedUp.UseVisualStyleBackColor = true;
-            btnCommandAPToLeaderTargetSpeedUp.Click += btnCommandAPToLeaderTargetSpeedUp_Click;
-
-            // Initialize btnCommandWarpAllExceptLeader
-            this.btnCommandWarpAllExceptLeader = new System.Windows.Forms.Button();
-            btnCommandWarpAllExceptLeader.BackColor = System.Drawing.Color.DimGray;
-            btnCommandWarpAllExceptLeader.ForeColor = System.Drawing.Color.White;
-            btnCommandWarpAllExceptLeader.Location = new System.Drawing.Point(10, 170);
-            btnCommandWarpAllExceptLeader.Name = "btnCommandWarpAllExceptLeader";
-            btnCommandWarpAllExceptLeader.Size = new System.Drawing.Size(150, 30);
-            btnCommandWarpAllExceptLeader.TabIndex = 4;
-            btnCommandWarpAllExceptLeader.Text = "Warp All Except Leader";
-            btnCommandWarpAllExceptLeader.UseVisualStyleBackColor = true;
-            btnCommandWarpAllExceptLeader.Click += btnCommandWarpAllExceptLeader_Click;
-
-            // Initialize btnCommandUnsetPriorityTarget
-            this.btnCommandUnsetPriorityTarget = new System.Windows.Forms.Button();
-            btnCommandUnsetPriorityTarget.BackColor = System.Drawing.Color.DimGray;
-            btnCommandUnsetPriorityTarget.ForeColor = System.Drawing.Color.White;
-            btnCommandUnsetPriorityTarget.Location = new System.Drawing.Point(10, 210);
-            btnCommandUnsetPriorityTarget.Name = "btnCommandUnsetPriorityTarget";
-            btnCommandUnsetPriorityTarget.Size = new System.Drawing.Size(150, 30);
-            btnCommandUnsetPriorityTarget.TabIndex = 5;
-            btnCommandUnsetPriorityTarget.Text = "Unset Priority Target";
-            btnCommandUnsetPriorityTarget.UseVisualStyleBackColor = true;
-            btnCommandUnsetPriorityTarget.Click += btnCommandUnsetPriorityTarget_Click;
-
-            // Initialize btnCommandUnsetForcedGalaxy
-            this.btnCommandUnsetForcedGalaxy = new System.Windows.Forms.Button();
-            btnCommandUnsetForcedGalaxy.BackColor = System.Drawing.Color.DimGray;
-            btnCommandUnsetForcedGalaxy.ForeColor = System.Drawing.Color.White;
-            btnCommandUnsetForcedGalaxy.Location = new System.Drawing.Point(10, 250);
-            btnCommandUnsetForcedGalaxy.Name = "btnCommandUnsetForcedGalaxy";
-            btnCommandUnsetForcedGalaxy.Size = new System.Drawing.Size(150, 30);
-            btnCommandUnsetForcedGalaxy.TabIndex = 6;
-            btnCommandUnsetForcedGalaxy.Text = "Unset Forced Galaxy";
-            btnCommandUnsetForcedGalaxy.UseVisualStyleBackColor = true;
-            btnCommandUnsetForcedGalaxy.Click += btnCommandUnsetForcedGalaxy_Click;
-
-            // Initialize btnCommandRoleBasedFormation
-            this.btnCommandRoleBasedFormation = new System.Windows.Forms.Button();
-            btnCommandRoleBasedFormation.BackColor = System.Drawing.Color.DimGray;
-            btnCommandRoleBasedFormation.ForeColor = System.Drawing.Color.White;
-            btnCommandRoleBasedFormation.Location = new System.Drawing.Point(10, 290);
-            btnCommandRoleBasedFormation.Name = "btnCommandRoleBasedFormation";
-            btnCommandRoleBasedFormation.Size = new System.Drawing.Size(150, 30);
-            btnCommandRoleBasedFormation.TabIndex = 7;
-            btnCommandRoleBasedFormation.Text = "Role-Based Formation";
-            btnCommandRoleBasedFormation.UseVisualStyleBackColor = true;
-            btnCommandRoleBasedFormation.Click += btnCommandRoleBasedFormation_Click;
-
-            // Initialize btnCommandF9
-            this.btnCommandF9 = new System.Windows.Forms.Button();
-            btnCommandF9.BackColor = System.Drawing.Color.DimGray;
-            btnCommandF9.ForeColor = System.Drawing.Color.White;
-            btnCommandF9.Location = new System.Drawing.Point(10, 330);
-            btnCommandF9.Name = "btnCommandF9";
-            btnCommandF9.Size = new System.Drawing.Size(150, 30);
-            btnCommandF9.TabIndex = 8;
-            btnCommandF9.Text = "F9 Command";
-            btnCommandF9.UseVisualStyleBackColor = true;
-            btnCommandF9.Click += btnCommandF9_Click;
-
-            // Initialize btnCommandStopShipsInSameGalAsLeader
-            this.btnCommandStopShipsInSameGalAsLeader = new System.Windows.Forms.Button();
-            btnCommandStopShipsInSameGalAsLeader.BackColor = System.Drawing.Color.DimGray;
-            btnCommandStopShipsInSameGalAsLeader.ForeColor = System.Drawing.Color.White;
-            btnCommandStopShipsInSameGalAsLeader.Location = new System.Drawing.Point(10, 370);
-            btnCommandStopShipsInSameGalAsLeader.Name = "btnCommandStopShipsInSameGalAsLeader";
-            btnCommandStopShipsInSameGalAsLeader.Size = new System.Drawing.Size(150, 30);
-            btnCommandStopShipsInSameGalAsLeader.TabIndex = 9;
-            btnCommandStopShipsInSameGalAsLeader.Text = "Stop Ships in Leader's Gal";
-            btnCommandStopShipsInSameGalAsLeader.UseVisualStyleBackColor = true;
-            btnCommandStopShipsInSameGalAsLeader.Click += btnCommandStopShipsInSameGalAsLeader_Click;
-
-            // Initialize btnCommandGetToLeadersGal
-            this.btnCommandGetToLeadersGal = new System.Windows.Forms.Button();
-            btnCommandGetToLeadersGal.BackColor = System.Drawing.Color.DimGray;
-            btnCommandGetToLeadersGal.ForeColor = System.Drawing.Color.White;
-            btnCommandGetToLeadersGal.Location = new System.Drawing.Point(10, 410);
-            btnCommandGetToLeadersGal.Name = "btnCommandGetToLeadersGal";
-            btnCommandGetToLeadersGal.Size = new System.Drawing.Size(150, 30);
-            btnCommandGetToLeadersGal.TabIndex = 10;
-            btnCommandGetToLeadersGal.Text = "Get to Leader's Gal";
-            btnCommandGetToLeadersGal.UseVisualStyleBackColor = true;
-            btnCommandGetToLeadersGal.Click += btnCommandGetToLeadersGal_Click;
-
-            // Initialize btnCommandSetLeader
-            this.btnCommandSetLeader = new System.Windows.Forms.Button();
-            btnCommandSetLeader.BackColor = System.Drawing.Color.DimGray;
-            btnCommandSetLeader.ForeColor = System.Drawing.Color.White;
-            btnCommandSetLeader.Location = new System.Drawing.Point(10, 450);
-            btnCommandSetLeader.Name = "btnCommandSetLeader";
-            btnCommandSetLeader.Size = new System.Drawing.Size(150, 30);
-            btnCommandSetLeader.TabIndex = 11;
-            btnCommandSetLeader.Text = "Set Leader";
-            btnCommandSetLeader.UseVisualStyleBackColor = true;
-            btnCommandSetLeader.Click += btnCommandSetLeader_Click;
-
-            ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
-            //////////////////////////////////////////////////////////////////////////////////////// TAB CONTROLS ETC ////////////////////////////////////////////////////////////////////////////////////////
-            ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
-
-
-
-
+            btnCombatAuras.UseVisualStyleBackColor = false;
+            btnCombatAuras.Click += btnCombatAuras_Click;
             // 
             // tabControlUI
             // 
@@ -973,6 +741,7 @@
             // 
             // tabPageMain
             // 
+            tabPageMain.Controls.Add(MainTabPanel);
             tabPageMain.Location = new Point(4, 24);
             tabPageMain.Name = "tabPageMain";
             tabPageMain.Padding = new Padding(3);
@@ -984,6 +753,7 @@
             // 
             // tabPageCommands
             // 
+            tabPageCommands.Controls.Add(CommandsTabPanel);
             tabPageCommands.Location = new Point(4, 24);
             tabPageCommands.Name = "tabPageCommands";
             tabPageCommands.Padding = new Padding(3);
@@ -992,8 +762,187 @@
             tabPageCommands.Text = "Commands";
             tabPageCommands.UseVisualStyleBackColor = true;
             // 
+            // CommandsTabPanel
+            // 
+            CommandsTabPanel.BackColor = SystemColors.Desktop;
+            CommandsTabPanel.Controls.Add(FireAtWillButton);
+            CommandsTabPanel.Controls.Add(AutobrakeButton);
+            CommandsTabPanel.Controls.Add(AutoPilotAllButton);
+            CommandsTabPanel.Controls.Add(UndockButton);
+            CommandsTabPanel.Controls.Add(DockButton);
+            CommandsTabPanel.Controls.Add(AllowCombatMovementButton);
+            CommandsTabPanel.Controls.Add(AllowLootingButton);
+            CommandsTabPanel.Controls.Add(btnToggleFCAmplifier);
+            CommandsTabPanel.Controls.Add(btnLayDrones);
+            CommandsTabPanel.Controls.Add(btnScoopOwnedDrones);
+            CommandsTabPanel.Controls.Add(btnEnableTravelAura);
+            CommandsTabPanel.Controls.Add(btnCombatAuras);
+            CommandsTabPanel.Controls.Add(btnCommandAPToLeader);
+            CommandsTabPanel.Controls.Add(btnCommandAPToLeaderTarget);
+            CommandsTabPanel.Controls.Add(btnCommandSetPriorityTarget);
+            CommandsTabPanel.Controls.Add(btnCommandAPToLeaderTargetSpeedUp);
+            CommandsTabPanel.Controls.Add(btnCommandWarpAllExceptLeader);
+            CommandsTabPanel.Controls.Add(btnCommandUnsetPriorityTarget);
+            CommandsTabPanel.Controls.Add(btnCommandUnsetForcedGalaxy);
+            CommandsTabPanel.Controls.Add(btnCommandRoleBasedFormation);
+            CommandsTabPanel.Controls.Add(btnCommandF9);
+            CommandsTabPanel.Controls.Add(btnCommandStopShipsInSameGalAsLeader);
+            CommandsTabPanel.Controls.Add(btnCommandGetToLeadersGal);
+            CommandsTabPanel.Controls.Add(btnCommandSetLeader);
+            CommandsTabPanel.Controls.Add(UseSuperitemButton);
+            CommandsTabPanel.Location = new Point(0, 0);
+            CommandsTabPanel.Margin = new Padding(3, 2, 3, 2);
+            CommandsTabPanel.Name = "CommandsTabPanel";
+            CommandsTabPanel.Size = new Size(355, 494);
+            CommandsTabPanel.TabIndex = 0;
+            // 
+            // btnCommandAPToLeader
+            // 
+            btnCommandAPToLeader.BackColor = Color.DimGray;
+            btnCommandAPToLeader.ForeColor = Color.White;
+            btnCommandAPToLeader.Location = new Point(10, 10);
+            btnCommandAPToLeader.Name = "btnCommandAPToLeader";
+            btnCommandAPToLeader.Size = new Size(150, 30);
+            btnCommandAPToLeader.TabIndex = 0;
+            btnCommandAPToLeader.Text = "AP To Leader";
+            btnCommandAPToLeader.UseVisualStyleBackColor = false;
+            btnCommandAPToLeader.Click += btnCommandAPToLeader_Click;
+            // 
+            // btnCommandAPToLeaderTarget
+            // 
+            btnCommandAPToLeaderTarget.BackColor = Color.DimGray;
+            btnCommandAPToLeaderTarget.ForeColor = Color.White;
+            btnCommandAPToLeaderTarget.Location = new Point(10, 50);
+            btnCommandAPToLeaderTarget.Name = "btnCommandAPToLeaderTarget";
+            btnCommandAPToLeaderTarget.Size = new Size(150, 30);
+            btnCommandAPToLeaderTarget.TabIndex = 1;
+            btnCommandAPToLeaderTarget.Text = "AP To Leader Target";
+            btnCommandAPToLeaderTarget.UseVisualStyleBackColor = false;
+            btnCommandAPToLeaderTarget.Click += btnCommandAPToLeaderTarget_Click;
+            // 
+            // btnCommandSetPriorityTarget
+            // 
+            btnCommandSetPriorityTarget.BackColor = Color.DimGray;
+            btnCommandSetPriorityTarget.ForeColor = Color.White;
+            btnCommandSetPriorityTarget.Location = new Point(10, 90);
+            btnCommandSetPriorityTarget.Name = "btnCommandSetPriorityTarget";
+            btnCommandSetPriorityTarget.Size = new Size(150, 30);
+            btnCommandSetPriorityTarget.TabIndex = 2;
+            btnCommandSetPriorityTarget.Text = "Set Priority Target";
+            btnCommandSetPriorityTarget.UseVisualStyleBackColor = false;
+            btnCommandSetPriorityTarget.Click += btnCommandSetPriorityTarget_Click;
+            // 
+            // btnCommandAPToLeaderTargetSpeedUp
+            // 
+            btnCommandAPToLeaderTargetSpeedUp.BackColor = Color.DimGray;
+            btnCommandAPToLeaderTargetSpeedUp.ForeColor = Color.White;
+            btnCommandAPToLeaderTargetSpeedUp.Location = new Point(10, 130);
+            btnCommandAPToLeaderTargetSpeedUp.Name = "btnCommandAPToLeaderTargetSpeedUp";
+            btnCommandAPToLeaderTargetSpeedUp.Size = new Size(150, 30);
+            btnCommandAPToLeaderTargetSpeedUp.TabIndex = 3;
+            btnCommandAPToLeaderTargetSpeedUp.Text = "AP to Leader Target + Speed";
+            btnCommandAPToLeaderTargetSpeedUp.UseVisualStyleBackColor = false;
+            btnCommandAPToLeaderTargetSpeedUp.Click += btnCommandAPToLeaderTargetSpeedUp_Click;
+            // 
+            // btnCommandWarpAllExceptLeader
+            // 
+            btnCommandWarpAllExceptLeader.BackColor = Color.DimGray;
+            btnCommandWarpAllExceptLeader.ForeColor = Color.White;
+            btnCommandWarpAllExceptLeader.Location = new Point(10, 170);
+            btnCommandWarpAllExceptLeader.Name = "btnCommandWarpAllExceptLeader";
+            btnCommandWarpAllExceptLeader.Size = new Size(150, 30);
+            btnCommandWarpAllExceptLeader.TabIndex = 4;
+            btnCommandWarpAllExceptLeader.Text = "Warp All Except Leader";
+            btnCommandWarpAllExceptLeader.UseVisualStyleBackColor = false;
+            btnCommandWarpAllExceptLeader.Click += btnCommandWarpAllExceptLeader_Click;
+            // 
+            // btnCommandUnsetPriorityTarget
+            // 
+            btnCommandUnsetPriorityTarget.BackColor = Color.DimGray;
+            btnCommandUnsetPriorityTarget.ForeColor = Color.White;
+            btnCommandUnsetPriorityTarget.Location = new Point(10, 210);
+            btnCommandUnsetPriorityTarget.Name = "btnCommandUnsetPriorityTarget";
+            btnCommandUnsetPriorityTarget.Size = new Size(150, 30);
+            btnCommandUnsetPriorityTarget.TabIndex = 5;
+            btnCommandUnsetPriorityTarget.Text = "Unset Priority Target";
+            btnCommandUnsetPriorityTarget.UseVisualStyleBackColor = false;
+            btnCommandUnsetPriorityTarget.Click += btnCommandUnsetPriorityTarget_Click;
+            // 
+            // btnCommandUnsetForcedGalaxy
+            // 
+            btnCommandUnsetForcedGalaxy.BackColor = Color.DimGray;
+            btnCommandUnsetForcedGalaxy.ForeColor = Color.White;
+            btnCommandUnsetForcedGalaxy.Location = new Point(10, 250);
+            btnCommandUnsetForcedGalaxy.Name = "btnCommandUnsetForcedGalaxy";
+            btnCommandUnsetForcedGalaxy.Size = new Size(150, 30);
+            btnCommandUnsetForcedGalaxy.TabIndex = 6;
+            btnCommandUnsetForcedGalaxy.Text = "Unset Forced Galaxy";
+            btnCommandUnsetForcedGalaxy.UseVisualStyleBackColor = false;
+            btnCommandUnsetForcedGalaxy.Click += btnCommandUnsetForcedGalaxy_Click;
+            // 
+            // btnCommandRoleBasedFormation
+            // 
+            btnCommandRoleBasedFormation.BackColor = Color.DimGray;
+            btnCommandRoleBasedFormation.ForeColor = Color.White;
+            btnCommandRoleBasedFormation.Location = new Point(10, 290);
+            btnCommandRoleBasedFormation.Name = "btnCommandRoleBasedFormation";
+            btnCommandRoleBasedFormation.Size = new Size(150, 30);
+            btnCommandRoleBasedFormation.TabIndex = 7;
+            btnCommandRoleBasedFormation.Text = "Role-Based Formation";
+            btnCommandRoleBasedFormation.UseVisualStyleBackColor = false;
+            btnCommandRoleBasedFormation.Click += btnCommandRoleBasedFormation_Click;
+            // 
+            // btnCommandF9
+            // 
+            btnCommandF9.BackColor = Color.DimGray;
+            btnCommandF9.ForeColor = Color.White;
+            btnCommandF9.Location = new Point(10, 330);
+            btnCommandF9.Name = "btnCommandF9";
+            btnCommandF9.Size = new Size(150, 30);
+            btnCommandF9.TabIndex = 8;
+            btnCommandF9.Text = "F9 Command";
+            btnCommandF9.UseVisualStyleBackColor = false;
+            btnCommandF9.Click += btnCommandF9_Click;
+            // 
+            // btnCommandStopShipsInSameGalAsLeader
+            // 
+            btnCommandStopShipsInSameGalAsLeader.BackColor = Color.DimGray;
+            btnCommandStopShipsInSameGalAsLeader.ForeColor = Color.White;
+            btnCommandStopShipsInSameGalAsLeader.Location = new Point(10, 370);
+            btnCommandStopShipsInSameGalAsLeader.Name = "btnCommandStopShipsInSameGalAsLeader";
+            btnCommandStopShipsInSameGalAsLeader.Size = new Size(150, 30);
+            btnCommandStopShipsInSameGalAsLeader.TabIndex = 9;
+            btnCommandStopShipsInSameGalAsLeader.Text = "Stop Ships in Leader's Gal";
+            btnCommandStopShipsInSameGalAsLeader.UseVisualStyleBackColor = false;
+            btnCommandStopShipsInSameGalAsLeader.Click += btnCommandStopShipsInSameGalAsLeader_Click;
+            // 
+            // btnCommandGetToLeadersGal
+            // 
+            btnCommandGetToLeadersGal.BackColor = Color.DimGray;
+            btnCommandGetToLeadersGal.ForeColor = Color.White;
+            btnCommandGetToLeadersGal.Location = new Point(10, 410);
+            btnCommandGetToLeadersGal.Name = "btnCommandGetToLeadersGal";
+            btnCommandGetToLeadersGal.Size = new Size(150, 30);
+            btnCommandGetToLeadersGal.TabIndex = 10;
+            btnCommandGetToLeadersGal.Text = "Get to Leader's Gal";
+            btnCommandGetToLeadersGal.UseVisualStyleBackColor = false;
+            btnCommandGetToLeadersGal.Click += btnCommandGetToLeadersGal_Click;
+            // 
+            // btnCommandSetLeader
+            // 
+            btnCommandSetLeader.BackColor = Color.DimGray;
+            btnCommandSetLeader.ForeColor = Color.White;
+            btnCommandSetLeader.Location = new Point(10, 450);
+            btnCommandSetLeader.Name = "btnCommandSetLeader";
+            btnCommandSetLeader.Size = new Size(150, 30);
+            btnCommandSetLeader.TabIndex = 11;
+            btnCommandSetLeader.Text = "Set Leader";
+            btnCommandSetLeader.UseVisualStyleBackColor = false;
+            btnCommandSetLeader.Click += btnCommandSetLeader_Click;
+            // 
             // tabPageMisc
             // 
+            tabPageMisc.Controls.Add(MiscTabPanel);
             tabPageMisc.Location = new Point(4, 24);
             tabPageMisc.Name = "tabPageMisc";
             tabPageMisc.Padding = new Padding(3);
@@ -1002,8 +951,18 @@
             tabPageMisc.Text = "Misc";
             tabPageMisc.UseVisualStyleBackColor = true;
             // 
+            // MiscTabPanel
+            // 
+            MiscTabPanel.BackColor = SystemColors.Desktop;
+            MiscTabPanel.Location = new Point(0, 0);
+            MiscTabPanel.Margin = new Padding(3, 2, 3, 2);
+            MiscTabPanel.Name = "MiscTabPanel";
+            MiscTabPanel.Size = new Size(355, 494);
+            MiscTabPanel.TabIndex = 0;
+            // 
             // tabPageProspecting
             // 
+            tabPageProspecting.Controls.Add(ProspectingTabPanel);
             tabPageProspecting.Location = new Point(4, 24);
             tabPageProspecting.Name = "tabPageProspecting";
             tabPageProspecting.Padding = new Padding(3);
@@ -1011,12 +970,30 @@
             tabPageProspecting.TabIndex = 4;
             tabPageProspecting.Text = "Prospecting";
             tabPageProspecting.UseVisualStyleBackColor = true;
-
-
-            ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
-            //////////////////////////////////////////////////////////////////////////////////////// BOT WINDOW ////////////////////////////////////////////////////////////////////////////////////////
-            ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
-
+            // 
+            // ProspectingTabPanel
+            // 
+            ProspectingTabPanel.BackColor = SystemColors.Desktop;
+            ProspectingTabPanel.Controls.Add(ResetProspectCooldownsButton);
+            ProspectingTabPanel.Controls.Add(ProsectableGalsButton);
+            ProspectingTabPanel.Controls.Add(UnexploredGalsButton);
+            ProspectingTabPanel.Location = new Point(0, 0);
+            ProspectingTabPanel.Margin = new Padding(3, 2, 3, 2);
+            ProspectingTabPanel.Name = "ProspectingTabPanel";
+            ProspectingTabPanel.Size = new Size(355, 494);
+            ProspectingTabPanel.TabIndex = 0;
+            // 
+            // OpenCommandsButton
+            // 
+            OpenCommandsButton.BackColor = Color.DimGray;
+            OpenCommandsButton.ForeColor = Color.White;
+            OpenCommandsButton.Location = new Point(9, 539);
+            OpenCommandsButton.Name = "OpenCommandsButton";
+            OpenCommandsButton.Size = new Size(150, 30);
+            OpenCommandsButton.TabIndex = 5;
+            OpenCommandsButton.Text = "Open Commands";
+            OpenCommandsButton.UseVisualStyleBackColor = false;
+            OpenCommandsButton.Click += btnOpenCommands_Click;
             // 
             // BotWindow
             // 
@@ -1026,8 +1003,11 @@
             AutoSizeMode = AutoSizeMode.GrowAndShrink;
             BackColor = SystemColors.InactiveCaptionText;
             ClientSize = new Size(1292, 664);
+            Controls.Add(QuickSetCombatAIButton);
             Controls.Add(ConsoleLabel);
+            Controls.Add(QuickSetAssistButton);
             Controls.Add(consoleText);
+            Controls.Add(OpenCommandsButton);
             Controls.Add(tabControlUI);
             Controls.Add(botStatusPanel);
             ForeColor = Color.Aqua;
@@ -1041,14 +1021,18 @@
             MainTabPanel.PerformLayout();
             tabControlUI.ResumeLayout(false);
             tabPageMain.ResumeLayout(false);
+            tabPageCommands.ResumeLayout(false);
+            CommandsTabPanel.ResumeLayout(false);
+            tabPageMisc.ResumeLayout(false);
+            tabPageProspecting.ResumeLayout(false);
+            ProspectingTabPanel.ResumeLayout(false);
             ResumeLayout(false);
             PerformLayout();
-
-
         }
 
         #endregion
 
         private Button CreateBotInstance;
+        private Button OpenCommandsButton;
     }
 }
