@@ -921,7 +921,7 @@ namespace ssbot_6_cs
             }
         }
 
-        private void button26_Click(object sender, EventArgs e)
+        private void UseSuperitem_Click(object sender, EventArgs e)
         { // Use superitems
             AI_Assist.useSuperitems = !AI_Assist.useSuperitems;
             UseSuperitemButton.BackColor = AI_Assist.useSuperitems ? Color.DarkGreen : Color.FromArgb(80, 80, 80);
@@ -932,21 +932,41 @@ namespace ssbot_6_cs
 
         }
 
-        private void button28_Click(object sender, EventArgs e)
-        {
-
-            {
-
-            }
-;
-        }
-        // BOTTOM BUTTONS
         private void btnOpenCommands_Click(object sender, EventArgs e)
         {
             // Create and show a new instance of CommandPanelForm.
             CommandPanelForm commandPanel = new CommandPanelForm();
             commandPanel.Show();
         }
+
+        private void btnToggleFCAmplifier_Click(object sender, EventArgs e)
+        {
+            CommandRegistry.ToggleFCFieldAmplifierLoop();
+            btnToggleFCAmplifier.Text = CommandRegistry.FCAmplifierLoopEnabled ? "FC Amplifier: ON" : "FC Amplifier: OFF";
+        }
+
+        private void btnLayDrones_Click(object sender, EventArgs e)
+        {
+            CommandRegistry.CommandLayHealerDrones();
+        }
+
+        private void btnScoopOwnedDrones_Click(object sender, EventArgs e)
+        {
+            CommandRegistry.CommandScoopOwnedDrones();
+        }
+
+        private void btnEnableTravelAura_Click(object sender, EventArgs e)
+        {
+            CommandRegistry.CommandEnableTravelAuraForGunnersAndFCs();
+        }
+
+        private void btnCombatAuras_Click(object sender, EventArgs e)
+        {
+            CommandRegistry.CommandCombatAuras();
+        }
+
+
+
         private void btnAllAiAssist_Click(object sender, EventArgs e)
         {
             // Lock the bots list while iterating.

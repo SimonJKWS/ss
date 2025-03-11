@@ -47,6 +47,11 @@
         private ComboBox renderModeComboBox;
         public Label RenderModeLabel;
         private Button UseSuperitemButton;
+        private System.Windows.Forms.Button btnToggleFCAmplifier;
+        private System.Windows.Forms.Button btnLayDrones;
+        private System.Windows.Forms.Button btnScoopOwnedDrones;
+        private System.Windows.Forms.Button btnEnableTravelAura;
+        private System.Windows.Forms.Button btnCombatAuras;
 
         // New TabControl and TabPages
         private TabControl tabControlUI;
@@ -122,6 +127,12 @@
             AutoPilotAllButton = new Button();
             UndockButton = new Button();
             DockButton = new Button();
+            this.btnToggleFCAmplifier = new System.Windows.Forms.Button();
+            this.btnLayDrones = new System.Windows.Forms.Button();
+            this.btnScoopOwnedDrones = new System.Windows.Forms.Button();
+            this.btnEnableTravelAura = new System.Windows.Forms.Button();
+            this.btnCombatAuras = new System.Windows.Forms.Button();
+
             tabControlUI = new TabControl();
             tabPageMain = new TabPage();
             tabPageCommands = new TabPage();
@@ -174,7 +185,7 @@
             // 
             // MainTabPanel
             // 
-            MainTabPanel.BackColor = SystemColors.Desktop;          
+            MainTabPanel.BackColor = SystemColors.Desktop;
             MainTabPanel.Location = new Point(0, 0);
             MainTabPanel.Margin = new Padding(3, 2, 3, 2);
             MainTabPanel.Name = "MainTabPanel";
@@ -273,7 +284,7 @@
             UseSuperitemButton.TabIndex = 32;
             UseSuperitemButton.Text = "Use superitems";
             UseSuperitemButton.UseVisualStyleBackColor = false;
-            UseSuperitemButton.Click += button26_Click;
+            UseSuperitemButton.Click += UseSuperitem_Click;
             // 
             // QuickSetCombatAIButton
             // 
@@ -697,6 +708,76 @@
             DockButton.Text = "Dock";
             DockButton.UseVisualStyleBackColor = false;
             DockButton.Click += button14_Click;
+            // 
+            // btnToggleFCAmplifier
+            // 
+            btnToggleFCAmplifier.BackColor = Color.DimGray;
+            btnToggleFCAmplifier.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            btnToggleFCAmplifier.FlatAppearance.CheckedBackColor = Color.White;
+            btnToggleFCAmplifier.ForeColor = Color.White;
+            btnToggleFCAmplifier.Location = new Point(300, 10); // Adjust location as needed
+            btnToggleFCAmplifier.Name = "btnToggleFCAmplifier";
+            btnToggleFCAmplifier.Size = new Size(150, 30);
+            btnToggleFCAmplifier.TabIndex = 1;
+            btnToggleFCAmplifier.Text = "FC Amplifier: OFF";
+            btnToggleFCAmplifier.UseVisualStyleBackColor = true;
+            btnToggleFCAmplifier.Click += new System.EventHandler(btnToggleFCAmplifier_Click);
+            // 
+            // btnLayDrones
+            // 
+            btnLayDrones.BackColor = Color.DimGray;
+            btnLayDrones.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            btnLayDrones.FlatAppearance.CheckedBackColor = Color.White;
+            btnLayDrones.ForeColor = Color.White;
+            btnLayDrones.Location = new Point(300, 50); // Adjust location as needed
+            btnLayDrones.Name = "btnLayDrones";
+            btnLayDrones.Size = new Size(150, 30);
+            btnLayDrones.TabIndex = 2;
+            btnLayDrones.Text = "Lay Drones";
+            btnLayDrones.UseVisualStyleBackColor = true;
+            btnLayDrones.Click += new System.EventHandler(btnLayDrones_Click);
+            // 
+            // btnScoopOwnedDrones
+            // 
+            btnScoopOwnedDrones.BackColor = Color.DimGray;
+            btnScoopOwnedDrones.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            btnScoopOwnedDrones.FlatAppearance.CheckedBackColor = Color.White;
+            btnScoopOwnedDrones.ForeColor = Color.White;
+            btnScoopOwnedDrones.Location = new Point(300, 90); // Adjust location as needed
+            btnScoopOwnedDrones.Name = "btnScoopOwnedDrones";
+            btnScoopOwnedDrones.Size = new Size(150, 30);
+            btnScoopOwnedDrones.TabIndex = 3;
+            btnScoopOwnedDrones.Text = "Scoop Owned Drones";
+            btnScoopOwnedDrones.UseVisualStyleBackColor = true;
+            btnScoopOwnedDrones.Click += new System.EventHandler(btnScoopOwnedDrones_Click);
+            // 
+            // btnEnableTravelAura
+            // 
+            btnEnableTravelAura.BackColor = Color.DimGray;
+            btnEnableTravelAura.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            btnEnableTravelAura.FlatAppearance.CheckedBackColor = Color.White;
+            btnEnableTravelAura.ForeColor = Color.White;
+            btnEnableTravelAura.Location = new Point(300, 130); // Adjust location as needed
+            btnEnableTravelAura.Name = "btnEnableTravelAura";
+            btnEnableTravelAura.Size = new Size(150, 30);
+            btnEnableTravelAura.TabIndex = 4;
+            btnEnableTravelAura.Text = "Enable Travel Aura";
+            btnEnableTravelAura.UseVisualStyleBackColor = true;
+            btnEnableTravelAura.Click += new System.EventHandler(btnEnableTravelAura_Click);
+            // 
+            // btnCombatAuras
+            // 
+            btnCombatAuras.BackColor = Color.DimGray;
+            btnCombatAuras.FlatAppearance.BorderColor = SystemColors.ControlDarkDark;
+            btnCombatAuras.FlatAppearance.CheckedBackColor = Color.White;
+            btnCombatAuras.ForeColor = Color.White;
+            btnCombatAuras.Location = new Point(300, 170); // Adjust location as needed
+            btnCombatAuras.Name = "btnCombatAuras";
+            btnCombatAuras.Size = new Size(150, 30);
+            btnCombatAuras.TabIndex = 5;
+            btnCombatAuras.Text = "Combat Auras";
+            btnCombatAuras.UseVisualStyleBackColor = true;
+            btnCombatAuras.Click += new System.EventHandler(btnCombatAuras_Click);
 
 
             ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
