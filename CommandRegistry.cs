@@ -537,17 +537,28 @@ namespace ssbot_6_cs
                     continue;
                 }
                 bot.Log("Found " + ownedDrones.Count + " owned drones. Initiating scoop sequence.");
-                foreach (var drone in ownedDrones)
+
+                while (ownedDrones.Count > 0)
                 {
-                    bot.Autopilot(drone.position);
-                    while (bot.playerEntity.Distance(drone.position) > 50)
+                    var nearestDrone = ownedDrones.OrderBy(d => bot.playerEntity.Distance(d.position)).First();
+
+                    bot.Autopilot(nearestDrone.position);
+                    bot.SelectTarget(0);
+                    if (bot.playerEntity.Distance(nearestDrone.position) > 300)
                     {
-                        await Task.Delay(100);
+                        await TrySpeedUpUntilMaxOrDestination(bot, nearestDrone.position);
                     }
-                    var targetDrone = drone;
-                    bot.SelectTarget(ref targetDrone);
-                    bot.SendKey((char)Keys.C);
-                    await Task.Delay(500);
+
+                    if (bot.playerEntity.Distance(nearestDrone.position) < 70)
+                    {
+                        bot.Scoop();
+                        bot.Scoop();
+                        bot.Scoop();
+                        bot.Scoop();
+                        bot.Scoop();
+                        await Task.Delay(100);
+                        ownedDrones.Remove(nearestDrone);
+                    }                   
                 }
             }
             Program.LogSpecial("CommandScoopOwnedDrones executed.");

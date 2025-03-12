@@ -972,7 +972,7 @@ namespace ssbot_6_cs {
             var playerRotation = memory.Read<double>(playerEntity.baseAddress + Memory.Offsets.entity_rotation);
             float angleDiff = MathF.Abs(targetAngle - (float)playerRotation);
 
-            if(angleDiff > 0.01f) {
+            if(angleDiff > 0.3f) {
                 nint addr = playerEntity.baseAddress + Memory.Offsets.entity_rotation2;
                 memory.Write((double)targetAngle, addr);
 

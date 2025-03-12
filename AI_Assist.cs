@@ -188,18 +188,6 @@
                                 return true;
                             }, bot.entityList.friendly);
                         }
-                        //// Get secondary target with < 70% shield
-                        //if(lowestShield == null) {
-                        //    lowestShieldPercent = 0.7f;
-                        //    bot.entityList.Enumerate(entity => {
-                        //        if(entity.shieldPercent < lowestShieldPercent && Vector2.Distance(player.position, entity.position) < highestRangeWeapon.range) {
-                        //            lowestShieldPercent = entity.shieldPercent;
-                        //            lowestShield = entity;
-                        //        }
-                        //        return true;
-                        //    }, bot.entityList.friendly);
-                        //}
-
                         secondaryTarget = lowestShield;
                     }
 
@@ -214,25 +202,25 @@
                         bot.SelectTarget(ref entity);
                         bot.UpdateAutopilot();
 
-                        // If the bot is currently using torches for speed-up, skip healing actions.
                         if (bot.isUsingSpeedUp)
                         {
-                            //bot.Log("Healing skipped: speed-up in progress.");
                             return;
                         }
 
-                        // Proceed with healing if autopilot is off.
                         if (!bot.IsAutopilotOn())
                         {
                             if (distance > bestWeapon.range * 9999999f)
                             {
                                 bot.Autopilot(ref entity);
+                                moved = true;
                             }
                             if (bot.playerEntity.speed > 0)
                             {
                                 bot.StopShip();
                             }
+                            bot.StopShip();
                             bot.RotateTowards(ref entity);
+                            moved = true;
                         }
 
                         var weaponItem = bot.inventory.GetItem(bestWeaponInRange.name);

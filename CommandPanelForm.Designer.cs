@@ -106,6 +106,7 @@
             // 
             this.ClientSize = new System.Drawing.Size(470, 530); // Adjust width as needed.
             this.Controls.Add(this.btnCombatAuras);
+            this.BackColor = Color.FromArgb(45, 45, 48);
             this.Controls.Add(this.btnEnableTravelAura);
             this.Controls.Add(this.btnScoopOwnedDrones);
             this.Controls.Add(this.btnLayDrones);

@@ -1032,7 +1032,7 @@ namespace ssbot_6_cs
             AutoSize = true;
             AutoSizeMode = AutoSizeMode.GrowAndShrink;
             BackColor = Color.FromArgb(45, 45, 48);
-            ClientSize = new Size(1320, 680);
+            ClientSize = new Size(1200, 680);
             Controls.Add(OpenCommandsButton);
             Controls.Add(ConsoleLabel);
             Controls.Add(QuickSetAssistButton);

@@ -263,7 +263,7 @@
     "id": 51620,
     "name": "The Acropolis",
     "layer": "Serengeti",
-    "ownedBy": "Lyceum",
+    "ownedBy": null,
     "dangerFactor": 0.0,
     "isInstance": false,
     "isDungeon": false,
@@ -401,7 +401,7 @@
     "id": 51395,
     "name": "Lyceum",
     "layer": "Serengeti",
-    "ownedBy": "",
+    "ownedBy": null,
     "dangerFactor": 0.1,
     "isInstance": false,
     "isDungeon": false,
@@ -641,7 +641,7 @@
     "id": 32803,
     "name": "Mizar",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 0.1,
     "isInstance": false,
     "isDungeon": false,
@@ -11360,12 +11360,12 @@
     ]
   },
   {
-    "id": 12608107,
+    "id": 67530593,
     "name": "Blue Photon Test Range",
     "layer": "EarthForce Space",
     "ownedBy": "Blue Photon",
     "dangerFactor": 0.0,
-    "isInstance": true,
+    "isInstance": false,
     "isDungeon": false,
     "wormholes": [
       {
