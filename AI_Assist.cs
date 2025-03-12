@@ -89,10 +89,12 @@
                 bot!.combatai!.SetPriorityTarget(priorityTargetId);
                 priorityTarget = bot.entityList.GetEntityByID(priorityTargetId);
                 if (priorityTarget != null && bot.combatai.Update(!moved && allowCombatMovement, true, out moved, combatDistance)) state = State.Combat;
+                LogAction("**Fighting**");
             }
             if (fireAtWill && priorityTarget == null)
             {
                 bot!.combatai!.Update(!moved && allowCombatMovement, true, out moved, combatDistance);
+                LogAction("**Fighting**");
             }
         }
         // ===== Update
@@ -144,7 +146,7 @@
                 case Role.Tank:
                     break;
                 case Role.DPS:
-                    Attack(ref moved);
+                    Attack(ref moved);                   
                     break;
                 case Role.Healer:
                     var primaryTarget = bot.entityList.FindByName(bot.botSettings.focusHeal, ref bot.entityList.allShips);
@@ -218,16 +220,24 @@
                             {
                                 bot.StopShip();
                             }
-                            bot.StopShip();
+                            //bot.StopShip();
                             bot.RotateTowards(ref entity);
                             moved = true;
                         }
 
                         var weaponItem = bot.inventory.GetItem(bestWeaponInRange.name);
-                        if (weaponItem != null)
+                        var SelectedWep = bot.GetSelectedWeaponName();
+
+                        if (weaponItem != null && SelectedWep != bestWeaponInRange.name)
                         {
                             bot.inventory.UseItem(weaponItem);
                             bot.Shoot(true);
+                            LogAction("**Healing**");
+                        }
+                        else if (weaponItem != null && SelectedWep == bestWeaponInRange.name)
+                        {
+                            bot.Shoot(true);
+                            LogAction("**Healing**");
                         }
                     }
 
@@ -251,6 +261,7 @@
                     break;
                 case Role.Engi:
                     bool shouldElec = true;
+                    LogAction("**ElecBeamOn**");
                     bool hasLoot = bot.entityList.loot.Count > 0;
                     var elecTractor = bot.inventory.GetItem(Program.ElecTractors);
                     if (elecTractor != null && bot.botSettings.focusElec != "" && (!elecTractor.isEquipped || !bot.playerEntity.isTractored))
@@ -260,6 +271,7 @@
                         if (!elecTractor.isEquipped)
                         {
                             bot.inventory.UseItem(elecTractor);
+
                             break;
                         }
 

@@ -347,7 +347,7 @@ namespace ssbot_6_cs {
         {
             // Attempt to load existing weapon data from file
             weapons = FileCacheHelper.ReadWeaponsFromFile(selectedCharacter);
-            Log($"Initialized weapons data for '{selectedCharacter}', loaded {weapons.Count} weapons.");
+            //Log($"Initialized weapons data for '{selectedCharacter}', loaded {weapons.Count} weapons.");
 
             // If the weapon list is empty, it means either there is no file or it's empty; update weapon data
             if (!weapons.Any())
@@ -359,7 +359,7 @@ namespace ssbot_6_cs {
             }
             else
             {
-                Log($"Using cached weapon data for '{selectedCharacter}'.");
+                Log($"Using cached weapon data for '{selectedCharacter}', loaded {weapons.Count} weapons.");
             }
         }
 
@@ -421,6 +421,11 @@ namespace ssbot_6_cs {
             {
                 Program.LogException(e);
             }
+        }
+
+        public string GetSelectedWeaponName()
+        {
+            return memory.ReadWString(memory.selectedWeaponName.finalAddress);
         }
 
         public uint GetSelectedTargetID() {
@@ -1482,6 +1487,8 @@ namespace ssbot_6_cs {
         }
 
         private long entityListUpdateCooldown;
+        internal Inventory.Item? selectedWeaponName;
+
         public void Update() {
             while(running) {
                 try {

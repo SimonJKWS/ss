@@ -53,6 +53,7 @@ namespace ssbot_6_cs {
         // == Weapon ==
         public MemoryAddress selectedWeaponRange = new(GUI_BASE, new List<int> { 0x38, 0x4, 0x0, 0x4, 0x20, 0xC, 0xC, 0x640 }, 0x0);
         public MemoryAddress selectedWeaponID = new(0x87F33C, 0x0);
+        public MemoryAddress selectedWeaponName = new(0x8541A4, new List<int> { 0x4, 0x8, 0x4, 0x24, 0xC, 0x18, 0x0 }, 0x9C);
         // == Autopilot ==
         public MemoryAddress autopilotOn = new(0x87F2E8, 0x0);
         public MemoryAddress autopilotPosX = new(0x87F2E8 + 0x14, 0x0);
@@ -169,6 +170,7 @@ namespace ssbot_6_cs {
             selectedTarget2.ResolveAddress(this);
             selectedWeaponRange.ResolveAddress(this);
             selectedWeaponID.ResolveAddress(this);
+            selectedWeaponName.ResolveAddress(this);
             autopilotOn.ResolveAddress(this);
             autopilotPosX.ResolveAddress(this);
             autopilotPosY.ResolveAddress(this);

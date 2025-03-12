@@ -197,7 +197,7 @@ namespace ssbot_6_cs
                     }
                 }
             }
-            Program.LogSpecial("F4: Autopilot with speed-up initiated.");
+            Program.LogSpecial("F4: Autopilot with speed-up initiated.");           
         }
 
         private static void CommandWarpAllExceptLeader()
