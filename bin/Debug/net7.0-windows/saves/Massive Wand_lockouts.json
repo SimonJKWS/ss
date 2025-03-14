@@ -1,3 +1,149 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "DG Benbova 0.31",
+      "lockoutStart": 1741950747892,
+      "lockoutTime": 582453000
+    },
+    {
+      "lockoutGalaxy": "DG Axer 0.269A",
+      "lockoutStart": 1741971724921,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Axer 7.269A",
+      "lockoutStart": 1741971735770,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Axer 0.269B",
+      "lockoutStart": 1741971830205,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Axer 2.269B",
+      "lockoutStart": 1741971840339,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Axer 11.269",
+      "lockoutStart": 1741971840347,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Solar Beach 0.78",
+      "lockoutStart": 1741972014503,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Solar Beach 3.78",
+      "lockoutStart": 1741972019856,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Choctaw 0.144",
+      "lockoutStart": 1741972382456,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Choctaw 10.144",
+      "lockoutStart": 1741972409776,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Choctaw 0.483",
+      "lockoutStart": 1741972616648,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Choctaw 6.483",
+      "lockoutStart": 1741972626191,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Dona 0.88B",
+      "lockoutStart": 1741972869228,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Dona 3.88B",
+      "lockoutStart": 1741972872816,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Dona 0.88A",
+      "lockoutStart": 1741973120668,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Dona 4.88A",
+      "lockoutStart": 1741973124770,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Dona 10.88",
+      "lockoutStart": 1741973124778,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Dona 0.225",
+      "lockoutStart": 1741973344576,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Dona 6.225",
+      "lockoutStart": 1741973349382,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Gemini 0.429B",
+      "lockoutStart": 1741973688834,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Gemini 3.429B",
+      "lockoutStart": 1741973700705,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Gemini 0.429A",
+      "lockoutStart": 1741973823223,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Gemini 3.429A",
+      "lockoutStart": 1741973838328,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Gemini 8.429",
+      "lockoutStart": 1741973838339,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Cillar 0.16",
+      "lockoutStart": 1741974097067,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Cillar 6.16",
+      "lockoutStart": 1741974144894,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Rendition 0.216",
+      "lockoutStart": 1741974348044,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Hulgo 0.523B",
+      "lockoutStart": 1741974811608,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Hulgo 2.523B",
+      "lockoutStart": 1741974828557,
+      "lockoutTime": 3600000
+    }
+  ]
 }

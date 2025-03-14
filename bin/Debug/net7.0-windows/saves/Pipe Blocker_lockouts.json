@@ -1,183 +1,173 @@
 {
   "list": [
     {
-      "lockoutGalaxy": "DG Corvus 0.172",
-      "lockoutStart": 1693401601696,
-      "lockoutTime": 142801000
-    },
-    {
-      "lockoutGalaxy": "DG Auriga 0.48B",
-      "lockoutStart": 1693402492455,
-      "lockoutTime": 141911000
-    },
-    {
       "lockoutGalaxy": "DG Auriga 3.48B",
       "lockoutStart": 1693402491792,
       "lockoutTime": 141911000000
     },
     {
-      "lockoutGalaxy": "DG Brainchild 0.36A",
-      "lockoutStart": 1693403618020,
-      "lockoutTime": 54385000
+      "lockoutGalaxy": "DG Regulus 6.485A",
+      "lockoutStart": 1741853353265,
+      "lockoutTime": 2910000000
     },
     {
-      "lockoutGalaxy": "DG Galvan 9.434",
-      "lockoutStart": 1693418336238,
-      "lockoutTime": 3600000000
-    },
-    {
-      "lockoutGalaxy": "DG Silver Destiny 0.62A",
-      "lockoutStart": 1693418547634,
+      "lockoutGalaxy": "DG Varcar 0.207B",
+      "lockoutStart": 1741971629890,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Silver Destiny 2.62A",
-      "lockoutStart": 1693418553479,
+      "lockoutGalaxy": "DG Varcar 5.207B",
+      "lockoutStart": 1741971634002,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Silver Destiny 0.62B",
-      "lockoutStart": 1693418620695,
+      "lockoutGalaxy": "DG Varcar 0.207A",
+      "lockoutStart": 1741971752801,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Silver Destiny 2.62B",
-      "lockoutStart": 1693418641204,
+      "lockoutGalaxy": "DG Varcar 5.207A",
+      "lockoutStart": 1741971778980,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Silver Destiny 7.62",
-      "lockoutStart": 1693418641213,
+      "lockoutGalaxy": "DG Varcar 12.207",
+      "lockoutStart": 1741971778987,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Kornbluth 0.165A",
-      "lockoutStart": 1693418806297,
+      "lockoutGalaxy": "DG Sham 0.208",
+      "lockoutStart": 1741972084183,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Kornbluth 3.165A",
-      "lockoutStart": 1693418813432,
+      "lockoutGalaxy": "DG Sham 8.208",
+      "lockoutStart": 1741972114066,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Kornbluth 0.165B",
-      "lockoutStart": 1693418969637,
+      "lockoutGalaxy": "DG Hulgo 0.283B",
+      "lockoutStart": 1741972340119,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Kornbluth 3.165B",
-      "lockoutStart": 1693418974018,
+      "lockoutGalaxy": "DG Hulgo 4.283B",
+      "lockoutStart": 1741972347778,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Kornbluth 8.165",
-      "lockoutStart": 1693418974025,
+      "lockoutGalaxy": "DG Hulgo 0.283A",
+      "lockoutStart": 1741972434308,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Auriga 0.48A",
-      "lockoutStart": 1693419693839,
+      "lockoutGalaxy": "DG Hulgo 2.283A",
+      "lockoutStart": 1741972445313,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Auriga 3.48A",
-      "lockoutStart": 1693419706425,
+      "lockoutGalaxy": "DG Hulgo 8.283",
+      "lockoutStart": 1741972445325,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Auriga 11.48",
-      "lockoutStart": 1693419706439,
+      "lockoutGalaxy": "DG Sonomine 0.340",
+      "lockoutStart": 1741972659323,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Brachium 0.145",
-      "lockoutStart": 1693419966844,
+      "lockoutGalaxy": "DG Sonomine 5.340",
+      "lockoutStart": 1741972662384,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Brachium 5.145",
-      "lockoutStart": 1693419968892,
+      "lockoutGalaxy": "DG Enronia 0.30",
+      "lockoutStart": 1741972990408,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Brainchild 0.36B",
-      "lockoutStart": 1693420219844,
+      "lockoutGalaxy": "DG Enronia 8.30",
+      "lockoutStart": 1741973064635,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Brainchild 5.36B",
-      "lockoutStart": 1693420220128,
+      "lockoutGalaxy": "DG Alaraph 0.116",
+      "lockoutStart": 1741973279617,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Brainchild 3.36A",
-      "lockoutStart": 1693420331647,
+      "lockoutGalaxy": "DG Alaraph 6.116",
+      "lockoutStart": 1741973295264,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Brainchild 10.36",
-      "lockoutStart": 1693420331663,
+      "lockoutGalaxy": "DG Benbova 0.31",
+      "lockoutStart": 1741973395289,
+      "lockoutTime": 559805000
+    },
+    {
+      "lockoutGalaxy": "DG Benbova 3.31",
+      "lockoutStart": 1741973425003,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Brin 0.136A",
-      "lockoutStart": 1693420525715,
+      "lockoutGalaxy": "DG Chow 0.493C",
+      "lockoutStart": 1741973783653,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Brin 4.136A",
-      "lockoutStart": 1693420531577,
+      "lockoutGalaxy": "DG Chow 2.493C",
+      "lockoutStart": 1741973786356,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Brin 0.136B",
-      "lockoutStart": 1693420657580,
+      "lockoutGalaxy": "DG Chow 11.493",
+      "lockoutStart": 1741973786362,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Brin 4.136B",
-      "lockoutStart": 1693420669787,
+      "lockoutGalaxy": "DG Felix the Star 0.259A",
+      "lockoutStart": 1741973961432,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Brin 11.136",
-      "lockoutStart": 1693420669799,
+      "lockoutGalaxy": "DG Felix the Star 2.259A",
+      "lockoutStart": 1741973963881,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Brin 0.429",
-      "lockoutStart": 1693420791125,
+      "lockoutGalaxy": "DG Felix the Star 0.259B",
+      "lockoutStart": 1741974083112,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Brin 4.429",
-      "lockoutStart": 1693420803813,
+      "lockoutGalaxy": "DG Felix the Star 3.259B",
+      "lockoutStart": 1741974092123,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Brin 0.465A",
-      "lockoutStart": 1693420971029,
+      "lockoutGalaxy": "DG Felix the Star 7.259",
+      "lockoutStart": 1741974092133,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Brin 3.465A",
-      "lockoutStart": 1693420980086,
+      "lockoutGalaxy": "DG Javor 0.502A",
+      "lockoutStart": 1741974461988,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Brin 0.465B",
-      "lockoutStart": 1693421088669,
+      "lockoutGalaxy": "DG Javor 6.502A",
+      "lockoutStart": 1741974466845,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Brin 3.465B",
-      "lockoutStart": 1693421106090,
+      "lockoutGalaxy": "DG Javor 0.502B",
+      "lockoutStart": 1741974743469,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Brin 9.465",
-      "lockoutStart": 1693421106122,
+      "lockoutGalaxy": "DG Javor 4.502B",
+      "lockoutStart": 1741974781482,
       "lockoutTime": 3600000
     }
   ]

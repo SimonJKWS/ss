@@ -1,128 +1,188 @@
 {
   "list": [
     {
-      "lockoutGalaxy": "DG Vustaban 0.178",
-      "lockoutStart": 1692999377597,
+      "lockoutGalaxy": "DG Benbova 0.31",
+      "lockoutStart": 1741944970748,
+      "lockoutTime": 588231000
+    },
+    {
+      "lockoutGalaxy": "DG Baudia 0.5A",
+      "lockoutStart": 1741971553210,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Vustaban 3.178",
-      "lockoutStart": 1692999395361,
+      "lockoutGalaxy": "DG Baudia 2.5A",
+      "lockoutStart": 1741971559198,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Vustaban 0.544A",
-      "lockoutStart": 1692999511084,
+      "lockoutGalaxy": "DG Baudia 0.5B",
+      "lockoutStart": 1741971670087,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Vustaban 3.544A",
-      "lockoutStart": 1692999517319,
+      "lockoutGalaxy": "DG Baudia 2.5B",
+      "lockoutStart": 1741971703840,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Vustaban 11.544",
-      "lockoutStart": 1692999517328,
+      "lockoutGalaxy": "DG Baudia 9.5",
+      "lockoutStart": 1741971703854,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Brin 0.465A",
-      "lockoutStart": 1692999734041,
+      "lockoutGalaxy": "DG Asaro 0.492",
+      "lockoutStart": 1741971854214,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Brin 3.465A",
-      "lockoutStart": 1692999739662,
+      "lockoutGalaxy": "DG Asaro 3.492",
+      "lockoutStart": 1741971870773,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Brin 0.465B",
-      "lockoutStart": 1692999869954,
+      "lockoutGalaxy": "DG Tango 0.131A",
+      "lockoutStart": 1741972026041,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Brin 3.465B",
-      "lockoutStart": 1692999878677,
+      "lockoutGalaxy": "DG Tango 4.131A",
+      "lockoutStart": 1741972038104,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Brin 9.465",
-      "lockoutStart": 1692999878696,
+      "lockoutGalaxy": "DG Tango 0.131B",
+      "lockoutStart": 1741972125326,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Zaza 0.379",
-      "lockoutStart": 1693000158253,
+      "lockoutGalaxy": "DG Tango 3.131B",
+      "lockoutStart": 1741972130364,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Zaza 4.379",
-      "lockoutStart": 1693000163541,
+      "lockoutGalaxy": "DG Tango 10.131",
+      "lockoutStart": 1741972130376,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Vendetta 0.336",
-      "lockoutStart": 1693000459029,
+      "lockoutGalaxy": "DG Westley 0.473",
+      "lockoutStart": 1741972406973,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Vendetta 4.336",
-      "lockoutStart": 1693000474625,
+      "lockoutGalaxy": "DG Westley 8.473",
+      "lockoutStart": 1741972412119,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Silver Destiny 0.305",
-      "lockoutStart": 1693001701512,
+      "lockoutGalaxy": "DG Anomalous 0.202",
+      "lockoutStart": 1741972557517,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Silver Destiny 5.305",
-      "lockoutStart": 1693001707317,
+      "lockoutGalaxy": "DG Anomalous 4.202",
+      "lockoutStart": 1741972563975,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Mirfak 0.216A",
-      "lockoutStart": 1693001984574,
+      "lockoutGalaxy": "DG Golditio 0.270B",
+      "lockoutStart": 1741972834661,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Mirfak 4.216A",
-      "lockoutStart": 1693001989791,
+      "lockoutGalaxy": "DG Golditio 4.270B",
+      "lockoutStart": 1741972859839,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Mirfak 0.216B",
-      "lockoutStart": 1693002113831,
+      "lockoutGalaxy": "DG Golditio 0.270A",
+      "lockoutStart": 1741973059757,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Mirfak 2.216B",
-      "lockoutStart": 1693002126491,
+      "lockoutGalaxy": "DG Golditio 3.270A",
+      "lockoutStart": 1741973070411,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Mirfak 11.216",
-      "lockoutStart": 1693002126506,
+      "lockoutGalaxy": "DG Golditio 10.270",
+      "lockoutStart": 1741973070419,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Kornbluth 0.165B",
-      "lockoutStart": 1693002403721,
+      "lockoutGalaxy": "DG Diadem 0.316",
+      "lockoutStart": 1741973356794,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Kornbluth 3.165B",
-      "lockoutStart": 1693002415277,
+      "lockoutGalaxy": "DG Diadem 5.316",
+      "lockoutStart": 1741973382414,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Kornbluth 0.165A",
-      "lockoutStart": 1693002540994,
+      "lockoutGalaxy": "DG Diadem 0.540A",
+      "lockoutStart": 1741973487590,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Kornbluth 3.165A",
-      "lockoutStart": 1693002572486,
+      "lockoutGalaxy": "DG Diadem 2.540A",
+      "lockoutStart": 1741973497594,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Diadem 0.540B",
+      "lockoutStart": 1741973707377,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Diadem 3.540B",
+      "lockoutStart": 1741973719838,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Diadem 8.540",
+      "lockoutStart": 1741973719845,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Gladiolus 0.103",
+      "lockoutStart": 1741973918409,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Gladiolus 3.103",
+      "lockoutStart": 1741973926960,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Broderick 0.255",
+      "lockoutStart": 1741974147655,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Broderick 6.255",
+      "lockoutStart": 1741974154566,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Gaiman 0.487",
+      "lockoutStart": 1741974323143,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Gaiman 5.487",
+      "lockoutStart": 1741974336021,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Gaiman 0.517",
+      "lockoutStart": 1741974587585,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Neverend 0.339A",
+      "lockoutStart": 1741974839208,
       "lockoutTime": 3600000
     }
   ]

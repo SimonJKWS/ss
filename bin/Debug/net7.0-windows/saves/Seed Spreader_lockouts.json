@@ -1,3 +1,124 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "DG Algorab 2.276B",
+      "lockoutStart": 1741853401182,
+      "lockoutTime": 3374000000
+    },
+    {
+      "lockoutGalaxy": "DG Benbova 0.31",
+      "lockoutStart": 1741948760542,
+      "lockoutTime": 584441000
+    },
+    {
+      "lockoutGalaxy": "DG Mutiny 0.303A",
+      "lockoutStart": 1741971548296,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Mutiny 4.303A",
+      "lockoutStart": 1741971554097,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Mutiny 0.303B",
+      "lockoutStart": 1741971722085,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Mutiny 6.303B",
+      "lockoutStart": 1741971725668,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Mutiny 12.303",
+      "lockoutStart": 1741971725677,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Neverend 0.507A",
+      "lockoutStart": 1741971905543,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Neverend 2.507A",
+      "lockoutStart": 1741971937880,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Neverend 0.507B",
+      "lockoutStart": 1741972076859,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Neverend 3.507B",
+      "lockoutStart": 1741972089391,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Neverend 7.507",
+      "lockoutStart": 1741972089401,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Pan 0.154",
+      "lockoutStart": 1741972530045,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Pan 9.154",
+      "lockoutStart": 1741972536439,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Outrush 0.317B",
+      "lockoutStart": 1741972682874,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Outrush 2.317B",
+      "lockoutStart": 1741972700551,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Outrush 0.317A",
+      "lockoutStart": 1741972797951,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Outrush 2.317A",
+      "lockoutStart": 1741972812040,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Outrush 8.317",
+      "lockoutStart": 1741972812052,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Saxton 0.428A",
+      "lockoutStart": 1741973034802,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Saxton 4.428A",
+      "lockoutStart": 1741973078820,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Saxton 0.428B",
+      "lockoutStart": 1741973131881,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Vidrio 0.296A",
+      "lockoutStart": 1741973289562,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Vidrio 3.296A",
+      "lockoutStart": 1741973294310,
+      "lockoutTime": 3600000
+    }
+  ]
 }

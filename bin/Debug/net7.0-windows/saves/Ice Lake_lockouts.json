@@ -1,3 +1,119 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "DG Cote d'Azur 3.740A",
+      "lockoutStart": 1741889863236,
+      "lockoutTime": 2948000000
+    },
+    {
+      "lockoutGalaxy": "DG Moffett 9.762",
+      "lockoutStart": 1741891571602,
+      "lockoutTime": 3600000000
+    },
+    {
+      "lockoutGalaxy": "DG Cote d'Azur 3.699",
+      "lockoutStart": 1741891582741,
+      "lockoutTime": 3600000000
+    },
+    {
+      "lockoutGalaxy": "DG Shaula 0.184",
+      "lockoutStart": 1741971770988,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Shaula 8.184",
+      "lockoutStart": 1741971793152,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kisar 0.471",
+      "lockoutStart": 1741971944552,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kisar 4.471",
+      "lockoutStart": 1741972124893,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Heinlein 0.513B",
+      "lockoutStart": 1741972663378,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Heinlein 3.513B",
+      "lockoutStart": 1741972843445,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Heinlein 0.513A",
+      "lockoutStart": 1741972913258,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tarantula 0.261A",
+      "lockoutStart": 1741973911809,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tarantula 9.261A",
+      "lockoutStart": 1741973920606,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tarantula 0.261B",
+      "lockoutStart": 1741974030874,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tarantula 2.261B",
+      "lockoutStart": 1741974033462,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tarantula 13.261",
+      "lockoutStart": 1741974033472,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tarantula 0.527B",
+      "lockoutStart": 1741974292895,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tarantula 3.527B",
+      "lockoutStart": 1741974320363,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tarantula 0.527A",
+      "lockoutStart": 1741974434731,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tarantula 2.527A",
+      "lockoutStart": 1741974451235,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kisar 0.14B",
+      "lockoutStart": 1741974750742,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kisar 3.14B",
+      "lockoutStart": 1741974772407,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kisar 0.14A",
+      "lockoutStart": 1741974828849,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kisar 2.14A",
+      "lockoutStart": 1741974830996,
+      "lockoutTime": 3600000
+    }
+  ]
 }

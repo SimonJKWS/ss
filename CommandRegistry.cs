@@ -79,13 +79,13 @@ namespace ssbot_6_cs
             var leader = AI_Assist.GetLeaderBot();
             if (leader == null)
             {
-                Program.LogSpecial("F2: Leader not found");
+                Program.LogSpecial("F4: Leader not found");
                 return;
             }
             var leadersTarget = leader.entityList.GetEntityByID(leader.GetSelectedTargetID());
             if (leadersTarget == null)
             {
-                Program.LogSpecial("F2: Leader's target not found");
+                Program.LogSpecial("F4: Leader's target not found");
                 return;
             }
             lock (Program.bots)
@@ -96,8 +96,8 @@ namespace ssbot_6_cs
                     if (bot.currentLocation != leader.currentLocation) continue;
                     if (bot.ai is AI_Assist)
                     {
+                        float initialDistance = bot.playerEntity.Distance(leadersTarget.position);
                         bot.Autopilot(leadersTarget.position);
-                        return;
                     }
                 }
             }
@@ -112,7 +112,7 @@ namespace ssbot_6_cs
                 Program.LogSpecial("F3: Leader not found");
                 return;
             }
-            var targetId = leader.GetSelectedTargetID();
+            var targetId = leader.GetSelectedTargetID();           
             if (targetId == 0)
             {
                 Program.LogSpecial("F3: Leader's target not found");
@@ -222,6 +222,7 @@ namespace ssbot_6_cs
                 {
                     if (!(bot.ai is AI_Assist assistAI)) continue;
                     assistAI.priorityTargetId = 0;
+                    bot.Shoot(false);
                 }
             }
             Program.LogSpecial("F6: Priority target unset.");

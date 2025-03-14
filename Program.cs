@@ -65,7 +65,7 @@ namespace ssbot_6_cs {
             "Delquad Spawn", "Ayudhin Fighter",  "Nightfury Hatchling", "Pax Cosmologica Fighter",  "Kidd's Henchman",  "Hawk Hatchling", "Harrier Hatchling", "Zeus Chair", "Qokuji'qii", "Panther Kitten Fighter", "Cerberus Fighter", "Honey Striker", "Twisted Striker"
         };
         public static readonly string[] TorchNames = new string[] { "Radish Torch", "Twisted Torch", "Nectar Torch" };
-        public static readonly string[] DPEAuraNames = new string[] { "Celestial Offensive Order", "Celestial Devastation Order" };
+        public static readonly string[] DPEAuraNames = new string[] { "Celestial Offensive Order", "Celestial Devastation Order", "Commander's Enlightenment" };
         public static readonly string[] HealingWeapons = new string[] { "Anti-Transmographic Decombulator" };
         public static readonly string[] TravelAuraNames = new string[] { "Capital Ship Traveling Field 6", "Capital Ship Traveling Field 7", "Capital Ship Traveling Field 8" };
         public static readonly string[] FieldAmplifierNames = new string[] { "Amplified Field Amplification Device" };

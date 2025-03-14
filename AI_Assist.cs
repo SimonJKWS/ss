@@ -88,13 +88,12 @@
             {
                 bot!.combatai!.SetPriorityTarget(priorityTargetId);
                 priorityTarget = bot.entityList.GetEntityByID(priorityTargetId);
-                if (priorityTarget != null && bot.combatai.Update(!moved && allowCombatMovement, true, out moved, combatDistance)) state = State.Combat;
-                LogAction("**Fighting**");
+                if (priorityTarget != null && bot.combatai.Update(!moved && allowCombatMovement, true, out moved, combatDistance)) state = State.Combat;                
             }
             if (fireAtWill && priorityTarget == null)
             {
                 bot!.combatai!.Update(!moved && allowCombatMovement, true, out moved, combatDistance);
-                LogAction("**Fighting**");
+
             }
         }
         // ===== Update

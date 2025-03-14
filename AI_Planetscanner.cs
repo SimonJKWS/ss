@@ -46,6 +46,7 @@ namespace ssbot_6_cs {
             base.Start(bot);
             if(bot.inventory.GetItem(Program.PlanetScanners) == null) {
                 bot.LogError("Ship does not have planetscanner, can't start scanning planets");
+                hasScanner = false;
             } else {
                 hasScanner = true;
             }

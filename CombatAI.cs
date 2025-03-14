@@ -8,6 +8,11 @@
         public uint priorityTargetId { get; private set; }
         protected Entity? target;
 
+        protected void LogCombatState(string state)
+        {
+            bot?.LogAction($"**{state}**");
+        }
+
         protected long markEnemyCooldown = 0;
         public enum TargetMode { Weakest, Nearest }
         public TargetMode targetMode;
@@ -94,6 +99,7 @@
             if(target == null) {
                 bot.Shoot(false);
                 lastTargetId = targetId;
+                LogCombatState("Idle");
                 return false;
             }
             // If target not visible then move to it
@@ -162,6 +168,7 @@
                 }
             }
             lastTargetId = targetId;
+            LogCombatState("Fighting");
             return true;
         }
     }
@@ -242,7 +249,7 @@
                 targetIsIrradiated = bot.entityList.irradiatedShips.Contains(target);
             }
             // Mark as enemy
-            if(target != null && !targetIsIrradiated && targetId != lastTargetId) {
+            if(target != null && !targetIsIrradiated && targetIsIrradiated && targetId != lastTargetId) {
                 bot.SelectTarget(ref target);
                 bot.MarkAsEnemy();
             }
@@ -250,12 +257,13 @@
             if(target == null) {
                 bot.Shoot(false);
                 lastTargetId = targetId;
+                LogCombatState("Idle");
                 return false;
             }
             // Tractor
-            //if(!bot.tractorUsedThisFrame) {
-            //    bot.Tractor(target);
-            //}
+            if(!bot.tractorUsedThisFrame) {
+                bot.Tractor(target);
+            }
             // Fighters
             float targetDistance = bot.playerEntity.Distance(target);
             Inventory.Item fighterItem = bot.inventory.GetItem(fighters.Select(e => e.Key).ToArray());
@@ -307,6 +315,7 @@
                 }
             }
             lastTargetId = targetId;
+            LogCombatState("Fighting");
             return true;
         }
     }
@@ -314,7 +323,7 @@
     internal class CombatAI_Sniper: CombatAI {
         public override string name => "Sniper";
 
-        public override bool Update(bool allowMovement, bool allowRotation, out bool moved, float maxTargetRange = 2000, Entity? priorityTarget = null) {
+        public override bool Update(bool allowMovement, bool allowRotation, out bool moved, float maxTargetRange = 2000, Entity? priorityTarget = null) {           
             moved = false;
             target = priorityTarget;
             // Priority target
@@ -325,6 +334,7 @@
             if(target == null) {
                 bot!.Shoot(false);
                 lastTargetId = 0;
+                LogCombatState("Idle");
                 return false;
             }
 
@@ -357,7 +367,7 @@
             }
             bot.SelectTarget(ref target);
             MarkEnemy();
-
+            bot.StopShip();
             bool facingTarget = bot.IsFacing(target.position);
 
             //Inventory.Item? dpsSuperitem;
@@ -368,6 +378,7 @@
             //}
 
             lastTargetId = target.id;
+            LogCombatState("Fighting");
             return true;
         }
     }

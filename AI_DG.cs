@@ -26,6 +26,9 @@ namespace ssbot_6_cs {
         private int bossesKilled;
         private bool doRepair;
         private bool waitingForRegen;
+        private string lastGalaxyVisited = "";
+        private DateTime galaxyEnterTime = DateTime.MinValue;
+        private readonly TimeSpan idleThreshold = TimeSpan.FromMinutes(3); // 3-minute threshold
 
         private static object mtxDgStart = new();
 
@@ -166,7 +169,12 @@ namespace ssbot_6_cs {
         }
 
         private void Bot_onSystemChangedAndLoaded() {
-            if(currentLocation.name == targetSplit) {
+            if (currentLocation.name != lastGalaxyVisited)
+            {
+                lastGalaxyVisited = currentLocation.name;
+                galaxyEnterTime = DateTime.UtcNow;
+            }
+                if (currentLocation.name == targetSplit) {
                 traverseToNextSplit = false;
                 isInTargetSplit = true;
             }
@@ -212,6 +220,15 @@ namespace ssbot_6_cs {
                     LogError("Target split: " + targetSplit + ", current split: " + UniverseMap.ResolveCurrentDungeonSplit(currentLocation) + ", target DG: " + targetDG);
                 }
             }
+        }
+
+        private bool IsBotIdle()
+        {
+            if (currentLocation.name == lastGalaxyVisited && DateTime.UtcNow - galaxyEnterTime > idleThreshold)
+            {
+                return true;
+            }
+            return false;
         }
 
         private void TryQueueSplits(List<string> wormholes, Galaxy fromGalaxy) {
@@ -299,12 +316,64 @@ namespace ssbot_6_cs {
                 return;
             }
 
-            if(bot.dumpLoots) {
+            if (bot.isInDungeon) //Equip Combat Aura if In DG
+            {
+                var combatAura = bot.inventory.GetItem(Program.DPEAuraNames);
+                if (combatAura == null)
+                {
+                    return;
+                }
+                if (!combatAura.isEquipped)
+                {
+                    bot.inventory.UseItem(combatAura);
+                    Thread.Sleep(200); // Allow status update
+                    // If the aura is still not equipped, then UseItem() is toggling it
+                    if (!combatAura.isEquipped)
+                    {
+                        return; // Prevent looping
+                    }
+                }
+            }
+
+            if (!bot.isInDungeon) // Equip Travel Aura if not in DG
+            {
+                var TravelAura = bot.inventory.GetItem(Program.TravelAuraNames);
+                if (TravelAura == null)
+                {
+                    return;
+                }
+                if (!TravelAura.isEquipped)
+                {
+                    bot.inventory.UseItem(TravelAura);
+                    Thread.Sleep(200); // Allow status update
+                    // If the aura is still not equipped, then UseItem() is toggling it
+                    if (!TravelAura.isEquipped)
+                    {
+                        return; // Prevent looping
+                    }
+                }
+            }
+
+
+
+            if (bot.shieldPercent < 0.9f)
+            {
+                var regenTweak = bot.inventory.GetItem(Program.ShieldRegenTweakGenNames);
+                if (regenTweak != null) bot.inventory.UseItem(regenTweak);
+            }
+
+            if (IsBotIdle())
+            {
+                LogAction("**Bot is idle for more than 3 minutes.**");               
+            }
+
+            if (bot.dumpLoots) {
                 LogAction("Asked to dump loots");
                 bot.BringLootsHome();
                 return;
             }
-            if(player.hullUsed > player.hullMax - 50) {
+
+            if (player.hullUsed > player.hullMax - 50) {
                 bot.BringLootsHome();
                 return;
             }

@@ -76,6 +76,7 @@ namespace ssbot_6_cs {
                 mtxUseItem = false;
                 return;
             }
+            
             item.Read(item.address, bot);
             if(item.charge < 1) {
                 mtxUseItem = false;
@@ -83,6 +84,7 @@ namespace ssbot_6_cs {
             }
             bot!.memory.Write(item.id2, bot.memory.hotkey0itemID2);
             bot!.memory.Write(item.id1, bot.memory.hotkey0itemID1);
+            Task.Delay(200);
             await bot!.SendKey('0');
             mtxUseItem = false;
         }

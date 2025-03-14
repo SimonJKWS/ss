@@ -866,28 +866,46 @@ namespace ssbot_6_cs {
         }
         private bool mtxShoot;
         private float shootCooldown;
-        public async void Shoot(bool state) {
-            if(mtxShoot || Program.time < shootCooldown) return;
-            mtxShoot = true;
-            if(hWindow == IntPtr.Zero)
-                return;
+
+        public async void Shoot(bool state)
+        {
             const int VK_SPACE = 0x20;
-            if(state) {
-                weaponUsedThisFrame = true;
-                if(isShooting && GetSelectedTargetID() != shootAtTargetID) {
-                    PostMessage(hWindow, WM_KEYUP, VK_SPACE, 0);
-                    await Task.Delay(300);
-                    isShooting = false;
-                }
-                PostMessage(hWindow, WM_KEYDOWN, VK_SPACE, 0);
-                await Task.Delay(50);
-                PostMessage(hWindow, WM_KEYUP, VK_SPACE, 0);
-                isShooting = true;
-                shootAtTargetID = GetSelectedTargetID();
-            } else {
+
+            // Always allow immediate stopping, regardless of cooldown or mutex state.
+            if (!state)
+            {
                 PostMessage(hWindow, WM_KEYUP, VK_SPACE, 0);
                 isShooting = false;
+                mtxShoot = false;
+                return;
             }
+
+            // Only gate starting shooting by cooldown or mutex
+            if (mtxShoot || Program.time < shootCooldown) return;
+
+            mtxShoot = true;
+            if (hWindow == IntPtr.Zero)
+            {
+                mtxShoot = false;
+                return;
+            }
+
+            weaponUsedThisFrame = true;
+
+            if (isShooting && GetSelectedTargetID() != shootAtTargetID)
+            {
+                PostMessage(hWindow, WM_KEYUP, VK_SPACE, 0);
+                await Task.Delay(50);
+                isShooting = false;
+            }
+
+            PostMessage(hWindow, WM_KEYDOWN, VK_SPACE, 0);
+            await Task.Delay(50);
+            PostMessage(hWindow, WM_KEYUP, VK_SPACE, 0);
+
+            isShooting = true;
+            shootAtTargetID = GetSelectedTargetID();
+            shootCooldown = Program.time + 100;  // (100ms cooldown example, adjust as needed)
             mtxShoot = false;
         }
         private Vector2 currentTarget;
@@ -1325,6 +1343,8 @@ namespace ssbot_6_cs {
             memory.Write(weaponId, memory.selectedWeaponID);
             shootCooldown = Program.time + 1000;
         }
+
+
 
         public void LogIn() {
             if(selectedCharacter == "") return;

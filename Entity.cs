@@ -63,7 +63,7 @@ namespace ssbot_6_cs {
 
         public short size;
 
-        public int offset318;
+        public int isGateLocked;
 
         public void Update(nint entityAddress, Memory memory) {
             this.baseAddress = entityAddress;
@@ -119,7 +119,7 @@ namespace ssbot_6_cs {
                 int bitset2 = memory.Read<int>(entityAddress + Memory.Offsets.entity_isTractored);
                 isTractored = (bitset2 & (1 << 2)) != 0;
 
-                offset318 = memory.Read<int>(entityAddress + 0x318);
+                isGateLocked = memory.Read<int>(entityAddress + 0x318);
 
                 size = memory.Read<short>(entityAddress + Memory.Offsets.entity_size);
 
@@ -173,7 +173,7 @@ namespace ssbot_6_cs {
             // Extract first bit from bitset
             isTractored = (bitset & (1 << 2)) != 0;
 
-            offset318 = BitConverter.ToInt32(buffer, 0x318 + 0x8);
+            isGateLocked = BitConverter.ToInt32(buffer, 0x318);
 
             size = (short)(BitConverter.ToInt16(buffer, Memory.Offsets.entity_size) / 2);
 
@@ -230,7 +230,7 @@ namespace ssbot_6_cs {
             return (float)((rotation - Math.PI) * (2 * Math.PI / 6.28));
         }
 
-        public bool IsGateLocked => (offset318 & (1 << 6)) == 0;
+        public bool IsGateLocked => (isGateLocked & (1 << 6)) == 0;
 
         public bool IsIrradiated => name == "SpaceShip" || level == 0 ||shield == 0;
 

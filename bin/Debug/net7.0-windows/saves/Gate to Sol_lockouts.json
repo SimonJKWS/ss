@@ -1,3 +1,244 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "DG Kress 0.533B",
+      "lockoutStart": 1741971426732,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kress 4.533B",
+      "lockoutStart": 1741971434338,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kress 0.533A",
+      "lockoutStart": 1741971505728,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kress 3.533A",
+      "lockoutStart": 1741971516011,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kress 10.533",
+      "lockoutStart": 1741971516021,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Gambit 0.213",
+      "lockoutStart": 1741971756125,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Gambit 5.213",
+      "lockoutStart": 1741971756972,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Gatt 0.333B",
+      "lockoutStart": 1741971985030,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Gatt 2.333B",
+      "lockoutStart": 1741972006222,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Gatt 0.333A",
+      "lockoutStart": 1741972105722,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Gatt 2.333A",
+      "lockoutStart": 1741972113838,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Gatt 9.333",
+      "lockoutStart": 1741972113847,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Wulcan 0.310",
+      "lockoutStart": 1741972354023,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Wulcan 4.310",
+      "lockoutStart": 1741972358406,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Sinir 0.382A",
+      "lockoutStart": 1741972459638,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Sinir 2.382A",
+      "lockoutStart": 1741972471438,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Sinir 0.382B",
+      "lockoutStart": 1741972579715,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Sinir 4.382B",
+      "lockoutStart": 1741972586782,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Sinir 8.382",
+      "lockoutStart": 1741972586792,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Alii 0.274A",
+      "lockoutStart": 1741972797702,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Alii 2.274A",
+      "lockoutStart": 1741972805153,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Alii 0.274B",
+      "lockoutStart": 1741972980420,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Alii 4.274B",
+      "lockoutStart": 1741972980623,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Alii 8.274",
+      "lockoutStart": 1741972980639,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Alii 0.432",
+      "lockoutStart": 1741973169055,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Alii 6.432",
+      "lockoutStart": 1741973173804,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Alii 0.522C",
+      "lockoutStart": 1741973300074,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Alii 2.522C",
+      "lockoutStart": 1741973316516,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Alii 11.522",
+      "lockoutStart": 1741973316525,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Davidson 0.243C",
+      "lockoutStart": 1741973581402,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Davidson 2.243C",
+      "lockoutStart": 1741973583956,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Davidson 11.243",
+      "lockoutStart": 1741973583963,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Asellus Tertius 0.174",
+      "lockoutStart": 1741973725112,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Asellus Tertius 3.174",
+      "lockoutStart": 1741973742528,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Asellus Tertius 0.410",
+      "lockoutStart": 1741973825993,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Asellus Tertius 4.410",
+      "lockoutStart": 1741973841844,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Asellus Tertius 0.499",
+      "lockoutStart": 1741973969472,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Asellus Tertius 4.499",
+      "lockoutStart": 1741973981991,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Gambit 0.212B",
+      "lockoutStart": 1741974105978,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Gambit 2.212B",
+      "lockoutStart": 1741974116374,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Gambit 0.212A",
+      "lockoutStart": 1741974235585,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Gambit 3.212A",
+      "lockoutStart": 1741974241586,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Gambit 10.212",
+      "lockoutStart": 1741974241596,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Gatt 0.377",
+      "lockoutStart": 1741974431046,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Gatt 3.377",
+      "lockoutStart": 1741974440113,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Yokosuka 0.258",
+      "lockoutStart": 1741974593411,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Yokosuka 0.470B",
+      "lockoutStart": 1741974754701,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Yokosuka 3.470B",
+      "lockoutStart": 1741974755266,
+      "lockoutTime": 3600000
+    }
+  ]
 }

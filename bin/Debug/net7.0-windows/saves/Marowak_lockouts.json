@@ -1,11 +1,6 @@
 {
   "list": [
     {
-      "lockoutGalaxy": "DG Pounce 0.115A",
-      "lockoutStart": 1739386085477,
-      "lockoutTime": 3600000
-    },
-    {
       "lockoutGalaxy": "DG Kress 7.51",
       "lockoutStart": 1739386317099,
       "lockoutTime": 3600000000
@@ -21,63 +16,233 @@
       "lockoutTime": 3600000000
     },
     {
-      "lockoutGalaxy": "DG Gambit 0.212B",
-      "lockoutStart": 1739386847689,
+      "lockoutGalaxy": "DG Girtab 3.268A",
+      "lockoutStart": 1741848524972,
+      "lockoutTime": 3600000000
+    },
+    {
+      "lockoutGalaxy": "DG Dalra 2.305B",
+      "lockoutStart": 1741851571326,
+      "lockoutTime": 3451000000
+    },
+    {
+      "lockoutGalaxy": "DG Auva 0.27B",
+      "lockoutStart": 1741948345349,
+      "lockoutTime": 584856000
+    },
+    {
+      "lockoutGalaxy": "DG Auva 0.27A",
+      "lockoutStart": 1741948483041,
+      "lockoutTime": 584718000
+    },
+    {
+      "lockoutGalaxy": "DG Zone 0.34B",
+      "lockoutStart": 1741949200153,
+      "lockoutTime": 584001000
+    },
+    {
+      "lockoutGalaxy": "DG Mutiny 0.484B",
+      "lockoutStart": 1741971578555,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Gambit 2.212B",
-      "lockoutStart": 1739386853415,
+      "lockoutGalaxy": "DG Mutiny 3.484B",
+      "lockoutStart": 1741971588972,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Gambit 0.212A",
-      "lockoutStart": 1739387090441,
+      "lockoutGalaxy": "DG Mutiny 0.484A",
+      "lockoutStart": 1741971661379,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Gambit 3.212A",
-      "lockoutStart": 1739387092141,
+      "lockoutGalaxy": "DG Mutiny 2.484A",
+      "lockoutStart": 1741971688625,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Gambit 10.212",
-      "lockoutStart": 1739387092158,
+      "lockoutGalaxy": "DG Mutiny 8.484",
+      "lockoutStart": 1741971688632,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Gambit 0.213",
-      "lockoutStart": 1739387213381,
+      "lockoutGalaxy": "DG Neverend 0.339A",
+      "lockoutStart": 1741971922393,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Gambit 5.213",
-      "lockoutStart": 1739387233633,
+      "lockoutGalaxy": "DG Neverend 3.339A",
+      "lockoutStart": 1741971968240,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Asellus Tertius 0.174",
-      "lockoutStart": 1739387359901,
+      "lockoutGalaxy": "DG Neverend 0.339B",
+      "lockoutStart": 1741972078713,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Asellus Tertius 3.174",
-      "lockoutStart": 1739387371192,
+      "lockoutGalaxy": "DG Neverend 3.339B",
+      "lockoutStart": 1741972103607,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Asellus Tertius 0.410",
-      "lockoutStart": 1739387505934,
+      "lockoutGalaxy": "DG Neverend 9.339",
+      "lockoutStart": 1741972103613,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Asellus Tertius 4.410",
-      "lockoutStart": 1739387513199,
+      "lockoutGalaxy": "DG Pan 0.228A",
+      "lockoutStart": 1741972425782,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Asellus Tertius 0.499",
-      "lockoutStart": 1739387629815,
+      "lockoutGalaxy": "DG Pan 2.228A",
+      "lockoutStart": 1741972437970,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Pan 0.228B",
+      "lockoutStart": 1741972551204,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Pan 3.228B",
+      "lockoutStart": 1741972557381,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Pan 11.228",
+      "lockoutStart": 1741972557389,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Duzakh 0.408A",
+      "lockoutStart": 1741972763659,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Duzakh 2.408A",
+      "lockoutStart": 1741972775388,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Duzakh 0.408B",
+      "lockoutStart": 1741972831922,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Duzakh 2.408B",
+      "lockoutStart": 1741972841478,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Duzakh 9.408",
+      "lockoutStart": 1741972841488,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Enronia 0.404A",
+      "lockoutStart": 1741973069589,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Enronia 2.404A",
+      "lockoutStart": 1741973074469,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Enronia 0.404B",
+      "lockoutStart": 1741973283634,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Enronia 6.404B",
+      "lockoutStart": 1741973296480,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Enronia 10.404",
+      "lockoutStart": 1741973296488,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kobil 0.85A",
+      "lockoutStart": 1741973484963,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kobil 2.85A",
+      "lockoutStart": 1741973510806,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kobil 0.85B",
+      "lockoutStart": 1741973710397,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kobil 3.85B",
+      "lockoutStart": 1741973754082,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kobil 10.85",
+      "lockoutStart": 1741973754091,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Dosar 0.80A",
+      "lockoutStart": 1741973951217,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Dosar 3.80A",
+      "lockoutStart": 1741973982396,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Dosar 0.80B",
+      "lockoutStart": 1741974084898,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Dosar 3.80B",
+      "lockoutStart": 1741974088142,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Dosar 9.80",
+      "lockoutStart": 1741974088152,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Vulpis Plethoris 0.486B",
+      "lockoutStart": 1741974303987,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Vulpis Plethoris 4.486B",
+      "lockoutStart": 1741974334099,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Vulpis Plethoris 0.486A",
+      "lockoutStart": 1741974501521,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Vulpis Plethoris 4.486A",
+      "lockoutStart": 1741974511461,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Hulgo 0.283B",
+      "lockoutStart": 1741974750415,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Hulgo 4.283B",
+      "lockoutStart": 1741974759170,
       "lockoutTime": 3600000
     }
   ]
