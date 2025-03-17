@@ -2,6 +2,7 @@
 (Empty Augmenter slot)
 (Empty Augmenter slot)
 Aberrant Spearhead Augmenter
+Aku KoQuii Augmenter
 Ambrosia Damage Augmenter
 Andaman Electric Augmenter
 Andaman Firing Augmenter
@@ -9,37 +10,56 @@ Antu Zavas
 Antuatiguru Zavas
 Aphrodite Augmenter
 Apollo Augmenter
+Ares Augmenter
 Ares' Rage Augmenter
-Aspect of the Zebra
+Artemis Augmenter
+Aspect of the Lion
+Aspect of the Mastodon
+Aspect of the Panther
+Athena Augmenter
 Ayudhin Sattva
 Ayudhinatiguru Sattva
 Basic Aggravation Augmenter
+Basic Agility Augmenter
 Basic Capacity Augmenter
+Basic Damage Augmenter
 Basic Docking Augmenter
 Basic Electric Augmenter
 Basic Energy Augmenter
 Basic Fading Augmenter
+Basic Firing Augmenter
+Basic Nimbleness Augmenter
 Basic Radar Augmenter
+Basic Range Augmenter
+Basic Recovery Augmenter
 Basic Resistance Augmenter
 Basic Shield Augmenter
 Basic Speed Augmenter
 Basic Stealth Augmenter
+Basic Targeting Augmenter
 Basic Thrust Augmenter
 Basic Traction Augmenter
+Berserker Mastery Augmenter
 Berserker Prowess Augmenter
 Blue Gamma Augmenter
 Calypso Augmenter
-Caraalasa Psu
 Caraatiguru Psu
+Celestial Command Augmenter
 Cerberus Augmenter
 Combined Aspect of the Lion
 Combined Aspect of the Panther
 Conclusion Augmenter
 Cunning of Hermes Augmenter
 Cyclops Augmenter
+Dark Augmenter
 Defensive Ops Prowess Augmenter
 Dhatri Bhava
 Dhatriatiguru Bhava
+Diamond Augmenter
+Dionysis Augmenter
+Emerald Augmenter
+Empyreal Analemma Augmenter
+Empyreal Ascension Augmenter
 Empyreal Discord Augmenter
 Empyreal Inharmony Augmenter
 Empyreal Rift Augmenter
@@ -47,32 +67,78 @@ Engineer Mastery Augmenter
 Engineer Prowess Augmenter
 Equinox Shielding Augmenter
 Everlasting Ops Prowess Augmenter
+Exc. Aggravation Augmenter
+Exc. Agility Augmenter
 Exc. Capacity Augmenter
+Exc. Damage Augmenter
+Exc. Docking Augmenter
 Exc. Electric Augmenter
 Exc. Energy Augmenter
 Exc. Fading Augmenter
+Exc. Firing Augmenter
+Exc. Nimbleness Augmenter
+Exc. Radar Augmenter
+Exc. Range Augmenter
+Exc. Recovery Augmenter
+Exc. Resistance Augmenter
+Exc. Shield Augmenter
+Exc. Speed Augmenter
+Exc. Stealth Augmenter
+Exc. Targeting Augmenter
+Exc. Thrust Augmenter
+Exc. Traction Augmenter
 Fleet Commander Prowess Augmenter
+Forgone Augmenter
 Frost Augmenter
 General Ops Prowess Augmenter
 Good Aggravation Augmenter
+Good Agility Augmenter
 Good Capacity Augmenter
+Good Damage Augmenter
+Good Docking Augmenter
 Good Electric Augmenter
+Good Energy Augmenter
 Good Fading Augmenter
 Good Firing Augmenter
+Good Nimbleness Augmenter
 Good Radar Augmenter
+Good Range Augmenter
+Good Recovery Augmenter
+Good Resistance Augmenter
 Good Shield Augmenter
 Good Speed Augmenter
 Good Stealth Augmenter
+Good Targeting Augmenter
 Good Thrust Augmenter
 Good Traction Augmenter
+Green Augmenter
+Gunner Mastery Augmenter
 Gunner Prowess Augmenter
+Hephaestus Augmenter
 Hephaestus' Skin Augmenter
+Hera Augmenter
+Hermes Augmenter
+Hestia Augmenter
+Inferno Augmenter
 KoQuii Ukuk Akk'oj
+KoQuii' Vazuk Augmenter
 Lyceum Initiate Augmenter
+Minor Aggravation Augmenter
+Minor Agility Augmenter
+Minor Capacity Augmenter
+Minor Damage Augmenter
 Minor Docking Augmenter
+Minor Electric Augmenter
 Minor Energy Augmenter
 Minor Fading Augmenter
+Minor Firing Augmenter
 Minor Hostile Augmenter
+Minor Nimbleness Augmenter
+Minor Radar Augmenter
+Minor Range Augmenter
+Minor Recovery Augmenter
+Minor Resistance Augmenter
+Minor Shield Augmenter
 Minor Speed Augmenter
 Minor Stealth Augmenter
 Minor Targeting Augmenter
@@ -84,16 +150,23 @@ Offensive Ops Prowess Augmenter
 Parsley Augmenter
 Phased Fortification Augmenter
 Phobos Augmenter
+Pick Augmenter
+Poseidon Augmenter
 Poseidon's Reserve Augmenter
 Poseidon's Tsunami Augmenter
-Qa'ik Banu Akk'oj
 Qa'ik Urk'qii Akk'oj
+Qokuji Augmenter
+Ranger Mastery Augmenter
 Ranger Prowess Augmenter
 Rattie Moe Augmenter
+Rose Augmenter
+Ruby Augmenter
 Sapphire Augmenter
 Seer Aptitude Augmenter
+Seer Mastery Augmenter
 Seer Prowess Augmenter
 Shield Monkey Mastery Augmenter
+Shield Monkey Prowess Augmenter
 Ship Mastery Augmenter 10
 Ship Mastery Augmenter 11
 Ship Mastery Augmenter 12
@@ -104,6 +177,7 @@ Ship Mastery Augmenter 16
 Ship Mastery Augmenter 4
 Slumber Augmenter
 Spacy Exc. Agility Augmenter
+Spacy Exc. Capacity Augmenter
 Spacy Exc. Damage Augmenter
 Spacy Exc. Docking Augmenter
 Spacy Exc. Electric Augmenter
@@ -119,6 +193,7 @@ Spacy Exc. Stealth Augmenter
 Spacy Exc. Targeting Augmenter
 Spacy Exc. Thrust Augmenter
 Spacy Good Agility Augmenter
+Spacy Good Capacity Augmenter
 Spacy Good Damage Augmenter
 Spacy Good Docking Augmenter
 Spacy Good Electric Augmenter
@@ -143,9 +218,12 @@ Spacy Std. Energy Augmenter
 Spacy Std. Nimbleness Augmenter
 Spacy Std. Radar Augmenter
 Spacy Std. Range Augmenter
+Spacy Std. Shield Augmenter
 Spacy Std. Speed Augmenter
 Spacy Std. Targeting Augmenter
 Spacy Sup. Agility Augmenter
+Spacy Sup. Capacity Augmenter
+Spacy Sup. Damage Augmenter
 Spacy Sup. Docking Augmenter
 Spacy Sup. Electric Augmenter
 Spacy Sup. Energy Augmenter
@@ -155,12 +233,14 @@ Spacy Sup. Radar Augmenter
 Spacy Sup. Range Augmenter
 Spacy Sup. Recovery Augmenter
 Spacy Sup. Shield Augmenter
+Spacy Sup. Speed Augmenter
 Spacy Sup. Stealth Augmenter
 Spacy Sup. Targeting Augmenter
 Spacy Sup. Thrust Augmenter
-Speed Demon Aptitude Augmenter
+Speed Demon Mastery Augmenter
 Speed Demon Prowess Augmenter
 Speedy Exc. Agility Augmenter
+Speedy Exc. Capacity Augmenter
 Speedy Exc. Damage Augmenter
 Speedy Exc. Docking Augmenter
 Speedy Exc. Electric Augmenter
@@ -206,12 +286,14 @@ Speedy Std. Recovery Augmenter
 Speedy Std. Shield Augmenter
 Speedy Std. Stealth Augmenter
 Speedy Std. Targeting Augmenter
-Speedy Sup. Capacity Augmenter
+Speedy Std. Thrust Augmenter
+Speedy Sup. Agility Augmenter
 Speedy Sup. Damage Augmenter
 Speedy Sup. Docking Augmenter
 Speedy Sup. Electric Augmenter
 Speedy Sup. Energy Augmenter
 Speedy Sup. Radar Augmenter
+Speedy Sup. Range Augmenter
 Speedy Sup. Recovery Augmenter
 Speedy Sup. Shield Augmenter
 Speedy Sup. Speed Augmenter
@@ -219,108 +301,162 @@ Speedy Sup. Targeting Augmenter
 Spirit of the Elephant
 Spirit of the Elephant
 Std. Aggravation Augmenter
+Std. Agility Augmenter
 Std. Capacity Augmenter
+Std. Damage Augmenter
+Std. Docking Augmenter
 Std. Electric Augmenter
 Std. Energy Augmenter
+Std. Fading Augmenter
 Std. Firing Augmenter
+Std. Nimbleness Augmenter
 Std. Radar Augmenter
+Std. Range Augmenter
+Std. Recovery Augmenter
+Std. Resistance Augmenter
+Std. Shield Augmenter
 Std. Speed Augmenter
 Std. Stealth Augmenter
 Std. Targeting Augmenter
 Std. Thrust Augmenter
+Std. Traction Augmenter
+Sup. Aggravation Augmenter
 Sup. Agility Augmenter
+Sup. Capacity Augmenter
+Sup. Damage Augmenter
+Sup. Docking Augmenter
+Sup. Electric Augmenter
 Sup. Energy Augmenter
+Sup. Fading Augmenter
+Sup. Firing Augmenter
+Sup. Nimbleness Augmenter
+Sup. Radar Augmenter
+Sup. Range Augmenter
+Sup. Recovery Augmenter
+Sup. Resistance Augmenter
+Sup. Shield Augmenter
+Sup. Speed Augmenter
+Sup. Stealth Augmenter
+Sup. Targeting Augmenter
+Sup. Thrust Augmenter
+Sup. Traction Augmenter
 Thorn Augmenter
-Two Tongued Augmenter
-Ult. Aggravation Augmenter
 Ult. Agility Augmenter
 Ult. Capacity Augmenter
+Ult. Docking Augmenter
+Ult. Firing Augmenter
 Ult. Hostile Augmenter
 Ult. Recovery Augmenter
-Ult. Shield Augmenter
 Ult. Thrust Augmenter
 War Chant of Ares Augmenter
 Wondrous Postulant Approbation Augmenter
+Zeus Augmenter
 Zeus' Planar Field Augmenter
 Zombie Rat Queen's Augmenter
 DaggerCloak
 Dimension Collapse
 Essence
 Ghostback
+Gonzales Phased Poncho
 Hermes Tattered Cape
 LMD-800 Cloak
 LMD-800 Cloak
 Levasseur's Ruined Eyepatch
 Levasseur's Ruined Eyepatch
 Levasseur's Ruined Eyepatch
+Little Cloak
 Panther Darkness
 Primal Panther Darkness
 Shade's Cloak
-Shade's Cloak
-Shade's Cloak
 Shadowmutt
+Titan Cloak
 Twisted Blaster Cloak
 Twisted Obliteration Cloak
 UnCirculator
 Whisper
 A Billion
+A Dozen Eggs
 Ablution Crystals
 Ace in a Pill III Crate
 Adamantium
+Adamantium Plate
 Adamantium Plating Crate
+Adv. Class Augmenter Token
 Adv. Drone Augmenter Token
-Advanced Blocker Crate
 Alien Bacteria
+Alien Bacteria Canister
+Alien Husk
+Alien Husk Fragments
 Ambush Crate
 Ammo Crate - Corrupted Missile
 Ammo Crate - Large Disintegrator Missile
 Ammo Crate - Large Paxian Missile
 Ammo Crate - Medium Incendiary Type III
 Ammo Crate - Medium Paxian Missile
+Ammo Crate - Red Piercing Missile
+Ammo Crate - Vulcaroid Missile
 Apollo's Rebirth Crate
+Apollo's Warmth Crate
+Assassination Crate
+Astronomica Boomerangs
 Aveksaka Plasma
 Backstab Crate
 Bacta
+Bacta Tank
 Baobabs
+Barbe Noire
 Bauxite
 Bindomite
 Black Crate
 Black Nightfury Soul
 Blitz Turbo Crate
-Bronze
 Bulk Trader II Specialized Trade Goods
 Bunny Chocolatier
 Cadet Rank
+Carcass
+Causal Anomaly
+Celestial Shard
 Combonite
 Copper
 Cyanure
-Dark Barrel
-Dark Matter
+Dark Curse Helmet
+Dark Freighter Remains
+Dark Matter Cluster
 Dark Matter Dust
+Dark Remains
+Destroyed Dark Cloak
 Diamond
 Diamond Shard
+Divine Station Solar Panel in a Golden Chest
 Domesticated Space Rat
 Double Sub Space Anchor Crate
+Earthforce Dreadnought Black Box
 Eggbox Crate
 Emperor's Launch Tubes
 Empyreal Alloy
 Empyreal Steel
 Encrypted Transcoder Data Transmitter
 Energon
+Energon Ball
+Eridium
+F Cell
 Fly Fighter Pack
 Frozen Blob
+Frozen Blob Freezer
 Gloopy Organic Webbing
 Gold
+Gold Nuggets
 Goldenboy Coin Specialized Trade Goods
 Goldenboy Ingot Specialized Trade Goods
 Goldenboy Nugget Specialized Trade Goods
 Goldenboy Pyrite Specialized Trade Goods
 Goldenboy Statue Specialized Trade Goods
 Gunky Organic Webbing
+Hell Fire Remains
 Hot Pumpkin Crate
 Hovering Crate
+Huge Launching Tube
 Imperial Chest
-Industrial Promethium Crystals
 Insto Shield Tweak 2 Crate
 Insto Shield Tweak 3 Crate
 Insto Shield Tweak Crate
@@ -329,25 +465,30 @@ Ion Salvation Crate
 Jelly Bean Jug
 Jelly Beans
 Jury Rigging of Hephaestus Crate
+Kalthi Depths Wreckage
 Kalthi Depths Wreckage Chest
 Kalthi Depths Wreckage Crate
 Kalthi Depths Wreckage Trove
 Kalthi Ship Plating
 Kromatico Crate
-Kromelite Crate
 Laconia
 Laconia Plate
 Laconia Plating Crate
+Large Launching Tube
 Lasting Resources Crate
 Lion Heart Key
 Locust Fighter Pack
+Lyceum Diploma
+Lyceum Mention
 Medium Launching Tube
 Mega Warmth Crate
 Microchips
 Monochrome Hue Specialized Trade Goods
 Monochrome Tint Specialized Trade Goods
 Mustard Yellow Crate
-Nanosilicon
+Nathaniel's Emblem
+Nutter Sputters
+Oilheart's Best Afterburner Crate
 Oilheart's Better Afterburner Crate
 Olduvai Gorge key
 Oversized Rosburst Specialized Trade Goods
@@ -361,6 +502,8 @@ Perilous Shield Booster Crate
 Perilous Strength Crate
 Petroleum
 Petroleum Dust
+Petroleum Pit
+Pirate Crest
 Pirate Strongbox
 Pirated Lyceum Research Module II
 Pirated Lyceum Research Module III
@@ -368,21 +511,25 @@ Pirated Lyceum Research Module IV
 Pirated Lyceum Research Module V
 Pirated Lyceum Research Module VII
 Platinum
+Platinum Piece
 Power Punch Crate
 Power Punch GT Crate
 Power Punch Z Crate
-Primal Jungle Powercore
 Primal Lion Powercore
 Primal Lion Ship Remains
 Primal Panther Powercore
 Primal Panther Ship Remains
 Primal Rhino Powercore
 Primal Zebra Powercore
+Promethium Crystals
+Promethium Matrix Crystal
+Pumpkin Shard
 Pumpkins
 Pyrite
 Pyrite Dust
 Pyritic Radiation
 Quantumum
+Quantumum Sphere
 Rapid Attack Crate
 Rations
 Red Cross Crate
@@ -392,9 +539,13 @@ Rubicite Crystal
 Sacrificial Rebirth Crate
 Sacrificial Renewal Crate
 Sacrificial Salvation Crate
+Salvaged Equipment Hoard
+Scorched Trader Badge
+Scorched Trader Insignia
 Scorched Trader Signet
 Serengeti Nebula key
 Shadow Shield Tweak Crate
+Shattered Celestial Core
 Shattered Iceprick Wreckage
 Shield Cerate Crate
 Shield Magic Crate
@@ -405,24 +556,31 @@ Silver
 Silver Ore
 Simple Blocker Crate
 Small Power Punch Crate
+Small Station Gear Token Crate
 Solar Prisms
 Source of Energon Crate
-Space Oats
+Sputter Nutters
+Station Gear Token
 Sticky Organic Webbing
 Stormcloud Fighter Pack
+Sup. Class Augmenter Token
+Sup. Drone Augmenter Token
+Super Shield Soother Crate
+Swifty-Spry Attack Crate
+Tangled Temporal Quirks
 Telendo Overloader Crate
 Temporal Quirk
 Tin
 Tin Granules
 Titanium
 Titanium Plate
+Trader Emblem
 Twisted Dark Fluid Canister
 Twisted Death Remains
 Twisted Light Fluid Canister
 Ultimate Hazard Dissipator Crate
 Ultimate MicroFragment Dissipator Crate
 Ultimate TecTonic Dissipator Crate
-Umbra
 Unstable Offensive Overloader Crate
 UrQa Kasa Akuk'oj Ukoq Container
 Urko Q
@@ -430,37 +588,65 @@ Urko Qa
 Vampire
 Vapid Attack Crate
 Vis
+Vis Disc
+Vis Dust
 Warmalicious Warmth Crate
 Warmy Warmth Crate
 Warpwnium
 Werewolves
 Workers
+Zaphragi Research Diploma
+Zebra Armada Crest
 Zebucart Specialized Trade Goods
 Zombies
+Agent Drone
 Alpha Drone
 Ares Sapper Drone
 Armada Ambush Drone
 Blue Alpha Drone
+Celestial Sustaining Empowerment Platform
 Double Agent Drone
+Empyreal Piercer Drone
 Harassment Drone
 Hermes Fire Starter Drone
-Indrakoza Amzuchidvar
+Infernal Drone
 Inferno Drone
 Magic Attack
 Molten Metal Drone
 Perseus Auto Mining Drone
-Pest Drone
 Plasmite Drone
+Pumpkin Drone
 Red Photon Asteroid Drill Drone
 Secret Agent Drone
 TBFD 9000 Drone
 Titan Drone
 Triple Agent Drone
-Var Bhisaj Dve
 Var Zazatamzu Katur
+Vervaardiger Lance Drone Mk II
 Vervaardiger Lance Drone Mk III
+Vervaardiger Lance Drone Mk IV
 Zeus Bolt Drone
-Aberrant Power
+Zombie Toasters
+Alien Steam Power
+Alien Steam Power
+Alien Steam Power
+Alien Steam Power
+Alien Steam Power
+Alien Steam Power
+Alien Steam Power
+Alien Steam Power
+Alien Steam Power
+Alien Steam Power
+Alien Steam Power
+Alien Steam Power
+Alien Steam Power
+Alien Steam Power
+Alien Steam Power
+Alien Steam Power
+Alien Steam Power
+Alien Steam Power
+Alien Steam Power
+Alien Steam Power
 Alien Steam Power
 Alien Steam Power
 Annihilator EnergyBank X
@@ -480,7 +666,14 @@ Cara Hrdaya
 CeBo Pack
 CeBo Pack
 CeBo Pack
+ColdFusion
+Condemned Cage
 Core Power
+Crystalline Reserve
+Crystalline Reserve
+Crystalline Reserve
+Crystalline Reserve
+Crystalline Reserve
 Cyanotic Fission
 Cyanotic Fission
 Dhatri Jivika
@@ -501,10 +694,17 @@ Gigantic Ion Justice
 Gigantic Ion Justice
 Gigantic Ion Justice
 Gigantic Ion Justice
+Gigantic Ion Justice
+Gigantic Ion Justice
+Gigantic Ion Justice
+Gigantic Ion Justice
+Gigantic Obsidian Ionizer
 Gigantic Yallow
 Gigantic Yallow
 Gigantic Yallow
 Gigantic Yallow
+Gigantic Yallow
+Globular Energy
 Globular Energy
 Globular Energy
 HBT-900 Energy
@@ -519,22 +719,57 @@ Halved Antimatter
 Halved Antimatter
 HeBr Pack
 Hermes Energy
+Hydra Belly
 Ion Bank
 Ion Bank
+Ion Justice
+Ion Justice
+Ion Justice
+Ion Justice
+Ion Justice
+Ion Justice
+Ion Justice
+Ion Justice
+Ion Justice
+Ion Justice
+Ion Justice
+Ion Justice
+Ion Justice
+Ion Justice
+Ion Justice
+Ion Justice
+Ion Justice
 Ion Justice
 Ka' Qur
 Ka' Qur
 LithiumIon Pack
 Mercurian Zeal
 Micro Ion Justice
+Micro Ion Justice
+Micro Ion Justice
+Micro Ion Justice
+Micro Ion Justice
+Micro Ion Justice
 Micro Xeno Energy
 Mobious Coil
 Mobious Coil
+Nano Ion Justice
+Nano Ion Justice
+Nano Ion Justice
+Nano Ion Justice
 Nano Ion Justice
 Neutrino Schism
 NiCad Pack
 NiCad Pack
 Nuclear Steam Power
+Obsidian Ionizer
+Obsidian Ionizer
+Obsidian Ionizer
+Obsidian Ionizer
+Obsidian Ionizer
+Obsidian Ionizer
+Obsidian Ionizer
+Obsidian Ionizer
 Oversized Halved Antimatter
 Oversized Ion Justice
 Oversized Ion Justice
@@ -568,18 +803,20 @@ Oversized Ion Justice
 Oversized Ion Justice
 Oversized Ion Justice
 Oversized Ion Justice
+Oversized Ion Justice
+Oversized Obsidian Ionizer
+Oversized Obsidian Ionizer
 Oversized Tesslator
+Oversized Yallow
 Petroleum Vitality
 Petroleum Vitality
 Pretender Ares Energy
 Primal Lion Heart
-QWV-3000 Energy
-QWV-3000 Energy
-QWV-3000 Energy
 Quantum Bank
 Quantumum Zeal
 Quantumum Zeal
 Quantumum Zeal
+Quantumum Zeal
 Red Photon Power Matrix
 Red Photon Power Matrix
 Sahvitra Hrdaya
@@ -593,16 +830,19 @@ Shorted Zeus Energy
 Shorted Zeus Energy
 Simple Power
 Simple Power
+Simple Power
+Solarian Vigor
 Tesslator
 Titan Energy
 Uncoiler
 Uncoiler+
 Yallow
-ZYR-200 Energy
-ZYR-200 Energy
-ZYR-200 Energy
-ZYR-200 Energy
-ZYR-200 Energy
+Yallow
+Yallow
+Yallow
+Yallow
+Yallow
+Yallow
 Arrow Zest
 Arrow Zest
 Arrow Zest
@@ -611,45 +851,66 @@ Brackish Poseidon Engine
 Brackish Poseidon Engine
 Broken Kalthi Advance
 Bule Magnetoplasmadynamic Thruster
-CXY-4000 Engine
 Cloud Flow
 Coalfurnace
 Coalfurnace
+Condemned Thruster
+Condemned Thruster
 Damaged Hermes Engine
 Damaged Hermes Engine
 Damaged Hermes Engine
 Damaged Hermes Engine
+Damned Thruster
+Damned Thruster
 Dhatri Yantra
 Dime Motion
 Doomed Engine
 Doomed Engine
 Doomed Engine
+Doomed Engine
+Doomed Thruster
+Doomed Thruster
+Doomed Thruster
+Doomed Thruster
+Doomed Thruster
 Empyreal Churn
 Empyreal Glider
+Enzyme Thrust
+Fission Thrust
+Fission Thrust
+Fission Thrust
+Fission Thrust
+Fission Thrust
+Fission Thrust
+Fission Thrust
+Flower Power
 Flower Power
 Flower Power
 Foresail
 Gargantuan Fission Thrust
 Gargantuan Fission Thrust
 Gargantuan Moral Emphasis
+Gigantic Fission Thrust
+Gigantic Fission Thrust
 Gigantic Moral Emphasis
 Gigantic Moral Emphasis
 Glissom
 Glissom
+Grape Influence
+Grape Influence
 HBT-900 Engine
 Herbal Power
 Herbal Power
 Herbal Power
 Herbal Power
+Hydra Tail
+Infernal Thruster
 Janella Propella+2
 Kidd's Thrusters
 Knackered Ares War Horses
 Knackered Ares War Horses
 Knackered Ares War Horses
 Knackered Ares War Horses
-Lepton Lurcher
-Lepton Lurcher
-Mercenary Drive
 Mizzensail
 Mizzensail
 Mizzensail
@@ -657,41 +918,44 @@ Mizzensail
 Monkey Twirl
 Moral Emphasis
 Moral Emphasis
+Moral Emphasis
+Moral Emphasis
+Moral Emphasis
+Moral Emphasis
+Moral Emphasis
+Moral Emphasis
+Moral Emphasis
+Moral Emphasis
 Nikqo Qa
+Oversized Fission Thrust
+Oversized Fission Thrust
 Oversized Moral Emphasis
 Oversized Moral Emphasis
 Oversized Moral Emphasis
 Particle Churn
 Plant Power
 Plant Power
+Plant Power
+Plant Power
+Plant Power
 Poseidon Engine
 Poseidon Engine
-RDX-7000 Engine
-RDX-7000 Engine
-RDX-7000 Engine
-RDX-7000 Engine
-RDX-7000 Engine
-RDX-7000 Engine
-RDX-7000 Engine
+Primal Lion Thruster
+Purgatory Thrust
+Quark Controller
 Shorted Zeus Engine
 Shorted Zeus Engine
 Shorted Zeus Engine
 Shorted Zeus Engine
+Solarian Flare
 Stealth Mobilizer
 Stealth Mobilizer
 Stealth Mobilizer
 String Displacer
-Swabbies Oar
-Swabbies Oar
 Titan Engine
 Titan Engine
 Twisted Thruster
 Twisted Thruster
-VZN-1000 Engine
-VZN-1000 Engine
-VZN-1000 Engine
-Venusian Motor
-Venusian Motor
 Winsblatt
 XJQ-5000 Engine
 XJQ-5000 Engine
@@ -701,20 +965,20 @@ XJQ-5000 Engine
 XJQ-5000 Engine
 XJQ-5000 Engine
 XJQ-5000 Engine
-ZYR-200 Engine
-ZYR-200 Engine
-ZYR-200 Engine
-ZYR-200 Engine
 Zebra Muscles
+(Empty Capacitor slot)
+(Empty Diffuser slot)
 (Empty Exterminator slot)
 (Empty Overloader slot)
+(Empty Shield Charger slot)
 (Empty Super Item slot)
 =P's Christmas Letter
-Ace in a Pill I
+Ace Pest Control
 Achilles Shield Capacitor
 Adamantium Plating
 Administrative Generator
 Adonis Energy Capacitor
+Advanced Blocker
 Advanced Mirror Dissipator
 Advanced TecTonic Dissipator
 Aggressive Algorithms Controlbot
@@ -722,27 +986,37 @@ Alcatraz Pod
 Alien Hull Expander
 Alien Regenerative Armor
 Ambrosia Energy Capacitor
+Anaconda's Venom Injector
 Andaman Energy Capacitor
 Andaman Overloader
 Annihilator Charger X
 Annihilator Energy Capacitor
-Annihilator Energy Capacitor
 Annihilator Plating X
 Annihilator Shield Capacitor
 Anti-Graviton Shield
+Anti-Inverse Collector
 Antu Kostha
 Antu Kostha
 Antu Kostha
+Apollo's Rebirth
+Apollo's Warmth
 Ar'hath's Stripes
 Ares Heavy Armor
+Argonium Charger
+Argonium Charger
+Argonium Charger
+Argonium Charger
 Armada Base Scanner
+Armada Planet Scanner
 Armada Shipscanner
 Assassin's Combat Controlbot
 Assassination
-Attuned Temporal Tracker
 Ayudhin Vatiga
 Backstab
 Bart's Blasting Agent
+Bartholomew Roberts Expander
+Bartholomew Roberts Expander
+Bartholomew Roberts Expander
 Bedevere's Blessing
 Berserker Method
 Berserker Pod
@@ -758,9 +1032,6 @@ Blocker
 Bot Master Pod
 Bulker Guard Fighter
 Bulker Light Fighter
-CXY-4000 Capacitor
-CXY-4000 Capacitor
-CXY-4000 Capacitor
 Cadet's Attitude
 Candy Pumpkins
 Capital Bot Traveling Field
@@ -768,68 +1039,62 @@ Capital Ship Traveling Field 2
 Capital Ship Traveling Field 6
 Cara Fighter
 Caramel Apples
-Cerberus Fighter
 Charred Temporal Transcorder
+Chernobyl's Legacy
 Chocolate Covered Raisins
-Combined Capacitor III
-Combined Capacitor V
-Combined Capacitor V
-Combined Capacitor V
-Combined Capacitor V
-Combined Capacitor V
-Combined Capacitor V
-Combined Capacitor V
-Combined Capacitor V
-Combined Capacitor V
-Combined Capacitor V
-Combined Capacitor V
-Combined Capacitor V
-Combined Capacitor V
+Clairvoyant Thoughts
+Combat Controlbot
 Combined Capacitor V
 Combined Capacitor V
 Combined Capacitor V
 Combined Capacitor V
 Combined Capacitor VI
 Combined Capacitor VI
-Combined Capacitor VI
-Combined Capacitor VI
-Combined Capacitor VI
-Combined Capacitor VI
-Combined Capacitor VI
-Combined Capacitor VI
-Combined Capacitor VI
+Combined Capacitor VII
+Combined Capacitor VIII
 Commander's Ascension
 Commander's Elevation
-Compressed Beam Dampener+
 Compressed Energy Dampener+
 Compressed Physical Dampener+
+Condor Hatchling
 Controlbot
+Cowboy Charger
+Cowboy Charger
 Crazy Option
 Crazy Settings
 Crippled Shipscanner
-Damaged Kalthi Transwarp
-Damaged Kalthi Transwarp
 Damaged Multiversal Mapping Unit
+Dark Pleasures
+Death Winger
+Delquad Spawn
 Dhatri Prasrti
 Dhatriayu Evolution Serum
 Dhatriayu Evolution Serum
-Divine Station Solar Panel
+Dim Intake
+Divine Overloader
 Double Sub Space Anchor
-Drake's Reinforced Vault
 Earthforce Destroyer Cargo Bay
 Easter Egg Collector
+Efficient Trader Controlbot
 Electron Storm
+Electron Tomb
 Emergency Core Cooling System
 Emergency Shield Reconstructor
-Empyreal Dual Capacitor
-Empyreal Dual Capacitor
 Empyreal Dual Capacitor
 Empyreal Experimental Drone Controller
 Empyreal Launch Bay
 Empyreal Shielding Capacitor
 Empyreal Shielding Capacitor
 Empyreal Shielding Capacitor
+Empyreal Shielding Capacitor
 Empyreal Star Hanger
+Energy Diffuser 2
+Enhanced Quartz Charger
+Enhanced Quartz Charger
+Enhanced Quartz Charger
+Enhanced Quartz Charger
+Exterminator
+Exterminator Pro
 Face Hugger's Acid Blood
 Fighter Ace Pod
 Flaming Snownet
@@ -838,11 +1103,13 @@ Freighter Fighter Bay
 GJK-2000 Hull Expander
 GJK-2000 Hull Expander
 GJK-2000 Hull Expander
-GJK-2000 Hull Expander
-GJK-2000 Hull Expander
+Gamma Emitter
 Ghastly Candies
+Gigantic Argonium Charger
+Gigantic Argonium Charger
 Gigantic Sponge Charger
 Gigantic Zirconium Charger
+Glass Overloader
 Graviton Disruption
 Gulag Pod
 Gunner Targeting Computer
@@ -857,16 +1124,28 @@ Hermes Fire Catapult Kit
 Hermes Power Punch
 Hollowed Wing Expansions
 Homing Beacon
+Huge Half n Half Capacitor
+Huge Half n Half Capacitor
+Hull Expansion
 Hybridized Demon Expansion
+Hydra Head
+Hydra Head
+Hydra Head
+Hyperdrive Propulsion Systems 1000
+Iggy Bang Expander
 Incredibly Advanced Resource Detector
 Indian Candy Corn
 Indira Hull Enlargement
 Indira Hull Expander
+Indira Hull Inflation
 Infernal Panel
 Inhumanly Advanced Resource Detector
+Insto Shield Tweak
 Insto Shield Tweak 2
+Insto Shield Tweak 3
 Integrated Fire Suppression
 Ion Missile Device
+Ion Rebirth
 Ion Salvation
 Judicators Overloader
 Jujuso'qii'i
@@ -889,31 +1168,51 @@ Laser Diffuser 3
 Laser Diffuser Kali
 Last Stand
 Liberty Shield Capacitor IV
+Liberty Shield Capacitor IV
+Liberty Shield Capacitor IV
 Liberty Shield Capacitor V
+Liberty Shield Capacitor VI
+Liberty Shield Capacitor VI
+Liberty Shield Capacitor VI
 Lice Fighter
 Lighthouse
 Lil' Merc MagCannon Kit
 Lion Panel
+Lord's Solar Collector
 Madman Fighter Bay
 Marco's Cooler
 Matter / Anti-Matter Beam Device
 Medium Armor Piercing Missile
 Medium Chocolate Egg
 Medium Paxian Missile
+Mega Warmth
 Merchant Pod
 Mercurian Modifier
 Micro Planetscanner
+MicroFragment Dissipator Ultra
+Miniaturized Perilous Panel
 Mirror Dissipator Ultra
 Molten Chocolate Bubbles
 Molten White Chocolate Bubbles
 Monkey Expander
 Monkey Expander
-Morgan's Pod
+Monkey Safeguard
+Monkey Tricks
+Multifiring Combat Controlbot
 Mzungu Cleaner
 Nephilim
+Neutralizing Focalizator
 Nexus Expansion
 Nitro
 Nooby Shipscanner
+Offensive Configurator
+Oilheart's Best Afterburner
+Oilheart's Better Afterburner
+Ono Energy Capacitor IV
+Ono Energy Capacitor IV
+Ono Energy Capacitor IV
+Ono Energy Capacitor IV
+Ono Energy Capacitor V
 Orange Spooky Candles
 Overloader Dastardly
 Overloader King
@@ -921,6 +1220,13 @@ Overloader Rapid
 Overloader Titan
 Oversized Argonium Charger
 Oversized Argonium Charger
+Oversized Argonium Charger
+Oversized Argonium Charger
+Oversized Combined Capacitor IV
+Oversized Combined Capacitor V
+Oversized Combined Capacitor V
+Oversized Combined Capacitor VI
+Oversized Combined Capacitor VIII
 Oversized Cowboy Charger
 Oversized Liberty Shield Capacitor
 Oversized Ono Energy Capacitor
@@ -937,14 +1243,13 @@ POM-600 Hull Expander
 POM-600 Hull Expander
 POM-600 Hull Expander
 POM-600 Hull Expander
-POM-600 Hull Expander
+Panther Weapon Overloader
 Parasitic Commander
 Parasitic Director
 Parasitic Governor
 Particle Acceleration Overloader
 Pax Cosmologica Fighter
 PaxiMaxiMus' Christmas Letter
-Paxian Grand Reinforcement
 Peanut Butter Cups
 Penultimate Trader Controlbot
 Peppy's Controlbot
@@ -959,28 +1264,40 @@ Perilous Supportive Overloader
 Phased Temporal Transponder
 Planetscanner
 Planetscanner Y
+Planetscanner Z
 Plasma Conduits Overcharger
 Popcorn Balls
 Poseidon Expander
 Poseidon Expander
 Power Doughnut
+Power Punch GT
 Power Punch Z
+Prahetivisa Katur
+Precision Accurator
 Precision Precizor
+President's Choice
+Pretty Fierce Combat Controlbot
+Primal Emperor Panel
 Primal Panther Expander
 Primal Zebra Expander
 Primal Zebra Expander
 Primal Zebra Expander
 Primal Zebra Expander
 Prism Controlbot
-Privateer's Missile Launcher
 Prototype Blue Photon Stock Missile
+Prowler's Ambush Controlbot
 Pumpkin Costume
 Puzzling Partition
 Qokuji'qii
 Qu'ishi Quu Qa
+Quartz Charger
 Quartz Charger X
 Quartz Charger X
 Quartz Charger X
+Quartz Charger
+Quartz Charger
+Quartz Charger
+Quartz Charger
 Quick Attack
 Rabbit Hair Brush
 Rajanicara Dhraka
@@ -997,6 +1314,10 @@ Red Photon Missile Control Unit
 Repair Rejigger Drone Device
 Rotting Costume
 Rotting Space Cheese Costume
+Rudimentary Multifiring Combat Controlbot
+SPEX
+SPEX
+SPEX
 SPEX
 SPEX
 Sacrificial Renewal
@@ -1004,11 +1325,17 @@ Sacrificial Salvation
 Salted Pumpkin Seeds
 Samgrahaka Dhraka
 Samgrahaka Saahistha Dhraka
+Sandy Solarite
 Scimitar Class Launcher Mark IV
 Scimitar Class Launcher Mark V
+Seasoned Pumpkin Seeds
 Semi-Blackhole Pulse Generator
 Semi-Blackhole Pulse Generator
+Sharahn's Tusks
+Shield Cerate
 Shield Inversion Device
+Shield Poltice
+Shield Soother
 Shipscanner Indicitive
 Shipscanner Laddio
 Shipscanner Laslo
@@ -1018,9 +1345,10 @@ Skilled Spotter Device
 Skilled Spotter Device
 Small Candy Bag
 Sniper Analyzer
+Solar Intake
+Solar Panel IV
 Solid Energy Diffuser
 Solid Laser Diffuser
-Source of Infinite Energy
 Space Blue Alpha Prototype Fighter
 Space Rat Hatchery
 Sponge Charger
@@ -1035,31 +1363,38 @@ Strength of Poseidon
 Strike of Prometheus Kit
 Strontium Overloader
 Super Capacitor Device
+Super Quartz Charger
+Super Quartz Charger
 Super Shield Service
 Super Shield Service
 Super Shield Service
+Super Shield Soother
 Super Thunder Drone Device
+Superior Spacious Trader Controlbot
 Superior Speedy Trader Controlbot
 Support Drone Device
 Supreme Ion Missile Device
 Supreme Matter / Anti-Matter Beam Device
 Surface Scanner Z
 Swabbies Suntan
+Swifty-Spry Attack
 Syut'atiguru Punarjata
 Syut'atiguru Punarjata
-Syutaguruka Punarjata
 Syutalaghu Punarjata
 Takhagha's Rosettes
+Targeting Computer
 TecTonic Dissipator
 TecTonic Dissipator Ultra
 Telendo Overloader
 Temporally Entangled Regression Chamber
 The Were Rabbit's Wrath
 Tiny Power Punch
+Titan Armor
 Titan Kalthi Fist Kit
 Titan Mining Warfare Kit
 Tom Daedalus' Christmas Letter
 Trade Controlbot
+Trailblazer Holoprojector
 Transcendental HullEx
 Transference Concentrator
 Transference Economizer
@@ -1072,6 +1407,7 @@ Transference Targeter
 Twisted Light Fluid Bomblet
 Uberly Advanced Resource Detector
 Ultimate Hazard Dissipator
+Ultimate TecTonic Dissipator
 Ultimate Trader Controlbot
 Unidyne Core Dump
 Unidyne Core Dump
@@ -1080,14 +1416,15 @@ Unidyne Core Dump
 Unstable Offensive Overloader
 Unstable Supportive Overloader
 UrQa Kasa Akuk'oj Ukoq
-VZN-1000 Capacitor
-Vampire Bite
+Urchin Thorn
 Vapid Attack
 Vazaha Fusion Charger
 Vazaha Fusion Charger
 Vazaha Fusion Charger
 Vazaha Fusion Charger
 Vazuk Niq
+Venusian Fighter
+Venusian Fighter Bay
 Vigilante's Vice
 Volatile Energy Diffuser
 Volatile Laser Diffuser
@@ -1096,20 +1433,23 @@ Warmth
 Weevil Exterminator
 Weevil Pulverizer
 Weevil Remover
-Werewolf Bite
 Witch's Broomstick
+Witch's Cackle
 Witch's Concoction Costume
 Witch's Decoction Costume
 Witch's Drink Costume
 Witch's Elixer Costume
 Witch's Hat Costume
 Witch's Potation Costume
+Witch's Potion Costume
 Witch's Remedy Costume
 XJQ-5000 Capacitor
 XJQ-5000 Capacitor
 XJQ-5000 Capacitor
 XJQ-5000 Overloader
 ZYR-200 Overloader
+Zaphragi Communique I
+Zaphragi Communique II
 Zebra Charger
 Zebra Charger
 Zebra Charger
@@ -1119,7 +1459,9 @@ Zeus Expander
 Zeus Expander
 Zeus Expander
 Zeus Expander
+Zombie Bite
 Zombie Pod
+Zombie Prayer
 Anaconda Protoplasm
 Bellarmine's Cathedral Remains
 Capital Turret
@@ -1128,11 +1470,18 @@ Dark Lead
 Hellfire Plasma
 Impossibly Dark Matter
 Very Dark Matter
+(Empty Radar slot)
 Amest Radar
 Amest Radar
 Ande Radar
+Angelic Vision
+Angelic Vision
+Angelic Vision
+Angelic Vision
+Angelic Vision
 Annihilator Radar X
 Ares Radar
+Condemned Radar
 Damaged Hermes Radar
 Damaged Hermes Radar
 Damaged Hermes Radar
@@ -1145,24 +1494,28 @@ Enseek Radar
 Enseek Radar
 Enseek Radar+
 Eyerite Radar
-Eyerite Radar
-Eyerite Radar
-Eyerite Radar
-Eyerite Radar
-Eyerite Radar
-Eyerite Radar
 Gigantic Tunnel Vision
 Gigantic Tunnel Vision
-Inverto Radar
+Hawkeye Radar
+Hulett Radar
+Hydra Eyes
+Hydra Eyes
+Hydra Eyes
+Hydra Eyes
+Hydra Eyes
+Hydra Eyes
 Lion Flair
 Lion Flair
 Lion Flair
 Lion Flair
 Oversized Tunnel Vision
 Oversized Tunnel Vision
+Oversized Tunnel Vision
+Panther Instinct
+Primal Lion Flair
 Primal Rhino Radar
-Primal Zebra Heightened Senses
-Primal Zebra Heightened Senses
+Revealer
+Revealer
 Revealer
 Revealer
 Revealer
@@ -1181,36 +1534,45 @@ Scarecrow Radar
 Scarecrow Radar
 Scarecrow Radar
 Sebat Radar
+Sement Radar
 Sement Radar+
-Shorted Zeus Radar
-Shorted Zeus Radar
-Shorted Zeus Radar
-Shorted Zeus Radar
 Sonic Radar
 Sonic Radar
 Sonic Radar
 Sonic Radar
+Sonic Radar
+Sost Radar
 Spyrite Radar
 Spyrite Radar
 Spyrite Radar
 Titan Radar
 Titan Radar
+Titan Radar
+Tunnel Vision
+Tunnel Vision
+Tunnel Vision
+Tunnel Vision
+Tunnel Vision
 Twisted Obliteration Eye
 UrQa Ukuk Qok
-Badass Battle Scoop
-CXY-4000 Scoop
-CXY-4000 Scoop
-CXY-4000 Scoop
-CXY-4000 Scoop
+Watchrite Radar
+Watchrite Radar
+Watchrite Radar
+Watchrite Radar
+Watchrite Radar
+Beautiful Battle Scoop
+Beautiful Battle Scoop
+Beautiful Battle Scoop
+Beautiful Battle Scoop
 Crazy Bug-Eyed Scoop
-Crazy Bug-Eyed Scoop
-Drake's Scoop
+Electro Scoop
 Gargantuan Holding Scoop
 Gargantuan Holding Scoop
+Gigantic Holding Scoop
+Gigantic Holding Scoop
 Gigantic Holding Scoop
 Gigantic Holding Scoop
 Huge Holding Scoop
-LKZ-800 Scoop
 LKZ-800 Scoop
 Large Holding Scoop
 Lasso Scoop
@@ -1226,21 +1588,60 @@ Medium Holding Scoop
 Medium Holding Scoop
 Medium Holding Scoop
 Medium Holding Scoop
+Medium Holding Scoop
 Micro Vacuum Scoop
 Micro Vacuum Scoop
 Mini Vacuum Scoop
 Mini Vacuum Scoop
 Mini Vacuum Scoop
+Scoop
+Scoop
+Scoop
+Scoop
+Scoop
+Scoop
+Scoop
+Scoop
+Scoop
+Scoop
+Scoop
+Scoop
+Scoop
+Scoop
+Scoop
+Second Seeing Eye Scoop
+Second Seeing Eye Scoop
+Second Seeing Eye Scoop
+Second Seeing Eye Scoop
+Second Seeing Eye Scoop
 Small Holding Scoop
 Super Gyroscopic Scoop
 Ambivalence
 Ambivalence
 Annihilator Shield X
-Aratta Krmikos'alasa
 Avalon Protector
 Biowall
+Blizzard Gate
+Blizzard Gate
+Blizzard Gate
+Blizzard Gate
+Blizzard Gate
+Blizzard Gate
+Blizzard Gate
+Blizzard Gate
+Blizzard Gate
+Blizzard Gate
+Blizzard Gate
+Blizzard Gate
+Blizzard Gate
+Blizzard Gate
+Blizzard Gate
+Blizzard Gate
+Blizzard Gate
 Bole Shield
 Brackish Poseidon Shield
+Condemned Shielding
+Condemned Shielding
 Deadstop
 Deadstop
 Deadstop
@@ -1252,40 +1653,124 @@ Dissipated Zeus Shield
 Dissipated Zeus Shield
 Dissipated Zeus Shield
 Eclipse Blockade
+Eclipse Blockade
 Empyreal Bastion
+Empyreal Buckler
 Empyreal Bulwark
 Empyreal Heater
 Empyreal Heater
-Empyreal Pavise
+FeatherWall
+Fire Shield
 Fire Shield
 FirstLine
 FirstLine
 FirstLine
 FirstLine
+Flood Gate
+Flood Gate
+Flood Gate
+Flood Gate
+Flood Gate
+Flood Gate
+Flood Gate
+Flood Gate
+Flood Gate
+Flood Gate
+Flood Gate
+Flood Gate
+Flood Gate
+Flood Gate
+Flood Gate
+Flood Gate
+Flood Gate
+Flood Gate
+Flood Gate
+Flood Gate
+Flood Gate
 Flux Encasement
 Foundry
 Gamma Field
 Gargantuan Give and Take
 Gargantuan Give and Take
 Gargantuan Give and Take
+GhoulStop
+GhoulStop
+GhoulStop
+GhoulStop
+GhoulStop
+GhoulStop
+GhoulStop
+GhoulStop
+GhoulStop
+GhoulStop
+GhoulStop
+GhoulStop
+GhoulStop
+GhoulStop
+GhoulStop
+GhoulStop
 Gigantic Diamond Sheath
+Gigantic Misdirection
+Give and Take
+Give and Take
+Give and Take
 Guardian
+Hail Gate
+Hail Gate
+Hail Gate
+Hail Gate
+Hail Gate
+Hail Gate
 Hardened Rat Carapace
+Hell's Gate
 Hermes Quicksilver Shield
+Hurricane Gate
+Hurricane Gate
+Hurricane Gate
+Hurricane Gate
+Hurricane Gate
+Hurricane Gate
+Hydra Hide
 Jelly Skin
+Juju Embada
 LifelessStop
 LifelessStop
 LifelessStop
+Lion Armor
+Misdirection
+Misdirection
+Misdirection
+Monsoon Gate
+Monsoon Gate
+Monsoon Gate
+Monsoon Gate
+Monsoon Gate
+Monsoon Gate
+Monsoon Gate
+Monsoon Gate
+Monsoon Gate
+Monsoon Gate
+Monsoon Gate
+Monsoon Gate
+Monsoon Gate
+Monsoon Gate
+Monsoon Gate
+Monsoon Gate
+Monsoon Gate
+Monsoon Gate
+Monsoon Gate
+Monsoon Gate
 Oversized Misdirection
 Oversized Pink Envelope
-Paradox Shield
-Paradox Shield
 Photon Barricade
 Photon Barricade
 Pink Envelope
 Pretender Ares Shield
 Primal Lion Armor
 Protein Strand Armor
+Radiated Shell
+Radiated Shell
+Radiated Shell
 Sahvitra Krmikosa
 Sahvitra Krmikosa
 Sahvitra Krmikosa
@@ -1298,37 +1783,67 @@ Sahvitra Krmikosa
 Scopic Hermes Shield
 Slipstream
 Slipstream
-Slipstream
-Subversion
-Subversion
-Subversion
-Subversion
+Spiritstream
+Spiritstream
+Storm Gate
+Storm Gate
 Swabbies Mop
 Swabbies Mop
 The Emperor's Protector
+Thunder Gate
+Thunder Gate
+Thunder Gate
+Thunder Gate
+Thunder Gate
+Titan Shield
+Tornado Gate
+Tornado Gate
+Tornado Gate
+Tornado Gate
+Tornado Gate
+Tornado Gate
+Tornado Gate
+Tornado Gate
+Tornado Gate
+Tornado Gate
+Tornado Gate
+Tornado Gate
+Tornado Gate
 Umber Shield
 Umber Shield
 Umber Shield
 Umber Shield
+Undeadstop
+Undeadstop
+Undeadstop
+Undeadstop
+Undeadstop
+Undeadstop
+Undeadstop
+Undeadstop
+Undeadstop
+Undeadstop
 Undeadstop
 Undeadstop
 Undershirt
 Vanity Mirror
 Venusian Safeguard
-Venusian Safeguard
-Venusian Safeguard
-Venusian Safeguard
-Venusian Safeguard
-Venusian Safeguard
-Venusian Safeguard
-Venusian Safeguard
+Wenge Shield
 Wenge Shield
 White Prism
+ZombieStop
+ZombieStop
+ZombieStop
+ZombieStop
+ZombieStop
+ZombieStop
+ZombieStop
 Dark Freighter
 Domesticated Sahvitra
 Riftjumper
 Zebu Titan
 Adamantium Extractor
+Adamantium Extractor Blueprint
 Adamantium Sheet Smelting Schema
 Adamantiumized Projection Field Blueprint
 Adamantiumized Thruster Blueprint
@@ -1346,6 +1861,7 @@ Advanced Pirating Drone Blueprint
 Advanced Protection Drone Blueprint
 Advanced Team Outpost
 Aku Qa Blueprint
+Ambrosia Crest Blueprint
 Amped Zeus Bolt Blueprint
 Amped Zeus Energy Blueprint
 Amped Zeus Olympios Energy Blueprint
@@ -1361,6 +1877,7 @@ Antu Vrkkasamvita Blueprint
 Antu Zaktisamvita Blueprint
 Apollo Base Gear Blueprint Pack
 Apollo's Collector Blueprint
+Apprentice's Ward+ Blueprint
 Arcadian Crest Blueprint
 Ares Black Stallions Blueprint
 Ares Sapper Blueprint
@@ -1382,7 +1899,6 @@ Artemis Patrol Augmenter Blueprint
 Assault Behemoth+ Blueprint
 Astranomologica Augmenter Blueprint
 Athena+ Augmenter Blueprint
-Atoms and Bits Blueprint
 Avalon Energy Blueprint
 Avalon Laser Blueprint
 Avalon Protector Blueprint
@@ -1402,6 +1918,7 @@ Battle Sphere Blueprint
 Bellarmine's Mini Cathedral Blueprint
 Bhisaj Bhava Blueprint
 Bile Displacer Blueprint
+Biomechanical Fabrication Facility Blueprint
 Blazing Selenite Combat Controlbot Blueprint
 Bloodstained Ares Energy Blueprint
 Bloodstained Ares Radar Blueprint
@@ -1411,18 +1928,15 @@ Calcinator Blueprint
 Calypso+ Augmenter Blueprint
 Capital Fighter Bay II Blueprint
 Capital Fighter Bay III Blueprint
-Capital Fighter Bay V Blueprint
 Capital Fighter Bay VI Blueprint
 Capital Kalthi Envelope Device Blueprint
 Capital Lipo Driver Blueprint
 Captain Bling Drone Blueprint
 Cara Amzuchidara Blueprint
-Cara Aracaksan Blueprint
 Cara Hrday'ara Blueprint
 Cara Krmikos'ara Blueprint
 Cara Sur'ara Blueprint
 Cara Zuladur'ara Blueprint
-Celestial Defiler Blueprint
 Celestial Equator Shield Blueprint
 Celestial Heavy Firestream Blueprint
 Celestial Matrix Shield Blueprint
@@ -1435,11 +1949,12 @@ Celestial Sustaining Empowerment Platform Blueprint
 Celestial Tampering Drone Controller Blueprint
 Celestial Thruster Blueprint
 Celestial Tinkering Drone Controller Blueprint
-Celestial Trebuchet Blueprint
 Celestial Wither Blueprint
 Charging Ares War Horses Blueprint
 Chronos+ Augmenter Blueprint
 Cirdan's Proton Stream Blueprint
+Class 1 Clean Rooms Blueprint
+Combined Aspect of the Lion Tablet
 Combined Aspect of the Mastodon Tablet
 Combined Aspect of the Panther Tablet
 Combined Aspect of the Rhino Tablet
@@ -1448,6 +1963,7 @@ Compact Basic Colony Blueprint
 Conclusion Augmenter Blueprint
 Crystalline Station Hybrid Solar Panel Blueprint
 Cunning of Hermes+ Augmenter Blueprint
+Cygnus Augmenter Blueprint
 Dark Fighter Blueprint
 Dark Freighter Blueprint
 Dark Freighter+ Blueprint
@@ -1465,6 +1981,7 @@ Demented Marksman Augmenter Tablet
 Demented Monkey Augmenter Tablet
 Demented Racer Augmenter Tablet
 Demented Sardine Augmenter Tablet
+Depot Station Kit IX Blueprint
 Dhatri Bhisajdeva Blueprint
 Dhatri Devaniza Blueprint
 Dhatri Devazaktirasa Blueprint
@@ -1477,18 +1994,19 @@ Distilled Poseidon Energy Blueprint
 Distilled Poseidon Engine Blueprint
 Distilled Poseidon Shield Blueprint
 Distilled Poseidon Shield Transference Blueprint
+Divine Behemoth Blueprint
 Doomsday Bomb Blueprint
 Earthshaking Cannon Blueprint
 Earthshaking Onslaught Blueprint
 Electronized Combat Controlbot Blueprint
 Emperor's Behemoth Blueprint
-Empyreal Alloy Blueprint
-Empyreal Steel Blueprint
 Enhanced Badass Battle Scoop Blueprint
 Equaminizer Blueprint
 Equanimizer Blueprint
 Equanimizer+ Blueprint
+Equaray Blueprint
 Eridium Furnace Blueprint
+Eridium Transdim Extension Blueprint
 Exc. Aggravation Augmenter Condenser
 Exc. Agility Augmenter Condenser
 Exc. Docking Augmenter Condenser
@@ -1503,16 +2021,24 @@ Executioner's Combat Controlbot Blueprint
 Executive Conductor Blueprint
 Expert Admixium Blueprint
 Fine Tuned Angelic Vision Blueprint
+Fine Tuned Back of the Head Blueprint
 Fine Tuned Doomed Thruster Blueprint
 Fine Tuned Enseek Radar+ Blueprint
 Fine Tuned Fission Thrust Blueprint
+Fine Tuned Infinite Improbability Drive Blueprint
+Fine Tuned Inverto Radar Blueprint
 Fine Tuned Madman's Eyes Blueprint
+Fine Tuned Mercurian Pharos Blueprint
 Fine Tuned Moral Emphasis Blueprint
 Fine Tuned Purgatory Thrust Blueprint
+Fine Tuned Qua Vazuk Blueprint
 Fine Tuned Quiet Thrust Blueprint
 Fine Tuned Sonic Radar+ Blueprint
 Fine Tuned Striped Emphasis+ Blueprint
 Fine Tuned Titan Engine+ Blueprint
+Fine Tuned Titan Radar+ Blueprint
+Fine Tuned Tunnel Vision Blueprint
+Fine Tuned Venusian Motor Blueprint
 Fire of the Gods Blueprint
 Flaming Swingarm Catapult Blueprint
 Forge of the Gods Blueprint
@@ -1532,10 +2058,10 @@ Golden Station Kit VI Blueprint
 Good Augmenter Condenser Pack
 Grand Navigator's Augmenter Blueprint
 Great Gyro Gyro Scoop Blueprint
-Greener Augmenter Greenprint
 Grizzly Tackle Blueprint
 Harvester
 Harvesting Dynamo
+Haunted House
 Hawk Augmenter Blueprint
 Heavy Ares Sapper Blueprint
 Heavy Ares Shield Blueprint
@@ -1591,6 +2117,7 @@ Hyperdrive Squad Transwarp Blueprint
 Impenetrable Multifiring Combat Controlbot Blueprint
 Infinite Improbability Drive Blueprint
 Inverto Radar Blueprint
+Invigorating Aphrodite Augmenter Blueprint
 Invigorating Dionysis Augmenter Blueprint
 Irradiating Pulse Blueprint
 Isvasa Sattva Blueprint
@@ -1617,6 +2144,7 @@ Lunarian Destructor Shield Blueprint
 Lunarian Locator Blueprint
 Lunarian Ray Blueprint
 Lunarian Thruster Blueprint
+Lunarium Blueprint
 Lunarstream Blueprint
 Luscious North Blueprint
 Luscious West Blueprint
@@ -1647,7 +2175,6 @@ Mercurian Fighter Blueprint
 Mercurian MagCannon Blueprint
 Mercurian Pharos Blueprint
 Mercurian Pulse Gun Blueprint
-Mercurian Ramjet Blueprint
 Mercurian Zeal Blueprint
 Metal Drill
 Middling Admixium Blueprint
@@ -1660,8 +2187,11 @@ Mzungu Transdim Expansion Blueprint
 Nanite Ares Sapper Blueprint
 Nanite Ares Shield Blueprint
 Nanite Pretender Ares Energy Blueprint
+Navigator's Augmenter Blueprint
 Nemesis Pulse Cannon Blueprint
+Neutralizing Pulse Blueprint
 Neutron Emitter Blueprint
+Non Portable Surgeon Blueprint
 One Dozen Roses Augmenter Blueprint
 Oversized Gigo Laser Blueprint
 Panther Blueprint
@@ -1674,6 +2204,8 @@ Perilous Supportive Modifier Blueprint
 Phobos Blockade Blueprint
 Phoenix Blueprint
 Platform Augmentation Beta Blueprint
+Platform Augmentation Gamma Blueprint
+Polar Wrap Blueprint
 Portable Surgeon Drone Blueprint
 Poseidon Current Blueprint
 Poseidon Hippios Current Blueprint
@@ -1687,6 +2219,7 @@ Poseidon Shield Blueprint
 Poseidon Shield Transference Blueprint
 Poseidon Wave Blueprint
 Poseidon+ Augmenter Blueprint
+Poseidon, the Earthshaker Tablet
 Prawn Blueprint
 Pre-Fabricated Space Oat Hydroponics Project
 Pretender Ares Energy Blueprint
@@ -1727,6 +2260,7 @@ Rejuvinated Alien Heart Blueprint
 Rhea+ Augmenter Blueprint
 Rock Launcher Blueprint
 Rosmarinus Blueprint
+Rosmarinus+ Blueprint
 Rovert Nanobotics Facility Blueprint
 Rubicite Extractor Blueprint
 Samdita Sattva Blueprint
@@ -1744,6 +2278,7 @@ Selenite Drone Blueprint
 Selenite Energized Shield Blueprint
 Selenite Modulating Shield Blueprint
 Selenite Transwarp Blueprint
+Sidrat Station Extension Blueprint
 Siege Catapult Blueprint
 Singular Zeus Bolt Blueprint
 Singular Zeus Energy Blueprint
@@ -1751,8 +2286,10 @@ Singular Zeus Engine Blueprint
 Singular Zeus Radar Blueprint
 Singularity Sphere Blueprint
 Smashing Tusks Blueprint
+Solarian Drone Blueprint
 Solid Rock Augmenter Blueprint
 Space Oat Hydroponics Planetary Blueprint
+Space Rat Slaughterhouse
 Spectral Charger Blueprint
 Spirit of the Bear Blueprint
 Spirit of the Leopard Blueprint
@@ -1789,7 +2326,6 @@ Topaz Thorax Blueprint
 Trading Bay
 Trading Bay
 Twilight Blockade Blueprint
-Twisted Death Augmenter Blueprint
 Twisted Dual Thruster Blueprint
 Twisted Enraged Travel Field Projector Blueprint
 Twisted Eradicator Cloak Blueprint
@@ -1799,9 +2335,13 @@ Twisted Panel Blueprint
 Twisted Quadruple Thruster Blueprint
 Twisted Rage Resurgence Blueprint
 Twisted Wormhole Scoop Blueprint
+Two Dozen Roses Augmenter Blueprint
 Ult. Artillery Augmenter Fabrication Module
 Ultimate Skirmisher Combat Controlbot Blueprint
 Unclear Qi'Uka Blueprint
+Undead Metal Miners
+Undead Nuclear Waste Miners
+Undead Silicon Miners
 Unidyne Core Drain Blueprint
 Unidyne Core Dump Blueprint
 Urchin Grappler Blueprint
@@ -1832,23 +2372,82 @@ Zeus Research Module Blueprint
 Zeus Shield Blueprint
 Zeus+ Augmenter Blueprint
 ZigZagger Blueprint
+Corrupt Craving
+Corrupt Craving
+Corrupt Craving
+Corrupt Craving
+Depraved Desire
+Depraved Desire
+Depraved Desire
+Depraved Desire
+Depraved Desire
+Depraved Desire
+Depraved Desire
+Depraved Desire
+Depraved Desire
+Depraved Desire
+Depraved Desire
+Depraved Desire
+Depraved Desire
+Depraved Desire
 Drilling Beam
-Extendo Beam
-Extendo Beam
 GP Pro Pinpointer
 GP Pro Pinpointer
 Hitchhiker Gamma
+Malevolent Lasciviousness
+Profane Thirst
+Profane Thirst
+Profane Thirst
+Profane Thirst
+Profane Thirst
+Profane Thirst
+Profane Thirst
 Samdita Akarsanasarga
 Samdita Akarsanasarga
+Thrak'hra's Denial
 Ungodly Lust
+Vile Longing
 (Empty Weapon slot)
+Abstructor
+Abstructor
+Abstructor
 Adonis MagCannon
 Adonis Pulse Gun
 Ambrosia Pulse Gun
 Andaman Pulse Gun
 Annihilator Beam X
+Anti-Capital System Mk I
+Anti-Capital System Mk I
+Anti-Capital System Mk II
+Anti-Capital System Mk II
+Anti-Capital System Mk II
+Anti-Capital System Mk II
+Anti-Capital System Mk II
+Anti-Capital System Mk II
+Anti-Capital System Mk II
+Anti-Capital System Mk III
+Antimatter Driver
 Argonaut Pulse Gun
 Ayudhin Akrama
+Banana Jux
+Banana Jux
+Blue Bullets Gamma
+Blue Bullets Gamma
+Blue Bullets Gamma
+Blue Bullets Gamma
+Blue Bullets Gamma
+Burning Petals
+Burning Petals
+Burning Petals
+Burning Petals
+Burning Petals
+Burning Petals
+Burning Petals
+Burning Petals
+Burning Petals
+Burning Petals
+Burning Petals
+Burning Petals
 Capital Armageddon Laser Core
 Capital Armageddon Laser Core
 Capital Armageddon Laser Core
@@ -1860,42 +2459,156 @@ Capital Vortex Laser
 Cara Zuladura
 Carcinizer Claw
 Cardinal's Excommunicator
+Catapult
+Catapult
+Catapult
+Celestial Particle Cannon
 Condemned Immolation
 Corrupted Cyborg Incision
 Damaged Kalthi Scopic Blaster
 Damaged Kalthi Striker
 Damaged Kalthi Striker
+Dark Fist
+Dark Fist
+Dark Fist
 De-Puzzeler
+Death Warmed Over
+Death Warmed Over
+Death Warmed Over
+Death Warmed Over
+Death Warmed Over
+Death Warmed Over
+Death Warmed Over
+Death Warmed Over
+Death Warmed Over
+Death Warmed Over
+Death Warmed Over
+Death Warmed Over
 Defective Kalthi Planetary Demolisher
 Delayed Blast Hunleyite
+Demolishing Discharge
+Demolishing Discharge
+Demolishing Discharge
+Demolishing Discharge
 Dung Pellets
 Dung Pellets 2
 Dung Pellets 2
 Earthshaking Driver
+Earthshaking Driver
+Empyreal Breaker Cannon
 Empyreal Cascade
 Empyreal Heavy Driver
+Empyreal Incinerator
+Empyreal Incinerator
+Empyreal Solar Pulse
+Empyreal Transference
+Empyreal Transference
+Engineer Chain Gatling Transfer MK II
+Engineer Chain Gatling Transfer MK II
+Engineer Chain Gatling Transfer MK II
+Engineer Chain Gatling Transfer MK II
+Engineer Chain Gatling Transfer MK II
+Engineer Chain Gatling Transfer MK II
+Engineer Chain Gatling Transfer MK II
+Engineer Chain Gatling Transfer MK II
+Engineer Chain Gatling Transfer MK II
+Engineer Chain Gatling Transfer MK II
+Engineer Chain Gatling Transfer MK II
+Engineer Chain Gatling Transfer MK II
+Engineer Chain Gatling Transfer MK II
+Engineer Chain Gatling Transfer MK II
+Engineer Chain Gatling Transfer MK III
+Engineer Chain Gatling Transfer MK III
+Engineer Chain Gatling Transfer MK III
+Equalazer
+Equalazer
+Ethereal Laser II
+Ethereal Laser III
+Ethereal Laser III
+Ethereal Laser III
+Ethereal Laser III
+Ethereal Laser III
+Ethereal Laser U
+Excommunicator
+Excommunicator
+Excommunicator
 Faulty Hermes Fire Starter
 Faulty Hermes Fire Starter
 Faulty Kalthi Fire
 Fist of Light
 Fleeting Strikes
-Gigantic Mining Rocket
+Gigantic Catapult
+Gigo Laser
+Gigo Laser
+Glue Gun
+Glue Gun
+Glue Sprayer
+Glue Sprayer
 Golden Thorax
 Great Immolation
 Great Immolation
+Great Immolation
+Great Immolation
+Great Immolation
+Great Immolation
+Great Immolation
+Great Immolation
+Great Immolation
+Great Immolation
+Great Immolation
+Great Immolation
+Great Immolation
+Great Immolation
+Great Immolation
+Great Immolation
 Greater Vortex Laser
+Greater Vortex Laser
+Greater Vortex Laser
+Greater Vortex Laser
+Greater Vortex Laser
+Greater Vortex Laser
+Greater Vortex Laser
+Greater Vortex Laser
+Greater Vortex Laser
+Greater Vortex Laser
+Greater Vortex Laser
+Greater Vortex Laser
+Greater Vortex Laser
+Greater Vortex Laser
+Greater Vortex Laser
+Gremconjuror
+Gremconjuror
+Gremconjuror
+Gremconjuror
+Gremconjuror
+Gremconjuror
+Gremconjuror
+Gremconjuror
+Gremconjuror
+Gremconjuror
+Gremconjuror
+Greminvoker
 Hairsprayer
 Healing Burst V
+Heavenly Laser
 Heavy Laser
 Heavy Tracking Laser
 Hell Fire
-Hell Fire
-Hell Fire
+Hole Driller+
+Hole Driller+
 Hot Glue Sprayer
 Hot Glue Sprayer
 Huge Tracking Laser
+Impulse
+Impulse
+Impulse
+Impulse
+Impulse
+Impulse
 Incineration
 Incineration Rocket
+Incineration
+Incineration
 Incineration
 Incineration
 Incineration
@@ -1905,13 +2618,45 @@ Incineration
 Invertoblast
 Ion Peashooter
 Lacerating Petals
+Lacerating Petals
+Lacerating Petals
+Lacerating Petals
+Lacerating Petals
+Lacerating Petals
+Lacerating Petals
+Lacerating Petals
+Lacerating Petals
+Lacerating Petals
+Lacerating Petals
+Lacerating Petals
+Lacerating Petals
+Lacerating Petals
+Light of Peace
+Light of Peace
+Lion Incinerator
 Lion Scratch
 Lion Scratch
 Lion Scratch
-Lion V2 Rocket
+Lion V3 Rocket
+Liposuction
+Liposuction
+Liposuction
+Liposuction
+Liposuction
+Lobectomy Laser
 MagCannon
+MagCannon IX+
 MagCannon Turret+
+MagCannon VIII
+MagCannon VIII
 MagCannon VIII+
+MagCannon VIII+
+MagCannon VIII+
+Metal Decapitator+
+Metal Decapitator+
+Metal Decapitator+
+Metal Decapitator+
+Metal Decapitator+
 Micro Mining Rocket
 Mining Laser
 Mining Laser II
@@ -1922,16 +2667,32 @@ Morgan's Explosive Pulse
 Morgan's Explosive Pulse
 Morgan's Explosive Pulse
 Mzungu Pulse Shotgun
+Neutralizing Discharge
+Neutron Bomb
 Neutron Bomb
 Neutron Laser III
+Neutronia
 Out of Phase
 Out of Phase
 Out of Phase
-Out of Phase
+Overdone Liposuction
+Overdone Liposuction
+Overdone Liposuction
+Overdone Liposuction
+Oversized Catapult
+Oversized Catapult
+Oversized Catapult
+Oversized Gigo Laser
 Oversized Mining Rocket
 Oversized Mining Rocket
 Paint Abuser
+Panther Fang
 Plum Jux
+Point Defense Delta
+Point Defense Epsilon
+Point Defense Epsilon
+Point Defense Epsilon
+Point Defense Epsilon
 Point Defense Epsilon
 Point Defense Epsilon
 Point Defense Epsilon
@@ -1940,16 +2701,31 @@ Point Defense Xray
 Point Defense Xray
 Point Defense Zeta
 Primal Panther Fangs
+Primal Panther Fangs
+Primal Panther Fangs
 Primal Rhino Cannon
 Primal Rhino Cannon
-Primal Rhino Ray
-Primal Zebra Hooves Torpedoe
 Prognosticator Cylinder
+Pulse Gun
 Pulse Gun II
 Pulse Gun II
 Pulse Gun III
 Pulse Shotgun
-Rinduan Missilecannon
+Reach of Prometheus
+Reach of Prometheus
+Reach of Prometheus
+Reach of Prometheus
+Reach of Prometheus
+Reach of Prometheus
+Reach of Prometheus
+Reach of Prometheus
+Reach of Prometheus
+Reach of Prometheus
+Reach of Prometheus
+Reach of Prometheus
+Reach of Prometheus
+Reach of Prometheus
+Red Bullets Alpha
 Sawed Off+
 Sawed Off+
 Sawed Off+
@@ -1965,23 +2741,38 @@ Silver Thorax
 Silver Thorax
 Smashing Shiv
 Smashing Shiv
+Solarian Pulverizer
+Sterile Cannon
 Suicidal Tendency
+Super Duper Ice Sludger
+Super Duper Ice Sludger
+Swabbies Dirk
 Swabbies Musket
 Swabbies Musket
 Swabbies Musket
 Swabbies Musket
 Swabbies Musket
 Swabbies Musket
+Sweeney T's Razor
+Sweeney T's Razor
 Titan Laser
 Titan Laser+
 Titan MagCannon
 Titan Pulse Gun
+Titanium Shredder
+Titanium Shredder+
+Toomuch Liposuction
 Torpedo
 Torpedo II
 Torpedo III
 Trident Prongs
 Ur Pulsegun
 Vazaha Invertoblast
+Venusian Jackhammer
+Venusian Pulse Gun
+Venusian Pulse Gun
+Venusian Pulse Gun
+Venusian Ray
 Vervaardiger EM-U
 Voltage Laser
 Voltage Laser

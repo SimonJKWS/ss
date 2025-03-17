@@ -792,6 +792,20 @@ namespace ssbot_6_cs
             }
         }
 
+        private void btnAllAiFCBot_Click(object sender, EventArgs e)
+        {
+            lock (Program.bots)
+            {
+                foreach (var bot in Program.bots)
+                {
+                    bot.SetAI<AI_DG>(true);
+                    bot.SetCombatAI<CombatAI_FC>();
+                    bot.Log("FC Bot");
+                }
+            }
+            Program.Log("Set all bots to AI_DG with CombatAI_FC");
+        }
+
         private void button11_Click(object sender, EventArgs e)
         {
             if (addBotInstance == null || addBotInstance.IsDisposed)

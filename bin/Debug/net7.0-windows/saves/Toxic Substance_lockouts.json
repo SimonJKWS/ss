@@ -1,48 +1,18 @@
 {
   "list": [
     {
-      "lockoutGalaxy": "DG Auriga 0.48B",
-      "lockoutStart": 1691096120449,
-      "lockoutTime": 29082000
-    },
-    {
-      "lockoutGalaxy": "DG Brainchild 0.36A",
-      "lockoutStart": 1691096747419,
-      "lockoutTime": 28455000
-    },
-    {
-      "lockoutGalaxy": "DG Zarss 0.31",
-      "lockoutStart": 1691097333643,
-      "lockoutTime": 27869000
-    },
-    {
-      "lockoutGalaxy": "DG Edmondson 0.371",
-      "lockoutStart": 1691099909453,
+      "lockoutGalaxy": "DG Duzakh 0.140A",
+      "lockoutStart": 1742066941990,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Edmondson 10.371",
-      "lockoutStart": 1691099912926,
+      "lockoutGalaxy": "DG Duzakh 3.140A",
+      "lockoutStart": 1742066976683,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Lem 0.323A",
-      "lockoutStart": 1691102911711,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Lem 6.323A",
-      "lockoutStart": 1691102948241,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Lem 0.323B",
-      "lockoutStart": 1691103068175,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Lem 2.323B",
-      "lockoutStart": 1691103072198,
+      "lockoutGalaxy": "DG Duzakh 8.140",
+      "lockoutStart": 1742066976765,
       "lockoutTime": 3600000
     }
   ]

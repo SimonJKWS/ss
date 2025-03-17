@@ -74,6 +74,7 @@ namespace ssbot_6_cs {
         public static readonly string[] ShieldRegenTweakGenNames = new string[] { "Super Shield Service", "Shield Salvation Device" };
         public static readonly string[] AfterburnerTweakGenNames = new string[] { "Oilheart's Best Supersonic Afterburner" };
         public static readonly string[] ElecTractors = new string[] { "Twisted Energizing Beam", "Zeus' Energizing Beam" };
+        public static readonly string[] Scoops = new string[] { "Twisted Vortex Scoop" };
         public static readonly string[] PullTractors = new string[] { "Flaming Snow Reign" };
         public static readonly string[] MissileNames = new string[] { "Visphotakapad Ksaravis'ayu", "Ksaravis'ayu", "Large MIRV Rocket", "Large Paxian Missile", "Medium Paxian Missile", "Large Disintergrator Missile" };
         public static readonly string[] MissileCrateNames = new string[] { "Visphotakapad Ksaravis'ayu Pod", "Ksaravis'ayu Pod", "Ammo Crate - Large MIRV Rocket", "Ammo Crate - Large Paxian Missile", "Ammo Crate - Medium Paxian Missile", "Ammo Crate - Large Disintergrator Missile" };
@@ -118,11 +119,13 @@ namespace ssbot_6_cs {
             UnhookWindowsHookEx(_hookId);
         }
 
-        public static void Log(string str) {
+        public static void Log(string str)
+        {
             ThreadHelperClass.AppendText(BotWindow.instance, BotWindow.instance?.consoleText, str + "\r\n");
             ThreadHelperClass.ScrollToCaret(BotWindow.instance, BotWindow.instance?.consoleText);
         }
-        public static void LogError(string str, bool stackTrace = true) {
+        public static void LogError(string str, bool stackTrace = true)
+        {
             var text = $"{str}\r\n";
             // Get stacktrace line
             //if(stackTrace) {
@@ -132,8 +135,24 @@ namespace ssbot_6_cs {
             ThreadHelperClass.AppendText(BotWindow.instance, BotWindow.instance?.consoleText, text, Color.Red);
             ThreadHelperClass.ScrollToCaret(BotWindow.instance, BotWindow.instance?.consoleText);
         }
-        public static void LogSpecial(string str) {
+        public static void LogSpecial(string str)
+        {
             ThreadHelperClass.AppendText(BotWindow.instance, BotWindow.instance?.consoleText, $"{str}\r\n", Color.LightBlue);
+            ThreadHelperClass.ScrollToCaret(BotWindow.instance, BotWindow.instance?.consoleText);
+        }
+        public static void LogBlue(string str)
+        {
+            ThreadHelperClass.AppendText(BotWindow.instance, BotWindow.instance?.consoleText, str + "\r\n", Color.LightBlue);
+            ThreadHelperClass.ScrollToCaret(BotWindow.instance, BotWindow.instance?.consoleText);
+        }
+        public static void LogRed(string str)
+        {
+            ThreadHelperClass.AppendText(BotWindow.instance, BotWindow.instance?.consoleText, str + "\r\n", Color.OrangeRed);
+            ThreadHelperClass.ScrollToCaret(BotWindow.instance, BotWindow.instance?.consoleText);
+        }
+        public static void LogPurple(string str)
+        {
+            ThreadHelperClass.AppendText(BotWindow.instance, BotWindow.instance?.consoleText, str + "\r\n", Color.Purple);
             ThreadHelperClass.ScrollToCaret(BotWindow.instance, BotWindow.instance?.consoleText);
         }
         public static void LogException(Exception e) {
@@ -336,6 +355,8 @@ namespace ssbot_6_cs {
                 file.Close();
             }
         }
+
+
 
         public static void LoadData() {
             // Get game executable path

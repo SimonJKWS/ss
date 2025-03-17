@@ -6,6 +6,14 @@ using System.Runtime.InteropServices;
 
 namespace ssbot_6_cs {
     internal class BotInstance {
+
+        public Inventory inventory; // Each bot now has its own inventory instance
+
+        public BotInstance()
+        {
+            inventory = new Inventory(this); // Create a new inventory instance for this bot
+        }
+
         public override string ToString() {
             return name + ((playerEntity != null) ? " " + playerEntity?.name : "");
         }
@@ -115,9 +123,6 @@ namespace ssbot_6_cs {
         public string insideDungeon = "";
         public bool tractorUsedThisFrame;
         public bool weaponUsedThisFrame;
-
-        public Inventory inventory = new();
-
         public GalaxyPath? currentPath;
         public bool hasWarp4 = true;
         public bool isp2p = true;
@@ -309,9 +314,13 @@ namespace ssbot_6_cs {
             lockToPosition = playerEntity.position;
         }
 
-        public void Log(string msg) => Program.Log($"[{name}] {msg}");
-        public void LogError(string msg, bool stackTrace = true) => Program.LogError($"[{name}] {msg}", stackTrace);
-        public void LogSpecial(string msg) => Program.LogSpecial($"[{name}] {msg}");
+        public void Log(string msg) => Program.Log($"[{playerEntity.name}] {msg}");
+        public void LogBlue(string msg) => Program.LogBlue($"[{playerEntity.name}] {msg}");
+        public void LogYellow(string msg) => Program.LogBlue($"[{playerEntity.name}] {msg}");
+        public void LogPurple(string msg) => Program.LogBlue($"[{playerEntity.name}] {msg}");
+
+        public void LogError(string msg, bool stackTrace = true) => Program.LogError($"[{playerEntity.name}] {msg}", stackTrace);
+        public void LogSpecial(string msg) => Program.LogSpecial($"[{playerEntity.name}] {msg}");
         #endregion
         #region ===== Events
         public event System.Action? onSystemChanged;
@@ -435,6 +444,13 @@ namespace ssbot_6_cs {
             uint id = GetSelectedTargetID();
             if(id == 0xFFFF) return null;
             return entityList.GetEntityByID(id);
+        }
+        public int GetDeployedFighters()
+        {
+        return entityList.allEntities
+                    .Count(entity => entity.name != null 
+                      && Program.FighterNames.Contains(entity.name) 
+                      && entity.teamname == playerEntity.teamname); // Ensures it's the bot's own fighter
         }
         public int GetCurrentSystemID() {
             return memory.Read<int>(memory.currentSystemID.finalAddress);
@@ -659,10 +675,23 @@ namespace ssbot_6_cs {
                     var torchItem = inventory.GetItem(torchNamesCopy);
                     if (torchItem != null)
                     {
-                        inventory.UseItem(torchItem);
-                        memory.Write(0, memory.selectedTarget1.finalAddress);
-                        memory.Write(0, memory.selectedTarget2.finalAddress);
-                        Shoot(true);
+                        var selectedWeapon = GetSelectedWeaponName(); // Check currently selected weapon
+
+                        if (selectedWeapon != torchItem.name) // Only switch if incorrect weapon is selected
+                        {
+                            inventory.UseWeapon(torchItem);
+                            memory.Write(0, memory.selectedTarget1.finalAddress);
+                            memory.Write(0, memory.selectedTarget2.finalAddress);
+                            Shoot(true);
+                            //LogAction($"[DEBUG] Using Speed-Up Weapon: {torchItem.name}");
+                        }
+                        else
+                        {
+                            memory.Write(0, memory.selectedTarget1.finalAddress);
+                            memory.Write(0, memory.selectedTarget2.finalAddress);
+                            Shoot(true);
+                            //LogAction($"[DEBUG] Speed-Up Weapon '{torchItem.name}' is already selected.");
+                        }
                     }
                 }
             }
@@ -1508,6 +1537,7 @@ namespace ssbot_6_cs {
 
         private long entityListUpdateCooldown;
         internal Inventory.Item? selectedWeaponName;
+        private long lastUpdateTime = Program.time;
 
         public void Update() {
             while(running) {
@@ -1564,8 +1594,7 @@ namespace ssbot_6_cs {
                         UpdateLabel();
                         Thread.Sleep(50);
                         continue;
-                    }
-
+                    }                    
                     // Reset frame states
                     tractorUsedThisFrame = false;
                     weaponUsedThisFrame = false;
@@ -1602,7 +1631,6 @@ namespace ssbot_6_cs {
                             LogSpecial("Detected admins: " + string.Join(", ", admins.Select(a => a.name)));
                         }
                     }
-
                     // Handle system change
                     var sysName = GetCurrentSystemName();
                     if(sysName != lastLocationName) {
@@ -1629,40 +1657,6 @@ namespace ssbot_6_cs {
                         LogAction("Dead");
                         UpdateLabel();
                         ai?.Update();
-                        Thread.Sleep(50);
-                        continue;
-                    }
-
-                    // Shield tweak
-                    if(!IsDocked()) {
-                        if(shieldPercent < 0.8f) {
-                            var regenTweak = inventory.GetItem(Program.ShieldRegenTweakGenNames);
-                            if(regenTweak != null) inventory.UseItem(regenTweak);
-                        }
-                    }
-
-                    // Scoop drones
-                    if(scoopDrones && playerEntity != null) {
-                        LogAction("Scooping drones");
-                        var ownDrones = entityList.GetOwnTempDrones();
-                        if(ownDrones.Count == 0) scoopDrones = false;
-                        else {
-                            var nearest = entityList.GetNearest(ownDrones, playerEntity.position, 9999999);
-                            if(nearest != null) {
-                                var dist = Vector2.Distance(nearest.position, playerEntity.position);
-                                if(dist < playerEntity.size / 2 || dist < 50) {
-                                    SelectTarget(ref nearest, true);
-                                    Scoop();
-                                    StopShip();
-                                } else {
-                                    var direction = (nearest.position - playerEntity.position).normalized;
-                                    Autopilot(nearest.position + direction * playerEntity.size * 2);
-                                    TryUseSpeedUp(nearest);
-                                }
-                            } else {
-                                LogAction("wtf failed to find drone");
-                            }
-                        }
                         Thread.Sleep(50);
                         continue;
                     }
@@ -1730,9 +1724,11 @@ namespace ssbot_6_cs {
                     stopwatch.Stop();
                     UpdateLabel($"{stopwatch.ElapsedMilliseconds}ms");
                     Thread.Sleep(20);
-                } catch(System.Exception e) {
+                } 
+                catch(System.Exception e) {
                     Program.LogException(e);
                 }
+
             }
             hasExited = true;
             CloseHandle(hProcess);

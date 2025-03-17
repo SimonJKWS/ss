@@ -1,248 +1,228 @@
 {
   "list": [
     {
-      "lockoutGalaxy": "DG Chaucer 0.288B",
-      "lockoutStart": 1741971533732,
+      "lockoutGalaxy": "DG Languid 0.42B",
+      "lockoutStart": 1742066083720,
+      "lockoutTime": 467118000
+    },
+    {
+      "lockoutGalaxy": "DG Languid 3.42B",
+      "lockoutStart": 1742066083721,
+      "lockoutTime": 467118000000
+    },
+    {
+      "lockoutGalaxy": "DG Dona 0.225",
+      "lockoutStart": 1742189500751,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Chaucer 2.288B",
-      "lockoutStart": 1741971560322,
+      "lockoutGalaxy": "DG Dona 6.225",
+      "lockoutStart": 1742189501336,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Chaucer 0.288A",
-      "lockoutStart": 1741971625548,
+      "lockoutGalaxy": "DG Choctaw 0.144",
+      "lockoutStart": 1742189876527,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Chaucer 2.288A",
-      "lockoutStart": 1741971628919,
+      "lockoutGalaxy": "DG Choctaw 10.144",
+      "lockoutStart": 1742189884701,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Chaucer 9.288",
-      "lockoutStart": 1741971628956,
+      "lockoutGalaxy": "DG Duzakh 0.196B",
+      "lockoutStart": 1742190071933,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Mexico Way 0.222B",
-      "lockoutStart": 1741971777704,
+      "lockoutGalaxy": "DG Duzakh 3.196B",
+      "lockoutStart": 1742190079930,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Mexico Way 3.222B",
-      "lockoutStart": 1741971789350,
+      "lockoutGalaxy": "DG Duzakh 0.196A",
+      "lockoutStart": 1742190176500,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Mexico Way 0.222A",
-      "lockoutStart": 1741971930742,
+      "lockoutGalaxy": "DG Duzakh 3.196A",
+      "lockoutStart": 1742190185272,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Mexico Way 4.222A",
-      "lockoutStart": 1741971934297,
+      "lockoutGalaxy": "DG Duzakh 8.196",
+      "lockoutStart": 1742190185283,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Mexico Way 10.222",
-      "lockoutStart": 1741971934305,
+      "lockoutGalaxy": "DG Duzakh 0.408B",
+      "lockoutStart": 1742190382320,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Dead Doornail 0.306C",
-      "lockoutStart": 1741972064346,
+      "lockoutGalaxy": "DG Duzakh 2.408B",
+      "lockoutStart": 1742190386909,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Dead Doornail 2.306C",
-      "lockoutStart": 1741972070946,
+      "lockoutGalaxy": "DG Duzakh 0.408A",
+      "lockoutStart": 1742190463203,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Dead Doornail 11.306",
-      "lockoutStart": 1741972070960,
+      "lockoutGalaxy": "DG Duzakh 2.408A",
+      "lockoutStart": 1742190470077,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Dead Doornail 0.477",
-      "lockoutStart": 1741972233776,
+      "lockoutGalaxy": "DG Duzakh 9.408",
+      "lockoutStart": 1742190470089,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Dead Doornail 5.477",
-      "lockoutStart": 1741972238189,
+      "lockoutGalaxy": "DG Anomalous 0.202",
+      "lockoutStart": 1742190657045,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Cantrel 0.543",
-      "lockoutStart": 1741972402506,
+      "lockoutGalaxy": "DG Anomalous 4.202",
+      "lockoutStart": 1742190669917,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Cantrel 5.543",
-      "lockoutStart": 1741972407193,
+      "lockoutGalaxy": "DG Westley 0.473",
+      "lockoutStart": 1742190945837,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Libero 0.181A",
-      "lockoutStart": 1741972596291,
+      "lockoutGalaxy": "DG Westley 8.473",
+      "lockoutStart": 1742190946654,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Libero 4.181A",
-      "lockoutStart": 1741972606249,
+      "lockoutGalaxy": "DG Chandler 0.226B",
+      "lockoutStart": 1742191190023,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Libero 0.181B",
-      "lockoutStart": 1741972689540,
+      "lockoutGalaxy": "DG Chandler 3.226B",
+      "lockoutStart": 1742191196320,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Libero 3.181B",
-      "lockoutStart": 1741972703110,
+      "lockoutGalaxy": "DG Chandler 0.226A",
+      "lockoutStart": 1742191307397,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Libero 10.181",
-      "lockoutStart": 1741972703122,
+      "lockoutGalaxy": "DG Chandler 3.226A",
+      "lockoutStart": 1742191326282,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Libero 0.311A",
-      "lockoutStart": 1741972969929,
-      "lockoutTime": 3519000
-    },
-    {
-      "lockoutGalaxy": "DG Libero 4.311B",
-      "lockoutStart": 1741972941731,
+      "lockoutGalaxy": "DG Chandler 11.226",
+      "lockoutStart": 1742191326308,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Libero 2.311A",
-      "lockoutStart": 1741972969931,
-      "lockoutTime": 3519000000
-    },
-    {
-      "lockoutGalaxy": "DG Libero 10.311",
-      "lockoutStart": 1741972970603,
+      "lockoutGalaxy": "DG Varcar 0.207B",
+      "lockoutStart": 1742191538520,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Incarcerus 0.262B",
-      "lockoutStart": 1741973128900,
+      "lockoutGalaxy": "DG Varcar 5.207B",
+      "lockoutStart": 1742191547329,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Incarcerus 2.262A",
-      "lockoutStart": 1741973156432,
+      "lockoutGalaxy": "DG Varcar 0.207A",
+      "lockoutStart": 1742191739369,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Incarcerus 6.262",
-      "lockoutStart": 1741973163632,
+      "lockoutGalaxy": "DG Varcar 5.207A",
+      "lockoutStart": 1742191740739,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG adum 0.370",
-      "lockoutStart": 1741973364913,
+      "lockoutGalaxy": "DG Varcar 12.207",
+      "lockoutStart": 1742191740774,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG adum 5.370",
-      "lockoutStart": 1741973373406,
+      "lockoutGalaxy": "DG Varcar 0.397",
+      "lockoutStart": 1742191886706,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG adum 0.387",
-      "lockoutStart": 1741973532720,
+      "lockoutGalaxy": "DG Varcar 3.397",
+      "lockoutStart": 1742191910103,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG adum 5.387",
-      "lockoutStart": 1741973546523,
+      "lockoutGalaxy": "DG Sesefras Magna 0.489A",
+      "lockoutStart": 1742192056555,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Equuleus 0.366",
-      "lockoutStart": 1741973680734,
+      "lockoutGalaxy": "DG Sesefras Magna 3.489A",
+      "lockoutStart": 1742192063314,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Equuleus 3.366",
-      "lockoutStart": 1741973707198,
+      "lockoutGalaxy": "DG Sesefras Magna 0.489B",
+      "lockoutStart": 1742192185159,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Equuleus 0.435",
-      "lockoutStart": 1741973788909,
+      "lockoutGalaxy": "DG Sesefras Magna 3.489B",
+      "lockoutStart": 1742192191985,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Equuleus 3.435",
-      "lockoutStart": 1741973805924,
+      "lockoutGalaxy": "DG Sesefras Magna 8.489",
+      "lockoutStart": 1742192192021,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Mundorn 0.419A",
-      "lockoutStart": 1741973926423,
+      "lockoutGalaxy": "DG Sham 0.208",
+      "lockoutStart": 1742192474753,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Mundorn 2.419A",
-      "lockoutStart": 1741973926579,
+      "lockoutGalaxy": "DG Sham 8.208",
+      "lockoutStart": 1742192488677,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Mundorn 0.419B",
-      "lockoutStart": 1741974034553,
+      "lockoutGalaxy": "DG Pavo 0.528",
+      "lockoutStart": 1742192686423,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Mundorn 5.419B",
-      "lockoutStart": 1741974045197,
+      "lockoutGalaxy": "DG Pavo 7.528",
+      "lockoutStart": 1742192694553,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Mundorn 10.419",
-      "lockoutStart": 1741974045207,
+      "lockoutGalaxy": "DG Hulgo 0.523A",
+      "lockoutStart": 1742192901219,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Tightrope 0.141",
-      "lockoutStart": 1741974237479,
+      "lockoutGalaxy": "DG Hulgo 3.523A",
+      "lockoutStart": 1742192928000,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Tightrope 5.141",
-      "lockoutStart": 1741974241281,
+      "lockoutGalaxy": "DG Hulgo 0.523B",
+      "lockoutStart": 1742193036189,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Belkor 0.237",
-      "lockoutStart": 1741974385098,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Belkor 3.237",
-      "lockoutStart": 1741974398048,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Belkor 0.369",
-      "lockoutStart": 1741974569799,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Mebsuta 0.494B",
-      "lockoutStart": 1741974766355,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Mebsuta 2.494B",
-      "lockoutStart": 1741974792628,
+      "lockoutGalaxy": "DG Hulgo 2.523B",
+      "lockoutStart": 1742193043504,
       "lockoutTime": 3600000
     }
   ]

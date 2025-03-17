@@ -169,7 +169,7 @@ namespace ssbot_6_cs {
         }
 
         private void Bot_onSystemChangedAndLoaded() {
-            if (currentLocation.name != lastGalaxyVisited)
+            if (currentLocation.name != lastGalaxyVisited && !bot.dumpLoots)
             {
                 lastGalaxyVisited = currentLocation.name;
                 galaxyEnterTime = DateTime.UtcNow;
@@ -313,6 +313,12 @@ namespace ssbot_6_cs {
                 ScoopLoot(5000, out var moved, true);
                 var a = bot.combatai.Update(!moved, !moved, out moved);
                 if(!moved) bot.StopShip();
+                var regenTweak = bot.inventory.GetItem(Program.ShieldRegenTweakGenNames);
+
+                if (regenTweak != null && !bot.inventory.IsItemOnCooldown(regenTweak.name))
+                {
+                    bot.inventory.UseItem(regenTweak);
+                }
                 return;
             }
 
@@ -325,8 +331,8 @@ namespace ssbot_6_cs {
                 }
                 if (!combatAura.isEquipped)
                 {
-                    bot.inventory.UseItem(combatAura);
-                    Thread.Sleep(200); // Allow status update
+                    bot!.SendKey('6');
+                    Thread.Sleep(300);
                     // If the aura is still not equipped, then UseItem() is toggling it
                     if (!combatAura.isEquipped)
                     {
@@ -344,8 +350,8 @@ namespace ssbot_6_cs {
                 }
                 if (!TravelAura.isEquipped)
                 {
-                    bot.inventory.UseItem(TravelAura);
-                    Thread.Sleep(200); // Allow status update
+                    bot!.SendKey('7');
+                    Thread.Sleep(300);// Allow status update
                     // If the aura is still not equipped, then UseItem() is toggling it
                     if (!TravelAura.isEquipped)
                     {
@@ -354,13 +360,16 @@ namespace ssbot_6_cs {
                 }
             }
 
-
-
             if (bot.shieldPercent < 0.9f)
             {
                 var regenTweak = bot.inventory.GetItem(Program.ShieldRegenTweakGenNames);
-                if (regenTweak != null) bot.inventory.UseItem(regenTweak);
+
+                if (regenTweak != null && !bot.inventory.IsItemOnCooldown(regenTweak.name))
+                {
+                    bot.inventory.UseItem(regenTweak);
+                }
             }
+
 
             if (IsBotIdle())
             {
@@ -523,7 +532,7 @@ namespace ssbot_6_cs {
                 bot.combatai.Update(false, false, out var _);
                 bot.TryUseSpeedUp(targetWormhole);
                 if(!moved) bot.Autopilot(ref targetWormhole);
-                if(Vector2.Distance(player.position, targetWormhole.position) < MathF.Max(200, player.size)) hasReachedNextGate = true;
+                if(Vector2.Distance(player.position, targetWormhole.position) < MathF.Max(200, player.size / 2 )) hasReachedNextGate = true;
                 return;
             } else {
                 var shipRange = UniverseMap.GetDungeonDepthLevel(currentLocation.name) == 0 ? 10000 : 2000;

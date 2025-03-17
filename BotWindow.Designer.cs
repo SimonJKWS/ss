@@ -56,6 +56,7 @@ namespace ssbot_6_cs
         private Button UpdateMCButton;
         private Button ReturnAndPauseButton;
         private Button OpenFolderButton;
+        private Button QuickSetFCBotButton;
 
         // Commands Tab Buttons
         private Button btnCommandAPToLeader;
@@ -121,6 +122,7 @@ namespace ssbot_6_cs
             UpdateMCButton = new Button();
             PauseAllButton = new Button();
             ReturnAndPauseButton = new Button();
+            QuickSetFCBotButton = new Button();
             ClearConsoleButton = new Button();
             ResumeAllButton = new Button();
             OpenFolderButton = new Button();
@@ -278,6 +280,20 @@ namespace ssbot_6_cs
             toolTip.SetToolTip(ReturnAndPauseButton, "Return all bots home and pause");
             ReturnAndPauseButton.UseVisualStyleBackColor = false;
             ReturnAndPauseButton.Click += button24_Click;
+            // 
+            // QuickSetFCBotButton
+            // 
+            QuickSetFCBotButton.BackColor = Color.FromArgb(70, 70, 70);
+            QuickSetFCBotButton.FlatStyle = FlatStyle.Flat;
+            QuickSetFCBotButton.ForeColor = Color.White;
+            QuickSetFCBotButton.Location = new Point(821, 541);
+            QuickSetFCBotButton.Name = "QuickSetFCBotButton";
+            QuickSetFCBotButton.Size = new Size(99, 30);
+            QuickSetFCBotButton.TabIndex = 8;
+            QuickSetFCBotButton.Text = "FC BOT";
+            toolTip.SetToolTip(QuickSetFCBotButton, "Set all bots to AI_DG with CombatAI_FC");
+            QuickSetFCBotButton.UseVisualStyleBackColor = false;
+            QuickSetFCBotButton.Click += btnAllAiFCBot_Click;
             // 
             // ClearConsoleButton
             // 
@@ -1033,6 +1049,7 @@ namespace ssbot_6_cs
             AutoSizeMode = AutoSizeMode.GrowAndShrink;
             BackColor = Color.FromArgb(45, 45, 48);
             ClientSize = new Size(1200, 680);
+            Controls.Add(QuickSetFCBotButton);
             Controls.Add(OpenCommandsButton);
             Controls.Add(ConsoleLabel);
             Controls.Add(QuickSetAssistButton);

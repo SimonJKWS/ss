@@ -36,6 +36,7 @@ namespace ssbot_6_cs {
                 }
                 return long.MaxValue;
             }
+            private static int attemptsForCurrentItem = 0;
         }
         public class ShopData {
             public string itemName = "";
@@ -124,6 +125,7 @@ namespace ssbot_6_cs {
 
                 if(line.Contains("Cheapest locations")) {
                     inCheapestLocations = true;
+
                 } else if(line.Contains("Most profitable locations")) {
                     inMostProfitableLocations = true;
                 } else if(inCheapestLocations) {
@@ -215,6 +217,7 @@ namespace ssbot_6_cs {
         private static string lastAction = "";
         private static BotInstance? lastBot = null;
         private static long startTime;
+        private static int attemptsForCurrentItem = 0;
         public static async void UpdateMCPrices(BotInstance bot) {
             bot.LogAction(lastAction);
             if(mtx || HasFinished) return;
@@ -280,15 +283,36 @@ namespace ssbot_6_cs {
             // Update black box data
             blackBoxText.Read(bot.memory, blackBoxText.address);
             // Get first line from blackboxtext, see if it's the item we want
+            // Get first line from blackboxtext, see if it's the item we want
             var thisItemName = blackBoxText.text.Split('\n')[0].Trim();
-            if(!thisItemName.StartsWith(currentItem)) {
+            if (!thisItemName.StartsWith(currentItem))
+            {
+                attemptsForCurrentItem++;  // Increment the attempt counter
+                if (attemptsForCurrentItem > 3)
+                {
+                    outputLog += "Skipping item after 3 unsuccessful attempts: " + currentItem + "\n";
+                    // Add the current item to ignored items if it's not already there
+                    if (!ignoredItems.Contains(currentItem))
+                    {
+                        ignoredItems.Add(currentItem);
+                    }
+                    currentProgressIndex++;
+                    attemptsForCurrentItem = 0; // Reset counter for the next item
+                    mtx = false;
+                    return;
+                }
                 bot.gameChat.SendMessage("Event", "/mc " + currentItem);
                 await Task.Delay(500);
                 mtx = false;
                 return;
             }
+            else
+            {
+                // Reset the counter if the expected item is found
+                attemptsForCurrentItem = 0;
+            }
             // See if it's a not found message
-            if(blackBoxText.text.Contains("was not found on the public market")) {
+            if (blackBoxText.text.Contains("was not found on the public market")) {
                 currentShopData[currentProgressIndex].sellPrice = ExtractScrapValue(blackBoxText.text) - 1;
                 currentProgressIndex++;
                 mtx = false;

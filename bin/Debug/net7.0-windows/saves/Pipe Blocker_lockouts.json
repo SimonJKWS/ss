@@ -1,173 +1,18 @@
 {
   "list": [
     {
-      "lockoutGalaxy": "DG Auriga 3.48B",
-      "lockoutStart": 1693402491792,
-      "lockoutTime": 141911000000
-    },
-    {
-      "lockoutGalaxy": "DG Regulus 6.485A",
-      "lockoutStart": 1741853353265,
-      "lockoutTime": 2910000000
-    },
-    {
-      "lockoutGalaxy": "DG Varcar 0.207B",
-      "lockoutStart": 1741971629890,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Varcar 5.207B",
-      "lockoutStart": 1741971634002,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Varcar 0.207A",
-      "lockoutStart": 1741971752801,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Varcar 5.207A",
-      "lockoutStart": 1741971778980,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Varcar 12.207",
-      "lockoutStart": 1741971778987,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Sham 0.208",
-      "lockoutStart": 1741972084183,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Sham 8.208",
-      "lockoutStart": 1741972114066,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Hulgo 0.283B",
-      "lockoutStart": 1741972340119,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Hulgo 4.283B",
-      "lockoutStart": 1741972347778,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Hulgo 0.283A",
-      "lockoutStart": 1741972434308,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Hulgo 2.283A",
-      "lockoutStart": 1741972445313,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Hulgo 8.283",
-      "lockoutStart": 1741972445325,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Sonomine 0.340",
-      "lockoutStart": 1741972659323,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Sonomine 5.340",
-      "lockoutStart": 1741972662384,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Enronia 0.30",
-      "lockoutStart": 1741972990408,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Enronia 8.30",
-      "lockoutStart": 1741973064635,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Alaraph 0.116",
-      "lockoutStart": 1741973279617,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Alaraph 6.116",
-      "lockoutStart": 1741973295264,
-      "lockoutTime": 3600000
-    },
-    {
       "lockoutGalaxy": "DG Benbova 0.31",
-      "lockoutStart": 1741973395289,
-      "lockoutTime": 559805000
+      "lockoutStart": 1742178747834,
+      "lockoutTime": 354453000
     },
     {
-      "lockoutGalaxy": "DG Benbova 3.31",
-      "lockoutStart": 1741973425003,
-      "lockoutTime": 3600000
+      "lockoutGalaxy": "DG Mebsuta 2.494B",
+      "lockoutStart": 1742187199016,
+      "lockoutTime": 3091000000
     },
     {
-      "lockoutGalaxy": "DG Chow 0.493C",
-      "lockoutStart": 1741973783653,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Chow 2.493C",
-      "lockoutStart": 1741973786356,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Chow 11.493",
-      "lockoutStart": 1741973786362,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Felix the Star 0.259A",
-      "lockoutStart": 1741973961432,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Felix the Star 2.259A",
-      "lockoutStart": 1741973963881,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Felix the Star 0.259B",
-      "lockoutStart": 1741974083112,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Felix the Star 3.259B",
-      "lockoutStart": 1741974092123,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Felix the Star 7.259",
-      "lockoutStart": 1741974092133,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Javor 0.502A",
-      "lockoutStart": 1741974461988,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Javor 6.502A",
-      "lockoutStart": 1741974466845,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Javor 0.502B",
-      "lockoutStart": 1741974743469,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Javor 4.502B",
-      "lockoutStart": 1741974781482,
+      "lockoutGalaxy": "DG Daris 0.59B",
+      "lockoutStart": 1742220602348,
       "lockoutTime": 3600000
     }
   ]

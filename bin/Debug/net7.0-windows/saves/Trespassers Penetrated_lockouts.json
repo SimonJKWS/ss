@@ -1,168 +1,178 @@
 {
   "list": [
     {
-      "lockoutGalaxy": "DG Bernott 6.112A",
-      "lockoutStart": 1693414292342,
-      "lockoutTime": 130111000000
+      "lockoutGalaxy": "DG Benbova 0.31",
+      "lockoutStart": 1742089130962,
+      "lockoutTime": 444071000
     },
     {
-      "lockoutGalaxy": "DG Sesefras Magna 0.489B",
-      "lockoutStart": 1741971744452,
+      "lockoutGalaxy": "DG Auva 0.27B",
+      "lockoutStart": 1742176246845,
+      "lockoutTime": 356954000
+    },
+    {
+      "lockoutGalaxy": "DG Auva 0.27A",
+      "lockoutStart": 1742176368271,
+      "lockoutTime": 356832000
+    },
+    {
+      "lockoutGalaxy": "DG Languid 0.42B",
+      "lockoutStart": 1742182040857,
+      "lockoutTime": 351160000
+    },
+    {
+      "lockoutGalaxy": "DG Varley 0.427B",
+      "lockoutStart": 1742189573491,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Sesefras Magna 3.489B",
-      "lockoutStart": 1741971765982,
+      "lockoutGalaxy": "DG Varley 5.427B",
+      "lockoutStart": 1742189594038,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Sesefras Magna 0.489A",
-      "lockoutStart": 1741971908535,
+      "lockoutGalaxy": "DG Varley 0.427A",
+      "lockoutStart": 1742189788328,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Sesefras Magna 3.489A",
-      "lockoutStart": 1741971923219,
+      "lockoutGalaxy": "DG Varley 5.427A",
+      "lockoutStart": 1742189794076,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Sesefras Magna 8.489",
-      "lockoutStart": 1741971923229,
+      "lockoutGalaxy": "DG Varley 12.427",
+      "lockoutStart": 1742189794089,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Pavo 0.528",
-      "lockoutStart": 1741972212370,
+      "lockoutGalaxy": "DG Kaus Borealis 0.349",
+      "lockoutStart": 1742190014445,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Pavo 7.528",
-      "lockoutStart": 1741972219120,
+      "lockoutGalaxy": "DG Kaus Borealis 5.349",
+      "lockoutStart": 1742190022468,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Hulgo 0.523A",
-      "lockoutStart": 1741972598190,
-      "lockoutTime": 3422000
-    },
-    {
-      "lockoutGalaxy": "DG Hulgo 3.523A",
-      "lockoutStart": 1741972598191,
-      "lockoutTime": 3422000000
-    },
-    {
-      "lockoutGalaxy": "DG Hulgo 0.523B",
-      "lockoutStart": 1741972700363,
+      "lockoutGalaxy": "DG Vidrio 0.296B",
+      "lockoutStart": 1742190153458,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Hulgo 2.523B",
-      "lockoutStart": 1741972708658,
+      "lockoutGalaxy": "DG Vidrio 2.296B",
+      "lockoutStart": 1742190163953,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Hulgo 7.523",
-      "lockoutStart": 1741972708666,
+      "lockoutGalaxy": "DG Vidrio 0.296A",
+      "lockoutStart": 1742190314109,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Bengal 0.356B",
-      "lockoutStart": 1741972874474,
+      "lockoutGalaxy": "DG Vidrio 3.296A",
+      "lockoutStart": 1742190319567,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Bengal 2.356B",
-      "lockoutStart": 1741972956145,
+      "lockoutGalaxy": "DG Vidrio 7.296",
+      "lockoutStart": 1742190319578,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Bengal 0.356A",
-      "lockoutStart": 1741973091525,
+      "lockoutGalaxy": "DG Girtab 0.268B",
+      "lockoutStart": 1742190978849,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Bengal 2.356A",
-      "lockoutStart": 1741973099122,
+      "lockoutGalaxy": "DG Girtab 3.268B",
+      "lockoutStart": 1742190984226,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Bengal 6.356",
-      "lockoutStart": 1741973099140,
+      "lockoutGalaxy": "DG Girtab 0.268A",
+      "lockoutStart": 1742191128031,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Varanasi 0.425B",
-      "lockoutStart": 1741973429504,
+      "lockoutGalaxy": "DG Girtab 3.268A",
+      "lockoutStart": 1742191132906,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Varanasi 3.425B",
-      "lockoutStart": 1741973432443,
+      "lockoutGalaxy": "DG Girtab 9.268",
+      "lockoutStart": 1742191132933,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Varanasi 0.425A",
-      "lockoutStart": 1741973618779,
+      "lockoutGalaxy": "DG Lan 0.12A",
+      "lockoutStart": 1742191456671,
+      "lockoutTime": 341744000
+    },
+    {
+      "lockoutGalaxy": "DG Lan 3.12A",
+      "lockoutStart": 1742191460723,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Varanasi 2.425A",
-      "lockoutStart": 1741973623804,
+      "lockoutGalaxy": "DG Lan 0.12B",
+      "lockoutStart": 1742191609698,
+      "lockoutTime": 341591000
+    },
+    {
+      "lockoutGalaxy": "DG Lan 2.12B",
+      "lockoutStart": 1742191635025,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Varanasi 9.425",
-      "lockoutStart": 1741973623809,
+      "lockoutGalaxy": "DG Lan 8.12",
+      "lockoutStart": 1742191635043,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Bharani 0.400C",
-      "lockoutStart": 1741973797470,
+      "lockoutGalaxy": "DG Regulus 0.13",
+      "lockoutStart": 1742191830238,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Bharani 2.400C",
-      "lockoutStart": 1741973818798,
+      "lockoutGalaxy": "DG Regulus 5.13",
+      "lockoutStart": 1742191870892,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Bharani 12.400",
-      "lockoutStart": 1741973818805,
+      "lockoutGalaxy": "DG Regulus 0.46A",
+      "lockoutStart": 1742192087924,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Vulpis Plethoris 0.86A",
-      "lockoutStart": 1741974134936,
+      "lockoutGalaxy": "DG Regulus 3.46A",
+      "lockoutStart": 1742192095306,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Vulpis Plethoris 7.86A",
-      "lockoutStart": 1741974136942,
+      "lockoutGalaxy": "DG Regulus 0.46B",
+      "lockoutStart": 1742192213455,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Vulpis Plethoris 0.86B",
-      "lockoutStart": 1741974254428,
+      "lockoutGalaxy": "DG Regulus 2.46B",
+      "lockoutStart": 1742192251871,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Vulpis Plethoris 4.86B",
-      "lockoutStart": 1741974257889,
+      "lockoutGalaxy": "DG Regulus 8.46",
+      "lockoutStart": 1742192251899,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Vulpis Plethoris 13.86",
-      "lockoutStart": 1741974257895,
+      "lockoutGalaxy": "DG Regulus 0.485A",
+      "lockoutStart": 1742193005826,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Hulgo 0.283A",
-      "lockoutStart": 1741974459251,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Hulgo 2.283A",
-      "lockoutStart": 1741974464480,
+      "lockoutGalaxy": "DG Regulus 6.485A",
+      "lockoutStart": 1742193068133,
       "lockoutTime": 3600000
     }
   ]

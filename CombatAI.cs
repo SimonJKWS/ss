@@ -121,7 +121,7 @@
                     lastTargetId = targetId;
                     return false;
                 } else {
-                    bot.inventory.UseItem(weaponItem);
+                    bot.inventory.UseWeapon(weaponItem);
                 }
                 var mask = new List<int>() { Entity.EntityTypes.star, Entity.EntityTypes.planet, Entity.EntityTypes.wormhole };
                 if(allowMovement && bot.Raycast(bot.playerEntity.position, target.position, mask, 0) != null) {
@@ -201,121 +201,185 @@
             }
         }
 
-        private void OnNewChatMessage(GameChat.ChatMessage message) {
-            if(message.message.Contains("maximum capacity") || message.message.Contains("Not enough energy to charge")) {
-                fighterCooldown = Program.time + 5 * 1000;
+        private void OnNewChatMessage(GameChat.ChatMessage message)
+        {
+            if (message.message.Contains("maximum capacity"))
+            {
+                //Program.Log("[DEBUG] Fighter Bay is full. Setting cooldown.");
+                fighterCooldown = Program.time + 30000; // 30 seconds cooldown
             }
-            if(message.message.Contains("cannot launch a destroyed fighter")) {
+            else if (message.message.Contains("Not enough energy to charge"))
+            {
+                //Program.Log("[DEBUG] Not enough energy, delaying fighter launch.");
+                fighterCooldown = Program.time + 5000; // Shorter cooldown for energy shortage
+            }
+            else if (message.message.Contains("cannot launch a destroyed fighter"))
+            {
                 bot.needRepair = true;
-                fighterCooldown = Program.time + 1 * 1000;
+                fighterCooldown = Program.time + 1000;
             }
         }
 
-        public override bool Update(bool allowMovement, bool allowRotation, out bool moved, float maxTargetRange = 2000, Entity? priorityTarget = null) {
+        public override bool Update(bool allowMovement, bool allowRotation, out bool moved, float maxTargetRange = 2000, Entity? priorityTarget = null)
+        {
             moved = false;
             target = priorityTarget;
-            // Check fighter state
-            if(Program.time > checkFightersCooldown && !bot.needRepair) {
+
+            // Check fighter state (Prevent unnecessary actions)
+            if (Program.time > checkFightersCooldown && !bot.needRepair)
+            {
                 checkFightersCooldown = Program.time + 5000;
                 int totalFightersSum = 0;
                 int totalFightersCurrent = 0;
                 int destroyedFighters = 0;
-                var enumerator = fighters.GetEnumerator();
-                while(enumerator.MoveNext()) {
-                    totalFightersSum += enumerator.Current.Value;
-                    var f = bot.inventory.GetItem(enumerator.Current.Key);
-                    if(f != null) {
+
+                foreach (var fighterName in fighters.Keys)
+                {
+                    var f = bot.inventory.GetItem(fighterName);
+                    if (f != null)
                         totalFightersCurrent += f.quantity;
-                    }
-                    f = bot.inventory.GetDestroyedItem(enumerator.Current.Key);
-                    if(f != null) {
-                        destroyedFighters += f.quantity;
-                    }
+
+                    var destroyedFighter = bot.inventory.GetDestroyedItem(fighterName);
+                    if (destroyedFighter != null)
+                        destroyedFighters += destroyedFighter.quantity;
                 }
 
-                if(destroyedFighters > 4) {
+                if (destroyedFighters > 4)
+                {
                     bot!.LogSpecial("Going to repair fighters");
                     bot!.needRepair = true;
                 }
             }
 
             // Priority target
-            if(target == null) GetPriorityTarget();
+            if (target == null) GetPriorityTarget();
             // Normal target
-            if(target == null) GetTarget(maxTargetRange);
+            if (target == null) GetTarget(maxTargetRange);
 
             bool targetIsIrradiated = false;
-            if(target != null) {
+            if (target != null)
+            {
                 targetIsIrradiated = bot.entityList.irradiatedShips.Contains(target);
             }
             // Mark as enemy
-            if(target != null && !targetIsIrradiated && targetIsIrradiated && targetId != lastTargetId) {
+            if (target != null && !targetIsIrradiated && targetId != lastTargetId)
+            {
                 bot.SelectTarget(ref target);
                 bot.MarkAsEnemy();
             }
             // Unshoot
-            if(target == null) {
+            if (target == null)
+            {
                 bot.Shoot(false);
                 lastTargetId = targetId;
-                LogCombatState("Idle");
                 return false;
             }
             // Tractor
-            if(!bot.tractorUsedThisFrame) {
-                bot.Tractor(target);
-            }
-            // Fighters
+            //if(!bot.tractorUsedThisFrame) {
+            //    bot.Tractor(target);
+            //}
+
+            // **🔹 Optimized Fighter Deployment**
             float targetDistance = bot.playerEntity.Distance(target);
-            Inventory.Item fighterItem = bot.inventory.GetItem(fighters.Select(e => e.Key).ToArray());
-            if(fighterItem != null && targetDistance <= 3000 && Program.time > fighterCooldown) {
-                bot.SelectTarget(ref target);
-                bot.inventory.UseItem(fighterItem);
+            int deployedFighters = bot.GetDeployedFighters();
+            int fightersNeeded = Math.Max(0, 4 - deployedFighters); // ✅ Ensure fightersNeeded is never negative
+            bool canLaunch = Program.time > fighterCooldown;
+
+            if (fightersNeeded > 0 && canLaunch && targetDistance <= 3000)
+            {
+                var fighterItem = bot.inventory.GetItem(fighters.Select(e => e.Key).ToArray());
+
+                if (fighterItem != null && fighterItem.quantity >= fightersNeeded) // ✅ Check if enough fighters are available
+                {
+                    bot.SelectTarget(ref target);
+
+                    for (int i = 0; i < fightersNeeded; i++)
+                    {
+                        // ✅ Delay to prevent launch issues
+                        Task.Delay(200);
+
+                        bot.inventory.UseFighterItem(fighterItem);
+                        deployedFighters++;
+                        //Program.Log($"[DEBUG] Launched fighter: {fighterItem.name}. Fighters deployed: {deployedFighters}");
+                    }
+
+                    // ✅ Set cooldown ONLY if fighters were launched successfully
+                    fighterCooldown = Program.time + 3000; // Short 3-second cooldown to prevent spamming
+                }
+                else
+                {
+                    //bot.Log($"[ERROR] Not enough fighters available. Needed: {fightersNeeded}, Available: {fighterItem?.quantity ?? 0}");
+                }
             }
-            // If target not visible then move to it
-            if(!target.isVisible && allowMovement) {
+
+            // **🔹 Movement Adjustments**
+            if (!target.isVisible && allowMovement)
+            {
                 bot.Autopilot(ref target);
                 moved = true;
             }
 
             var weaponItem = bot.inventory.GetItem(Program.MainWeapons);
             // Firing on irradiated ships
-            if(weaponItem != null) {
-                if(targetIsIrradiated && !bot.weaponUsedThisFrame) {
-                    if(weaponItem == null) {
+            if (weaponItem != null)
+            {
+                if (targetIsIrradiated && !bot.weaponUsedThisFrame)
+                {
+                    if (weaponItem == null)
+                    {
                         lastTargetId = targetId;
                         return false;
-                    } else {
-                        bot.inventory.UseItem(weaponItem);
                     }
+                    else
+                    {
+                        var selectedWeapon = bot.GetSelectedWeaponName(); // Get the currently selected weapon
+
+                        // Only switch weapons if the selected weapon is incorrect
+                        if (selectedWeapon != weaponItem.name)
+                        {
+                            bot.inventory.UseWeapon(weaponItem);
+                        }
+                    }
+
                     var mask = new List<int>() { Entity.EntityTypes.star, Entity.EntityTypes.planet, Entity.EntityTypes.wormhole };
-                    if(allowMovement && bot.Raycast(bot.playerEntity.position, target.position, mask, 0) != null) {
+                    if (allowMovement && bot.Raycast(bot.playerEntity.position, target.position, mask, 0) != null)
+                    {
                         bot.Autopilot(ref target);
                         bot.Shoot(true);
                         moved = true;
-                    } else {
+                    }
+                    else
+                    {
                         bot.SelectTarget(ref target);
                         bot.Shoot(true);
-                        if(allowMovement) {
-                            if(bot.playerEntity.Distance(target) > 1200) { // Replace with weapon range
+                        if (allowMovement)
+                        {
+                            if (bot.playerEntity.Distance(target) > 1200)
+                            { // Replace with weapon range
                                 bot.TryUseSpeedUp(target);
                                 bot.Autopilot(ref target);
                                 moved = true;
-                            } else {
+                            }
+                            else
+                            {
                                 bot.StopShip();
                                 bot.RotateTowards(ref target);
                                 moved = true;
                             }
                         }
                     }
-                } else if(allowMovement) {
-                    if(target != null && Vector2.Distance(bot.playerEntity.position, target.position) > 2000) {
+                }
+                else if (allowMovement)
+                {
+                    if (target != null && Vector2.Distance(bot.playerEntity.position, target.position) > 2000)
+                    {
                         bot.Autopilot(ref target);
                         moved = true;
-                    } else bot.StopShip();
+                    }
+                    else bot.StopShip();
                 }
             }
             lastTargetId = targetId;
-            LogCombatState("Fighting");
             return true;
         }
     }
@@ -339,32 +403,47 @@
             }
 
             // Rotate towards target
-            if(allowMovement) {
+            if (allowMovement)
+            {
                 bot!.StopSilent();
                 moved = true;
             }
-            if(allowRotation) {
+            if (allowRotation)
+            {
                 bot!.RotateTowards(ref target);
                 moved = true;
             }
+
             var distance = Vector2.Distance(bot!.playerEntity.position, target.position);
             var weapon = GetOptimalWeapon(distance);
 
-            if(weapon != null) {
+            if (weapon != null)
+            {
                 var weaponItem = bot.inventory.GetItem(weapon.name);
-                bot.inventory.UseItem(weaponItem);
-                //bot.SelectWeapon(weapon.id);
-                if(distance < weapon.range)
+                var selectedWeapon = bot.GetSelectedWeaponName(); // Get the currently selected weapon
+
+                // Only switch weapons if the selected weapon is incorrect
+                if (weaponItem != null && selectedWeapon != weaponItem.name)
+                {
+                    bot.inventory.UseWeapon(weaponItem);
+                }
+
+                if (distance < weapon.range)
                     bot.Shoot(true);
                 else
                     bot.Shoot(false);
             }
-            if(allowMovement && distance > preferredRange) {
+
+            if (allowMovement && distance > preferredRange)
+            {
                 bot.Autopilot(ref target);
                 moved = true;
-            } else if(allowMovement) {
+            }
+            else if (allowMovement)
+            {
                 bot.StopSilent();
             }
+
             bot.SelectTarget(ref target);
             MarkEnemy();
             bot.StopShip();

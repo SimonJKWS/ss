@@ -22,7 +22,9 @@ namespace ssbot_6_cs {
             this.bot = bot;
             bot.LoadData();
         }
-        public virtual void Update() {
+        public virtual void Update()
+        {
+            //Log($"[DEBUG] AI Running: {name}, Current Task: {bot.ReadActionStack()}");
         }
         public virtual void CancelCurrentTarget() {
             Program.LogError("Cancel not implemented for AI type " + name);

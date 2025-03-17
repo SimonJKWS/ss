@@ -125,17 +125,7 @@
                 hasLootTarget = bot.ScoopLoot(combatDistance, out moved, true, null, pos);
                 if (hasLootTarget) state = State.Combat;
             }
-
-            if (useSuperitems)
-            {
-                var superitemnames = Program.superItems.Where(item => item.useConditions?.Invoke(bot) ?? true).Select(item => item.itemName).ToArray();
-                var availableSuperitem = bot.inventory.GetItemNoCooldown(superitemnames);
-                if (availableSuperitem != null)
-                {
-                    bot.inventory.UseItem(availableSuperitem);
-                }
-            }
-
+           
             if (bot.combatai != null) bot.combatai.targetMode = CombatAI.TargetMode.Nearest;
             switch (bot.botSettings.squadRole)
             {
@@ -229,7 +219,7 @@
 
                         if (weaponItem != null && SelectedWep != bestWeaponInRange.name)
                         {
-                            bot.inventory.UseItem(weaponItem);
+                            bot.inventory.UseWeapon(weaponItem);
                             bot.Shoot(true);
                             LogAction("**Healing**");
                         }
