@@ -112,12 +112,13 @@ namespace ssbot_6_cs
                 Program.LogSpecial("F3: Leader not found");
                 return;
             }
-            var targetId = leader.GetSelectedTargetID();           
+            var targetId = leader.GetSelectedTargetID();
             if (targetId == 0)
             {
                 Program.LogSpecial("F3: Leader's target not found");
                 return;
             }
+
             lock (Program.bots)
             {
                 foreach (var bot in Program.bots)
@@ -126,7 +127,15 @@ namespace ssbot_6_cs
                     assistAI.priorityTargetId = targetId;
                 }
             }
-            Program.LogSpecial("F3: Priority target set to " + targetId);
+
+            // Get the entity's name
+            var targetEntity = leader.entityList.GetEntityByID(targetId);
+            string targetName = targetEntity != null ? targetEntity.name : "Unknown";
+
+            // Update the UI
+            BotWindow.instance?.UpdatePriorityTarget(targetName);
+
+            Program.LogSpecial($"F3: Priority target set to {targetName} ({targetId})");
         }
 
         private static async Task TrySpeedUpUntilMaxOrDestination(BotInstance bot, Vector2 targetPos)
@@ -225,6 +234,10 @@ namespace ssbot_6_cs
                     bot.Shoot(false);
                 }
             }
+
+            // Ensure UI reflects the unset target
+            BotWindow.instance?.UpdatePriorityTarget("None");
+
             Program.LogSpecial("F6: Priority target unset.");
         }
 

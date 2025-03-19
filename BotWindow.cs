@@ -6,12 +6,14 @@ namespace ssbot_6_cs
 {
     public partial class BotWindow : Form
     {
+        private Dictionary<string, Label> botTargetLabels = new Dictionary<string, Label>();
         public static BotWindow? instance { get; private set; }
         public static bool exiting { get; private set; }
         private List<Label> statusLabels = new();
         private AddBotInstance? addBotInstance;
         private SetAiForm? setAiForm;
         private SingleDropdownForm? setCombatAiForm;
+        
 
 
 
@@ -655,6 +657,31 @@ namespace ssbot_6_cs
             Thread.Sleep(100);
         }
 
+        private string lastDisplayedTarget = "None"; // Track last value to prevent redundant updates
+
+        public void UpdatePriorityTarget(string targetName)
+        {
+            if (priorityTargetLabel.InvokeRequired)
+            {
+                priorityTargetLabel.Invoke(new Action(() =>
+                {
+                    if (lastDisplayedTarget != targetName || targetName == "None") // Ensure update on unset
+                    {
+                        priorityTargetLabel.Text = "Priority Target: " + targetName;
+                        lastDisplayedTarget = targetName; // Update tracking variable
+                    }
+                }));
+            }
+            else
+            {
+                if (lastDisplayedTarget != targetName || targetName == "None") // Ensure update on unset
+                {
+                    priorityTargetLabel.Text = "Priority Target: " + targetName;
+                    lastDisplayedTarget = targetName; // Update tracking variable
+                }
+            }
+        }
+
         private void button_pauseAll_Click(object sender, EventArgs e)
         {
             Button targetButton = (Button)sender;
@@ -706,6 +733,40 @@ namespace ssbot_6_cs
                     gal.prospectingCooldown = 0;
                 }
                 UniverseMap.Save();
+            }
+        }
+
+        public void UpdateBotTarget(string botName, string targetInfo)
+        {
+            if (this.InvokeRequired)
+            {
+                this.Invoke(new Action(() => UpdateBotTarget(botName, targetInfo)));
+            }
+            else
+            {
+                lock (botTargetLabels)
+                {
+                    if (!botTargetLabels.ContainsKey(botName))
+                    {
+                        // Create a new label dynamically
+                        Label botLabel = new Label();
+                        botLabel.AutoSize = true;
+                        botLabel.ForeColor = Color.White;
+                        botLabel.Font = new Font("Arial", 10, FontStyle.Bold);
+
+                        // Positioning below the priority target label
+                        int labelOffset = priorityTargetLabel.Location.Y + 30 + (botTargetLabels.Count * 25);
+                        botLabel.Location = new Point(priorityTargetLabel.Location.X, labelOffset);
+
+                        // Add label to dictionary and UI
+                        botTargetLabels[botName] = botLabel;
+                        this.Controls.Add(botLabel);
+                        this.Controls.SetChildIndex(botLabel, this.Controls.Count - 1);
+                    }
+
+                    // Update the label text
+                    botTargetLabels[botName].Text = $"{botName} Target: {targetInfo}";
+                }
             }
         }
 

@@ -123,6 +123,23 @@
             if (target == null) GetPriorityTarget();
             if (target == null) GetTarget(maxTargetRange);
 
+            string targetName = target != null ? target.name : "None";
+            string shipName = target != null && !string.IsNullOrEmpty(target.shipname) ? target.shipname : "Unknown";
+
+            // 🔹 Fix implicit conversion from double to float
+            float shieldPercentage = target != null ? (float)(target.shield / target.shieldMax * 100) : 0f;
+            float energyPercentage = target != null ? (float)(target.energy / target.energyMax * 100) : 0f;
+
+            // 🔹 Rename 'distance' to 'targetDistance' to avoid CS0128 error
+            float targetDistance = target != null ? bot.playerEntity.Distance(target) : 0f;
+
+            // 🔹 Corrected label format
+            string targetInfo = $"{targetName} ({shipName}) | Shields: {shieldPercentage:F1}% | Energy: {energyPercentage:F1}% | Distance: {targetDistance:F1}m";
+            if (BotWindow.instance != null)
+            {
+                BotWindow.instance?.UpdateBotTarget(bot.playerEntity.name, targetInfo);
+            }
+
             if (target == null)
             {
                 bot.Shoot(false);
@@ -470,7 +487,25 @@
             // Normal target
             if(target == null) GetTarget(maxTargetRange);
 
-            if(target == null) {
+            string targetName = target != null ? target.name : "None";
+            string shipName = target != null && !string.IsNullOrEmpty(target.shipname) ? target.shipname : "Unknown";
+
+            // 🔹 Fix implicit conversion from double to float
+            float shieldPercentage = target != null ? (float)(target.shield / target.shieldMax * 100) : 0f;
+            float energyPercentage = target != null ? (float)(target.energy / target.energyMax * 100) : 0f;
+
+            // 🔹 Rename 'distance' to 'targetDistance' to avoid CS0128 error
+            float targetDistance = target != null ? bot.playerEntity.Distance(target) : 0f;
+
+            // 🔹 Corrected label format
+            string targetInfo = $"{targetName} ({shipName}) | Shields: {shieldPercentage:F1}% | Energy: {energyPercentage:F1}% | Distance: {targetDistance:F1}m";
+
+            if (BotWindow.instance != null)
+            {
+                BotWindow.instance?.UpdateBotTarget(bot.playerEntity.name, targetInfo);
+            }
+
+            if (target == null) {
                 bot!.Shoot(false);
                 lastTargetId = 0;
                 LogCombatState("Idle");

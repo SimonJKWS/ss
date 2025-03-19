@@ -58,6 +58,9 @@ namespace ssbot_6_cs
         private Button OpenFolderButton;
         private Button QuickSetFCBotButton;
 
+
+
+
         // Commands Tab Buttons
         private Button btnCommandAPToLeader;
         private Button btnCommandAPToLeaderTarget;
@@ -79,6 +82,7 @@ namespace ssbot_6_cs
         private TabPage tabPageMisc;
         private TabPage tabPageProspecting;
         private Button OpenCommandsButton;
+        private Label priorityTargetLabel;
 
         //
         private Button ThemeSwitchButton;
@@ -627,6 +631,14 @@ namespace ssbot_6_cs
             toolTip.SetToolTip(DockButton, "Dock the ship");
             DockButton.UseVisualStyleBackColor = false;
             DockButton.Click += button14_Click;
+            // Priority Target Label
+            this.priorityTargetLabel = new Label();
+            this.priorityTargetLabel.Text = "Priority Target: None";
+            this.priorityTargetLabel.Location = new Point(10, 550);  // Adjust based on UI layout
+            this.priorityTargetLabel.Size = new Size(400, 20);
+            this.priorityTargetLabel.ForeColor = Color.Red;
+            this.priorityTargetLabel.Font = new Font("Arial", 10, FontStyle.Bold);
+            this.Controls.Add(this.priorityTargetLabel);
             // 
             // btnToggleFCAmplifier
             // 
