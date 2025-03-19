@@ -117,6 +117,7 @@ namespace ssbot_6_cs
             toolTip = new ToolTip(components);
             consoleText = new RichTextBox();
             AddBotInstanceButton = new Button();
+            RemoveAllBotInstancesButton = new Button();
             renderModeComboBox = new ComboBox();
             TestButton = new Button();
             UpdateMCButton = new Button();
@@ -216,6 +217,20 @@ namespace ssbot_6_cs
             AddBotInstanceButton.UseVisualStyleBackColor = false;
             AddBotInstanceButton.Click += button11_Click;
             // 
+            // RemoveAllBotInstancesButton
+            // 
+            RemoveAllBotInstancesButton.BackColor = Color.FromArgb(70, 70, 70);
+            RemoveAllBotInstancesButton.FlatStyle = FlatStyle.Flat;
+            RemoveAllBotInstancesButton.ForeColor = Color.White;
+            RemoveAllBotInstancesButton.Location = new Point(10, 72);
+            RemoveAllBotInstancesButton.Name = "RemoveAllBotInstancesButton";
+            RemoveAllBotInstancesButton.Size = new Size(350, 25);
+            RemoveAllBotInstancesButton.TabIndex = 33;
+            RemoveAllBotInstancesButton.Text = "Remove All Bot Instances";
+            toolTip.SetToolTip(RemoveAllBotInstancesButton, "Remove all existing bot instances");
+            RemoveAllBotInstancesButton.UseVisualStyleBackColor = false;
+            RemoveAllBotInstancesButton.Click += RemoveAllBotInstancesButton_Click;
+            // 
             // renderModeComboBox
             // 
             renderModeComboBox.FormattingEnabled = true;
@@ -230,7 +245,7 @@ namespace ssbot_6_cs
             TestButton.BackColor = Color.FromArgb(70, 70, 70);
             TestButton.FlatStyle = FlatStyle.Flat;
             TestButton.ForeColor = Color.White;
-            TestButton.Location = new Point(10, 98);
+            TestButton.Location = new Point(10, 138);
             TestButton.Name = "TestButton";
             TestButton.Size = new Size(94, 25);
             TestButton.TabIndex = 4;
@@ -258,7 +273,7 @@ namespace ssbot_6_cs
             PauseAllButton.BackColor = Color.FromArgb(70, 70, 70);
             PauseAllButton.FlatStyle = FlatStyle.Flat;
             PauseAllButton.ForeColor = Color.White;
-            PauseAllButton.Location = new Point(110, 98);
+            PauseAllButton.Location = new Point(110, 138);
             PauseAllButton.Name = "PauseAllButton";
             PauseAllButton.Size = new Size(110, 25);
             PauseAllButton.TabIndex = 5;
@@ -272,7 +287,7 @@ namespace ssbot_6_cs
             ReturnAndPauseButton.BackColor = Color.FromArgb(70, 70, 70);
             ReturnAndPauseButton.FlatStyle = FlatStyle.Flat;
             ReturnAndPauseButton.ForeColor = Color.White;
-            ReturnAndPauseButton.Location = new Point(10, 160);
+            ReturnAndPauseButton.Location = new Point(10, 200);
             ReturnAndPauseButton.Name = "ReturnAndPauseButton";
             ReturnAndPauseButton.Size = new Size(210, 25);
             ReturnAndPauseButton.TabIndex = 28;
@@ -300,7 +315,7 @@ namespace ssbot_6_cs
             ClearConsoleButton.BackColor = Color.FromArgb(70, 70, 70);
             ClearConsoleButton.FlatStyle = FlatStyle.Flat;
             ClearConsoleButton.ForeColor = Color.White;
-            ClearConsoleButton.Location = new Point(110, 129);
+            ClearConsoleButton.Location = new Point(110, 169);
             ClearConsoleButton.Name = "ClearConsoleButton";
             ClearConsoleButton.Size = new Size(110, 25);
             ClearConsoleButton.TabIndex = 6;
@@ -314,7 +329,7 @@ namespace ssbot_6_cs
             ResumeAllButton.BackColor = Color.FromArgb(70, 70, 70);
             ResumeAllButton.FlatStyle = FlatStyle.Flat;
             ResumeAllButton.ForeColor = Color.White;
-            ResumeAllButton.Location = new Point(226, 98);
+            ResumeAllButton.Location = new Point(226, 138);
             ResumeAllButton.Name = "ResumeAllButton";
             ResumeAllButton.Size = new Size(85, 25);
             ResumeAllButton.TabIndex = 10;
@@ -366,7 +381,7 @@ namespace ssbot_6_cs
             StopShipsButton.BackColor = Color.FromArgb(70, 70, 70);
             StopShipsButton.FlatStyle = FlatStyle.Flat;
             StopShipsButton.ForeColor = Color.White;
-            StopShipsButton.Location = new Point(10, 129);
+            StopShipsButton.Location = new Point(10, 169);
             StopShipsButton.Name = "StopShipsButton";
             StopShipsButton.Size = new Size(94, 25);
             StopShipsButton.TabIndex = 12;
@@ -422,7 +437,7 @@ namespace ssbot_6_cs
             SetAIAllButton.BackColor = Color.FromArgb(70, 70, 70);
             SetAIAllButton.FlatStyle = FlatStyle.Flat;
             SetAIAllButton.ForeColor = Color.White;
-            SetAIAllButton.Location = new Point(226, 129);
+            SetAIAllButton.Location = new Point(226, 169);
             SetAIAllButton.Name = "SetAIAllButton";
             SetAIAllButton.Size = new Size(85, 25);
             SetAIAllButton.TabIndex = 15;
@@ -917,6 +932,7 @@ namespace ssbot_6_cs
             MainTabPanel.Controls.Add(CloseAltsButton);
             MainTabPanel.Controls.Add(CreateBotInstance);
             MainTabPanel.Controls.Add(OpenAltsButton);
+            MainTabPanel.Controls.Add(RemoveAllBotInstancesButton);
             MainTabPanel.Controls.Add(SetAIAllButton);
             MainTabPanel.Location = new Point(0, 0);
             MainTabPanel.Name = "MainTabPanel";
@@ -1082,5 +1098,6 @@ namespace ssbot_6_cs
 
         private Button AddBotInstanceButton;
         private Button CloseAltsButton;
+        private Button RemoveAllBotInstancesButton;
     }
 }

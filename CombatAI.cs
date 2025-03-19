@@ -88,85 +88,160 @@
             }
         }
 
-        public override bool Update(bool allowMovement, bool allowRotation, out bool moved, float maxTargetRange = 2000, Entity? priorityTarget = null) {
+        public override bool Update(bool allowMovement, bool allowRotation, out bool moved, float maxTargetRange = 2000, Entity? priorityTarget = null)
+        {
             moved = false;
+
+            // Step 1: Identify the Engineer bot
+            BotInstance? engineerBot = Program.bots.FirstOrDefault(b => b.botSettings.squadRole == AI_Assist.Role.Engi);
+            if (engineerBot == null || engineerBot.playerEntity == null)
+            {
+                bot.LogAction("Engineer bot not found or invalid. Skipping combat.");
+                bot.StopShip();
+                bot.Shoot(false);
+                return false;
+            }
+
+            // Step 2: Compute distances
+            float engineerDistance = Vector2.Distance(bot.playerEntity.position, engineerBot.playerEntity.position);
+
+            // Step 3: Restrict movement if beyond allowed range
+            if (engineerDistance >= 2000f)
+            {
+                bot.LogAction("Too far from Engineer (>2000 units), moving closer.");
+                if (allowMovement)
+                {
+                    bot.Autopilot(engineerBot.playerEntity.position);
+                    moved = true;
+                }
+                bot.Shoot(false);
+                return false; // Do not execute normal combat logic if too far
+            }
+
+            // Step 4: Target selection logic
             target = priorityTarget;
-            // Priority target
-            if(target == null) GetPriorityTarget();
-            // Normal target
-            if(target == null) GetTarget(maxTargetRange);
-            // Unshoot
-            if(target == null) {
+            if (target == null) GetPriorityTarget();
+            if (target == null) GetTarget(maxTargetRange);
+
+            if (target == null)
+            {
                 bot.Shoot(false);
                 lastTargetId = targetId;
                 LogCombatState("Idle");
                 return false;
             }
-            // If target not visible then move to it
-            if(!target.isVisible && allowMovement) {
+
+            // Step 5: Compute additional distances
+            float gunnerToTargetDist = Vector2.Distance(bot.playerEntity.position, target.position);
+            float engineerToTargetDist = Vector2.Distance(engineerBot.playerEntity.position, target.position);
+
+            Weapon selectedWeapon = GetOptimalWeapon(gunnerToTargetDist) ?? GetHighestDpsWeapon();
+            float maxAllowedDistance = 2000f + selectedWeapon.range; // Allowable range to engage target
+
+            // Step 6: Check if the target is too far away
+            if (engineerToTargetDist > maxAllowedDistance)
+            {
+                bot.LogAction($"Target too far from Engineer ({engineerToTargetDist} units), repositioning.");
+
+                // Find a midpoint position between Engineer and Target
+                Vector2 directionToTarget = target.position - engineerBot.playerEntity.position;
+                if (directionToTarget.x != 0 || directionToTarget.y != 0) directionToTarget.Normalize();
+
+                Vector2 idealPosition = engineerBot.playerEntity.position + directionToTarget * 2000f;
+
+                if (allowMovement)
+                {
+                    bot.Autopilot(idealPosition);
+                    moved = true;
+                }
+                bot.Shoot(false);
+                return false; // Do not engage directly yet
+            }
+
+            // Step 7: Normal combat logic below this point since we're within safe range of Engineer
+            if (!target.isVisible && allowMovement)
+            {
                 bot.Autopilot(ref target);
                 moved = true;
             }
 
             bool selectedTarget = false;
-            // Firing on ships
-            if(!bot.weaponUsedThisFrame) {
+            if (!bot.weaponUsedThisFrame)
+            {
                 var dist = bot.playerEntity.Distance(target);
-                var w = GetOptimalWeapon(dist);
-                if(w == null) {
-                    w = GetHighestDpsWeapon();
-                }
+                var w = GetOptimalWeapon(dist) ?? GetHighestDpsWeapon();
+
                 var weaponItem = bot.inventory.GetItem(w.name);
-                if(weaponItem == null) {
+                if (weaponItem == null)
+                {
                     lastTargetId = targetId;
                     return false;
-                } else {
+                }
+
+                var GunnerWeapon = bot.GetSelectedWeaponName();
+                if (GunnerWeapon != weaponItem.name)
+                {
                     bot.inventory.UseWeapon(weaponItem);
                 }
-                var mask = new List<int>() { Entity.EntityTypes.star, Entity.EntityTypes.planet, Entity.EntityTypes.wormhole };
-                if(allowMovement && bot.Raycast(bot.playerEntity.position, target.position, mask, 0) != null) {
+
+                var mask = new List<int> { Entity.EntityTypes.star, Entity.EntityTypes.planet, Entity.EntityTypes.wormhole };
+                if (allowMovement && bot.Raycast(bot.playerEntity.position, target.position, mask, 0) != null)
+                {
                     bot.Autopilot(ref target);
                     bot.Shoot(true);
                     moved = true;
-                } else {
+                }
+                else
+                {
                     bot.SelectTarget(ref target);
                     selectedTarget = true;
-                    if(dist > w.range) { // Replace with weapon range
-                        //bot.TryUseSpeedUp(target);
-                        if(allowMovement) {
+
+                    if (dist > w.range)
+                    {
+                        if (allowMovement)
+                        {
                             bot.Autopilot(ref target);
                             moved = true;
                         }
                         bot.Shoot(false);
-                    } else {
-                        if(allowMovement) bot.StopShip();
-                        if(allowRotation) {
-                            bot.RotateTowards(ref target);
-                        }
                     }
-                    if(dist < w.range * 1.1f) bot.Shoot(true);
+                    else
+                    {
+                        if (allowMovement) bot.StopShip();
+                        if (allowRotation) bot.RotateTowards(ref target);
+                    }
+
+                    if (dist < w.range * 1.1f) bot.Shoot(true);
                 }
-            } else if(allowMovement) {
+            }
+            else if (allowMovement)
+            {
                 bot.StopShip();
             }
 
-            if(Program.time > launchMissileCooldown && target.shield > 100000) {
+            // Step 8: Missile Logic
+            if (Program.time > launchMissileCooldown && target.shield > 100000)
+            {
                 launchMissileCooldown = Program.time + 1000;
-                if(!selectedTarget) {
+                if (!selectedTarget)
+                {
                     bot.SelectTarget(ref target);
-                    selectedTarget = true;
                 }
                 var missile = bot.inventory.GetItem(Program.MissileNames);
-                if(missile == null) {
+                if (missile == null)
+                {
                     var ammoCrate = bot.inventory.GetItem(Program.MissileCrateNames);
-                    if(ammoCrate != null) {
-                        bot.inventory.UseItem(ammoCrate);
-                        openAmmoCooldown = Program.time + 5000;
+                    if (ammoCrate != null)
+                    {
+                        // Potential place to open ammo crates if desired
                     }
-                } else {
+                }
+                else
+                {
                     bot.inventory.UseItem(missile);
                 }
             }
+
             lastTargetId = targetId;
             LogCombatState("Fighting");
             return true;

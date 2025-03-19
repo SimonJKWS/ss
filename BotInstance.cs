@@ -372,47 +372,34 @@ namespace ssbot_6_cs {
             }
         }
 
-        public async void UpdateWeaponData()
+        public async Task UpdateWeaponData()
         {
-            List<Weapon> weapons = new List<Weapon>();
+            weapons.Clear(); // Clear existing weapons
             try
             {
-                bool b = memory.Read<bool>(memory.shipInfoToggle.finalAddress);
-                //bool c = memory.Read<bool>(memory.shipBonusToggle.finalAddress);
-                // Send L key
-                if (!b)
+                bool shipInfoOpen = memory.Read<bool>(memory.shipInfoToggle.finalAddress);
+
+                if (!shipInfoOpen)
                 {
-                    SendKey((char)Keys.L);
+                    await SendKey((char)Keys.L);
                     await Task.Delay(500);
                     memory.UpdateAddresses();
-                    
                 }
-                // Toggle for TempoaryBonusWindow If needed
-                //if (!c)
-                //{                   
-                //    SendKey((char)Keys.T);
-                //    await Task.Delay(500);
-                //    memory.UpdateAddresses();                  
-                //}
-                //await Task.Delay(500);
 
-                var asdf = SSGuiElement.FindByName(memory, "shipInfoDialog", 3, true);
-                if (asdf == null)
+                var shipInfoDialog = SSGuiElement.FindByName(memory, "shipInfoDialog", 3, true);
+                if (shipInfoDialog == null)
                 {
                     LogError("Could not find shipInfoDialog");
                     return;
                 }
-                asdf.GetChildren(memory);
-                var asdf2 = asdf.FindChildByName(memory, "weaponStatList", 3);
-                nint listAddress = (nint)memory.Read<uint>(asdf2.address + 0x894);
-                try
-                {
-                    inventory.Update();
-                } catch( System.Exception e2)
-                {
-                    Program.LogException(e2);
-                }
+
+                shipInfoDialog.GetChildren(memory);
+                var weaponStatList = shipInfoDialog.FindChildByName(memory, "weaponStatList", 3);
+                nint listAddress = (nint)memory.Read<uint>(weaponStatList.address + 0x894);
+
+                inventory.Update();
                 var weaponList = memory.ReadList(listAddress);
+
                 foreach (var weaponAddress in weaponList)
                 {
                     if (weaponAddress == 0) continue;
@@ -421,14 +408,45 @@ namespace ssbot_6_cs {
                     weapons.Add(newWeapon);
                 }
 
-                // Cache the updated weapons list
-                FileCacheHelper.WriteWeaponsToFile(this.selectedCharacter, weapons);
+                FileCacheHelper.WriteWeaponsToFile(selectedCharacter, weapons);
+                Log($"Weapon data updated and saved for '{selectedCharacter}'.");
 
-                asdf.Toggle(memory, false);
+                shipInfoDialog.Toggle(memory, false);
             }
-            catch (System.Exception e)
+            catch (Exception e)
             {
-                Program.LogException(e);
+                LogError($"Error updating weapon data: {e.Message}");
+            }
+        }
+
+        public async void ResetAndUpdateWeaponData()
+        {
+            Log($"Weapon data reset requested for '{selectedCharacter}'.");
+            await UpdateWeaponData();
+        }
+
+        public void LogCurrentWeaponData()
+        {
+            try
+            {
+                // Ensure we always read from the cached file
+                var cachedWeapons = FileCacheHelper.ReadWeaponsFromFile(selectedCharacter);
+
+                if (cachedWeapons == null || cachedWeapons.Count == 0)
+                {
+                    Log($"No cached weapon data available for '{selectedCharacter}'.");
+                    return;
+                }
+
+                Log($"Current cached weapons for '{selectedCharacter}':");
+                foreach (var weapon in cachedWeapons)
+                {
+                    Log($"Weapon: {weapon.name}, DPS: {weapon.dps}, Range: {weapon.range}");
+                }
+            }
+            catch (Exception e)
+            {
+                LogError($"Error logging current weapon data: {e.Message}");
             }
         }
 

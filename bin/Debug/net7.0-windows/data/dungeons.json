@@ -3871,16 +3871,16 @@
         "galaxy": "DG Varcar 1.397",
         "mobs": [
           {
-            "name": "S.B. Cornflower Blue",
+            "name": "S.B. Aubertite",
             "ship": "Space Blue Gamma",
-            "level": 530,
+            "level": 525,
             "amount": 3
           },
           {
             "name": "Space Blue Alpha Prototype Fighter",
             "ship": "Space Blue Alpha Fighter Hull",
-            "level": 515,
-            "amount": 1
+            "level": 525,
+            "amount": 2
           }
         ]
       },
@@ -9652,16 +9652,16 @@
         "galaxy": "DG Pan 8.154",
         "mobs": [
           {
-            "name": "S.B. Blue Wednesday",
+            "name": "S.B. Blue Shirt",
             "ship": "Space Blue Gamma",
-            "level": 535,
+            "level": 520,
             "amount": 8
           },
           {
             "name": "Space Blue Alpha Prototype Fighter",
             "ship": "Space Blue Alpha Fighter Hull",
-            "level": 546,
-            "amount": 4
+            "level": 520,
+            "amount": 5
           }
         ]
       },
@@ -14796,16 +14796,16 @@
         "galaxy": "DG Ellison 1.536",
         "mobs": [
           {
-            "name": "S.B. Blueberry",
+            "name": "S.B. Cornflower Eyes",
             "ship": "Space Blue Gamma",
-            "level": 520,
+            "level": 533,
             "amount": 5
           },
           {
             "name": "Space Blue Alpha Prototype Fighter",
             "ship": "Space Blue Alpha Fighter Hull",
-            "level": 520,
-            "amount": 2
+            "level": 515,
+            "amount": 3
           }
         ]
       },

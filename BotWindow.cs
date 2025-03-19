@@ -112,6 +112,22 @@ namespace ssbot_6_cs
             }
         }
 
+        private void RemoveAllBotInstancesButton_Click(object sender, EventArgs e)
+        {
+            lock (Program.bots) lock (statusLabels)
+                {
+                    foreach (var bot in Program.bots)
+                    {
+                        bot.running = false;
+                        bot.statusLabel?.Dispose(); // Dispose of the status labels associated with each bot instance
+                    }
+                    Program.bots.Clear();
+                    statusLabels.Clear();
+                    botStatusPanel.Controls.Clear(); // Clear the bot status panel UI
+                }
+            Program.Log("Removed all bot instances");
+        }
+
 
         private void Application_ApplicationExit(object? sender, EventArgs e)
         {
@@ -286,6 +302,16 @@ namespace ssbot_6_cs
                 contextMenu.Items.Add("Inventory dump").Click += (sender, args) =>
                 {
                     forBot.DumpInventory();
+                };
+                contextMenu.Items.Add("Reset Weapon Data").Click += (sender, args) =>
+                {
+                    forBot.ResetAndUpdateWeaponData();
+                    Program.Log($"Reset and updating weapon data for bot '{forBot.name}'");
+                };
+                contextMenu.Items.Add("Show Weapon Data").Click += (sender, args) =>
+                {
+                    forBot.LogCurrentWeaponData();
+                    Program.Log($"Displayed current weapon data for bot '{forBot.name}'");
                 };
                 contextMenu.Items.Add("Entity dump").Click += (sender, args) =>
                 {
