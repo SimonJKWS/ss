@@ -686,7 +686,7 @@
     "id": 32793,
     "name": "Gienah Gurab",
     "layer": "EarthForce Space",
-    "ownedBy": "Earthforce",
+    "ownedBy": null,
     "dangerFactor": 0.0,
     "isInstance": false,
     "isDungeon": false,
@@ -1826,7 +1826,7 @@
     "id": 32777,
     "name": "Desade",
     "layer": "EarthForce Space",
-    "ownedBy": "Earthforce",
+    "ownedBy": null,
     "dangerFactor": 0.0,
     "isInstance": false,
     "isDungeon": false,
@@ -2176,7 +2176,7 @@
     "id": 52502,
     "name": "Arena Lobby",
     "layer": "EarthForce Space",
-    "ownedBy": "",
+    "ownedBy": null,
     "dangerFactor": 0.1,
     "isInstance": false,
     "isDungeon": false,
@@ -60947,27 +60947,39 @@
     ]
   },
   {
-    "id": 0,
+    "id": 152413434,
     "name": "Annwn",
     "layer": "Empyrean",
     "ownedBy": "",
-    "dangerFactor": 0.0,
+    "dangerFactor": 4.7,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
+    "wormholes": [
+      {
+        "name": "Wormhole to Killaraus",
+        "leadsTo": "Killaraus"
+      },
+      {
+        "name": "Wormhole to Empyrean Entrance",
+        "leadsTo": "Empyrean Entrance"
+      }
+    ],
     "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
-    "moons": 0,
+    "stars": 3,
+    "planets": 11,
+    "moons": 15,
     "asteroids": 0,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Killaraus",
+      "Wormhole to Empyrean Entrance"
+    ]
   },
   {
     "id": 113421377,
