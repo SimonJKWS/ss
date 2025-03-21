@@ -21,208 +21,33 @@
       "lockoutTime": 345106000
     },
     {
-      "lockoutGalaxy": "DG Solar Beach 0.78",
-      "lockoutStart": 1742189659071,
+      "lockoutGalaxy": "DG Duzakh 0.196A",
+      "lockoutStart": 1742525634012,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Solar Beach 3.78",
-      "lockoutStart": 1742189662977,
+      "lockoutGalaxy": "DG Duzakh 3.196A",
+      "lockoutStart": 1742525642334,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Algorab 0.276A",
-      "lockoutStart": 1742189795331,
+      "lockoutGalaxy": "DG Duzakh 0.196B",
+      "lockoutStart": 1742526061740,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Algorab 2.276A",
-      "lockoutStart": 1742189810121,
+      "lockoutGalaxy": "DG Duzakh 3.196B",
+      "lockoutStart": 1742526063515,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Algorab 12.276",
-      "lockoutStart": 1742189810131,
+      "lockoutGalaxy": "DG Duzakh 8.196",
+      "lockoutStart": 1742526063552,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Enronia 0.49B",
-      "lockoutStart": 1742190002415,
-      "lockoutTime": 83998000
-    },
-    {
-      "lockoutGalaxy": "DG Enronia 2.49B",
-      "lockoutStart": 1742190002932,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Enronia 0.49A",
-      "lockoutStart": 1742190155883,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Enronia 6.49A",
-      "lockoutStart": 1742190191167,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Enronia 10.49",
-      "lockoutStart": 1742190191182,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Alaraph 0.116",
-      "lockoutStart": 1742190454998,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Alaraph 6.116",
-      "lockoutStart": 1742190461804,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Bharani 0.400C",
-      "lockoutStart": 1742190632459,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Bharani 2.400C",
-      "lockoutStart": 1742190634835,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Bharani 12.400",
-      "lockoutStart": 1742190634852,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Felix the Star 0.335",
-      "lockoutStart": 1742190796614,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Felix the Star 3.335",
-      "lockoutStart": 1742190800513,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Javor 0.194",
-      "lockoutStart": 1742191011047,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Javor 6.194",
-      "lockoutStart": 1742191036308,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Vulpis Plethoris 0.86A",
-      "lockoutStart": 1742191398948,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Vulpis Plethoris 7.86A",
-      "lockoutStart": 1742191405381,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Vulpis Plethoris 0.86B",
-      "lockoutStart": 1742191534311,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Vulpis Plethoris 4.86B",
-      "lockoutStart": 1742191536370,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Vulpis Plethoris 13.86",
-      "lockoutStart": 1742191536398,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Vulpis Plethoris 0.486B",
-      "lockoutStart": 1742191765242,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Vulpis Plethoris 4.486B",
-      "lockoutStart": 1742191784858,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Vulpis Plethoris 0.486A",
-      "lockoutStart": 1742191969532,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Vulpis Plethoris 4.486A",
-      "lockoutStart": 1742192031716,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Vulpis Plethoris 11.486",
-      "lockoutStart": 1742192031754,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Bengal 0.356B",
-      "lockoutStart": 1742192231153,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Bengal 2.356B",
-      "lockoutStart": 1742192252243,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Bengal 0.356A",
-      "lockoutStart": 1742192410647,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Bengal 2.356A",
-      "lockoutStart": 1742192434173,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Bengal 6.356",
-      "lockoutStart": 1742192434224,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Varanasi 0.506",
-      "lockoutStart": 1742192722514,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Varanasi 4.506",
-      "lockoutStart": 1742192723533,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Chow 0.493C",
-      "lockoutStart": 1742192889980,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Chow 2.493C",
-      "lockoutStart": 1742192921415,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Chow 11.493",
-      "lockoutStart": 1742192921470,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Kobil 0.85A",
-      "lockoutStart": 1742193157130,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Kobil 2.85A",
-      "lockoutStart": 1742193160006,
+      "lockoutGalaxy": "DG Duzakh 0.408B",
+      "lockoutStart": 1742526197467,
       "lockoutTime": 3600000
     }
   ]

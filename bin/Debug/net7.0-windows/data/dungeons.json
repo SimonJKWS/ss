@@ -15449,10 +15449,16 @@
         "galaxy": "DG Tejat Prior 1.374",
         "mobs": [
           {
-            "name": "gacheINMYgash",
+            "name": "GBH-Insured",
             "ship": "Diamond Transport",
-            "level": 296,
+            "level": 312,
             "amount": 8
+          },
+          {
+            "name": "AI Small Kinetic Missile",
+            "ship": "Small Kinetic Missile Hull",
+            "level": 312,
+            "amount": 1
           }
         ]
       },
@@ -16166,10 +16172,16 @@
         "galaxy": "DG Anomalous 3.187B",
         "mobs": [
           {
-            "name": "Horse Powah",
+            "name": "Djibooty",
             "ship": "Diamond Transport",
             "level": 296,
             "amount": 8
+          },
+          {
+            "name": "AI Small Kinetic Missile",
+            "ship": "Small Kinetic Missile Hull",
+            "level": 296,
+            "amount": 1
           }
         ]
       },

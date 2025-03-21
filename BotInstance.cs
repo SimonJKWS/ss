@@ -1579,7 +1579,7 @@ namespace ssbot_6_cs {
                         UpdateLabel();
                         continue;
                     }
-                    RefreshRenderState();
+                    //RefreshRenderState();
                     // Check login state
                     UpdateLoginState();
                     if(lastLoginState == LoginState.InGame && loginState != LoginState.InGame) {

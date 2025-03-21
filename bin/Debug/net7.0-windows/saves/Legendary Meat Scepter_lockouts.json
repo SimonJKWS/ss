@@ -29,6 +29,26 @@
       "lockoutGalaxy": "DG Languid 3.42B",
       "lockoutStart": 1742252819280,
       "lockoutTime": 280382000000
+    },
+    {
+      "lockoutGalaxy": "DG Tejat Prior 0.374",
+      "lockoutStart": 1742525641686,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tejat Prior 4.374",
+      "lockoutStart": 1742525643195,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tango 0.131B",
+      "lockoutStart": 1742526109478,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tango 3.131B",
+      "lockoutStart": 1742526126024,
+      "lockoutTime": 3600000
     }
   ]
 }

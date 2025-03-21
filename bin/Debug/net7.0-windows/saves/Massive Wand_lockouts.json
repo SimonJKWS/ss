@@ -6,168 +6,23 @@
       "lockoutTime": 453162000
     },
     {
-      "lockoutGalaxy": "DG Hulgo 0.283B",
-      "lockoutStart": 1742189599617,
+      "lockoutGalaxy": "DG Asellus Tertius 0.174",
+      "lockoutStart": 1742525591277,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Hulgo 4.283B",
-      "lockoutStart": 1742189617240,
+      "lockoutGalaxy": "DG Asellus Tertius 3.174",
+      "lockoutStart": 1742525601362,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Hulgo 0.283A",
-      "lockoutStart": 1742189708414,
+      "lockoutGalaxy": "DG Davidson 0.243C",
+      "lockoutStart": 1742526042808,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Hulgo 2.283A",
-      "lockoutStart": 1742189720651,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Hulgo 8.283",
-      "lockoutStart": 1742189720659,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Sonomine 0.340",
-      "lockoutStart": 1742189944556,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Sonomine 5.340",
-      "lockoutStart": 1742189953295,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Enronia 0.404B",
-      "lockoutStart": 1742190198241,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Enronia 6.404B",
-      "lockoutStart": 1742190206794,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Enronia 0.404A",
-      "lockoutStart": 1742190308221,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Enronia 2.404A",
-      "lockoutStart": 1742190315423,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Enronia 10.404",
-      "lockoutStart": 1742190315439,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Kobil 0.85B",
-      "lockoutStart": 1742190648159,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Kobil 3.85B",
-      "lockoutStart": 1742190653088,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Kobil 0.85A",
-      "lockoutStart": 1742190799457,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Kobil 2.85A",
-      "lockoutStart": 1742190831990,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Kobil 10.85",
-      "lockoutStart": 1742190831996,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Marka 0.497B",
-      "lockoutStart": 1742191402775,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Marka 2.497B",
-      "lockoutStart": 1742191413070,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Marka 0.497A",
-      "lockoutStart": 1742191537510,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Marka 2.497A",
-      "lockoutStart": 1742191537820,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Marka 6.497",
-      "lockoutStart": 1742191537837,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Belkor 0.237",
-      "lockoutStart": 1742191674544,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Belkor 3.237",
-      "lockoutStart": 1742191681725,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Belkor 0.369",
-      "lockoutStart": 1742191862298,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Belkor 4.369",
-      "lockoutStart": 1742191886561,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Tightrope 0.141",
-      "lockoutStart": 1742192516160,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Tightrope 5.141",
-      "lockoutStart": 1742192521326,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG adum 0.370",
-      "lockoutStart": 1742192704349,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG adum 5.370",
-      "lockoutStart": 1742192709684,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Equuleus 0.435",
-      "lockoutStart": 1742192857842,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Equuleus 3.435",
-      "lockoutStart": 1742192871725,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Acrux 0.398",
-      "lockoutStart": 1742193111127,
+      "lockoutGalaxy": "DG Davidson 2.243C",
+      "lockoutStart": 1742526071828,
       "lockoutTime": 3600000
     }
   ]

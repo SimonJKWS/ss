@@ -16,8 +16,13 @@
       "lockoutTime": 351767000
     },
     {
-      "lockoutGalaxy": "DG Axer 0.269A",
-      "lockoutStart": 1742220602280,
+      "lockoutGalaxy": "DG Asellus Tertius 0.499",
+      "lockoutStart": 1742525662091,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Asellus Tertius 4.499",
+      "lockoutStart": 1742525674694,
       "lockoutTime": 3600000
     }
   ]

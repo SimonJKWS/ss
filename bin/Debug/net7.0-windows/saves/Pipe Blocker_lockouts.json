@@ -11,9 +11,19 @@
       "lockoutTime": 3091000000
     },
     {
-      "lockoutGalaxy": "DG Daris 0.59B",
-      "lockoutStart": 1742220602348,
+      "lockoutGalaxy": "DG Dona 3.88B",
+      "lockoutStart": 1742526009401,
       "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Dona 0.88A",
+      "lockoutStart": 1742526091220,
+      "lockoutTime": 3220000
+    },
+    {
+      "lockoutGalaxy": "DG Dona 4.88A",
+      "lockoutStart": 1742526091221,
+      "lockoutTime": 3220000000
     }
   ]
 }

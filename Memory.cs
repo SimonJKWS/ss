@@ -36,7 +36,7 @@ namespace ssbot_6_cs {
         public MemoryAddress credits = new(0x881388, 0x0);
         public MemoryAddress renderState = new(0x88117C, 0x0); //Render State in CE
         public MemoryAddress clientFocused = new(0x854DFC, 0x0); // This is the address that gets NOP'd -> Purpose is to NOP code that amends and then set this to 1 to trick game into thinking it's focused
-        public MemoryAddress isDocked = new(0x8813C7, 0x0);
+        public MemoryAddress isDocked = new(0x8D4520, 0x0);
         public MemoryAddress dockedAt = new(0x00856714, new List<int> { 0x0, 0x8, 0x4, 0x9C }, 0x0);
         public MemoryAddress guiStart = new(GUI_BASE, new List<int> { 0x38, 0x20 }, 0x0);
         public MemoryAddress gui2Start = new(GUI_BASE, new List<int> { 0x40, 0x8, 0x14 }, 0x0);

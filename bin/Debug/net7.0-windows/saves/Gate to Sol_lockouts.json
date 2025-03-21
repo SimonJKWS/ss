@@ -9,6 +9,11 @@
       "lockoutGalaxy": "DG Benbova 0.31",
       "lockoutStart": 1742168176843,
       "lockoutTime": 365024000
+    },
+    {
+      "lockoutGalaxy": "DG Gaiman 0.517",
+      "lockoutStart": 1742526086944,
+      "lockoutTime": 3600000
     }
   ]
 }

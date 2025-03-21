@@ -41,99 +41,9 @@
       "lockoutTime": 345538000000
     },
     {
-      "lockoutGalaxy": "DG Medley 0.320A",
-      "lockoutStart": 1742189381074,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Medley 2.320A",
-      "lockoutStart": 1742189392933,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Medley 10.320",
-      "lockoutStart": 1742189392944,
-      "lockoutTime": 3600000
-    },
-    {
       "lockoutGalaxy": "DG Phenoko 0.40",
       "lockoutStart": 1742189584055,
       "lockoutTime": 343617000
-    },
-    {
-      "lockoutGalaxy": "DG Phenoko 5.40",
-      "lockoutStart": 1742189584060,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Phenoko 0.342A",
-      "lockoutStart": 1742189838342,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Phenoko 5.342A",
-      "lockoutStart": 1742189841677,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Phenoko 0.342B",
-      "lockoutStart": 1742189933732,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Phenoko 3.342B",
-      "lockoutStart": 1742189977832,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Phenoko 11.342",
-      "lockoutStart": 1742189977840,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Karlinst 0.460",
-      "lockoutStart": 1742190247758,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Karlinst 8.460",
-      "lockoutStart": 1742190273858,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Dalra 0.305A",
-      "lockoutStart": 1742190469420,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Dalra 3.305A",
-      "lockoutStart": 1742190478623,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Dalra 12.305",
-      "lockoutStart": 1742190478641,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Dalra 0.436",
-      "lockoutStart": 1742190652024,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Dalra 5.436",
-      "lockoutStart": 1742190678868,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Zone 0.34A",
-      "lockoutStart": 1742190840086,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Zone 2.34A",
-      "lockoutStart": 1742190870452,
-      "lockoutTime": 3600000
     },
     {
       "lockoutGalaxy": "DG Zone 0.34B",
@@ -146,128 +56,28 @@
       "lockoutTime": 342253000000
     },
     {
-      "lockoutGalaxy": "DG Zone 10.34",
-      "lockoutStart": 1742190948339,
+      "lockoutGalaxy": "DG Gambit 0.213",
+      "lockoutStart": 1742525640470,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Oneida 0.211A",
-      "lockoutStart": 1742191166469,
+      "lockoutGalaxy": "DG Gambit 5.213",
+      "lockoutStart": 1742525673251,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Oneida 5.211A",
-      "lockoutStart": 1742191175231,
+      "lockoutGalaxy": "DG Asellus Tertius 4.410",
+      "lockoutStart": 1742526062115,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Oneida 0.211B",
-      "lockoutStart": 1742191327122,
+      "lockoutGalaxy": "DG Alii 0.522C",
+      "lockoutStart": 1742526180951,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Oneida 5.211B",
-      "lockoutStart": 1742191351044,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Oneida 12.211",
-      "lockoutStart": 1742191351077,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Marax 0.278",
-      "lockoutStart": 1742191521653,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Marax 7.278",
-      "lockoutStart": 1742191560542,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Pollux 0.149",
-      "lockoutStart": 1742191708986,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Pollux 5.149",
-      "lockoutStart": 1742191766793,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Jackal 0.68",
-      "lockoutStart": 1742191879238,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Jackal 3.68",
-      "lockoutStart": 1742191890922,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Medley 0.135C",
-      "lockoutStart": 1742192058647,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Medley 2.135C",
-      "lockoutStart": 1742192061077,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Medley 12.135",
-      "lockoutStart": 1742192061096,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Booka 0.365",
-      "lockoutStart": 1742192262756,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Booka 7.365",
-      "lockoutStart": 1742192283910,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Booka 0.449",
-      "lockoutStart": 1742192495064,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Booka 5.449",
-      "lockoutStart": 1742192500355,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Phenoko 0.142B",
-      "lockoutStart": 1742192655823,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Phenoko 4.142B",
-      "lockoutStart": 1742192662338,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Phenoko 0.142A",
-      "lockoutStart": 1742192768325,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Phenoko 3.142A",
-      "lockoutStart": 1742192774466,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Phenoko 9.142",
-      "lockoutStart": 1742192774503,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Goshor 0.267",
-      "lockoutStart": 1742192901030,
+      "lockoutGalaxy": "DG Alii 2.522C",
+      "lockoutStart": 1742526196098,
       "lockoutTime": 3600000
     }
   ]
