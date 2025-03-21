@@ -1,4 +1,6 @@
-﻿namespace ssbot_6_cs
+﻿using System.Threading.Tasks;
+
+namespace ssbot_6_cs
 {
     internal class AI_Assist : AI
     {
@@ -97,7 +99,7 @@
             }
         }
         // ===== Update
-        public override void Update()
+        public override async void Update()
         {
             base.Update();
 
@@ -250,24 +252,29 @@
                     break;
                 case Role.Engi:
                     bool shouldElec = true;
-                    LogAction("**ElecBeamOn**");
                     bool hasLoot = bot.entityList.loot.Count > 0;
                     var elecTractor = bot.inventory.GetItem(Program.ElecTractors);
                     if (elecTractor != null && bot.botSettings.focusElec != "" && (!elecTractor.isEquipped || !bot.playerEntity.isTractored))
                     {
+                        var target = bot.entityList.FindByName(bot.botSettings.focusElec, ref bot.entityList.allShips);
                         // Equip elec tractor
-                        if (elecTractor == null) break;
+                        if (target == null) break;
+                        if (target.relation != 2)
+                        {
+                            LogAction("Skipping target: Not in squad (relation != 2)");
+                            break;
+                        }
+                        if (target.energy / target.energyMax > 0.9f && hasLoot) shouldElec = false;                       
+                        if (shouldElec) bot.Tractor(target);
+                        LogAction("**ElecBeamOn**");
                         if (!elecTractor.isEquipped)
                         {
+                            Task.Delay(1000);
                             bot.inventory.UseItem(elecTractor);
 
                             break;
                         }
-
-                        var target = bot.entityList.FindByName(bot.botSettings.focusElec, ref bot.entityList.allShips);
-                        if (target == null) break;
-                        if (target.energy / target.energyMax > 0.9f && hasLoot) shouldElec = false;
-                        if (shouldElec) bot.Tractor(target);
+                   
                     }
                     if (allowLootScooping)
                     {

@@ -103,6 +103,7 @@ namespace ssbot_6_cs
             bot!.memory.Write(item.id2, bot.memory.hotkey0itemID2);
             bot!.memory.Write(item.id1, bot.memory.hotkey0itemID1);
             await bot!.SendKey('0');
+            item.Read(item.address, bot);
             mtxUseItem = false;
             bot.LogPurple($"Used Item: {item.name}");
         }
