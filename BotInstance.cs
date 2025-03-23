@@ -918,14 +918,14 @@ namespace ssbot_6_cs {
         {
             try
             {
-                LogAction("Attempting to open Reclaim Ship dialog...");
+                bool ReclaimDialogOpen = memory.Read<bool>(memory.ReclaimDialogToggle.finalAddress);
+               
+                if (!ReclaimDialogOpen)
+                {
+                    memory.Write(true, memory.ReclaimDialogToggle);
+                    
+                }
 
-                // Step 1: Press 'R' to try and open the dialog
-                await SendKey('R');
-                await Task.Delay(500); // Give GUI time to appear
-                memory.UpdateAddresses();
-
-                // Step 2: Locate upperOverlayLayer (main GUI layer for popups)
                 var overlay = SSGuiElement.FindByName(memory, "upperOverlayLayer", 1, true);
                 if (overlay == null)
                 {
@@ -934,8 +934,6 @@ namespace ssbot_6_cs {
                 }
 
                 overlay.GetChildren(memory);
-
-                // Step 3: Look for the Reclaim dialog inside overlay
                 var reclaimDialog = overlay.FindChildByName(memory, "genericListDialog", 2);
                 if (reclaimDialog == null)
                 {
@@ -944,34 +942,11 @@ namespace ssbot_6_cs {
                 }
 
                 reclaimDialog.GetChildren(memory);
+                var reclaimButton = reclaimDialog.FindChildByName(memory, "genericListButton2", 3);
 
-                // Step 4: Look for the 'Reclaim ship here' button
-                var reclaimButton = reclaimDialog.FindChildByText(memory, "Reclaim ship here", 3);
-
-                // Fallback: find by known dialog name
-                if (reclaimButton == null)
-                {
-                    reclaimButton = reclaimDialog.FindChildByName(memory, "genericListButton2", 3);
-                    if (reclaimButton != null)
-                        LogAction("Found reclaim button by name: genericListButton2");
-                }
-
-                if (reclaimButton == null)
-                {
-                    LogError("Could not find Reclaim button.");
-                    return;
-                }
-
-                if (!reclaimButton.enabled)
-                {
-                    LogAction("Reclaim button is present but not enabled.");
-                    return;
-                }
-
-                // Step 5: Click to reclaim
                 SSGuiElement.Click(reclaimButton, this);
                 LogAction("Clicked 'Reclaim ship here' button.");
-                await Task.Delay(2000); // Let the reclaim animation/dialog complete
+                await Task.Delay(2000); 
             }
             catch (Exception ex)
             {
@@ -1804,47 +1779,32 @@ namespace ssbot_6_cs {
                     {
                         LogAction("Dead");
                         ai?.Update();
-
                         Entity? OwnShip = entityList.allEntities.FirstOrDefault(
                             e => e.name == playerEntity.name && e.id != playerEntity.id && e.type == Entity.EntityTypes.ship);
-
                         if (OwnShip != null)
                         {
                             SelectTarget(ref OwnShip);
-
                             float distance = Vector2.Distance(playerEntity.position, OwnShip.position);
-
                             if (OwnShip.stasisType == 2)
                             {
-                                if (distance > 50f)
+                                if (distance > 50f && !IsAutopilotOn())
                                 {
                                     Autopilot(OwnShip);
                                 }
                                 else
                                 {
-                                    // Press R to open reclaim dialog
-                                    LogAction("Sending 'R' to open reclaim dialog.");
-                                    SendKey('R').Wait();
-                                    Thread.Sleep(200);
-
-                                    TryReclaimShipViaGui();
+                                    _ = TryReclaimShipViaGui();
                                 }
                             }
-                            else if (OwnShip.stasisType == 1 || distance > 50f)
+                            else if (OwnShip.stasisType == 1 && !IsAutopilotOn() || distance > 50f && !IsAutopilotOn())
                             {
                                 Autopilot(OwnShip.position);
                             }
+                            UpdateLabel();
+                            Thread.Sleep(50);
+                            continue;
                         }
-                        else
-                        {
-                            LogAction("Original ship not found in entity list.");
-                        }
-
-                        UpdateLabel();
-                        Thread.Sleep(50);
-                        continue;
                     }
-
                     // Handle position lock
                     if (lockToPositionToggle) {
                         if(Vector2.Distance(playerEntity.position, lockToPosition) > 100) {

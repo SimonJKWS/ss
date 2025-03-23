@@ -1263,6 +1263,17 @@ namespace ssbot_6_cs
         {
 
         }
+        //=================================================== TASKS =========================================================
+        private void ChangeToProspectorShip_Click(object sender, EventArgs e)
+        {
+            CommandRegistry.ChangeToProspectorShip();
+        }
+
+        private void ChangeToMainShip_Click(object sender, EventArgs e)
+        {
+            CommandRegistry.ChangeToMainShip();
+        }
+
     }
 
     public static class ThreadHelperClass

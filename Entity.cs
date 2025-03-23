@@ -30,6 +30,7 @@ namespace ssbot_6_cs {
         public uint id;
         public string? shipname;
         public string? shiptype;
+        public string? shipAlias;
         public byte stasisType;
         public int level;
         public int droneLevel;
@@ -83,6 +84,7 @@ namespace ssbot_6_cs {
                     if(type == EntityTypes.ship) {
                         shipname = memory.ReadString(entityAddress + Memory.Offsets.entity_shipname);
                         shiptype = memory.ReadString(entityAddress + Memory.Offsets.entity_shiptype);
+                        shipAlias = memory.ReadString(entityAddress + Memory.Offsets.entity_shipAlias);
 
                         stasisType = memory.Read<byte>(entityAddress + Memory.Offsets.entity_stasisType);
                     }

@@ -94,7 +94,7 @@ namespace ssbot_6_cs {
         //public MemoryAddress weaponStatList = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0xC, 0xC, 0x3C, 0xC, 0xB4, }, 0x0); // OLD
         public MemoryAddress shipInfoToggle = new(GUI_BASE, new List<int> { 0x38, 0x4, 0x20, 0x0 }, 0x98);
         public MemoryAddress shipBonusToggle = new(GUI_BASE, new List<int> { 0x38, 0x4, 0x20, 0x0 }, 0x98);
-
+        public MemoryAddress ReclaimDialogToggle = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x1C, 0xC, 0x4, 0x0}, 0x98);
         public MemoryAddress characterSelectionWindow = new(GUI_BASE, new List<int> { 0x40, 0x8, 0x14, 0x18 }, 0x0);
         public MemoryAddress blackBoxStaticText = new(GUI_BASE, new List<int> { 0xC, 0xC, 0xC, 0x30, 0xC, 0x14 }, 0x0);
 
@@ -107,6 +107,7 @@ namespace ssbot_6_cs {
             public const int entity_teamname = 0x4A0;
             public const int entity_shipname = 0x8C4;
             public const int entity_shiptype = 0x8DC;
+            public const int entity_shipAlias = 0x874;
             public const int entity_relation = 0x438;
             public const int entity_isSquadded = 0x98;
 
@@ -204,6 +205,7 @@ namespace ssbot_6_cs {
             tradeTableTradeItems.ResolveAddress(this);
             weaponStatList.ResolveAddress(this);
             shipInfoToggle.ResolveAddress(this);
+            ReclaimDialogToggle.ResolveAddress(this);
             shipBonusToggle.ResolveAddress(this);
 
             characterSelectionWindow.ResolveAddress(this);

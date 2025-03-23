@@ -16,23 +16,23 @@
    │  │  ├─ []
    │  │  ├─ []
    │  │  ├─ []
-   │  │  ├─ >>> [fpsdisplaytxtprism] "Prims: 23066" <<<
+   │  │  ├─ >>> [fpsdisplaytxtprism] "Prims: 27814" <<<
    │  │  │  └─ >>> [] <<<
    │  │  │     ├─ []
    │  │  │     └─ []
-   │  │  ├─ >>> [fpsdisplaytxtfps] "FPS: 61.80" <<<
+   │  │  ├─ >>> [fpsdisplaytxtfps] "FPS: 60.83" <<<
    │  │  │  └─ >>> [] <<<
    │  │  │     ├─ []
    │  │  │     └─ []
-   │  │  ├─ >>> [fpsdisplaytxtlfps] "LogicFPS: 61.80" <<<
+   │  │  ├─ >>> [fpsdisplaytxtlfps] "LogicFPS: 60.83" <<<
    │  │  │  └─ >>> [] <<<
    │  │  │     ├─ []
    │  │  │     └─ []
-   │  │  ├─ >>> [fpsdisplaytxtdelay] "AverageServerDelay: 103ms" <<<
+   │  │  ├─ >>> [fpsdisplaytxtdelay] "AverageServerDelay: 112ms" <<<
    │  │  │  └─ >>> [] <<<
    │  │  │     ├─ []
    │  │  │     └─ []
-   │  │  └─ >>> [fpsdisplaytxtband] "bandwidth: 1876.10bytes/s" <<<
+   │  │  └─ >>> [fpsdisplaytxtband] "bandwidth: 3627.11bytes/s" <<<
    │  │     └─ >>> [] <<<
    │  │        ├─ []
    │  │        └─ []
@@ -569,13 +569,13 @@
    │  │  │        └─ >>> [] <<<
    │  │  │           ├─ []
    │  │  │           └─ []
-   │  │  ├─ >>> [progress1] "2,792,749" <<<
+   │  │  ├─ >>> [progress1] "0" <<<
    │  │  │  ├─ [__UNDEFINED__4]
    │  │  │  └─ [__UNDEFINED__5]
-   │  │  ├─ >>> [progress2] "71,850" <<<
+   │  │  ├─ >>> [progress2] "1" <<<
    │  │  │  ├─ [__UNDEFINED__6]
    │  │  │  └─ [player_energy_fuel]
-   │  │  ├─ >>> [progress3] "Radish Torch" <<<
+   │  │  ├─ >>> [progress3] <<<
    │  │  │  ├─ [__UNDEFINED__7]
    │  │  │  └─ [__UNDEFINED__8]
    │  │  ├─ >>> [progress4] <<<
@@ -590,7 +590,7 @@
    │  │  │  │  └─ >>> [] <<<
    │  │  │  │     ├─ []
    │  │  │  │     └─ []
-   │  │  │  └─ >>> [] <<<
+   │  │  │  └─ >>> [] "aMAINSHIP" <<<
    │  │  │     └─ >>> [] <<<
    │  │  │        ├─ []
    │  │  │        └─ []
@@ -602,19 +602,32 @@
    │  │     ├─ >>> [progressCredits] "4.46b" <<<
    │  │     │  └─ >>> [__UNDEFINED__14] <<<
    │  │     │     └─ [__UNDEFINED__15]
-   │  │     ├─ >>> [progressHullSpace] "4,067 / 8,665" <<<
+   │  │     ├─ >>> [progressHullSpace] "0 / 0" <<<
    │  │     │  └─ >>> [__UNDEFINED__16] <<<
    │  │     │     └─ [__UNDEFINED__17]
-   │  │     ├─ >>> [progressCargoSpace] "0 / 12" <<<
+   │  │     ├─ >>> [progressCargoSpace] "0 / 0" <<<
    │  │     │  └─ >>> [__UNDEFINED__18] <<<
    │  │     │     └─ [__UNDEFINED__19]
    │  │     ├─ >>> [progressSpeed] "    0" <<<
    │  │     │  └─ >>> [__UNDEFINED__20] <<<
    │  │     │     └─ [__UNDEFINED__21]
-   │  │     ├─ >>> [progressDamage] "95% " <<<
+   │  │     ├─ >>> [progressDamage] "100%" <<<
    │  │     │  └─ >>> [__UNDEFINED__22] <<<
    │  │     │     └─ [__UNDEFINED__23]
-   │  │     └─ [targetActionButtonGrid]
+   │  │     └─ >>> [targetActionButtonGrid] <<<
+   │  │        └─ >>> [__UNDEFINED__24] <<<
+   │  │           ├─ >>> [] <<<
+   │  │           │  └─ >>> [] <<<
+   │  │           │     ├─ []
+   │  │           │     └─ []
+   │  │           ├─ >>> [] <<<
+   │  │           │  └─ >>> [] <<<
+   │  │           │     ├─ []
+   │  │           │     └─ []
+   │  │           └─ >>> [] <<<
+   │  │              └─ >>> [] <<<
+   │  │                 ├─ []
+   │  │                 └─ []
    │  ├─ >>> [under_bottom_bar] <<<
    │  │  ├─ []
    │  │  ├─ []
@@ -857,6 +870,7 @@
    │  │  ├─ []
    │  │  ├─ []
    │  │  ├─ []
+   │  │  ├─ []
    │  │  └─ []
    │  └─ >>> [lagkillerindicator] <<<
    │     ├─ []
@@ -885,33 +899,43 @@
    │  │  ├─ [radarZoomOut] "-"
    │  │  ├─ [radarZoomIn] "+"
    │  │  └─ [radarButtonClose]
-   │  ├─ >>> [targetInfoBox] <<<
+   │  ├─ >>> [galaxyMapDialog] <<<
    │  │  ├─ []
    │  │  ├─ []
    │  │  ├─ []
-   │  │  └─ >>> [mainTargetInfoText] <<<
-   │  │     └─ >>> [] <<<
-   │  │        ├─ []
-   │  │        └─ []
-   │  └─ >>> [galaxyMapDialog] <<<
+   │  │  ├─ >>> [galaxyMap] <<<
+   │  │  │  ├─ >>> [] <<<
+   │  │  │  │  ├─ []
+   │  │  │  │  ├─ []
+   │  │  │  │  ├─ []
+   │  │  │  │  └─ []
+   │  │  │  └─ >>> [] <<<
+   │  │  │     ├─ []
+   │  │  │     ├─ []
+   │  │  │     └─ []
+   │  │  ├─ >>> [galaxyMapTitle] "Galaxy Map" <<<
+   │  │  │  └─ >>> [] <<<
+   │  │  │     ├─ []
+   │  │  │     └─ []
+   │  │  └─ [galaxyMapCloseButton]
+   │  └─ >>> [targetInfoBox] <<<
    │     ├─ []
    │     ├─ []
    │     ├─ []
-   │     ├─ >>> [galaxyMap] <<<
-   │     │  ├─ >>> [] <<<
-   │     │  │  ├─ []
-   │     │  │  ├─ []
-   │     │  │  ├─ []
-   │     │  │  └─ []
-   │     │  └─ >>> [] <<<
-   │     │     ├─ []
-   │     │     ├─ []
-   │     │     └─ []
-   │     ├─ >>> [galaxyMapTitle] "EarthForce Space - Galaxy Map" <<<
-   │     │  └─ >>> [] <<<
-   │     │     ├─ []
-   │     │     └─ []
-   │     └─ [galaxyMapCloseButton]
+   │     └─ >>> [mainTargetInfoText] "Curse
+
+Distance: 14
+Allied Ship
+Resplendent Nullifier Shell
+Hull Class: Support Freighter
+Level: Spartan (5618)
+Person Ship
+Glory: 57
+Team: Eminence Front
+" <<<
+   │        └─ >>> [] <<<
+   │           ├─ []
+   │           └─ []
    ├─ >>> [lowerDialogLayer] <<<
    │  ├─ >>> [TranswarpManager] "Select Warp Destination" <<<
    │  │  ├─ []
@@ -1036,6 +1060,162 @@
    │  │  │     ├─ []
    │  │  │     └─ []
    │  │  └─ [slaveJumpGalaxyMapCloseButton]
+   │  ├─ >>> [shipInfoDialog] <<<
+   │  │  ├─ []
+   │  │  ├─ []
+   │  │  ├─ []
+   │  │  ├─ [activeTweaksButton] "Temporary Bonus Window"
+   │  │  ├─ [__UNDEFINED__28]
+   │  │  ├─ [__UNDEFINED__29]
+   │  │  ├─ >>> [shipStaticHullName] "Spirit" <<<
+   │  │  │  └─ >>> [] <<<
+   │  │  │     ├─ []
+   │  │  │     └─ []
+   │  │  ├─ >>> [shipStaticTechLevel] "Tech 0 Light Fighter" <<<
+   │  │  │  └─ >>> [] <<<
+   │  │  │     ├─ []
+   │  │  │     └─ []
+   │  │  ├─ [__UNDEFINED__30]
+   │  │  ├─ [__UNDEFINED__31]
+   │  │  ├─ >>> [__UNDEFINED__32] "Top Speed:" <<<
+   │  │  │  └─ >>> [] <<<
+   │  │  │     ├─ []
+   │  │  │     └─ []
+   │  │  ├─ >>> [shipStaticTopSpeed] "46" <<<
+   │  │  │  └─ >>> [] <<<
+   │  │  │     ├─ []
+   │  │  │     └─ []
+   │  │  ├─ [__UNDEFINED__33]
+   │  │  ├─ >>> [__UNDEFINED__34] "Hull Space:" <<<
+   │  │  │  └─ >>> [] <<<
+   │  │  │     ├─ []
+   │  │  │     └─ []
+   │  │  ├─ >>> [shipStaticSpace] "0" <<<
+   │  │  │  └─ >>> [] <<<
+   │  │  │     ├─ []
+   │  │  │     └─ []
+   │  │  ├─ [__UNDEFINED__35]
+   │  │  ├─ >>> [__UNDEFINED__36] "Mass:" <<<
+   │  │  │  └─ >>> [] <<<
+   │  │  │     ├─ []
+   │  │  │     └─ []
+   │  │  ├─ >>> [shipStaticWeight] "1,000" <<<
+   │  │  │  └─ >>> [] <<<
+   │  │  │     ├─ []
+   │  │  │     └─ []
+   │  │  ├─ [__UNDEFINED__37]
+   │  │  ├─ >>> [__UNDEFINED__38] "Shields:" <<<
+   │  │  │  └─ >>> [] <<<
+   │  │  │     ├─ []
+   │  │  │     └─ []
+   │  │  ├─ >>> [shipStaticShields] "0 (0/s)" <<<
+   │  │  │  └─ >>> [] <<<
+   │  │  │     ├─ []
+   │  │  │     └─ []
+   │  │  ├─ [__UNDEFINED__39]
+   │  │  ├─ >>> [__UNDEFINED__40] "Energy:" <<<
+   │  │  │  └─ >>> [] <<<
+   │  │  │     ├─ []
+   │  │  │     └─ []
+   │  │  ├─ >>> [shipStaticEnergy] "1 (10/s)" <<<
+   │  │  │  └─ >>> [] <<<
+   │  │  │     ├─ []
+   │  │  │     └─ []
+   │  │  ├─ [__UNDEFINED__41]
+   │  │  ├─ >>> [__UNDEFINED__42] "Turning:" <<<
+   │  │  │  └─ >>> [] <<<
+   │  │  │     ├─ []
+   │  │  │     └─ []
+   │  │  ├─ >>> [shipStaticTurning] "85 deg/s" <<<
+   │  │  │  └─ >>> [] <<<
+   │  │  │     ├─ []
+   │  │  │     └─ []
+   │  │  ├─ [__UNDEFINED__43]
+   │  │  ├─ >>> [__UNDEFINED__44] "Acceleration:" <<<
+   │  │  │  └─ >>> [] <<<
+   │  │  │     ├─ []
+   │  │  │     └─ []
+   │  │  ├─ >>> [shipStaticThrust] "29 /s^2" <<<
+   │  │  │  └─ >>> [] <<<
+   │  │  │     ├─ []
+   │  │  │     └─ []
+   │  │  ├─ [__UNDEFINED__45]
+   │  │  ├─ >>> [__UNDEFINED__46] "Subtype:" <<<
+   │  │  │  └─ >>> [] <<<
+   │  │  │     ├─ []
+   │  │  │     └─ []
+   │  │  ├─ >>> [shipStaticSubtype] <<<
+   │  │  │  └─ >>> [] <<<
+   │  │  │     ├─ []
+   │  │  │     └─ []
+   │  │  ├─ [__UNDEFINED__47]
+   │  │  ├─ >>> [__UNDEFINED__48] "Visibility:" <<<
+   │  │  │  └─ >>> [] <<<
+   │  │  │     ├─ []
+   │  │  │     └─ []
+   │  │  ├─ >>> [shipStaticVis] "93" <<<
+   │  │  │  └─ >>> [] <<<
+   │  │  │     ├─ []
+   │  │  │     └─ []
+   │  │  ├─ >>> [__UNDEFINED__49] "Resistances" <<<
+   │  │  │  └─ >>> [] <<<
+   │  │  │     ├─ []
+   │  │  │     └─ []
+   │  │  ├─ >>> [__UNDEFINED__50] "Presents resistance to damage types." <<<
+   │  │  │  └─ >>> [] <<<
+   │  │  │     ├─ []
+   │  │  │     └─ []
+   │  │  ├─ >>> [resistStatList] <<<
+   │  │  │  ├─ >>> [] <<<
+   │  │  │  │  ├─ []
+   │  │  │  │  └─ []
+   │  │  │  └─ >>> [] <<<
+   │  │  │     ├─ []
+   │  │  │     └─ []
+   │  │  ├─ >>> [__UNDEFINED__51] "Temporary Bonuses" <<<
+   │  │  │  └─ >>> [] <<<
+   │  │  │     ├─ []
+   │  │  │     └─ []
+   │  │  ├─ >>> [shipStaticNeuroTweak] "neurotweak" <<<
+   │  │  │  └─ >>> [] <<<
+   │  │  │     ├─ []
+   │  │  │     └─ []
+   │  │  ├─ >>> [buffStatList] <<<
+   │  │  │  ├─ >>> [] <<<
+   │  │  │  │  ├─ []
+   │  │  │  │  └─ []
+   │  │  │  └─ >>> [] <<<
+   │  │  │     ├─ []
+   │  │  │     └─ []
+   │  │  ├─ >>> [__UNDEFINED__52] "Weapon Stats" <<<
+   │  │  │  └─ >>> [] <<<
+   │  │  │     ├─ []
+   │  │  │     └─ []
+   │  │  ├─ [shipInfoShowCrits] "Crits?"
+   │  │  ├─ [shipInfoShowClass] "Class? (Beta)"
+   │  │  ├─ >>> [weaponStatList] <<<
+   │  │  │  ├─ >>> [] <<<
+   │  │  │  │  ├─ []
+   │  │  │  │  └─ []
+   │  │  │  └─ >>> [] <<<
+   │  │  │     ├─ []
+   │  │  │     └─ []
+   │  │  ├─ >>> [__UNDEFINED__53] "Permanent Bonuses" <<<
+   │  │  │  └─ >>> [] <<<
+   │  │  │     ├─ []
+   │  │  │     └─ []
+   │  │  ├─ >>> [shipStaticTweak] "augtweak" <<<
+   │  │  │  └─ >>> [] <<<
+   │  │  │     ├─ []
+   │  │  │     └─ []
+   │  │  ├─ >>> [augmenterStatList] <<<
+   │  │  │  ├─ >>> [] <<<
+   │  │  │  │  ├─ []
+   │  │  │  │  └─ []
+   │  │  │  └─ >>> [] <<<
+   │  │  │     ├─ []
+   │  │  │     └─ []
+   │  │  └─ [shipButtonClose]
    │  ├─ >>> [activeTweaksDialog] <<<
    │  │  ├─ []
    │  │  ├─ []
@@ -1125,687 +1305,6 @@
    │  │  ├─ [skinOffsetInc] "-->"
    │  │  ├─ [SkinOffsetDec] "<--"
    │  │  └─ [skinButtonClose]
-   │  ├─ >>> [stationDialog] <<<
-   │  │  ├─ []
-   │  │  ├─ []
-   │  │  ├─ []
-   │  │  ├─ [__UNDEFINED__82]
-   │  │  ├─ [__UNDEFINED__83]
-   │  │  ├─ [stationButtonUndock]
-   │  │  ├─ >>> [stationTabProperties] <<<
-   │  │  │  ├─ [__UNDEFINED__84]
-   │  │  │  ├─ [__UNDEFINED__85]
-   │  │  │  ├─ []
-   │  │  │  └─ []
-   │  │  ├─ >>> [generalDialog] <<<
-   │  │  │  ├─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ >>> [generalStaticDescrip] <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [bBoardTableGlobalGeneral] <<<
-   │  │  │  │  ├─ >>> [] <<<
-   │  │  │  │  │  ├─ []
-   │  │  │  │  │  └─ []
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [news_viewer] <<<
-   │  │  │  │  ├─ >>> [] <<<
-   │  │  │  │  │  └─ >>> [] <<<
-   │  │  │  │  │     ├─ []
-   │  │  │  │  │     └─ []
-   │  │  │  │  ├─ >>> [] <<<
-   │  │  │  │  │  └─ >>> [] <<<
-   │  │  │  │  │     ├─ []
-   │  │  │  │  │     └─ []
-   │  │  │  │  ├─ >>> [] <<<
-   │  │  │  │  │  └─ >>> [] <<<
-   │  │  │  │  │     ├─ []
-   │  │  │  │  │     └─ []
-   │  │  │  │  ├─ [] "Previous"
-   │  │  │  │  └─ [] "Next"
-   │  │  │  ├─ [generalButtonGeneral] "General"
-   │  │  │  ├─ [generalButtonNewsFeed] "News Feed"
-   │  │  │  ├─ >>> [generalTableListMissions] <<<
-   │  │  │  │  ├─ >>> [] <<<
-   │  │  │  │  │  ├─ []
-   │  │  │  │  │  └─ []
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ [generalButtonContactAgent] "Contact Agent"
-   │  │  │  ├─ [generalButtonFullService] "Full Service"
-   │  │  │  ├─ [generalButtonRepairAll] "Repair All"
-   │  │  │  └─ [generalCheckboxAutoRepair] "Auto Repair"
-   │  │  ├─ >>> [tradeDialog] <<<
-   │  │  │  ├─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ [tradeSearch]
-   │  │  │  ├─ >>> [tradeTabGoodSel] <<<
-   │  │  │  │  ├─ []
-   │  │  │  │  └─ []
-   │  │  │  ├─ >>> [tradeTableTradeCommodities] <<<
-   │  │  │  │  ├─ >>> [] <<<
-   │  │  │  │  │  ├─ []
-   │  │  │  │  │  └─ []
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [tradeTableTradeItems] <<<
-   │  │  │  │  ├─ >>> [] <<<
-   │  │  │  │  │  ├─ []
-   │  │  │  │  │  └─ []
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ [tradeHullSpace]
-   │  │  │  ├─ [__UNDEFINED__86]
-   │  │  │  ├─ >>> [tradeHullSpace_label] "4,067 / 8,665" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [tradeHullSpaceFree_label] "4,598 free hull space" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ [__UNDEFINED__87]
-   │  │  │  ├─ >>> [tradeStaticCreds] "0" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ [tradeButtonUndo] "Undo"
-   │  │  │  ├─ >>> [__UNDEFINED__88] <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [__UNDEFINED__89] "Specific Quantity" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ [tradeEditQuant]
-   │  │  │  ├─ [tradeButtonTrade] "Buy"
-   │  │  │  ├─ [tradeButtonSell] "Sell"
-   │  │  │  ├─ >>> [__UNDEFINED__90] <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [__UNDEFINED__91] "Limit" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ [tradeButtonBuyMax] "Buy Max"
-   │  │  │  ├─ >>> [tradeStaticBuyMaxNum] "0" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ [tradeButtonSellMax] "Sell Max"
-   │  │  │  ├─ >>> [tradeStaticSellMaxNum] "0" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ [__UNDEFINED__92]
-   │  │  │  └─ [tradeMenuTradeOptions]
-   │  │  ├─ >>> [shipsDialog] <<<
-   │  │  │  ├─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ [generalButtonViewSkins] "Barf's Paint and Bodyworks"
-   │  │  │  ├─ >>> [__UNDEFINED__93] "Choose between ships you own in this space station" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ [shipsTableSearch]
-   │  │  │  ├─ >>> [shipsTableShipList] <<<
-   │  │  │  │  ├─ >>> [] <<<
-   │  │  │  │  │  ├─ []
-   │  │  │  │  │  └─ []
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ [shipsMenuOptions*]
-   │  │  │  ├─ >>> [__UNDEFINED__94] "Current Ship:" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [shipsStaticCurShip] <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ [shipsButtonSellShip] "Sell Ship..."
-   │  │  │  ├─ [shipsButtonSellShipContent] "Sell Ship Contents"
-   │  │  │  ├─ [generalButtonRepairAllShipsDialog] "Repair Active"
-   │  │  │  └─ [shipsButtonUpgradeShip] "Upgrade or Buy Ship"
-   │  │  ├─ >>> [bBoardDialog] <<<
-   │  │  │  ├─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ [btnShowBB] "Bulletin Board"
-   │  │  │  ├─ [btnShowScores] "Top Scores"
-   │  │  │  ├─ [btnShowDgnScores] "Rift Scores"
-   │  │  │  ├─ [generalImageBmDom]
-   │  │  │  ├─ >>> [generalStaticDomStatus] "A cool, winter breeze comes in from the north" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [bboardTableInfluence] <<<
-   │  │  │  │  ├─ >>> [] <<<
-   │  │  │  │  │  ├─ []
-   │  │  │  │  │  └─ []
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ [bBoardButtonAddGlobal] "Add Message"
-   │  │  │  ├─ >>> [bBoardTableGlobal] <<<
-   │  │  │  │  ├─ >>> [] <<<
-   │  │  │  │  │  ├─ []
-   │  │  │  │  │  └─ []
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ [bBoardButtonMoreTopTeams] "More Teams"
-   │  │  │  ├─ >>> [bBoardTableTopTeams] <<<
-   │  │  │  │  ├─ >>> [] <<<
-   │  │  │  │  │  ├─ []
-   │  │  │  │  │  └─ []
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [bBoardStaticTeamInfo] <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [bBoardTableTopPlayers] <<<
-   │  │  │  │  ├─ >>> [] <<<
-   │  │  │  │  │  ├─ []
-   │  │  │  │  │  └─ []
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ [bBoardButtonMoreTop] "More Players"
-   │  │  │  └─ >>> [bBoardTableTopDGSquads] <<<
-   │  │  │     ├─ >>> [] <<<
-   │  │  │     │  ├─ []
-   │  │  │     │  └─ []
-   │  │  │     └─ >>> [] <<<
-   │  │  │        ├─ []
-   │  │  │        └─ []
-   │  │  ├─ >>> [skillzDialog] <<<
-   │  │  │  ├─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ [neuroBGimage]
-   │  │  │  ├─ >>> [skillzTableSkill] <<<
-   │  │  │  │  ├─ >>> [] <<<
-   │  │  │  │  │  ├─ []
-   │  │  │  │  │  └─ []
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [__UNDEFINED__95] "Available points:" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [skillzStaticSkillPoints] "0" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [skillzStaticSkillDesc] <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [__UNDEFINED__96] "Train your neurons." <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  └─ [skillzButtonAcquire] "Acquire Skill"
-   │  │  ├─ >>> [untrainDialog] <<<
-   │  │  │  ├─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ >>> [untrainStaticTotal] "__" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [untrainStaticDocStoryNeural] "..." <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ [untrainButtonOK] "Show Options"
-   │  │  │  ├─ [untrainButtonOK_all] "Reset All Skills"
-   │  │  │  ├─ [untrainButtonOK_class] "Reset Class Skills"
-   │  │  │  ├─ [untrainButtonOK_advclass] "Reset Adv. Subskills"
-   │  │  │  ├─ [untrainButtonOK_host] "Reset Hostility Skills"
-   │  │  │  └─ [untrainButtonOK_contres] "Reset Control Skills"
-   │  │  ├─ >>> [constructionDialog] <<<
-   │  │  │  ├─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ >>> [__UNDEFINED__97] "Put your workers to work, and let's fix this place up" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [constructionTableConstructProjects] <<<
-   │  │  │  │  ├─ >>> [] <<<
-   │  │  │  │  │  ├─ []
-   │  │  │  │  │  └─ []
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [staticConstructionSpeedBonus] <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ [constructionButtonPause] "Pause"
-   │  │  │  ├─ [constructionButtonCancel] "Cancel"
-   │  │  │  ├─ [constructionTableBlueprintsSearch]
-   │  │  │  └─ >>> [constructionTableBlueprints] <<<
-   │  │  │     ├─ >>> [] <<<
-   │  │  │     │  ├─ []
-   │  │  │     │  └─ []
-   │  │  │     └─ >>> [] <<<
-   │  │  │        ├─ []
-   │  │  │        └─ []
-   │  │  ├─ >>> [controlDialog] <<<
-   │  │  │  ├─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ [__UNDEFINED__98]
-   │  │  │  ├─ >>> [__UNDEFINED__99] "Credits:" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [controlStaticCreds] "Credits:" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ [__UNDEFINED__100]
-   │  │  │  ├─ >>> [__UNDEFINED__101] "Tech:" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [controlStaticTech] "0" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ [__UNDEFINED__102]
-   │  │  │  ├─ >>> [__UNDEFINED__103] "Owner:" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [controlStaticOwner] "N/A" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ [controlButtonSetName] "Set Name"
-   │  │  │  ├─ [controlButtonAddTradeGood] "Trade Goods"
-   │  │  │  ├─ [controlButtonSetDescription] "Set Description"
-   │  │  │  ├─ [controlButtonTeamBase] "Toggle Team"
-   │  │  │  ├─ [controlButtonTransferFromBase] "Take Credits"
-   │  │  │  ├─ [controlButtonMoneyToBase] "Give Credits"
-   │  │  │  ├─ >>> [userbaseShieldProgress] <<<
-   │  │  │  │  ├─ [__UNDEFINED__104]
-   │  │  │  │  ├─ >>> [controlStaticShields] "0" <<<
-   │  │  │  │  │  └─ >>> [] <<<
-   │  │  │  │  │     ├─ []
-   │  │  │  │  │     └─ []
-   │  │  │  │  └─ >>> [controlStaticShieldsSPS] "0" <<<
-   │  │  │  │     └─ >>> [] <<<
-   │  │  │  │        ├─ []
-   │  │  │  │        └─ []
-   │  │  │  ├─ >>> [userbaseJuiceProgress] <<<
-   │  │  │  │  ├─ [__UNDEFINED__105]
-   │  │  │  │  ├─ >>> [controlStaticJuice] "0" <<<
-   │  │  │  │  │  └─ >>> [] <<<
-   │  │  │  │  │     ├─ []
-   │  │  │  │  │     └─ []
-   │  │  │  │  └─ >>> [controlStaticJuiceEPS] "0" <<<
-   │  │  │  │     └─ >>> [] <<<
-   │  │  │  │        ├─ []
-   │  │  │  │        └─ []
-   │  │  │  ├─ >>> [userbaseWorkforceProgress] <<<
-   │  │  │  │  ├─ [__UNDEFINED__106]
-   │  │  │  │  ├─ >>> [controlStaticWorkforce] "0" <<<
-   │  │  │  │  │  └─ >>> [] <<<
-   │  │  │  │  │     ├─ []
-   │  │  │  │  │     └─ []
-   │  │  │  │  └─ >>> [controlStaticWorkforceFree] "0" <<<
-   │  │  │  │     └─ >>> [] <<<
-   │  │  │  │        ├─ []
-   │  │  │  │        └─ []
-   │  │  │  ├─ >>> [userbaseInternalSpaceProgress] <<<
-   │  │  │  │  ├─ [__UNDEFINED__107]
-   │  │  │  │  ├─ >>> [controlStaticInternalSpace] "0" <<<
-   │  │  │  │  │  └─ >>> [] <<<
-   │  │  │  │  │     ├─ []
-   │  │  │  │  │     └─ []
-   │  │  │  │  └─ >>> [controlStaticInternalSpaceFree] "0" <<<
-   │  │  │  │     └─ >>> [] <<<
-   │  │  │  │        ├─ []
-   │  │  │  │        └─ []
-   │  │  │  ├─ >>> [__UNDEFINED__108] "Docking Privileges" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [controlComboDockingPrivs] <<<
-   │  │  │  │  ├─ []
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     └─ >>> [] <<<
-   │  │  │  │        ├─ []
-   │  │  │  │        └─ []
-   │  │  │  ├─ >>> [__UNDEFINED__109] "Construction Privileges" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [controlComboConstructPrivs] <<<
-   │  │  │  │  ├─ []
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     └─ >>> [] <<<
-   │  │  │  │        ├─ []
-   │  │  │  │        └─ []
-   │  │  │  ├─ >>> [__UNDEFINED__110] "Management Privileges" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [controlComboManagePrivs] <<<
-   │  │  │  │  ├─ []
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     └─ >>> [] <<<
-   │  │  │  │        ├─ []
-   │  │  │  │        └─ []
-   │  │  │  └─ >>> [controlTableBaseLog] <<<
-   │  │  │     ├─ >>> [] <<<
-   │  │  │     │  ├─ []
-   │  │  │     │  └─ []
-   │  │  │     └─ >>> [] <<<
-   │  │  │        ├─ []
-   │  │  │        └─ []
-   │  │  ├─ >>> [colonyDialog] <<<
-   │  │  │  ├─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ [__UNDEFINED__111]
-   │  │  │  ├─ >>> [__UNDEFINED__112] "Colony:" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [colonyStaticPlanetName] "Planet Name" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [__UNDEFINED__113] "Population:" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [colonyStaticPopulation] "0" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [__UNDEFINED__114] "Suitability:" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [colonyStaticSuitability] "0" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [__UNDEFINED__115] "Rations:" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [colonyStaticRations] "0" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [__UNDEFINED__116] "Age:" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [colonyStaticAge] "0" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [togglecolonytradingtext] "Population:" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ [controlButtonColony] "Toggle"
-   │  │  │  ├─ >>> [colonyTableDemand] <<<
-   │  │  │  │  ├─ >>> [] <<<
-   │  │  │  │  │  ├─ []
-   │  │  │  │  │  └─ []
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [__UNDEFINED__117] "Colony will buy and sell from your trade bay at your price. The difference between your's and the colony's value determines the number of goods traded." <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  └─ [colonyTablecontext]
-   │  │  ├─ >>> [itemsDialog] <<<
-   │  │  │  ├─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ [baseinventorySearch]
-   │  │  │  └─ >>> [itemsTableBaseItems] <<<
-   │  │  │     ├─ >>> [] <<<
-   │  │  │     │  ├─ []
-   │  │  │     │  └─ []
-   │  │  │     └─ >>> [] <<<
-   │  │  │        ├─ []
-   │  │  │        └─ []
-   │  │  ├─ >>> [tslDialog] <<<
-   │  │  │  ├─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ >>> [tslDialogTransfer] <<<
-   │  │  │  │  ├─ []
-   │  │  │  │  ├─ []
-   │  │  │  │  ├─ []
-   │  │  │  │  ├─ >>> [tslStaticDescription] "The Storage Locker isn't currently attached to this base. In order to transfer it to this new base a transfer fee is required that is computed based on the storage properties (capacity/levels/money/etc). Please note that the Storage Locker is shared across all characters of the same account." <<<
-   │  │  │  │  │  └─ >>> [] <<<
-   │  │  │  │  │     ├─ []
-   │  │  │  │  │     └─ []
-   │  │  │  │  ├─ >>> [tslStaticTransferCost] "Transfer Cost: 0" <<<
-   │  │  │  │  │  └─ >>> [] <<<
-   │  │  │  │  │     ├─ []
-   │  │  │  │  │     └─ []
-   │  │  │  │  ├─ >>> [tslStaticInfo] "Credits: 0
-Storage Capacity: 0
-" <<<
-   │  │  │  │  │  └─ >>> [] <<<
-   │  │  │  │  │     ├─ []
-   │  │  │  │  │     └─ []
-   │  │  │  │  └─ [tslButtonTransfer] "Transfer Storage Locker"
-   │  │  │  └─ >>> [tslDialogManage] <<<
-   │  │  │     ├─ []
-   │  │  │     ├─ []
-   │  │  │     ├─ []
-   │  │  │     ├─ [__UNDEFINED__118]
-   │  │  │     ├─ >>> [tslStaticCreds] "Credits: " <<<
-   │  │  │     │  └─ >>> [] <<<
-   │  │  │     │     ├─ []
-   │  │  │     │     └─ []
-   │  │  │     ├─ [tslButtonAddMoney] "Add Credits"
-   │  │  │     ├─ [tslButtonWithdrawMoney] "Take Credits"
-   │  │  │     ├─ [tslSearch]
-   │  │  │     ├─ >>> [TSLSearchButton] "Search: " <<<
-   │  │  │     │  └─ >>> [] <<<
-   │  │  │     │     ├─ []
-   │  │  │     │     └─ []
-   │  │  │     ├─ >>> [itemsTableTSLItems] <<<
-   │  │  │     │  ├─ >>> [] <<<
-   │  │  │     │  │  ├─ []
-   │  │  │     │  │  └─ []
-   │  │  │     │  └─ >>> [] <<<
-   │  │  │     │     ├─ []
-   │  │  │     │     └─ []
-   │  │  │     ├─ [__UNDEFINED__119]
-   │  │  │     ├─ >>> [tslStaticStorage] "Storage: " <<<
-   │  │  │     │  └─ >>> [] <<<
-   │  │  │     │     ├─ []
-   │  │  │     │     └─ []
-   │  │  │     └─ [tslButtonExpandStorage] "Expand Storage"
-   │  │  ├─ >>> [towingDialog] <<<
-   │  │  │  ├─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ [towingButtonOK]
-   │  │  │  ├─ >>> [towingStaticDocStory] "Trans-Galactic Towing Services Ltd" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [towingStaticDocStory2] "Trans-Galactic Towing Services Ltd" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [__UNDEFINED__120] "Select a ship to tow:" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  └─ >>> [towingTableShipsTowing] <<<
-   │  │  │     ├─ >>> [] <<<
-   │  │  │     │  ├─ []
-   │  │  │     │  └─ []
-   │  │  │     └─ >>> [] <<<
-   │  │  │        ├─ []
-   │  │  │        └─ []
-   │  │  └─ >>> [goodsRecordDialog] <<<
-   │  │     ├─ []
-   │  │     ├─ []
-   │  │     ├─ []
-   │  │     ├─ [__UNDEFINED__121]
-   │  │     ├─ >>> [goodsRecordTableGoods] <<<
-   │  │     │  ├─ >>> [] <<<
-   │  │     │  │  ├─ []
-   │  │     │  │  └─ []
-   │  │     │  └─ >>> [] <<<
-   │  │     │     ├─ []
-   │  │     │     └─ []
-   │  │     ├─ >>> [goodsRecordTabPropSelSort] <<<
-   │  │     │  ├─ [__UNDEFINED__122]
-   │  │     │  ├─ [__UNDEFINED__123]
-   │  │     │  ├─ [__UNDEFINED__124]
-   │  │     │  ├─ [__UNDEFINED__125]
-   │  │     │  ├─ [__UNDEFINED__126] "caption_tab"
-   │  │     │  ├─ []
-   │  │     │  └─ []
-   │  │     └─ [goodsRecordGalRestrict] "This Galaxy Only"
-   │  ├─ >>> [PVPTradeDialog] "Trade" <<<
-   │  │  ├─ []
-   │  │  ├─ []
-   │  │  ├─ []
-   │  │  ├─ >>> [PvpTradePartner] <<<
-   │  │  │  └─ >>> [] <<<
-   │  │  │     ├─ []
-   │  │  │     └─ []
-   │  │  ├─ >>> [PvpTradeYours] <<<
-   │  │  │  ├─ >>> [] <<<
-   │  │  │  │  ├─ []
-   │  │  │  │  └─ []
-   │  │  │  └─ >>> [] <<<
-   │  │  │     ├─ []
-   │  │  │     └─ []
-   │  │  ├─ >>> [PvpTradeMine] <<<
-   │  │  │  ├─ >>> [] <<<
-   │  │  │  │  ├─ []
-   │  │  │  │  └─ []
-   │  │  │  └─ >>> [] <<<
-   │  │  │     ├─ []
-   │  │  │     └─ []
-   │  │  ├─ [PvpTradeCancel] "Cancel"
-   │  │  ├─ >>> [PvpTradeHullspace] <<<
-   │  │  │  └─ >>> [] <<<
-   │  │  │     ├─ []
-   │  │  │     └─ []
-   │  │  ├─ [PvpTradeAccept] "Accept"
-   │  │  ├─ [PvpTradeCreditEdit]
-   │  │  ├─ >>> [PvpTradeCredits] "Credits:" <<<
-   │  │  │  └─ >>> [] <<<
-   │  │  │     ├─ []
-   │  │  │     └─ []
-   │  │  ├─ >>> [PvpTradeOffer] "Your offer" <<<
-   │  │  │  └─ >>> [] <<<
-   │  │  │     ├─ []
-   │  │  │     └─ []
-   │  │  ├─ >>> [__UNDEFINED__133] "Their offer" <<<
-   │  │  │  └─ >>> [] <<<
-   │  │  │     ├─ []
-   │  │  │     └─ []
-   │  │  ├─ >>> [__UNDEFINED__134] "Credits:" <<<
-   │  │  │  └─ >>> [] <<<
-   │  │  │     ├─ []
-   │  │  │     └─ []
-   │  │  ├─ >>> [PvpTradeCreditOffer] "0" <<<
-   │  │  │  └─ >>> [] <<<
-   │  │  │     ├─ []
-   │  │  │     └─ []
-   │  │  └─ >>> [PvpTradeCreditOurOffer] "0" <<<
-   │  │     └─ >>> [] <<<
-   │  │        ├─ []
-   │  │        └─ []
-   │  ├─ >>> [blackBoxDialog] <<<
-   │  │  ├─ []
-   │  │  ├─ []
-   │  │  ├─ []
-   │  │  ├─ [blackBoxButtonOk] "Ok"
-   │  │  ├─ [blackBoxButtonCopy] "Copy"
-   │  │  └─ >>> [BlackBoxStaticText] <<<
-   │  │     └─ >>> [] <<<
-   │  │        ├─ []
-   │  │        └─ []
-   │  ├─ >>> [storyBoxDialog] <<<
-   │  │  ├─ []
-   │  │  ├─ []
-   │  │  ├─ []
-   │  │  ├─ >>> [StoryBoxStaticText] <<<
-   │  │  │  └─ >>> [] <<<
-   │  │  │     ├─ []
-   │  │  │     └─ []
-   │  │  ├─ [storyBoxButtonPrev] "Previous"
-   │  │  ├─ [storyBoxButtonOk] "Close"
-   │  │  └─ [storyBoxButtonNext] "Next"
-   │  ├─ >>> [notificationsGrid] <<<
-   │  │  ├─ [notif0]
-   │  │  ├─ [notif1]
-   │  │  ├─ [notif2]
-   │  │  ├─ [notif3]
-   │  │  ├─ [notif4]
-   │  │  └─ [notif5]
-   │  ├─ >>> [notificationMessageBox] <<<
-   │  │  ├─ []
-   │  │  ├─ []
-   │  │  ├─ []
-   │  │  ├─ [NotificationOK] "OK"
-   │  │  ├─ [NotificationRetain] "Retain"
-   │  │  ├─ >>> [NotificationTitleText] <<<
-   │  │  │  └─ >>> [] <<<
-   │  │  │     ├─ []
-   │  │  │     └─ []
-   │  │  ├─ >>> [NotificationInnerText] <<<
-   │  │  │  └─ >>> [] <<<
-   │  │  │     ├─ []
-   │  │  │     └─ []
-   │  │  └─ >>> [NotificationTime] <<<
-   │  │     └─ >>> [] <<<
-   │  │        ├─ []
-   │  │        └─ []
-   │  ├─ >>> [suicideDialog] "Suicide Confirmation" <<<
-   │  │  ├─ []
-   │  │  ├─ []
-   │  │  ├─ []
-   │  │  ├─ [suicideButtonOK] "Ok"
-   │  │  ├─ [suicideButtonCancel] "Cancel"
-   │  │  ├─ >>> [__UNDEFINED__27] "Do you wish to enter ship stasis?
-
-Type 'Yes' below and click 'Ok'" <<<
-   │  │  │  └─ >>> [] <<<
-   │  │  │     ├─ []
-   │  │  │     └─ []
-   │  │  └─ [suicideEditDie]
    │  ├─ >>> [characterDialog] <<<
    │  │  ├─ []
    │  │  ├─ []
@@ -1915,10 +1414,745 @@ Type 'Yes' below and click 'Ok'" <<<
    │  │        │     └─ []
    │  │        └─ >>> [ShipSlotsProgress] <<<
    │  │           ├─ [__UNDEFINED__81]
-   │  │           └─ >>> [ShipSlotsLabelInfo] "14/75" <<<
+   │  │           └─ >>> [ShipSlotsLabelInfo] "13/75" <<<
    │  │              └─ >>> [] <<<
    │  │                 ├─ []
    │  │                 └─ []
+   │  ├─ >>> [PVPTradeDialog] "Trade" <<<
+   │  │  ├─ []
+   │  │  ├─ []
+   │  │  ├─ []
+   │  │  ├─ >>> [PvpTradePartner] <<<
+   │  │  │  └─ >>> [] <<<
+   │  │  │     ├─ []
+   │  │  │     └─ []
+   │  │  ├─ >>> [PvpTradeYours] <<<
+   │  │  │  ├─ >>> [] <<<
+   │  │  │  │  ├─ []
+   │  │  │  │  └─ []
+   │  │  │  └─ >>> [] <<<
+   │  │  │     ├─ []
+   │  │  │     └─ []
+   │  │  ├─ >>> [PvpTradeMine] <<<
+   │  │  │  ├─ >>> [] <<<
+   │  │  │  │  ├─ []
+   │  │  │  │  └─ []
+   │  │  │  └─ >>> [] <<<
+   │  │  │     ├─ []
+   │  │  │     └─ []
+   │  │  ├─ [PvpTradeCancel] "Cancel"
+   │  │  ├─ >>> [PvpTradeHullspace] <<<
+   │  │  │  └─ >>> [] <<<
+   │  │  │     ├─ []
+   │  │  │     └─ []
+   │  │  ├─ [PvpTradeAccept] "Accept"
+   │  │  ├─ [PvpTradeCreditEdit]
+   │  │  ├─ >>> [PvpTradeCredits] "Credits:" <<<
+   │  │  │  └─ >>> [] <<<
+   │  │  │     ├─ []
+   │  │  │     └─ []
+   │  │  ├─ >>> [PvpTradeOffer] "Your offer" <<<
+   │  │  │  └─ >>> [] <<<
+   │  │  │     ├─ []
+   │  │  │     └─ []
+   │  │  ├─ >>> [__UNDEFINED__133] "Their offer" <<<
+   │  │  │  └─ >>> [] <<<
+   │  │  │     ├─ []
+   │  │  │     └─ []
+   │  │  ├─ >>> [__UNDEFINED__134] "Credits:" <<<
+   │  │  │  └─ >>> [] <<<
+   │  │  │     ├─ []
+   │  │  │     └─ []
+   │  │  ├─ >>> [PvpTradeCreditOffer] "0" <<<
+   │  │  │  └─ >>> [] <<<
+   │  │  │     ├─ []
+   │  │  │     └─ []
+   │  │  └─ >>> [PvpTradeCreditOurOffer] "0" <<<
+   │  │     └─ >>> [] <<<
+   │  │        ├─ []
+   │  │        └─ []
+   │  ├─ >>> [blackBoxDialog] <<<
+   │  │  ├─ []
+   │  │  ├─ []
+   │  │  ├─ []
+   │  │  ├─ [blackBoxButtonOk] "Ok"
+   │  │  ├─ [blackBoxButtonCopy] "Copy"
+   │  │  └─ >>> [BlackBoxStaticText] <<<
+   │  │     └─ >>> [] <<<
+   │  │        ├─ []
+   │  │        └─ []
+   │  ├─ >>> [storyBoxDialog] <<<
+   │  │  ├─ []
+   │  │  ├─ []
+   │  │  ├─ []
+   │  │  ├─ >>> [StoryBoxStaticText] <<<
+   │  │  │  └─ >>> [] <<<
+   │  │  │     ├─ []
+   │  │  │     └─ []
+   │  │  ├─ [storyBoxButtonPrev] "Previous"
+   │  │  ├─ [storyBoxButtonOk] "Close"
+   │  │  └─ [storyBoxButtonNext] "Next"
+   │  ├─ >>> [notificationsGrid] <<<
+   │  │  ├─ [notif0]
+   │  │  ├─ [notif1]
+   │  │  ├─ [notif2]
+   │  │  ├─ [notif3]
+   │  │  ├─ [notif4]
+   │  │  └─ [notif5]
+   │  ├─ >>> [notificationMessageBox] <<<
+   │  │  ├─ []
+   │  │  ├─ []
+   │  │  ├─ []
+   │  │  ├─ [NotificationOK] "OK"
+   │  │  ├─ [NotificationRetain] "Retain"
+   │  │  ├─ >>> [NotificationTitleText] <<<
+   │  │  │  └─ >>> [] <<<
+   │  │  │     ├─ []
+   │  │  │     └─ []
+   │  │  ├─ >>> [NotificationInnerText] <<<
+   │  │  │  └─ >>> [] <<<
+   │  │  │     ├─ []
+   │  │  │     └─ []
+   │  │  └─ >>> [NotificationTime] <<<
+   │  │     └─ >>> [] <<<
+   │  │        ├─ []
+   │  │        └─ []
+   │  ├─ >>> [contentGuide] <<<
+   │  │  ├─ []
+   │  │  ├─ []
+   │  │  ├─ []
+   │  │  ├─ >>> [__UNDEFINED__135] "Content  Guide" <<<
+   │  │  │  └─ >>> [] <<<
+   │  │  │     ├─ []
+   │  │  │     └─ []
+   │  │  ├─ >>> [contentGuideTable] <<<
+   │  │  │  ├─ >>> [] <<<
+   │  │  │  │  ├─ []
+   │  │  │  │  └─ []
+   │  │  │  └─ >>> [] <<<
+   │  │  │     ├─ []
+   │  │  │     └─ []
+   │  │  ├─ >>> [contentGuideImages_background_single] <<<
+   │  │  │  ├─ >>> [] <<<
+   │  │  │  │  ├─ []
+   │  │  │  │  └─ []
+   │  │  │  └─ >>> [contentGuidesingleImage_background] <<<
+   │  │  │     ├─ >>> [] <<<
+   │  │  │     │  ├─ []
+   │  │  │     │  └─ []
+   │  │  │     └─ [contentGuidesingleImage]
+   │  │  ├─ >>> [contentGuideImages_background_double] <<<
+   │  │  │  ├─ >>> [] <<<
+   │  │  │  │  ├─ []
+   │  │  │  │  └─ []
+   │  │  │  ├─ >>> [contentGuideLeftImage_background] <<<
+   │  │  │  │  ├─ >>> [] <<<
+   │  │  │  │  │  ├─ []
+   │  │  │  │  │  └─ []
+   │  │  │  │  └─ [contentGuideLeftImage]
+   │  │  │  └─ >>> [contentGuideRightImage_background] <<<
+   │  │  │     ├─ >>> [] <<<
+   │  │  │     │  ├─ []
+   │  │  │     │  └─ []
+   │  │  │     └─ [contentGuideRightImage]
+   │  │  ├─ >>> [contentGuideStaticDisplay] <<<
+   │  │  │  └─ >>> [] <<<
+   │  │  │     ├─ []
+   │  │  │     └─ []
+   │  │  ├─ >>> [contentGuideStaticRecLevels] <<<
+   │  │  │  └─ >>> [] <<<
+   │  │  │     ├─ []
+   │  │  │     └─ []
+   │  │  ├─ [contentGuideWikiButton] "Learn more on the wiki"
+   │  │  └─ [contentGuideCloseButton]
+   │  ├─ >>> [stationDialog] "Shop" <<<
+   │  │  ├─ []
+   │  │  ├─ []
+   │  │  ├─ []
+   │  │  ├─ [__UNDEFINED__82]
+   │  │  ├─ [__UNDEFINED__83]
+   │  │  ├─ [stationButtonUndock]
+   │  │  ├─ >>> [stationTabProperties] "General|Trade|Control|Items|Construction|Ships|Bulletin Board" <<<
+   │  │  │  ├─ [__UNDEFINED__84]
+   │  │  │  ├─ [__UNDEFINED__85]
+   │  │  │  ├─ [] "General"
+   │  │  │  ├─ [] "Trade"
+   │  │  │  ├─ [] "Control"
+   │  │  │  ├─ [] "Items"
+   │  │  │  ├─ [] "Construction"
+   │  │  │  ├─ [] "Ships"
+   │  │  │  ├─ [] "Bulletin Board"
+   │  │  │  ├─ [] "General"
+   │  │  │  ├─ [] "Trade"
+   │  │  │  ├─ [] "Storage"
+   │  │  │  ├─ [] "Ships"
+   │  │  │  ├─ [] "Bulletin Board"
+   │  │  │  ├─ [] "General"
+   │  │  │  ├─ [] "Trade"
+   │  │  │  ├─ [] "Control"
+   │  │  │  ├─ [] "Items"
+   │  │  │  ├─ [] "Construction"
+   │  │  │  ├─ [] "Ships"
+   │  │  │  ├─ [] "Bulletin Board"
+   │  │  │  ├─ []
+   │  │  │  └─ []
+   │  │  ├─ >>> [generalDialog] <<<
+   │  │  │  ├─ []
+   │  │  │  ├─ []
+   │  │  │  ├─ []
+   │  │  │  ├─ >>> [generalStaticDescrip] <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ >>> [bBoardTableGlobalGeneral] "Xantra|2100731784|Check out TS's Peons Shop in TS's Peons End for all the best deals on TS's Peons Loot!|MRWallie|439810|welcome, have fun and make money !|The Howler|423403|Auuuuuuuugh|demonduo|421128|Hello World!|Voodooo|301918|The Universe Says.. Hellooo :D|" <<<
+   │  │  │  │  ├─ >>> [] <<<
+   │  │  │  │  │  ├─ []
+   │  │  │  │  │  └─ []
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ >>> [news_viewer] <<<
+   │  │  │  │  ├─ >>> [] <<<
+   │  │  │  │  │  └─ >>> [] <<<
+   │  │  │  │  │     ├─ []
+   │  │  │  │  │     └─ []
+   │  │  │  │  ├─ >>> [] <<<
+   │  │  │  │  │  └─ >>> [] <<<
+   │  │  │  │  │     ├─ []
+   │  │  │  │  │     └─ []
+   │  │  │  │  ├─ >>> [] <<<
+   │  │  │  │  │  └─ >>> [] <<<
+   │  │  │  │  │     ├─ []
+   │  │  │  │  │     └─ []
+   │  │  │  │  ├─ [] "Previous"
+   │  │  │  │  └─ [] "Next"
+   │  │  │  ├─ [generalButtonGeneral] "General"
+   │  │  │  ├─ [generalButtonNewsFeed] "News Feed"
+   │  │  │  ├─ >>> [generalTableListMissions] <<<
+   │  │  │  │  ├─ >>> [] <<<
+   │  │  │  │  │  ├─ []
+   │  │  │  │  │  └─ []
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ [generalButtonContactAgent] "Contact Agent"
+   │  │  │  ├─ [generalButtonFullService] "Buy Service"
+   │  │  │  ├─ [generalButtonRepairAll] "Repair All"
+   │  │  │  └─ [generalCheckboxAutoRepair] "Auto Repair"
+   │  │  ├─ >>> [tradeDialog] <<<
+   │  │  │  ├─ []
+   │  │  │  ├─ []
+   │  │  │  ├─ []
+   │  │  │  ├─ [tradeSearch]
+   │  │  │  ├─ >>> [tradeTabGoodSel] <<<
+   │  │  │  │  ├─ []
+   │  │  │  │  └─ []
+   │  │  │  ├─ >>> [tradeTableTradeCommodities] <<<
+   │  │  │  │  ├─ >>> [] <<<
+   │  │  │  │  │  ├─ []
+   │  │  │  │  │  └─ []
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ >>> [tradeTableTradeItems] <<<
+   │  │  │  │  ├─ >>> [] <<<
+   │  │  │  │  │  ├─ []
+   │  │  │  │  │  └─ []
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ [tradeHullSpace]
+   │  │  │  ├─ [__UNDEFINED__86]
+   │  │  │  ├─ >>> [tradeHullSpace_label] "0 / 0" <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ >>> [tradeHullSpaceFree_label] "0 free hull space" <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ [__UNDEFINED__87]
+   │  │  │  ├─ >>> [tradeStaticCreds] "0" <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ [tradeButtonUndo] "Undo"
+   │  │  │  ├─ >>> [__UNDEFINED__88] <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ >>> [__UNDEFINED__89] "Specific Quantity" <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ [tradeEditQuant]
+   │  │  │  ├─ [tradeButtonTrade] "Buy"
+   │  │  │  ├─ [tradeButtonSell] "Sell"
+   │  │  │  ├─ >>> [__UNDEFINED__90] <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ >>> [__UNDEFINED__91] "Limit" <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ [tradeButtonBuyMax] "Buy Max"
+   │  │  │  ├─ >>> [tradeStaticBuyMaxNum] <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ [tradeButtonSellMax] "Sell Max"
+   │  │  │  ├─ >>> [tradeStaticSellMaxNum] <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ [__UNDEFINED__92]
+   │  │  │  └─ [tradeMenuTradeOptions]
+   │  │  ├─ >>> [bBoardDialog] <<<
+   │  │  │  ├─ []
+   │  │  │  ├─ []
+   │  │  │  ├─ []
+   │  │  │  ├─ [btnShowBB] "Bulletin Board"
+   │  │  │  ├─ [btnShowScores] "Top Scores"
+   │  │  │  ├─ [btnShowDgnScores] "Rift Scores"
+   │  │  │  ├─ [generalImageBmDom]
+   │  │  │  ├─ >>> [generalStaticDomStatus] "The universe has not reached a level of civilzation necessary for an emperor to rule." <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ >>> [bboardTableInfluence] <<<
+   │  │  │  │  ├─ >>> [] <<<
+   │  │  │  │  │  ├─ []
+   │  │  │  │  │  └─ []
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ [bBoardButtonAddGlobal] "Add Message"
+   │  │  │  ├─ >>> [bBoardTableGlobal] "Xantra|2100731784|Check out TS's Peons Shop in TS's Peons End for all the best deals on TS's Peons Loot!|MRWallie|439810|welcome, have fun and make money !|The Howler|423403|Auuuuuuuugh|demonduo|421128|Hello World!|Voodooo|301918|The Universe Says.. Hellooo :D|" <<<
+   │  │  │  │  ├─ >>> [] <<<
+   │  │  │  │  │  ├─ []
+   │  │  │  │  │  └─ []
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ [bBoardButtonMoreTopTeams] "More Teams"
+   │  │  │  ├─ >>> [bBoardTableTopTeams] "Traders|678|Eminence Front|651|Star Revolution X|572|Deep Space Federation|420|The Forgotten Colonies|282|Aidelon|271|" <<<
+   │  │  │  │  ├─ >>> [] <<<
+   │  │  │  │  │  ├─ []
+   │  │  │  │  │  └─ []
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ >>> [bBoardStaticTeamInfo] <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ >>> [bBoardTableTopPlayers] "adum-like|Destroyer Of Worlds|Eminence Front|adum-like|iArcea|Eminence Front|adum-like|The Howler|Eminence Front|adum-like|Zena|Eminence Front|adum-like|Spirit of the Healer|Star Revolution X|" <<<
+   │  │  │  │  ├─ >>> [] <<<
+   │  │  │  │  │  ├─ []
+   │  │  │  │  │  └─ []
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ [bBoardButtonMoreTop] "More Players"
+   │  │  │  └─ >>> [bBoardTableTopDGSquads] "1.6|Ancalagon the Black|ZeviorZoom (Speed Demon Class)|3|Apex Fleet Leader|doktor k (Engineer Class), BlackZZ (Fleet Commander Class), splint (Fleet Commander Class), Ghost of Creus (Fleet Commander Class), Nekro Virus (Engineer Class), Jon Roy (Berserker Class), mockernut (Fleet Commander Class), steel dragon (Fleet Commander Class), KingOfTheEast (Gunner Class)|2.3|Apex Fleet Leader|The Howler (Berserker Class)|1.5|Apex Fleet Leader|Vortex (Berserker Class)|1.2|Apex Fleet Leader|ZeviorZoom (Speed Demon Class)|1.1|Apex Fleet Leader|Best Waifu Emilia (Speed Demon Class)|3|Artillery Fleet Leader|splint (Fleet Commander Class), BlackZZ (Fleet Commander Class), Jon Roy (Berserker Class), Ghost of Creus (Fleet Commander Class), doktor k (Engineer Class), KingOfTheEast (Gunner Class), steel dragon (Fleet Commander Class), Nekro Virus (Engineer Class), mockernut (Fleet Commander Class)|2.3|Artillery Fleet Leader|The Howler (Berserker Class)|1.8|Artillery Fleet Leader|ZeviorZoom (Speed Demon Class)|1.5|Artillery Fleet Leader|Vortex (Berserker Class)|1.1|Artillery Fleet Leader|Best Waifu Emilia (Speed Demon Class)|3|Brawler Fleet Leader|doktor k (Engineer Class), splint (Fleet Commander Class), Ghost of Creus (Fleet Commander Class), Jon Roy (Berserker Class), Nekro Virus (Engineer Class), steel dragon (Fleet Commander Class), KingOfTheEast (Gunner Class), mockernut (Fleet Commander Class), BlackZZ (Fleet Commander Class)|2.8|Brawler Fleet Leader|The Howler (Berserker Class)|1.8|Brawler Fleet Leader|ZeviorZoom (Speed Demon Class)|2.6|Demented Delquad|Anti Matter (Ranger Class)|2.31|Demented Delquad|Red Nightfury (Berserker Class)|2.3|Demented Delquad|The Howler (Berserker Class)|1.4|Demented Delquad|Zooz (Speed Demon Class), Civicwiththeloudexhaust (Shield Monkey Class)|1.4|Demented Delquad|ZeviorZoom (Speed Demon Class)|4|Emperor Sharahn Rhak'kai IV|Buggy123 (Engineer Class)|3|Emperor Sharahn Rhak'kai IV|OG Snooks (Fleet Commander Class)|3|Emperor Sharahn Rhak'kai IV|Aces Wild (Shield Monkey Class)|2.3|Emperor Sharahn Rhak'kai IV|Ares - God Of War (Fleet Commander Class)|2.3|Emperor Sharahn Rhak'kai IV|Ethereal beta (Engineer Class)|2.6|Fading Minelayer|Anti Matter (Ranger Class)|1.7|Fading Minelayer|Punny Guy (Ranger Class)|1.7|Fading Minelayer|Zooz (Speed Demon Class), Civicwiththeloudexhaust (Shield Monkey Class)|1.51|Fading Minelayer|code1 (Seer Class)|1.3|Fading Minelayer|The Howler (Berserker Class)|2.6|Fallen Kuhani|Anti Matter (Ranger Class)|2.3|Fallen Kuhani|The Howler (Berserker Class)|1.1|Fallen Kuhani|ZeviorZoom (Speed Demon Class)|2.6|Haraka Station|Anti Matter (Ranger Class)|2.51|Haraka Station|Red Nightfury (Berserker Class)|2.3|Haraka Station|The Howler (Berserker Class)|1.51|Haraka Station|code1 (Seer Class)|1.1|Haraka Station|ZeviorZoom (Speed Demon Class)|5|High Vizir Rakhnis Grahad'rhi|iTooTall (Engineer Class), thorskin (Speed Demon Class)|4|High Vizir Rakhnis Grahad'rhi|Buggy123 (Engineer Class)|4|High Vizir Rakhnis Grahad'rhi|ZeviorZoom (Speed Demon Class)|3.7|High Vizir Rakhnis Grahad'rhi|Ethereal beta (Engineer Class)|3|High Vizir Rakhnis Grahad'rhi|Aces Wild (Shield Monkey Class)|4.3|King Rathos Rhak'kai|iTooTall (Engineer Class), thorskin (Speed Demon Class)|4|King Rathos Rhak'kai|Buggy123 (Engineer Class)|3|King Rathos Rhak'kai|Aces Wild (Shield Monkey Class)|3|King Rathos Rhak'kai|Ethereal beta (Engineer Class)|2.3|King Rathos Rhak'kai|Ares - God Of War (Fleet Commander Class)|1.1|Matriarch Aurora|Anti Matter (Ranger Class)|5.3|Prince Ar'hath Rhak'kai|Ethereal beta (Engineer Class)|5|Prince Ar'hath Rhak'kai|thorskin (Speed Demon Class), iTooTall (Engineer Class)|4.9|Prince Ar'hath Rhak'kai|ZeviorZoom (Speed Demon Class)|4|Prince Ar'hath Rhak'kai|Buggy123 (Engineer Class)|3.1|Prince Ar'hath Rhak'kai|Demented Awiiz (Seer Class)|5|Princess Takhagha Rhak'kai|iTooTall (Engineer Class), thorskin (Speed Demon Class)|4|Princess Takhagha Rhak'kai|Buggy123 (Engineer Class)|3.9|Princess Takhagha Rhak'kai|Ethereal beta (Engineer Class)|3|Princess Takhagha Rhak'kai|Aces Wild (Shield Monkey Class)|2.3|Princess Takhagha Rhak'kai|Ares - God Of War (Fleet Commander Class)|3|Protection Fleet Leader|BlackZZ (Fleet Commander Class), splint (Fleet Commander Class), Ghost of Creus (Fleet Commander Class), Jon Roy (Berserker Class), doktor k (Engineer Class), KingOfTheEast (Gunner Class), mockernut (Fleet Commander Class), steel dragon (Fleet Commander Class), Nekro Virus (Engineer Class)|2.3|Protection Fleet Leader|The Howler (Berserker Class)|1.2|Protection Fleet Leader|ZeviorZoom (Speed Demon Class)|1.1|Protection Fleet Leader|Best Waifu Emilia (Speed Demon Class)|3|Rear Brawler Fleet Leader|BlackZZ (Fleet Commander Class), splint (Fleet Commander Class), doktor k (Engineer Class), Ghost of Creus (Fleet Commander Class), Jon Roy (Berserker Class), Nekro Virus (Engineer Class), mockernut (Fleet Commander Class), steel dragon (Fleet Commander Class), KingOfTheEast (Gunner Class)|2.3|Rear Brawler Fleet Leader|The Howler (Berserker Class)|1.7|Rear Brawler Fleet Leader|ZeviorZoom (Speed Demon Class)|1.5|Rear Brawler Fleet Leader|Vortex (Berserker Class)|1.1|Rear Brawler Fleet Leader|Best Waifu Emilia (Speed Demon Class)|2|Twisted Dragon Eye|Jon Roy (Berserker Class), Ghost of Creus (Fleet Commander Class), splint (Fleet Commander Class), BlackZZ (Fleet Commander Class), doktor k (Engineer Class), KingOfTheEast (Gunner Class), mockernut (Fleet Commander Class), steel dragon (Fleet Commander Class), Nekro Virus (Engineer Class)|2|Twisted Fate of Death|Jon Roy (Berserker Class), Ghost of Creus (Fleet Commander Class), Nekro Virus (Engineer Class), steel dragon (Fleet Commander Class), mockernut (Fleet Commander Class), KingOfTheEast (Gunner Class), doktor k (Engineer Class), splint (Fleet Commander Class), BlackZZ (Fleet Commander Class)|2|Twisted Nikola|doktor k (Engineer Class), Ghost of Creus (Fleet Commander Class), splint (Fleet Commander Class), Jon Roy (Berserker Class), BlackZZ (Fleet Commander Class), KingOfTheEast (Gunner Class), Nekro Virus (Engineer Class), steel dragon (Fleet Commander Class), mockernut (Fleet Commander Class)|3|Zenith Fleet Leader|doktor k (Engineer Class), BlackZZ (Fleet Commander Class), splint (Fleet Commander Class), Ghost of Creus (Fleet Commander Class), Jon Roy (Berserker Class), steel dragon (Fleet Commander Class), Nekro Virus (Engineer Class), KingOfTheEast (Gunner Class)|2.3|Zenith Fleet Leader|The Howler (Berserker Class)|1.2|Zenith Fleet Leader|ZeviorZoom (Speed Demon Class)|" <<<
+   │  │  │     ├─ >>> [] <<<
+   │  │  │     │  ├─ []
+   │  │  │     │  └─ []
+   │  │  │     └─ >>> [] <<<
+   │  │  │        ├─ []
+   │  │  │        └─ []
+   │  │  ├─ >>> [skillzDialog] <<<
+   │  │  │  ├─ []
+   │  │  │  ├─ []
+   │  │  │  ├─ []
+   │  │  │  ├─ [neuroBGimage]
+   │  │  │  ├─ >>> [skillzTableSkill] <<<
+   │  │  │  │  ├─ >>> [] <<<
+   │  │  │  │  │  ├─ []
+   │  │  │  │  │  └─ []
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ >>> [__UNDEFINED__95] "Available points:" <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ >>> [skillzStaticSkillPoints] "0" <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ >>> [skillzStaticSkillDesc] <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ >>> [__UNDEFINED__96] "Train your neurons." <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  └─ [skillzButtonAcquire] "Acquire Skill"
+   │  │  ├─ >>> [untrainDialog] <<<
+   │  │  │  ├─ []
+   │  │  │  ├─ []
+   │  │  │  ├─ []
+   │  │  │  ├─ >>> [untrainStaticTotal] "__" <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ >>> [untrainStaticDocStoryNeural] "..." <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ [untrainButtonOK] "Show Options"
+   │  │  │  ├─ [untrainButtonOK_all] "Reset All Skills"
+   │  │  │  ├─ [untrainButtonOK_class] "Reset Class Skills"
+   │  │  │  ├─ [untrainButtonOK_advclass] "Reset Adv. Subskills"
+   │  │  │  ├─ [untrainButtonOK_host] "Reset Hostility Skills"
+   │  │  │  └─ [untrainButtonOK_contres] "Reset Control Skills"
+   │  │  ├─ >>> [constructionDialog] <<<
+   │  │  │  ├─ []
+   │  │  │  ├─ []
+   │  │  │  ├─ []
+   │  │  │  ├─ >>> [__UNDEFINED__97] "Put your workers to work, and let's fix this place up" <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ >>> [constructionTableConstructProjects] <<<
+   │  │  │  │  ├─ >>> [] <<<
+   │  │  │  │  │  ├─ []
+   │  │  │  │  │  └─ []
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ >>> [staticConstructionSpeedBonus] <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ [constructionButtonPause] "Pause"
+   │  │  │  ├─ [constructionButtonCancel] "Cancel"
+   │  │  │  ├─ [constructionTableBlueprintsSearch]
+   │  │  │  └─ >>> [constructionTableBlueprints] <<<
+   │  │  │     ├─ >>> [] <<<
+   │  │  │     │  ├─ []
+   │  │  │     │  └─ []
+   │  │  │     └─ >>> [] <<<
+   │  │  │        ├─ []
+   │  │  │        └─ []
+   │  │  ├─ >>> [controlDialog] <<<
+   │  │  │  ├─ []
+   │  │  │  ├─ []
+   │  │  │  ├─ []
+   │  │  │  ├─ [__UNDEFINED__98]
+   │  │  │  ├─ >>> [__UNDEFINED__99] "Credits:" <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ >>> [controlStaticCreds] "736,921,146,105" <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ [__UNDEFINED__100]
+   │  │  │  ├─ >>> [__UNDEFINED__101] "Tech:" <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ >>> [controlStaticTech] "20" <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ [__UNDEFINED__102]
+   │  │  │  ├─ >>> [__UNDEFINED__103] "Owner:" <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ >>> [controlStaticOwner] "Morphine" <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ [controlButtonSetName] "Set Name"
+   │  │  │  ├─ [controlButtonAddTradeGood] "Trade Goods"
+   │  │  │  ├─ [controlButtonSetDescription] "Set Description"
+   │  │  │  ├─ [controlButtonTeamBase] "Toggle Team"
+   │  │  │  ├─ [controlButtonTransferFromBase] "Take Credits"
+   │  │  │  ├─ [controlButtonMoneyToBase] "Give Credits"
+   │  │  │  ├─ >>> [userbaseShieldProgress] <<<
+   │  │  │  │  ├─ [__UNDEFINED__104]
+   │  │  │  │  ├─ >>> [controlStaticShields] "39.91m / 39.91m" <<<
+   │  │  │  │  │  └─ >>> [] <<<
+   │  │  │  │  │     ├─ []
+   │  │  │  │  │     └─ []
+   │  │  │  │  └─ >>> [controlStaticShieldsSPS] "0 sps" <<<
+   │  │  │  │     └─ >>> [] <<<
+   │  │  │  │        ├─ []
+   │  │  │  │        └─ []
+   │  │  │  ├─ >>> [userbaseJuiceProgress] <<<
+   │  │  │  │  ├─ [__UNDEFINED__105]
+   │  │  │  │  ├─ >>> [controlStaticJuice] "1.07m / 1.07m" <<<
+   │  │  │  │  │  └─ >>> [] <<<
+   │  │  │  │  │     ├─ []
+   │  │  │  │  │     └─ []
+   │  │  │  │  └─ >>> [controlStaticJuiceEPS] "53,685 eps" <<<
+   │  │  │  │     └─ >>> [] <<<
+   │  │  │  │        ├─ []
+   │  │  │  │        └─ []
+   │  │  │  ├─ >>> [userbaseWorkforceProgress] <<<
+   │  │  │  │  ├─ [__UNDEFINED__106]
+   │  │  │  │  ├─ >>> [controlStaticWorkforce] "61 / 625" <<<
+   │  │  │  │  │  └─ >>> [] <<<
+   │  │  │  │  │     ├─ []
+   │  │  │  │  │     └─ []
+   │  │  │  │  └─ >>> [controlStaticWorkforceFree] "564 free" <<<
+   │  │  │  │     └─ >>> [] <<<
+   │  │  │  │        ├─ []
+   │  │  │  │        └─ []
+   │  │  │  ├─ >>> [userbaseInternalSpaceProgress] <<<
+   │  │  │  │  ├─ [__UNDEFINED__107]
+   │  │  │  │  ├─ >>> [controlStaticInternalSpace] "2.41m / 12.46m" <<<
+   │  │  │  │  │  └─ >>> [] <<<
+   │  │  │  │  │     ├─ []
+   │  │  │  │  │     └─ []
+   │  │  │  │  └─ >>> [controlStaticInternalSpaceFree] "10.04m free" <<<
+   │  │  │  │     └─ >>> [] <<<
+   │  │  │  │        ├─ []
+   │  │  │  │        └─ []
+   │  │  │  ├─ >>> [__UNDEFINED__108] "Docking Privileges" <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ >>> [controlComboDockingPrivs] "Me|Director|Councillor|Officer|Operator|Soldier|Peon|Anyone" <<<
+   │  │  │  │  ├─ []
+   │  │  │  │  └─ >>> [] "Anyone" <<<
+   │  │  │  │     └─ >>> [] <<<
+   │  │  │  │        ├─ []
+   │  │  │  │        └─ []
+   │  │  │  ├─ >>> [__UNDEFINED__109] "Construction Privileges" <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ >>> [controlComboConstructPrivs] "Me|Director|Councillor|Officer|Operator|Soldier|Peon" <<<
+   │  │  │  │  ├─ []
+   │  │  │  │  └─ >>> [] "Peon" <<<
+   │  │  │  │     └─ >>> [] <<<
+   │  │  │  │        ├─ []
+   │  │  │  │        └─ []
+   │  │  │  ├─ >>> [__UNDEFINED__110] "Management Privileges" <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ >>> [controlComboManagePrivs] "Me|Director|Councillor|Officer|Operator|Soldier|Peon" <<<
+   │  │  │  │  ├─ []
+   │  │  │  │  └─ >>> [] "Me" <<<
+   │  │  │  │     └─ >>> [] <<<
+   │  │  │  │        ├─ []
+   │  │  │  │        └─ []
+   │  │  │  └─ >>> [controlTableBaseLog] "00:02|Docked: Fruity as a Nut Cake   |00:02|Global MarketPlace representative passed by...   |00:06|Undocked: Greencar   |00:11|Morphine transferred 230 Bindomite to base    |00:13|Docked: Greencar   |00:16|Docked: Morphine   |00:16|Docked: Morphine   |00:29|Undocked: Morphine   |00:31|Undocked: Slaying Scratch my paint and die   |00:31|Undocked: BlackandWhite   |00:34|Docked: BlackandWhite   |00:37|Docked: Slaying Scratch my paint and die   |00:39|Undocked: Arch Monkey   |00:43|Undocked: Stress Cadet   |00:45|Docked: Arch Monkey   |00:46|Docked: Stress Cadet   |00:51|Undocked: Magger   |00:57|Docked: Magger   |01:13|Undocked: Reprobate Border   |01:16|Undocked: Scratch my paint and die   |01:17|Docked: Reprobate Border   |01:19|Undocked: Haulin Harry   |01:23|Docked: Scratch my paint and die   |05:45|Undocked: Maeilye   |05:46|Sold 1 unit of Ambush Crate for 98,999,999 to Maeilye   |05:53|Docked: Maeilye   |14:33|Global MarketPlace representative passed by...   |29:05|Global MarketPlace representative passed by...   |43:36|Global MarketPlace representative passed by...   |46:06|Undocked: haweewee   |46:08|Sold 1 unit of Nathaniel's Emblem for 214,999,999 to haweewee   |46:19|Docked: haweewee   |52:30|Undocked: Maeilye   |52:44|Sold 1 unit of Ambush Crate for 98,999,999 to Maeilye   |53:06|Docked: Maeilye   |58:07|Global MarketPlace representative passed by...   |72:38|Global MarketPlace representative passed by...   |87:07|Global MarketPlace representative passed by...   |101:37|Global MarketPlace representative passed by...   |104:21|Sold 1 unit of Undead Metal Miners for 2,949,999,999 to Eia   |122:07|Sold 5 units of Aku KoQuii Augmenter for 59,999,995 to haweewee   |131:02|Sold 1 unit of Minor Speed Augmenter for 13,199,999 to Admiral General Aladeen   |131:04|Sold 1 unit of Minor Speed Augmenter for 13,199,999 to Admiral General Aladeen   |131:04|Sold 1 unit of Minor Speed Augmenter for 13,199,999 to Admiral General Aladeen   |131:05|Sold 1 unit of Minor Speed Augmenter for 13,199,999 to Admiral General Aladeen   |131:06|Sold 1 unit of Minor Speed Augmenter for 13,199,999 to Admiral General Aladeen   |131:06|Sold 1 unit of Minor Speed Augmenter for 13,199,999 to Admiral General Aladeen   |131:07|Sold 1 unit of Minor Speed Augmenter for 13,199,999 to Admiral General Aladeen   |205:40|Sold 1 unit of Takhagha's Rosettes for 1,499,999,999 to haweewee   |246:06|Sold 1 unit of Absolution Blueprint for 59,999,999 to Wolf Hound   |249:27|Sold 1 unit of Vicar Blueprint for 499,999,999 to Wolf Hound   |259:30|Sold 41 units of Bindomite for 123,000,000,000 to Ares - God Of War   |334:10|Sold 1 unit of Bindomite for 3,000,000,000 to Flameone   |337:20|Sold 6 units of Compact Basic Colony Blueprint for 5,939,999,994 to KennyJ   |345:52|Sold 181 units of Bindomite for 543,000,000,000 to Ares - God Of War   |355:33|Sold 4 units of Rovert Nanobotics Facility Blueprint for 199,999,996 to Eia   |384:53|Sold 2 units of Sup. Traction Augmenter for 65,999,998 to haweewee   |386:17|haweewee sold base 1 unit of Minor Firing Augmenter for 1   |386:17|haweewee sold base 1 unit of Basic Recovery Augmenter for 1   |386:17|haweewee sold base 1 unit of Minor Stealth Augmenter for 1   |387:36|Sold 1 unit of Spacy Sup. Damage Augmenter for 109,999,999 to haweewee   |405:22|Sold 40 units of Minor Capacity Augmenter for 659,999,960 to Admiral Lunarion   |405:50|Sold 12 units of Basic Resistance Augmenter for 809,999,988 to Admiral Lunarion   |605:49|Morphine transferred 121 Bindomite to base    |714:34|Sold 1 unit of Tardis Station Extension Blueprint for 499,999,998 to vassal   |749:54|Sold 4 units of Basic Radar Augmenter for 266,399,996 to Nurse Joy   |750:01|Sold 1 unit of Basic Shield Augmenter for 287,999,999 to Nurse Joy   |750:02|Sold 1 unit of Basic Shield Augmenter for 287,999,999 to Nurse Joy   |750:25|Sold 1 unit of Basic Range Augmenter for 137,499,999 to Nurse Joy   |923:22|Morphine transferred 5 Energon Ball out of base    |931:31|Morphine transferred 1 Celestial Trebuchet to base    |931:31|Morphine transferred 1 Empyreal Vault* to base    |931:31|Morphine transferred 1 Empyreal Star Hanger to base    |931:31|Morphine transferred 1 Empyreal Launch Bay to base    |931:31|Morphine transferred 1 Empyreal Extracting Cannon to base    |931:31|Morphine transferred 1 Empyreal Plating to base    |931:31|Morphine transferred 1 Empyreal Drone to base    |931:31|Morphine transferred 1 Celestial Tinkering Drone Controller to base    |931:31|Morphine transferred 1 Empyreal Solar Pulse to base    |931:31|Morphine transferred 2 Empyreal Analemma Augmenter to base    |931:31|Morphine transferred 1 Empyreal Dual Capacitor* to base    |931:31|Morphine transferred 1 Empyreal Churn to base    |931:31|Morphine transferred 1 Empyreal Dual Capacitor* to base    |1032:51|Morphine removed Microchips from the vending list   |1068:48|Morphine updating price on Bindomite, buy for: 1, sell for: 3,000,000,000   |1068:51|Morphine updating price on Bindomite, buy for: 1, sell for: 30,000,000,000   |1069:13|Morphine vending Vis, buy for: 1, sell for: 1,899,999   |1069:13|Morphine vending Quantumum, buy for: 1, sell for: 9,999,999   |1069:13|Morphine vending Energon, buy for: 1, sell for: 7,999,999   |1069:13|Morphine vending Dark Matter, buy for: 1, sell for: 4,509,998   |1069:13|Morphine vending Ablution Crystals, buy for: 1, sell for: 19,999,999   |1069:13|Morphine vending Traginium, buy for: 1, sell for: 21,999,999   |1069:13|Morphine vending Dementium Fragments, buy for: 1, sell for: 800,000,000   |1069:13|Morphine vending Dementium, buy for: 1, sell for: 1,000,000,000   |1069:13|Morphine vending Adamantium Reinforced Girders, buy for: 1, sell for: 88,769,999   |1069:13|Morphine vending Fusion Cells, buy for: 1, sell for: 59,642   |1069:13|Morphine vending Sentient Chatbots, buy for: 1, sell for: 33,862   |1069:13|Morphine vending Fine Space Whisky, buy for: 1, sell for: 44,784   |1139:29|Morphine changed docking permissions   |1139:32|Morphine changed construction permissions   |1139:36|Morphine changed name to Shop   |" <<<
+   │  │  │     ├─ >>> [] <<<
+   │  │  │     │  ├─ []
+   │  │  │     │  └─ []
+   │  │  │     └─ >>> [] <<<
+   │  │  │        ├─ []
+   │  │  │        └─ []
+   │  │  ├─ >>> [colonyDialog] <<<
+   │  │  │  ├─ []
+   │  │  │  ├─ []
+   │  │  │  ├─ []
+   │  │  │  ├─ [__UNDEFINED__111]
+   │  │  │  ├─ >>> [__UNDEFINED__112] "Colony:" <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ >>> [colonyStaticPlanetName] "Planet Name" <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ >>> [__UNDEFINED__113] "Population:" <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ >>> [colonyStaticPopulation] "0" <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ >>> [__UNDEFINED__114] "Suitability:" <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ >>> [colonyStaticSuitability] "0" <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ >>> [__UNDEFINED__115] "Rations:" <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ >>> [colonyStaticRations] "0" <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ >>> [__UNDEFINED__116] "Age:" <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ >>> [colonyStaticAge] "0" <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ >>> [togglecolonytradingtext] "Population:" <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ [controlButtonColony] "Toggle"
+   │  │  │  ├─ >>> [colonyTableDemand] <<<
+   │  │  │  │  ├─ >>> [] <<<
+   │  │  │  │  │  ├─ []
+   │  │  │  │  │  └─ []
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ >>> [__UNDEFINED__117] "Colony will buy and sell from your trade bay at your price. The difference between your's and the colony's value determines the number of goods traded." <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  └─ [colonyTablecontext]
+   │  │  ├─ >>> [tslDialog] <<<
+   │  │  │  ├─ []
+   │  │  │  ├─ []
+   │  │  │  ├─ []
+   │  │  │  ├─ >>> [tslDialogTransfer] <<<
+   │  │  │  │  ├─ []
+   │  │  │  │  ├─ []
+   │  │  │  │  ├─ []
+   │  │  │  │  ├─ >>> [tslStaticDescription] "The Storage Locker isn't currently attached to this base. In order to transfer it to this new base a transfer fee is required that is computed based on the storage properties (capacity/levels/money/etc). Please note that the Storage Locker is shared across all characters of the same account." <<<
+   │  │  │  │  │  └─ >>> [] <<<
+   │  │  │  │  │     ├─ []
+   │  │  │  │  │     └─ []
+   │  │  │  │  ├─ >>> [tslStaticTransferCost] "Transfer Cost: 0" <<<
+   │  │  │  │  │  └─ >>> [] <<<
+   │  │  │  │  │     ├─ []
+   │  │  │  │  │     └─ []
+   │  │  │  │  ├─ >>> [tslStaticInfo] "Credits: 0
+Storage Capacity: 0
+" <<<
+   │  │  │  │  │  └─ >>> [] <<<
+   │  │  │  │  │     ├─ []
+   │  │  │  │  │     └─ []
+   │  │  │  │  └─ [tslButtonTransfer] "Transfer Storage Locker"
+   │  │  │  └─ >>> [tslDialogManage] <<<
+   │  │  │     ├─ []
+   │  │  │     ├─ []
+   │  │  │     ├─ []
+   │  │  │     ├─ [__UNDEFINED__118]
+   │  │  │     ├─ >>> [tslStaticCreds] "Credits: 7,122,581,198,083" <<<
+   │  │  │     │  └─ >>> [] <<<
+   │  │  │     │     ├─ []
+   │  │  │     │     └─ []
+   │  │  │     ├─ [tslButtonAddMoney] "Add Credits"
+   │  │  │     ├─ [tslButtonWithdrawMoney] "Take Credits"
+   │  │  │     ├─ [tslSearch]
+   │  │  │     ├─ >>> [TSLSearchButton] "Search: " <<<
+   │  │  │     │  └─ >>> [] <<<
+   │  │  │     │     ├─ []
+   │  │  │     │     └─ []
+   │  │  │     ├─ >>> [itemsTableTSLItems] <<<
+   │  │  │     │  ├─ >>> [] <<<
+   │  │  │     │  │  ├─ []
+   │  │  │     │  │  └─ []
+   │  │  │     │  └─ >>> [] <<<
+   │  │  │     │     ├─ []
+   │  │  │     │     └─ []
+   │  │  │     ├─ [__UNDEFINED__119]
+   │  │  │     ├─ >>> [tslStaticStorage] "Storage: 4210/8100 Upgrade Cost: 255,056,181" <<<
+   │  │  │     │  └─ >>> [] <<<
+   │  │  │     │     ├─ []
+   │  │  │     │     └─ []
+   │  │  │     └─ [tslButtonExpandStorage] "Expand Storage"
+   │  │  ├─ >>> [towingDialog] <<<
+   │  │  │  ├─ []
+   │  │  │  ├─ []
+   │  │  │  ├─ []
+   │  │  │  ├─ [towingButtonOK]
+   │  │  │  ├─ >>> [towingStaticDocStory] "Trans-Galactic Towing Services Ltd" <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ >>> [towingStaticDocStory2] "Trans-Galactic Towing Services Ltd" <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ >>> [__UNDEFINED__120] "Select a ship to tow:" <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  └─ >>> [towingTableShipsTowing] <<<
+   │  │  │     ├─ >>> [] <<<
+   │  │  │     │  ├─ []
+   │  │  │     │  └─ []
+   │  │  │     └─ >>> [] <<<
+   │  │  │        ├─ []
+   │  │  │        └─ []
+   │  │  ├─ >>> [goodsRecordDialog] <<<
+   │  │  │  ├─ []
+   │  │  │  ├─ []
+   │  │  │  ├─ []
+   │  │  │  ├─ [__UNDEFINED__121]
+   │  │  │  ├─ >>> [goodsRecordTableGoods] <<<
+   │  │  │  │  ├─ >>> [] <<<
+   │  │  │  │  │  ├─ []
+   │  │  │  │  │  └─ []
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ >>> [goodsRecordTabPropSelSort] <<<
+   │  │  │  │  ├─ [__UNDEFINED__122]
+   │  │  │  │  ├─ [__UNDEFINED__123]
+   │  │  │  │  ├─ [__UNDEFINED__124]
+   │  │  │  │  ├─ [__UNDEFINED__125]
+   │  │  │  │  ├─ [__UNDEFINED__126] "caption_tab"
+   │  │  │  │  ├─ []
+   │  │  │  │  └─ []
+   │  │  │  └─ [goodsRecordGalRestrict] "This Galaxy Only"
+   │  │  ├─ >>> [itemsDialog] <<<
+   │  │  │  ├─ []
+   │  │  │  ├─ []
+   │  │  │  ├─ []
+   │  │  │  ├─ [baseinventorySearch]
+   │  │  │  └─ >>> [itemsTableBaseItems] <<<
+   │  │  │     ├─ >>> [] <<<
+   │  │  │     │  ├─ []
+   │  │  │     │  └─ []
+   │  │  │     └─ >>> [] <<<
+   │  │  │        ├─ []
+   │  │  │        └─ []
+   │  │  └─ >>> [shipsDialog] <<<
+   │  │     ├─ []
+   │  │     ├─ []
+   │  │     ├─ []
+   │  │     ├─ [generalButtonViewSkins] "Barf's Paint and Bodyworks"
+   │  │     ├─ >>> [__UNDEFINED__93] "Choose between ships you own in this space station" <<<
+   │  │     │  └─ >>> [] <<<
+   │  │     │     ├─ []
+   │  │     │     └─ []
+   │  │     ├─ [shipsTableSearch]
+   │  │     ├─ >>> [shipsTableShipList] <<<
+   │  │     │  ├─ >>> [] <<<
+   │  │     │  │  ├─ []
+   │  │     │  │  └─ []
+   │  │     │  └─ >>> [] <<<
+   │  │     │     ├─ []
+   │  │     │     └─ []
+   │  │     ├─ >>> [__UNDEFINED__94] "Current Ship:" <<<
+   │  │     │  └─ >>> [] <<<
+   │  │     │     ├─ []
+   │  │     │     └─ []
+   │  │     ├─ >>> [shipsStaticCurShip] <<<
+   │  │     │  └─ >>> [] <<<
+   │  │     │     ├─ []
+   │  │     │     └─ []
+   │  │     ├─ [shipsButtonSellShip] "Sell Ship..."
+   │  │     ├─ [shipsButtonSellShipContent] "Sell Ship Contents"
+   │  │     ├─ [generalButtonRepairAllShipsDialog] "Repair Active"
+   │  │     ├─ [shipsButtonUpgradeShip] "Upgrade or Buy Ship"
+   │  │     └─ [shipsMenuOptions*]
    │  ├─ >>> [optionsDialog] <<<
    │  │  ├─ []
    │  │  ├─ []
@@ -1998,215 +2232,743 @@ Type 'Yes' below and click 'Ok'" <<<
    │  │     ├─ [optionsCheckIgnoreInvites] "Ignore Team/Group Invites"
    │  │     ├─ [optionsCheckTeamMemberStatus] "Display Team Members On-Line Status"
    │  │     └─ [optionsCheckTimestamps] "Display Timestamps on Chat Messages"
-   │  ├─ >>> [contentGuide] <<<
+   │  └─ >>> [suicideDialog] "Suicide Confirmation" <<<
+   │     ├─ []
+   │     ├─ []
+   │     ├─ []
+   │     ├─ [suicideButtonOK] "Ok"
+   │     ├─ [suicideButtonCancel] "Cancel"
+   │     ├─ >>> [__UNDEFINED__27] "Do you wish to enter ship stasis?
+
+Type 'Yes' below and click 'Ok'" <<<
+   │     │  └─ >>> [] <<<
+   │     │     ├─ []
+   │     │     └─ []
+   │     └─ [suicideEditDie]
+   ├─ >>> [upperDialogLayer] <<<
+   │  ├─ >>> [ingameStoreDialog] <<<
    │  │  ├─ []
    │  │  ├─ []
    │  │  ├─ []
-   │  │  ├─ >>> [__UNDEFINED__135] "Content  Guide" <<<
-   │  │  │  └─ >>> [] <<<
-   │  │  │     ├─ []
-   │  │  │     └─ []
-   │  │  ├─ >>> [contentGuideTable] <<<
+   │  │  ├─ [__UNDEFINED__136]
+   │  │  ├─ [navigate_home]
+   │  │  ├─ [navigate_promotions]
+   │  │  ├─ [navigate_utilities]
+   │  │  ├─ [navigate_unlocks]
+   │  │  ├─ [navigate_skins]
+   │  │  ├─ [navigate_loyalty]
+   │  │  ├─ >>> [__UNDEFINED__137] <<<
    │  │  │  ├─ >>> [] <<<
    │  │  │  │  ├─ []
    │  │  │  │  └─ []
-   │  │  │  └─ >>> [] <<<
-   │  │  │     ├─ []
-   │  │  │     └─ []
-   │  │  ├─ >>> [contentGuideImages_background_single] <<<
+   │  │  │  ├─ >>> [__UNDEFINED__138] <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ >>> [sp_amount] "10" <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  └─ [sp_amount_spimage]
+   │  │  ├─ [sp_buySP]
+   │  │  ├─ >>> [store_home_tab] <<<
    │  │  │  ├─ >>> [] <<<
    │  │  │  │  ├─ []
    │  │  │  │  └─ []
-   │  │  │  └─ >>> [contentGuidesingleImage_background] <<<
-   │  │  │     ├─ >>> [] <<<
-   │  │  │     │  ├─ []
-   │  │  │     │  └─ []
-   │  │  │     └─ [contentGuidesingleImage]
-   │  │  ├─ >>> [contentGuideImages_background_double] <<<
-   │  │  │  ├─ >>> [] <<<
-   │  │  │  │  ├─ []
-   │  │  │  │  └─ []
-   │  │  │  ├─ >>> [contentGuideLeftImage_background] <<<
+   │  │  │  ├─ >>> [featured_item_banner_container] <<<
    │  │  │  │  ├─ >>> [] <<<
    │  │  │  │  │  ├─ []
    │  │  │  │  │  └─ []
-   │  │  │  │  └─ [contentGuideLeftImage]
-   │  │  │  └─ >>> [contentGuideRightImage_background] <<<
+   │  │  │  │  ├─ [featured_item_banner]
+   │  │  │  │  ├─ >>> [featured_item_banner_text] "Neurobound Augmenter Retrieval Module" <<<
+   │  │  │  │  │  └─ >>> [] <<<
+   │  │  │  │  │     ├─ []
+   │  │  │  │  │     └─ []
+   │  │  │  │  ├─ >>> [featured_item_banner_text_tagline] "Used the wrong augmenters? No problem!" <<<
+   │  │  │  │  │  └─ >>> [] <<<
+   │  │  │  │  │     ├─ []
+   │  │  │  │  │     └─ []
+   │  │  │  │  ├─ >>> [featured_item_banner_discount] "0% Off!" <<<
+   │  │  │  │  │  └─ >>> [] <<<
+   │  │  │  │  │     ├─ []
+   │  │  │  │  │     └─ []
+   │  │  │  │  ├─ >>> [featured_item_banner_timeremaining_bg] <<<
+   │  │  │  │  │  ├─ >>> [] <<<
+   │  │  │  │  │  │  ├─ []
+   │  │  │  │  │  │  └─ []
+   │  │  │  │  │  └─ >>> [featured_item_banner_timeremaining] "TIME LEFT
+00" <<<
+   │  │  │  │  │     └─ >>> [] <<<
+   │  │  │  │  │        ├─ []
+   │  │  │  │  │        └─ []
+   │  │  │  │  ├─ [featured_item_banner_image]
+   │  │  │  │  ├─ [featured_item_banner_cornertag]
+   │  │  │  │  ├─ [featured_item_banner_RotationPercent]
+   │  │  │  │  └─ >>> [featured_item_banner_overlay] <<<
+   │  │  │  │     ├─ >>> [__UNDEFINED__139] <<<
+   │  │  │  │     │  ├─ >>> [] <<<
+   │  │  │  │     │  │  ├─ []
+   │  │  │  │     │  │  └─ []
+   │  │  │  │     │  ├─ [featured_item_banner_next] "}"
+   │  │  │  │     │  └─ >>> [__UNDEFINED__140] "}" <<<
+   │  │  │  │     │     └─ >>> [] <<<
+   │  │  │  │     │        ├─ []
+   │  │  │  │     │        └─ []
+   │  │  │  │     └─ >>> [__UNDEFINED__141] <<<
+   │  │  │  │        ├─ >>> [] <<<
+   │  │  │  │        │  ├─ []
+   │  │  │  │        │  └─ []
+   │  │  │  │        ├─ [featured_item_banner_prev] "{"
+   │  │  │  │        └─ >>> [__UNDEFINED__142] "{" <<<
+   │  │  │  │           └─ >>> [] <<<
+   │  │  │  │              ├─ []
+   │  │  │  │              └─ []
+   │  │  │  ├─ >>> [__UNDEFINED__143] "Search:" <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ [storeSearch]
+   │  │  │  ├─ >>> [__UNDEFINED__144] <<<
+   │  │  │  │  ├─ >>> [] <<<
+   │  │  │  │  │  ├─ []
+   │  │  │  │  │  └─ []
+   │  │  │  │  └─ >>> [__UNDEFINED__145] <<<
+   │  │  │  │     ├─ >>> [] <<<
+   │  │  │  │     │  ├─ []
+   │  │  │  │     │  └─ []
+   │  │  │  │     ├─ >>> [__UNDEFINED__146] "Popular Items" <<<
+   │  │  │  │     │  └─ >>> [] <<<
+   │  │  │  │     │     ├─ []
+   │  │  │  │     │     └─ []
+   │  │  │  │     ├─ >>> [popItem1] <<<
+   │  │  │  │     │  ├─ >>> [] <<<
+   │  │  │  │     │  │  ├─ []
+   │  │  │  │     │  │  └─ []
+   │  │  │  │     │  ├─ >>> [__UNDEFINED__147] <<<
+   │  │  │  │     │  │  └─ >>> [] <<<
+   │  │  │  │     │  │     ├─ []
+   │  │  │  │     │  │     └─ []
+   │  │  │  │     │  ├─ >>> [item1_name] "Augmenter Retrieval Module" <<<
+   │  │  │  │     │  │  └─ >>> [] <<<
+   │  │  │  │     │  │     ├─ []
+   │  │  │  │     │  │     └─ []
+   │  │  │  │     │  ├─ >>> [item1_description] "Unequips augmenters from your ship." <<<
+   │  │  │  │     │  │  └─ >>> [] <<<
+   │  │  │  │     │  │     ├─ []
+   │  │  │  │     │  │     └─ []
+   │  │  │  │     │  ├─ [item1_image]
+   │  │  │  │     │  ├─ [item1_buyButton]
+   │  │  │  │     │  ├─ [__UNDEFINED__148]
+   │  │  │  │     │  ├─ >>> [item1_cost] "20" <<<
+   │  │  │  │     │  │  └─ >>> [] <<<
+   │  │  │  │     │  │     ├─ []
+   │  │  │  │     │  │     └─ []
+   │  │  │  │     │  ├─ >>> [item1_undiscount_cost] "20" <<<
+   │  │  │  │     │  │  ├─ >>> [] <<<
+   │  │  │  │     │  │  │  ├─ []
+   │  │  │  │     │  │  │  └─ []
+   │  │  │  │     │  │  └─ >>> [__UNDEFINED__149] <<<
+   │  │  │  │     │  │     └─ >>> [] <<<
+   │  │  │  │     │  │        ├─ []
+   │  │  │  │     │  │        └─ []
+   │  │  │  │     │  ├─ >>> [item1_discount] "0% Off!" <<<
+   │  │  │  │     │  │  └─ >>> [] <<<
+   │  │  │  │     │  │     ├─ []
+   │  │  │  │     │  │     └─ []
+   │  │  │  │     │  └─ >>> [item1_timeremaining_bg] <<<
+   │  │  │  │     │     ├─ >>> [] <<<
+   │  │  │  │     │     │  ├─ []
+   │  │  │  │     │     │  └─ []
+   │  │  │  │     │     └─ >>> [item1_timeremaining] "00" <<<
+   │  │  │  │     │        └─ >>> [] <<<
+   │  │  │  │     │           ├─ []
+   │  │  │  │     │           └─ []
+   │  │  │  │     ├─ >>> [popItem2] <<<
+   │  │  │  │     │  ├─ >>> [] <<<
+   │  │  │  │     │  │  ├─ []
+   │  │  │  │     │  │  └─ []
+   │  │  │  │     │  ├─ >>> [__UNDEFINED__150] <<<
+   │  │  │  │     │  │  ├─ >>> [] <<<
+   │  │  │  │     │  │  │  ├─ []
+   │  │  │  │     │  │  │  └─ []
+   │  │  │  │     │  │  ├─ >>> [item2_name] "Neurobound Augmenter Retrieval Module" <<<
+   │  │  │  │     │  │  │  └─ >>> [] <<<
+   │  │  │  │     │  │  │     ├─ []
+   │  │  │  │     │  │  │     └─ []
+   │  │  │  │     │  │  ├─ >>> [item2_description] "Unequips augmenters from your ship but they become neurobound." <<<
+   │  │  │  │     │  │  │  └─ >>> [] <<<
+   │  │  │  │     │  │  │     ├─ []
+   │  │  │  │     │  │  │     └─ []
+   │  │  │  │     │  │  ├─ [item2_image]
+   │  │  │  │     │  │  ├─ [item2_buyButton]
+   │  │  │  │     │  │  ├─ [__UNDEFINED__151]
+   │  │  │  │     │  │  └─ >>> [item2_cost] "10" <<<
+   │  │  │  │     │  │     └─ >>> [] <<<
+   │  │  │  │     │  │        ├─ []
+   │  │  │  │     │  │        └─ []
+   │  │  │  │     │  ├─ >>> [item2_undiscount_cost] "10" <<<
+   │  │  │  │     │  │  ├─ >>> [] <<<
+   │  │  │  │     │  │  │  ├─ []
+   │  │  │  │     │  │  │  └─ []
+   │  │  │  │     │  │  └─ >>> [__UNDEFINED__152] <<<
+   │  │  │  │     │  │     └─ >>> [] <<<
+   │  │  │  │     │  │        ├─ []
+   │  │  │  │     │  │        └─ []
+   │  │  │  │     │  ├─ >>> [item2_discount] "0% Off!" <<<
+   │  │  │  │     │  │  └─ >>> [] <<<
+   │  │  │  │     │  │     ├─ []
+   │  │  │  │     │  │     └─ []
+   │  │  │  │     │  └─ >>> [item2_timeremaining_bg] <<<
+   │  │  │  │     │     ├─ >>> [] <<<
+   │  │  │  │     │     │  ├─ []
+   │  │  │  │     │     │  └─ []
+   │  │  │  │     │     └─ >>> [item2_timeremaining] "00" <<<
+   │  │  │  │     │        └─ >>> [] <<<
+   │  │  │  │     │           ├─ []
+   │  │  │  │     │           └─ []
+   │  │  │  │     ├─ >>> [popItem3] <<<
+   │  │  │  │     │  ├─ >>> [] <<<
+   │  │  │  │     │  │  ├─ []
+   │  │  │  │     │  │  └─ []
+   │  │  │  │     │  ├─ >>> [__UNDEFINED__153] <<<
+   │  │  │  │     │  │  ├─ >>> [] <<<
+   │  │  │  │     │  │  │  ├─ []
+   │  │  │  │     │  │  │  └─ []
+   │  │  │  │     │  │  ├─ >>> [item3_name] "Ship Dry-dock Module" <<<
+   │  │  │  │     │  │  │  └─ >>> [] <<<
+   │  │  │  │     │  │  │     ├─ []
+   │  │  │  │     │  │  │     └─ []
+   │  │  │  │     │  │  ├─ >>> [item3_description] "Turns your ship back into an item." <<<
+   │  │  │  │     │  │  │  └─ >>> [] <<<
+   │  │  │  │     │  │  │     ├─ []
+   │  │  │  │     │  │  │     └─ []
+   │  │  │  │     │  │  ├─ [item3_image]
+   │  │  │  │     │  │  ├─ [item3_buyButton]
+   │  │  │  │     │  │  ├─ [__UNDEFINED__154]
+   │  │  │  │     │  │  └─ >>> [item3_cost] "20" <<<
+   │  │  │  │     │  │     └─ >>> [] <<<
+   │  │  │  │     │  │        ├─ []
+   │  │  │  │     │  │        └─ []
+   │  │  │  │     │  ├─ >>> [item3_undiscount_cost] "20" <<<
+   │  │  │  │     │  │  ├─ >>> [] <<<
+   │  │  │  │     │  │  │  ├─ []
+   │  │  │  │     │  │  │  └─ []
+   │  │  │  │     │  │  └─ >>> [__UNDEFINED__155] <<<
+   │  │  │  │     │  │     └─ >>> [] <<<
+   │  │  │  │     │  │        ├─ []
+   │  │  │  │     │  │        └─ []
+   │  │  │  │     │  ├─ >>> [item3_discount] "0% Off!" <<<
+   │  │  │  │     │  │  └─ >>> [] <<<
+   │  │  │  │     │  │     ├─ []
+   │  │  │  │     │  │     └─ []
+   │  │  │  │     │  └─ >>> [item3_timeremaining_bg] <<<
+   │  │  │  │     │     ├─ >>> [] <<<
+   │  │  │  │     │     │  ├─ []
+   │  │  │  │     │     │  └─ []
+   │  │  │  │     │     └─ >>> [item3_timeremaining] "00" <<<
+   │  │  │  │     │        └─ >>> [] <<<
+   │  │  │  │     │           ├─ []
+   │  │  │  │     │           └─ []
+   │  │  │  │     ├─ >>> [popItems_pagenum] "Page 1/5" <<<
+   │  │  │  │     │  └─ >>> [] <<<
+   │  │  │  │     │     ├─ []
+   │  │  │  │     │     └─ []
+   │  │  │  │     ├─ [popItems_nextbutton] "->"
+   │  │  │  │     └─ [popItems_prevbutton] "{-"
+   │  │  │  ├─ >>> [__UNDEFINED__156] <<<
+   │  │  │  │  ├─ >>> [] <<<
+   │  │  │  │  │  ├─ []
+   │  │  │  │  │  └─ []
+   │  │  │  │  └─ >>> [__UNDEFINED__157] <<<
+   │  │  │  │     ├─ >>> [] <<<
+   │  │  │  │     │  ├─ []
+   │  │  │  │     │  └─ []
+   │  │  │  │     └─ >>> [store_sub_advert] <<<
+   │  │  │  │        └─ [store_sub_advert_image]
+   │  │  │  └─ >>> [__UNDEFINED__158] <<<
    │  │  │     ├─ >>> [] <<<
    │  │  │     │  ├─ []
    │  │  │     │  └─ []
-   │  │  │     └─ [contentGuideRightImage]
-   │  │  ├─ >>> [contentGuideStaticDisplay] "By now you've probably noticed that occasionally you can get pesky little bugs in your ship called Parasites, or that those with heat weapons will cause Fires to start on your ship.
-
-Never fear, for you can deal with these threats by equipping an Exterminator or Fire Extinguisher. These items run while you're not in combat to either attack the parasites or douse fires on your ship. Exterminators are available from most space stations in the Equipment section. A Fire Extinguisher can be bought from most space stations as well. Better ones can be obtained elsewhere in the universe.
-
-Remember to equip the correct one to deal with the current threat." <<<
-   │  │  │  └─ >>> [] <<<
-   │  │  │     ├─ []
-   │  │  │     └─ []
-   │  │  ├─ >>> [contentGuideStaticRecLevels] <<<
-   │  │  │  └─ >>> [] <<<
-   │  │  │     ├─ []
-   │  │  │     └─ []
-   │  │  ├─ [contentGuideWikiButton] "Learn more on the wiki"
-   │  │  └─ [contentGuideCloseButton]
-   │  └─ >>> [shipInfoDialog] <<<
-   │     ├─ []
-   │     ├─ []
-   │     ├─ []
-   │     ├─ [activeTweaksButton] "Temporary Bonus Window"
-   │     ├─ [__UNDEFINED__28]
-   │     ├─ [__UNDEFINED__29]
-   │     ├─ >>> [shipStaticHullName] "Resplendent Nullifier Shell" <<<
-   │     │  └─ >>> [] <<<
-   │     │     ├─ []
-   │     │     └─ []
-   │     ├─ >>> [shipStaticTechLevel] "Tech 23 Support Freighter" <<<
-   │     │  └─ >>> [] <<<
-   │     │     ├─ []
-   │     │     └─ []
-   │     ├─ [__UNDEFINED__30]
-   │     ├─ [__UNDEFINED__31]
-   │     ├─ >>> [__UNDEFINED__32] "Top Speed:" <<<
-   │     │  └─ >>> [] <<<
-   │     │     ├─ []
-   │     │     └─ []
-   │     ├─ >>> [shipStaticTopSpeed] "143" <<<
-   │     │  └─ >>> [] <<<
-   │     │     ├─ []
-   │     │     └─ []
-   │     ├─ [__UNDEFINED__33]
-   │     ├─ >>> [__UNDEFINED__34] "Hull Space:" <<<
-   │     │  └─ >>> [] <<<
-   │     │     ├─ []
-   │     │     └─ []
-   │     ├─ >>> [shipStaticSpace] "8,665" <<<
-   │     │  └─ >>> [] <<<
-   │     │     ├─ []
-   │     │     └─ []
-   │     ├─ [__UNDEFINED__35]
-   │     ├─ >>> [__UNDEFINED__36] "Mass:" <<<
-   │     │  └─ >>> [] <<<
-   │     │     ├─ []
-   │     │     └─ []
-   │     ├─ >>> [shipStaticWeight] "5,546,928" <<<
-   │     │  └─ >>> [] <<<
-   │     │     ├─ []
-   │     │     └─ []
-   │     ├─ [__UNDEFINED__37]
-   │     ├─ >>> [__UNDEFINED__38] "Shields:" <<<
-   │     │  └─ >>> [] <<<
-   │     │     ├─ []
-   │     │     └─ []
-   │     ├─ >>> [shipStaticShields] "2,792,749 (14,063/s)" <<<
-   │     │  └─ >>> [] <<<
-   │     │     ├─ []
-   │     │     └─ []
-   │     ├─ [__UNDEFINED__39]
-   │     ├─ >>> [__UNDEFINED__40] "Energy:" <<<
-   │     │  └─ >>> [] <<<
-   │     │     ├─ []
-   │     │     └─ []
-   │     ├─ >>> [shipStaticEnergy] "71,850 (1,831/s)" <<<
-   │     │  └─ >>> [] <<<
-   │     │     ├─ []
-   │     │     └─ []
-   │     ├─ [__UNDEFINED__41]
-   │     ├─ >>> [__UNDEFINED__42] "Turning:" <<<
-   │     │  └─ >>> [] <<<
-   │     │     ├─ []
-   │     │     └─ []
-   │     ├─ >>> [shipStaticTurning] "346 deg/s" <<<
-   │     │  └─ >>> [] <<<
-   │     │     ├─ []
-   │     │     └─ []
-   │     ├─ [__UNDEFINED__43]
-   │     ├─ >>> [__UNDEFINED__44] "Acceleration:" <<<
-   │     │  └─ >>> [] <<<
-   │     │     ├─ []
-   │     │     └─ []
-   │     ├─ >>> [shipStaticThrust] "1524 /s^2" <<<
-   │     │  └─ >>> [] <<<
-   │     │     ├─ []
-   │     │     └─ []
-   │     ├─ [__UNDEFINED__45]
-   │     ├─ >>> [__UNDEFINED__46] "Subtype:" <<<
-   │     │  └─ >>> [] <<<
-   │     │     ├─ []
-   │     │     └─ []
-   │     ├─ >>> [shipStaticSubtype] "Corrupted Cyborg" <<<
-   │     │  └─ >>> [] <<<
-   │     │     ├─ []
-   │     │     └─ []
-   │     ├─ [__UNDEFINED__47]
-   │     ├─ >>> [__UNDEFINED__48] "Visibility:" <<<
-   │     │  └─ >>> [] <<<
-   │     │     ├─ []
-   │     │     └─ []
-   │     ├─ >>> [shipStaticVis] "785" <<<
-   │     │  └─ >>> [] <<<
-   │     │     ├─ []
-   │     │     └─ []
-   │     ├─ >>> [__UNDEFINED__49] "Resistances" <<<
-   │     │  └─ >>> [] <<<
-   │     │     ├─ []
-   │     │     └─ []
-   │     ├─ >>> [__UNDEFINED__50] "Augmenter Tweaking 6.000%" <<<
-   │     │  └─ >>> [] <<<
-   │     │     ├─ []
-   │     │     └─ []
-   │     ├─ >>> [resistStatList] <<<
-   │     │  ├─ >>> [] <<<
-   │     │  │  ├─ []
-   │     │  │  └─ []
-   │     │  └─ >>> [] <<<
-   │     │     ├─ []
-   │     │     └─ []
-   │     ├─ >>> [__UNDEFINED__51] "Temporary Bonuses" <<<
-   │     │  └─ >>> [] <<<
-   │     │     ├─ []
-   │     │     └─ []
-   │     ├─ >>> [shipStaticNeuroTweak] "Neuro Tweaking 102.000%" <<<
-   │     │  └─ >>> [] <<<
-   │     │     ├─ []
-   │     │     └─ []
-   │     ├─ >>> [buffStatList] <<<
-   │     │  ├─ >>> [] <<<
-   │     │  │  ├─ []
-   │     │  │  └─ []
-   │     │  └─ >>> [] <<<
-   │     │     ├─ []
-   │     │     └─ []
-   │     ├─ >>> [__UNDEFINED__52] "Weapon Stats" <<<
-   │     │  └─ >>> [] <<<
-   │     │     ├─ []
-   │     │     └─ []
-   │     ├─ [shipInfoShowCrits] "Crits?"
-   │     ├─ [shipInfoShowClass] "Class? (Beta)"
-   │     ├─ >>> [weaponStatList] <<<
-   │     │  ├─ >>> [] <<<
-   │     │  │  ├─ []
-   │     │  │  └─ []
-   │     │  └─ >>> [] <<<
-   │     │     ├─ []
-   │     │     └─ []
-   │     ├─ >>> [__UNDEFINED__53] "Permanent Bonuses" <<<
-   │     │  └─ >>> [] <<<
-   │     │     ├─ []
-   │     │     └─ []
-   │     ├─ >>> [shipStaticTweak] "Augmenter Tweaking 6.000%" <<<
-   │     │  └─ >>> [] <<<
-   │     │     ├─ []
-   │     │     └─ []
-   │     ├─ >>> [augmenterStatList] <<<
-   │     │  ├─ >>> [] <<<
-   │     │  │  ├─ []
-   │     │  │  └─ []
-   │     │  └─ >>> [] <<<
-   │     │     ├─ []
-   │     │     └─ []
-   │     └─ [shipButtonClose]
-   ├─ >>> [upperDialogLayer] <<<
+   │  │  │     └─ >>> [__UNDEFINED__159] <<<
+   │  │  │        ├─ >>> [] <<<
+   │  │  │        │  ├─ []
+   │  │  │        │  └─ []
+   │  │  │        ├─ >>> [store_sub_advert2] <<<
+   │  │  │        │  └─ [store_sub_advert_image]
+   │  │  │        └─ >>> [__UNDEFINED__160] "Buy and Sell SPEX!" <<<
+   │  │  │           └─ >>> [] <<<
+   │  │  │              ├─ []
+   │  │  │              └─ []
+   │  │  ├─ >>> [store_skins_tab] <<<
+   │  │  │  ├─ >>> [] <<<
+   │  │  │  │  ├─ []
+   │  │  │  │  └─ []
+   │  │  │  └─ >>> [__UNDEFINED__161] <<<
+   │  │  │     └─ >>> [] <<<
+   │  │  │        ├─ []
+   │  │  │        └─ []
+   │  │  ├─ >>> [store_itemlist_tab] <<<
+   │  │  │  ├─ >>> [] <<<
+   │  │  │  │  ├─ []
+   │  │  │  │  └─ []
+   │  │  │  └─ >>> [__UNDEFINED__162] <<<
+   │  │  │     ├─ >>> [] <<<
+   │  │  │     │  ├─ []
+   │  │  │     │  └─ []
+   │  │  │     ├─ >>> [itemlist_item1] <<<
+   │  │  │     │  ├─ >>> [] <<<
+   │  │  │     │  │  ├─ []
+   │  │  │     │  │  └─ []
+   │  │  │     │  ├─ >>> [__UNDEFINED__163] <<<
+   │  │  │     │  │  └─ >>> [] <<<
+   │  │  │     │  │     ├─ []
+   │  │  │     │  │     └─ []
+   │  │  │     │  ├─ >>> [itemlist_item1_name] "Augmenter Retrieval Module" <<<
+   │  │  │     │  │  └─ >>> [] <<<
+   │  │  │     │  │     ├─ []
+   │  │  │     │  │     └─ []
+   │  │  │     │  ├─ >>> [itemlist_item1_description] "Unequips augmenters from your ship." <<<
+   │  │  │     │  │  └─ >>> [] <<<
+   │  │  │     │  │     ├─ []
+   │  │  │     │  │     └─ []
+   │  │  │     │  ├─ [itemlist_item1_image]
+   │  │  │     │  ├─ [itemlist_item1_buyButton]
+   │  │  │     │  ├─ [__UNDEFINED__164]
+   │  │  │     │  ├─ >>> [itemlist_item1_cost] "60" <<<
+   │  │  │     │  │  └─ >>> [] <<<
+   │  │  │     │  │     ├─ []
+   │  │  │     │  │     └─ []
+   │  │  │     │  ├─ >>> [itemlist_item1_undiscount_cost] "20" <<<
+   │  │  │     │  │  ├─ >>> [] <<<
+   │  │  │     │  │  │  ├─ []
+   │  │  │     │  │  │  └─ []
+   │  │  │     │  │  └─ >>> [__UNDEFINED__165] <<<
+   │  │  │     │  │     └─ >>> [] <<<
+   │  │  │     │  │        ├─ []
+   │  │  │     │  │        └─ []
+   │  │  │     │  ├─ >>> [itemlist_item1_discount] "24% Off!" <<<
+   │  │  │     │  │  └─ >>> [] <<<
+   │  │  │     │  │     ├─ []
+   │  │  │     │  │     └─ []
+   │  │  │     │  └─ >>> [itemlist_item1_timeremaining_bg] <<<
+   │  │  │     │     ├─ >>> [] <<<
+   │  │  │     │     │  ├─ []
+   │  │  │     │     │  └─ []
+   │  │  │     │     └─ >>> [itemlist_item1_timeremaining] "6:09:10:11" <<<
+   │  │  │     │        └─ >>> [] <<<
+   │  │  │     │           ├─ []
+   │  │  │     │           └─ []
+   │  │  │     ├─ >>> [itemlist_item2] <<<
+   │  │  │     │  ├─ >>> [] <<<
+   │  │  │     │  │  ├─ []
+   │  │  │     │  │  └─ []
+   │  │  │     │  ├─ >>> [__UNDEFINED__166] <<<
+   │  │  │     │  │  └─ >>> [] <<<
+   │  │  │     │  │     ├─ []
+   │  │  │     │  │     └─ []
+   │  │  │     │  ├─ >>> [itemlist_item2_name] "Augmenter Retrieval Module" <<<
+   │  │  │     │  │  └─ >>> [] <<<
+   │  │  │     │  │     ├─ []
+   │  │  │     │  │     └─ []
+   │  │  │     │  ├─ >>> [itemlist_item2_description] "Unequips augmenters from your ship." <<<
+   │  │  │     │  │  └─ >>> [] <<<
+   │  │  │     │  │     ├─ []
+   │  │  │     │  │     └─ []
+   │  │  │     │  ├─ [itemlist_item2_image]
+   │  │  │     │  ├─ [itemlist_item2_buyButton]
+   │  │  │     │  ├─ [__UNDEFINED__167]
+   │  │  │     │  ├─ >>> [itemlist_item2_cost] "60" <<<
+   │  │  │     │  │  └─ >>> [] <<<
+   │  │  │     │  │     ├─ []
+   │  │  │     │  │     └─ []
+   │  │  │     │  ├─ >>> [itemlist_item2_undiscount_cost] "20" <<<
+   │  │  │     │  │  ├─ >>> [] <<<
+   │  │  │     │  │  │  ├─ []
+   │  │  │     │  │  │  └─ []
+   │  │  │     │  │  └─ >>> [__UNDEFINED__168] <<<
+   │  │  │     │  │     └─ >>> [] <<<
+   │  │  │     │  │        ├─ []
+   │  │  │     │  │        └─ []
+   │  │  │     │  ├─ >>> [itemlist_item2_discount] "24% Off!" <<<
+   │  │  │     │  │  └─ >>> [] <<<
+   │  │  │     │  │     ├─ []
+   │  │  │     │  │     └─ []
+   │  │  │     │  └─ >>> [itemlist_item2_timeremaining_bg] <<<
+   │  │  │     │     ├─ >>> [] <<<
+   │  │  │     │     │  ├─ []
+   │  │  │     │     │  └─ []
+   │  │  │     │     └─ >>> [itemlist_item2_timeremaining] "6:09:10:11" <<<
+   │  │  │     │        └─ >>> [] <<<
+   │  │  │     │           ├─ []
+   │  │  │     │           └─ []
+   │  │  │     ├─ >>> [itemlist_item3] <<<
+   │  │  │     │  ├─ >>> [] <<<
+   │  │  │     │  │  ├─ []
+   │  │  │     │  │  └─ []
+   │  │  │     │  ├─ >>> [__UNDEFINED__169] <<<
+   │  │  │     │  │  └─ >>> [] <<<
+   │  │  │     │  │     ├─ []
+   │  │  │     │  │     └─ []
+   │  │  │     │  ├─ >>> [itemlist_item3_name] "Augmenter Retrieval Module" <<<
+   │  │  │     │  │  └─ >>> [] <<<
+   │  │  │     │  │     ├─ []
+   │  │  │     │  │     └─ []
+   │  │  │     │  ├─ >>> [itemlist_item3_description] "Unequips augmenters from your ship." <<<
+   │  │  │     │  │  └─ >>> [] <<<
+   │  │  │     │  │     ├─ []
+   │  │  │     │  │     └─ []
+   │  │  │     │  ├─ [itemlist_item3_image]
+   │  │  │     │  ├─ [itemlist_item3_buyButton]
+   │  │  │     │  ├─ [__UNDEFINED__170]
+   │  │  │     │  ├─ >>> [itemlist_item3_cost] "60" <<<
+   │  │  │     │  │  └─ >>> [] <<<
+   │  │  │     │  │     ├─ []
+   │  │  │     │  │     └─ []
+   │  │  │     │  ├─ >>> [itemlist_item3_undiscount_cost] "20" <<<
+   │  │  │     │  │  ├─ >>> [] <<<
+   │  │  │     │  │  │  ├─ []
+   │  │  │     │  │  │  └─ []
+   │  │  │     │  │  └─ >>> [__UNDEFINED__171] <<<
+   │  │  │     │  │     └─ >>> [] <<<
+   │  │  │     │  │        ├─ []
+   │  │  │     │  │        └─ []
+   │  │  │     │  ├─ >>> [itemlist_item3_discount] "24% Off!" <<<
+   │  │  │     │  │  └─ >>> [] <<<
+   │  │  │     │  │     ├─ []
+   │  │  │     │  │     └─ []
+   │  │  │     │  └─ >>> [itemlist_item3_timeremaining_bg] <<<
+   │  │  │     │     ├─ >>> [] <<<
+   │  │  │     │     │  ├─ []
+   │  │  │     │     │  └─ []
+   │  │  │     │     └─ >>> [itemlist_item3_timeremaining] "6:09:10:11" <<<
+   │  │  │     │        └─ >>> [] <<<
+   │  │  │     │           ├─ []
+   │  │  │     │           └─ []
+   │  │  │     ├─ >>> [itemlist_item4] <<<
+   │  │  │     │  ├─ >>> [] <<<
+   │  │  │     │  │  ├─ []
+   │  │  │     │  │  └─ []
+   │  │  │     │  ├─ >>> [__UNDEFINED__172] <<<
+   │  │  │     │  │  └─ >>> [] <<<
+   │  │  │     │  │     ├─ []
+   │  │  │     │  │     └─ []
+   │  │  │     │  ├─ >>> [itemlist_item4_name] "Augmenter Retrieval Module" <<<
+   │  │  │     │  │  └─ >>> [] <<<
+   │  │  │     │  │     ├─ []
+   │  │  │     │  │     └─ []
+   │  │  │     │  ├─ >>> [itemlist_item4_description] "Unequips augmenters from your ship." <<<
+   │  │  │     │  │  └─ >>> [] <<<
+   │  │  │     │  │     ├─ []
+   │  │  │     │  │     └─ []
+   │  │  │     │  ├─ [itemlist_item4_image]
+   │  │  │     │  ├─ [itemlist_item4_buyButton]
+   │  │  │     │  ├─ [__UNDEFINED__173]
+   │  │  │     │  ├─ >>> [itemlist_item4_cost] "60" <<<
+   │  │  │     │  │  └─ >>> [] <<<
+   │  │  │     │  │     ├─ []
+   │  │  │     │  │     └─ []
+   │  │  │     │  ├─ >>> [itemlist_item4_undiscount_cost] "20" <<<
+   │  │  │     │  │  ├─ >>> [] <<<
+   │  │  │     │  │  │  ├─ []
+   │  │  │     │  │  │  └─ []
+   │  │  │     │  │  └─ >>> [__UNDEFINED__174] <<<
+   │  │  │     │  │     └─ >>> [] <<<
+   │  │  │     │  │        ├─ []
+   │  │  │     │  │        └─ []
+   │  │  │     │  ├─ >>> [itemlist_item4_discount] "24% Off!" <<<
+   │  │  │     │  │  └─ >>> [] <<<
+   │  │  │     │  │     ├─ []
+   │  │  │     │  │     └─ []
+   │  │  │     │  └─ >>> [itemlist_item4_timeremaining_bg] <<<
+   │  │  │     │     ├─ >>> [] <<<
+   │  │  │     │     │  ├─ []
+   │  │  │     │     │  └─ []
+   │  │  │     │     └─ >>> [itemlist_item4_timeremaining] "6:09:10:11" <<<
+   │  │  │     │        └─ >>> [] <<<
+   │  │  │     │           ├─ []
+   │  │  │     │           └─ []
+   │  │  │     ├─ >>> [itemlist_item5] <<<
+   │  │  │     │  ├─ >>> [] <<<
+   │  │  │     │  │  ├─ []
+   │  │  │     │  │  └─ []
+   │  │  │     │  ├─ >>> [__UNDEFINED__175] <<<
+   │  │  │     │  │  └─ >>> [] <<<
+   │  │  │     │  │     ├─ []
+   │  │  │     │  │     └─ []
+   │  │  │     │  ├─ >>> [itemlist_item5_name] "Augmenter Retrieval Module" <<<
+   │  │  │     │  │  └─ >>> [] <<<
+   │  │  │     │  │     ├─ []
+   │  │  │     │  │     └─ []
+   │  │  │     │  ├─ >>> [itemlist_item5_description] "Unequips augmenters from your ship." <<<
+   │  │  │     │  │  └─ >>> [] <<<
+   │  │  │     │  │     ├─ []
+   │  │  │     │  │     └─ []
+   │  │  │     │  ├─ [itemlist_item5_image]
+   │  │  │     │  ├─ [itemlist_item5_buyButton]
+   │  │  │     │  ├─ [__UNDEFINED__176]
+   │  │  │     │  ├─ >>> [itemlist_item5_cost] "60" <<<
+   │  │  │     │  │  └─ >>> [] <<<
+   │  │  │     │  │     ├─ []
+   │  │  │     │  │     └─ []
+   │  │  │     │  ├─ >>> [itemlist_item5_undiscount_cost] "20" <<<
+   │  │  │     │  │  ├─ >>> [] <<<
+   │  │  │     │  │  │  ├─ []
+   │  │  │     │  │  │  └─ []
+   │  │  │     │  │  └─ >>> [__UNDEFINED__177] <<<
+   │  │  │     │  │     └─ >>> [] <<<
+   │  │  │     │  │        ├─ []
+   │  │  │     │  │        └─ []
+   │  │  │     │  ├─ >>> [itemlist_item5_discount] "24% Off!" <<<
+   │  │  │     │  │  └─ >>> [] <<<
+   │  │  │     │  │     ├─ []
+   │  │  │     │  │     └─ []
+   │  │  │     │  └─ >>> [itemlist_item5_timeremaining_bg] <<<
+   │  │  │     │     ├─ >>> [] <<<
+   │  │  │     │     │  ├─ []
+   │  │  │     │     │  └─ []
+   │  │  │     │     └─ >>> [itemlist_item5_timeremaining] "6:09:10:11" <<<
+   │  │  │     │        └─ >>> [] <<<
+   │  │  │     │           ├─ []
+   │  │  │     │           └─ []
+   │  │  │     ├─ >>> [itemlist_item6] <<<
+   │  │  │     │  ├─ >>> [] <<<
+   │  │  │     │  │  ├─ []
+   │  │  │     │  │  └─ []
+   │  │  │     │  ├─ >>> [__UNDEFINED__178] <<<
+   │  │  │     │  │  └─ >>> [] <<<
+   │  │  │     │  │     ├─ []
+   │  │  │     │  │     └─ []
+   │  │  │     │  ├─ >>> [itemlist_item6_name] "Augmenter Retrieval Module" <<<
+   │  │  │     │  │  └─ >>> [] <<<
+   │  │  │     │  │     ├─ []
+   │  │  │     │  │     └─ []
+   │  │  │     │  ├─ >>> [itemlist_item6_description] "Unequips augmenters from your ship." <<<
+   │  │  │     │  │  └─ >>> [] <<<
+   │  │  │     │  │     ├─ []
+   │  │  │     │  │     └─ []
+   │  │  │     │  ├─ [itemlist_item6_image]
+   │  │  │     │  ├─ [itemlist_item6_buyButton]
+   │  │  │     │  ├─ [__UNDEFINED__179]
+   │  │  │     │  ├─ >>> [itemlist_item6_cost] "60" <<<
+   │  │  │     │  │  └─ >>> [] <<<
+   │  │  │     │  │     ├─ []
+   │  │  │     │  │     └─ []
+   │  │  │     │  ├─ >>> [itemlist_item6_undiscount_cost] "20" <<<
+   │  │  │     │  │  ├─ >>> [] <<<
+   │  │  │     │  │  │  ├─ []
+   │  │  │     │  │  │  └─ []
+   │  │  │     │  │  └─ >>> [__UNDEFINED__180] <<<
+   │  │  │     │  │     └─ >>> [] <<<
+   │  │  │     │  │        ├─ []
+   │  │  │     │  │        └─ []
+   │  │  │     │  ├─ >>> [itemlist_item6_discount] "24% Off!" <<<
+   │  │  │     │  │  └─ >>> [] <<<
+   │  │  │     │  │     ├─ []
+   │  │  │     │  │     └─ []
+   │  │  │     │  └─ >>> [itemlist_item6_timeremaining_bg] <<<
+   │  │  │     │     ├─ >>> [] <<<
+   │  │  │     │     │  ├─ []
+   │  │  │     │     │  └─ []
+   │  │  │     │     └─ >>> [itemlist_item6_timeremaining] "6:09:10:11" <<<
+   │  │  │     │        └─ >>> [] <<<
+   │  │  │     │           ├─ []
+   │  │  │     │           └─ []
+   │  │  │     ├─ >>> [itemlist_item7] <<<
+   │  │  │     │  ├─ >>> [] <<<
+   │  │  │     │  │  ├─ []
+   │  │  │     │  │  └─ []
+   │  │  │     │  ├─ >>> [__UNDEFINED__181] <<<
+   │  │  │     │  │  └─ >>> [] <<<
+   │  │  │     │  │     ├─ []
+   │  │  │     │  │     └─ []
+   │  │  │     │  ├─ >>> [itemlist_item7_name] "Augmenter Retrieval Module" <<<
+   │  │  │     │  │  └─ >>> [] <<<
+   │  │  │     │  │     ├─ []
+   │  │  │     │  │     └─ []
+   │  │  │     │  ├─ >>> [itemlist_item7_description] "Unequips augmenters from your ship." <<<
+   │  │  │     │  │  └─ >>> [] <<<
+   │  │  │     │  │     ├─ []
+   │  │  │     │  │     └─ []
+   │  │  │     │  ├─ [itemlist_item7_image]
+   │  │  │     │  ├─ [itemlist_item7_buyButton]
+   │  │  │     │  ├─ [__UNDEFINED__182]
+   │  │  │     │  ├─ >>> [itemlist_item7_cost] "60" <<<
+   │  │  │     │  │  └─ >>> [] <<<
+   │  │  │     │  │     ├─ []
+   │  │  │     │  │     └─ []
+   │  │  │     │  ├─ >>> [itemlist_item7_undiscount_cost] "20" <<<
+   │  │  │     │  │  ├─ >>> [] <<<
+   │  │  │     │  │  │  ├─ []
+   │  │  │     │  │  │  └─ []
+   │  │  │     │  │  └─ >>> [__UNDEFINED__183] <<<
+   │  │  │     │  │     └─ >>> [] <<<
+   │  │  │     │  │        ├─ []
+   │  │  │     │  │        └─ []
+   │  │  │     │  ├─ >>> [itemlist_item7_discount] "24% Off!" <<<
+   │  │  │     │  │  └─ >>> [] <<<
+   │  │  │     │  │     ├─ []
+   │  │  │     │  │     └─ []
+   │  │  │     │  └─ >>> [itemlist_item7_timeremaining_bg] <<<
+   │  │  │     │     ├─ >>> [] <<<
+   │  │  │     │     │  ├─ []
+   │  │  │     │     │  └─ []
+   │  │  │     │     └─ >>> [itemlist_item7_timeremaining] "6:09:10:11" <<<
+   │  │  │     │        └─ >>> [] <<<
+   │  │  │     │           ├─ []
+   │  │  │     │           └─ []
+   │  │  │     ├─ >>> [itemlist_item8] <<<
+   │  │  │     │  ├─ >>> [] <<<
+   │  │  │     │  │  ├─ []
+   │  │  │     │  │  └─ []
+   │  │  │     │  ├─ >>> [__UNDEFINED__184] <<<
+   │  │  │     │  │  └─ >>> [] <<<
+   │  │  │     │  │     ├─ []
+   │  │  │     │  │     └─ []
+   │  │  │     │  ├─ >>> [itemlist_item8_name] "Augmenter Retrieval Module" <<<
+   │  │  │     │  │  └─ >>> [] <<<
+   │  │  │     │  │     ├─ []
+   │  │  │     │  │     └─ []
+   │  │  │     │  ├─ >>> [itemlist_item8_description] "Unequips augmenters from your ship." <<<
+   │  │  │     │  │  └─ >>> [] <<<
+   │  │  │     │  │     ├─ []
+   │  │  │     │  │     └─ []
+   │  │  │     │  ├─ [itemlist_item8_image]
+   │  │  │     │  ├─ [itemlist_item8_buyButton]
+   │  │  │     │  ├─ [__UNDEFINED__185]
+   │  │  │     │  ├─ >>> [itemlist_item8_cost] "60" <<<
+   │  │  │     │  │  └─ >>> [] <<<
+   │  │  │     │  │     ├─ []
+   │  │  │     │  │     └─ []
+   │  │  │     │  ├─ >>> [itemlist_item8_undiscount_cost] "20" <<<
+   │  │  │     │  │  ├─ >>> [] <<<
+   │  │  │     │  │  │  ├─ []
+   │  │  │     │  │  │  └─ []
+   │  │  │     │  │  └─ >>> [__UNDEFINED__186] <<<
+   │  │  │     │  │     └─ >>> [] <<<
+   │  │  │     │  │        ├─ []
+   │  │  │     │  │        └─ []
+   │  │  │     │  ├─ >>> [itemlist_item8_discount] "24% Off!" <<<
+   │  │  │     │  │  └─ >>> [] <<<
+   │  │  │     │  │     ├─ []
+   │  │  │     │  │     └─ []
+   │  │  │     │  └─ >>> [itemlist_item8_timeremaining_bg] <<<
+   │  │  │     │     ├─ >>> [] <<<
+   │  │  │     │     │  ├─ []
+   │  │  │     │     │  └─ []
+   │  │  │     │     └─ >>> [itemlist_item8_timeremaining] "6:09:10:11" <<<
+   │  │  │     │        └─ >>> [] <<<
+   │  │  │     │           ├─ []
+   │  │  │     │           └─ []
+   │  │  │     ├─ >>> [itemlist_item9] <<<
+   │  │  │     │  ├─ >>> [] <<<
+   │  │  │     │  │  ├─ []
+   │  │  │     │  │  └─ []
+   │  │  │     │  ├─ >>> [__UNDEFINED__187] <<<
+   │  │  │     │  │  └─ >>> [] <<<
+   │  │  │     │  │     ├─ []
+   │  │  │     │  │     └─ []
+   │  │  │     │  ├─ >>> [itemlist_item9_name] "Augmenter Retrieval Module" <<<
+   │  │  │     │  │  └─ >>> [] <<<
+   │  │  │     │  │     ├─ []
+   │  │  │     │  │     └─ []
+   │  │  │     │  ├─ >>> [itemlist_item9_description] "Unequips augmenters from your ship." <<<
+   │  │  │     │  │  └─ >>> [] <<<
+   │  │  │     │  │     ├─ []
+   │  │  │     │  │     └─ []
+   │  │  │     │  ├─ [itemlist_item9_image]
+   │  │  │     │  ├─ [itemlist_item9_buyButton]
+   │  │  │     │  ├─ [__UNDEFINED__188]
+   │  │  │     │  ├─ >>> [itemlist_item9_cost] "60" <<<
+   │  │  │     │  │  └─ >>> [] <<<
+   │  │  │     │  │     ├─ []
+   │  │  │     │  │     └─ []
+   │  │  │     │  ├─ >>> [itemlist_item9_undiscount_cost] "20" <<<
+   │  │  │     │  │  ├─ >>> [] <<<
+   │  │  │     │  │  │  ├─ []
+   │  │  │     │  │  │  └─ []
+   │  │  │     │  │  └─ >>> [__UNDEFINED__189] <<<
+   │  │  │     │  │     └─ >>> [] <<<
+   │  │  │     │  │        ├─ []
+   │  │  │     │  │        └─ []
+   │  │  │     │  ├─ >>> [itemlist_item9_discount] "24% Off!" <<<
+   │  │  │     │  │  └─ >>> [] <<<
+   │  │  │     │  │     ├─ []
+   │  │  │     │  │     └─ []
+   │  │  │     │  └─ >>> [itemlist_item9_timeremaining_bg] <<<
+   │  │  │     │     ├─ >>> [] <<<
+   │  │  │     │     │  ├─ []
+   │  │  │     │     │  └─ []
+   │  │  │     │     └─ >>> [itemlist_item9_timeremaining] "6:09:10:11" <<<
+   │  │  │     │        └─ >>> [] <<<
+   │  │  │     │           ├─ []
+   │  │  │     │           └─ []
+   │  │  │     ├─ >>> [listItems_pagenum] "Page 1" <<<
+   │  │  │     │  └─ >>> [] <<<
+   │  │  │     │     ├─ []
+   │  │  │     │     └─ []
+   │  │  │     ├─ [listItems_nextbutton] "->"
+   │  │  │     └─ [listItems_prevbutton] "{-"
+   │  │  ├─ >>> [buyOverlay] <<<
+   │  │  │  ├─ >>> [] <<<
+   │  │  │  │  ├─ []
+   │  │  │  │  └─ []
+   │  │  │  └─ >>> [__UNDEFINED__190] <<<
+   │  │  │     ├─ >>> [] <<<
+   │  │  │     │  ├─ []
+   │  │  │     │  └─ []
+   │  │  │     └─ >>> [__UNDEFINED__191] <<<
+   │  │  │        ├─ >>> [] <<<
+   │  │  │        │  ├─ []
+   │  │  │        │  └─ []
+   │  │  │        └─ >>> [__UNDEFINED__192] <<<
+   │  │  │           ├─ >>> [] <<<
+   │  │  │           │  ├─ []
+   │  │  │           │  └─ []
+   │  │  │           ├─ >>> [purchase_item] <<<
+   │  │  │           │  ├─ >>> [] <<<
+   │  │  │           │  │  ├─ []
+   │  │  │           │  │  └─ []
+   │  │  │           │  └─ >>> [__UNDEFINED__193] <<<
+   │  │  │           │     ├─ >>> [] <<<
+   │  │  │           │     │  ├─ []
+   │  │  │           │     │  └─ []
+   │  │  │           │     ├─ >>> [purchase_item_name] "Character Slot Unlock" <<<
+   │  │  │           │     │  └─ >>> [] <<<
+   │  │  │           │     │     ├─ []
+   │  │  │           │     │     └─ []
+   │  │  │           │     ├─ >>> [purchase_item_description] "Adds a character slot to your account." <<<
+   │  │  │           │     │  └─ >>> [] <<<
+   │  │  │           │     │     ├─ []
+   │  │  │           │     │     └─ []
+   │  │  │           │     ├─ [purchase_item_image]
+   │  │  │           │     ├─ [purchase_item_buyButton]
+   │  │  │           │     ├─ [__UNDEFINED__194]
+   │  │  │           │     ├─ >>> [purchase_item_cost] "20" <<<
+   │  │  │           │     │  └─ >>> [] <<<
+   │  │  │           │     │     ├─ []
+   │  │  │           │     │     └─ []
+   │  │  │           │     ├─ >>> [purchase_item_undiscount_cost] "20" <<<
+   │  │  │           │     │  ├─ >>> [] <<<
+   │  │  │           │     │  │  ├─ []
+   │  │  │           │     │  │  └─ []
+   │  │  │           │     │  └─ >>> [__UNDEFINED__195] <<<
+   │  │  │           │     │     └─ >>> [] <<<
+   │  │  │           │     │        ├─ []
+   │  │  │           │     │        └─ []
+   │  │  │           │     ├─ >>> [purchase_item_discount] "24% Off!" <<<
+   │  │  │           │     │  └─ >>> [] <<<
+   │  │  │           │     │     ├─ []
+   │  │  │           │     │     └─ []
+   │  │  │           │     └─ >>> [purchase_item_timeremaining_bg] <<<
+   │  │  │           │        ├─ >>> [] <<<
+   │  │  │           │        │  ├─ []
+   │  │  │           │        │  └─ []
+   │  │  │           │        └─ >>> [purchase_item_timeremaining] "1 week 2 days 3 minutes 32 seconds Remaining" <<<
+   │  │  │           │           └─ >>> [] <<<
+   │  │  │           │              ├─ []
+   │  │  │           │              └─ []
+   │  │  │           └─ [buyOverlay_CloseButton]
+   │  │  └─ [ingameStoreCloseButton]
    │  ├─ >>> [ingameSubscriptionDialog] <<<
    │  │  ├─ []
    │  │  ├─ []
@@ -2268,7 +3030,7 @@ And more!" <<<
    │  │  │        │  └─ >>> [] <<<
    │  │  │        │     ├─ []
    │  │  │        │     └─ []
-   │  │  │        └─ >>> [subtime] "16 Days Remaining" <<<
+   │  │  │        └─ >>> [subtime] "15 Days Remaining" <<<
    │  │  │           └─ >>> [] <<<
    │  │  │              ├─ []
    │  │  │              └─ []
@@ -2514,7 +3276,7 @@ And more!" <<<
    │  │  │  │     ├─ >>> [] <<<
    │  │  │  │     │  ├─ []
    │  │  │  │     │  └─ []
-   │  │  │  │     └─ >>> [buySPEX_blocked_TEXT] "loading..." <<<
+   │  │  │  │     └─ >>> [buySPEX_blocked_TEXT] "Coming Soon" <<<
    │  │  │  │        └─ >>> [] <<<
    │  │  │  │           ├─ []
    │  │  │  │           └─ []
@@ -2643,6 +3405,17 @@ Thank you for purchasing the steam starter pack! After claiming, you will reciev
    │  │              └─ >>> [] <<<
    │  │                 ├─ []
    │  │                 └─ []
+   │  ├─ >>> [contactsDialog] <<<
+   │  │  ├─ []
+   │  │  ├─ []
+   │  │  ├─ []
+   │  │  ├─ >>> [contactsTabs] "Squad|Team|Friends" <<<
+   │  │  │  ├─ [] "Squad"
+   │  │  │  ├─ [] "Team"
+   │  │  │  ├─ [] "Friends"
+   │  │  │  ├─ []
+   │  │  │  └─ []
+   │  │  └─ [contactsButtonClose]
    │  ├─ >>> [teamRecruitmentDialog] <<<
    │  │  ├─ []
    │  │  ├─ []
@@ -2690,764 +3463,52 @@ Thank you for purchasing the steam starter pack! After claiming, you will reciev
    │  │  │        ├─ []
    │  │  │        └─ []
    │  │  └─ [teamRecruitmentButtonClose]
-   │  ├─ >>> [contactsDialog] <<<
+   │  ├─ >>> [shipInventoryDialogEx151622093] <<<
    │  │  ├─ []
    │  │  ├─ []
    │  │  ├─ []
-   │  │  ├─ >>> [contactsTabs] "Squad|Team|Friends" <<<
-   │  │  │  ├─ [] "Squad"
-   │  │  │  ├─ [] "Team"
-   │  │  │  ├─ [] "Friends"
-   │  │  │  ├─ []
-   │  │  │  └─ []
-   │  │  ├─ [contactsButtonClose]
-   │  │  └─ []
-   │  ├─ >>> [shipInventoryDialog] <<<
-   │  │  ├─ []
-   │  │  ├─ []
-   │  │  ├─ []
-   │  │  ├─ >>> [InventoryHeader] "Resplendent Nu... (aMAINSHIP) [4,067/8,665]" <<<
+   │  │  ├─ >>> [InventoryHeader151622093] "Ka... (Rare Gear / Not to be sold) [400/7,586]" <<<
    │  │  │  └─ >>> [] <<<
    │  │  │     ├─ []
    │  │  │     └─ []
-   │  │  ├─ [inventoryAll] "All"
-   │  │  ├─ [inventoryEquipped] "Equipped"
-   │  │  ├─ [inventoryUnequipped] "Unequipped"
-   │  │  ├─ [inventoryInFlightUse] "In-flight use"
-   │  │  ├─ [inventoryBase] "Station"
-   │  │  ├─ [inventoryCargo] "Cargo"
-   │  │  ├─ >>> [shipItemList] <<<
+   │  │  ├─ [inventoryAll151622093] "All"
+   │  │  ├─ [inventoryEquipped151622093] "Equipped"
+   │  │  ├─ [inventoryUnequipped151622093] "Unequipped"
+   │  │  ├─ [inventoryInFlightUse151622093] "In-flight use"
+   │  │  ├─ [inventoryBase151622093] "Station"
+   │  │  ├─ [inventoryCargo151622093] "Cargo"
+   │  │  ├─ >>> [shipItemList151622093] <<<
    │  │  │  ├─ >>> [] <<<
    │  │  │  │  ├─ []
    │  │  │  │  └─ []
    │  │  │  └─ >>> [] <<<
    │  │  │     ├─ []
    │  │  │     └─ []
-   │  │  ├─ [inventorySearch]
-   │  │  └─ [inventoryButtonClose]
-   │  └─ >>> [ingameStoreDialog] <<<
+   │  │  ├─ [InventorySearch151622093]
+   │  │  └─ [inventoryCloseButton151622093]
+   │  └─ >>> [shipInventoryDialog] <<<
    │     ├─ []
    │     ├─ []
    │     ├─ []
-   │     ├─ [__UNDEFINED__136]
-   │     ├─ [navigate_home]
-   │     ├─ [navigate_promotions]
-   │     ├─ [navigate_utilities]
-   │     ├─ [navigate_unlocks]
-   │     ├─ [navigate_skins]
-   │     ├─ [navigate_loyalty]
-   │     ├─ >>> [__UNDEFINED__137] <<<
+   │     ├─ >>> [InventoryHeader] "Spirit []" <<<
+   │     │  └─ >>> [] <<<
+   │     │     ├─ []
+   │     │     └─ []
+   │     ├─ [inventoryAll] "All"
+   │     ├─ [inventoryEquipped] "Equipped"
+   │     ├─ [inventoryUnequipped] "Unequipped"
+   │     ├─ [inventoryInFlightUse] "In-flight use"
+   │     ├─ [inventoryBase] "Station"
+   │     ├─ [inventoryCargo] "Cargo"
+   │     ├─ >>> [shipItemList] <<<
    │     │  ├─ >>> [] <<<
    │     │  │  ├─ []
    │     │  │  └─ []
-   │     │  ├─ >>> [__UNDEFINED__138] <<<
-   │     │  │  └─ >>> [] <<<
-   │     │  │     ├─ []
-   │     │  │     └─ []
-   │     │  ├─ >>> [sp_amount] "10" <<<
-   │     │  │  └─ >>> [] <<<
-   │     │  │     ├─ []
-   │     │  │     └─ []
-   │     │  └─ [sp_amount_spimage]
-   │     ├─ [sp_buySP]
-   │     ├─ >>> [store_home_tab] <<<
-   │     │  ├─ >>> [] <<<
-   │     │  │  ├─ []
-   │     │  │  └─ []
-   │     │  ├─ >>> [featured_item_banner_container] <<<
-   │     │  │  ├─ >>> [] <<<
-   │     │  │  │  ├─ []
-   │     │  │  │  └─ []
-   │     │  │  ├─ [featured_item_banner]
-   │     │  │  ├─ >>> [featured_item_banner_text] "Character Slot Unlock" <<<
-   │     │  │  │  └─ >>> [] <<<
-   │     │  │  │     ├─ []
-   │     │  │  │     └─ []
-   │     │  │  ├─ >>> [featured_item_banner_text_tagline] "Add a charecter slot to your account!" <<<
-   │     │  │  │  └─ >>> [] <<<
-   │     │  │  │     ├─ []
-   │     │  │  │     └─ []
-   │     │  │  ├─ >>> [featured_item_banner_discount] "0% Off!" <<<
-   │     │  │  │  └─ >>> [] <<<
-   │     │  │  │     ├─ []
-   │     │  │  │     └─ []
-   │     │  │  ├─ >>> [featured_item_banner_timeremaining_bg] <<<
-   │     │  │  │  ├─ >>> [] <<<
-   │     │  │  │  │  ├─ []
-   │     │  │  │  │  └─ []
-   │     │  │  │  └─ >>> [featured_item_banner_timeremaining] "TIME LEFT
-00" <<<
-   │     │  │  │     └─ >>> [] <<<
-   │     │  │  │        ├─ []
-   │     │  │  │        └─ []
-   │     │  │  ├─ [featured_item_banner_image]
-   │     │  │  ├─ [featured_item_banner_cornertag]
-   │     │  │  ├─ [featured_item_banner_RotationPercent]
-   │     │  │  └─ >>> [featured_item_banner_overlay] <<<
-   │     │  │     ├─ >>> [__UNDEFINED__139] <<<
-   │     │  │     │  ├─ >>> [] <<<
-   │     │  │     │  │  ├─ []
-   │     │  │     │  │  └─ []
-   │     │  │     │  ├─ [featured_item_banner_next] "}"
-   │     │  │     │  └─ >>> [__UNDEFINED__140] "}" <<<
-   │     │  │     │     └─ >>> [] <<<
-   │     │  │     │        ├─ []
-   │     │  │     │        └─ []
-   │     │  │     └─ >>> [__UNDEFINED__141] <<<
-   │     │  │        ├─ >>> [] <<<
-   │     │  │        │  ├─ []
-   │     │  │        │  └─ []
-   │     │  │        ├─ [featured_item_banner_prev] "{"
-   │     │  │        └─ >>> [__UNDEFINED__142] "{" <<<
-   │     │  │           └─ >>> [] <<<
-   │     │  │              ├─ []
-   │     │  │              └─ []
-   │     │  ├─ >>> [__UNDEFINED__143] "Search:" <<<
-   │     │  │  └─ >>> [] <<<
-   │     │  │     ├─ []
-   │     │  │     └─ []
-   │     │  ├─ [storeSearch]
-   │     │  ├─ >>> [__UNDEFINED__144] <<<
-   │     │  │  ├─ >>> [] <<<
-   │     │  │  │  ├─ []
-   │     │  │  │  └─ []
-   │     │  │  └─ >>> [__UNDEFINED__145] <<<
-   │     │  │     ├─ >>> [] <<<
-   │     │  │     │  ├─ []
-   │     │  │     │  └─ []
-   │     │  │     ├─ >>> [__UNDEFINED__146] "Popular Items" <<<
-   │     │  │     │  └─ >>> [] <<<
-   │     │  │     │     ├─ []
-   │     │  │     │     └─ []
-   │     │  │     ├─ >>> [popItem1] <<<
-   │     │  │     │  ├─ >>> [] <<<
-   │     │  │     │  │  ├─ []
-   │     │  │     │  │  └─ []
-   │     │  │     │  ├─ >>> [__UNDEFINED__147] <<<
-   │     │  │     │  │  └─ >>> [] <<<
-   │     │  │     │  │     ├─ []
-   │     │  │     │  │     └─ []
-   │     │  │     │  ├─ >>> [item1_name] "Augmenter Retrieval Module" <<<
-   │     │  │     │  │  └─ >>> [] <<<
-   │     │  │     │  │     ├─ []
-   │     │  │     │  │     └─ []
-   │     │  │     │  ├─ >>> [item1_description] "Unequips augmenters from your ship." <<<
-   │     │  │     │  │  └─ >>> [] <<<
-   │     │  │     │  │     ├─ []
-   │     │  │     │  │     └─ []
-   │     │  │     │  ├─ [item1_image]
-   │     │  │     │  ├─ [item1_buyButton]
-   │     │  │     │  ├─ [__UNDEFINED__148]
-   │     │  │     │  ├─ >>> [item1_cost] "20" <<<
-   │     │  │     │  │  └─ >>> [] <<<
-   │     │  │     │  │     ├─ []
-   │     │  │     │  │     └─ []
-   │     │  │     │  ├─ >>> [item1_undiscount_cost] "20" <<<
-   │     │  │     │  │  ├─ >>> [] <<<
-   │     │  │     │  │  │  ├─ []
-   │     │  │     │  │  │  └─ []
-   │     │  │     │  │  └─ >>> [__UNDEFINED__149] <<<
-   │     │  │     │  │     └─ >>> [] <<<
-   │     │  │     │  │        ├─ []
-   │     │  │     │  │        └─ []
-   │     │  │     │  ├─ >>> [item1_discount] "0% Off!" <<<
-   │     │  │     │  │  └─ >>> [] <<<
-   │     │  │     │  │     ├─ []
-   │     │  │     │  │     └─ []
-   │     │  │     │  └─ >>> [item1_timeremaining_bg] <<<
-   │     │  │     │     ├─ >>> [] <<<
-   │     │  │     │     │  ├─ []
-   │     │  │     │     │  └─ []
-   │     │  │     │     └─ >>> [item1_timeremaining] "00" <<<
-   │     │  │     │        └─ >>> [] <<<
-   │     │  │     │           ├─ []
-   │     │  │     │           └─ []
-   │     │  │     ├─ >>> [popItem2] <<<
-   │     │  │     │  ├─ >>> [] <<<
-   │     │  │     │  │  ├─ []
-   │     │  │     │  │  └─ []
-   │     │  │     │  ├─ >>> [__UNDEFINED__150] <<<
-   │     │  │     │  │  ├─ >>> [] <<<
-   │     │  │     │  │  │  ├─ []
-   │     │  │     │  │  │  └─ []
-   │     │  │     │  │  ├─ >>> [item2_name] "Neurobound Augmenter Retrieval Module" <<<
-   │     │  │     │  │  │  └─ >>> [] <<<
-   │     │  │     │  │  │     ├─ []
-   │     │  │     │  │  │     └─ []
-   │     │  │     │  │  ├─ >>> [item2_description] "Unequips augmenters from your ship but they become neurobound." <<<
-   │     │  │     │  │  │  └─ >>> [] <<<
-   │     │  │     │  │  │     ├─ []
-   │     │  │     │  │  │     └─ []
-   │     │  │     │  │  ├─ [item2_image]
-   │     │  │     │  │  ├─ [item2_buyButton]
-   │     │  │     │  │  ├─ [__UNDEFINED__151]
-   │     │  │     │  │  └─ >>> [item2_cost] "10" <<<
-   │     │  │     │  │     └─ >>> [] <<<
-   │     │  │     │  │        ├─ []
-   │     │  │     │  │        └─ []
-   │     │  │     │  ├─ >>> [item2_undiscount_cost] "10" <<<
-   │     │  │     │  │  ├─ >>> [] <<<
-   │     │  │     │  │  │  ├─ []
-   │     │  │     │  │  │  └─ []
-   │     │  │     │  │  └─ >>> [__UNDEFINED__152] <<<
-   │     │  │     │  │     └─ >>> [] <<<
-   │     │  │     │  │        ├─ []
-   │     │  │     │  │        └─ []
-   │     │  │     │  ├─ >>> [item2_discount] "0% Off!" <<<
-   │     │  │     │  │  └─ >>> [] <<<
-   │     │  │     │  │     ├─ []
-   │     │  │     │  │     └─ []
-   │     │  │     │  └─ >>> [item2_timeremaining_bg] <<<
-   │     │  │     │     ├─ >>> [] <<<
-   │     │  │     │     │  ├─ []
-   │     │  │     │     │  └─ []
-   │     │  │     │     └─ >>> [item2_timeremaining] "00" <<<
-   │     │  │     │        └─ >>> [] <<<
-   │     │  │     │           ├─ []
-   │     │  │     │           └─ []
-   │     │  │     ├─ >>> [popItem3] <<<
-   │     │  │     │  ├─ >>> [] <<<
-   │     │  │     │  │  ├─ []
-   │     │  │     │  │  └─ []
-   │     │  │     │  ├─ >>> [__UNDEFINED__153] <<<
-   │     │  │     │  │  ├─ >>> [] <<<
-   │     │  │     │  │  │  ├─ []
-   │     │  │     │  │  │  └─ []
-   │     │  │     │  │  ├─ >>> [item3_name] "Ship Dry-dock Module" <<<
-   │     │  │     │  │  │  └─ >>> [] <<<
-   │     │  │     │  │  │     ├─ []
-   │     │  │     │  │  │     └─ []
-   │     │  │     │  │  ├─ >>> [item3_description] "Turns your ship back into an item." <<<
-   │     │  │     │  │  │  └─ >>> [] <<<
-   │     │  │     │  │  │     ├─ []
-   │     │  │     │  │  │     └─ []
-   │     │  │     │  │  ├─ [item3_image]
-   │     │  │     │  │  ├─ [item3_buyButton]
-   │     │  │     │  │  ├─ [__UNDEFINED__154]
-   │     │  │     │  │  └─ >>> [item3_cost] "20" <<<
-   │     │  │     │  │     └─ >>> [] <<<
-   │     │  │     │  │        ├─ []
-   │     │  │     │  │        └─ []
-   │     │  │     │  ├─ >>> [item3_undiscount_cost] "20" <<<
-   │     │  │     │  │  ├─ >>> [] <<<
-   │     │  │     │  │  │  ├─ []
-   │     │  │     │  │  │  └─ []
-   │     │  │     │  │  └─ >>> [__UNDEFINED__155] <<<
-   │     │  │     │  │     └─ >>> [] <<<
-   │     │  │     │  │        ├─ []
-   │     │  │     │  │        └─ []
-   │     │  │     │  ├─ >>> [item3_discount] "0% Off!" <<<
-   │     │  │     │  │  └─ >>> [] <<<
-   │     │  │     │  │     ├─ []
-   │     │  │     │  │     └─ []
-   │     │  │     │  └─ >>> [item3_timeremaining_bg] <<<
-   │     │  │     │     ├─ >>> [] <<<
-   │     │  │     │     │  ├─ []
-   │     │  │     │     │  └─ []
-   │     │  │     │     └─ >>> [item3_timeremaining] "00" <<<
-   │     │  │     │        └─ >>> [] <<<
-   │     │  │     │           ├─ []
-   │     │  │     │           └─ []
-   │     │  │     ├─ >>> [popItems_pagenum] "Page 1/5" <<<
-   │     │  │     │  └─ >>> [] <<<
-   │     │  │     │     ├─ []
-   │     │  │     │     └─ []
-   │     │  │     ├─ [popItems_nextbutton] "->"
-   │     │  │     └─ [popItems_prevbutton] "{-"
-   │     │  ├─ >>> [__UNDEFINED__156] <<<
-   │     │  │  ├─ >>> [] <<<
-   │     │  │  │  ├─ []
-   │     │  │  │  └─ []
-   │     │  │  └─ >>> [__UNDEFINED__157] <<<
-   │     │  │     ├─ >>> [] <<<
-   │     │  │     │  ├─ []
-   │     │  │     │  └─ []
-   │     │  │     └─ >>> [store_sub_advert] <<<
-   │     │  │        └─ [store_sub_advert_image]
-   │     │  └─ >>> [__UNDEFINED__158] <<<
-   │     │     ├─ >>> [] <<<
-   │     │     │  ├─ []
-   │     │     │  └─ []
-   │     │     └─ >>> [__UNDEFINED__159] <<<
-   │     │        ├─ >>> [] <<<
-   │     │        │  ├─ []
-   │     │        │  └─ []
-   │     │        ├─ >>> [store_sub_advert2] <<<
-   │     │        │  └─ [store_sub_advert_image]
-   │     │        └─ >>> [__UNDEFINED__160] "Buy and Sell SPEX!" <<<
-   │     │           └─ >>> [] <<<
-   │     │              ├─ []
-   │     │              └─ []
-   │     ├─ >>> [store_skins_tab] <<<
-   │     │  ├─ >>> [] <<<
-   │     │  │  ├─ []
-   │     │  │  └─ []
-   │     │  └─ >>> [__UNDEFINED__161] <<<
-   │     │     └─ >>> [] <<<
-   │     │        ├─ []
-   │     │        └─ []
-   │     ├─ >>> [store_itemlist_tab] <<<
-   │     │  ├─ >>> [] <<<
-   │     │  │  ├─ []
-   │     │  │  └─ []
-   │     │  └─ >>> [__UNDEFINED__162] <<<
-   │     │     ├─ >>> [] <<<
-   │     │     │  ├─ []
-   │     │     │  └─ []
-   │     │     ├─ >>> [itemlist_item1] <<<
-   │     │     │  ├─ >>> [] <<<
-   │     │     │  │  ├─ []
-   │     │     │  │  └─ []
-   │     │     │  ├─ >>> [__UNDEFINED__163] <<<
-   │     │     │  │  └─ >>> [] <<<
-   │     │     │  │     ├─ []
-   │     │     │  │     └─ []
-   │     │     │  ├─ >>> [itemlist_item1_name] "Augmenter Retrieval Module" <<<
-   │     │     │  │  └─ >>> [] <<<
-   │     │     │  │     ├─ []
-   │     │     │  │     └─ []
-   │     │     │  ├─ >>> [itemlist_item1_description] "Unequips augmenters from your ship." <<<
-   │     │     │  │  └─ >>> [] <<<
-   │     │     │  │     ├─ []
-   │     │     │  │     └─ []
-   │     │     │  ├─ [itemlist_item1_image]
-   │     │     │  ├─ [itemlist_item1_buyButton]
-   │     │     │  ├─ [__UNDEFINED__164]
-   │     │     │  ├─ >>> [itemlist_item1_cost] "60" <<<
-   │     │     │  │  └─ >>> [] <<<
-   │     │     │  │     ├─ []
-   │     │     │  │     └─ []
-   │     │     │  ├─ >>> [itemlist_item1_undiscount_cost] "20" <<<
-   │     │     │  │  ├─ >>> [] <<<
-   │     │     │  │  │  ├─ []
-   │     │     │  │  │  └─ []
-   │     │     │  │  └─ >>> [__UNDEFINED__165] <<<
-   │     │     │  │     └─ >>> [] <<<
-   │     │     │  │        ├─ []
-   │     │     │  │        └─ []
-   │     │     │  ├─ >>> [itemlist_item1_discount] "24% Off!" <<<
-   │     │     │  │  └─ >>> [] <<<
-   │     │     │  │     ├─ []
-   │     │     │  │     └─ []
-   │     │     │  └─ >>> [itemlist_item1_timeremaining_bg] <<<
-   │     │     │     ├─ >>> [] <<<
-   │     │     │     │  ├─ []
-   │     │     │     │  └─ []
-   │     │     │     └─ >>> [itemlist_item1_timeremaining] "6:09:10:11" <<<
-   │     │     │        └─ >>> [] <<<
-   │     │     │           ├─ []
-   │     │     │           └─ []
-   │     │     ├─ >>> [itemlist_item2] <<<
-   │     │     │  ├─ >>> [] <<<
-   │     │     │  │  ├─ []
-   │     │     │  │  └─ []
-   │     │     │  ├─ >>> [__UNDEFINED__166] <<<
-   │     │     │  │  └─ >>> [] <<<
-   │     │     │  │     ├─ []
-   │     │     │  │     └─ []
-   │     │     │  ├─ >>> [itemlist_item2_name] "Augmenter Retrieval Module" <<<
-   │     │     │  │  └─ >>> [] <<<
-   │     │     │  │     ├─ []
-   │     │     │  │     └─ []
-   │     │     │  ├─ >>> [itemlist_item2_description] "Unequips augmenters from your ship." <<<
-   │     │     │  │  └─ >>> [] <<<
-   │     │     │  │     ├─ []
-   │     │     │  │     └─ []
-   │     │     │  ├─ [itemlist_item2_image]
-   │     │     │  ├─ [itemlist_item2_buyButton]
-   │     │     │  ├─ [__UNDEFINED__167]
-   │     │     │  ├─ >>> [itemlist_item2_cost] "60" <<<
-   │     │     │  │  └─ >>> [] <<<
-   │     │     │  │     ├─ []
-   │     │     │  │     └─ []
-   │     │     │  ├─ >>> [itemlist_item2_undiscount_cost] "20" <<<
-   │     │     │  │  ├─ >>> [] <<<
-   │     │     │  │  │  ├─ []
-   │     │     │  │  │  └─ []
-   │     │     │  │  └─ >>> [__UNDEFINED__168] <<<
-   │     │     │  │     └─ >>> [] <<<
-   │     │     │  │        ├─ []
-   │     │     │  │        └─ []
-   │     │     │  ├─ >>> [itemlist_item2_discount] "24% Off!" <<<
-   │     │     │  │  └─ >>> [] <<<
-   │     │     │  │     ├─ []
-   │     │     │  │     └─ []
-   │     │     │  └─ >>> [itemlist_item2_timeremaining_bg] <<<
-   │     │     │     ├─ >>> [] <<<
-   │     │     │     │  ├─ []
-   │     │     │     │  └─ []
-   │     │     │     └─ >>> [itemlist_item2_timeremaining] "6:09:10:11" <<<
-   │     │     │        └─ >>> [] <<<
-   │     │     │           ├─ []
-   │     │     │           └─ []
-   │     │     ├─ >>> [itemlist_item3] <<<
-   │     │     │  ├─ >>> [] <<<
-   │     │     │  │  ├─ []
-   │     │     │  │  └─ []
-   │     │     │  ├─ >>> [__UNDEFINED__169] <<<
-   │     │     │  │  └─ >>> [] <<<
-   │     │     │  │     ├─ []
-   │     │     │  │     └─ []
-   │     │     │  ├─ >>> [itemlist_item3_name] "Augmenter Retrieval Module" <<<
-   │     │     │  │  └─ >>> [] <<<
-   │     │     │  │     ├─ []
-   │     │     │  │     └─ []
-   │     │     │  ├─ >>> [itemlist_item3_description] "Unequips augmenters from your ship." <<<
-   │     │     │  │  └─ >>> [] <<<
-   │     │     │  │     ├─ []
-   │     │     │  │     └─ []
-   │     │     │  ├─ [itemlist_item3_image]
-   │     │     │  ├─ [itemlist_item3_buyButton]
-   │     │     │  ├─ [__UNDEFINED__170]
-   │     │     │  ├─ >>> [itemlist_item3_cost] "60" <<<
-   │     │     │  │  └─ >>> [] <<<
-   │     │     │  │     ├─ []
-   │     │     │  │     └─ []
-   │     │     │  ├─ >>> [itemlist_item3_undiscount_cost] "20" <<<
-   │     │     │  │  ├─ >>> [] <<<
-   │     │     │  │  │  ├─ []
-   │     │     │  │  │  └─ []
-   │     │     │  │  └─ >>> [__UNDEFINED__171] <<<
-   │     │     │  │     └─ >>> [] <<<
-   │     │     │  │        ├─ []
-   │     │     │  │        └─ []
-   │     │     │  ├─ >>> [itemlist_item3_discount] "24% Off!" <<<
-   │     │     │  │  └─ >>> [] <<<
-   │     │     │  │     ├─ []
-   │     │     │  │     └─ []
-   │     │     │  └─ >>> [itemlist_item3_timeremaining_bg] <<<
-   │     │     │     ├─ >>> [] <<<
-   │     │     │     │  ├─ []
-   │     │     │     │  └─ []
-   │     │     │     └─ >>> [itemlist_item3_timeremaining] "6:09:10:11" <<<
-   │     │     │        └─ >>> [] <<<
-   │     │     │           ├─ []
-   │     │     │           └─ []
-   │     │     ├─ >>> [itemlist_item4] <<<
-   │     │     │  ├─ >>> [] <<<
-   │     │     │  │  ├─ []
-   │     │     │  │  └─ []
-   │     │     │  ├─ >>> [__UNDEFINED__172] <<<
-   │     │     │  │  └─ >>> [] <<<
-   │     │     │  │     ├─ []
-   │     │     │  │     └─ []
-   │     │     │  ├─ >>> [itemlist_item4_name] "Augmenter Retrieval Module" <<<
-   │     │     │  │  └─ >>> [] <<<
-   │     │     │  │     ├─ []
-   │     │     │  │     └─ []
-   │     │     │  ├─ >>> [itemlist_item4_description] "Unequips augmenters from your ship." <<<
-   │     │     │  │  └─ >>> [] <<<
-   │     │     │  │     ├─ []
-   │     │     │  │     └─ []
-   │     │     │  ├─ [itemlist_item4_image]
-   │     │     │  ├─ [itemlist_item4_buyButton]
-   │     │     │  ├─ [__UNDEFINED__173]
-   │     │     │  ├─ >>> [itemlist_item4_cost] "60" <<<
-   │     │     │  │  └─ >>> [] <<<
-   │     │     │  │     ├─ []
-   │     │     │  │     └─ []
-   │     │     │  ├─ >>> [itemlist_item4_undiscount_cost] "20" <<<
-   │     │     │  │  ├─ >>> [] <<<
-   │     │     │  │  │  ├─ []
-   │     │     │  │  │  └─ []
-   │     │     │  │  └─ >>> [__UNDEFINED__174] <<<
-   │     │     │  │     └─ >>> [] <<<
-   │     │     │  │        ├─ []
-   │     │     │  │        └─ []
-   │     │     │  ├─ >>> [itemlist_item4_discount] "24% Off!" <<<
-   │     │     │  │  └─ >>> [] <<<
-   │     │     │  │     ├─ []
-   │     │     │  │     └─ []
-   │     │     │  └─ >>> [itemlist_item4_timeremaining_bg] <<<
-   │     │     │     ├─ >>> [] <<<
-   │     │     │     │  ├─ []
-   │     │     │     │  └─ []
-   │     │     │     └─ >>> [itemlist_item4_timeremaining] "6:09:10:11" <<<
-   │     │     │        └─ >>> [] <<<
-   │     │     │           ├─ []
-   │     │     │           └─ []
-   │     │     ├─ >>> [itemlist_item5] <<<
-   │     │     │  ├─ >>> [] <<<
-   │     │     │  │  ├─ []
-   │     │     │  │  └─ []
-   │     │     │  ├─ >>> [__UNDEFINED__175] <<<
-   │     │     │  │  └─ >>> [] <<<
-   │     │     │  │     ├─ []
-   │     │     │  │     └─ []
-   │     │     │  ├─ >>> [itemlist_item5_name] "Augmenter Retrieval Module" <<<
-   │     │     │  │  └─ >>> [] <<<
-   │     │     │  │     ├─ []
-   │     │     │  │     └─ []
-   │     │     │  ├─ >>> [itemlist_item5_description] "Unequips augmenters from your ship." <<<
-   │     │     │  │  └─ >>> [] <<<
-   │     │     │  │     ├─ []
-   │     │     │  │     └─ []
-   │     │     │  ├─ [itemlist_item5_image]
-   │     │     │  ├─ [itemlist_item5_buyButton]
-   │     │     │  ├─ [__UNDEFINED__176]
-   │     │     │  ├─ >>> [itemlist_item5_cost] "60" <<<
-   │     │     │  │  └─ >>> [] <<<
-   │     │     │  │     ├─ []
-   │     │     │  │     └─ []
-   │     │     │  ├─ >>> [itemlist_item5_undiscount_cost] "20" <<<
-   │     │     │  │  ├─ >>> [] <<<
-   │     │     │  │  │  ├─ []
-   │     │     │  │  │  └─ []
-   │     │     │  │  └─ >>> [__UNDEFINED__177] <<<
-   │     │     │  │     └─ >>> [] <<<
-   │     │     │  │        ├─ []
-   │     │     │  │        └─ []
-   │     │     │  ├─ >>> [itemlist_item5_discount] "24% Off!" <<<
-   │     │     │  │  └─ >>> [] <<<
-   │     │     │  │     ├─ []
-   │     │     │  │     └─ []
-   │     │     │  └─ >>> [itemlist_item5_timeremaining_bg] <<<
-   │     │     │     ├─ >>> [] <<<
-   │     │     │     │  ├─ []
-   │     │     │     │  └─ []
-   │     │     │     └─ >>> [itemlist_item5_timeremaining] "6:09:10:11" <<<
-   │     │     │        └─ >>> [] <<<
-   │     │     │           ├─ []
-   │     │     │           └─ []
-   │     │     ├─ >>> [itemlist_item6] <<<
-   │     │     │  ├─ >>> [] <<<
-   │     │     │  │  ├─ []
-   │     │     │  │  └─ []
-   │     │     │  ├─ >>> [__UNDEFINED__178] <<<
-   │     │     │  │  └─ >>> [] <<<
-   │     │     │  │     ├─ []
-   │     │     │  │     └─ []
-   │     │     │  ├─ >>> [itemlist_item6_name] "Augmenter Retrieval Module" <<<
-   │     │     │  │  └─ >>> [] <<<
-   │     │     │  │     ├─ []
-   │     │     │  │     └─ []
-   │     │     │  ├─ >>> [itemlist_item6_description] "Unequips augmenters from your ship." <<<
-   │     │     │  │  └─ >>> [] <<<
-   │     │     │  │     ├─ []
-   │     │     │  │     └─ []
-   │     │     │  ├─ [itemlist_item6_image]
-   │     │     │  ├─ [itemlist_item6_buyButton]
-   │     │     │  ├─ [__UNDEFINED__179]
-   │     │     │  ├─ >>> [itemlist_item6_cost] "60" <<<
-   │     │     │  │  └─ >>> [] <<<
-   │     │     │  │     ├─ []
-   │     │     │  │     └─ []
-   │     │     │  ├─ >>> [itemlist_item6_undiscount_cost] "20" <<<
-   │     │     │  │  ├─ >>> [] <<<
-   │     │     │  │  │  ├─ []
-   │     │     │  │  │  └─ []
-   │     │     │  │  └─ >>> [__UNDEFINED__180] <<<
-   │     │     │  │     └─ >>> [] <<<
-   │     │     │  │        ├─ []
-   │     │     │  │        └─ []
-   │     │     │  ├─ >>> [itemlist_item6_discount] "24% Off!" <<<
-   │     │     │  │  └─ >>> [] <<<
-   │     │     │  │     ├─ []
-   │     │     │  │     └─ []
-   │     │     │  └─ >>> [itemlist_item6_timeremaining_bg] <<<
-   │     │     │     ├─ >>> [] <<<
-   │     │     │     │  ├─ []
-   │     │     │     │  └─ []
-   │     │     │     └─ >>> [itemlist_item6_timeremaining] "6:09:10:11" <<<
-   │     │     │        └─ >>> [] <<<
-   │     │     │           ├─ []
-   │     │     │           └─ []
-   │     │     ├─ >>> [itemlist_item7] <<<
-   │     │     │  ├─ >>> [] <<<
-   │     │     │  │  ├─ []
-   │     │     │  │  └─ []
-   │     │     │  ├─ >>> [__UNDEFINED__181] <<<
-   │     │     │  │  └─ >>> [] <<<
-   │     │     │  │     ├─ []
-   │     │     │  │     └─ []
-   │     │     │  ├─ >>> [itemlist_item7_name] "Augmenter Retrieval Module" <<<
-   │     │     │  │  └─ >>> [] <<<
-   │     │     │  │     ├─ []
-   │     │     │  │     └─ []
-   │     │     │  ├─ >>> [itemlist_item7_description] "Unequips augmenters from your ship." <<<
-   │     │     │  │  └─ >>> [] <<<
-   │     │     │  │     ├─ []
-   │     │     │  │     └─ []
-   │     │     │  ├─ [itemlist_item7_image]
-   │     │     │  ├─ [itemlist_item7_buyButton]
-   │     │     │  ├─ [__UNDEFINED__182]
-   │     │     │  ├─ >>> [itemlist_item7_cost] "60" <<<
-   │     │     │  │  └─ >>> [] <<<
-   │     │     │  │     ├─ []
-   │     │     │  │     └─ []
-   │     │     │  ├─ >>> [itemlist_item7_undiscount_cost] "20" <<<
-   │     │     │  │  ├─ >>> [] <<<
-   │     │     │  │  │  ├─ []
-   │     │     │  │  │  └─ []
-   │     │     │  │  └─ >>> [__UNDEFINED__183] <<<
-   │     │     │  │     └─ >>> [] <<<
-   │     │     │  │        ├─ []
-   │     │     │  │        └─ []
-   │     │     │  ├─ >>> [itemlist_item7_discount] "24% Off!" <<<
-   │     │     │  │  └─ >>> [] <<<
-   │     │     │  │     ├─ []
-   │     │     │  │     └─ []
-   │     │     │  └─ >>> [itemlist_item7_timeremaining_bg] <<<
-   │     │     │     ├─ >>> [] <<<
-   │     │     │     │  ├─ []
-   │     │     │     │  └─ []
-   │     │     │     └─ >>> [itemlist_item7_timeremaining] "6:09:10:11" <<<
-   │     │     │        └─ >>> [] <<<
-   │     │     │           ├─ []
-   │     │     │           └─ []
-   │     │     ├─ >>> [itemlist_item8] <<<
-   │     │     │  ├─ >>> [] <<<
-   │     │     │  │  ├─ []
-   │     │     │  │  └─ []
-   │     │     │  ├─ >>> [__UNDEFINED__184] <<<
-   │     │     │  │  └─ >>> [] <<<
-   │     │     │  │     ├─ []
-   │     │     │  │     └─ []
-   │     │     │  ├─ >>> [itemlist_item8_name] "Augmenter Retrieval Module" <<<
-   │     │     │  │  └─ >>> [] <<<
-   │     │     │  │     ├─ []
-   │     │     │  │     └─ []
-   │     │     │  ├─ >>> [itemlist_item8_description] "Unequips augmenters from your ship." <<<
-   │     │     │  │  └─ >>> [] <<<
-   │     │     │  │     ├─ []
-   │     │     │  │     └─ []
-   │     │     │  ├─ [itemlist_item8_image]
-   │     │     │  ├─ [itemlist_item8_buyButton]
-   │     │     │  ├─ [__UNDEFINED__185]
-   │     │     │  ├─ >>> [itemlist_item8_cost] "60" <<<
-   │     │     │  │  └─ >>> [] <<<
-   │     │     │  │     ├─ []
-   │     │     │  │     └─ []
-   │     │     │  ├─ >>> [itemlist_item8_undiscount_cost] "20" <<<
-   │     │     │  │  ├─ >>> [] <<<
-   │     │     │  │  │  ├─ []
-   │     │     │  │  │  └─ []
-   │     │     │  │  └─ >>> [__UNDEFINED__186] <<<
-   │     │     │  │     └─ >>> [] <<<
-   │     │     │  │        ├─ []
-   │     │     │  │        └─ []
-   │     │     │  ├─ >>> [itemlist_item8_discount] "24% Off!" <<<
-   │     │     │  │  └─ >>> [] <<<
-   │     │     │  │     ├─ []
-   │     │     │  │     └─ []
-   │     │     │  └─ >>> [itemlist_item8_timeremaining_bg] <<<
-   │     │     │     ├─ >>> [] <<<
-   │     │     │     │  ├─ []
-   │     │     │     │  └─ []
-   │     │     │     └─ >>> [itemlist_item8_timeremaining] "6:09:10:11" <<<
-   │     │     │        └─ >>> [] <<<
-   │     │     │           ├─ []
-   │     │     │           └─ []
-   │     │     ├─ >>> [itemlist_item9] <<<
-   │     │     │  ├─ >>> [] <<<
-   │     │     │  │  ├─ []
-   │     │     │  │  └─ []
-   │     │     │  ├─ >>> [__UNDEFINED__187] <<<
-   │     │     │  │  └─ >>> [] <<<
-   │     │     │  │     ├─ []
-   │     │     │  │     └─ []
-   │     │     │  ├─ >>> [itemlist_item9_name] "Augmenter Retrieval Module" <<<
-   │     │     │  │  └─ >>> [] <<<
-   │     │     │  │     ├─ []
-   │     │     │  │     └─ []
-   │     │     │  ├─ >>> [itemlist_item9_description] "Unequips augmenters from your ship." <<<
-   │     │     │  │  └─ >>> [] <<<
-   │     │     │  │     ├─ []
-   │     │     │  │     └─ []
-   │     │     │  ├─ [itemlist_item9_image]
-   │     │     │  ├─ [itemlist_item9_buyButton]
-   │     │     │  ├─ [__UNDEFINED__188]
-   │     │     │  ├─ >>> [itemlist_item9_cost] "60" <<<
-   │     │     │  │  └─ >>> [] <<<
-   │     │     │  │     ├─ []
-   │     │     │  │     └─ []
-   │     │     │  ├─ >>> [itemlist_item9_undiscount_cost] "20" <<<
-   │     │     │  │  ├─ >>> [] <<<
-   │     │     │  │  │  ├─ []
-   │     │     │  │  │  └─ []
-   │     │     │  │  └─ >>> [__UNDEFINED__189] <<<
-   │     │     │  │     └─ >>> [] <<<
-   │     │     │  │        ├─ []
-   │     │     │  │        └─ []
-   │     │     │  ├─ >>> [itemlist_item9_discount] "24% Off!" <<<
-   │     │     │  │  └─ >>> [] <<<
-   │     │     │  │     ├─ []
-   │     │     │  │     └─ []
-   │     │     │  └─ >>> [itemlist_item9_timeremaining_bg] <<<
-   │     │     │     ├─ >>> [] <<<
-   │     │     │     │  ├─ []
-   │     │     │     │  └─ []
-   │     │     │     └─ >>> [itemlist_item9_timeremaining] "6:09:10:11" <<<
-   │     │     │        └─ >>> [] <<<
-   │     │     │           ├─ []
-   │     │     │           └─ []
-   │     │     ├─ >>> [listItems_pagenum] "Page 1" <<<
-   │     │     │  └─ >>> [] <<<
-   │     │     │     ├─ []
-   │     │     │     └─ []
-   │     │     ├─ [listItems_nextbutton] "->"
-   │     │     └─ [listItems_prevbutton] "{-"
-   │     ├─ >>> [buyOverlay] <<<
-   │     │  ├─ >>> [] <<<
-   │     │  │  ├─ []
-   │     │  │  └─ []
-   │     │  └─ >>> [__UNDEFINED__190] <<<
-   │     │     ├─ >>> [] <<<
-   │     │     │  ├─ []
-   │     │     │  └─ []
-   │     │     └─ >>> [__UNDEFINED__191] <<<
-   │     │        ├─ >>> [] <<<
-   │     │        │  ├─ []
-   │     │        │  └─ []
-   │     │        └─ >>> [__UNDEFINED__192] <<<
-   │     │           ├─ >>> [] <<<
-   │     │           │  ├─ []
-   │     │           │  └─ []
-   │     │           ├─ >>> [purchase_item] <<<
-   │     │           │  ├─ >>> [] <<<
-   │     │           │  │  ├─ []
-   │     │           │  │  └─ []
-   │     │           │  └─ >>> [__UNDEFINED__193] <<<
-   │     │           │     ├─ >>> [] <<<
-   │     │           │     │  ├─ []
-   │     │           │     │  └─ []
-   │     │           │     ├─ >>> [purchase_item_name] "Character Slot Unlock" <<<
-   │     │           │     │  └─ >>> [] <<<
-   │     │           │     │     ├─ []
-   │     │           │     │     └─ []
-   │     │           │     ├─ >>> [purchase_item_description] "Adds a character slot to your account." <<<
-   │     │           │     │  └─ >>> [] <<<
-   │     │           │     │     ├─ []
-   │     │           │     │     └─ []
-   │     │           │     ├─ [purchase_item_image]
-   │     │           │     ├─ [purchase_item_buyButton]
-   │     │           │     ├─ [__UNDEFINED__194]
-   │     │           │     ├─ >>> [purchase_item_cost] "20" <<<
-   │     │           │     │  └─ >>> [] <<<
-   │     │           │     │     ├─ []
-   │     │           │     │     └─ []
-   │     │           │     ├─ >>> [purchase_item_undiscount_cost] "20" <<<
-   │     │           │     │  ├─ >>> [] <<<
-   │     │           │     │  │  ├─ []
-   │     │           │     │  │  └─ []
-   │     │           │     │  └─ >>> [__UNDEFINED__195] <<<
-   │     │           │     │     └─ >>> [] <<<
-   │     │           │     │        ├─ []
-   │     │           │     │        └─ []
-   │     │           │     ├─ >>> [purchase_item_discount] "24% Off!" <<<
-   │     │           │     │  └─ >>> [] <<<
-   │     │           │     │     ├─ []
-   │     │           │     │     └─ []
-   │     │           │     └─ >>> [purchase_item_timeremaining_bg] <<<
-   │     │           │        ├─ >>> [] <<<
-   │     │           │        │  ├─ []
-   │     │           │        │  └─ []
-   │     │           │        └─ >>> [purchase_item_timeremaining] "1 week 2 days 3 minutes 32 seconds Remaining" <<<
-   │     │           │           └─ >>> [] <<<
-   │     │           │              ├─ []
-   │     │           │              └─ []
-   │     │           └─ [buyOverlay_CloseButton]
-   │     └─ [ingameStoreCloseButton]
+   │     │  └─ >>> [] <<<
+   │     │     ├─ []
+   │     │     └─ []
+   │     ├─ [inventorySearch]
+   │     └─ [inventoryButtonClose]
    ├─ >>> [lowerOverlayLayer] <<<
    │  ├─ >>> [neuroWorkshopDialog] <<<
    │  │  ├─ []
@@ -3550,7 +3611,111 @@ Thank you for purchasing the steam starter pack! After claiming, you will reciev
    │  │  │     ├─ []
    │  │  │     └─ []
    │  │  └─ [__UNDEFINED__256]
-   │  └─ []
+   │  ├─ >>> [itemTooltipDialog1] <<<
+   │  │  ├─ []
+   │  │  ├─ []
+   │  │  ├─ []
+   │  │  ├─ >>> [itemTooltip1] <<<
+   │  │  │  ├─ >>> [] "Sup. Drone Augmenter Token" <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ >>> [] "Rare Commodity" <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ >>> [] "Can be redeemed for a Mastery class Drone Augmenter." <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ []
+   │  │  │  ├─ >>> [] "Tech" <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ >>> [] "0" <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ >>> [] <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  └─ >>> [] <<<
+   │  │  │     └─ >>> [] <<<
+   │  │  │        ├─ []
+   │  │  │        └─ []
+   │  │  └─ [itemTooltipCloseButton1]
+   │  ├─ >>> [itemTooltipDialog2] <<<
+   │  │  ├─ []
+   │  │  ├─ []
+   │  │  ├─ []
+   │  │  ├─ >>> [itemTooltip2] <<<
+   │  │  │  ├─ >>> [] "Bindomite" <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ >>> [] "Rare Ore" <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ >>> [] "A strange crystalline material with the ability to store neural imprints." <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ []
+   │  │  │  ├─ >>> [] "Tech" <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ >>> [] "0" <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  ├─ >>> [] <<<
+   │  │  │  │  └─ >>> [] <<<
+   │  │  │  │     ├─ []
+   │  │  │  │     └─ []
+   │  │  │  └─ >>> [] "Location: Shop" <<<
+   │  │  │     └─ >>> [] <<<
+   │  │  │        ├─ []
+   │  │  │        └─ []
+   │  │  └─ [itemTooltipCloseButton2]
+   │  └─ >>> [itemTooltipDialog3] <<<
+   │     ├─ []
+   │     ├─ []
+   │     ├─ []
+   │     ├─ >>> [itemTooltip3] <<<
+   │     │  ├─ >>> [] "Aberrant Spearhead Augmenter" <<<
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ >>> [] "Rare Augmenter" <<<
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ >>> [] "Lead the descension." <<<
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ []
+   │     │  ├─ >>> [] "Tech" <<<
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ >>> [] "23" <<<
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ >>> [] <<<
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  └─ >>> [] "Location: Shop" <<<
+   │     │     └─ >>> [] <<<
+   │     │        ├─ []
+   │     │        └─ []
+   │     └─ [itemTooltipCloseButton3]
    ├─ >>> [middleOverlayLayer] <<<
    │  ├─ >>> [weaponBox] <<<
    │  │  ├─ []
@@ -3563,7 +3728,7 @@ Thank you for purchasing the steam starter pack! After claiming, you will reciev
    │  │  │  └─ >>> [] <<<
    │  │  │     ├─ []
    │  │  │     └─ []
-   │  │  └─ [safetyLockStaticText] "Safety lock engaged"
+   │  │  └─ [safetyLockStaticText]
    │  └─ >>> [agentDialog] <<<
    │     ├─ []
    │     ├─ []
@@ -3613,11 +3778,11 @@ Thank you for purchasing the steam starter pack! After claiming, you will reciev
    │     │  └─ >>> [] <<<
    │     │     ├─ []
    │     │     └─ []
-   │     ├─ >>> [genericListStaticIntro] "Reclaim ship here or tow to safety?Towing will damage your ship's equipment." <<<
+   │     ├─ >>> [genericListStaticIntro] "Wait for light stasis or tow to safety?Towing will damage your ship's equipment." <<<
    │     │  └─ >>> [] <<<
    │     │     ├─ []
    │     │     └─ []
-   │     ├─ >>> [genericListTableChoiceList] "Reclaim ship here|Tow ship to Sol|" <<<
+   │     ├─ >>> [genericListTableChoiceList] "Wait here|Tow ship to Sol|" <<<
    │     │  ├─ >>> [] <<<
    │     │  │  ├─ []
    │     │  │  └─ []
@@ -3627,7 +3792,7 @@ Thank you for purchasing the steam starter pack! After claiming, you will reciev
    │     ├─ [genericListButtonOk] "Ok"
    │     ├─ [genericListButtonCancel] "Cancel"
    │     ├─ [genericListButton1]
-   │     ├─ [genericListButton2] "Reclaim ship here"
+   │     ├─ [genericListButton2] "Wait here"
    │     ├─ [genericListButton3] "Tow ship to Sol"
    │     ├─ [genericListButton4]
    │     ├─ [genericListButtonCancel2] "Cancel"
@@ -3641,8 +3806,8 @@ Thank you for purchasing the steam starter pack! After claiming, you will reciev
       │  ├─ []
       │  ├─ []
       │  └─ [specialindicator]
-      └─ >>> [shipInventoryMenuOptions] "Unequip|__isseparator__|Check Market Price|__isseparator__|Use|__isseparator__|Toss Overboard|__isseparator__|Info|Link Item in Chat|Pin Item" <<<
-         ├─ [shipInventoryMenuTransfer]
-         ├─ [shipInventoryMenuTransferSome]
-         ├─ [shipInventoryMenuTransferType]
-         └─ [shipInventoryMenuTransferAll]
+      └─ >>> [shipInventoryMenuOptions] "Check Market Price|Sell|__isseparator__|Toss Overboard|Toss Some...|__isseparator__|Info|Link Item in Chat|Pin Item|__isseparator__|Transfer|Transfer Some...|Transfer type...|Transfer all..." <<<
+         ├─ [shipInventoryMenuTransfer] "aMAINSHIP, Ruined Kuhani|bPROSPECTOR, Pax Sheliak|cLOOT, Divine Behemoth|dSTORAGE, Singularity Sphere|Feeder, Voulge|Selling, Apprentice's Ward+|Tractor Ship, Kalthi Stinger|trade bot 1, Dark Freighter|trade bot 2, Dark Freighter|xNBGEAR, Behemoth|zzzzzz== FREEZER == *******************, Behemoth"
+         ├─ [shipInventoryMenuTransferSome] "aMAINSHIP, Ruined Kuhani|bPROSPECTOR, Pax Sheliak|cLOOT, Divine Behemoth|dSTORAGE, Singularity Sphere|Feeder, Voulge|Selling, Apprentice's Ward+|Tractor Ship, Kalthi Stinger|trade bot 1, Dark Freighter|trade bot 2, Dark Freighter|xNBGEAR, Behemoth|zzzzzz== FREEZER == *******************, Behemoth"
+         ├─ [shipInventoryMenuTransferType] "aMAINSHIP, Ruined Kuhani|bPROSPECTOR, Pax Sheliak|cLOOT, Divine Behemoth|dSTORAGE, Singularity Sphere|Feeder, Voulge|Selling, Apprentice's Ward+|Tractor Ship, Kalthi Stinger|trade bot 1, Dark Freighter|trade bot 2, Dark Freighter|xNBGEAR, Behemoth|zzzzzz== FREEZER == *******************, Behemoth"
+         └─ [shipInventoryMenuTransferAll] "aMAINSHIP, Ruined Kuhani|bPROSPECTOR, Pax Sheliak|cLOOT, Divine Behemoth|dSTORAGE, Singularity Sphere|Feeder, Voulge|Selling, Apprentice's Ward+|Tractor Ship, Kalthi Stinger|trade bot 1, Dark Freighter|trade bot 2, Dark Freighter|xNBGEAR, Behemoth|zzzzzz== FREEZER == *******************, Behemoth"

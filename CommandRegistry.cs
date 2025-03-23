@@ -667,5 +667,42 @@ namespace ssbot_6_cs
                 Program.LogSpecial("FC Field Amplifier loop DISABLED.");
             }
         }
+
+        public static void ChangeToProspectorShip()
+        {
+            lock (Program.bots)
+            {
+                foreach (var bot in Program.bots)
+                {
+                    if (bot.IsDead) continue;
+                    if (bot.playerEntity.shipAlias == "aMAINSHIP") continue;
+
+                    string selectedHomeGalaxy = Program.homeGalaxy;
+                    if (bot.playerEntity.teamname == "Eminence Front")
+                        selectedHomeGalaxy = Program.homeGalaxyEF;
+
+                    var targetGal = UniverseMap.GetGalaxyByName(selectedHomeGalaxy);
+
+
+                    if (bot.currentLocation == targetGal)
+                    {
+                        string baseName = Program.homeAIBase;
+                        if (bot.playerEntity.teamname == "Eminence Front")
+                            baseName = Program.homeAIBaseEF;
+
+                        if (bot.IsDocked() && bot.DockedAt() == baseName)
+                            return;
+
+                        var baseEntity = bot.entityList.FindByName(baseName, ref bot.entityList.aibases);
+                        if (baseEntity == null)
+                            return;
+
+                        bot.DockAt(baseEntity);
+                    }
+
+
+                }
+            }
+        }
     }
 }
