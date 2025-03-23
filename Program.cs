@@ -79,9 +79,13 @@ namespace ssbot_6_cs {
         public static readonly string[] MissileNames = new string[] { "Visphotakapad Ksaravis'ayu", "Ksaravis'ayu", "Large MIRV Rocket", "Large Paxian Missile", "Medium Paxian Missile", "Large Disintergrator Missile" };
         public static readonly string[] MissileCrateNames = new string[] { "Visphotakapad Ksaravis'ayu Pod", "Ksaravis'ayu Pod", "Ammo Crate - Large MIRV Rocket", "Ammo Crate - Large Paxian Missile", "Ammo Crate - Medium Paxian Missile", "Ammo Crate - Large Disintergrator Missile" };
         public static readonly string[] HPSDrones = new string[] { "Red Medic", "Twisted Extensive Charge Drone", "Samgrahaka Bhisajvar", "Heavy Kidd Drone" };
+
+        //Fueled Banks:
+        public static readonly string[] ENMEngeryBanks = new string[] { "Empyreal Inferno Core", "Red Photon Power Matrix", "Gargantuan Yallow" };
+        public static readonly string[] EnergonEngeryBanks = new string[] { "Energon Vigor" };
         // Prospecting (Temp: ,"Perilous Space", "Kalthi Depths", "Subspace Dimension"
         public static readonly string[] ProspectableLayers = new string[] { 
-            "EarthForce Space", "Wild Space","Perilous Space",
+            "EarthForce Space", "Wild Space"
         };
 
         public static readonly string[] SystemScanners = new string[] { "EDVAC Intensive Prospecting Scanner", "Test Prospect Scanner" };
@@ -94,9 +98,14 @@ namespace ssbot_6_cs {
         // Bases
         public static readonly string[] PlanetScanners = new string[] { "Armada Planet Scanner" };
         // Base
-        public static string homeGalaxy = "Mizar"; //  "Lychee" "Suyoto"
+        public static string homeGalaxy = "Alamak"; //  "Lychee" "Suyoto"
         public static string dumpBase = "Dump";
         public static string team = "Trawlers";     // "Eminence Front"  "Trawlers"
+
+        public static string homeGalaxyEF = "Lagtown";
+        public static string dumpBaseEF = "Dump";
+        public static string teamEF = "Eminence Front";
+
 
         public static List<string> forbiddenSystems = new();
         public static List<string> bossSystems = new();

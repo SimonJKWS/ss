@@ -657,6 +657,20 @@ namespace ssbot_6_cs
             Thread.Sleep(100);
         }
 
+        private void DumpGuiTreeButton_Click(object sender, EventArgs e)
+        {
+            if (Program.bots.Count > 0)
+            {
+                var bot = Program.bots[0]; // or loop through all if needed
+                BotDebugTools.DumpGuiTreeToFile(bot.memory);
+                MessageBox.Show("GUI dumped to gui_dump.txt", "Dump Complete", MessageBoxButtons.OK);
+            }
+            else
+            {
+                MessageBox.Show("No bot instances found.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+        }
+
         private string lastDisplayedTarget = "None"; // Track last value to prevent redundant updates
 
         public void UpdatePriorityTarget(string targetName)

@@ -287,7 +287,12 @@ namespace ssbot_6_cs {
             // Handle break
             if(Program.time < breakTime) {
                 LogAction("Taking a break");
-                var homeSystem = UniverseMap.GetGalaxyByName(Program.homeGalaxy);
+                string selectedHomeGalaxy = Program.homeGalaxy;
+                if (bot.playerEntity.teamname == "Eminence Front")
+                {
+                    selectedHomeGalaxy = Program.homeGalaxyEF;
+                }
+                var homeSystem = UniverseMap.GetGalaxyByName(selectedHomeGalaxy);
                 if(homeSystem != null && currentLocation != homeSystem) {
                     LogAction("Going home");
                     bot.SetPathTo(homeSystem.name);

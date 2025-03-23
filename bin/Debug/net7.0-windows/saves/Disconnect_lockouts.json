@@ -1,34 +1,3 @@
 {
-  "list": [
-    {
-      "lockoutGalaxy": "DG Phenoko 0.40",
-      "lockoutStart": 1742178885855,
-      "lockoutTime": 354315000
-    },
-    {
-      "lockoutGalaxy": "DG Languid 0.42B",
-      "lockoutStart": 1742184672519,
-      "lockoutTime": 348529000
-    },
-    {
-      "lockoutGalaxy": "DG Languid 3.42B",
-      "lockoutStart": 1742184671851,
-      "lockoutTime": 348529000000
-    },
-    {
-      "lockoutGalaxy": "DG Gaiman 0.487",
-      "lockoutStart": 1742526031934,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Gaiman 5.487",
-      "lockoutStart": 1742526047235,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Gladiolus 0.103",
-      "lockoutStart": 1742526142088,
-      "lockoutTime": 3600000
-    }
-  ]
+  "list": []
 }

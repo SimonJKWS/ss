@@ -158,7 +158,7 @@
             // Step 6: Check if the target is too far away
             if (engineerToTargetDist > maxAllowedDistance)
             {
-                bot.LogAction($"Target too far from Engineer ({engineerToTargetDist} units), repositioning.");
+                bot.LogAction($"Target too far from bot ({gunnerToTargetDist - selectedWeapon.range} units), repositioning.");
 
                 // Find a midpoint position between Engineer and Target
                 Vector2 directionToTarget = target.position - engineerBot.playerEntity.position;
@@ -225,7 +225,7 @@
                     else
                     {
                         if (allowMovement) bot.StopShip();
-                        if (allowRotation) bot.RotateTowards(ref target);
+                        //if (allowRotation) bot.RotateTowards(ref target);
                     }
 
                     if (dist < w.range * 1.1f) bot.Shoot(true);
@@ -479,13 +479,38 @@
     internal class CombatAI_Sniper: CombatAI {
         public override string name => "Sniper";
 
-        public override bool Update(bool allowMovement, bool allowRotation, out bool moved, float maxTargetRange = 2000, Entity? priorityTarget = null) {           
+        public override bool Update(bool allowMovement, bool allowRotation, out bool moved, float maxTargetRange = 4000, Entity? priorityTarget = null) {           
             moved = false;
+            // Step 1: Identify the Engineer bot
+            BotInstance? engineerBot = Program.bots.FirstOrDefault(b => b.botSettings.squadRole == AI_Assist.Role.Engi);
+            if (engineerBot == null || engineerBot.playerEntity == null)
+            {
+                bot.LogAction("Engineer bot not found or invalid. Skipping combat.");
+                bot.StopShip();
+                bot.Shoot(false);
+                return false;
+            }
+
+            // Step 2: Compute distances
+            float engineerDistance = Vector2.Distance(bot.playerEntity.position, engineerBot.playerEntity.position);
+
+            // Step 3: Restrict movement if beyond allowed range
+            if (engineerDistance >= 500f)
+            {
+                bot.LogAction("Too far from Engineer (>500 units), moving closer.");
+                if (allowMovement)
+                {
+                    bot.Autopilot(engineerBot.playerEntity.position);
+                    moved = true;
+                }
+                bot.Shoot(false);
+                return false; // Do not execute normal combat logic if too far
+            }
+
+            // Step 4: Target selection logic
             target = priorityTarget;
-            // Priority target
-            if(target == null) GetPriorityTarget();
-            // Normal target
-            if(target == null) GetTarget(maxTargetRange);
+            if (target == null) GetPriorityTarget();
+            if (target == null) GetTarget(maxTargetRange);
 
             string targetName = target != null ? target.name : "None";
             string shipName = target != null && !string.IsNullOrEmpty(target.shipname) ? target.shipname : "Unknown";
@@ -499,72 +524,106 @@
 
             // 🔹 Corrected label format
             string targetInfo = $"{targetName} ({shipName}) | Shields: {shieldPercentage:F1}% | Energy: {energyPercentage:F1}% | Distance: {targetDistance:F1}m";
-
             if (BotWindow.instance != null)
             {
                 BotWindow.instance?.UpdateBotTarget(bot.playerEntity.name, targetInfo);
             }
 
-            if (target == null) {
-                bot!.Shoot(false);
-                lastTargetId = 0;
+            if (target == null)
+            {
+                bot.Shoot(false);
+                lastTargetId = targetId;
                 LogCombatState("Idle");
                 return false;
             }
 
-            // Rotate towards target
-            if (allowMovement)
-            {
-                bot!.StopSilent();
-                moved = true;
-            }
-            if (allowRotation)
-            {
-                bot!.RotateTowards(ref target);
-                moved = true;
-            }
+            // Step 5: Compute additional distances
+            float sniperToTargetDist = Vector2.Distance(bot.playerEntity.position, target.position);
+            float engineerToTargetDist = Vector2.Distance(engineerBot.playerEntity.position, target.position);
 
-            var distance = Vector2.Distance(bot!.playerEntity.position, target.position);
-            var weapon = GetOptimalWeapon(distance);
+            Weapon selectedWeapon = GetOptimalWeapon(sniperToTargetDist) ?? GetHighestDpsWeapon();
+            float maxAllowedDistance = 500f + selectedWeapon.range; // Allowable range to engage target
 
-            if (weapon != null)
+            // Step 6: Check if the target is too far away
+            if (engineerToTargetDist > maxAllowedDistance)
             {
-                var weaponItem = bot.inventory.GetItem(weapon.name);
-                var selectedWeapon = bot.GetSelectedWeaponName(); // Get the currently selected weapon
+                bot.LogAction($"Target too far from bot ({sniperToTargetDist - selectedWeapon.range} units), repositioning.");
 
-                // Only switch weapons if the selected weapon is incorrect
-                if (weaponItem != null && selectedWeapon != weaponItem.name)
+                // Find a midpoint position between Engineer and Target
+                Vector2 directionToTarget = target.position - engineerBot.playerEntity.position;
+                if (directionToTarget.x != 0 || directionToTarget.y != 0) directionToTarget.Normalize();
+
+                Vector2 idealPosition = engineerBot.playerEntity.position + directionToTarget * 500f;
+
+                if (allowMovement)
                 {
-                    bot.inventory.UseWeapon(weaponItem);
+                    bot.Autopilot(idealPosition);
+                    moved = true;
                 }
-
-                if (distance < weapon.range)
-                    bot.Shoot(true);
-                else
-                    bot.Shoot(false);
+                bot.Shoot(false);
+                return false; // Do not engage directly yet
             }
 
-            if (allowMovement && distance > preferredRange)
+            // Step 7: Normal combat logic below this point since we're within safe range of Engineer
+            if (!target.isVisible && allowMovement)
             {
                 bot.Autopilot(ref target);
                 moved = true;
             }
+
+            bool selectedTarget = false;
+            if (!bot.weaponUsedThisFrame)
+            {
+                var dist = bot.playerEntity.Distance(target);
+                var w = GetOptimalWeapon(dist) ?? GetHighestDpsWeapon();
+
+                var weaponItem = bot.inventory.GetItem(w.name);
+                if (weaponItem == null)
+                {
+                    lastTargetId = targetId;
+                    return false;
+                }
+
+                var GunnerWeapon = bot.GetSelectedWeaponName();
+                if (GunnerWeapon != weaponItem.name)
+                {
+                    bot.inventory.UseWeapon(weaponItem);
+                }
+
+                var mask = new List<int> { Entity.EntityTypes.star, Entity.EntityTypes.planet, Entity.EntityTypes.wormhole };
+                if (allowMovement && bot.Raycast(bot.playerEntity.position, target.position, mask, 0) != null)
+                {
+                    bot.Autopilot(ref target);
+                    bot.Shoot(true);
+                    moved = true;
+                }
+                else
+                {
+                    bot.SelectTarget(ref target);
+                    selectedTarget = true;
+
+                    if (dist > w.range)
+                    {
+                        if (allowMovement)
+                        {
+                            bot.Autopilot(ref target);
+                            moved = true;
+                        }
+                        bot.Shoot(false);
+                    }
+                    else
+                    {
+                        if (allowMovement) bot.StopShip();
+                        if (allowRotation) bot.RotateTowards(ref target);
+                    }
+
+                    if (dist < w.range * 1.1f) bot.Shoot(true);
+                }
+            }
             else if (allowMovement)
             {
-                bot.StopSilent();
+                bot.StopShip();
             }
-
-            bot.SelectTarget(ref target);
-            MarkEnemy();
-            bot.StopShip();
-            bool facingTarget = bot.IsFacing(target.position);
-
-            //Inventory.Item? dpsSuperitem;
-            //if(!facingTarget) dpsSuperitem = bot.inventory.GetItem(Program.DPSSuperitems.Where(e => !e.mustFaceTarget).Select(e => e.name).ToArray());
-            //else dpsSuperitem = bot.inventory.GetItem(Program.DPSSuperitems.Select(e => e.name).ToArray());
-            //if(dpsSuperitem != null) {
-            //    bot.inventory.UseItem(dpsSuperitem);
-            //}
 
             lastTargetId = target.id;
             LogCombatState("Fighting");

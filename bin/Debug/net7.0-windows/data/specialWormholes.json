@@ -12,96 +12,24 @@
     "leadsTo": "Orange Crush"
   },
   {
-    "name": "\u001f\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
-    "leadsTo": "Damalr"
-  },
-  {
     "name": "Rift to Emphatic Mother Peak",
     "leadsTo": "Emphatic Mother"
   },
   {
-    "name": "Rift to Broodmother's Lair",
-    "leadsTo": "Broodmother's Nest"
+    "name": "Rift to Rumble Colosseum",
+    "leadsTo": "The Rumble Colosseum"
   },
   {
-    "name": "Interdimensional Rift",
-    "leadsTo": "Juxtaposition"
-  },
-  {
-    "name": "Rift to The Crucible",
-    "leadsTo": "Crucible Lobby"
-  },
-  {
-    "name": "Gate to Eastern Warren",
-    "leadsTo": "Easter Warren"
-  },
-  {
-    "name": "Rift to Bunny Hideout Occupied",
-    "leadsTo": "Easter Bunny's Hideout"
-  },
-  {
-    "name": "Rift to Egg Hunting Grounds",
-    "leadsTo": "Easter Egg Hunting Grounds"
-  },
-  {
-    "name": "Rift to Vihara",
-    "leadsTo": "Vihara Ekam"
-  },
-  {
-    "name": "Rift to Kottara Tra",
-    "leadsTo": "Uparaksana Sapta"
-  },
-  {
-    "name": "Rift to Devalaya",
-    "leadsTo": "Devalaya Ekam"
+    "name": "Rift to Trials of adum",
+    "leadsTo": "Lobby of adum"
   },
   {
     "name": "Gate to Mount Lemnos",
     "leadsTo": "Fiery Lemnian Plains"
   },
   {
-    "name": "The Plughole",
-    "leadsTo": "Small Whirlpool"
-  },
-  {
-    "name": "Rift to Poseidon",
-    "leadsTo": "Medium Whirlpool"
-  },
-  {
-    "name": "Arena Gate",
-    "leadsTo": "Arena 3"
-  },
-  {
-    "name": "Rift to Zeus",
-    "leadsTo": "Far Jupiter Orbit"
-  },
-  {
-    "name": "Wormhole to Medium Jupiter Orbit",
-    "leadsTo": "Jupiter Orbit"
-  },
-  {
-    "name": "Rift to Bila",
-    "leadsTo": "Bila Ekam"
-  },
-  {
-    "name": "Rift to Kandara",
-    "leadsTo": "Kandara Ekam"
-  },
-  {
-    "name": "Gate to LACS S8472 Debris Field",
-    "leadsTo": "LACS S8472B"
-  },
-  {
-    "name": "Rift to Akhara",
-    "leadsTo": "Akhara Ekam"
-  },
-  {
-    "name": "Wormhole to Damalr",
-    "leadsTo": "DG Damalr 2.548B"
-  },
-  {
-    "name": "Wormhole to Ruby Steppes",
-    "leadsTo": "Ruby Steppes Hills"
+    "name": "Rift to Captain Kidd",
+    "leadsTo": "Kidd's Hideaway"
   },
   {
     "name": "The Track",
@@ -110,58 +38,6 @@
   {
     "name": "Rift to Hermes",
     "leadsTo": "Hermes' Track"
-  },
-  {
-    "name": "Rift to Subemperor Baloo",
-    "leadsTo": "Cave"
-  },
-  {
-    "name": "Wormhole to Devalaya Dvarata",
-    "leadsTo": "Devalaya Dve"
-  },
-  {
-    "name": "Wormhole to Bila Dvarata",
-    "leadsTo": "Bila Dve"
-  },
-  {
-    "name": "Wormhole to Akhara Katur",
-    "leadsTo": "Akhara Gupta"
-  },
-  {
-    "name": "Wormhole to Earthforce Perilous Outpost",
-    "leadsTo": "Planck's Plank"
-  },
-  {
-    "name": "Rift to Mechanical Hound",
-    "leadsTo": "The Platform of Prejudice"
-  },
-  {
-    "name": "Rift to Twisted Eyeballs",
-    "leadsTo": "Twisted Earth"
-  },
-  {
-    "name": "Wormhole to Alula Borealis",
-    "leadsTo": "Black Depths"
-  },
-  {
-    "name": "Wormhole to Ruined Sanctuary",
-    "leadsTo": "Fallen Flames"
-  },
-  {
-    "name": "Wormhole to Ruined Sanctuary",
-    "leadsTo": "Fallen Minefields"
-  },
-  {
-    "name": "Wormhole to Ortygia",
-    "leadsTo": "Arena Lobby"
-  },
-  {
-    "name": "Rift to Rumble Colosseum",
-    "leadsTo": "The Rumble Colosseum"
-  },
-  {
-    "name": "To the Queen",
-    "leadsTo": "IQ'Qus"
   },
   {
     "name": "Calypso Burial Chamber",
@@ -184,79 +60,15 @@
     "leadsTo": "Voom burial chamber"
   },
   {
-    "name": "Rift to Captain Kidd",
-    "leadsTo": "Kidd's Hideaway"
+    "name": "The Plughole",
+    "leadsTo": "Small Whirlpool"
   },
   {
-    "name": "Wormhole to Anatolia",
-    "leadsTo": "Troad"
+    "name": "Rift to Poseidon",
+    "leadsTo": "Medium Whirlpool"
   },
   {
-    "name": "Wormhole to Ngorongoro Crater",
-    "leadsTo": "The Emperor's Peak"
-  },
-  {
-    "name": "Wormhole to Anatolia",
-    "leadsTo": "Aeolis"
-  },
-  {
-    "name": "Wormhole to Anatolia",
-    "leadsTo": "Ionia"
-  },
-  {
-    "name": "Wormhole to Novum",
-    "leadsTo": "Red Photon Research Complex"
-  },
-  {
-    "name": "Wormhole to Nostalgia",
-    "leadsTo": "Kidd's Hideaway"
-  },
-  {
-    "name": "Wormhole to Singularity",
-    "leadsTo": "DG Singularity 2.879A"
-  },
-  {
-    "name": "Wormhole to Singularity",
-    "leadsTo": "DG Singularity 2.879A"
-  },
-  {
-    "name": "Wormhole to Singularity",
-    "leadsTo": "DG Singularity 2.664A"
-  },
-  {
-    "name": "Wormhole to Singularity",
-    "leadsTo": "DG Singularity 2.664A"
-  },
-  {
-    "name": "Wormhole to Kumari",
-    "leadsTo": "Bhisaj Ekam"
-  },
-  {
-    "name": "Wormhole to Bonnet",
-    "leadsTo": "Chappeau"
-  },
-  {
-    "name": "Wormhole to Bonnet",
-    "leadsTo": "Chappeau"
-  },
-  {
-    "name": "Wormhole to Bonnet",
-    "leadsTo": "Chappeau"
-  },
-  {
-    "name": "Wormhole to Bonnet",
-    "leadsTo": "Chappeau"
-  },
-  {
-    "name": "Rift to Trials of adum",
-    "leadsTo": "Lobby of adum"
-  },
-  {
-    "name": "Wormhole to Serengeti Blockade",
-    "leadsTo": "Ngorongoro"
-  },
-  {
-    "name": "Wormhole to The Serengeti",
-    "leadsTo": "Serengeti Nebula"
+    "name": "Arena Gate",
+    "leadsTo": "Arena 3"
   }
 ]

@@ -105,7 +105,7 @@ namespace ssbot_6_cs
             await bot!.SendKey('0');
             item.Read(item.address, bot);
             mtxUseItem = false;
-            bot.LogPurple($"Used Item: {item.name}");
+            //bot.LogPurple($"Used Item: {item.name}");
         }
 
         public async void UseFighterItem(Item? item)

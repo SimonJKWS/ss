@@ -57,6 +57,7 @@ namespace ssbot_6_cs
         private Button ReturnAndPauseButton;
         private Button OpenFolderButton;
         private Button QuickSetFCBotButton;
+        private Button DumpGuiTreeButton;
 
 
 
@@ -122,6 +123,7 @@ namespace ssbot_6_cs
             consoleText = new RichTextBox();
             AddBotInstanceButton = new Button();
             RemoveAllBotInstancesButton = new Button();
+            DumpGuiTreeButton = new Button();
             renderModeComboBox = new ComboBox();
             TestButton = new Button();
             UpdateMCButton = new Button();
@@ -182,6 +184,7 @@ namespace ssbot_6_cs
             MiscTabPanel = new Panel();
             tabPageProspecting = new TabPage();
             ProspectingTabPanel = new Panel();
+            priorityTargetLabel = new Label();
             MainTabPanel.SuspendLayout();
             tabControlUI.SuspendLayout();
             tabPageMain.SuspendLayout();
@@ -234,6 +237,20 @@ namespace ssbot_6_cs
             toolTip.SetToolTip(RemoveAllBotInstancesButton, "Remove all existing bot instances");
             RemoveAllBotInstancesButton.UseVisualStyleBackColor = false;
             RemoveAllBotInstancesButton.Click += RemoveAllBotInstancesButton_Click;
+            // 
+            // DumpGuiTreeButton
+            // 
+            DumpGuiTreeButton.BackColor = Color.FromArgb(70, 70, 70);
+            DumpGuiTreeButton.FlatStyle = FlatStyle.Flat;
+            DumpGuiTreeButton.ForeColor = Color.White;
+            DumpGuiTreeButton.Location = new Point(0, 116);
+            DumpGuiTreeButton.Name = "DumpGuiTreeButton";
+            DumpGuiTreeButton.Size = new Size(150, 25);
+            DumpGuiTreeButton.TabIndex = 100;
+            DumpGuiTreeButton.Text = "Dump GUI Tree";
+            toolTip.SetToolTip(DumpGuiTreeButton, "Dump GUI structure to gui_dump.txt");
+            DumpGuiTreeButton.UseVisualStyleBackColor = false;
+            DumpGuiTreeButton.Click += DumpGuiTreeButton_Click;
             // 
             // renderModeComboBox
             // 
@@ -631,14 +648,6 @@ namespace ssbot_6_cs
             toolTip.SetToolTip(DockButton, "Dock the ship");
             DockButton.UseVisualStyleBackColor = false;
             DockButton.Click += button14_Click;
-            // Priority Target Label
-            this.priorityTargetLabel = new Label();
-            this.priorityTargetLabel.Text = "Priority Target: None";
-            this.priorityTargetLabel.Location = new Point(10, 550);  // Adjust based on UI layout
-            this.priorityTargetLabel.Size = new Size(400, 20);
-            this.priorityTargetLabel.ForeColor = Color.Red;
-            this.priorityTargetLabel.Font = new Font("Arial", 10, FontStyle.Bold);
-            this.Controls.Add(this.priorityTargetLabel);
             // 
             // btnToggleFCAmplifier
             // 
@@ -1041,6 +1050,7 @@ namespace ssbot_6_cs
             // MiscTabPanel
             // 
             MiscTabPanel.BackColor = Color.FromArgb(50, 50, 50);
+            MiscTabPanel.Controls.Add(DumpGuiTreeButton);
             MiscTabPanel.Controls.Add(ThemeSwitchButton);
             MiscTabPanel.Location = new Point(0, 0);
             MiscTabPanel.Name = "MiscTabPanel";
@@ -1069,6 +1079,16 @@ namespace ssbot_6_cs
             ProspectingTabPanel.Size = new Size(362, 502);
             ProspectingTabPanel.TabIndex = 0;
             // 
+            // priorityTargetLabel
+            // 
+            priorityTargetLabel.Font = new Font("Arial", 10F, FontStyle.Bold, GraphicsUnit.Point);
+            priorityTargetLabel.ForeColor = Color.Red;
+            priorityTargetLabel.Location = new Point(10, 550);
+            priorityTargetLabel.Name = "priorityTargetLabel";
+            priorityTargetLabel.Size = new Size(400, 20);
+            priorityTargetLabel.TabIndex = 0;
+            priorityTargetLabel.Text = "Priority Target: None";
+            // 
             // BotWindow
             // 
             AutoScaleMode = AutoScaleMode.None;
@@ -1077,6 +1097,7 @@ namespace ssbot_6_cs
             AutoSizeMode = AutoSizeMode.GrowAndShrink;
             BackColor = Color.FromArgb(45, 45, 48);
             ClientSize = new Size(1200, 680);
+            Controls.Add(priorityTargetLabel);
             Controls.Add(QuickSetFCBotButton);
             Controls.Add(OpenCommandsButton);
             Controls.Add(ConsoleLabel);

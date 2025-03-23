@@ -137,7 +137,7 @@ namespace ssbot_6_cs
                 case Role.Tank:
                     break;
                 case Role.DPS:
-                    Attack(ref moved);                   
+                    Attack(ref moved);
                     break;
                 case Role.Healer:
                     var primaryTarget = bot.entityList.FindByName(bot.botSettings.focusHeal, ref bot.entityList.allShips);
@@ -223,26 +223,32 @@ namespace ssbot_6_cs
                         {
                             bot.inventory.UseWeapon(weaponItem);
                             bot.Shoot(true);
-                            LogAction("**Healing**");
                         }
                         else if (weaponItem != null && SelectedWep == bestWeaponInRange.name)
                         {
                             bot.Shoot(true);
-                            LogAction("**Healing**");
+
                         }
                     }
 
                     if (primaryTarget != null && primaryTarget.shieldPercent <= 0.9f)
                     {
                         Heal(primaryTarget);
+                        LogAction("**Healing**");
                     }
                     else if (secondaryTarget != null)
                     {
                         Heal(secondaryTarget);
+                        LogAction("**Healing**");
                     }
-                    else if (primaryTarget != null && player.energyPercent > 0.5f)
+                    else if (primaryTarget != null && player.energyPercent > 0.3f)
                     {
                         Heal(primaryTarget);
+                        LogAction("**Healing**");
+                    }
+                    else if (primaryTarget != null && player.shieldPercent > 0.4f)
+                    {
+                        bot.Shoot(false);
                     }
                     else
                     {
@@ -254,19 +260,20 @@ namespace ssbot_6_cs
                     bool shouldElec = true;
                     bool hasLoot = bot.entityList.loot.Count > 0;
                     var elecTractor = bot.inventory.GetItem(Program.ElecTractors);
+                    if (bot.playerEntity.isTractored) LogAction("**ElecBeamOn**");
                     if (elecTractor != null && bot.botSettings.focusElec != "" && (!elecTractor.isEquipped || !bot.playerEntity.isTractored))
                     {
                         var target = bot.entityList.FindByName(bot.botSettings.focusElec, ref bot.entityList.allShips);
                         // Equip elec tractor
                         if (target == null) break;
+                 
                         if (target.relation != 2)
                         {
+                            shouldElec = false;
                             LogAction("Skipping target: Not in squad (relation != 2)");
-                            break;
                         }
                         if (target.energy / target.energyMax > 0.9f && hasLoot) shouldElec = false;                       
-                        if (shouldElec) bot.Tractor(target);
-                        LogAction("**ElecBeamOn**");
+                        if (shouldElec) bot.Tractor(target);                       
                         if (!elecTractor.isEquipped)
                         {
                             Task.Delay(1000);

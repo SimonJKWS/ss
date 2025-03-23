@@ -1,34 +1,3 @@
 {
-  "list": [
-    {
-      "lockoutGalaxy": "DG Zone 0.34B",
-      "lockoutStart": 1742078730753,
-      "lockoutTime": 454471000
-    },
-    {
-      "lockoutGalaxy": "DG Phenoko 0.40",
-      "lockoutStart": 1742085956403,
-      "lockoutTime": 447245000
-    },
-    {
-      "lockoutGalaxy": "DG Auva 0.27A",
-      "lockoutStart": 1742134036592,
-      "lockoutTime": 399164000
-    },
-    {
-      "lockoutGalaxy": "DG Auva 0.27B",
-      "lockoutStart": 1742134161819,
-      "lockoutTime": 399039000
-    },
-    {
-      "lockoutGalaxy": "DG Zone 3.34B",
-      "lockoutStart": 1742184872254,
-      "lockoutTime": 454471000000
-    },
-    {
-      "lockoutGalaxy": "DG Languid 0.321",
-      "lockoutStart": 1742526176405,
-      "lockoutTime": 3600000
-    }
-  ]
+  "list": []
 }

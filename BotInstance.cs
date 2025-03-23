@@ -1,8 +1,10 @@
-﻿using Newtonsoft.Json;
+﻿using Microsoft.VisualBasic.Devices;
+using Newtonsoft.Json;
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Diagnostics.CodeAnalysis;
 using System.Runtime.InteropServices;
+using System.Windows.Forms; 
 
 namespace ssbot_6_cs {
     internal class BotInstance {
@@ -140,6 +142,7 @@ namespace ssbot_6_cs {
         public BossScript? currentBossScript;
         public long bossScriptRescanCooldown;
         private long adminScanCooldown;
+        private long nextFuelCheckTime = 0;
 
 
         public enum LoginState { NotLoggedIn, CharacterSelection, InGame }
@@ -1113,6 +1116,38 @@ namespace ssbot_6_cs {
             mtxTractor = false;
         }
 
+        private void CheckEnergyBankFuel()
+        {
+            var energyBank = inventory.GetItem(Program.ENMEngeryBanks);
+            string fuelName = "Enriched Nuclear Material";
+            string crateName = "ENM Cube";
+
+            if (energyBank == null)
+            {
+                energyBank = inventory.GetItem(Program.EnergonEngeryBanks);
+                fuelName = "Energon";
+                crateName = "Energon Ball";
+            }
+
+            if (energyBank != null && energyBank.isEquipped)
+            {
+                var fuel = inventory.GetItem(fuelName);
+                if (fuel == null || fuel.quantity < 20)
+                {
+                    var crate = inventory.GetItem(crateName);
+                    if (crate != null)
+                    {
+                        //Log($"Fuel is low, but crate found: {crateName} ({crate.quantity})");
+                        inventory.UseItem(crate);
+                    }
+                    else
+                    {
+                        LogError("Out of fuel");
+                    }
+                }
+            }
+        }
+
         public void WarpThrough(Entity wormhole, bool slowDown = false) {
             var dist = playerEntity.Distance(wormhole);
             if(dist > playerEntity.size * 0.9f + wormhole.size * 0.75f) {
@@ -1181,7 +1216,12 @@ namespace ssbot_6_cs {
             mtxDumpLoots = true;
             try {
                 memory.UpdateAddresses();
-                var targetGal = UniverseMap.GetGalaxyByName(Program.homeGalaxy);
+                string selectedHomeGalaxy = Program.homeGalaxy;
+                if (playerEntity.teamname == "Eminence Front")
+                {
+                    selectedHomeGalaxy = Program.homeGalaxyEF;
+                }
+                var targetGal = UniverseMap.GetGalaxyByName(selectedHomeGalaxy);
                 if(targetGal == null) {
                     ai?.LogAction("Home galaxy not found");
                     mtxDumpLoots = false;
@@ -1198,7 +1238,12 @@ namespace ssbot_6_cs {
                 Vector2 pos;
                 // Check docked station
                 if(IsDocked()) {
-                    if(DockedAt() != Program.dumpBase) {
+                    string selectedDumpBase = Program.dumpBase;
+                    if (playerEntity.teamname == "Eminence Front")
+                    {
+                        selectedDumpBase = Program.dumpBaseEF;
+                    }
+                    if (DockedAt() != selectedDumpBase) {
                         ai?.LogAction("Docked at wrong station, undocking");
                         Undock();
                         mtxDumpLoots = false;
@@ -1239,13 +1284,18 @@ namespace ssbot_6_cs {
                             mtxDumpLoots = false;
                             return false;
                         }
-                        var posY = indexOfAll * 14 + 5;
+                        var posY = indexOfAll * 14 + 5; //13 is how many bars down the Transfer All is (seems to change either 13 or 14)
                         pos = memory.ReadVector2Int(memory.itemOptionsPosition);
                         pos += new Vector2(10, posY);
                         pos *= Program.GetDPIScaling();
                         v = memory.Read<bool>(memory.itemTransferAllOptionsToggle);
+                        if (!memory.Read<bool>(memory.itemTransferAllOptionsToggle))
+                        {
+                            memory.Write(true, memory.itemTransferAllOptionsToggle);
+                            await Task.Delay(100);
+                        }
                         // Check if transfer options are open
-                        if(!v) {
+                        if (!v) {
                             MouseMove(pos);
                             timer = Program.time + 1000;
                             while(!memory.Read<bool>(memory.itemTransferAllOptionsToggle) && Program.time < timer) {
@@ -1307,7 +1357,12 @@ namespace ssbot_6_cs {
                 }
 
                 // Dock at dump station
-                var targetBase = entityList.FindByName(Program.dumpBase, ref entityList.bases);
+                string selectedTargetBase = Program.dumpBase;
+                if (playerEntity.teamname == "Eminence Front")
+                {
+                    selectedTargetBase = Program.dumpBaseEF;
+                }
+                var targetBase = entityList.FindByName(selectedTargetBase, ref entityList.bases);
                 if(targetBase == null) {
                     ai?.LogAction("Dump base not found");
                     mtxDumpLoots = false;
@@ -1579,7 +1634,7 @@ namespace ssbot_6_cs {
                         UpdateLabel();
                         continue;
                     }
-                    //RefreshRenderState();
+                    RefreshRenderState();
                     // Check login state
                     UpdateLoginState();
                     if(lastLoginState == LoginState.InGame && loginState != LoginState.InGame) {
@@ -1633,7 +1688,7 @@ namespace ssbot_6_cs {
                     UpdatePlayerData();
                     if(Program.time > entityListUpdateCooldown) {
                         entityList.Update(memory, this);
-                        entityListUpdateCooldown = Program.time + 200;
+                        entityListUpdateCooldown = Program.time + 50;
                     }
                     gameChat.Update();
                     inventory.Update();
@@ -1649,15 +1704,26 @@ namespace ssbot_6_cs {
                             LogSpecial("Detected admins: " + string.Join(", ", admins.Select(a => a.name)));
                         }
                     }
+
                     // Handle system change
                     var sysName = GetCurrentSystemName();
-                    if(sysName != lastLocationName) {
+                    if (sysName != lastLocationName)
+                    {
                         SystemChanged();
                         lastLocationName = sysName;
                     }
 
+
+                    // Check Fuel
+                    if (Program.time >= nextFuelCheckTime)
+                    {
+                        nextFuelCheckTime = Program.time + 5 * 60 * 1000; // 5 minutes
+
+                        CheckEnergyBankFuel();
+                    }
+
                     // Handle updating prices
-                    if(updateMcPrices) {
+                    if (updateMcPrices) {
                         if(MCDataExtractor.HasFinished) {
                             updateMcPrices = false;
                             MCDataExtractor.GenerateOutputFiles();
@@ -1671,16 +1737,68 @@ namespace ssbot_6_cs {
                     }
 
                     // Handle death
-                    if(IsDead) {
+                    if (IsDead)
+                    {
                         LogAction("Dead");
-                        UpdateLabel();
                         ai?.Update();
+
+                        Entity? OwnShip = entityList.allEntities.FirstOrDefault(
+                            e => e.name == playerEntity.name && e.id != playerEntity.id && e.type == Entity.EntityTypes.ship);
+
+                        if (OwnShip != null)
+                        {
+                            SelectTarget(ref OwnShip);
+
+                            float distance = Vector2.Distance(playerEntity.position, OwnShip.position);
+
+                            if (OwnShip.stasisType == 2)
+                            {
+                                if (distance > 50f)
+                                {
+                                    Autopilot(OwnShip);
+                                }
+                                else
+                                {
+                                    var reclaimDialog = SSGuiElement.FindByName(memory, "aMAINSHIP", 3);
+                                    if (reclaimDialog != null)
+                                    {
+                                        // You can also try FindChildByDialogName if it has a known dialog name
+                                        reclaimDialog.GetChildren(memory);
+                                        var reclaimButton = reclaimDialog.FindChildByText(memory, "Reclaim ship here", 3);
+                                        if (reclaimButton != null && reclaimButton.enabled)
+                                        {
+                                            LogAction("Clicking GUI 'Reclaim ship' button.");
+                                            SSGuiElement.Click(reclaimButton, this);
+                                            Thread.Sleep(2000); // Time to re-enter ship
+                                        }
+                                        else
+                                        {
+                                            LogAction("Reclaim button not visible or not enabled yet.");
+                                        }
+                                    }
+                                    else
+                                    {
+                                        LogAction("Reclaim dialog (aMAINSHIP) not open yet.");
+                                    }
+                                }
+                            }
+                            else if (OwnShip.stasisType == 1 || distance > 50f)
+                            {
+                                Autopilot(OwnShip.position);
+                            }
+                        }
+                        else
+                        {
+                            LogAction("Original ship not found in entity list.");
+                        }
+
+                        UpdateLabel();
                         Thread.Sleep(50);
                         continue;
                     }
 
                     // Handle position lock
-                    if(lockToPositionToggle) {
+                    if (lockToPositionToggle) {
                         if(Vector2.Distance(playerEntity.position, lockToPosition) > 100) {
                             Autopilot(lockToPosition);
                         } else {
@@ -1716,6 +1834,7 @@ namespace ssbot_6_cs {
                         bossScriptRescanCooldown = Program.time + 2 * 60 * 1000;
                         GetAvailableBossScript();
                     }
+                   
 
                     // Do tasks/AI
                     try {
