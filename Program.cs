@@ -101,10 +101,12 @@ namespace ssbot_6_cs {
         public static string homeGalaxy = "Alamak"; //  "Lychee" "Suyoto"
         public static string dumpBase = "Dump";
         public static string team = "Trawlers";     // "Eminence Front"  "Trawlers"
+        public static string homeAIBase = "Zoimer";     //AI Base in HomeGalaxy (Where ships are docked)
 
         public static string homeGalaxyEF = "Lagtown";
         public static string dumpBaseEF = "Dump";
         public static string teamEF = "Eminence Front";
+        public static string homeAIBaseEF = "Lindres";
 
 
         public static List<string> forbiddenSystems = new();

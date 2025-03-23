@@ -424,6 +424,11 @@ namespace ssbot_6_cs
 
                     File.WriteAllText("dump.txt", dumpStr);
                 };
+                contextMenu.Items.Add("Dump Formatted GUI Tree").Click += (sender, args) =>
+                {
+                    BotDebugTools.DumpFormattedGuiTree(forBot.memory);
+                    MessageBox.Show("Formatted GUI tree written to gui_tree_formatted.txt", "Done", MessageBoxButtons.OK);
+                };
                 contextMenu.Items.Add("Get trade items list").Click += (sender, args) =>
                 {
                     var address = forBot.memory.Read<int>(forBot.memory.tradeTableTradeItems);

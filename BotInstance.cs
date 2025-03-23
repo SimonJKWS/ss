@@ -914,6 +914,70 @@ namespace ssbot_6_cs {
             memory.Write<bool>(false, memory.input_shipStopped.finalAddress);
             PostMessage(hWindow, WM_KEYUP, 0x53, 0);
         }
+        public async Task TryReclaimShipViaGui()
+        {
+            try
+            {
+                LogAction("Attempting to open Reclaim Ship dialog...");
+
+                // Step 1: Press 'R' to try and open the dialog
+                await SendKey('R');
+                await Task.Delay(500); // Give GUI time to appear
+                memory.UpdateAddresses();
+
+                // Step 2: Locate upperOverlayLayer (main GUI layer for popups)
+                var overlay = SSGuiElement.FindByName(memory, "upperOverlayLayer", 1, true);
+                if (overlay == null)
+                {
+                    LogError("Could not find 'upperOverlayLayer'.");
+                    return;
+                }
+
+                overlay.GetChildren(memory);
+
+                // Step 3: Look for the Reclaim dialog inside overlay
+                var reclaimDialog = overlay.FindChildByName(memory, "genericListDialog", 2);
+                if (reclaimDialog == null)
+                {
+                    LogError("Could not find 'genericListDialog' inside overlay.");
+                    return;
+                }
+
+                reclaimDialog.GetChildren(memory);
+
+                // Step 4: Look for the 'Reclaim ship here' button
+                var reclaimButton = reclaimDialog.FindChildByText(memory, "Reclaim ship here", 3);
+
+                // Fallback: find by known dialog name
+                if (reclaimButton == null)
+                {
+                    reclaimButton = reclaimDialog.FindChildByName(memory, "genericListButton2", 3);
+                    if (reclaimButton != null)
+                        LogAction("Found reclaim button by name: genericListButton2");
+                }
+
+                if (reclaimButton == null)
+                {
+                    LogError("Could not find Reclaim button.");
+                    return;
+                }
+
+                if (!reclaimButton.enabled)
+                {
+                    LogAction("Reclaim button is present but not enabled.");
+                    return;
+                }
+
+                // Step 5: Click to reclaim
+                SSGuiElement.Click(reclaimButton, this);
+                LogAction("Clicked 'Reclaim ship here' button.");
+                await Task.Delay(2000); // Let the reclaim animation/dialog complete
+            }
+            catch (Exception ex)
+            {
+                LogError($"Error in TryReclaimShipViaGui: {ex.Message}");
+            }
+        }
         private bool mtxShoot;
         private float shootCooldown;
 
@@ -1736,7 +1800,6 @@ namespace ssbot_6_cs {
                         continue;
                     }
 
-                    // Handle death
                     if (IsDead)
                     {
                         LogAction("Dead");
@@ -1759,27 +1822,12 @@ namespace ssbot_6_cs {
                                 }
                                 else
                                 {
-                                    var reclaimDialog = SSGuiElement.FindByName(memory, "aMAINSHIP", 3);
-                                    if (reclaimDialog != null)
-                                    {
-                                        // You can also try FindChildByDialogName if it has a known dialog name
-                                        reclaimDialog.GetChildren(memory);
-                                        var reclaimButton = reclaimDialog.FindChildByText(memory, "Reclaim ship here", 3);
-                                        if (reclaimButton != null && reclaimButton.enabled)
-                                        {
-                                            LogAction("Clicking GUI 'Reclaim ship' button.");
-                                            SSGuiElement.Click(reclaimButton, this);
-                                            Thread.Sleep(2000); // Time to re-enter ship
-                                        }
-                                        else
-                                        {
-                                            LogAction("Reclaim button not visible or not enabled yet.");
-                                        }
-                                    }
-                                    else
-                                    {
-                                        LogAction("Reclaim dialog (aMAINSHIP) not open yet.");
-                                    }
+                                    // Press R to open reclaim dialog
+                                    LogAction("Sending 'R' to open reclaim dialog.");
+                                    SendKey('R').Wait();
+                                    Thread.Sleep(200);
+
+                                    TryReclaimShipViaGui();
                                 }
                             }
                             else if (OwnShip.stasisType == 1 || distance > 50f)
