@@ -16,23 +16,23 @@
    │  │  ├─ []
    │  │  ├─ []
    │  │  ├─ []
-   │  │  ├─ >>> [fpsdisplaytxtprism] "Prims: 27814" <<<
+   │  │  ├─ >>> [fpsdisplaytxtprism] "Prims: 103702" <<<
    │  │  │  └─ >>> [] <<<
    │  │  │     ├─ []
    │  │  │     └─ []
-   │  │  ├─ >>> [fpsdisplaytxtfps] "FPS: 60.83" <<<
+   │  │  ├─ >>> [fpsdisplaytxtfps] "FPS: 61.06" <<<
    │  │  │  └─ >>> [] <<<
    │  │  │     ├─ []
    │  │  │     └─ []
-   │  │  ├─ >>> [fpsdisplaytxtlfps] "LogicFPS: 60.83" <<<
+   │  │  ├─ >>> [fpsdisplaytxtlfps] "LogicFPS: 61.06" <<<
    │  │  │  └─ >>> [] <<<
    │  │  │     ├─ []
    │  │  │     └─ []
-   │  │  ├─ >>> [fpsdisplaytxtdelay] "AverageServerDelay: 112ms" <<<
+   │  │  ├─ >>> [fpsdisplaytxtdelay] "AverageServerDelay: 100ms" <<<
    │  │  │  └─ >>> [] <<<
    │  │  │     ├─ []
    │  │  │     └─ []
-   │  │  └─ >>> [fpsdisplaytxtband] "bandwidth: 3627.11bytes/s" <<<
+   │  │  └─ >>> [fpsdisplaytxtband] "bandwidth: 3061.83bytes/s" <<<
    │  │     └─ >>> [] <<<
    │  │        ├─ []
    │  │        └─ []
@@ -54,7 +54,7 @@
    │  │  │  │  │  └─ >>> [] <<<
    │  │  │  │  │     ├─ []
    │  │  │  │  │     └─ []
-   │  │  │  │  ├─ >>> [] <<<
+   │  │  │  │  ├─ >>> [] "6" <<<
    │  │  │  │  │  └─ >>> [] <<<
    │  │  │  │  │     ├─ []
    │  │  │  │  │     └─ []
@@ -67,7 +67,7 @@
    │  │  │  │  │  └─ >>> [] <<<
    │  │  │  │  │     ├─ []
    │  │  │  │  │     └─ []
-   │  │  │  │  ├─ >>> [] <<<
+   │  │  │  │  ├─ >>> [] "7" <<<
    │  │  │  │  │  └─ >>> [] <<<
    │  │  │  │  │     ├─ []
    │  │  │  │  │     └─ []
@@ -223,7 +223,7 @@
    │  │  │  │  │  └─ >>> [] <<<
    │  │  │  │  │     ├─ []
    │  │  │  │  │     └─ []
-   │  │  │  │  ├─ >>> [] <<<
+   │  │  │  │  ├─ >>> [] "13" <<<
    │  │  │  │  │  └─ >>> [] <<<
    │  │  │  │  │     ├─ []
    │  │  │  │  │     └─ []
@@ -236,7 +236,7 @@
    │  │  │  │  │  └─ >>> [] <<<
    │  │  │  │  │     ├─ []
    │  │  │  │  │     └─ []
-   │  │  │  │  ├─ >>> [] <<<
+   │  │  │  │  ├─ >>> [] "19" <<<
    │  │  │  │  │  └─ >>> [] <<<
    │  │  │  │  │     ├─ []
    │  │  │  │  │     └─ []
@@ -496,7 +496,7 @@
    │  │  │  │  │  └─ >>> [] <<<
    │  │  │  │  │     ├─ []
    │  │  │  │  │     └─ []
-   │  │  │  │  ├─ >>> [] <<<
+   │  │  │  │  ├─ >>> [] "38" <<<
    │  │  │  │  │  └─ >>> [] <<<
    │  │  │  │  │     ├─ []
    │  │  │  │  │     └─ []
@@ -509,7 +509,7 @@
    │  │  │  │  │  └─ >>> [] <<<
    │  │  │  │  │     ├─ []
    │  │  │  │  │     └─ []
-   │  │  │  │  ├─ >>> [] <<<
+   │  │  │  │  ├─ >>> [] "37" <<<
    │  │  │  │  │  └─ >>> [] <<<
    │  │  │  │  │     ├─ []
    │  │  │  │  │     └─ []
@@ -522,7 +522,7 @@
    │  │  │  │  │  └─ >>> [] <<<
    │  │  │  │  │     ├─ []
    │  │  │  │  │     └─ []
-   │  │  │  │  ├─ >>> [] <<<
+   │  │  │  │  ├─ >>> [] "38" <<<
    │  │  │  │  │  └─ >>> [] <<<
    │  │  │  │  │     ├─ []
    │  │  │  │  │     └─ []
@@ -535,7 +535,7 @@
    │  │  │  │  │  └─ >>> [] <<<
    │  │  │  │  │     ├─ []
    │  │  │  │  │     └─ []
-   │  │  │  │  ├─ >>> [] <<<
+   │  │  │  │  ├─ >>> [] "38" <<<
    │  │  │  │  │  └─ >>> [] <<<
    │  │  │  │  │     ├─ []
    │  │  │  │  │     └─ []
@@ -548,7 +548,7 @@
    │  │  │  │  │  └─ >>> [] <<<
    │  │  │  │  │     ├─ []
    │  │  │  │  │     └─ []
-   │  │  │  │  ├─ >>> [] <<<
+   │  │  │  │  ├─ >>> [] "22" <<<
    │  │  │  │  │  └─ >>> [] <<<
    │  │  │  │  │     ├─ []
    │  │  │  │  │     └─ []
@@ -561,7 +561,7 @@
    │  │  │     │  └─ >>> [] <<<
    │  │  │     │     ├─ []
    │  │  │     │     └─ []
-   │  │  │     ├─ >>> [] <<<
+   │  │  │     ├─ >>> [] "57" <<<
    │  │  │     │  └─ >>> [] <<<
    │  │  │     │     ├─ []
    │  │  │     │     └─ []
@@ -569,13 +569,13 @@
    │  │  │        └─ >>> [] <<<
    │  │  │           ├─ []
    │  │  │           └─ []
-   │  │  ├─ >>> [progress1] "0" <<<
+   │  │  ├─ >>> [progress1] "2,897,583" <<<
    │  │  │  ├─ [__UNDEFINED__4]
    │  │  │  └─ [__UNDEFINED__5]
-   │  │  ├─ >>> [progress2] "1" <<<
+   │  │  ├─ >>> [progress2] "347,767" <<<
    │  │  │  ├─ [__UNDEFINED__6]
    │  │  │  └─ [player_energy_fuel]
-   │  │  ├─ >>> [progress3] <<<
+   │  │  ├─ >>> [progress3] "Twisted Torch" <<<
    │  │  │  ├─ [__UNDEFINED__7]
    │  │  │  └─ [__UNDEFINED__8]
    │  │  ├─ >>> [progress4] <<<
@@ -590,22 +590,22 @@
    │  │  │  │  └─ >>> [] <<<
    │  │  │  │     ├─ []
    │  │  │  │     └─ []
-   │  │  │  └─ >>> [] "aMAINSHIP" <<<
+   │  │  │  └─ >>> [] "Lindres" <<<
    │  │  │     └─ >>> [] <<<
    │  │  │        ├─ []
    │  │  │        └─ []
    │  │  ├─ [windowRestore]
    │  │  └─ >>> [__UNDEFINED__11] <<<
-   │  │     ├─ >>> [progressxpbar] "5618 (5%)" <<<
+   │  │     ├─ >>> [progressxpbar] "6063 (22%)" <<<
    │  │     │  └─ >>> [__UNDEFINED__12] <<<
    │  │     │     └─ [__UNDEFINED__13]
-   │  │     ├─ >>> [progressCredits] "4.46b" <<<
+   │  │     ├─ >>> [progressCredits] "25.59b" <<<
    │  │     │  └─ >>> [__UNDEFINED__14] <<<
    │  │     │     └─ [__UNDEFINED__15]
-   │  │     ├─ >>> [progressHullSpace] "0 / 0" <<<
+   │  │     ├─ >>> [progressHullSpace] "7,542 / 8,262" <<<
    │  │     │  └─ >>> [__UNDEFINED__16] <<<
    │  │     │     └─ [__UNDEFINED__17]
-   │  │     ├─ >>> [progressCargoSpace] "0 / 0" <<<
+   │  │     ├─ >>> [progressCargoSpace] "0 / 11" <<<
    │  │     │  └─ >>> [__UNDEFINED__18] <<<
    │  │     │     └─ [__UNDEFINED__19]
    │  │     ├─ >>> [progressSpeed] "    0" <<<
@@ -615,6 +615,32 @@
    │  │     │  └─ >>> [__UNDEFINED__22] <<<
    │  │     │     └─ [__UNDEFINED__23]
    │  │     └─ >>> [targetActionButtonGrid] <<<
+   │  │        ├─ >>> [__UNDEFINED__24] <<<
+   │  │        │  ├─ >>> [] <<<
+   │  │        │  │  └─ >>> [] <<<
+   │  │        │  │     ├─ []
+   │  │        │  │     └─ []
+   │  │        │  ├─ >>> [] <<<
+   │  │        │  │  └─ >>> [] <<<
+   │  │        │  │     ├─ []
+   │  │        │  │     └─ []
+   │  │        │  └─ >>> [] <<<
+   │  │        │     └─ >>> [] <<<
+   │  │        │        ├─ []
+   │  │        │        └─ []
+   │  │        ├─ >>> [__UNDEFINED__24] <<<
+   │  │        │  ├─ >>> [] <<<
+   │  │        │  │  └─ >>> [] <<<
+   │  │        │  │     ├─ []
+   │  │        │  │     └─ []
+   │  │        │  ├─ >>> [] <<<
+   │  │        │  │  └─ >>> [] <<<
+   │  │        │  │     ├─ []
+   │  │        │  │     └─ []
+   │  │        │  └─ >>> [] <<<
+   │  │        │     └─ >>> [] <<<
+   │  │        │        ├─ []
+   │  │        │        └─ []
    │  │        └─ >>> [__UNDEFINED__24] <<<
    │  │           ├─ >>> [] <<<
    │  │           │  └─ >>> [] <<<
@@ -729,7 +755,7 @@
    │  │  │        ├─ []
    │  │  │        └─ []
    │  │  ├─ >>> [bottomBarGalaxyPlate] <<<
-   │  │  │  ├─ >>> [] "Wulcan" <<<
+   │  │  │  ├─ >>> [] "Lagtown" <<<
    │  │  │  │  └─ >>> [] <<<
    │  │  │  │     ├─ []
    │  │  │  │     └─ []
@@ -871,6 +897,7 @@
    │  │  ├─ []
    │  │  ├─ []
    │  │  ├─ []
+   │  │  ├─ []
    │  │  └─ []
    │  └─ >>> [lagkillerindicator] <<<
    │     ├─ []
@@ -922,16 +949,11 @@
    │     ├─ []
    │     ├─ []
    │     ├─ []
-   │     └─ >>> [mainTargetInfoText] "Curse
+   │     └─ >>> [mainTargetInfoText] "Lindres
 
-Distance: 14
-Allied Ship
-Resplendent Nullifier Shell
-Hull Class: Support Freighter
-Level: Spartan (5618)
-Person Ship
-Glory: 57
-Team: Eminence Front
+Distance: 0
+Object: AI Station
+Mission: New
 " <<<
    │        └─ >>> [] <<<
    │           ├─ []
@@ -1060,6 +1082,19 @@ Team: Eminence Front
    │  │  │     ├─ []
    │  │  │     └─ []
    │  │  └─ [slaveJumpGalaxyMapCloseButton]
+   │  ├─ >>> [suicideDialog] "Suicide Confirmation" <<<
+   │  │  ├─ []
+   │  │  ├─ []
+   │  │  ├─ []
+   │  │  ├─ [suicideButtonOK] "Ok"
+   │  │  ├─ [suicideButtonCancel] "Cancel"
+   │  │  ├─ >>> [__UNDEFINED__27] "Do you wish to enter ship stasis?
+
+Type 'Yes' below and click 'Ok'" <<<
+   │  │  │  └─ >>> [] <<<
+   │  │  │     ├─ []
+   │  │  │     └─ []
+   │  │  └─ [suicideEditDie]
    │  ├─ >>> [shipInfoDialog] <<<
    │  │  ├─ []
    │  │  ├─ []
@@ -1067,11 +1102,11 @@ Team: Eminence Front
    │  │  ├─ [activeTweaksButton] "Temporary Bonus Window"
    │  │  ├─ [__UNDEFINED__28]
    │  │  ├─ [__UNDEFINED__29]
-   │  │  ├─ >>> [shipStaticHullName] "Spirit" <<<
+   │  │  ├─ >>> [shipStaticHullName] "Ruined Kuhani" <<<
    │  │  │  └─ >>> [] <<<
    │  │  │     ├─ []
    │  │  │     └─ []
-   │  │  ├─ >>> [shipStaticTechLevel] "Tech 0 Light Fighter" <<<
+   │  │  ├─ >>> [shipStaticTechLevel] "Tech 23 Support Freighter" <<<
    │  │  │  └─ >>> [] <<<
    │  │  │     ├─ []
    │  │  │     └─ []
@@ -1081,7 +1116,7 @@ Team: Eminence Front
    │  │  │  └─ >>> [] <<<
    │  │  │     ├─ []
    │  │  │     └─ []
-   │  │  ├─ >>> [shipStaticTopSpeed] "46" <<<
+   │  │  ├─ >>> [shipStaticTopSpeed] "254" <<<
    │  │  │  └─ >>> [] <<<
    │  │  │     ├─ []
    │  │  │     └─ []
@@ -1090,7 +1125,7 @@ Team: Eminence Front
    │  │  │  └─ >>> [] <<<
    │  │  │     ├─ []
    │  │  │     └─ []
-   │  │  ├─ >>> [shipStaticSpace] "0" <<<
+   │  │  ├─ >>> [shipStaticSpace] "8,262" <<<
    │  │  │  └─ >>> [] <<<
    │  │  │     ├─ []
    │  │  │     └─ []
@@ -1099,7 +1134,7 @@ Team: Eminence Front
    │  │  │  └─ >>> [] <<<
    │  │  │     ├─ []
    │  │  │     └─ []
-   │  │  ├─ >>> [shipStaticWeight] "1,000" <<<
+   │  │  ├─ >>> [shipStaticWeight] "11,753,276" <<<
    │  │  │  └─ >>> [] <<<
    │  │  │     ├─ []
    │  │  │     └─ []
@@ -1108,7 +1143,7 @@ Team: Eminence Front
    │  │  │  └─ >>> [] <<<
    │  │  │     ├─ []
    │  │  │     └─ []
-   │  │  ├─ >>> [shipStaticShields] "0 (0/s)" <<<
+   │  │  ├─ >>> [shipStaticShields] "2,897,583 (50/s)" <<<
    │  │  │  └─ >>> [] <<<
    │  │  │     ├─ []
    │  │  │     └─ []
@@ -1117,7 +1152,7 @@ Team: Eminence Front
    │  │  │  └─ >>> [] <<<
    │  │  │     ├─ []
    │  │  │     └─ []
-   │  │  ├─ >>> [shipStaticEnergy] "1 (10/s)" <<<
+   │  │  ├─ >>> [shipStaticEnergy] "347,767 (5,379/s)" <<<
    │  │  │  └─ >>> [] <<<
    │  │  │     ├─ []
    │  │  │     └─ []
@@ -1126,7 +1161,7 @@ Team: Eminence Front
    │  │  │  └─ >>> [] <<<
    │  │  │     ├─ []
    │  │  │     └─ []
-   │  │  ├─ >>> [shipStaticTurning] "85 deg/s" <<<
+   │  │  ├─ >>> [shipStaticTurning] "515 deg/s" <<<
    │  │  │  └─ >>> [] <<<
    │  │  │     ├─ []
    │  │  │     └─ []
@@ -1135,7 +1170,7 @@ Team: Eminence Front
    │  │  │  └─ >>> [] <<<
    │  │  │     ├─ []
    │  │  │     └─ []
-   │  │  ├─ >>> [shipStaticThrust] "29 /s^2" <<<
+   │  │  ├─ >>> [shipStaticThrust] "959 /s^2" <<<
    │  │  │  └─ >>> [] <<<
    │  │  │     ├─ []
    │  │  │     └─ []
@@ -1144,7 +1179,7 @@ Team: Eminence Front
    │  │  │  └─ >>> [] <<<
    │  │  │     ├─ []
    │  │  │     └─ []
-   │  │  ├─ >>> [shipStaticSubtype] <<<
+   │  │  ├─ >>> [shipStaticSubtype] "Fallen" <<<
    │  │  │  └─ >>> [] <<<
    │  │  │     ├─ []
    │  │  │     └─ []
@@ -1153,7 +1188,7 @@ Team: Eminence Front
    │  │  │  └─ >>> [] <<<
    │  │  │     ├─ []
    │  │  │     └─ []
-   │  │  ├─ >>> [shipStaticVis] "93" <<<
+   │  │  ├─ >>> [shipStaticVis] "1,490" <<<
    │  │  │  └─ >>> [] <<<
    │  │  │     ├─ []
    │  │  │     └─ []
@@ -1261,7 +1296,7 @@ Team: Eminence Front
    │  │  │  │  └─ >>> [] <<<
    │  │  │  │     ├─ []
    │  │  │  │     └─ []
-   │  │  │  ├─ >>> [sp_amount_skinpage] "10" <<<
+   │  │  │  ├─ >>> [sp_amount_skinpage] "13" <<<
    │  │  │  │  └─ >>> [] <<<
    │  │  │  │     ├─ []
    │  │  │  │     └─ []
@@ -1326,7 +1361,7 @@ Team: Eminence Front
    │  │     ├─ []
    │  │     ├─ >>> [__UNDEFINED__66] <<<
    │  │     │  └─ [__UNDEFINED__67]
-   │  │     ├─ >>> [characterStaticLevel] "Spartan (5618)" <<<
+   │  │     ├─ >>> [characterStaticLevel] "Supreme (6063)" <<<
    │  │     │  └─ >>> [] <<<
    │  │     │     ├─ []
    │  │     │     └─ []
@@ -1338,7 +1373,7 @@ Team: Eminence Front
    │  │     │  │  └─ >>> [] <<<
    │  │     │  │     ├─ []
    │  │     │  │     └─ []
-   │  │     │  ├─ >>> [characterStaticName] "Curse" <<<
+   │  │     │  ├─ >>> [characterStaticName] "Morphine" <<<
    │  │     │  │  └─ >>> [] <<<
    │  │     │  │     ├─ []
    │  │     │  │     └─ []
@@ -1346,7 +1381,7 @@ Team: Eminence Front
    │  │     │  │  └─ >>> [] <<<
    │  │     │  │     ├─ []
    │  │     │  │     └─ []
-   │  │     │  ├─ >>> [characterStaticSkillPoints] "97" <<<
+   │  │     │  ├─ >>> [characterStaticSkillPoints] "728" <<<
    │  │     │  │  └─ >>> [] <<<
    │  │     │  │     ├─ []
    │  │     │  │     └─ []
@@ -1354,11 +1389,11 @@ Team: Eminence Front
    │  │     │  │  └─ >>> [] <<<
    │  │     │  │     ├─ []
    │  │     │  │     └─ []
-   │  │     │  ├─ >>> [characterStaticKills] "5,099" <<<
+   │  │     │  ├─ >>> [characterStaticKills] "20,516" <<<
    │  │     │  │  └─ >>> [] <<<
    │  │     │  │     ├─ []
    │  │     │  │     └─ []
-   │  │     │  └─ >>> [skillpointdebt] <<<
+   │  │     │  └─ >>> [skillpointdebt] "Skill Point Debt: 21" <<<
    │  │     │     └─ >>> [] <<<
    │  │     │        ├─ []
    │  │     │        └─ []
@@ -1371,7 +1406,7 @@ Team: Eminence Front
    │  │        │     ├─ []
    │  │        │     └─ []
    │  │        ├─ >>> [BaseSlotsProgress] <<<
-   │  │        │  ├─ >>> [BaseSlotsLabelInfo] "0/46" <<<
+   │  │        │  ├─ >>> [BaseSlotsLabelInfo] "18/46" <<<
    │  │        │  │  └─ >>> [] <<<
    │  │        │  │     ├─ []
    │  │        │  │     └─ []
@@ -1383,7 +1418,7 @@ Team: Eminence Front
    │  │        │     └─ []
    │  │        ├─ >>> [DroneSlotsProgress] <<<
    │  │        │  ├─ [__UNDEFINED__75]
-   │  │        │  └─ >>> [DroneSlotsLabelInfo] "0/44" <<<
+   │  │        │  └─ >>> [DroneSlotsLabelInfo] "0/56" <<<
    │  │        │     └─ >>> [] <<<
    │  │        │        ├─ []
    │  │        │        └─ []
@@ -1392,7 +1427,7 @@ Team: Eminence Front
    │  │        │     ├─ []
    │  │        │     └─ []
    │  │        ├─ >>> [CombatSlaveSlotsProgress] <<<
-   │  │        │  ├─ >>> [CombatSlaveSlotsLabelInfo] "40/40" <<<
+   │  │        │  ├─ >>> [CombatSlaveSlotsLabelInfo] "0/40" <<<
    │  │        │  │  └─ >>> [] <<<
    │  │        │  │     ├─ []
    │  │        │  │     └─ []
@@ -1418,6 +1453,85 @@ Team: Eminence Front
    │  │              └─ >>> [] <<<
    │  │                 ├─ []
    │  │                 └─ []
+   │  ├─ >>> [optionsDialog] <<<
+   │  │  ├─ []
+   │  │  ├─ []
+   │  │  ├─ []
+   │  │  ├─ [__UNDEFINED__127]
+   │  │  ├─ >>> [optionsTab] "Sound|Graphics|Display|Social|Keys" <<<
+   │  │  │  ├─ [] "Sound"
+   │  │  │  ├─ [] "Graphics"
+   │  │  │  ├─ [] "Display"
+   │  │  │  ├─ [] "Social"
+   │  │  │  ├─ [] "Keys"
+   │  │  │  ├─ []
+   │  │  │  └─ []
+   │  │  ├─ [optionsButtonSwitch]
+   │  │  ├─ [optionsButtonConnect]
+   │  │  ├─ [optionsButtonExitGame]
+   │  │  ├─ [optionsButtonOK] "OK"
+   │  │  ├─ [optionsButtonApply] "Apply"
+   │  │  ├─ [optionsButtonCancel] "Cancel"
+   │  │  ├─ [optionsResetButton] "Restore Defaults"
+   │  │  ├─ [optionsButtonClose]
+   │  │  ├─ >>> [soundDialog] <<<
+   │  │  │  ├─ []
+   │  │  │  ├─ []
+   │  │  │  ├─ []
+   │  │  │  ├─ [optionsCheckUseSound] "Use Sound"
+   │  │  │  ├─ >>> [__UNDEFINED__128] "Master Volume:" <<<
+   │  │  │  │  ├─ >>> [] <<<
+   │  │  │  │  │  ├─ []
+   │  │  │  │  │  └─ []
+   │  │  │  │  ├─ >>> [optionsStaticVolume] "50" <<<
+   │  │  │  │  │  └─ >>> [] <<<
+   │  │  │  │  │     ├─ []
+   │  │  │  │  │     └─ []
+   │  │  │  │  └─ [optionsSliderVolume]
+   │  │  │  ├─ >>> [__UNDEFINED__129] "Background Music:" <<<
+   │  │  │  │  ├─ >>> [] <<<
+   │  │  │  │  │  ├─ []
+   │  │  │  │  │  └─ []
+   │  │  │  │  ├─ >>> [optionsStaticBgVolume] "50" <<<
+   │  │  │  │  │  └─ >>> [] <<<
+   │  │  │  │  │     ├─ []
+   │  │  │  │  │     └─ []
+   │  │  │  │  └─ [optionsSliderBgVolume]
+   │  │  │  ├─ >>> [__UNDEFINED__130] "FX Volume:" <<<
+   │  │  │  │  ├─ >>> [] <<<
+   │  │  │  │  │  ├─ []
+   │  │  │  │  │  └─ []
+   │  │  │  │  ├─ >>> [optionsStaticFXVolume] "50" <<<
+   │  │  │  │  │  └─ >>> [] <<<
+   │  │  │  │  │     ├─ []
+   │  │  │  │  │     └─ []
+   │  │  │  │  └─ [optionsSliderFXVolume]
+   │  │  │  ├─ >>> [__UNDEFINED__131] "UI Volume:" <<<
+   │  │  │  │  ├─ >>> [] <<<
+   │  │  │  │  │  ├─ []
+   │  │  │  │  │  └─ []
+   │  │  │  │  ├─ >>> [optionsStaticUIVolume] "50" <<<
+   │  │  │  │  │  └─ >>> [] <<<
+   │  │  │  │  │     ├─ []
+   │  │  │  │  │     └─ []
+   │  │  │  │  └─ [optionsSliderUIVolume]
+   │  │  │  └─ >>> [__UNDEFINED__132] "Tutorial Volume:" <<<
+   │  │  │     ├─ >>> [] <<<
+   │  │  │     │  ├─ []
+   │  │  │     │  └─ []
+   │  │  │     ├─ >>> [optionsStaticTUTVolume] "50" <<<
+   │  │  │     │  └─ >>> [] <<<
+   │  │  │     │     ├─ []
+   │  │  │     │     └─ []
+   │  │  │     └─ [optionsSliderTUTVolume]
+   │  │  └─ >>> [socialDialog] <<<
+   │  │     ├─ []
+   │  │     ├─ []
+   │  │     ├─ []
+   │  │     ├─ [optionsCheckOralSoap] "Swear Filter"
+   │  │     ├─ [optionsCheckIgnoreInvites] "Ignore Team/Group Invites"
+   │  │     ├─ [optionsCheckTeamMemberStatus] "Display Team Members On-Line Status"
+   │  │     └─ [optionsCheckTimestamps] "Display Timestamps on Chat Messages"
    │  ├─ >>> [PVPTradeDialog] "Trade" <<<
    │  │  ├─ []
    │  │  ├─ []
@@ -1565,687 +1679,606 @@ Team: Eminence Front
    │  │  │     └─ []
    │  │  ├─ [contentGuideWikiButton] "Learn more on the wiki"
    │  │  └─ [contentGuideCloseButton]
-   │  ├─ >>> [stationDialog] "Shop" <<<
-   │  │  ├─ []
-   │  │  ├─ []
-   │  │  ├─ []
-   │  │  ├─ [__UNDEFINED__82]
-   │  │  ├─ [__UNDEFINED__83]
-   │  │  ├─ [stationButtonUndock]
-   │  │  ├─ >>> [stationTabProperties] "General|Trade|Control|Items|Construction|Ships|Bulletin Board" <<<
-   │  │  │  ├─ [__UNDEFINED__84]
-   │  │  │  ├─ [__UNDEFINED__85]
-   │  │  │  ├─ [] "General"
-   │  │  │  ├─ [] "Trade"
-   │  │  │  ├─ [] "Control"
-   │  │  │  ├─ [] "Items"
-   │  │  │  ├─ [] "Construction"
-   │  │  │  ├─ [] "Ships"
-   │  │  │  ├─ [] "Bulletin Board"
-   │  │  │  ├─ [] "General"
-   │  │  │  ├─ [] "Trade"
-   │  │  │  ├─ [] "Storage"
-   │  │  │  ├─ [] "Ships"
-   │  │  │  ├─ [] "Bulletin Board"
-   │  │  │  ├─ [] "General"
-   │  │  │  ├─ [] "Trade"
-   │  │  │  ├─ [] "Control"
-   │  │  │  ├─ [] "Items"
-   │  │  │  ├─ [] "Construction"
-   │  │  │  ├─ [] "Ships"
-   │  │  │  ├─ [] "Bulletin Board"
-   │  │  │  ├─ []
-   │  │  │  └─ []
-   │  │  ├─ >>> [generalDialog] <<<
-   │  │  │  ├─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ >>> [generalStaticDescrip] <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [bBoardTableGlobalGeneral] "Xantra|2100731784|Check out TS's Peons Shop in TS's Peons End for all the best deals on TS's Peons Loot!|MRWallie|439810|welcome, have fun and make money !|The Howler|423403|Auuuuuuuugh|demonduo|421128|Hello World!|Voodooo|301918|The Universe Says.. Hellooo :D|" <<<
-   │  │  │  │  ├─ >>> [] <<<
-   │  │  │  │  │  ├─ []
-   │  │  │  │  │  └─ []
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [news_viewer] <<<
-   │  │  │  │  ├─ >>> [] <<<
-   │  │  │  │  │  └─ >>> [] <<<
-   │  │  │  │  │     ├─ []
-   │  │  │  │  │     └─ []
-   │  │  │  │  ├─ >>> [] <<<
-   │  │  │  │  │  └─ >>> [] <<<
-   │  │  │  │  │     ├─ []
-   │  │  │  │  │     └─ []
-   │  │  │  │  ├─ >>> [] <<<
-   │  │  │  │  │  └─ >>> [] <<<
-   │  │  │  │  │     ├─ []
-   │  │  │  │  │     └─ []
-   │  │  │  │  ├─ [] "Previous"
-   │  │  │  │  └─ [] "Next"
-   │  │  │  ├─ [generalButtonGeneral] "General"
-   │  │  │  ├─ [generalButtonNewsFeed] "News Feed"
-   │  │  │  ├─ >>> [generalTableListMissions] <<<
-   │  │  │  │  ├─ >>> [] <<<
-   │  │  │  │  │  ├─ []
-   │  │  │  │  │  └─ []
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ [generalButtonContactAgent] "Contact Agent"
-   │  │  │  ├─ [generalButtonFullService] "Buy Service"
-   │  │  │  ├─ [generalButtonRepairAll] "Repair All"
-   │  │  │  └─ [generalCheckboxAutoRepair] "Auto Repair"
-   │  │  ├─ >>> [tradeDialog] <<<
-   │  │  │  ├─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ [tradeSearch]
-   │  │  │  ├─ >>> [tradeTabGoodSel] <<<
-   │  │  │  │  ├─ []
-   │  │  │  │  └─ []
-   │  │  │  ├─ >>> [tradeTableTradeCommodities] <<<
-   │  │  │  │  ├─ >>> [] <<<
-   │  │  │  │  │  ├─ []
-   │  │  │  │  │  └─ []
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [tradeTableTradeItems] <<<
-   │  │  │  │  ├─ >>> [] <<<
-   │  │  │  │  │  ├─ []
-   │  │  │  │  │  └─ []
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ [tradeHullSpace]
-   │  │  │  ├─ [__UNDEFINED__86]
-   │  │  │  ├─ >>> [tradeHullSpace_label] "0 / 0" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [tradeHullSpaceFree_label] "0 free hull space" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ [__UNDEFINED__87]
-   │  │  │  ├─ >>> [tradeStaticCreds] "0" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ [tradeButtonUndo] "Undo"
-   │  │  │  ├─ >>> [__UNDEFINED__88] <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [__UNDEFINED__89] "Specific Quantity" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ [tradeEditQuant]
-   │  │  │  ├─ [tradeButtonTrade] "Buy"
-   │  │  │  ├─ [tradeButtonSell] "Sell"
-   │  │  │  ├─ >>> [__UNDEFINED__90] <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [__UNDEFINED__91] "Limit" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ [tradeButtonBuyMax] "Buy Max"
-   │  │  │  ├─ >>> [tradeStaticBuyMaxNum] <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ [tradeButtonSellMax] "Sell Max"
-   │  │  │  ├─ >>> [tradeStaticSellMaxNum] <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ [__UNDEFINED__92]
-   │  │  │  └─ [tradeMenuTradeOptions]
-   │  │  ├─ >>> [bBoardDialog] <<<
-   │  │  │  ├─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ [btnShowBB] "Bulletin Board"
-   │  │  │  ├─ [btnShowScores] "Top Scores"
-   │  │  │  ├─ [btnShowDgnScores] "Rift Scores"
-   │  │  │  ├─ [generalImageBmDom]
-   │  │  │  ├─ >>> [generalStaticDomStatus] "The universe has not reached a level of civilzation necessary for an emperor to rule." <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [bboardTableInfluence] <<<
-   │  │  │  │  ├─ >>> [] <<<
-   │  │  │  │  │  ├─ []
-   │  │  │  │  │  └─ []
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ [bBoardButtonAddGlobal] "Add Message"
-   │  │  │  ├─ >>> [bBoardTableGlobal] "Xantra|2100731784|Check out TS's Peons Shop in TS's Peons End for all the best deals on TS's Peons Loot!|MRWallie|439810|welcome, have fun and make money !|The Howler|423403|Auuuuuuuugh|demonduo|421128|Hello World!|Voodooo|301918|The Universe Says.. Hellooo :D|" <<<
-   │  │  │  │  ├─ >>> [] <<<
-   │  │  │  │  │  ├─ []
-   │  │  │  │  │  └─ []
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ [bBoardButtonMoreTopTeams] "More Teams"
-   │  │  │  ├─ >>> [bBoardTableTopTeams] "Traders|678|Eminence Front|651|Star Revolution X|572|Deep Space Federation|420|The Forgotten Colonies|282|Aidelon|271|" <<<
-   │  │  │  │  ├─ >>> [] <<<
-   │  │  │  │  │  ├─ []
-   │  │  │  │  │  └─ []
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [bBoardStaticTeamInfo] <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [bBoardTableTopPlayers] "adum-like|Destroyer Of Worlds|Eminence Front|adum-like|iArcea|Eminence Front|adum-like|The Howler|Eminence Front|adum-like|Zena|Eminence Front|adum-like|Spirit of the Healer|Star Revolution X|" <<<
-   │  │  │  │  ├─ >>> [] <<<
-   │  │  │  │  │  ├─ []
-   │  │  │  │  │  └─ []
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ [bBoardButtonMoreTop] "More Players"
-   │  │  │  └─ >>> [bBoardTableTopDGSquads] "1.6|Ancalagon the Black|ZeviorZoom (Speed Demon Class)|3|Apex Fleet Leader|doktor k (Engineer Class), BlackZZ (Fleet Commander Class), splint (Fleet Commander Class), Ghost of Creus (Fleet Commander Class), Nekro Virus (Engineer Class), Jon Roy (Berserker Class), mockernut (Fleet Commander Class), steel dragon (Fleet Commander Class), KingOfTheEast (Gunner Class)|2.3|Apex Fleet Leader|The Howler (Berserker Class)|1.5|Apex Fleet Leader|Vortex (Berserker Class)|1.2|Apex Fleet Leader|ZeviorZoom (Speed Demon Class)|1.1|Apex Fleet Leader|Best Waifu Emilia (Speed Demon Class)|3|Artillery Fleet Leader|splint (Fleet Commander Class), BlackZZ (Fleet Commander Class), Jon Roy (Berserker Class), Ghost of Creus (Fleet Commander Class), doktor k (Engineer Class), KingOfTheEast (Gunner Class), steel dragon (Fleet Commander Class), Nekro Virus (Engineer Class), mockernut (Fleet Commander Class)|2.3|Artillery Fleet Leader|The Howler (Berserker Class)|1.8|Artillery Fleet Leader|ZeviorZoom (Speed Demon Class)|1.5|Artillery Fleet Leader|Vortex (Berserker Class)|1.1|Artillery Fleet Leader|Best Waifu Emilia (Speed Demon Class)|3|Brawler Fleet Leader|doktor k (Engineer Class), splint (Fleet Commander Class), Ghost of Creus (Fleet Commander Class), Jon Roy (Berserker Class), Nekro Virus (Engineer Class), steel dragon (Fleet Commander Class), KingOfTheEast (Gunner Class), mockernut (Fleet Commander Class), BlackZZ (Fleet Commander Class)|2.8|Brawler Fleet Leader|The Howler (Berserker Class)|1.8|Brawler Fleet Leader|ZeviorZoom (Speed Demon Class)|2.6|Demented Delquad|Anti Matter (Ranger Class)|2.31|Demented Delquad|Red Nightfury (Berserker Class)|2.3|Demented Delquad|The Howler (Berserker Class)|1.4|Demented Delquad|Zooz (Speed Demon Class), Civicwiththeloudexhaust (Shield Monkey Class)|1.4|Demented Delquad|ZeviorZoom (Speed Demon Class)|4|Emperor Sharahn Rhak'kai IV|Buggy123 (Engineer Class)|3|Emperor Sharahn Rhak'kai IV|OG Snooks (Fleet Commander Class)|3|Emperor Sharahn Rhak'kai IV|Aces Wild (Shield Monkey Class)|2.3|Emperor Sharahn Rhak'kai IV|Ares - God Of War (Fleet Commander Class)|2.3|Emperor Sharahn Rhak'kai IV|Ethereal beta (Engineer Class)|2.6|Fading Minelayer|Anti Matter (Ranger Class)|1.7|Fading Minelayer|Punny Guy (Ranger Class)|1.7|Fading Minelayer|Zooz (Speed Demon Class), Civicwiththeloudexhaust (Shield Monkey Class)|1.51|Fading Minelayer|code1 (Seer Class)|1.3|Fading Minelayer|The Howler (Berserker Class)|2.6|Fallen Kuhani|Anti Matter (Ranger Class)|2.3|Fallen Kuhani|The Howler (Berserker Class)|1.1|Fallen Kuhani|ZeviorZoom (Speed Demon Class)|2.6|Haraka Station|Anti Matter (Ranger Class)|2.51|Haraka Station|Red Nightfury (Berserker Class)|2.3|Haraka Station|The Howler (Berserker Class)|1.51|Haraka Station|code1 (Seer Class)|1.1|Haraka Station|ZeviorZoom (Speed Demon Class)|5|High Vizir Rakhnis Grahad'rhi|iTooTall (Engineer Class), thorskin (Speed Demon Class)|4|High Vizir Rakhnis Grahad'rhi|Buggy123 (Engineer Class)|4|High Vizir Rakhnis Grahad'rhi|ZeviorZoom (Speed Demon Class)|3.7|High Vizir Rakhnis Grahad'rhi|Ethereal beta (Engineer Class)|3|High Vizir Rakhnis Grahad'rhi|Aces Wild (Shield Monkey Class)|4.3|King Rathos Rhak'kai|iTooTall (Engineer Class), thorskin (Speed Demon Class)|4|King Rathos Rhak'kai|Buggy123 (Engineer Class)|3|King Rathos Rhak'kai|Aces Wild (Shield Monkey Class)|3|King Rathos Rhak'kai|Ethereal beta (Engineer Class)|2.3|King Rathos Rhak'kai|Ares - God Of War (Fleet Commander Class)|1.1|Matriarch Aurora|Anti Matter (Ranger Class)|5.3|Prince Ar'hath Rhak'kai|Ethereal beta (Engineer Class)|5|Prince Ar'hath Rhak'kai|thorskin (Speed Demon Class), iTooTall (Engineer Class)|4.9|Prince Ar'hath Rhak'kai|ZeviorZoom (Speed Demon Class)|4|Prince Ar'hath Rhak'kai|Buggy123 (Engineer Class)|3.1|Prince Ar'hath Rhak'kai|Demented Awiiz (Seer Class)|5|Princess Takhagha Rhak'kai|iTooTall (Engineer Class), thorskin (Speed Demon Class)|4|Princess Takhagha Rhak'kai|Buggy123 (Engineer Class)|3.9|Princess Takhagha Rhak'kai|Ethereal beta (Engineer Class)|3|Princess Takhagha Rhak'kai|Aces Wild (Shield Monkey Class)|2.3|Princess Takhagha Rhak'kai|Ares - God Of War (Fleet Commander Class)|3|Protection Fleet Leader|BlackZZ (Fleet Commander Class), splint (Fleet Commander Class), Ghost of Creus (Fleet Commander Class), Jon Roy (Berserker Class), doktor k (Engineer Class), KingOfTheEast (Gunner Class), mockernut (Fleet Commander Class), steel dragon (Fleet Commander Class), Nekro Virus (Engineer Class)|2.3|Protection Fleet Leader|The Howler (Berserker Class)|1.2|Protection Fleet Leader|ZeviorZoom (Speed Demon Class)|1.1|Protection Fleet Leader|Best Waifu Emilia (Speed Demon Class)|3|Rear Brawler Fleet Leader|BlackZZ (Fleet Commander Class), splint (Fleet Commander Class), doktor k (Engineer Class), Ghost of Creus (Fleet Commander Class), Jon Roy (Berserker Class), Nekro Virus (Engineer Class), mockernut (Fleet Commander Class), steel dragon (Fleet Commander Class), KingOfTheEast (Gunner Class)|2.3|Rear Brawler Fleet Leader|The Howler (Berserker Class)|1.7|Rear Brawler Fleet Leader|ZeviorZoom (Speed Demon Class)|1.5|Rear Brawler Fleet Leader|Vortex (Berserker Class)|1.1|Rear Brawler Fleet Leader|Best Waifu Emilia (Speed Demon Class)|2|Twisted Dragon Eye|Jon Roy (Berserker Class), Ghost of Creus (Fleet Commander Class), splint (Fleet Commander Class), BlackZZ (Fleet Commander Class), doktor k (Engineer Class), KingOfTheEast (Gunner Class), mockernut (Fleet Commander Class), steel dragon (Fleet Commander Class), Nekro Virus (Engineer Class)|2|Twisted Fate of Death|Jon Roy (Berserker Class), Ghost of Creus (Fleet Commander Class), Nekro Virus (Engineer Class), steel dragon (Fleet Commander Class), mockernut (Fleet Commander Class), KingOfTheEast (Gunner Class), doktor k (Engineer Class), splint (Fleet Commander Class), BlackZZ (Fleet Commander Class)|2|Twisted Nikola|doktor k (Engineer Class), Ghost of Creus (Fleet Commander Class), splint (Fleet Commander Class), Jon Roy (Berserker Class), BlackZZ (Fleet Commander Class), KingOfTheEast (Gunner Class), Nekro Virus (Engineer Class), steel dragon (Fleet Commander Class), mockernut (Fleet Commander Class)|3|Zenith Fleet Leader|doktor k (Engineer Class), BlackZZ (Fleet Commander Class), splint (Fleet Commander Class), Ghost of Creus (Fleet Commander Class), Jon Roy (Berserker Class), steel dragon (Fleet Commander Class), Nekro Virus (Engineer Class), KingOfTheEast (Gunner Class)|2.3|Zenith Fleet Leader|The Howler (Berserker Class)|1.2|Zenith Fleet Leader|ZeviorZoom (Speed Demon Class)|" <<<
-   │  │  │     ├─ >>> [] <<<
-   │  │  │     │  ├─ []
-   │  │  │     │  └─ []
-   │  │  │     └─ >>> [] <<<
-   │  │  │        ├─ []
-   │  │  │        └─ []
-   │  │  ├─ >>> [skillzDialog] <<<
-   │  │  │  ├─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ [neuroBGimage]
-   │  │  │  ├─ >>> [skillzTableSkill] <<<
-   │  │  │  │  ├─ >>> [] <<<
-   │  │  │  │  │  ├─ []
-   │  │  │  │  │  └─ []
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [__UNDEFINED__95] "Available points:" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [skillzStaticSkillPoints] "0" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [skillzStaticSkillDesc] <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [__UNDEFINED__96] "Train your neurons." <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  └─ [skillzButtonAcquire] "Acquire Skill"
-   │  │  ├─ >>> [untrainDialog] <<<
-   │  │  │  ├─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ >>> [untrainStaticTotal] "__" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [untrainStaticDocStoryNeural] "..." <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ [untrainButtonOK] "Show Options"
-   │  │  │  ├─ [untrainButtonOK_all] "Reset All Skills"
-   │  │  │  ├─ [untrainButtonOK_class] "Reset Class Skills"
-   │  │  │  ├─ [untrainButtonOK_advclass] "Reset Adv. Subskills"
-   │  │  │  ├─ [untrainButtonOK_host] "Reset Hostility Skills"
-   │  │  │  └─ [untrainButtonOK_contres] "Reset Control Skills"
-   │  │  ├─ >>> [constructionDialog] <<<
-   │  │  │  ├─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ >>> [__UNDEFINED__97] "Put your workers to work, and let's fix this place up" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [constructionTableConstructProjects] <<<
-   │  │  │  │  ├─ >>> [] <<<
-   │  │  │  │  │  ├─ []
-   │  │  │  │  │  └─ []
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [staticConstructionSpeedBonus] <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ [constructionButtonPause] "Pause"
-   │  │  │  ├─ [constructionButtonCancel] "Cancel"
-   │  │  │  ├─ [constructionTableBlueprintsSearch]
-   │  │  │  └─ >>> [constructionTableBlueprints] <<<
-   │  │  │     ├─ >>> [] <<<
-   │  │  │     │  ├─ []
-   │  │  │     │  └─ []
-   │  │  │     └─ >>> [] <<<
-   │  │  │        ├─ []
-   │  │  │        └─ []
-   │  │  ├─ >>> [controlDialog] <<<
-   │  │  │  ├─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ [__UNDEFINED__98]
-   │  │  │  ├─ >>> [__UNDEFINED__99] "Credits:" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [controlStaticCreds] "736,921,146,105" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ [__UNDEFINED__100]
-   │  │  │  ├─ >>> [__UNDEFINED__101] "Tech:" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [controlStaticTech] "20" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ [__UNDEFINED__102]
-   │  │  │  ├─ >>> [__UNDEFINED__103] "Owner:" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [controlStaticOwner] "Morphine" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ [controlButtonSetName] "Set Name"
-   │  │  │  ├─ [controlButtonAddTradeGood] "Trade Goods"
-   │  │  │  ├─ [controlButtonSetDescription] "Set Description"
-   │  │  │  ├─ [controlButtonTeamBase] "Toggle Team"
-   │  │  │  ├─ [controlButtonTransferFromBase] "Take Credits"
-   │  │  │  ├─ [controlButtonMoneyToBase] "Give Credits"
-   │  │  │  ├─ >>> [userbaseShieldProgress] <<<
-   │  │  │  │  ├─ [__UNDEFINED__104]
-   │  │  │  │  ├─ >>> [controlStaticShields] "39.91m / 39.91m" <<<
-   │  │  │  │  │  └─ >>> [] <<<
-   │  │  │  │  │     ├─ []
-   │  │  │  │  │     └─ []
-   │  │  │  │  └─ >>> [controlStaticShieldsSPS] "0 sps" <<<
-   │  │  │  │     └─ >>> [] <<<
-   │  │  │  │        ├─ []
-   │  │  │  │        └─ []
-   │  │  │  ├─ >>> [userbaseJuiceProgress] <<<
-   │  │  │  │  ├─ [__UNDEFINED__105]
-   │  │  │  │  ├─ >>> [controlStaticJuice] "1.07m / 1.07m" <<<
-   │  │  │  │  │  └─ >>> [] <<<
-   │  │  │  │  │     ├─ []
-   │  │  │  │  │     └─ []
-   │  │  │  │  └─ >>> [controlStaticJuiceEPS] "53,685 eps" <<<
-   │  │  │  │     └─ >>> [] <<<
-   │  │  │  │        ├─ []
-   │  │  │  │        └─ []
-   │  │  │  ├─ >>> [userbaseWorkforceProgress] <<<
-   │  │  │  │  ├─ [__UNDEFINED__106]
-   │  │  │  │  ├─ >>> [controlStaticWorkforce] "61 / 625" <<<
-   │  │  │  │  │  └─ >>> [] <<<
-   │  │  │  │  │     ├─ []
-   │  │  │  │  │     └─ []
-   │  │  │  │  └─ >>> [controlStaticWorkforceFree] "564 free" <<<
-   │  │  │  │     └─ >>> [] <<<
-   │  │  │  │        ├─ []
-   │  │  │  │        └─ []
-   │  │  │  ├─ >>> [userbaseInternalSpaceProgress] <<<
-   │  │  │  │  ├─ [__UNDEFINED__107]
-   │  │  │  │  ├─ >>> [controlStaticInternalSpace] "2.41m / 12.46m" <<<
-   │  │  │  │  │  └─ >>> [] <<<
-   │  │  │  │  │     ├─ []
-   │  │  │  │  │     └─ []
-   │  │  │  │  └─ >>> [controlStaticInternalSpaceFree] "10.04m free" <<<
-   │  │  │  │     └─ >>> [] <<<
-   │  │  │  │        ├─ []
-   │  │  │  │        └─ []
-   │  │  │  ├─ >>> [__UNDEFINED__108] "Docking Privileges" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [controlComboDockingPrivs] "Me|Director|Councillor|Officer|Operator|Soldier|Peon|Anyone" <<<
-   │  │  │  │  ├─ []
-   │  │  │  │  └─ >>> [] "Anyone" <<<
-   │  │  │  │     └─ >>> [] <<<
-   │  │  │  │        ├─ []
-   │  │  │  │        └─ []
-   │  │  │  ├─ >>> [__UNDEFINED__109] "Construction Privileges" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [controlComboConstructPrivs] "Me|Director|Councillor|Officer|Operator|Soldier|Peon" <<<
-   │  │  │  │  ├─ []
-   │  │  │  │  └─ >>> [] "Peon" <<<
-   │  │  │  │     └─ >>> [] <<<
-   │  │  │  │        ├─ []
-   │  │  │  │        └─ []
-   │  │  │  ├─ >>> [__UNDEFINED__110] "Management Privileges" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [controlComboManagePrivs] "Me|Director|Councillor|Officer|Operator|Soldier|Peon" <<<
-   │  │  │  │  ├─ []
-   │  │  │  │  └─ >>> [] "Me" <<<
-   │  │  │  │     └─ >>> [] <<<
-   │  │  │  │        ├─ []
-   │  │  │  │        └─ []
-   │  │  │  └─ >>> [controlTableBaseLog] "00:02|Docked: Fruity as a Nut Cake   |00:02|Global MarketPlace representative passed by...   |00:06|Undocked: Greencar   |00:11|Morphine transferred 230 Bindomite to base    |00:13|Docked: Greencar   |00:16|Docked: Morphine   |00:16|Docked: Morphine   |00:29|Undocked: Morphine   |00:31|Undocked: Slaying Scratch my paint and die   |00:31|Undocked: BlackandWhite   |00:34|Docked: BlackandWhite   |00:37|Docked: Slaying Scratch my paint and die   |00:39|Undocked: Arch Monkey   |00:43|Undocked: Stress Cadet   |00:45|Docked: Arch Monkey   |00:46|Docked: Stress Cadet   |00:51|Undocked: Magger   |00:57|Docked: Magger   |01:13|Undocked: Reprobate Border   |01:16|Undocked: Scratch my paint and die   |01:17|Docked: Reprobate Border   |01:19|Undocked: Haulin Harry   |01:23|Docked: Scratch my paint and die   |05:45|Undocked: Maeilye   |05:46|Sold 1 unit of Ambush Crate for 98,999,999 to Maeilye   |05:53|Docked: Maeilye   |14:33|Global MarketPlace representative passed by...   |29:05|Global MarketPlace representative passed by...   |43:36|Global MarketPlace representative passed by...   |46:06|Undocked: haweewee   |46:08|Sold 1 unit of Nathaniel's Emblem for 214,999,999 to haweewee   |46:19|Docked: haweewee   |52:30|Undocked: Maeilye   |52:44|Sold 1 unit of Ambush Crate for 98,999,999 to Maeilye   |53:06|Docked: Maeilye   |58:07|Global MarketPlace representative passed by...   |72:38|Global MarketPlace representative passed by...   |87:07|Global MarketPlace representative passed by...   |101:37|Global MarketPlace representative passed by...   |104:21|Sold 1 unit of Undead Metal Miners for 2,949,999,999 to Eia   |122:07|Sold 5 units of Aku KoQuii Augmenter for 59,999,995 to haweewee   |131:02|Sold 1 unit of Minor Speed Augmenter for 13,199,999 to Admiral General Aladeen   |131:04|Sold 1 unit of Minor Speed Augmenter for 13,199,999 to Admiral General Aladeen   |131:04|Sold 1 unit of Minor Speed Augmenter for 13,199,999 to Admiral General Aladeen   |131:05|Sold 1 unit of Minor Speed Augmenter for 13,199,999 to Admiral General Aladeen   |131:06|Sold 1 unit of Minor Speed Augmenter for 13,199,999 to Admiral General Aladeen   |131:06|Sold 1 unit of Minor Speed Augmenter for 13,199,999 to Admiral General Aladeen   |131:07|Sold 1 unit of Minor Speed Augmenter for 13,199,999 to Admiral General Aladeen   |205:40|Sold 1 unit of Takhagha's Rosettes for 1,499,999,999 to haweewee   |246:06|Sold 1 unit of Absolution Blueprint for 59,999,999 to Wolf Hound   |249:27|Sold 1 unit of Vicar Blueprint for 499,999,999 to Wolf Hound   |259:30|Sold 41 units of Bindomite for 123,000,000,000 to Ares - God Of War   |334:10|Sold 1 unit of Bindomite for 3,000,000,000 to Flameone   |337:20|Sold 6 units of Compact Basic Colony Blueprint for 5,939,999,994 to KennyJ   |345:52|Sold 181 units of Bindomite for 543,000,000,000 to Ares - God Of War   |355:33|Sold 4 units of Rovert Nanobotics Facility Blueprint for 199,999,996 to Eia   |384:53|Sold 2 units of Sup. Traction Augmenter for 65,999,998 to haweewee   |386:17|haweewee sold base 1 unit of Minor Firing Augmenter for 1   |386:17|haweewee sold base 1 unit of Basic Recovery Augmenter for 1   |386:17|haweewee sold base 1 unit of Minor Stealth Augmenter for 1   |387:36|Sold 1 unit of Spacy Sup. Damage Augmenter for 109,999,999 to haweewee   |405:22|Sold 40 units of Minor Capacity Augmenter for 659,999,960 to Admiral Lunarion   |405:50|Sold 12 units of Basic Resistance Augmenter for 809,999,988 to Admiral Lunarion   |605:49|Morphine transferred 121 Bindomite to base    |714:34|Sold 1 unit of Tardis Station Extension Blueprint for 499,999,998 to vassal   |749:54|Sold 4 units of Basic Radar Augmenter for 266,399,996 to Nurse Joy   |750:01|Sold 1 unit of Basic Shield Augmenter for 287,999,999 to Nurse Joy   |750:02|Sold 1 unit of Basic Shield Augmenter for 287,999,999 to Nurse Joy   |750:25|Sold 1 unit of Basic Range Augmenter for 137,499,999 to Nurse Joy   |923:22|Morphine transferred 5 Energon Ball out of base    |931:31|Morphine transferred 1 Celestial Trebuchet to base    |931:31|Morphine transferred 1 Empyreal Vault* to base    |931:31|Morphine transferred 1 Empyreal Star Hanger to base    |931:31|Morphine transferred 1 Empyreal Launch Bay to base    |931:31|Morphine transferred 1 Empyreal Extracting Cannon to base    |931:31|Morphine transferred 1 Empyreal Plating to base    |931:31|Morphine transferred 1 Empyreal Drone to base    |931:31|Morphine transferred 1 Celestial Tinkering Drone Controller to base    |931:31|Morphine transferred 1 Empyreal Solar Pulse to base    |931:31|Morphine transferred 2 Empyreal Analemma Augmenter to base    |931:31|Morphine transferred 1 Empyreal Dual Capacitor* to base    |931:31|Morphine transferred 1 Empyreal Churn to base    |931:31|Morphine transferred 1 Empyreal Dual Capacitor* to base    |1032:51|Morphine removed Microchips from the vending list   |1068:48|Morphine updating price on Bindomite, buy for: 1, sell for: 3,000,000,000   |1068:51|Morphine updating price on Bindomite, buy for: 1, sell for: 30,000,000,000   |1069:13|Morphine vending Vis, buy for: 1, sell for: 1,899,999   |1069:13|Morphine vending Quantumum, buy for: 1, sell for: 9,999,999   |1069:13|Morphine vending Energon, buy for: 1, sell for: 7,999,999   |1069:13|Morphine vending Dark Matter, buy for: 1, sell for: 4,509,998   |1069:13|Morphine vending Ablution Crystals, buy for: 1, sell for: 19,999,999   |1069:13|Morphine vending Traginium, buy for: 1, sell for: 21,999,999   |1069:13|Morphine vending Dementium Fragments, buy for: 1, sell for: 800,000,000   |1069:13|Morphine vending Dementium, buy for: 1, sell for: 1,000,000,000   |1069:13|Morphine vending Adamantium Reinforced Girders, buy for: 1, sell for: 88,769,999   |1069:13|Morphine vending Fusion Cells, buy for: 1, sell for: 59,642   |1069:13|Morphine vending Sentient Chatbots, buy for: 1, sell for: 33,862   |1069:13|Morphine vending Fine Space Whisky, buy for: 1, sell for: 44,784   |1139:29|Morphine changed docking permissions   |1139:32|Morphine changed construction permissions   |1139:36|Morphine changed name to Shop   |" <<<
-   │  │  │     ├─ >>> [] <<<
-   │  │  │     │  ├─ []
-   │  │  │     │  └─ []
-   │  │  │     └─ >>> [] <<<
-   │  │  │        ├─ []
-   │  │  │        └─ []
-   │  │  ├─ >>> [colonyDialog] <<<
-   │  │  │  ├─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ [__UNDEFINED__111]
-   │  │  │  ├─ >>> [__UNDEFINED__112] "Colony:" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [colonyStaticPlanetName] "Planet Name" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [__UNDEFINED__113] "Population:" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [colonyStaticPopulation] "0" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [__UNDEFINED__114] "Suitability:" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [colonyStaticSuitability] "0" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [__UNDEFINED__115] "Rations:" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [colonyStaticRations] "0" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [__UNDEFINED__116] "Age:" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [colonyStaticAge] "0" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [togglecolonytradingtext] "Population:" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ [controlButtonColony] "Toggle"
-   │  │  │  ├─ >>> [colonyTableDemand] <<<
-   │  │  │  │  ├─ >>> [] <<<
-   │  │  │  │  │  ├─ []
-   │  │  │  │  │  └─ []
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [__UNDEFINED__117] "Colony will buy and sell from your trade bay at your price. The difference between your's and the colony's value determines the number of goods traded." <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  └─ [colonyTablecontext]
-   │  │  ├─ >>> [tslDialog] <<<
-   │  │  │  ├─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ >>> [tslDialogTransfer] <<<
-   │  │  │  │  ├─ []
-   │  │  │  │  ├─ []
-   │  │  │  │  ├─ []
-   │  │  │  │  ├─ >>> [tslStaticDescription] "The Storage Locker isn't currently attached to this base. In order to transfer it to this new base a transfer fee is required that is computed based on the storage properties (capacity/levels/money/etc). Please note that the Storage Locker is shared across all characters of the same account." <<<
-   │  │  │  │  │  └─ >>> [] <<<
-   │  │  │  │  │     ├─ []
-   │  │  │  │  │     └─ []
-   │  │  │  │  ├─ >>> [tslStaticTransferCost] "Transfer Cost: 0" <<<
-   │  │  │  │  │  └─ >>> [] <<<
-   │  │  │  │  │     ├─ []
-   │  │  │  │  │     └─ []
-   │  │  │  │  ├─ >>> [tslStaticInfo] "Credits: 0
-Storage Capacity: 0
+   │  └─ >>> [stationDialog] "Lindres" <<<
+   │     ├─ []
+   │     ├─ []
+   │     ├─ []
+   │     ├─ [__UNDEFINED__82]
+   │     ├─ [__UNDEFINED__83]
+   │     ├─ [stationButtonUndock]
+   │     ├─ >>> [stationTabProperties] "General|Trade|Storage|Ships|Bulletin Board" <<<
+   │     │  ├─ [__UNDEFINED__84]
+   │     │  ├─ [__UNDEFINED__85]
+   │     │  ├─ [] "General"
+   │     │  ├─ [] "Trade"
+   │     │  ├─ [] "Storage"
+   │     │  ├─ [] "Ships"
+   │     │  ├─ [] "Bulletin Board"
+   │     │  ├─ []
+   │     │  └─ []
+   │     ├─ >>> [generalDialog] <<<
+   │     │  ├─ []
+   │     │  ├─ []
+   │     │  ├─ []
+   │     │  ├─ >>> [generalStaticDescrip] <<<
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ >>> [bBoardTableGlobalGeneral] "Xantra|751090903|Check out TS's Peons Shop in TS's Peons End for all the best deals on TS's Peons Loot!|MRWallie|157248|welcome, have fun and make money !|The Howler|151381|Auuuuuuuugh|demonduo|150568|Hello World!|Voodooo|107946|The Universe Says.. Hellooo :D|Wolf Hound|4043|the map is a lie. the cake knows.|" <<<
+   │     │  │  ├─ >>> [] <<<
+   │     │  │  │  ├─ []
+   │     │  │  │  └─ []
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ >>> [news_viewer] <<<
+   │     │  │  ├─ >>> [] <<<
+   │     │  │  │  └─ >>> [] <<<
+   │     │  │  │     ├─ []
+   │     │  │  │     └─ []
+   │     │  │  ├─ >>> [] <<<
+   │     │  │  │  └─ >>> [] <<<
+   │     │  │  │     ├─ []
+   │     │  │  │     └─ []
+   │     │  │  ├─ >>> [] <<<
+   │     │  │  │  └─ >>> [] <<<
+   │     │  │  │     ├─ []
+   │     │  │  │     └─ []
+   │     │  │  ├─ [] "Previous"
+   │     │  │  └─ [] "Next"
+   │     │  ├─ [generalButtonGeneral] "General"
+   │     │  ├─ [generalButtonNewsFeed] "News Feed"
+   │     │  ├─ >>> [generalTableListMissions] <<<
+   │     │  │  ├─ >>> [] <<<
+   │     │  │  │  ├─ []
+   │     │  │  │  └─ []
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ [generalButtonContactAgent] "Contact Agent"
+   │     │  ├─ [generalButtonFullService] "Buy Service"
+   │     │  ├─ [generalButtonRepairAll] "Repair All"
+   │     │  └─ [generalCheckboxAutoRepair] "Auto Repair"
+   │     ├─ >>> [tradeDialog] <<<
+   │     │  ├─ []
+   │     │  ├─ []
+   │     │  ├─ []
+   │     │  ├─ [tradeSearch]
+   │     │  ├─ >>> [tradeTabGoodSel] <<<
+   │     │  │  ├─ []
+   │     │  │  └─ []
+   │     │  ├─ >>> [tradeTableTradeCommodities] <<<
+   │     │  │  ├─ >>> [] <<<
+   │     │  │  │  ├─ []
+   │     │  │  │  └─ []
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ >>> [tradeTableTradeItems] <<<
+   │     │  │  ├─ >>> [] <<<
+   │     │  │  │  ├─ []
+   │     │  │  │  └─ []
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ [tradeHullSpace]
+   │     │  ├─ [__UNDEFINED__86]
+   │     │  ├─ >>> [tradeHullSpace_label] "7,542 / 8,262" <<<
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ >>> [tradeHullSpaceFree_label] "720 free hull space" <<<
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ [__UNDEFINED__87]
+   │     │  ├─ >>> [tradeStaticCreds] "0" <<<
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ [tradeButtonUndo] "Undo"
+   │     │  ├─ >>> [__UNDEFINED__88] <<<
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ >>> [__UNDEFINED__89] "Specific Quantity" <<<
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ [tradeEditQuant]
+   │     │  ├─ [tradeButtonTrade] "Buy"
+   │     │  ├─ [tradeButtonSell] "Sell"
+   │     │  ├─ >>> [__UNDEFINED__90] <<<
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ >>> [__UNDEFINED__91] "Limit" <<<
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ [tradeButtonBuyMax] "Buy Max"
+   │     │  ├─ >>> [tradeStaticBuyMaxNum] <<<
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ [tradeButtonSellMax] "Sell Max"
+   │     │  ├─ >>> [tradeStaticSellMaxNum] <<<
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ [__UNDEFINED__92]
+   │     │  └─ [tradeMenuTradeOptions]
+   │     ├─ >>> [shipsDialog] <<<
+   │     │  ├─ []
+   │     │  ├─ []
+   │     │  ├─ []
+   │     │  ├─ [generalButtonViewSkins] "Barf's Paint and Bodyworks"
+   │     │  ├─ >>> [__UNDEFINED__93] "Choose between ships you own in this space station" <<<
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ [shipsTableSearch]
+   │     │  ├─ >>> [shipsTableShipList] <<<
+   │     │  │  ├─ >>> [] <<<
+   │     │  │  │  ├─ []
+   │     │  │  │  └─ []
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ [shipsMenuOptions*]
+   │     │  ├─ >>> [__UNDEFINED__94] "Current Ship:" <<<
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ >>> [shipsStaticCurShip] "Ruined Kuhani" <<<
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ [shipsButtonSellShip] "Sell Ship..."
+   │     │  ├─ [shipsButtonSellShipContent] "Sell Ship Contents"
+   │     │  ├─ [generalButtonRepairAllShipsDialog] "Repair Active"
+   │     │  └─ [shipsButtonUpgradeShip] "Upgrade or Buy Ship"
+   │     ├─ >>> [bBoardDialog] <<<
+   │     │  ├─ []
+   │     │  ├─ []
+   │     │  ├─ []
+   │     │  ├─ [btnShowBB] "Bulletin Board"
+   │     │  ├─ [btnShowScores] "Top Scores"
+   │     │  ├─ [btnShowDgnScores] "Rift Scores"
+   │     │  ├─ [generalImageBmDom]
+   │     │  ├─ >>> [generalStaticDomStatus] "The Halls of the Imperial Senate will open soon! Prepare yourself to compete in the ultimate battlefield to take the throne!" <<<
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ >>> [bboardTableInfluence] <<<
+   │     │  │  ├─ >>> [] <<<
+   │     │  │  │  ├─ []
+   │     │  │  │  └─ []
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ [bBoardButtonAddGlobal] "Add Message"
+   │     │  ├─ >>> [bBoardTableGlobal] "Xantra|751090903|Check out TS's Peons Shop in TS's Peons End for all the best deals on TS's Peons Loot!|MRWallie|157248|welcome, have fun and make money !|The Howler|151381|Auuuuuuuugh|demonduo|150568|Hello World!|Voodooo|107946|The Universe Says.. Hellooo :D|Wolf Hound|4043|the map is a lie. the cake knows.|" <<<
+   │     │  │  ├─ >>> [] <<<
+   │     │  │  │  ├─ []
+   │     │  │  │  └─ []
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ [bBoardButtonMoreTopTeams] "More Teams"
+   │     │  ├─ >>> [bBoardTableTopTeams] "Eminence Front|756|Traders|640|Star Revolution X|548|Deep Space Federation|309|The Forgotten Colonies|279|Northern Lights|245|" <<<
+   │     │  │  ├─ >>> [] <<<
+   │     │  │  │  ├─ []
+   │     │  │  │  └─ []
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ >>> [bBoardStaticTeamInfo] <<<
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ >>> [bBoardTableTopPlayers] "adum-like|Destroyer Of Worlds|Eminence Front|adum-like|iArcea|Eminence Front|adum-like|The Howler|Eminence Front|adum-like|Zena|Eminence Front|adum-like|Spirit of the Healer|Star Revolution X|" <<<
+   │     │  │  ├─ >>> [] <<<
+   │     │  │  │  ├─ []
+   │     │  │  │  └─ []
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ [bBoardButtonMoreTop] "More Players"
+   │     │  └─ >>> [bBoardTableTopDGSquads] "1.6|Ancalagon the Black|ZeviorZoom (Speed Demon Class)|3|Apex Fleet Leader|doktor k (Engineer Class), BlackZZ (Fleet Commander Class), splint (Fleet Commander Class), Ghost of Creus (Fleet Commander Class), Nekro Virus (Engineer Class), Jon Roy (Berserker Class), mockernut (Fleet Commander Class), steel dragon (Fleet Commander Class), KingOfTheEast (Gunner Class)|2.3|Apex Fleet Leader|The Howler (Berserker Class)|1.7|Apex Fleet Leader|Malystryx (Berserker Class)|1.5|Apex Fleet Leader|Vortex (Berserker Class)|1.5|Apex Fleet Leader|Punny Guy (Ranger Class)|3|Artillery Fleet Leader|splint (Fleet Commander Class), BlackZZ (Fleet Commander Class), Jon Roy (Berserker Class), Ghost of Creus (Fleet Commander Class), doktor k (Engineer Class), KingOfTheEast (Gunner Class), steel dragon (Fleet Commander Class), Nekro Virus (Engineer Class), mockernut (Fleet Commander Class)|2.3|Artillery Fleet Leader|The Howler (Berserker Class)|1.8|Artillery Fleet Leader|ZeviorZoom (Speed Demon Class)|1.5|Artillery Fleet Leader|Vortex (Berserker Class)|1.1|Artillery Fleet Leader|Best Waifu Emilia (Speed Demon Class)|3|Brawler Fleet Leader|doktor k (Engineer Class), splint (Fleet Commander Class), Ghost of Creus (Fleet Commander Class), Jon Roy (Berserker Class), Nekro Virus (Engineer Class), steel dragon (Fleet Commander Class), KingOfTheEast (Gunner Class), mockernut (Fleet Commander Class), BlackZZ (Fleet Commander Class)|2.8|Brawler Fleet Leader|The Howler (Berserker Class)|2|Brawler Fleet Leader|Charlie (Ranger Class)|1.8|Brawler Fleet Leader|ZeviorZoom (Speed Demon Class)|1.2|Brawler Fleet Leader|Junko (Speed Demon Class)|2.6|Demented Delquad|Anti Matter (Ranger Class)|2.31|Demented Delquad|Red Nightfury (Berserker Class)|2.3|Demented Delquad|The Howler (Berserker Class)|1.6|Demented Delquad|Malystryx (Ranger Class)|1.51|Demented Delquad|cubiq (Engineer Class), code1 (Seer Class)|4|Emperor Sharahn Rhak'kai IV|Buggy123 (Engineer Class)|3.5|Emperor Sharahn Rhak'kai IV|ZoltanXPS (Engineer Class)|3|Emperor Sharahn Rhak'kai IV|OG Snooks (Fleet Commander Class)|3|Emperor Sharahn Rhak'kai IV|Aces Wild (Shield Monkey Class)|3|Emperor Sharahn Rhak'kai IV|Regret (Engineer Class)|2.6|Fading Minelayer|Anti Matter (Ranger Class)|2.51|Fading Minelayer|Red Nightfury (Berserker Class)|1.7|Fading Minelayer|Punny Guy (Ranger Class)|1.7|Fading Minelayer|Zooz (Speed Demon Class), Civicwiththeloudexhaust (Shield Monkey Class)|1.6|Fading Minelayer|Malystryx (Ranger Class)|3|Fallen Kuhani|Buggy123 (Engineer Class)|2.6|Fallen Kuhani|Anti Matter (Ranger Class)|2.3|Fallen Kuhani|The Howler (Berserker Class)|2|Fallen Kuhani|Vortex (Berserker Class)|1.8|Fallen Kuhani|Spartan1178 (Ranger Class)|2.6|Haraka Station|Anti Matter (Ranger Class)|2.51|Haraka Station|Red Nightfury (Berserker Class)|2.3|Haraka Station|The Howler (Berserker Class)|2|Haraka Station|Vortex (Berserker Class)|1.6|Haraka Station|Malystryx (Ranger Class)|5|High Vizir Rakhnis Grahad'rhi|iTooTall (Engineer Class), thorskin (Speed Demon Class)|4.5|High Vizir Rakhnis Grahad'rhi|ZoltanXPS (Engineer Class)|4|High Vizir Rakhnis Grahad'rhi|Buggy123 (Engineer Class)|4|High Vizir Rakhnis Grahad'rhi|ZeviorZoom (Speed Demon Class)|3.7|High Vizir Rakhnis Grahad'rhi|Ethereal beta (Engineer Class)|4.3|King Rathos Rhak'kai|iTooTall (Engineer Class), thorskin (Speed Demon Class)|4.1|King Rathos Rhak'kai|ZeviorZoom (Speed Demon Class)|4|King Rathos Rhak'kai|Buggy123 (Engineer Class)|3.5|King Rathos Rhak'kai|ZoltanXPS (Engineer Class)|3|King Rathos Rhak'kai|Aces Wild (Shield Monkey Class)|1.7|Matriarch Aurora|Spirit of the Healer (Shield Monkey Class), Swole (Ranger Class), Vliegende Hollander (Engineer Class), rascal (Shield Monkey Class), eLeN (Fleet Commander Class)|1.3|Matriarch Aurora|Aides (Berserker Class), Demented Awiiz (Seer Class), Best Waifu Emilia (Speed Demon Class), LN (Shield Monkey Class), Quantum Reach (Ranger Class)|1.1|Matriarch Aurora|Anti Matter (Ranger Class)|1.1|Matriarch Aurora|Malystryx (Ranger Class)|5.3|Prince Ar'hath Rhak'kai|Ethereal beta (Engineer Class)|5|Prince Ar'hath Rhak'kai|thorskin (Speed Demon Class), iTooTall (Engineer Class)|5|Prince Ar'hath Rhak'kai|ZoltanXPS (Engineer Class)|4.9|Prince Ar'hath Rhak'kai|ZeviorZoom (Speed Demon Class)|4|Prince Ar'hath Rhak'kai|Buggy123 (Engineer Class)|5|Princess Takhagha Rhak'kai|iTooTall (Engineer Class), thorskin (Speed Demon Class)|4.5|Princess Takhagha Rhak'kai|ZoltanXPS (Engineer Class)|4.1|Princess Takhagha Rhak'kai|ZeviorZoom (Speed Demon Class)|4|Princess Takhagha Rhak'kai|Buggy123 (Engineer Class)|4|Princess Takhagha Rhak'kai|Xen (Speed Demon Class)|3|Protection Fleet Leader|BlackZZ (Fleet Commander Class), splint (Fleet Commander Class), Ghost of Creus (Fleet Commander Class), Jon Roy (Berserker Class), doktor k (Engineer Class), KingOfTheEast (Gunner Class), mockernut (Fleet Commander Class), steel dragon (Fleet Commander Class), Nekro Virus (Engineer Class)|2.3|Protection Fleet Leader|The Howler (Berserker Class)|1.2|Protection Fleet Leader|ZeviorZoom (Speed Demon Class)|1.2|Protection Fleet Leader|Junko (Speed Demon Class)|1.1|Protection Fleet Leader|Best Waifu Emilia (Speed Demon Class)|3|Rear Brawler Fleet Leader|BlackZZ (Fleet Commander Class), splint (Fleet Commander Class), doktor k (Engineer Class), Ghost of Creus (Fleet Commander Class), Jon Roy (Berserker Class), Nekro Virus (Engineer Class), mockernut (Fleet Commander Class), steel dragon (Fleet Commander Class), KingOfTheEast (Gunner Class)|2.3|Rear Brawler Fleet Leader|The Howler (Berserker Class)|2.009|Rear Brawler Fleet Leader|Red Nightfury (Berserker Class)|1.9|Rear Brawler Fleet Leader|Punny Guy (Ranger Class)|1.7|Rear Brawler Fleet Leader|ZeviorZoom (Speed Demon Class)|2|Twisted Dragon Eye|Jon Roy (Berserker Class), Ghost of Creus (Fleet Commander Class), splint (Fleet Commander Class), BlackZZ (Fleet Commander Class), doktor k (Engineer Class), KingOfTheEast (Gunner Class), mockernut (Fleet Commander Class), steel dragon (Fleet Commander Class), Nekro Virus (Engineer Class)|2|Twisted Fate of Death|Jon Roy (Berserker Class), Ghost of Creus (Fleet Commander Class), Nekro Virus (Engineer Class), steel dragon (Fleet Commander Class), mockernut (Fleet Commander Class), KingOfTheEast (Gunner Class), doktor k (Engineer Class), splint (Fleet Commander Class), BlackZZ (Fleet Commander Class)|1.1|Twisted Fate of Death|Malystryx (Berserker Class), haweewee (Speed Demon Class)|2|Twisted Nikola|doktor k (Engineer Class), Ghost of Creus (Fleet Commander Class), splint (Fleet Commander Class), Jon Roy (Berserker Class), BlackZZ (Fleet Commander Class), KingOfTheEast (Gunner Class), Nekro Virus (Engineer Class), steel dragon (Fleet Commander Class), mockernut (Fleet Commander Class)|1.6|UrQa'qa Vazuk Vo'kii|Malystryx (Ranger Class)|1.5|UrQa'qa Vazuk Vo'kii|Anti-Friendly (Engineer Class), Vortex (Berserker Class)|1.1|UrQa'qa Vazuk Vo'kii|Spartan1178 (Ranger Class), WHY ME? (Shield Monkey Class)|3|Zenith Fleet Leader|doktor k (Engineer Class), BlackZZ (Fleet Commander Class), splint (Fleet Commander Class), Ghost of Creus (Fleet Commander Class), Jon Roy (Berserker Class), steel dragon (Fleet Commander Class), Nekro Virus (Engineer Class), KingOfTheEast (Gunner Class)|2.3|Zenith Fleet Leader|The Howler (Berserker Class)|2|Zenith Fleet Leader|Charlie (Ranger Class)|1.2|Zenith Fleet Leader|ZeviorZoom (Speed Demon Class)|1.1|Zenith Fleet Leader|zelnear (Ranger Class)|" <<<
+   │     │     ├─ >>> [] <<<
+   │     │     │  ├─ []
+   │     │     │  └─ []
+   │     │     └─ >>> [] <<<
+   │     │        ├─ []
+   │     │        └─ []
+   │     ├─ >>> [skillzDialog] <<<
+   │     │  ├─ []
+   │     │  ├─ []
+   │     │  ├─ []
+   │     │  ├─ [neuroBGimage]
+   │     │  ├─ >>> [skillzTableSkill] <<<
+   │     │  │  ├─ >>> [] <<<
+   │     │  │  │  ├─ []
+   │     │  │  │  └─ []
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ >>> [__UNDEFINED__95] "Available points:" <<<
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ >>> [skillzStaticSkillPoints] "0" <<<
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ >>> [skillzStaticSkillDesc] <<<
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ >>> [__UNDEFINED__96] "Train your neurons." <<<
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  └─ [skillzButtonAcquire] "Acquire Skill"
+   │     ├─ >>> [untrainDialog] <<<
+   │     │  ├─ []
+   │     │  ├─ []
+   │     │  ├─ []
+   │     │  ├─ >>> [untrainStaticTotal] "__" <<<
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ >>> [untrainStaticDocStoryNeural] "..." <<<
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ [untrainButtonOK] "Show Options"
+   │     │  ├─ [untrainButtonOK_all] "Reset All Skills"
+   │     │  ├─ [untrainButtonOK_class] "Reset Class Skills"
+   │     │  ├─ [untrainButtonOK_advclass] "Reset Adv. Subskills"
+   │     │  ├─ [untrainButtonOK_host] "Reset Hostility Skills"
+   │     │  └─ [untrainButtonOK_contres] "Reset Control Skills"
+   │     ├─ >>> [constructionDialog] <<<
+   │     │  ├─ []
+   │     │  ├─ []
+   │     │  ├─ []
+   │     │  ├─ >>> [__UNDEFINED__97] "Put your workers to work, and let's fix this place up" <<<
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ >>> [constructionTableConstructProjects] <<<
+   │     │  │  ├─ >>> [] <<<
+   │     │  │  │  ├─ []
+   │     │  │  │  └─ []
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ >>> [staticConstructionSpeedBonus] <<<
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ [constructionButtonPause] "Pause"
+   │     │  ├─ [constructionButtonCancel] "Cancel"
+   │     │  ├─ [constructionTableBlueprintsSearch]
+   │     │  └─ >>> [constructionTableBlueprints] <<<
+   │     │     ├─ >>> [] <<<
+   │     │     │  ├─ []
+   │     │     │  └─ []
+   │     │     └─ >>> [] <<<
+   │     │        ├─ []
+   │     │        └─ []
+   │     ├─ >>> [controlDialog] <<<
+   │     │  ├─ []
+   │     │  ├─ []
+   │     │  ├─ []
+   │     │  ├─ [__UNDEFINED__98]
+   │     │  ├─ >>> [__UNDEFINED__99] "Credits:" <<<
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ >>> [controlStaticCreds] "Credits:" <<<
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ [__UNDEFINED__100]
+   │     │  ├─ >>> [__UNDEFINED__101] "Tech:" <<<
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ >>> [controlStaticTech] "0" <<<
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ [__UNDEFINED__102]
+   │     │  ├─ >>> [__UNDEFINED__103] "Owner:" <<<
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ >>> [controlStaticOwner] "N/A" <<<
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ [controlButtonSetName] "Set Name"
+   │     │  ├─ [controlButtonAddTradeGood] "Trade Goods"
+   │     │  ├─ [controlButtonSetDescription] "Set Description"
+   │     │  ├─ [controlButtonTeamBase] "Toggle Team"
+   │     │  ├─ [controlButtonTransferFromBase] "Take Credits"
+   │     │  ├─ [controlButtonMoneyToBase] "Give Credits"
+   │     │  ├─ >>> [userbaseShieldProgress] <<<
+   │     │  │  ├─ [__UNDEFINED__104]
+   │     │  │  ├─ >>> [controlStaticShields] "0 / 0" <<<
+   │     │  │  │  └─ >>> [] <<<
+   │     │  │  │     ├─ []
+   │     │  │  │     └─ []
+   │     │  │  └─ >>> [controlStaticShieldsSPS] "0 sps" <<<
+   │     │  │     └─ >>> [] <<<
+   │     │  │        ├─ []
+   │     │  │        └─ []
+   │     │  ├─ >>> [userbaseJuiceProgress] <<<
+   │     │  │  ├─ [__UNDEFINED__105]
+   │     │  │  ├─ >>> [controlStaticJuice] "0" <<<
+   │     │  │  │  └─ >>> [] <<<
+   │     │  │  │     ├─ []
+   │     │  │  │     └─ []
+   │     │  │  └─ >>> [controlStaticJuiceEPS] "0" <<<
+   │     │  │     └─ >>> [] <<<
+   │     │  │        ├─ []
+   │     │  │        └─ []
+   │     │  ├─ >>> [userbaseWorkforceProgress] <<<
+   │     │  │  ├─ [__UNDEFINED__106]
+   │     │  │  ├─ >>> [controlStaticWorkforce] "0" <<<
+   │     │  │  │  └─ >>> [] <<<
+   │     │  │  │     ├─ []
+   │     │  │  │     └─ []
+   │     │  │  └─ >>> [controlStaticWorkforceFree] "0" <<<
+   │     │  │     └─ >>> [] <<<
+   │     │  │        ├─ []
+   │     │  │        └─ []
+   │     │  ├─ >>> [userbaseInternalSpaceProgress] <<<
+   │     │  │  ├─ [__UNDEFINED__107]
+   │     │  │  ├─ >>> [controlStaticInternalSpace] "0" <<<
+   │     │  │  │  └─ >>> [] <<<
+   │     │  │  │     ├─ []
+   │     │  │  │     └─ []
+   │     │  │  └─ >>> [controlStaticInternalSpaceFree] "0" <<<
+   │     │  │     └─ >>> [] <<<
+   │     │  │        ├─ []
+   │     │  │        └─ []
+   │     │  ├─ >>> [__UNDEFINED__108] "Docking Privileges" <<<
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ >>> [controlComboDockingPrivs] <<<
+   │     │  │  ├─ []
+   │     │  │  └─ >>> [] <<<
+   │     │  │     └─ >>> [] <<<
+   │     │  │        ├─ []
+   │     │  │        └─ []
+   │     │  ├─ >>> [__UNDEFINED__109] "Construction Privileges" <<<
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ >>> [controlComboConstructPrivs] <<<
+   │     │  │  ├─ []
+   │     │  │  └─ >>> [] <<<
+   │     │  │     └─ >>> [] <<<
+   │     │  │        ├─ []
+   │     │  │        └─ []
+   │     │  ├─ >>> [__UNDEFINED__110] "Management Privileges" <<<
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ >>> [controlComboManagePrivs] <<<
+   │     │  │  ├─ []
+   │     │  │  └─ >>> [] <<<
+   │     │  │     └─ >>> [] <<<
+   │     │  │        ├─ []
+   │     │  │        └─ []
+   │     │  └─ >>> [controlTableBaseLog] <<<
+   │     │     ├─ >>> [] <<<
+   │     │     │  ├─ []
+   │     │     │  └─ []
+   │     │     └─ >>> [] <<<
+   │     │        ├─ []
+   │     │        └─ []
+   │     ├─ >>> [colonyDialog] <<<
+   │     │  ├─ []
+   │     │  ├─ []
+   │     │  ├─ []
+   │     │  ├─ [__UNDEFINED__111]
+   │     │  ├─ >>> [__UNDEFINED__112] "Colony:" <<<
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ >>> [colonyStaticPlanetName] "Planet Name" <<<
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ >>> [__UNDEFINED__113] "Population:" <<<
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ >>> [colonyStaticPopulation] "0" <<<
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ >>> [__UNDEFINED__114] "Suitability:" <<<
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ >>> [colonyStaticSuitability] "0" <<<
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ >>> [__UNDEFINED__115] "Rations:" <<<
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ >>> [colonyStaticRations] "0" <<<
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ >>> [__UNDEFINED__116] "Age:" <<<
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ >>> [colonyStaticAge] "0" <<<
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ >>> [togglecolonytradingtext] "Population:" <<<
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ [controlButtonColony] "Toggle"
+   │     │  ├─ >>> [colonyTableDemand] <<<
+   │     │  │  ├─ >>> [] <<<
+   │     │  │  │  ├─ []
+   │     │  │  │  └─ []
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ >>> [__UNDEFINED__117] "Colony will buy and sell from your trade bay at your price. The difference between your's and the colony's value determines the number of goods traded." <<<
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  └─ [colonyTablecontext]
+   │     ├─ >>> [itemsDialog] <<<
+   │     │  ├─ []
+   │     │  ├─ []
+   │     │  ├─ []
+   │     │  ├─ [baseinventorySearch]
+   │     │  └─ >>> [itemsTableBaseItems] <<<
+   │     │     ├─ >>> [] <<<
+   │     │     │  ├─ []
+   │     │     │  └─ []
+   │     │     └─ >>> [] <<<
+   │     │        ├─ []
+   │     │        └─ []
+   │     ├─ >>> [tslDialog] <<<
+   │     │  ├─ []
+   │     │  ├─ []
+   │     │  ├─ []
+   │     │  ├─ >>> [tslDialogTransfer] <<<
+   │     │  │  ├─ []
+   │     │  │  ├─ []
+   │     │  │  ├─ []
+   │     │  │  ├─ >>> [tslStaticDescription] "The Storage Locker isn't currently attached to this base. In order to transfer it to this new base a transfer fee is required that is computed based on the storage properties (capacity/levels/money/etc). Please note that the Storage Locker is shared across all characters of the same account." <<<
+   │     │  │  │  └─ >>> [] <<<
+   │     │  │  │     ├─ []
+   │     │  │  │     └─ []
+   │     │  │  ├─ >>> [tslStaticTransferCost] "Transfer Cost: 0" <<<
+   │     │  │  │  └─ >>> [] <<<
+   │     │  │  │     ├─ []
+   │     │  │  │     └─ []
+   │     │  │  ├─ >>> [tslStaticInfo] "Galaxy: Lagtown
+Base: Lindres
+Credits: 7,122,581,198,083
+Storage Capacity: 8,100
 " <<<
-   │  │  │  │  │  └─ >>> [] <<<
-   │  │  │  │  │     ├─ []
-   │  │  │  │  │     └─ []
-   │  │  │  │  └─ [tslButtonTransfer] "Transfer Storage Locker"
-   │  │  │  └─ >>> [tslDialogManage] <<<
+   │     │  │  │  └─ >>> [] <<<
+   │     │  │  │     ├─ []
+   │     │  │  │     └─ []
+   │     │  │  └─ [tslButtonTransfer] "Transfer Storage Locker"
+   │     │  └─ >>> [tslDialogManage] <<<
+   │     │     ├─ []
+   │     │     ├─ []
+   │     │     ├─ []
+   │     │     ├─ [__UNDEFINED__118]
+   │     │     ├─ >>> [tslStaticCreds] "Credits: 7,122,581,198,083" <<<
+   │     │     │  └─ >>> [] <<<
+   │     │     │     ├─ []
+   │     │     │     └─ []
+   │     │     ├─ [tslButtonAddMoney] "Add Credits"
+   │     │     ├─ [tslButtonWithdrawMoney] "Take Credits"
+   │     │     ├─ [tslSearch]
+   │     │     ├─ >>> [TSLSearchButton] "Search: " <<<
+   │     │     │  └─ >>> [] <<<
+   │     │     │     ├─ []
+   │     │     │     └─ []
+   │     │     ├─ >>> [itemsTableTSLItems] <<<
+   │     │     │  ├─ >>> [] <<<
+   │     │     │  │  ├─ []
+   │     │     │  │  └─ []
+   │     │     │  └─ >>> [] <<<
+   │     │     │     ├─ []
+   │     │     │     └─ []
+   │     │     ├─ [__UNDEFINED__119]
+   │     │     ├─ >>> [tslStaticStorage] "Storage: 4210/8100 Upgrade Cost: 255,056,181" <<<
+   │     │     │  └─ >>> [] <<<
+   │     │     │     ├─ []
+   │     │     │     └─ []
+   │     │     └─ [tslButtonExpandStorage] "Expand Storage"
+   │     ├─ >>> [towingDialog] <<<
+   │     │  ├─ []
+   │     │  ├─ []
+   │     │  ├─ []
+   │     │  ├─ [towingButtonOK]
+   │     │  ├─ >>> [towingStaticDocStory] "Trans-Galactic Towing Services Ltd" <<<
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ >>> [towingStaticDocStory2] "Trans-Galactic Towing Services Ltd" <<<
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  ├─ >>> [__UNDEFINED__120] "Select a ship to tow:" <<<
+   │     │  │  └─ >>> [] <<<
+   │     │  │     ├─ []
+   │     │  │     └─ []
+   │     │  └─ >>> [towingTableShipsTowing] <<<
+   │     │     ├─ >>> [] <<<
+   │     │     │  ├─ []
+   │     │     │  └─ []
+   │     │     └─ >>> [] <<<
+   │     │        ├─ []
+   │     │        └─ []
+   │     └─ >>> [goodsRecordDialog] <<<
+   │        ├─ []
+   │        ├─ []
+   │        ├─ []
+   │        ├─ [__UNDEFINED__121]
+   │        ├─ >>> [goodsRecordTableGoods] <<<
+   │        │  ├─ >>> [] <<<
+   │        │  │  ├─ []
+   │        │  │  └─ []
+   │        │  └─ >>> [] <<<
+   │        │     ├─ []
+   │        │     └─ []
+   │        ├─ >>> [goodsRecordTabPropSelSort] <<<
+   │        │  ├─ [__UNDEFINED__122]
+   │        │  ├─ [__UNDEFINED__123]
+   │        │  ├─ [__UNDEFINED__124]
+   │        │  ├─ [__UNDEFINED__125]
+   │        │  ├─ [__UNDEFINED__126] "caption_tab"
+   │        │  ├─ []
+   │        │  └─ []
+   │        └─ [goodsRecordGalRestrict] "This Galaxy Only"
+   ├─ >>> [upperDialogLayer] <<<
+   │  ├─ >>> [shipInventoryDialog] <<<
+   │  │  ├─ []
+   │  │  ├─ []
+   │  │  ├─ []
+   │  │  ├─ >>> [InventoryHeader] "Ruined Kuhani (aMAINSHIP) [7,542/8,262]" <<<
+   │  │  │  └─ >>> [] <<<
    │  │  │     ├─ []
-   │  │  │     ├─ []
-   │  │  │     ├─ []
-   │  │  │     ├─ [__UNDEFINED__118]
-   │  │  │     ├─ >>> [tslStaticCreds] "Credits: 7,122,581,198,083" <<<
-   │  │  │     │  └─ >>> [] <<<
-   │  │  │     │     ├─ []
-   │  │  │     │     └─ []
-   │  │  │     ├─ [tslButtonAddMoney] "Add Credits"
-   │  │  │     ├─ [tslButtonWithdrawMoney] "Take Credits"
-   │  │  │     ├─ [tslSearch]
-   │  │  │     ├─ >>> [TSLSearchButton] "Search: " <<<
-   │  │  │     │  └─ >>> [] <<<
-   │  │  │     │     ├─ []
-   │  │  │     │     └─ []
-   │  │  │     ├─ >>> [itemsTableTSLItems] <<<
-   │  │  │     │  ├─ >>> [] <<<
-   │  │  │     │  │  ├─ []
-   │  │  │     │  │  └─ []
-   │  │  │     │  └─ >>> [] <<<
-   │  │  │     │     ├─ []
-   │  │  │     │     └─ []
-   │  │  │     ├─ [__UNDEFINED__119]
-   │  │  │     ├─ >>> [tslStaticStorage] "Storage: 4210/8100 Upgrade Cost: 255,056,181" <<<
-   │  │  │     │  └─ >>> [] <<<
-   │  │  │     │     ├─ []
-   │  │  │     │     └─ []
-   │  │  │     └─ [tslButtonExpandStorage] "Expand Storage"
-   │  │  ├─ >>> [towingDialog] <<<
-   │  │  │  ├─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ [towingButtonOK]
-   │  │  │  ├─ >>> [towingStaticDocStory] "Trans-Galactic Towing Services Ltd" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [towingStaticDocStory2] "Trans-Galactic Towing Services Ltd" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [__UNDEFINED__120] "Select a ship to tow:" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  └─ >>> [towingTableShipsTowing] <<<
-   │  │  │     ├─ >>> [] <<<
-   │  │  │     │  ├─ []
-   │  │  │     │  └─ []
-   │  │  │     └─ >>> [] <<<
-   │  │  │        ├─ []
-   │  │  │        └─ []
-   │  │  ├─ >>> [goodsRecordDialog] <<<
-   │  │  │  ├─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ [__UNDEFINED__121]
-   │  │  │  ├─ >>> [goodsRecordTableGoods] <<<
-   │  │  │  │  ├─ >>> [] <<<
-   │  │  │  │  │  ├─ []
-   │  │  │  │  │  └─ []
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [goodsRecordTabPropSelSort] <<<
-   │  │  │  │  ├─ [__UNDEFINED__122]
-   │  │  │  │  ├─ [__UNDEFINED__123]
-   │  │  │  │  ├─ [__UNDEFINED__124]
-   │  │  │  │  ├─ [__UNDEFINED__125]
-   │  │  │  │  ├─ [__UNDEFINED__126] "caption_tab"
+   │  │  │     └─ []
+   │  │  ├─ [inventoryAll] "All"
+   │  │  ├─ [inventoryEquipped] "Equipped"
+   │  │  ├─ [inventoryUnequipped] "Unequipped"
+   │  │  ├─ [inventoryInFlightUse] "In-flight use"
+   │  │  ├─ [inventoryBase] "Station"
+   │  │  ├─ [inventoryCargo] "Cargo"
+   │  │  ├─ >>> [shipItemList] <<<
+   │  │  │  ├─ >>> [] <<<
    │  │  │  │  ├─ []
    │  │  │  │  └─ []
-   │  │  │  └─ [goodsRecordGalRestrict] "This Galaxy Only"
-   │  │  ├─ >>> [itemsDialog] <<<
-   │  │  │  ├─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ [baseinventorySearch]
-   │  │  │  └─ >>> [itemsTableBaseItems] <<<
-   │  │  │     ├─ >>> [] <<<
-   │  │  │     │  ├─ []
-   │  │  │     │  └─ []
-   │  │  │     └─ >>> [] <<<
-   │  │  │        ├─ []
-   │  │  │        └─ []
-   │  │  └─ >>> [shipsDialog] <<<
-   │  │     ├─ []
-   │  │     ├─ []
-   │  │     ├─ []
-   │  │     ├─ [generalButtonViewSkins] "Barf's Paint and Bodyworks"
-   │  │     ├─ >>> [__UNDEFINED__93] "Choose between ships you own in this space station" <<<
-   │  │     │  └─ >>> [] <<<
-   │  │     │     ├─ []
-   │  │     │     └─ []
-   │  │     ├─ [shipsTableSearch]
-   │  │     ├─ >>> [shipsTableShipList] <<<
-   │  │     │  ├─ >>> [] <<<
-   │  │     │  │  ├─ []
-   │  │     │  │  └─ []
-   │  │     │  └─ >>> [] <<<
-   │  │     │     ├─ []
-   │  │     │     └─ []
-   │  │     ├─ >>> [__UNDEFINED__94] "Current Ship:" <<<
-   │  │     │  └─ >>> [] <<<
-   │  │     │     ├─ []
-   │  │     │     └─ []
-   │  │     ├─ >>> [shipsStaticCurShip] <<<
-   │  │     │  └─ >>> [] <<<
-   │  │     │     ├─ []
-   │  │     │     └─ []
-   │  │     ├─ [shipsButtonSellShip] "Sell Ship..."
-   │  │     ├─ [shipsButtonSellShipContent] "Sell Ship Contents"
-   │  │     ├─ [generalButtonRepairAllShipsDialog] "Repair Active"
-   │  │     ├─ [shipsButtonUpgradeShip] "Upgrade or Buy Ship"
-   │  │     └─ [shipsMenuOptions*]
-   │  ├─ >>> [optionsDialog] <<<
-   │  │  ├─ []
-   │  │  ├─ []
-   │  │  ├─ []
-   │  │  ├─ [__UNDEFINED__127]
-   │  │  ├─ >>> [optionsTab] "Sound|Graphics|Display|Social|Keys" <<<
-   │  │  │  ├─ [] "Sound"
-   │  │  │  ├─ [] "Graphics"
-   │  │  │  ├─ [] "Display"
-   │  │  │  ├─ [] "Social"
-   │  │  │  ├─ [] "Keys"
-   │  │  │  ├─ []
-   │  │  │  └─ []
-   │  │  ├─ [optionsButtonSwitch]
-   │  │  ├─ [optionsButtonConnect]
-   │  │  ├─ [optionsButtonExitGame]
-   │  │  ├─ [optionsButtonOK] "OK"
-   │  │  ├─ [optionsButtonApply] "Apply"
-   │  │  ├─ [optionsButtonCancel] "Cancel"
-   │  │  ├─ [optionsResetButton] "Restore Defaults"
-   │  │  ├─ [optionsButtonClose]
-   │  │  ├─ >>> [soundDialog] <<<
-   │  │  │  ├─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ [optionsCheckUseSound] "Use Sound"
-   │  │  │  ├─ >>> [__UNDEFINED__128] "Master Volume:" <<<
-   │  │  │  │  ├─ >>> [] <<<
-   │  │  │  │  │  ├─ []
-   │  │  │  │  │  └─ []
-   │  │  │  │  ├─ >>> [optionsStaticVolume] "50" <<<
-   │  │  │  │  │  └─ >>> [] <<<
-   │  │  │  │  │     ├─ []
-   │  │  │  │  │     └─ []
-   │  │  │  │  └─ [optionsSliderVolume]
-   │  │  │  ├─ >>> [__UNDEFINED__129] "Background Music:" <<<
-   │  │  │  │  ├─ >>> [] <<<
-   │  │  │  │  │  ├─ []
-   │  │  │  │  │  └─ []
-   │  │  │  │  ├─ >>> [optionsStaticBgVolume] "50" <<<
-   │  │  │  │  │  └─ >>> [] <<<
-   │  │  │  │  │     ├─ []
-   │  │  │  │  │     └─ []
-   │  │  │  │  └─ [optionsSliderBgVolume]
-   │  │  │  ├─ >>> [__UNDEFINED__130] "FX Volume:" <<<
-   │  │  │  │  ├─ >>> [] <<<
-   │  │  │  │  │  ├─ []
-   │  │  │  │  │  └─ []
-   │  │  │  │  ├─ >>> [optionsStaticFXVolume] "50" <<<
-   │  │  │  │  │  └─ >>> [] <<<
-   │  │  │  │  │     ├─ []
-   │  │  │  │  │     └─ []
-   │  │  │  │  └─ [optionsSliderFXVolume]
-   │  │  │  ├─ >>> [__UNDEFINED__131] "UI Volume:" <<<
-   │  │  │  │  ├─ >>> [] <<<
-   │  │  │  │  │  ├─ []
-   │  │  │  │  │  └─ []
-   │  │  │  │  ├─ >>> [optionsStaticUIVolume] "50" <<<
-   │  │  │  │  │  └─ >>> [] <<<
-   │  │  │  │  │     ├─ []
-   │  │  │  │  │     └─ []
-   │  │  │  │  └─ [optionsSliderUIVolume]
-   │  │  │  └─ >>> [__UNDEFINED__132] "Tutorial Volume:" <<<
-   │  │  │     ├─ >>> [] <<<
-   │  │  │     │  ├─ []
-   │  │  │     │  └─ []
-   │  │  │     ├─ >>> [optionsStaticTUTVolume] "50" <<<
-   │  │  │     │  └─ >>> [] <<<
-   │  │  │     │     ├─ []
-   │  │  │     │     └─ []
-   │  │  │     └─ [optionsSliderTUTVolume]
-   │  │  └─ >>> [socialDialog] <<<
-   │  │     ├─ []
-   │  │     ├─ []
-   │  │     ├─ []
-   │  │     ├─ [optionsCheckOralSoap] "Swear Filter"
-   │  │     ├─ [optionsCheckIgnoreInvites] "Ignore Team/Group Invites"
-   │  │     ├─ [optionsCheckTeamMemberStatus] "Display Team Members On-Line Status"
-   │  │     └─ [optionsCheckTimestamps] "Display Timestamps on Chat Messages"
-   │  └─ >>> [suicideDialog] "Suicide Confirmation" <<<
-   │     ├─ []
-   │     ├─ []
-   │     ├─ []
-   │     ├─ [suicideButtonOK] "Ok"
-   │     ├─ [suicideButtonCancel] "Cancel"
-   │     ├─ >>> [__UNDEFINED__27] "Do you wish to enter ship stasis?
-
-Type 'Yes' below and click 'Ok'" <<<
-   │     │  └─ >>> [] <<<
-   │     │     ├─ []
-   │     │     └─ []
-   │     └─ [suicideEditDie]
-   ├─ >>> [upperDialogLayer] <<<
+   │  │  │  └─ >>> [] <<<
+   │  │  │     ├─ []
+   │  │  │     └─ []
+   │  │  ├─ [inventorySearch]
+   │  │  └─ [inventoryButtonClose]
    │  ├─ >>> [ingameStoreDialog] <<<
    │  │  ├─ []
    │  │  ├─ []
@@ -2265,7 +2298,7 @@ Type 'Yes' below and click 'Ok'" <<<
    │  │  │  │  └─ >>> [] <<<
    │  │  │  │     ├─ []
    │  │  │  │     └─ []
-   │  │  │  ├─ >>> [sp_amount] "10" <<<
+   │  │  │  ├─ >>> [sp_amount] "13" <<<
    │  │  │  │  └─ >>> [] <<<
    │  │  │  │     ├─ []
    │  │  │  │     └─ []
@@ -2989,7 +3022,7 @@ Type 'Yes' below and click 'Ok'" <<<
    │  │  │  │  │  └─ >>> [] <<<
    │  │  │  │  │     ├─ []
    │  │  │  │  │     └─ []
-   │  │  │  │  ├─ >>> [sp_amount_subpage] "10" <<<
+   │  │  │  │  ├─ >>> [sp_amount_subpage] "13" <<<
    │  │  │  │  │  └─ >>> [] <<<
    │  │  │  │  │     ├─ []
    │  │  │  │  │     └─ []
@@ -3030,7 +3063,7 @@ And more!" <<<
    │  │  │        │  └─ >>> [] <<<
    │  │  │        │     ├─ []
    │  │  │        │     └─ []
-   │  │  │        └─ >>> [subtime] "15 Days Remaining" <<<
+   │  │  │        └─ >>> [subtime] "11 Days Remaining" <<<
    │  │  │           └─ >>> [] <<<
    │  │  │              ├─ []
    │  │  │              └─ []
@@ -3276,7 +3309,7 @@ And more!" <<<
    │  │  │  │     ├─ >>> [] <<<
    │  │  │  │     │  ├─ []
    │  │  │  │     │  └─ []
-   │  │  │  │     └─ >>> [buySPEX_blocked_TEXT] "Coming Soon" <<<
+   │  │  │  │     └─ >>> [buySPEX_blocked_TEXT] "loading..." <<<
    │  │  │  │        └─ >>> [] <<<
    │  │  │  │           ├─ []
    │  │  │  │           └─ []
@@ -3416,99 +3449,53 @@ Thank you for purchasing the steam starter pack! After claiming, you will reciev
    │  │  │  ├─ []
    │  │  │  └─ []
    │  │  └─ [contactsButtonClose]
-   │  ├─ >>> [teamRecruitmentDialog] <<<
-   │  │  ├─ []
-   │  │  ├─ []
-   │  │  ├─ []
-   │  │  ├─ >>> [id_team_recruitment_title] "Team Recruitment Management" <<<
-   │  │  │  └─ >>> [] <<<
-   │  │  │     ├─ []
-   │  │  │     └─ []
-   │  │  ├─ >>> [teamRecruitmentNoInfoDialog] <<<
-   │  │  │  ├─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ []
-   │  │  │  └─ >>> [id_team_recruitment_no_info] "Processing... Only councillors or the director can access this feature." <<<
-   │  │  │     └─ >>> [] <<<
-   │  │  │        ├─ []
-   │  │  │        └─ []
-   │  │  ├─ >>> [teamRecruitmentPostDialog] <<<
-   │  │  │  ├─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ [teamRecruitmentMinLvl] "0"
-   │  │  │  ├─ [teamRecruitmentMaxLvl] "99999"
-   │  │  │  ├─ [teamRecruitmentStartRecruitingButton] "Start Recruiting"
-   │  │  │  ├─ [teamRecruitmentClassAddButton] "Add Class"
-   │  │  │  ├─ [teamRecruitmentClassRemoveButton] "Remove Class"
-   │  │  │  └─ >>> [teamRecruitmentClasses] <<<
-   │  │  │     ├─ >>> [] <<<
-   │  │  │     │  ├─ []
-   │  │  │     │  └─ []
-   │  │  │     └─ >>> [] <<<
-   │  │  │        ├─ []
-   │  │  │        └─ []
-   │  │  ├─ >>> [teamRecruitmentMembersDialog] <<<
-   │  │  │  ├─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ [teamRecruitmentMembersAcceptButton] "Accept"
-   │  │  │  ├─ [teamRecruitmentMembersRejectButton] "Reject"
-   │  │  │  ├─ [teamRecruitmentStopRecruitingButton] "Stop Recruiting"
-   │  │  │  └─ >>> [teamRecruitmentMembers] <<<
-   │  │  │     ├─ >>> [] <<<
-   │  │  │     │  ├─ []
-   │  │  │     │  └─ []
-   │  │  │     └─ >>> [] <<<
-   │  │  │        ├─ []
-   │  │  │        └─ []
-   │  │  └─ [teamRecruitmentButtonClose]
-   │  ├─ >>> [shipInventoryDialogEx151622093] <<<
-   │  │  ├─ []
-   │  │  ├─ []
-   │  │  ├─ []
-   │  │  ├─ >>> [InventoryHeader151622093] "Ka... (Rare Gear / Not to be sold) [400/7,586]" <<<
-   │  │  │  └─ >>> [] <<<
-   │  │  │     ├─ []
-   │  │  │     └─ []
-   │  │  ├─ [inventoryAll151622093] "All"
-   │  │  ├─ [inventoryEquipped151622093] "Equipped"
-   │  │  ├─ [inventoryUnequipped151622093] "Unequipped"
-   │  │  ├─ [inventoryInFlightUse151622093] "In-flight use"
-   │  │  ├─ [inventoryBase151622093] "Station"
-   │  │  ├─ [inventoryCargo151622093] "Cargo"
-   │  │  ├─ >>> [shipItemList151622093] <<<
-   │  │  │  ├─ >>> [] <<<
-   │  │  │  │  ├─ []
-   │  │  │  │  └─ []
-   │  │  │  └─ >>> [] <<<
-   │  │  │     ├─ []
-   │  │  │     └─ []
-   │  │  ├─ [InventorySearch151622093]
-   │  │  └─ [inventoryCloseButton151622093]
-   │  └─ >>> [shipInventoryDialog] <<<
+   │  └─ >>> [teamRecruitmentDialog] <<<
    │     ├─ []
    │     ├─ []
    │     ├─ []
-   │     ├─ >>> [InventoryHeader] "Spirit []" <<<
+   │     ├─ >>> [id_team_recruitment_title] "Team Recruitment Management" <<<
    │     │  └─ >>> [] <<<
    │     │     ├─ []
    │     │     └─ []
-   │     ├─ [inventoryAll] "All"
-   │     ├─ [inventoryEquipped] "Equipped"
-   │     ├─ [inventoryUnequipped] "Unequipped"
-   │     ├─ [inventoryInFlightUse] "In-flight use"
-   │     ├─ [inventoryBase] "Station"
-   │     ├─ [inventoryCargo] "Cargo"
-   │     ├─ >>> [shipItemList] <<<
-   │     │  ├─ >>> [] <<<
-   │     │  │  ├─ []
-   │     │  │  └─ []
-   │     │  └─ >>> [] <<<
-   │     │     ├─ []
-   │     │     └─ []
-   │     ├─ [inventorySearch]
-   │     └─ [inventoryButtonClose]
+   │     ├─ >>> [teamRecruitmentNoInfoDialog] <<<
+   │     │  ├─ []
+   │     │  ├─ []
+   │     │  ├─ []
+   │     │  └─ >>> [id_team_recruitment_no_info] "Processing... Only councillors or the director can access this feature." <<<
+   │     │     └─ >>> [] <<<
+   │     │        ├─ []
+   │     │        └─ []
+   │     ├─ >>> [teamRecruitmentPostDialog] <<<
+   │     │  ├─ []
+   │     │  ├─ []
+   │     │  ├─ []
+   │     │  ├─ [teamRecruitmentMinLvl] "0"
+   │     │  ├─ [teamRecruitmentMaxLvl] "99999"
+   │     │  ├─ [teamRecruitmentStartRecruitingButton] "Start Recruiting"
+   │     │  ├─ [teamRecruitmentClassAddButton] "Add Class"
+   │     │  ├─ [teamRecruitmentClassRemoveButton] "Remove Class"
+   │     │  └─ >>> [teamRecruitmentClasses] <<<
+   │     │     ├─ >>> [] <<<
+   │     │     │  ├─ []
+   │     │     │  └─ []
+   │     │     └─ >>> [] <<<
+   │     │        ├─ []
+   │     │        └─ []
+   │     ├─ >>> [teamRecruitmentMembersDialog] <<<
+   │     │  ├─ []
+   │     │  ├─ []
+   │     │  ├─ []
+   │     │  ├─ [teamRecruitmentMembersAcceptButton] "Accept"
+   │     │  ├─ [teamRecruitmentMembersRejectButton] "Reject"
+   │     │  ├─ [teamRecruitmentStopRecruitingButton] "Stop Recruiting"
+   │     │  └─ >>> [teamRecruitmentMembers] <<<
+   │     │     ├─ >>> [] <<<
+   │     │     │  ├─ []
+   │     │     │  └─ []
+   │     │     └─ >>> [] <<<
+   │     │        ├─ []
+   │     │        └─ []
+   │     └─ [teamRecruitmentButtonClose]
    ├─ >>> [lowerOverlayLayer] <<<
    │  ├─ >>> [neuroWorkshopDialog] <<<
    │  │  ├─ []
@@ -3611,90 +3598,20 @@ Thank you for purchasing the steam starter pack! After claiming, you will reciev
    │  │  │     ├─ []
    │  │  │     └─ []
    │  │  └─ [__UNDEFINED__256]
-   │  ├─ >>> [itemTooltipDialog1] <<<
-   │  │  ├─ []
-   │  │  ├─ []
-   │  │  ├─ []
-   │  │  ├─ >>> [itemTooltip1] <<<
-   │  │  │  ├─ >>> [] "Sup. Drone Augmenter Token" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [] "Rare Commodity" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [] "Can be redeemed for a Mastery class Drone Augmenter." <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ >>> [] "Tech" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [] "0" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [] <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  └─ >>> [] <<<
-   │  │  │     └─ >>> [] <<<
-   │  │  │        ├─ []
-   │  │  │        └─ []
-   │  │  └─ [itemTooltipCloseButton1]
-   │  ├─ >>> [itemTooltipDialog2] <<<
-   │  │  ├─ []
-   │  │  ├─ []
-   │  │  ├─ []
-   │  │  ├─ >>> [itemTooltip2] <<<
-   │  │  │  ├─ >>> [] "Bindomite" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [] "Rare Ore" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [] "A strange crystalline material with the ability to store neural imprints." <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ []
-   │  │  │  ├─ >>> [] "Tech" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [] "0" <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  ├─ >>> [] <<<
-   │  │  │  │  └─ >>> [] <<<
-   │  │  │  │     ├─ []
-   │  │  │  │     └─ []
-   │  │  │  └─ >>> [] "Location: Shop" <<<
-   │  │  │     └─ >>> [] <<<
-   │  │  │        ├─ []
-   │  │  │        └─ []
-   │  │  └─ [itemTooltipCloseButton2]
-   │  └─ >>> [itemTooltipDialog3] <<<
+   │  └─ >>> [itemTooltipDialog1] <<<
    │     ├─ []
    │     ├─ []
    │     ├─ []
-   │     ├─ >>> [itemTooltip3] <<<
-   │     │  ├─ >>> [] "Aberrant Spearhead Augmenter" <<<
+   │     ├─ >>> [itemTooltip1] <<<
+   │     │  ├─ >>> [] "Lunarian Shell" <<<
    │     │  │  └─ >>> [] <<<
    │     │  │     ├─ []
    │     │  │     └─ []
-   │     │  ├─ >>> [] "Rare Augmenter" <<<
+   │     │  ├─ >>> [] "Uncommon Diffuser" <<<
    │     │  │  └─ >>> [] <<<
    │     │  │     ├─ []
    │     │  │     └─ []
-   │     │  ├─ >>> [] "Lead the descension." <<<
+   │     │  ├─ >>> [] "Lunarian defensive matrix" <<<
    │     │  │  └─ >>> [] <<<
    │     │  │     ├─ []
    │     │  │     └─ []
@@ -3703,7 +3620,7 @@ Thank you for purchasing the steam starter pack! After claiming, you will reciev
    │     │  │  └─ >>> [] <<<
    │     │  │     ├─ []
    │     │  │     └─ []
-   │     │  ├─ >>> [] "23" <<<
+   │     │  ├─ >>> [] "22" <<<
    │     │  │  └─ >>> [] <<<
    │     │  │     ├─ []
    │     │  │     └─ []
@@ -3711,17 +3628,17 @@ Thank you for purchasing the steam starter pack! After claiming, you will reciev
    │     │  │  └─ >>> [] <<<
    │     │  │     ├─ []
    │     │  │     └─ []
-   │     │  └─ >>> [] "Location: Shop" <<<
+   │     │  └─ >>> [] "Location: Ruined Kuhani (aMAINSHIP) [7,542/8,262]" <<<
    │     │     └─ >>> [] <<<
    │     │        ├─ []
    │     │        └─ []
-   │     └─ [itemTooltipCloseButton3]
+   │     └─ [itemTooltipCloseButton1]
    ├─ >>> [middleOverlayLayer] <<<
    │  ├─ >>> [weaponBox] <<<
    │  │  ├─ []
    │  │  ├─ []
    │  │  ├─ []
-   │  │  ├─ >>> [weaponList] "|Anti-Transmographic Decombulator*||Radish Torch*|" <<<
+   │  │  ├─ >>> [weaponList] "|Twisted Torch*||Anti-Transmographic Decombulator*|" <<<
    │  │  │  ├─ >>> [] <<<
    │  │  │  │  ├─ []
    │  │  │  │  └─ []
@@ -3747,22 +3664,11 @@ Thank you for purchasing the steam starter pack! After claiming, you will reciev
    │     │     └─ []
    │     └─ [agentButtonClose]
    ├─ >>> [upperOverlayLayer] <<<
-   │  ├─ >>> [GenericEntryDialog*] <<<
+   │  ├─ >>> [genericListDialog] <<<
    │  │  ├─ []
    │  │  ├─ []
    │  │  ├─ []
-   │  │  ├─ >>> [GenericEntryCaption*] "???" <<<
-   │  │  │  └─ >>> [] <<<
-   │  │  │     ├─ []
-   │  │  │     └─ []
-   │  │  ├─ [GenericEntryInput*]
-   │  │  ├─ [GenericEntrySubmitButton*] "Ok"
-   │  │  └─ [GenericEntryCancelButton*] "X"
-   │  └─ >>> [genericListDialog] <<<
-   │     ├─ []
-   │     ├─ []
-   │     ├─ []
-   │     ├─ >>> [genericListsoundInfo] "
+   │  │  ├─ >>> [genericListsoundInfo] "
 				|default:show:DialogOpen.wav|
 				|default:hide:DialogClose.wav|
 				|default:action:default:|
@@ -3775,39 +3681,50 @@ Thank you for purchasing the steam starter pack! After claiming, you will reciev
 				|teaminvite:action:default:|
 				|teaminvite:action:yes:SquadAccept.wav|
 			" <<<
+   │  │  │  └─ >>> [] <<<
+   │  │  │     ├─ []
+   │  │  │     └─ []
+   │  │  ├─ >>> [genericListStaticIntro] <<<
+   │  │  │  └─ >>> [] <<<
+   │  │  │     ├─ []
+   │  │  │     └─ []
+   │  │  ├─ >>> [genericListTableChoiceList] <<<
+   │  │  │  ├─ >>> [] <<<
+   │  │  │  │  ├─ []
+   │  │  │  │  └─ []
+   │  │  │  └─ >>> [] <<<
+   │  │  │     ├─ []
+   │  │  │     └─ []
+   │  │  ├─ [genericListButtonOk] "Ok"
+   │  │  ├─ [genericListButtonCancel] "Cancel"
+   │  │  ├─ [genericListButton1] "Button1"
+   │  │  ├─ [genericListButton2] "Button2"
+   │  │  ├─ [genericListButton3] "Button3"
+   │  │  ├─ [genericListButton4] "Button4"
+   │  │  ├─ [genericListButtonCancel2] "Cancel"
+   │  │  └─ [genericListClose]
+   │  └─ >>> [GenericEntryDialog*] <<<
+   │     ├─ []
+   │     ├─ []
+   │     ├─ []
+   │     ├─ >>> [GenericEntryCaption*] "???" <<<
    │     │  └─ >>> [] <<<
    │     │     ├─ []
    │     │     └─ []
-   │     ├─ >>> [genericListStaticIntro] "Wait for light stasis or tow to safety?Towing will damage your ship's equipment." <<<
-   │     │  └─ >>> [] <<<
-   │     │     ├─ []
-   │     │     └─ []
-   │     ├─ >>> [genericListTableChoiceList] "Wait here|Tow ship to Sol|" <<<
-   │     │  ├─ >>> [] <<<
-   │     │  │  ├─ []
-   │     │  │  └─ []
-   │     │  └─ >>> [] <<<
-   │     │     ├─ []
-   │     │     └─ []
-   │     ├─ [genericListButtonOk] "Ok"
-   │     ├─ [genericListButtonCancel] "Cancel"
-   │     ├─ [genericListButton1]
-   │     ├─ [genericListButton2] "Wait here"
-   │     ├─ [genericListButton3] "Tow ship to Sol"
-   │     ├─ [genericListButton4]
-   │     ├─ [genericListButtonCancel2] "Cancel"
-   │     └─ [genericListClose]
+   │     ├─ [GenericEntryInput*]
+   │     ├─ [GenericEntrySubmitButton*] "Ok"
+   │     └─ [GenericEntryCancelButton*] "X"
    └─ >>> [topmostLayer] <<<
+      ├─ >>> [shipInventoryMenuOptions] <<<
+      │  ├─ [shipInventoryMenuTransfer]
+      │  ├─ [shipInventoryMenuTransferSome]
+      │  ├─ [shipInventoryMenuTransferType]
+      │  └─ [shipInventoryMenuTransferAll]
       ├─ [missionMenuOptions]
       ├─ [possessionRemoteCommandMenu]
       ├─ [topmostLayer]
-      ├─ >>> [specialIndicatorDialog] <<<
-      │  ├─ []
-      │  ├─ []
-      │  ├─ []
-      │  └─ [specialindicator]
-      └─ >>> [shipInventoryMenuOptions] "Check Market Price|Sell|__isseparator__|Toss Overboard|Toss Some...|__isseparator__|Info|Link Item in Chat|Pin Item|__isseparator__|Transfer|Transfer Some...|Transfer type...|Transfer all..." <<<
-         ├─ [shipInventoryMenuTransfer] "aMAINSHIP, Ruined Kuhani|bPROSPECTOR, Pax Sheliak|cLOOT, Divine Behemoth|dSTORAGE, Singularity Sphere|Feeder, Voulge|Selling, Apprentice's Ward+|Tractor Ship, Kalthi Stinger|trade bot 1, Dark Freighter|trade bot 2, Dark Freighter|xNBGEAR, Behemoth|zzzzzz== FREEZER == *******************, Behemoth"
-         ├─ [shipInventoryMenuTransferSome] "aMAINSHIP, Ruined Kuhani|bPROSPECTOR, Pax Sheliak|cLOOT, Divine Behemoth|dSTORAGE, Singularity Sphere|Feeder, Voulge|Selling, Apprentice's Ward+|Tractor Ship, Kalthi Stinger|trade bot 1, Dark Freighter|trade bot 2, Dark Freighter|xNBGEAR, Behemoth|zzzzzz== FREEZER == *******************, Behemoth"
-         ├─ [shipInventoryMenuTransferType] "aMAINSHIP, Ruined Kuhani|bPROSPECTOR, Pax Sheliak|cLOOT, Divine Behemoth|dSTORAGE, Singularity Sphere|Feeder, Voulge|Selling, Apprentice's Ward+|Tractor Ship, Kalthi Stinger|trade bot 1, Dark Freighter|trade bot 2, Dark Freighter|xNBGEAR, Behemoth|zzzzzz== FREEZER == *******************, Behemoth"
-         └─ [shipInventoryMenuTransferAll] "aMAINSHIP, Ruined Kuhani|bPROSPECTOR, Pax Sheliak|cLOOT, Divine Behemoth|dSTORAGE, Singularity Sphere|Feeder, Voulge|Selling, Apprentice's Ward+|Tractor Ship, Kalthi Stinger|trade bot 1, Dark Freighter|trade bot 2, Dark Freighter|xNBGEAR, Behemoth|zzzzzz== FREEZER == *******************, Behemoth"
+      └─ >>> [specialIndicatorDialog] <<<
+         ├─ []
+         ├─ []
+         ├─ []
+         └─ [specialindicator]

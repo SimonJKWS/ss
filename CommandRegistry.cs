@@ -4,6 +4,7 @@ using System.Linq;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 using static ssbot_6_cs.AI_Assist;
+using static ssbot_6_cs.BotInstance;
 
 namespace ssbot_6_cs
 {
@@ -675,34 +676,26 @@ namespace ssbot_6_cs
                 foreach (var bot in Program.bots)
                 {
                     if (bot.IsDead) continue;
-                    if (bot.playerEntity.shipAlias == "aMAINSHIP") continue;
-
-                    string selectedHomeGalaxy = Program.homeGalaxy;
-                    if (bot.playerEntity.teamname == "Eminence Front")
-                        selectedHomeGalaxy = Program.homeGalaxyEF;
-
-                    var targetGal = UniverseMap.GetGalaxyByName(selectedHomeGalaxy);
-
-
-                    if (bot.currentLocation == targetGal)
-                    {
-                        string baseName = Program.homeAIBase;
-                        if (bot.playerEntity.teamname == "Eminence Front")
-                            baseName = Program.homeAIBaseEF;
-
-                        if (bot.IsDocked() && bot.DockedAt() == baseName)
-                            return;
-
-                        var baseEntity = bot.entityList.FindByName(baseName, ref bot.entityList.aibases);
-                        if (baseEntity == null)
-                            return;
-
-                        bot.DockAt(baseEntity);
-                    }
-
-
+                    if (bot.playerEntity.shipAlias == "bPROSPECTOR") continue;
+                        bot.currentTask = BotTask.SwitchToProspector;
                 }
             }
+            Program.LogSpecial("Command: Change to Prospector Ship queued.");
+        }
+
+
+        public static void ChangeToMainShip()
+        {
+            lock (Program.bots)
+            {
+                foreach (var bot in Program.bots)
+                {
+                    if (bot.IsDead) continue;
+                    if (bot.playerEntity.shipAlias == "aMAINSHIP") continue;
+                        bot.currentTask = BotTask.SwitchToMainShip;
+                }
+            }
+            Program.LogSpecial("Command: Change to Main Ship queued.");
         }
     }
 }

@@ -4,6 +4,7 @@ using System.Collections.Generic;
 using System.Diagnostics;
 using System.Diagnostics.CodeAnalysis;
 using System.Runtime.InteropServices;
+using System.Text;
 using System.Windows.Forms; 
 
 namespace ssbot_6_cs {
@@ -136,6 +137,17 @@ namespace ssbot_6_cs {
         public bool pauseAfterDumpingLoots;
         public bool needRepair;
         public GalaxyClaim? galaxyClaim;
+
+        public enum BotTask
+        {
+            None,
+            SwitchToProspector,
+            SwitchToMainShip,
+            
+        }
+
+        public BotTask currentTask = BotTask.None;
+        private bool mtxTaskExecution = false;
 
         public bool autoRunBosses;
         public List<BossScript> bossScripts = new();
@@ -1155,6 +1167,178 @@ namespace ssbot_6_cs {
             mtxTractor = false;
         }
 
+        public void ReturnToHomeBase()
+        {
+            GoToAndDockAtHomeBase();
+        }
+
+        public async void ChangeToShip(string shipAlias)
+        {
+            LogAction($"[GUI] Attempting to switch to ship: {shipAlias}");
+
+            // Step 1: Open the ship dialog
+            memory.Write(false, memory.shipDialogToggle);
+            await Task.Delay(100);
+            memory.Write(true, memory.shipDialogToggle);
+            await Task.Delay(2000);
+            memory.UpdateAddresses();
+
+            // Step 2: Locate shipsDialog and ship list table
+            var shipsDialog = SSGuiElement.FindByName(memory, "shipsDialog", 5, true);
+            if (shipsDialog == null)
+            {
+                LogError("Could not find shipsDialog");
+                return;
+            }
+
+            shipsDialog.GetChildren(memory);
+            var shipsTableShipList = shipsDialog.FindChildByName(memory, "shipsTableShipList", 3);
+            if (shipsTableShipList == null)
+            {
+                LogError("Could not find shipsTableShipList");
+                return;
+            }
+
+            shipsTableShipList.GetChildren(memory);
+            Log($"[GUI] Searching {shipsTableShipList.children.Count} rows for alias '{shipAlias}'...");
+
+            int rowIndex = 0;
+            foreach (var row in shipsTableShipList.children)
+            {
+                row.GetChildren(memory);
+
+                foreach (var cell in row.children)
+                {
+                    if (!string.IsNullOrWhiteSpace(cell.text))
+                    {
+                        Log($"[GUI] Row {rowIndex} Cell: '{cell.text}'");
+
+                        if (cell.text.Equals(shipAlias, StringComparison.OrdinalIgnoreCase))
+                        {
+                            Vector2 clickPos = row.position + new Vector2(Random(10, 80), Random(5, 20));
+                            clickPos *= Program.GetDPIScaling();
+
+                            MouseMove(clickPos);
+                            await Task.Delay(Random(40, 90));
+                            await LeftClick(clickPos);
+                            await Task.Delay(Random(50, 110));
+                            await LeftClick(clickPos); // double-click
+
+                            LogAction($"[GUI] Switched to ship '{shipAlias}' via double-click on row {rowIndex}.");
+                            await Task.Delay(500);
+                            await Undock();
+                            return;
+                        }
+                    }
+                }
+
+                rowIndex++;
+            }
+
+            // 🚨 If alias not found, fallback to hardcoded row index
+            LogError($"[GUI] Alias '{shipAlias}' not found in visible GUI. Falling back to row index...");
+
+            // Try row index fallback based on known sort order
+            int fallbackIndex = shipAlias switch
+            {
+                "aMAINSHIP" => 0,
+                "bPROSPECTOR" => 1,
+                "cLOOT" => 2,
+                _ => 0
+            };
+
+            if (shipsTableShipList.children.Count > fallbackIndex)
+            {
+                var fallbackRow = shipsTableShipList.children[fallbackIndex];
+                Vector2 clickPos = fallbackRow.position + new Vector2(Random(10, 80), Random(5, 20));
+                clickPos *= Program.GetDPIScaling();
+
+                MouseMove(clickPos);
+                await Task.Delay(Random(40, 90));
+                await LeftClick(clickPos);
+                await Task.Delay(Random(50, 110));
+                await LeftClick(clickPos);
+
+                LogAction($"[GUI] Fallback: Clicked row index {fallbackIndex} for ship '{shipAlias}'");
+                await Task.Delay(500);
+                await Undock();
+            }
+            else
+            {
+                LogError($"[GUI] Cannot fallback: Not enough rows visible for index {fallbackIndex}");
+            }
+        }
+
+        public async Task<bool> TaskSwitchToShip(string shipAlias)
+        {
+            if (mtxTaskExecution) return false;
+            mtxTaskExecution = true;
+
+            try
+            {
+                memory.UpdateAddresses();
+
+
+                if (!GoToAndDockAtHomeBase())
+                    return false;
+
+                if (playerEntity.shipAlias == shipAlias)
+                {
+                    LogAction($"[Task] Already in ship: {shipAlias}");
+                    currentTask = BotTask.None;
+                    return true;
+                }
+
+                ChangeToShip(shipAlias);
+
+                currentTask = BotTask.None;
+                return true;
+            }
+            finally
+            {
+                mtxTaskExecution = false;
+            }
+        }
+
+        public bool GoToAndDockAtHomeBase()
+        {
+            string galaxyName = playerEntity.teamname == "Eminence Front" ? Program.homeGalaxyEF : Program.homeGalaxy;
+            string baseName = playerEntity.teamname == "Eminence Front" ? Program.homeAIBaseEF : Program.homeAIBase;
+
+            var homeGalaxy = UniverseMap.GetGalaxyByName(galaxyName);
+            if (currentLocation != homeGalaxy)
+            {
+                LogAction($"[Task] Navigating to home galaxy: {galaxyName}");
+                SetPathTo(homeGalaxy);
+                TraversePath();
+                return false;
+            }
+
+            var baseEntity = entityList.FindByName(baseName, ref entityList.aibases);
+            if (baseEntity == null)
+            {
+                LogAction($"[Task] Home base '{baseName}' not found.");
+                return false;
+            }
+
+            if (IsDocked())
+            {
+                if (DockedAt() != baseName)
+                {
+                    LogAction($"[Task] Docked at wrong base: {DockedAt()}, undocking...");
+                    _ = Undock(); // non-blocking fire-and-forget is fine here
+                    return false;
+                }
+
+                // ✅ Docked and it's the right base
+                return true;
+            }
+
+            LogAction($"[Task] Docking at base: {baseName}");
+            DockAt(baseEntity);
+            return false;
+        }
+
         private void CheckEnergyBankFuel()
         {
             var energyBank = inventory.GetItem(Program.ENMEngeryBanks);
@@ -1842,26 +2026,49 @@ namespace ssbot_6_cs {
                         bossScriptRescanCooldown = Program.time + 2 * 60 * 1000;
                         GetAvailableBossScript();
                     }
-                   
+
 
                     // Do tasks/AI
-                    try {
-                        if(dumpLoots) {
+                    try
+                    {
+                        if (dumpLoots)
+                        {
                             LogAction("Going to dump loots");
                             BringLootsHome();
-                        } else if(combatai != null && autoRunBosses && currentBossScript != null) {
+                        }
+                        else if (currentTask != BotTask.None)
+                        {
+                            switch (currentTask)
+                            {
+                                case BotTask.SwitchToProspector:
+                                    _ = TaskSwitchToShip("bPROSPECTOR");
+                                    break;
+                                case BotTask.SwitchToMainShip:
+                                    _ = TaskSwitchToShip("aMAINSHIP");
+                                    break;
+                            }
+                        }
+                        else if (combatai != null && autoRunBosses && currentBossScript != null)
+                        {
                             LogAction("Doing boss [" + currentBossScript.name + "]");
-                            if(currentBossScript.Update()) {
+                            if (currentBossScript.Update())
+                            {
                                 GetAvailableBossScript();
                                 LogSpecial("Finished boss script " + currentBossScript.name);
                                 currentBossScript = null;
                             }
-                        } else if(ai != null) {
+                        }
+                        else if (ai != null)
+                        {
                             ai.Update();
-                        } else if(needRepair) {
+                        }
+                        else if (needRepair)
+                        {
                             Repair();
                         }
-                    } catch(System.Exception e) {
+                    }
+                    catch (System.Exception e)
+                    {
                         Program.LogException(e);
                     }
 

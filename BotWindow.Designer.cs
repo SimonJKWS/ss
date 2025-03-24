@@ -126,7 +126,6 @@ namespace ssbot_6_cs
             consoleText = new RichTextBox();
             AddBotInstanceButton = new Button();
             RemoveAllBotInstancesButton = new Button();
-            DumpGuiTreeButton = new Button();
             renderModeComboBox = new ComboBox();
             TestButton = new Button();
             UpdateMCButton = new Button();
@@ -177,11 +176,12 @@ namespace ssbot_6_cs
             btnCommandSetLeader = new Button();
             OpenCommandsButton = new Button();
             ThemeSwitchButton = new Button();
+            DumpGuiTreeButton = new Button();
             ConsoleLabel = new Label();
             botStatusPanel = new Panel();
             MainTabPanel = new Panel();
-            TasksTabPanel = new Panel();
             RenderModeLabel = new Label();
+            TasksTabPanel = new Panel();
             tabControlUI = new TabControl();
             tabPageMain = new TabPage();
             tabPageCommands = new TabPage();
@@ -190,8 +190,10 @@ namespace ssbot_6_cs
             MiscTabPanel = new Panel();
             tabPageProspecting = new TabPage();
             ProspectingTabPanel = new Panel();
+            tabPageTasks = new TabPage();
             priorityTargetLabel = new Label();
             MainTabPanel.SuspendLayout();
+            TasksTabPanel.SuspendLayout();
             tabControlUI.SuspendLayout();
             tabPageMain.SuspendLayout();
             tabPageCommands.SuspendLayout();
@@ -200,6 +202,7 @@ namespace ssbot_6_cs
             MiscTabPanel.SuspendLayout();
             tabPageProspecting.SuspendLayout();
             ProspectingTabPanel.SuspendLayout();
+            tabPageTasks.SuspendLayout();
             SuspendLayout();
             // 
             // consoleText
@@ -252,28 +255,6 @@ namespace ssbot_6_cs
             renderModeComboBox.Size = new Size(140, 23);
             renderModeComboBox.TabIndex = 30;
             toolTip.SetToolTip(renderModeComboBox, "Select a render mode");
-            // 
-            // tabPageTasks
-            // 
-            tabPageTasks = new System.Windows.Forms.TabPage();
-            tabPageTasks.Controls.Add(TasksTabPanel);
-            tabPageTasks.Location = new Point(4, 24);
-            tabPageTasks.Name = "tabPageTasks";
-            tabPageCommands.Padding = new Padding(3);
-            tabPageTasks.Size = new Size(362, 492);
-            tabPageTasks.TabIndex = 1;
-            tabPageTasks.Text = "Tasks";
-            tabPageTasks.UseVisualStyleBackColor = true;
-            // 
-            // TasksTabPanel
-            // 
-            TasksTabPanel.BackColor = Color.FromArgb(50, 50, 50);
-            TasksTabPanel.Controls.Add(ChangeToProspectorShipButton);
-            TasksTabPanel.Controls.Add(ChangeToMainShipButton);
-            TasksTabPanel.Location = new Point(0, 0);
-            TasksTabPanel.Name = "TasksTabPanel";
-            TasksTabPanel.Size = new Size(370, 496);
-            TasksTabPanel.TabIndex = 0;
             // 
             // TestButton
             // 
@@ -364,9 +345,9 @@ namespace ssbot_6_cs
             ChangeToProspectorShipButton.BackColor = Color.FromArgb(70, 70, 70);
             ChangeToProspectorShipButton.FlatStyle = FlatStyle.Flat;
             ChangeToProspectorShipButton.ForeColor = Color.White;
-            ChangeToProspectorShipButton.Location = new Point(110, 169);
+            ChangeToProspectorShipButton.Location = new Point(73, 464);
             ChangeToProspectorShipButton.Name = "ChangeToProspectorShipButton";
-            ChangeToProspectorShipButton.Size = new Size(110, 25);
+            ChangeToProspectorShipButton.Size = new Size(153, 25);
             ChangeToProspectorShipButton.TabIndex = 6;
             ChangeToProspectorShipButton.Text = "ChangeToProspectorShip";
             toolTip.SetToolTip(ChangeToProspectorShipButton, "ChangeToProspectorShipButton");
@@ -378,9 +359,9 @@ namespace ssbot_6_cs
             ChangeToMainShipButton.BackColor = Color.FromArgb(70, 70, 70);
             ChangeToMainShipButton.FlatStyle = FlatStyle.Flat;
             ChangeToMainShipButton.ForeColor = Color.White;
-            ChangeToMainShipButton.Location = new Point(130, 169); // Moved slightly to the right
+            ChangeToMainShipButton.Location = new Point(232, 464);
             ChangeToMainShipButton.Name = "ChangeToMainShipButton";
-            ChangeToMainShipButton.Size = new Size(110, 25);
+            ChangeToMainShipButton.Size = new Size(122, 25);
             ChangeToMainShipButton.TabIndex = 6;
             ChangeToMainShipButton.Text = "ChangeToMainShip";
             toolTip.SetToolTip(ChangeToMainShipButton, "ChangeToMainShipButton");
@@ -957,6 +938,13 @@ namespace ssbot_6_cs
             ThemeSwitchButton.UseVisualStyleBackColor = false;
             ThemeSwitchButton.Click += ThemeSwitchButton_Click;
             // 
+            // DumpGuiTreeButton
+            // 
+            DumpGuiTreeButton.Location = new Point(0, 0);
+            DumpGuiTreeButton.Name = "DumpGuiTreeButton";
+            DumpGuiTreeButton.Size = new Size(75, 23);
+            DumpGuiTreeButton.TabIndex = 0;
+            // 
             // ConsoleLabel
             // 
             ConsoleLabel.AutoSize = true;
@@ -1011,10 +999,20 @@ namespace ssbot_6_cs
             RenderModeLabel.TabIndex = 31;
             RenderModeLabel.Text = "Render Mode";
             // 
+            // TasksTabPanel
+            // 
+            TasksTabPanel.BackColor = Color.FromArgb(50, 50, 50);
+            TasksTabPanel.Controls.Add(ChangeToProspectorShipButton);
+            TasksTabPanel.Controls.Add(ChangeToMainShipButton);
+            TasksTabPanel.Location = new Point(0, 0);
+            TasksTabPanel.Name = "TasksTabPanel";
+            TasksTabPanel.Size = new Size(370, 496);
+            TasksTabPanel.TabIndex = 0;
+            // 
             // tabControlUI
             // 
             tabControlUI.Controls.Add(tabPageMain);
-            tabControlUI.Controls.Add(tabPageCommands);            
+            tabControlUI.Controls.Add(tabPageCommands);
             tabControlUI.Controls.Add(tabPageMisc);
             tabControlUI.Controls.Add(tabPageProspecting);
             tabControlUI.Controls.Add(tabPageTasks);
@@ -1122,6 +1120,16 @@ namespace ssbot_6_cs
             ProspectingTabPanel.Size = new Size(362, 502);
             ProspectingTabPanel.TabIndex = 0;
             // 
+            // tabPageTasks
+            // 
+            tabPageTasks.Controls.Add(TasksTabPanel);
+            tabPageTasks.Location = new Point(4, 24);
+            tabPageTasks.Name = "tabPageTasks";
+            tabPageTasks.Size = new Size(362, 492);
+            tabPageTasks.TabIndex = 1;
+            tabPageTasks.Text = "Tasks";
+            tabPageTasks.UseVisualStyleBackColor = true;
+            // 
             // priorityTargetLabel
             // 
             priorityTargetLabel.Font = new Font("Arial", 10F, FontStyle.Bold, GraphicsUnit.Point);
@@ -1158,6 +1166,7 @@ namespace ssbot_6_cs
             Load += Form1_Load;
             MainTabPanel.ResumeLayout(false);
             MainTabPanel.PerformLayout();
+            TasksTabPanel.ResumeLayout(false);
             tabControlUI.ResumeLayout(false);
             tabPageMain.ResumeLayout(false);
             tabPageCommands.ResumeLayout(false);
@@ -1166,6 +1175,7 @@ namespace ssbot_6_cs
             MiscTabPanel.ResumeLayout(false);
             tabPageProspecting.ResumeLayout(false);
             ProspectingTabPanel.ResumeLayout(false);
+            tabPageTasks.ResumeLayout(false);
             ResumeLayout(false);
             PerformLayout();
         }

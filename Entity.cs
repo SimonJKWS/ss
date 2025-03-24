@@ -138,7 +138,7 @@ namespace ssbot_6_cs {
                 if(type == EntityTypes.ship) {
                     shipname = memory.ReadString(entityAddress + Memory.Offsets.entity_shipname);
                     shiptype = memory.ReadString(entityAddress + Memory.Offsets.entity_shiptype);
-
+                    shipAlias = memory.ReadString(entityAddress + Memory.Offsets.entity_shipAlias);
                     stasisType = buffer[Memory.Offsets.entity_stasisType];
                 }
                 level = BitConverter.ToInt32(buffer, Memory.Offsets.entity_level);

@@ -15,6 +15,10 @@ namespace ssbot_6_cs {
         public List<nint> controlsOwned;
         public List<SSGuiElement> children = new();
         public nint owner;
+        public string name => dialogName;
+        public string type => GetType().Name;
+        public Vector2 size => new Vector2(120, 20); // Set real size if available
+        public bool visible => enabled; // Adjust if needed
 
         private static long guiScanCooldown;
 

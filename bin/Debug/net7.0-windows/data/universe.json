@@ -288,7 +288,7 @@
     "id": 33319,
     "name": "Sol",
     "layer": "EarthForce Space",
-    "ownedBy": "Earthforce",
+    "ownedBy": null,
     "dangerFactor": 0.0,
     "isInstance": false,
     "isDungeon": false,

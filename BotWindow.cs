@@ -1,6 +1,7 @@
 using System.Diagnostics;
 using static ssbot_6_cs.AI_Assist;
 using Timer = System.Windows.Forms.Timer;
+using System.Windows.Forms;
 
 namespace ssbot_6_cs
 {
@@ -428,6 +429,25 @@ namespace ssbot_6_cs
                 {
                     BotDebugTools.DumpFormattedGuiTree(forBot.memory);
                     MessageBox.Show("Formatted GUI tree written to gui_tree_formatted.txt", "Done", MessageBoxButtons.OK);
+                };
+                contextMenu.Items.Add("Inspect GUI Element").Click += (sender, args) =>
+                {
+                    string elementName = Prompt.ShowDialog("Enter GUI element name to inspect:", "GUI Inspector");
+
+                    if (!string.IsNullOrWhiteSpace(elementName))
+                    {
+                        GUIInspector.Inspect(elementName, forBot.memory);
+                        MessageBox.Show($"Inspect log for '{elementName}' written to console output.", "Done");
+                    }
+                    else
+                    {
+                        MessageBox.Show("No element name entered.", "Cancelled");
+                    }
+                };
+                contextMenu.Items.Add("Dump Full GUI Tree").Click += (sender, args) =>
+                {
+                    BotDebugTools.DumpGuiElementTreeVerbose(forBot.memory, "shipsDialog");
+                    MessageBox.Show("Full GUI tree written to /logs", "Done");
                 };
                 contextMenu.Items.Add("Get trade items list").Click += (sender, args) =>
                 {
