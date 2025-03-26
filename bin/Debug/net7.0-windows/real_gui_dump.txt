@@ -1,0 +1,57 @@
+===== GUI2
+===== CharacterSelection
+new MemoryAddress(GUI_BASE, new List<int> { 0xC, 0x0 }, 0x98); // 24C78040,  / 뼠⒡�
+new MemoryAddress(GUI_BASE, new List<int> { 0xC, 0x4 }, 0x98); // 24C7AA70,  / 뾀⒡�
+new MemoryAddress(GUI_BASE, new List<int> { 0xC, 0x8 }, 0x98); // 24C7A368,  / 췐⒡�
+new MemoryAddress(GUI_BASE, new List<int> { 0xC, 0xC }, 0x98); // 24D4A370, __UNDEFINED__265 / �⒡�
+new MemoryAddress(GUI_BASE, new List<int> { 0xC, 0x10 }, 0x98); // 24D4AF80, __UNDEFINED__266 / ⒡�
+new MemoryAddress(GUI_BASE, new List<int> { 0xC, 0x14 }, 0x98); // 24D48548, __UNDEFINED__267 / 燎⒡�
+new MemoryAddress(GUI_BASE, new List<int> { 0xC, 0x18 }, 0x98); // 24D4B588, __UNDEFINED__268 / 禰⒡�
+new MemoryAddress(GUI_BASE, new List<int> { 0xC, 0x1C }, 0x98); // 24D4C198, __UNDEFINED__269 / �⒡�
+new MemoryAddress(GUI_BASE, new List<int> { 0xC, 0x20 }, 0x98); // 24D48B50, __UNDEFINED__270 / ⒡�
+new MemoryAddress(GUI_BASE, new List<int> { 0xC, 0x24 }, 0x98); // 24C7BF88, optionsButtonDisconnect / ǰ⒮�
+new MemoryAddress(GUI_BASE, new List<int> { 0xC, 0x28 }, 0x98); // 24D49D68, subscription_status / 䁘⻱�
+new MemoryAddress(GUI_BASE, new List<int> { 0xC, 0x28, 0xC, 0x0 }, 0x98); // 24D4C7A0,  / ⒡�
+new MemoryAddress(GUI_BASE, new List<int> { 0xC, 0x28, 0xC, 0x0, 0xC, 0x0 }, 0x98); // 24C78748,  / ⒡�
+new MemoryAddress(GUI_BASE, new List<int> { 0xC, 0x28, 0xC, 0x0, 0xC, 0x4 }, 0x98); // 24C7C690,  / 
+new MemoryAddress(GUI_BASE, new List<int> { 0xC, 0x2C }, 0x98); // 24D49158, last_login / 죈ᖯ�
+new MemoryAddress(GUI_BASE, new List<int> { 0xC, 0x2C, 0xC, 0x0 }, 0x98); // 24D4CDA8,  / 穰⒡�
+new MemoryAddress(GUI_BASE, new List<int> { 0xC, 0x2C, 0xC, 0x0, 0xC, 0x0 }, 0x98); // 24C78E50,  / 戈ᘏ�
+new MemoryAddress(GUI_BASE, new List<int> { 0xC, 0x2C, 0xC, 0x0, 0xC, 0x4 }, 0x98); // 24C79558,  / 칰Ⓨ�
+new MemoryAddress(GUI_BASE, new List<int> { 0xC, 0x30 }, 0x98); // 24C7CD98, charSelectButtonOneLarge / Ⓧ�
+new MemoryAddress(GUI_BASE, new List<int> { 0xC, 0x34 }, 0x98); // 24C7FED0, charSelectButtonTwoLarge / Ⓧ�
+new MemoryAddress(GUI_BASE, new List<int> { 0xC, 0x38 }, 0x98); // 24C805D8, charSelectButtonThreeLarge / Ⓧ�
+new MemoryAddress(GUI_BASE, new List<int> { 0xC, 0x3C }, 0x98); // 24C7D4A0, charSelectButtonFourLarge / Ⓧ�
+new MemoryAddress(GUI_BASE, new List<int> { 0xC, 0x40 }, 0x98); // 24C80CE0, charSelectButtonFiveLarge / Ⓧ�
+new MemoryAddress(GUI_BASE, new List<int> { 0xC, 0x44 }, 0x98); // 24D49760, charSelectTextOne / 㫨╄�
+new MemoryAddress(GUI_BASE, new List<int> { 0xC, 0x44, 0xC, 0x0 }, 0x98); // 24D509F8,  / 튐Ⓨ�
+new MemoryAddress(GUI_BASE, new List<int> { 0xC, 0x44, 0xC, 0x0, 0xC, 0x0 }, 0x98); // 24C7DBA8,  / 튀Ⓨ�
+new MemoryAddress(GUI_BASE, new List<int> { 0xC, 0x44, 0xC, 0x0, 0xC, 0x4 }, 0x98); // 24C7E9B8,  / 톐Ⓨ�
+new MemoryAddress(GUI_BASE, new List<int> { 0xC, 0x48 }, 0x98); // 24C7F0C0, charSelectButtonOne / 䏘ᛦ�
+new MemoryAddress(GUI_BASE, new List<int> { 0xC, 0x4C }, 0x98); // 24D4EBD0, charSelectTextTwo / 품⨁�
+new MemoryAddress(GUI_BASE, new List<int> { 0xC, 0x4C, 0xC, 0x0 }, 0x98); // 24D4D9B8,  / 퐰Ⓨ�
+new MemoryAddress(GUI_BASE, new List<int> { 0xC, 0x4C, 0xC, 0x0, 0xC, 0x0 }, 0x98); // 24C7F7C8,  / 폠Ⓨ�
+new MemoryAddress(GUI_BASE, new List<int> { 0xC, 0x4C, 0xC, 0x0, 0xC, 0x4 }, 0x98); // 24C813E8,  / 헐Ⓨ�
+new MemoryAddress(GUI_BASE, new List<int> { 0xC, 0x50 }, 0x98); // 24C7E2B0, charSelectButtonTwo / 䄸ᛦ�
+new MemoryAddress(GUI_BASE, new List<int> { 0xC, 0x54 }, 0x98); // 24D4D3B0, charSelectTextThree / 땐ᑅ�
+new MemoryAddress(GUI_BASE, new List<int> { 0xC, 0x54, 0xC, 0x0 }, 0x98); // 24D4F7E0,  / 힀Ⓨ�
+new MemoryAddress(GUI_BASE, new List<int> { 0xC, 0x54, 0xC, 0x0, 0xC, 0x0 }, 0x98); // 24C83008,  / 휰Ⓨ�
+new MemoryAddress(GUI_BASE, new List<int> { 0xC, 0x54, 0xC, 0x0, 0xC, 0x4 }, 0x98); // 24C82900,  / �Ⓨ�
+new MemoryAddress(GUI_BASE, new List<int> { 0xC, 0x58 }, 0x98); // 24C821F8, charSelectButtonThree / 䐈ᛦ�
+new MemoryAddress(GUI_BASE, new List<int> { 0xC, 0x5C }, 0x98); // 24D4FDE8, charSelectTextFour / 휨⨁�
+new MemoryAddress(GUI_BASE, new List<int> { 0xC, 0x5C, 0xC, 0x0 }, 0x98); // 24D51000,  / 
+new MemoryAddress(GUI_BASE, new List<int> { 0xC, 0x5C, 0xC, 0x0, 0xC, 0x0 }, 0x98); // 24C83710,  / �Ⓨ�
+new MemoryAddress(GUI_BASE, new List<int> { 0xC, 0x5C, 0xC, 0x0, 0xC, 0x4 }, 0x98); // 24C85330,  / �Ⓨ�
+new MemoryAddress(GUI_BASE, new List<int> { 0xC, 0x60 }, 0x98); // 24C83E18, charSelectButtonFour / 䈨ᛦ�
+new MemoryAddress(GUI_BASE, new List<int> { 0xC, 0x64 }, 0x98); // 24D503F0, charSelectTextFive / 션⼘�
+new MemoryAddress(GUI_BASE, new List<int> { 0xC, 0x64, 0xC, 0x0 }, 0x98); // 24D51608,  / �Ⓨ�
+new MemoryAddress(GUI_BASE, new List<int> { 0xC, 0x64, 0xC, 0x0, 0xC, 0x0 }, 0x98); // 24C81AF0,  / �Ⓨ�
+new MemoryAddress(GUI_BASE, new List<int> { 0xC, 0x64, 0xC, 0x0, 0xC, 0x4 }, 0x98); // 24C84520,  / �Ⓨ�
+new MemoryAddress(GUI_BASE, new List<int> { 0xC, 0x68 }, 0x98); // 24C84C28, charSelectButtonFive / 䄈ᛦ�
+new MemoryAddress(GUI_BASE, new List<int> { 0xC, 0x6C }, 0x98); // 24C85A38, charOffsetInc / Ⓨ�
+new MemoryAddress(GUI_BASE, new List<int> { 0xC, 0x70 }, 0x98); // 24C86F50, charOffsetDec / Ⓨ�
+new MemoryAddress(GUI_BASE, new List<int> { 0xC, 0x74 }, 0x98); // 24D4DFC0, newCharacterHackBGV2 / ꃀᑂ�
+new MemoryAddress(GUI_BASE, new List<int> { 0xC, 0x74, 0xC, 0x0 }, 0x98); // 24D51C10,  / Ⓨ�
+new MemoryAddress(GUI_BASE, new List<int> { 0xC, 0x74, 0xC, 0x0, 0xC, 0x0 }, 0x98); // 24C87D60,  / Ⓨ�
+new MemoryAddress(GUI_BASE, new List<int> { 0xC, 0x74, 0xC, 0x0, 0xC, 0x4 }, 0x98); // 24C88468,  / Ⓨ�
+new MemoryAddress(GUI_BASE, new List<int> { 0xC, 0x78 }, 0x98); // 24A911C0, newCharacterEdit / ሰ᝹�

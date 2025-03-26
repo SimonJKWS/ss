@@ -228,10 +228,6 @@ namespace ssbot_6_cs {
             return dir;
         }
 
-        public float RealRotation() {
-            return (float)((rotation - Math.PI) * (2 * Math.PI / 6.28));
-        }
-
         public bool IsGateLocked => (isGateLocked & (1 << 6)) == 0;
 
         public bool IsIrradiated => name == "SpaceShip" || level == 0 ||shield == 0;
@@ -456,16 +452,8 @@ namespace ssbot_6_cs {
                 return fromList!.FirstOrDefault(e => e.name == name)!;
             }
         }
-        public Entity FindByPartialName(string name) {
-            lock(entityListLock) {
-                return allEntities.FirstOrDefault(e => e.name.Contains(name));
-            }
-        }
-        public Entity FindByPartialName(string name, ref List<Entity> fromList) {
-            lock(entityListLock) {
-                return fromList.FirstOrDefault(e => e.name.Contains(name));
-            }
-        }
+ 
+ 
         public Entity FindWormhole(string name) {
             lock(entityListLock) {
                 var ret = wormholes.FirstOrDefault(e => e.name == "Gate to " + name);
@@ -481,22 +469,7 @@ namespace ssbot_6_cs {
                 return allEntities.FirstOrDefault(e => e.id == id);
             }
         }
-        public Entity GetNearestEntityByType(ushort type, Vector2 position) {
-            lock(entityListLock) {
-                Entity nearest = null;
-                double nearestDistance = double.MaxValue;
-                foreach(Entity entity in allEntities) {
-                    if(entity.type == type) {
-                        double distance = entity.Distance(position);
-                        if(distance < nearestDistance) {
-                            nearest = entity;
-                            nearestDistance = distance;
-                        }
-                    }
-                }
-                return nearest;
-            }
-        }
+        
         public Entity GetNearest(List<Entity> list, Vector2 position, double maxDistance) {
             lock(entityListLock) {
                 Entity nearest = null;
@@ -569,13 +542,6 @@ namespace ssbot_6_cs {
         }
 
 
-        public List<Entity> GetOwnTempDrones() {
-            var ret = new List<Entity>();
-            foreach(var drone in drones) {
-                if(drone.owner == playerEntity!.name && drone.name!.StartsWith("TD")) ret.Add(drone);
-            }
-            return ret;
-        }
 
         public string Dump(Entity entity) {
             // Convert the entity to a string representation

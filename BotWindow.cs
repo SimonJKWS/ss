@@ -425,29 +425,18 @@ namespace ssbot_6_cs
 
                     File.WriteAllText("dump.txt", dumpStr);
                 };
-                contextMenu.Items.Add("Dump Formatted GUI Tree").Click += (sender, args) =>
+                contextMenu.Items.Add("Dump GUI as MemoryAddresses").Click += (sender, args) =>
                 {
-                    BotDebugTools.DumpFormattedGuiTree(forBot.memory);
-                    MessageBox.Show("Formatted GUI tree written to gui_tree_formatted.txt", "Done", MessageBoxButtons.OK);
-                };
-                contextMenu.Items.Add("Inspect GUI Element").Click += (sender, args) =>
-                {
-                    string elementName = Prompt.ShowDialog("Enter GUI element name to inspect:", "GUI Inspector");
-
-                    if (!string.IsNullOrWhiteSpace(elementName))
+                    try
                     {
-                        GUIInspector.Inspect(elementName, forBot.memory);
-                        MessageBox.Show($"Inspect log for '{elementName}' written to console output.", "Done");
+                        BotDebugTools.DumpGuiTreeAsMemoryAddresses(forBot, "guiStart");
+                        BotDebugTools.DumpGuiTreeAsMemoryAddresses(forBot, "gui2Start");
+                        forBot.Log("GUI pointers dumped in C# format to: VerifiedGuiPointers_guiStart.cs and gui2Start.cs");
                     }
-                    else
+                    catch (Exception ex)
                     {
-                        MessageBox.Show("No element name entered.", "Cancelled");
+                        forBot.LogError("GUI dump failed: " + ex.Message);
                     }
-                };
-                contextMenu.Items.Add("Dump Full GUI Tree").Click += (sender, args) =>
-                {
-                    BotDebugTools.DumpGuiElementTreeVerbose(forBot.memory, "shipsDialog");
-                    MessageBox.Show("Full GUI tree written to /logs", "Done");
                 };
                 contextMenu.Items.Add("Get trade items list").Click += (sender, args) =>
                 {
@@ -681,21 +670,6 @@ namespace ssbot_6_cs
             }
             Thread.Sleep(100);
         }
-
-        private void DumpGuiTreeButton_Click(object sender, EventArgs e)
-        {
-            if (Program.bots.Count > 0)
-            {
-                var bot = Program.bots[0]; // or loop through all if needed
-                BotDebugTools.DumpGuiTreeToFile(bot.memory);
-                MessageBox.Show("GUI dumped to gui_dump.txt", "Dump Complete", MessageBoxButtons.OK);
-            }
-            else
-            {
-                MessageBox.Show("No bot instances found.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
-            }
-        }
-
         private string lastDisplayedTarget = "None"; // Track last value to prevent redundant updates
 
         public void UpdatePriorityTarget(string targetName)
@@ -1058,17 +1032,6 @@ namespace ssbot_6_cs
             AllowLootingButton.BackColor = AI_Assist.allowLootScooping ? Color.DarkGreen : Color.FromArgb(80, 80, 80);
         }
 
-        private void button23_Click(object sender, EventArgs e)
-        {
-            lock (Program.bots)
-            {
-                foreach (var bot in Program.bots)
-                {
-                    bot.scoopDrones = true;
-                }
-            }
-        }
-
         private void button24_Click(object sender, EventArgs e)
         { // All return home and pause
             lock (Program.bots)
@@ -1124,10 +1087,6 @@ namespace ssbot_6_cs
             UseSuperitemButton.BackColor = AI_Assist.useSuperitems ? Color.DarkGreen : Color.FromArgb(80, 80, 80);
         }
 
-        private void panel1_Paint(object sender, PaintEventArgs e)
-        {
-
-        }
 
         private void btnOpenCommands_Click(object sender, EventArgs e)
         {
@@ -1274,10 +1233,6 @@ namespace ssbot_6_cs
             Program.LogSpecial("Combat AI set based on roles for all bots.");
         }
 
-        private void tabPageMain_Click(object sender, EventArgs e)
-        {
-
-        }
 
         private void consoleText_TextChanged(object sender, EventArgs e)
         {

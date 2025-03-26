@@ -534,13 +534,6 @@ namespace ssbot_6_cs {
 
             return closestEntity;
         }
-        public static float AngleBetween(Vector2 v1, Vector2 v2) {
-            float dot = Vector2.Dot(v1, v2);
-            float mag1 = v1.magnitude;
-            float mag2 = v2.magnitude;
-            float angle = (float)Math.Acos(dot / (mag1 * mag2));
-            return angle;
-        }
         public float AngleTo(Vector2 pos) {
             float dy = pos.x - playerEntity.position.x;
             float dx = pos.y - playerEntity.position.y;
@@ -809,12 +802,6 @@ namespace ssbot_6_cs {
             return true;
         }
 
-        public bool IsFacing(Vector2 position, float angle = 0.99f) {
-            var forward = playerEntity.Forward();
-            var direction = (position - playerEntity.position).normalized;
-            var dot = Vector2.Dot(forward, direction);
-            return dot > angle;
-        }
 
         public void GetAvailableBossScript() {
             foreach(var bossScript in bossScripts) {

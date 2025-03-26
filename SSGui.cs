@@ -98,22 +98,6 @@ namespace ssbot_6_cs {
 
             return b.FindChildByName(memory, dialogName, depth);
         }
-        public static SSGuiElement FindByText(Memory memory, string text, int depth) {
-            if(Program.time < guiScanCooldown) return null;
-            guiScanCooldown = Program.time + 3000;
-            var start = memory.ReadAddress(memory.guiStart.finalAddress);
-            SSGuiElement b = new();
-            b.Read(memory, start);
-
-            return b.FindChildByText(memory, text, depth);
-        }
-
-        public static SSGuiElement GetFirstWindow(Memory memory) {
-            var start = memory.ReadAddress(memory.guiStart.finalAddress);
-            SSGuiElement a = new();
-            a.Read(memory, start);
-            return a;
-        }
 
         public static async void Click(SSGuiElement element, BotInstance bot) {
             await bot.LeftClick(element.position + new Vector2(10, 10));

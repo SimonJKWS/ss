@@ -296,22 +296,6 @@ namespace ssbot_6_cs {
 
             return (pattern, mask);
         }
-        static bool CompareByteArrays(byte[] a, byte[] b, byte[] mask) {
-            if(a.Length != b.Length || a.Length != mask.Length)
-                return false;
-
-            for(int i = 0; i < a.Length; i++) {
-                if(mask[i] == 0x00 && a[i] != b[i])
-                    return false;
-            }
-
-            // log bytes
-            //Program.Log($"Bytes: {BitConverter.ToString(a)}");
-            //Program.Log($"Bytes2: {BitConverter.ToString(b)}");
-            //Program.Log($"mask: {BitConverter.ToString(mask)}");
-
-            return true;
-        }
 
         public void ReadMemoryChunk(nint address, ref byte[] receiver, out int bytesRead) {
             ReadProcessMemory(hProcess, address, receiver, (uint)receiver.Length, out bytesRead);
@@ -462,17 +446,6 @@ namespace ssbot_6_cs {
             return value;
         }
 
-        public string ReadStringFromPtr(nint address, int maxLength = 64)
-        {
-            var ptr = Read<nint>(address);
-            if (ptr == 0) return string.Empty;
-
-            byte[] buffer = ReadBytes(ptr, maxLength);
-            int len = Array.IndexOf<byte>(buffer, 0); // null-terminated
-            if (len <= 0) return string.Empty;
-
-            return Encoding.ASCII.GetString(buffer, 0, len);
-        }
         public void Write<T>(T value, nint address) {
             byte[] buffer = new byte[Marshal.SizeOf<T>()];
             GCHandle handle = GCHandle.Alloc(buffer, GCHandleType.Pinned);
@@ -491,22 +464,6 @@ namespace ssbot_6_cs {
             WriteProcessMemory(hProcess, targetAddress, buffer, (uint)buffer.Length, out _);
         }
 
-        public string ReadUnicodeString(nint address, int maxLength = 64)
-        {
-            var buffer = ReadBytes(address, maxLength * 2); // UTF-16 = 2 bytes/char
-            int end = Array.IndexOf<byte>(buffer, 0); // first null terminator
-            if (end < 0) end = buffer.Length;
-
-            return Encoding.Unicode.GetString(buffer, 0, end);
-        }
-
-        public Vector2 ReadVector2Float(nint address) {
-            var yAddr = address + 0x4;
-            var ret = new Vector2();
-            ret.x = Read<float>(address);
-            ret.y = Read<float>(yAddr);
-            return ret;
-        }
         public Vector2 ReadVector2Int(nint address) {
             var yAddr = address + 0x4;
             var ret = new Vector2();

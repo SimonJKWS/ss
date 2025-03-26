@@ -344,38 +344,6 @@ namespace ssbot_6_cs
                 bots[i].Autopilot(targetPos);
             }
         }
-
-        private static Vector2 RotateFormationOffset(Vector2 localOffset, float formationAngle)
-        {
-            float cos = (float)Math.Cos(formationAngle);
-            float sin = (float)Math.Sin(formationAngle);
-            return new Vector2(localOffset.x * cos - localOffset.y * sin, localOffset.x * sin + localOffset.y * cos);
-        }
-
-        private static void ArrangeBotsHorizontally(List<BotInstance> bots, float centerX, float targetY, float spacing)
-        {
-            int count = bots.Count;
-            if (count == 0) return;
-            for (int i = 0; i < count; i++)
-            {
-                float offsetX = (i - (count - 1) / 2.0f) * spacing;
-                Vector2 targetPos = new Vector2(centerX + offsetX, targetY);
-                bots[i].Autopilot(targetPos);
-            }
-        }
-
-        private static void ArrangeBotsVertically(List<BotInstance> bots, Vector2 leaderPos, float horizontalOffset, float verticalSpacing)
-        {
-            int count = bots.Count;
-            if (count == 0) return;
-            for (int i = 0; i < count; i++)
-            {
-                float offsetY = (i - (count - 1) / 2.0f) * verticalSpacing;
-                Vector2 targetPos = new Vector2(leaderPos.x + horizontalOffset, leaderPos.y + offsetY);
-                bots[i].Autopilot(targetPos);
-            }
-        }
-
         public static async void CommandF9() => Program.LogSpecial("F9: Command executed (stub).");
 
         private static void CommandStopShipsInSameGalAsLeader()
