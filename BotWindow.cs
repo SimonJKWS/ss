@@ -425,13 +425,37 @@ namespace ssbot_6_cs
 
                     File.WriteAllText("dump.txt", dumpStr);
                 };
-                contextMenu.Items.Add("Dump GUI as MemoryAddresses").Click += (sender, args) =>
+                contextMenu.Items.Add("Dump GUI(0x38, 0x20) as MemoryAddresses").Click += (sender, args) =>
                 {
                     try
                     {
                         BotDebugTools.DumpGuiTreeAsMemoryAddresses(forBot, "guiStart");
-                        BotDebugTools.DumpGuiTreeAsMemoryAddresses(forBot, "gui2Start");
-                        forBot.Log("GUI pointers dumped in C# format to: VerifiedGuiPointers_guiStart.cs and gui2Start.cs");
+                        forBot.Log("GUI pointers dumped in C# format to: VerifiedGuiPointers_guiStart.cs");
+                    }
+                    catch (Exception ex)
+                    {
+                        forBot.LogError("GUI dump failed: " + ex.Message);
+                    }
+                };
+                contextMenu.Items.Add("Dump GUI2(0x40, 0x8 as MemoryAddresses").Click += (sender, args) =>
+                {
+                    try
+                    {
+
+                        //BotDebugTools.DumpGuiTreeAsMemoryAddresses2(forBot, "gui2Start");
+                        forBot.Log("GUI pointers dumped in C# format to: VerifiedGuiPointers_gui2Start.cs");
+                    }
+                    catch (Exception ex)
+                    {
+                        forBot.LogError("GUI dump failed: " + ex.Message);
+                    }
+                };
+                contextMenu.Items.Add("Dump GUI3(0x38, 0x4) as MemoryAddresses").Click += (sender, args) =>
+                {
+                    try
+                    {
+                        BotDebugTools.DumpGuiTreeAsMemoryAddresses3(forBot, "gui3Start");
+                        forBot.Log("GUI pointers dumped in C# format to: VerifiedGuiPointers_gui3Start.cs");
                     }
                     catch (Exception ex)
                     {

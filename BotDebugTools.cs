@@ -7,29 +7,123 @@ using ssbot_6_cs;
 
 namespace ssbot_6_cs
 {
-        internal static class BotDebugTools
+    internal static class BotDebugTools
+    {
+        public static void DumpGuiTreeAsMemoryAddresses(BotInstance bot, string baseLabel = "guiStart")
         {
-            public static void DumpGuiTreeAsMemoryAddresses(BotInstance bot, string baseLabel = "guiStart")
-            {
-                var memory = bot.memory;
-                nint baseAddr = baseLabel == "gui2Start" ? memory.gui2Start.finalAddress : memory.guiStart.finalAddress;
-                nint guiStart = memory.ReadAddress(baseAddr);
-                SSGuiElement root = new();
-                root.Read(memory, guiStart);
+            var memory = bot.memory;
 
-                List<string> output = new();
-                output.Add("// ===== GUI MemoryAddress Dump =====");
-                string label = baseLabel == "gui2Start" ? "GUI2_BASE" : "GUI_BASE";
-                 var basePath = baseLabel == "gui2Start"
-                    ? new List<int> { 0x38, 0x24 }
-:                     new List<int> { 0x38, 0x20 };
+            nint baseAddr = baseLabel switch
+            {
+                "gui2Start" => memory.gui2Start.finalAddress,
+                "gui3Start" => memory.gui3Start.finalAddress,
+                _ => memory.guiStart.finalAddress
+            };
+
+            nint guiStart = memory.ReadAddress(baseAddr);
+            SSGuiElement root = new();
+            root.Read(memory, guiStart);
+
+            List<string> output = new();
+            output.Add("// ===== GUI MemoryAddress Dump =====");
+
+            string label = baseLabel switch
+            {
+                "gui2Start" => "GUI2_BASE",
+                "gui3Start" => "GUI_BASE",  // Still GUI_BASE as that's the underlying static address
+                _ => "GUI_BASE"
+            };
+
+            List<int> basePath = baseLabel switch
+            {
+                "gui2Start" => new List<int> { 0x38, 0x24 },
+                "gui3Start" => new List<int> { 0x38, 0x4 },
+                _ => new List<int> { 0x38, 0x20 }
+            };
 
             Traverse(memory, root, label, basePath, output, 0);
 
             string file = $"VerifiedGuiPointers_{baseLabel}.cs";
-                File.WriteAllLines(file, output);
-                bot.Log($"[GUI Dump] Written to {file}");
-            }
+            File.WriteAllLines(file, output);
+            bot.Log($"[GUI Dump] Written to {file}");
+        }
+        public static void DumpGuiTreeAsMemoryAddresses2(BotInstance bot, string baseLabel = "gui2Start")
+        {
+            var memory = bot.memory;
+
+            nint baseAddr = baseLabel switch
+            {
+                "guiStart" => memory.gui2Start.finalAddress,
+                "gui3Start" => memory.gui3Start.finalAddress,
+                _ => memory.gui2Start.finalAddress
+            };
+
+            nint gui2Start = memory.ReadAddress(baseAddr);
+            SSGuiElement root = new();
+            root.Read(memory, gui2Start);
+
+            List<string> output = new();
+            output.Add("// ===== GUI MemoryAddress Dump =====");
+
+            string label = baseLabel switch
+            {
+                "guiStart" => "GUI_BASE",
+                "gui3Start" => "GUI_BASE",  // Still GUI_BASE as that's the underlying static address
+                _ => "GUI2_BASE"
+            };
+
+            List<int> basePath = baseLabel switch
+            {
+                "guiStart" => new List<int> { 0x38, 0x20 },
+                "gui3Start" => new List<int> { 0x38, 0x4 },
+                _ => new List<int> { 0x40, 0x8 }
+            };
+
+            Traverse(memory, root, label, basePath, output, 0);
+
+            string file = $"VerifiedGuiPointers_{baseLabel}.cs";
+            File.WriteAllLines(file, output);
+            bot.Log($"[GUI Dump] Written to {file}");
+        }
+
+        public static void DumpGuiTreeAsMemoryAddresses3(BotInstance bot, string baseLabel = "guiStart3")
+        {
+            var memory = bot.memory;
+
+            nint baseAddr = baseLabel switch
+            {
+                "gui2Start" => memory.gui2Start.finalAddress,
+                "gui3Start" => memory.guiStart.finalAddress,
+                _ => memory.gui3Start.finalAddress
+            };
+
+            nint gui3Start = memory.ReadAddress(baseAddr);
+            SSGuiElement root = new();
+            root.Read(memory, gui3Start);
+
+            List<string> output = new();
+            output.Add("// ===== GUI MemoryAddress Dump =====");
+
+            string label = baseLabel switch
+            {
+                "gui2Start" => "GUI2_BASE",
+                "gui3Start" => "GUI_BASE",  // Still GUI_BASE as that's the underlying static address
+                _ => "GUI3_BASE"
+            };
+
+            List<int> basePath = baseLabel switch
+            {
+                "gui2Start" => new List<int> { 0x38, 0x24 },
+                "guiStart" => new List<int> { 0x38, 0x20 },
+                _ => new List<int> { 0x38, 0x4 }
+            };
+
+            Traverse(memory, root, label, basePath, output, 0);
+
+            string file = $"VerifiedGuiPointers_{baseLabel}.cs";
+            File.WriteAllLines(file, output);
+            bot.Log($"[GUI Dump] Written to {file}");
+        }
 
         private static void Traverse(Memory memory, SSGuiElement element, string baseLabel, List<int> path, List<string> output, int indent)
         {
@@ -86,10 +180,15 @@ namespace ssbot_6_cs
             string baseName = !string.IsNullOrWhiteSpace(name) ? name : fallback;
             if (string.IsNullOrWhiteSpace(baseName)) return "unnamedElement";
 
-            // Cleanup to make it a valid identifier
             baseName = new string(baseName.Where(char.IsLetterOrDigit).ToArray());
+            if (string.IsNullOrEmpty(baseName)) return "unnamedElement";
+
             if (char.IsDigit(baseName[0])) baseName = "_" + baseName;
             return char.ToLowerInvariant(baseName[0]) + baseName.Substring(1);
         }
+
+
     }
-    }
+ 
+
+}

@@ -40,6 +40,7 @@ namespace ssbot_6_cs {
         public MemoryAddress dockedAt = new(0x00856714, new List<int> { 0x0, 0x8, 0x4, 0x9C }, 0x0);
         public MemoryAddress guiStart = new(GUI_BASE, new List<int> { 0x38, 0x20 }, 0x0);
         public MemoryAddress gui2Start = new(GUI_BASE, new List<int> { 0x40, 0x8, 0x14 }, 0x0);
+        public MemoryAddress gui3Start = new(GUI_BASE, new List<int> { 0x38, 0x4 }, 0x0);
         public MemoryAddress isLoggedOn = new(0x856E7C, 0x0);
         public MemoryAddress isCharacterSelected = new(0x8D68F0, 0x0);
         public MemoryAddress selectedCharacter = new(0x855778, 0x0);
@@ -161,6 +162,7 @@ namespace ssbot_6_cs {
             dockedAt.ResolveAddress(this);
             guiStart.ResolveAddress(this);
             gui2Start.ResolveAddress(this);
+            gui3Start.ResolveAddress(this);
             loginInput.ResolveAddress(this);
             isp2p.ResolveAddress(this);
 
@@ -272,6 +274,22 @@ namespace ssbot_6_cs {
                 }
             }
             return true;
+        }
+
+        public nint ResolvePointerChain(nint baseAddr, List<int> offsets)
+        {
+            nint current = baseAddr;
+
+            foreach (var offset in offsets)
+            {
+                if (current == IntPtr.Zero)
+                    return IntPtr.Zero;
+
+                current = ReadAddress(current);
+                current += offset;
+            }
+
+            return current;
         }
 
         static (byte[] pattern, byte[] mask) ParsePatternWithMask(string hexPattern)
