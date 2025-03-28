@@ -548,126 +548,60 @@ namespace ssbot_6_cs
 
         private void button_test_Click(object sender, EventArgs e)
         {
-            //lock(Program.bots) {
-            //    ShipPlanner.maxShipTech = 22;
-            //    ShipPlanner.extraElec = 2000;
-            //    ShipPlanner.score_dps = 1f;
-            //    ShipPlanner.characterClassMultipliers = CharacterClass.sniper.multipliers;
-            //    ShipPlanner.characterClassMultipliers.FinalizeMultipliers();
-            //    ShipPlanner.inputWeapons = new() {
-            //        new(ItemDatabase.weapons[0]),
-            //        //new(ItemDatabase.weapons[1]),
-            //        //new(ItemDatabase.weapons[2])
-            //    };
-            //    Program.Log("Possible builds: " + ShipPlanner.PossibleCombinations());
-            //    var builds = ShipPlanner.GetBestBuilds();
-            //    Program.Log("builds: " + builds.Count);
-
-
-            //    // Test build
-            //    var testBuild = new ShipPlanner.Build();
-            //    testBuild.ship = ItemDatabase.ships.Find(s => s.name == "Isvas'ayu");
-            //    testBuild.augmenter1 = ItemDatabase.augmenters.Find(e => e.name == "Adamanturized Rage Augmenter");
-            //    testBuild.augmenter2 = ItemDatabase.augmenters.Find(e => e.name == "Hantr Psu");
-            //    testBuild.augmenter3 = ItemDatabase.augmenters.Find(e => e.name == "Hantr Psu");
-            //    testBuild.shield = ItemDatabase.shields[0];
-            //    testBuild.cloak = ItemDatabase.cloaks[0];
-            //    testBuild.energy = ItemDatabase.energies[0];
-            //    testBuild.charger = ItemDatabase.chargers[0];
-
-
-            //    testBuild.SumMultipliers();
-            //    testBuild.CalculateStats();
-            //    testBuild.score = testBuild.GetBuildScore();
-
-            //    Program.Log("a");
-            //}
-
-            //lock(Program.bots) {
-            //    //Program.bots[0].memory.WriteWString("thyra", Program.bots[0].memory.loginInput);
-            //    try {
-            //    } catch(System.Exception ex) {
-            //        Program.LogException(ex);
-            //    }
-            //}
-
-            //string[] lines = str.Split('\n');
-            //var fixedStr = "";
-            //foreach(var line in lines) {
-            //    var parts = line.Split('|');
-            //    if(parts.Length != 6) continue;
-            //    var sellprice = long.Parse(parts[0]);
-            //    var buyprice = long.Parse(parts[1]);
-            //    var keepamount = long.Parse(parts[2]);
-            //    var buyamount = long.Parse(parts[3]);
-            //    var name = parts[5].Trim();
-
-            //    var fix = $"{sellprice} | 1 | {keepamount} | {buyamount} | {int.MaxValue - 1} | {name}";
-            //    fixedStr += fix + "\n";
-            //}
-            //File.WriteAllText("fixed trade bay.txt", fixedStr);
-
-            lock (UniverseMap.mtx)
+            try
             {
-                int i = 0;
-                //foreach(var gal in UniverseMap.galaxies) {
-                //    if(gal.layer != "Wild Space") continue;
-                //    gal.scheduledForRemap = true;
-                //    i++;
-                //}
-                //UniverseMap.Save();
-                //Program.Log("Scheduled " + i + " gals for remap");
+                // Configure ShipPlanner parameters
+                ShipPlanner.maxShipTech = 22;
+                ShipPlanner.extraElec = 2000;
+                ShipPlanner.score_dps = 1f;
+                ShipPlanner.score_shield = 0.5f;
+                ShipPlanner.score_shieldRegen = 0.5f;
+                ShipPlanner.score_sustainableDps = 1f;
+                ShipPlanner.score_hps = 1f;
+                ShipPlanner.score_sustainableHps = 1f;
+                ShipPlanner.score_resist = 1f;
+                ShipPlanner.score_elec = 1f;
+                ShipPlanner.minWeaponSustainability = 0.75f; // Example threshold
+                ShipPlanner.minElecRegen = 50;             // Example minimum energy regeneration
 
-                //List<Galaxy> toDelete = new();
-                //foreach(var gal in UniverseMap.galaxies) {
-                //    foreach(var wormhole in gal.wormholes) {
-                //        if(wormhole.leadsTo.StartsWith("le to")) {
-                //            toDelete.Add(gal);
-                //            break;
-                //        }
-                //    }
-                //    //if(gal.name.StartsWith("le to ")) {
-                //    //    toDelete.Add(gal);
-                //    //}
-                //}
-                //foreach(var item in toDelete) {
-                //    item.scheduledForRemap = true;
-                //}
-                //UniverseMap.Save();
-                //Program.Log("Deleted " + toDelete.Count + " gals");
+                // Set the character multipliers (sniper in this example)
+                ShipPlanner.characterClassMultipliers = CharacterClass.sniper.multipliers;
+                ShipPlanner.characterClassMultipliers.FinalizeMultipliers();
 
-                //                var text = @"
-                //Tech	Name	Size	Bonuses	Source	Restrictions
-                //0	Minor Aggravation Augmenter	1	Damage +16%, Hostility +40%	AI Drop	
-                //0	Minor Agility Augmenter	1	Speed +10%, Docking Speed +50%, Thrust +20%, Turning +80%	AI Drop	
-                //0	Minor Capacity Augmenter	1	Capacity +40%	AI Drop	
-                //0	Minor Damage Augmenter	1	Damage +20%	AI Drop	
-                //0	Minor Docking Augmenter	1	Docking Speed +200%, Capacity +20%	AI Drop	
-                //0	Minor Electric Augmenter	1	Energy Charge +40%	AI Drop	";
+                // Set input weapons; here we’re using the first weapon from the database
+                ShipPlanner.inputWeapons = new List<ItemDatabase.Weapon>
+        {
+            new(ItemDatabase.weapons[0])
+        };
 
-                //                var asdf = text.Split('\t');
+                // Log the theoretical number of possible builds
+                long possibleBuilds = ShipPlanner.PossibleCombinations();
+                Program.Log("Possible builds: " + possibleBuilds);
 
-                //                foreach(var item in asdf) {
-                //                    Program.Log(item.ToString());
-                //                }
+                // Generate the builds
+                var builds = ShipPlanner.GetBestBuilds();
+                Program.Log("Builds found: " + builds.Count);
 
-            }
-            async void asdf()
-            {
-                var bot = Program.bots[0];
-                SSGuiElement blackboxText = SSGuiElement.FindByName(bot.memory, "BlackBoxStaticText", 3, true);
-                if (blackboxText == null)
+                // If any builds were generated, log/display details of the top (best-scoring) build
+                if (builds.Count > 0)
                 {
-                    Program.Log("dialog not found");
-                    return;
+                    var topBuild = builds[0];
+                    string buildDetails = $"Top Build:\n" +
+                                          $"Ship: {topBuild.ship?.name}\n" +
+                                          $"Shield: {topBuild.shield?.name}\n" +
+                                          $"Energy: {topBuild.energy?.name}\n" +
+                                          $"Augmenters: {topBuild.augmenter1?.name}, {topBuild.augmenter2?.name}, {topBuild.augmenter3?.name}\n" +
+                                          $"Score: {topBuild.score}";
+                    Program.Log(buildDetails);
+
+                    // Optionally, update a UI control with the build details:
+                    // txtBuildDetails.Text = buildDetails;
                 }
-                bot.gameChat.SendMessage("Event", "/mc Twisted Torch");
-                await Task.Delay(2000);
-                blackboxText.Read(bot.memory, blackboxText.address);
-                MCDataExtractor.ExtractMCData(blackboxText.text, out var buyData, out var sellData);
-                //Program.Log(blackboxText.text);
             }
-            asdf();
+            catch (Exception ex)
+            {
+                Program.LogException(ex);
+            }
         }
 
         private void BotWindow_FormClosing(object sender, FormClosingEventArgs e)

@@ -1,6 +1,9 @@
-﻿namespace ssbot_6_cs {
-    internal static class ShipPlanner {
-        public struct Stats {
+﻿namespace ssbot_6_cs
+{
+    internal static class ShipPlanner
+    {
+        public struct Stats
+        {
             public double shield;
             public double energy;
             public double shieldRegen;
@@ -33,7 +36,8 @@
         public static double minElecRegen;
         public static int maxShipTech = 99;
 
-        public static long PossibleCombinations() {
+        public static long PossibleCombinations()
+        {
             return ItemDatabase.ships.Count * ItemDatabase.shields.Count * ItemDatabase.energies.Count
                 * ItemDatabase.engines.Count * ItemDatabase.capacitors.Count
                 * ItemDatabase.chargers.Count * ItemDatabase.radars.Count * ItemDatabase.cloaks.Count
@@ -41,7 +45,8 @@
                 * ItemDatabase.augmenters.Count * ItemDatabase.augmenters.Count;
         }
 
-        public class Build {
+        public class Build
+        {
             public Stats stats;
             public ItemDatabase.Multipliers totalMultipliers = new();
             private List<ItemDatabase.Weapon> weapons = new();
@@ -61,31 +66,34 @@
             public ItemDatabase.Augmenter? augmenter6;
 
             public double score;
-            public void SumMultipliers() {
+            public void SumMultipliers()
+            {
                 totalMultipliers = new();
-                foreach(var weapon in inputWeapons) {
-                    if(weapon.multipliers != null) totalMultipliers += weapon.multipliers;
+                foreach (var weapon in inputWeapons)
+                {
+                    if (weapon.multipliers != null) totalMultipliers += weapon.multipliers;
                 }
 
-                if(ship != null && ship.multipliers != null) totalMultipliers += ship.multipliers;
-                if(shield != null && shield.multipliers != null) totalMultipliers += shield.multipliers;
-                if(energy != null && energy.multipliers != null) totalMultipliers += energy.multipliers;
-                if(engine != null && engine.multipliers != null) totalMultipliers += engine.multipliers;
-                if(capacitor != null && capacitor.multipliers != null) totalMultipliers += capacitor.multipliers;
-                if(charger != null && charger.multipliers != null) totalMultipliers += charger.multipliers;
-                if(radar != null && radar.multipliers != null) totalMultipliers += radar.multipliers;
-                if(cloak != null && cloak.multipliers != null) totalMultipliers += cloak.multipliers;
-                if(augmenter1 != null && augmenter1.multipliers != null) totalMultipliers += augmenter1.multipliers;
-                if(augmenter2 != null && augmenter2.multipliers != null) totalMultipliers += augmenter2.multipliers;
-                if(augmenter3 != null && augmenter3.multipliers != null) totalMultipliers += augmenter3.multipliers;
-                if(augmenter4 != null && augmenter4.multipliers != null) totalMultipliers += augmenter4.multipliers;
-                if(augmenter5 != null && augmenter5.multipliers != null) totalMultipliers += augmenter5.multipliers;
-                if(augmenter6 != null && augmenter6.multipliers != null) totalMultipliers += augmenter6.multipliers;
+                if (ship != null && ship.multipliers != null) totalMultipliers += ship.multipliers;
+                if (shield != null && shield.multipliers != null) totalMultipliers += shield.multipliers;
+                if (energy != null && energy.multipliers != null) totalMultipliers += energy.multipliers;
+                if (engine != null && engine.multipliers != null) totalMultipliers += engine.multipliers;
+                if (capacitor != null && capacitor.multipliers != null) totalMultipliers += capacitor.multipliers;
+                if (charger != null && charger.multipliers != null) totalMultipliers += charger.multipliers;
+                if (radar != null && radar.multipliers != null) totalMultipliers += radar.multipliers;
+                if (cloak != null && cloak.multipliers != null) totalMultipliers += cloak.multipliers;
+                if (augmenter1 != null && augmenter1.multipliers != null) totalMultipliers += augmenter1.multipliers;
+                if (augmenter2 != null && augmenter2.multipliers != null) totalMultipliers += augmenter2.multipliers;
+                if (augmenter3 != null && augmenter3.multipliers != null) totalMultipliers += augmenter3.multipliers;
+                if (augmenter4 != null && augmenter4.multipliers != null) totalMultipliers += augmenter4.multipliers;
+                if (augmenter5 != null && augmenter5.multipliers != null) totalMultipliers += augmenter5.multipliers;
+                if (augmenter6 != null && augmenter6.multipliers != null) totalMultipliers += augmenter6.multipliers;
                 totalMultipliers.FinalizeMultipliers();
-                if(characterClassMultipliers != null) totalMultipliers *= characterClassMultipliers;
+                if (characterClassMultipliers != null) totalMultipliers *= characterClassMultipliers;
             }
 
-            public void CalculateStats() {
+            public void CalculateStats()
+            {
                 stats.shield = shield!.bank * totalMultipliers.shield;
                 stats.energy = energy!.bank * totalMultipliers.energy;
                 stats.shieldRegen = shield.regen * totalMultipliers.shieldRegen;
@@ -99,7 +107,8 @@
                 float bestHps = 0;
                 float bestSustainableHps = 0;
                 weapons.Clear();
-                foreach (var weapon in inputWeapons) {
+                foreach (var weapon in inputWeapons)
+                {
                     ItemDatabase.Weapon w = new(weapon);
                     weapons.Add(w);
                     w.electricity *= stats.energyEfficiency;
@@ -113,17 +122,22 @@
 
                     w.CalculateSustain(stats.energyRegen, stats.energy);
                     var critChance = MathF.Min(0.05f + totalMultipliers.critChance, 1);
-                    if (w.damage > 0) {
+                    if (w.damage > 0)
+                    {
                         w.dps = w.damage * w.rateOfFire;
                         w.critDps = w.dps + (critChance * totalMultipliers.critDamage * w.dps);
                         w.sustainableDps = w.critDps * MathF.Min(w.energySutainability, 1);
-                        if (w.critDps > bestDps) {
+                        if (w.critDps > bestDps)
+                        {
                             bestDps = w.critDps;
                         }
-                        if (w.sustainableDps > bestSustainableDps) {
+                        if (w.sustainableDps > bestSustainableDps)
+                        {
                             bestSustainableDps = w.sustainableDps;
                         }
-                    }else if(w.damage < 0) {
+                    }
+                    else if (w.damage < 0)
+                    {
                         w.hps = (w.damage * -1) * w.rateOfFire * totalMultipliers.transferencePower;
                         w.critHps = w.hps + (critChance * (1.5f * totalMultipliers.critDamage) * w.hps);
                         var energySustain = (float)(stats.energyRegen / w.eps);
@@ -132,21 +146,24 @@
                         var acceptedSustain = MathF.Min(energySustain, shieldSustain);
                         w.sustainableHps = w.critHps * acceptedSustain;
 
-                        if(w.critHps > bestHps) {
+                        if (w.critHps > bestHps)
+                        {
                             bestHps = w.critHps;
                         }
-                        if(w.sustainableHps > bestSustainableHps) {
+                        if (w.sustainableHps > bestSustainableHps)
+                        {
                             bestSustainableHps = w.sustainableHps;
                         }
                     }
                 }
-                if(bestDps != 0) stats.dps = bestDps;
-                if(bestSustainableDps != 0) stats.sustainableDps = bestSustainableDps;
-                if(bestHps != 0) stats.hps = bestHps;
-                if(bestSustainableHps != 0) stats.sustainableHps = bestSustainableHps;
+                if (bestDps != 0) stats.dps = bestDps;
+                if (bestSustainableDps != 0) stats.sustainableDps = bestSustainableDps;
+                if (bestHps != 0) stats.hps = bestHps;
+                if (bestSustainableHps != 0) stats.sustainableHps = bestSustainableHps;
             }
 
-            public double GetBuildScore() {
+            public double GetBuildScore()
+            {
                 if (!IsAcceptableBuild()) return 0;
                 double total = 0;
                 total += stats.shield * score_shield;
@@ -157,10 +174,13 @@
                 total += stats.energyRegen * score_elec;
                 return total;
             }
-            public bool IsAcceptableBuild() {
+            public bool IsAcceptableBuild()
+            {
                 bool ok = weapons.Count == 0;
-                foreach (var weapon in weapons) {
-                    if (weapon.energySutainability >= minWeaponSustainability) {
+                foreach (var weapon in weapons)
+                {
+                    if (weapon.energySutainability >= minWeaponSustainability)
+                    {
                         ok = true;
                         break;
                     }
@@ -171,7 +191,8 @@
             }
         }
 
-        public static List<Build> GetBestBuilds() {
+        public static List<Build> GetBestBuilds()
+        {
             List<Build> ret = new List<Build>();
 
             int totalCombinations = ItemDatabase.ships.Count * ItemDatabase.shields.Count * ItemDatabase.energies.Count *
@@ -181,22 +202,34 @@
 
             int thisCombination = 0;
             // Generate all possible combinations of items
-            foreach (var ship in ItemDatabase.ships) {
+            foreach (var ship in ItemDatabase.ships)
+            {
                 if (ship.tech > maxShipTech) continue;
-                foreach (var shield in ItemDatabase.shields) {
-                    foreach (var energy in ItemDatabase.energies) {
-                        foreach (var engine in ItemDatabase.engines) {
-                            foreach (var capacitor in ItemDatabase.capacitors) {
-                                foreach (var charger in ItemDatabase.chargers) {
-                                    foreach (var radar in ItemDatabase.radars) {
-                                        foreach (var cloak in ItemDatabase.cloaks) {
-                                            foreach (var augmenter1 in ItemDatabase.augmenters) {
+                foreach (var shield in ItemDatabase.shields)
+                {
+                    foreach (var energy in ItemDatabase.energies)
+                    {
+                        foreach (var engine in ItemDatabase.engines)
+                        {
+                            foreach (var capacitor in ItemDatabase.capacitors)
+                            {
+                                foreach (var charger in ItemDatabase.chargers)
+                                {
+                                    foreach (var radar in ItemDatabase.radars)
+                                    {
+                                        foreach (var cloak in ItemDatabase.cloaks)
+                                        {
+                                            foreach (var augmenter1 in ItemDatabase.augmenters)
+                                            {
                                                 if (ship.tech < augmenter1.tech) continue;
-                                                foreach (var augmenter2 in ItemDatabase.augmenters) {
+                                                foreach (var augmenter2 in ItemDatabase.augmenters)
+                                                {
                                                     if (ship.tech < augmenter2.tech) continue;
-                                                    foreach (var augmenter3 in ItemDatabase.augmenters) {
+                                                    foreach (var augmenter3 in ItemDatabase.augmenters)
+                                                    {
                                                         if (ship.tech < augmenter3.tech) continue;
-                                                        foreach (var augmenter4 in ItemDatabase.augmenters) {
+                                                        foreach (var augmenter4 in ItemDatabase.augmenters)
+                                                        {
                                                             if (ship.tech < augmenter4.tech) continue;
                                                             Build build = new();
                                                             thisCombination++;
@@ -221,11 +254,13 @@
 
                                                             build.score = build.GetBuildScore();
 
-                                                            if (ret.Count == 0) {
+                                                            if (ret.Count == 0)
+                                                            {
                                                                 ret.Add(build);
                                                             }
                                                             var lastScore = ret.Last().score;
-                                                            if (build.score > lastScore) {
+                                                            if (build.score > lastScore)
+                                                            {
                                                                 ret.Add(build);
                                                             }
                                                         }
@@ -241,7 +276,8 @@
                 }
             }
 
-            void Build() {
+            void Build()
+            {
 
             }
 
@@ -251,11 +287,14 @@
         }
     }
 
-    internal class CharacterClass {
+    internal class CharacterClass
+    {
         public ItemDatabase.Multipliers multipliers;
 
-        public static CharacterClass sniper = new() {
-            multipliers = new() {
+        public static CharacterClass sniper = new()
+        {
+            multipliers = new()
+            {
                 shield = 0.04f * 3,
                 damage = (1.4f * 1.09f * 1.9f * 1.9f * 1.5f) - 1,
                 rateOfFire = -0.3f,
