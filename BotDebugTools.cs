@@ -182,8 +182,6 @@ namespace ssbot_6_cs
         /// <param name="mem">The memory instance to read from.</param>
         internal static void Inspect(string elementName, Memory mem)
         {
-            var root = SSGuiElement.GetFirstWindow(mem);
-            root.GetChildren(mem);
 
             var el = SSGuiElement.FindByName(mem, elementName, 6, true);
             if (el == null)
