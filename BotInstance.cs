@@ -1154,108 +1154,8 @@ namespace ssbot_6_cs {
             mtxTractor = false;
         }
 
-        public void ReturnToHomeBase()
-        {
-            GoToAndDockAtHomeBase();
-        }
 
-        public async void ChangeToShip(string shipAlias)
-        {
-            LogAction($"[GUI] Attempting to switch to ship: {shipAlias}");
-
-            // Step 1: Open the ship dialog
-            memory.Write(false, memory.shipDialogToggle);
-            await Task.Delay(100);
-            memory.Write(true, memory.shipDialogToggle);
-            await Task.Delay(2000);
-            memory.UpdateAddresses();
-
-            // Step 2: Locate shipsDialog and ship list table
-            var shipsDialog = SSGuiElement.FindByName(memory, "shipsDialog", 5, true);
-            if (shipsDialog == null)
-            {
-                LogError("Could not find shipsDialog");
-                return;
-            }
-
-            shipsDialog.GetChildren(memory);
-            var shipsTableShipList = shipsDialog.FindChildByName(memory, "shipsTableShipList", 3);
-            if (shipsTableShipList == null)
-            {
-                LogError("Could not find shipsTableShipList");
-                return;
-            }
-
-            shipsTableShipList.GetChildren(memory);
-            Log($"[GUI] Searching {shipsTableShipList.children.Count} rows for alias '{shipAlias}'...");
-
-            int rowIndex = 0;
-            foreach (var row in shipsTableShipList.children)
-            {
-                row.GetChildren(memory);
-
-                foreach (var cell in row.children)
-                {
-                    if (!string.IsNullOrWhiteSpace(cell.text))
-                    {
-                        Log($"[GUI] Row {rowIndex} Cell: '{cell.text}'");
-
-                        if (cell.text.Equals(shipAlias, StringComparison.OrdinalIgnoreCase))
-                        {
-                            Vector2 clickPos = row.position + new Vector2(Random(10, 80), Random(5, 20));
-                            clickPos *= Program.GetDPIScaling();
-
-                            MouseMove(clickPos);
-                            await Task.Delay(Random(40, 90));
-                            await LeftClick(clickPos);
-                            await Task.Delay(Random(50, 110));
-                            await LeftClick(clickPos); // double-click
-
-                            LogAction($"[GUI] Switched to ship '{shipAlias}' via double-click on row {rowIndex}.");
-                            await Task.Delay(500);
-                            await Undock();
-                            return;
-                        }
-                    }
-                }
-
-                rowIndex++;
-            }
-
-            // 🚨 If alias not found, fallback to hardcoded row index
-            LogError($"[GUI] Alias '{shipAlias}' not found in visible GUI. Falling back to row index...");
-
-            // Try row index fallback based on known sort order
-            int fallbackIndex = shipAlias switch
-            {
-                "aMAINSHIP" => 0,
-                "bPROSPECTOR" => 1,
-                "cLOOT" => 2,
-                _ => 0
-            };
-
-            if (shipsTableShipList.children.Count > fallbackIndex)
-            {
-                var fallbackRow = shipsTableShipList.children[fallbackIndex];
-                Vector2 clickPos = fallbackRow.position + new Vector2(Random(10, 80), Random(5, 20));
-                clickPos *= Program.GetDPIScaling();
-
-                MouseMove(clickPos);
-                await Task.Delay(Random(40, 90));
-                await LeftClick(clickPos);
-                await Task.Delay(Random(50, 110));
-                await LeftClick(clickPos);
-
-                LogAction($"[GUI] Fallback: Clicked row index {fallbackIndex} for ship '{shipAlias}'");
-                await Task.Delay(500);
-                await Undock();
-            }
-            else
-            {
-                LogError($"[GUI] Cannot fallback: Not enough rows visible for index {fallbackIndex}");
-            }
-        }
-
+        // Tasks and other related items
         public async Task<bool> TaskSwitchToShip(string shipAlias)
         {
             if (mtxTaskExecution) return false;
@@ -1264,7 +1164,6 @@ namespace ssbot_6_cs {
             try
             {
                 memory.UpdateAddresses();
-
 
                 if (!GoToAndDockAtHomeBase())
                     return false;
@@ -1276,7 +1175,8 @@ namespace ssbot_6_cs {
                     return true;
                 }
 
-                ChangeToShip(shipAlias);
+                // ✅ Await the ChangeToShip method
+                await Ships.ChangeToShip(this, shipAlias);
 
                 currentTask = BotTask.None;
                 return true;
@@ -1316,8 +1216,6 @@ namespace ssbot_6_cs {
                     _ = Undock(); // non-blocking fire-and-forget is fine here
                     return false;
                 }
-
-                // ✅ Docked and it's the right base
                 return true;
             }
 
@@ -1403,20 +1301,28 @@ namespace ssbot_6_cs {
         }
 
         private bool mtxDock;
-        public async Task Undock() {
-            if(mtxDock) return;
+        public async Task Undock()
+        {
+            if (mtxDock) return;
             mtxDock = true;
-            if(IsDocked()) {
-                var undockPos = memory.ReadGUIPos(memory.undockButtonPos);
-                if(undockPos == Vector2.zero) {
-                    ai?.LogAction("Undock button not found");
-                    mtxDock = false;
-                    return;
-                }
-                ai?.LogAction(undockPos.ToString());
-                await LeftClick(undockPos + new Vector2(5, 5));
-                if(IsDocked()) await Task.Delay(200);
+
+            if (!IsDocked())
+            {
+                mtxDock = false;
+                return;
             }
+
+            var undockPos = memory.ReadGUIPos(memory.undockButtonPos);
+            if (undockPos == Vector2.zero)
+            {
+                mtxDock = false;
+                return;
+            }
+
+            await Task.Delay(200);
+            await LeftClick(undockPos + new Vector2(5, 5)); // Offset click to avoid missing
+            await Task.Delay(200);
+
             mtxDock = false;
         }
 

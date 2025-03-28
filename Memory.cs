@@ -19,6 +19,8 @@ namespace ssbot_6_cs {
         public IntPtr hProcess { get; private set; }
         public uint processId { get; private set; }
 
+        public const nint NullPtr = (nint)0;
+
         public void Attach(IntPtr hProcess, uint processId) {
             isReady = false;
             this.hProcess = hProcess;
@@ -97,6 +99,7 @@ namespace ssbot_6_cs {
         public MemoryAddress shipInfoToggle = new(GUI_BASE, new List<int> { 0x38, 0x4, 0x20, 0x0 }, 0x98);
         public MemoryAddress shipDialogToggle = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0xC, 0xC, 0x40, 0xC, 0x24, 0x0 }, 0x98);
         public MemoryAddress shipBonusToggle = new(GUI_BASE, new List<int> { 0x38, 0x4, 0x20, 0x0 }, 0x98);
+        public MemoryAddress stationShipWindowToggle = new(GUI_BASE, new List<int> { 0x38, 0x4, 0x4, 0x0, 0x0, 0x4, 0x20, 0x0 }, 0x98);
         public MemoryAddress ReclaimDialogToggle = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x1C, 0xC, 0x4, 0x0}, 0x98);
         public MemoryAddress characterSelectionWindow = new(GUI_BASE, new List<int> { 0x40, 0x8, 0x14, 0x18 }, 0x0);
         public MemoryAddress blackBoxStaticText = new(GUI_BASE, new List<int> { 0xC, 0xC, 0xC, 0x30, 0xC, 0x14 }, 0x0);
@@ -213,7 +216,7 @@ namespace ssbot_6_cs {
             ReclaimDialogToggle.ResolveAddress(this);
             shipBonusToggle.ResolveAddress(this);
             shipDialogToggle.ResolveAddress(this);
-
+            stationShipWindowToggle.ResolveAddress(this);
             characterSelectionWindow.ResolveAddress(this);
             blackBoxStaticText.ResolveAddress(this);
         }

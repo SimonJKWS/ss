@@ -341,6 +341,20 @@ namespace ssbot_6_cs
                 {
                     forBot.dumpLoots = true;
                 };
+                contextMenu.Items.Add("Inspect GUI Element").Click += (sender, args) =>
+                {
+                    string elementName = Prompt.ShowDialog("Enter GUI element name to inspect:", "GUI Inspector");
+
+                    if (!string.IsNullOrWhiteSpace(elementName))
+                    {
+                        GUIInspector.Inspect(elementName, forBot.memory);
+                        MessageBox.Show($"Inspect log for '{elementName}' written to console output.", "Done");
+                    }
+                    else
+                    {
+                        MessageBox.Show("No element name entered.", "Cancelled");
+                    }
+                };
                 contextMenu.Items.Add("Go dump loots to base and pause").Click += (sender, args) =>
                 {
                     forBot.dumpLoots = true;
@@ -425,18 +439,6 @@ namespace ssbot_6_cs
 
                     File.WriteAllText("dump.txt", dumpStr);
                 };
-                contextMenu.Items.Add("Dump GUI(0x38, 0x20) as MemoryAddresses").Click += (sender, args) =>
-                {
-                    try
-                    {
-                        BotDebugTools.DumpGuiTreeAsMemoryAddresses(forBot, "guiStart");
-                        forBot.Log("GUI pointers dumped in C# format to: VerifiedGuiPointers_guiStart.cs");
-                    }
-                    catch (Exception ex)
-                    {
-                        forBot.LogError("GUI dump failed: " + ex.Message);
-                    }
-                };
                 contextMenu.Items.Add("Dump GUI2(0x40, 0x8 as MemoryAddresses").Click += (sender, args) =>
                 {
                     try
@@ -444,18 +446,6 @@ namespace ssbot_6_cs
 
                         //BotDebugTools.DumpGuiTreeAsMemoryAddresses2(forBot, "gui2Start");
                         forBot.Log("GUI pointers dumped in C# format to: VerifiedGuiPointers_gui2Start.cs");
-                    }
-                    catch (Exception ex)
-                    {
-                        forBot.LogError("GUI dump failed: " + ex.Message);
-                    }
-                };
-                contextMenu.Items.Add("Dump GUI3(0x38, 0x4) as MemoryAddresses").Click += (sender, args) =>
-                {
-                    try
-                    {
-                        BotDebugTools.DumpGuiTreeAsMemoryAddresses3(forBot, "gui3Start");
-                        forBot.Log("GUI pointers dumped in C# format to: VerifiedGuiPointers_gui3Start.cs");
                     }
                     catch (Exception ex)
                     {
