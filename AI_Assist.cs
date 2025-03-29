@@ -262,18 +262,20 @@ namespace ssbot_6_cs
                     var elecTractor = bot.inventory.GetItem(Program.ElecTractors);
                     if (bot.playerEntity.isTractored) LogAction("**ElecBeamOn**");
                     if (elecTractor != null && bot.botSettings.focusElec != "" && (!elecTractor.isEquipped || !bot.playerEntity.isTractored))
+                        
                     {
-                        var target = bot.entityList.FindByName(bot.botSettings.focusElec, ref bot.entityList.allShips);
+                        var target = bot.entityList.FindByName(bot.botSettings.focusElec, ref bot.entityList.allShips);                       
                         // Equip elec tractor
                         if (target == null) break;
                  
-                        if (target.relation != 2)
+
+                        if (target.energy / target.energyMax > 0.9f && hasLoot) shouldElec = false;
+                        if (shouldElec) bot.Tractor(target);
+                        if (target.relation != 2 || target.relation != 3)
                         {
                             shouldElec = false;
                             LogAction("Skipping target: Not in squad (relation != 2)");
                         }
-                        if (target.energy / target.energyMax > 0.9f && hasLoot) shouldElec = false;                       
-                        if (shouldElec) bot.Tractor(target);                       
                         if (!elecTractor.isEquipped)
                         {
                             Task.Delay(1000);

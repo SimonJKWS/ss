@@ -151,13 +151,14 @@ namespace ssbot_6_cs
 
         private static async Task CheckBotMovement(BotInstance bot, Vector2 targetPos, float initialDistance)
         {
-            await Task.Delay(200);
+            await Task.Delay(400);
             float newDistance = bot.playerEntity.Distance(targetPos);
             if (newDistance >= initialDistance)
             {
                 bot.Log("Bot " + bot.playerEntity.name + " is not moving toward the target; reissuing autopilot.");
                 bot.Autopilot(targetPos);
             }
+            if (!bot.IsAutopilotOn()) bot.Autopilot(targetPos);
         }
 
         private static async void CommandAPToLeaderTargetSpeedUp()
@@ -520,27 +521,26 @@ namespace ssbot_6_cs
                     continue;
                 }
                 bot.Log("Found " + ownedDrones.Count + " owned drones. Initiating scoop sequence.");
-
                 while (ownedDrones.Count > 0)
                 {
                     var nearestDrone = ownedDrones.OrderBy(d => bot.playerEntity.Distance(d.position)).First();
-
                     bot.Autopilot(nearestDrone.position);
-                    bot.SelectTarget(0);
+                    bot.SelectTarget(nearestDrone.id);
                     if (bot.playerEntity.Distance(nearestDrone.position) > 300)
                     {
                         await TrySpeedUpUntilMaxOrDestination(bot, nearestDrone.position);
+                        bot.SelectTarget(nearestDrone.id);
                     }
 
                     if (bot.playerEntity.Distance(nearestDrone.position) < 70)
                     {
-                        bot.Scoop();
-                        bot.Scoop();
-                        bot.Scoop();
+                        bot.SelectTarget(nearestDrone.id);
+                        await Task.Delay(100);
                         bot.Scoop();
                         bot.Scoop();
                         await Task.Delay(100);
                         ownedDrones.Remove(nearestDrone);
+                        await Task.Delay(100);
                     }                   
                 }
             }

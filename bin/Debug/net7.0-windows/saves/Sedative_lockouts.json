@@ -1,3 +1,34 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "Hephaestus",
+      "lockoutStart": 1743215981392,
+      "lockoutTime": 526820000
+    },
+    {
+      "lockoutGalaxy": "Forge of Hephaestus",
+      "lockoutStart": 1743216044218,
+      "lockoutTime": 526757000
+    },
+    {
+      "lockoutGalaxy": "Hermes",
+      "lockoutStart": 1743217853804,
+      "lockoutTime": 524947000
+    },
+    {
+      "lockoutGalaxy": "Hermes' Track End",
+      "lockoutStart": 1743218070790,
+      "lockoutTime": 524730000
+    },
+    {
+      "lockoutGalaxy": "Ares",
+      "lockoutStart": 1743218223902,
+      "lockoutTime": 524577000
+    },
+    {
+      "lockoutGalaxy": "Ares Arena",
+      "lockoutStart": 1743218315382,
+      "lockoutTime": 524486000
+    }
+  ]
 }
