@@ -1,245 +1,265 @@
-﻿using System.Diagnostics.Eventing.Reader;
-using System.Text.RegularExpressions;
+﻿using static ssbot_6_cs.ShipPlanner;
 
-namespace ssbot_6_cs
-{
-    internal class ItemDatabase
-    {
-        public class Multipliers
-        {
-            public float shield;
-            public float energy;
-            public float shieldRegen;
-            public float energyRegen;
-            public float energyUseMultiplier;
-            public float damage;
-            public float range;
-            public float rateOfFire;
-            public float hostility;
-            public float resistances;
-            public float critChance;
-            public float critDamage;
-            public float transferencePower;
-            public float transferenceEfficiency;
-            public Modifiers modifiers = new();
+namespace ssbot_6_cs {
+    internal class ItemDatabase {
+        public struct Multipliers {
+            public struct Multiplier {
+                public List<float> additive;
+                public List<float> multiplicative;
 
-            public static Multipliers One()
-            {
-                return new Multipliers
-                {
-                    shield = 1,
-                    energy = 1,
-                    shieldRegen = 1,
-                    energyRegen = 1,
-                    energyUseMultiplier = 1,
-                    damage = 1,
-                    range = 1,
-                    rateOfFire = 1,
-                    hostility = 1,
-                    resistances = 1,
-                    critChance = 1,
-                    critDamage = 1,
-                    transferencePower = 1,
-                    transferenceEfficiency = 1,
-                };
-            }
-
-            public static Multipliers operator +(Multipliers a, Multipliers b)
-            {
-                if (b == null) return a;
-                return new Multipliers
-                {
-                    shield = a.shield + b.shield,
-                    energy = a.energy + b.energy,
-                    shieldRegen = a.shieldRegen + b.shieldRegen,
-                    energyRegen = a.energyRegen + b.energyRegen,
-                    energyUseMultiplier = a.energyUseMultiplier + b.energyUseMultiplier,
-                    damage = a.damage + b.damage,
-                    range = a.range + b.range,
-                    rateOfFire = a.rateOfFire + b.rateOfFire,
-                    hostility = a.hostility + b.hostility,
-                    resistances = a.resistances + b.resistances,
-                    critChance = a.critChance + b.critChance,
-                    critDamage = a.critDamage + b.critDamage,
-                    transferencePower = a.transferencePower + b.transferencePower,
-                    transferenceEfficiency = a.transferenceEfficiency + b.transferenceEfficiency,
-                };
-            }
-            public static Multipliers operator +(Multipliers a, Modifiers b)
-            {
-                if (b == null) return a;
-                return new Multipliers
-                {
-                    shield = a.shield + b.shield,
-                    energy = a.energy + b.energy,
-                    shieldRegen = a.shieldRegen + b.shieldRegen,
-                    energyRegen = a.energyRegen + b.energyRegen,
-                    energyUseMultiplier = a.energyUseMultiplier + b.energyUseMultiplier,
-                    damage = a.damage + b.damage,
-                    range = a.range + b.range,
-                    rateOfFire = a.rateOfFire + b.rateOfFire,
-                    hostility = a.hostility + b.hostility,
-                    resistances = a.resistances + b.resistances,
-                    critChance = a.critChance + b.critChance,
-                    critDamage = a.critDamage + b.critDamage,
-                    transferencePower = a.transferencePower + b.transferencePower,
-                    transferenceEfficiency = a.transferenceEfficiency + b.transferenceEfficiency,
-                    modifiers = a.modifiers + b
-                };
-            }
-
-            public static Multipliers operator *(Multipliers a, Multipliers b)
-            {
-                if (b == null) return a;
-                return new Multipliers
-                {
-                    shield = a.shield * b.shield,
-                    energy = a.energy * b.energy,
-                    shieldRegen = a.shieldRegen * b.shieldRegen,
-                    energyRegen = a.energyRegen * b.energyRegen,
-                    energyUseMultiplier = a.energyUseMultiplier * b.energyUseMultiplier,
-                    damage = a.damage * b.damage,
-                    range = a.range * b.range,
-                    rateOfFire = a.rateOfFire * b.rateOfFire,
-                    hostility = a.hostility * b.hostility,
-                    resistances = a.resistances * b.resistances,
-                    critChance = a.critChance * b.critChance,
-                    critDamage = a.critDamage * b.critDamage,
-                    transferencePower = a.transferencePower * b.transferencePower,
-                    transferenceEfficiency = a.transferenceEfficiency * b.transferenceEfficiency,
-                };
-            }
-            private static float ProcessMultiplier(float value)
-            {
-                if (value >= 0) return value;
-                var mod = 1 + value;
-                var factor = -1 / mod + 1;
-                return factor;
-            }
-            public void FinalizeMultipliers()
-            {
-                void Convert(ref float value, ref float modifierValue)
-                {
-                    if (modifierValue > 0) value = 1 + modifierValue;
-                    else if (modifierValue == 0) value = 1;
-                    else modifierValue = -1 / (modifierValue - 1);
-
+                public Multiplier() {
+                    additive = new List<float>();
+                    multiplicative = new List<float>();
                 }
-                Convert(ref shield, ref modifiers.shield);
-                Convert(ref range, ref modifiers.range);
-                Convert(ref damage, ref modifiers.damage);
-                Convert(ref energy, ref modifiers.energy);
-                Convert(ref shieldRegen, ref modifiers.shieldRegen);
-                Convert(ref energyRegen, ref modifiers.energyRegen);
-                Convert(ref energyUseMultiplier, ref modifiers.energyUseMultiplier);
-                Convert(ref rateOfFire, ref modifiers.rateOfFire);
-                Convert(ref hostility, ref modifiers.hostility);
-                Convert(ref resistances, ref modifiers.resistances);
-                Convert(ref critChance, ref modifiers.critChance);
-                Convert(ref critDamage, ref modifiers.critDamage);
-                Convert(ref transferencePower, ref modifiers.transferencePower);
-                Convert(ref transferenceEfficiency, ref modifiers.transferenceEfficiency);
-            }
-            public static Multipliers Parse(string modifiers)
-            {
-                Multipliers ret = new();
-                const string regex = @"([A-Za-z\s]+)([+-]?\d+)%";
-                var matches = Regex.Matches(modifiers, regex);
-                foreach (Match match in matches)
-                {
-                    string text = match.Groups[1].Value.Trim();
-                    float number = float.Parse(match.Groups[2].Value) / 100;
-
-                    if (text == "Shield Max") ret.shield = number;
-                    else if (text == "Energy Max") ret.energy = number;
-                    else if (text == "Electric Tempering") ret.energyUseMultiplier = number;
-                    else if (text == "Rate of Fire") ret.rateOfFire = number;
-                    else if (text == "Range") ret.range = number;
-                    else if (text == "Hostility") ret.hostility = number;
-                    else if (text == "Resistance to Damage") ret.resistances = number;
-                    else if (text == "Shield Recovery") ret.shieldRegen = number;
-                    else if (text == "Energy Charge") ret.energyRegen = number;
-                    else if (text == "Damage") ret.damage = number;
-                    else if (text == "Critical Chance") ret.critChance = number;
-                    else if (text == "Critical Damage") ret.critDamage = number;
-                    //else
-                    //    Program.Log(text + "/" + number);
+                public static implicit operator Multiplier(float value) {
+                    return new Multiplier() {
+                        additive = new List<float> { value },
+                        multiplicative = new List<float>()
+                    };
                 }
-                return ret;
+                //public static Multiplier operator +(Multiplier a, Multiplier b) {
+                //    var ret = new Multiplier {
+                //        additive = new List<float>(a.additive.Count + b.additive.Count),
+                //        multiplicative = new List<float>(a.multiplicative.Count + b.multiplicative.Count)
+                //    };
+                //    ret.additive.AddRange(a.additive);
+                //    ret.additive.AddRange(b.additive);
+                //    ret.multiplicative.AddRange(a.multiplicative);
+                //    ret.multiplicative.AddRange(b.multiplicative);
+                //    return ret;
+                //}
+                //public static Multiplier operator *(Multiplier a, Multiplier b) {
+                //    var ret = new Multiplier {
+                //        additive = new List<float>(a.additive.Count),
+                //        multiplicative = new List<float>(a.multiplicative.Count + 1)
+                //    };
+                //    ret.additive.AddRange(a.additive);
+                //    ret.multiplicative.AddRange(a.multiplicative);
+                //    ret.multiplicative.Add(b.GetFinalValue());
+                //    return ret;
+                //}
+
+                public readonly void Add(Multiplier other) {
+                    if (other.additive != null) additive.AddRange(other.additive);
+                    if (other.multiplicative != null) multiplicative.AddRange(other.multiplicative);
+                }
+                public readonly void Multiply(Multiplier other) {
+                    multiplicative.Add(other.GetFinalValue());
+                }
+                public readonly float GetFinalValue() {
+                    float result = 1;
+                    for (int i = 0; i < additive.Count; i++) {
+                        result += additive[i];
+                    }
+                    for (int i = 0; i < multiplicative.Count; i++) {
+                        result *= multiplicative[i];
+                    }
+                    return result;
+                }
+
+                public bool IsEmpty() {
+                    if (additive == null) additive = new();
+                    if (multiplicative == null) multiplicative = new();
+                    return additive.Count == 0 && multiplicative.Count == 0;
+                }
+            }
+
+            public Multiplier shield;
+            public Multiplier energy;
+            public Multiplier shieldRegen;
+            public Multiplier energyRegen;
+            public Multiplier energyUseMultiplier;
+            public Multiplier damage;
+            public Multiplier range;
+            public Multiplier firingCooldownDivider;
+            public Multiplier hostility;
+            public Multiplier resistances;
+            public Multiplier critChance;
+            public Multiplier critDamage;
+            public Multiplier transferencePower;
+            public Multiplier transferenceEfficiency;
+
+            public Multipliers() {
+                shield = new();
+                energy = new();
+                shieldRegen = new();
+                energyRegen = new();
+                energyUseMultiplier = new();
+                damage = new();
+                range = new();
+                firingCooldownDivider = new();
+                hostility = new();
+                resistances = new();
+                critChance = new();
+                critDamage = new();
+                transferencePower = new();
+                transferenceEfficiency = new();
+            }
+
+            //public static Multipliers operator +(Multipliers a, Multipliers b) {
+            //    return new Multipliers {
+            //        shield = a.shield + b.shield,
+            //        energy = a.energy + b.energy,
+            //        shieldRegen = a.shieldRegen + b.shieldRegen,
+            //        energyRegen = a.energyRegen + b.energyRegen,
+            //        energyUseMultiplier = a.energyUseMultiplier + b.energyUseMultiplier,
+            //        damage = a.damage + b.damage,
+            //        range = a.range + b.range,
+            //        firingCooldownDivider = a.firingCooldownDivider + b.firingCooldownDivider,
+            //        hostility = a.hostility + b.hostility,
+            //        resistances = a.resistances + b.resistances,
+            //        critChance = a.critChance + b.critChance,
+            //        critDamage = a.critDamage + b.critDamage,
+            //        transferencePower = a.transferencePower + b.transferencePower,
+            //        transferenceEfficiency = a.transferenceEfficiency + b.transferenceEfficiency,
+            //    };
+            //}
+
+            //public static Multipliers operator *(Multipliers a, Multipliers b) {
+            //    return new Multipliers {
+            //        shield = a.shield * b.shield,
+            //        energy = a.energy * b.energy,
+            //        shieldRegen = a.shieldRegen * b.shieldRegen,
+            //        energyRegen = a.energyRegen * b.energyRegen,
+            //        energyUseMultiplier = a.energyUseMultiplier * b.energyUseMultiplier,
+            //        damage = a.damage * b.damage,
+            //        range = a.range * b.range,
+            //        firingCooldownDivider = a.firingCooldownDivider * b.firingCooldownDivider,
+            //        hostility = a.hostility * b.hostility,
+            //        resistances = a.resistances * b.resistances,
+            //        critChance = a.critChance * b.critChance,
+            //        critDamage = a.critDamage * b.critDamage,
+            //        transferencePower = a.transferencePower * b.transferencePower,
+            //        transferenceEfficiency = a.transferenceEfficiency * b.transferenceEfficiency,
+            //    };
+            //}
+
+            public readonly void Add(Multipliers other) {
+                shield.Add(other.shield);
+                energy.Add(other.energy);
+                shieldRegen.Add(other.shieldRegen);
+                energyRegen.Add(other.energyRegen);
+                energyUseMultiplier.Add(other.energyUseMultiplier);
+                damage.Add(other.damage);
+                range.Add(other.range);
+                firingCooldownDivider.Add(other.firingCooldownDivider);
+                hostility.Add(other.hostility);
+                resistances.Add(other.resistances);
+                critChance.Add(other.critChance);
+                critDamage.Add(other.critDamage);
+                transferencePower.Add(other.transferencePower);
+                transferenceEfficiency.Add(other.transferenceEfficiency);
+            }
+
+            public  readonly void Multiply(Multipliers other) {
+                shield.Multiply(other.shield);
+                energy.Multiply(other.energy);
+                shieldRegen.Multiply(other.shieldRegen);
+                energyRegen.Multiply(other.energyRegen);
+                energyUseMultiplier.Multiply(other.energyUseMultiplier);
+                damage.Multiply(other.damage);
+                range.Multiply(other.range);
+                firingCooldownDivider.Multiply(other.firingCooldownDivider);
+                hostility.Multiply(other.hostility);
+                resistances.Multiply(other.resistances);
+                critChance.Multiply(other.critChance);
+                critDamage.Multiply(other.critDamage);
+                transferencePower.Multiply(other.transferencePower);
+                transferenceEfficiency.Multiply(other.transferenceEfficiency);
+            }
+
+            public bool IsEmpty() {
+                return shield.IsEmpty() 
+                    && energy.IsEmpty() 
+                    && shieldRegen.IsEmpty() 
+                    && energyRegen.IsEmpty() 
+                    && energyUseMultiplier.IsEmpty() 
+                    && damage.IsEmpty() 
+                    && range.IsEmpty() 
+                    && firingCooldownDivider.IsEmpty() 
+                    && hostility.IsEmpty() 
+                    && resistances.IsEmpty() 
+                    && critChance.IsEmpty() 
+                    && critDamage.IsEmpty() 
+                    && transferencePower.IsEmpty() 
+                    && transferenceEfficiency.IsEmpty();
             }
         }
 
-        public class Modifiers
-        {
-            public float shield;
-            public float energy;
-            public float shieldRegen;
-            public float energyRegen;
-            public float energyUseMultiplier;
-            public float damage;
-            public float range;
-            public float rateOfFire;
-            public float hostility;
-            public float resistances;
-            public float critChance;
-            public float critDamage;
-            public float transferencePower;
-            public float transferenceEfficiency;
-
-            public static Modifiers operator +(Modifiers a, Modifiers b)
-            {
-                if (b == null) return a;
-                return new Modifiers
-                {
-                    shield = a.shield + b.shield,
-                    energy = a.energy + b.energy,
-                    shieldRegen = a.shieldRegen + b.shieldRegen,
-                    energyRegen = a.energyRegen + b.energyRegen,
-                    energyUseMultiplier = a.energyUseMultiplier + b.energyUseMultiplier,
-                    damage = a.damage + b.damage,
-                    range = a.range + b.range,
-                    rateOfFire = a.rateOfFire + b.rateOfFire,
-                    hostility = a.hostility + b.hostility,
-                    resistances = a.resistances + b.resistances,
-                    critChance = a.critChance + b.critChance,
-                    critDamage = a.critDamage + b.critDamage,
-                    transferencePower = a.transferencePower + b.transferencePower,
-                    transferenceEfficiency = a.transferenceEfficiency + b.transferenceEfficiency,
-                };
-            }
-        }
-
-        public abstract class ItemData
-        {
+        public abstract class ItemData {
             public string name = "";
+            public int tech;
             public int size;
 
-            public Modifiers? multipliers;
+            public Multipliers multipliers;
+            public bool hasAnyMultipiers { get; private set; }
 
-            public override string ToString()
-            {
+            public override string ToString() {
                 return name;
+            }
+            public void CheckIfHasMultipliers() {
+                hasAnyMultipiers = multipliers.IsEmpty() == false;
             }
         }
 
-        public class Ship : ItemData
-        {
-            public int tech;
+        public static List<T> FilterItems<T>(
+                List<T> items,
+                List<(Func<T, double> Selector, bool HigherIsBetter)> criteria,
+                int maxPerField = 5, bool filterExceptionForMultiplliers = false) where T : ItemData {
+            var result = new HashSet<T>();
+            foreach (var criterion in criteria) {
+                List<T> sorted;
+                if (criterion.HigherIsBetter)
+                    sorted = items.OrderByDescending(criterion.Selector).ToList();
+                else
+                    sorted = items.OrderBy(criterion.Selector).ToList();
+                foreach (var item in sorted.Take(maxPerField))
+                    result.Add(item);
+            }
+            if (filterExceptionForMultiplliers) {
+                foreach (var item in items)
+                    if (item.multipliers.IsEmpty() == false)
+                        result.Add(item);
+            }
+            if(result.Count == 0) {
+                result.Add(items[0]);
+            }
+            return result.ToList();
+        }
+
+        public static void FixMultiplierShittery() {
+            var allItems = new List<ItemData>();
+            allItems.AddRange(ships);
+            allItems.AddRange(weapons);
+            allItems.AddRange(shields);
+            allItems.AddRange(energies);
+            allItems.AddRange(engines);
+            allItems.AddRange(capacitors);
+            allItems.AddRange(chargers);
+            allItems.AddRange(radars);
+            allItems.AddRange(cloaks);
+            allItems.AddRange(augmenters);
+
+            foreach (var item in allItems) {
+                item.CheckIfHasMultipliers();
+            }
+        }
+
+        public class Ship: ItemData {
             public int augSlots;
         }
 
-        public class Weapon : ItemData
-        {
+        public class Weapon: ItemData {
             public float damage;
-            public float rateOfFire;
+            public float firingCooldown;
             public float range;
-            public float electricity;
+            public float energyUse;
 
             public float dps;
+            public float dpe;
             public float critDamage;
             public float critDps;
-            public double eps;
-            public float energySutainability;
+            public float energyDrainPerSecond;
             public float sustainableFor;
             public float sustainableDps;
 
@@ -247,82 +267,102 @@ namespace ssbot_6_cs
             public float critHps;
             public float sustainableHps;
 
-            public Weapon(string name, float damage, float rateOfFire, float range, float electricity)
-            {
+            public Weapon(string name, float damage, float rateOfFire, float range, float electricity) {
                 this.name = name;
 
                 this.damage = damage;
-                this.rateOfFire = rateOfFire;
+                this.firingCooldown = rateOfFire;
                 this.range = range;
-                this.electricity = electricity;
+                this.energyUse = electricity;
 
                 this.dps = damage * rateOfFire;
-                this.eps = rateOfFire * electricity;
-                this.energySutainability = 1;
+                this.energyDrainPerSecond = rateOfFire * electricity;
                 this.sustainableFor = 1;
             }
 
-            public Weapon(Weapon cloneFrom)
-            {
+            public Weapon(Weapon cloneFrom) {
                 this.name = cloneFrom.name;
                 this.size = cloneFrom.size;
 
                 this.damage = cloneFrom.damage;
-                this.rateOfFire = cloneFrom.rateOfFire;
+                this.firingCooldown = cloneFrom.firingCooldown;
                 this.range = cloneFrom.range;
-                this.electricity = cloneFrom.electricity;
+                this.energyUse = cloneFrom.energyUse;
 
                 this.dps = cloneFrom.dps;
-                this.eps = cloneFrom.eps;
-                this.energySutainability = cloneFrom.energySutainability;
+                this.energyDrainPerSecond = cloneFrom.energyDrainPerSecond;
                 this.sustainableFor = cloneFrom.sustainableFor;
             }
 
-            public void CalculateSustain(double energyRegen, double energyBank)
-            {
-                this.energySutainability = (float)(energyRegen / this.eps);
-                this.sustainableFor = (float)(energyBank / eps);
+            public void CalculateStats(float energyRegen, float energyBank, float energyUseMult,
+                float rangeMult, float damageMult, float additionalDPS, float cooldownDivider,
+                float critDamageMult, float critChance,
+                float transferencePowerMult, float transferenceEffMult, float shieldRegen) {
+                energyUse *= energyUseMult;
+                range *= rangeMult;
+                damage = (damage + firingCooldown * additionalDPS) * damageMult;
+                firingCooldown = MathF.Max(firingCooldown / cooldownDivider, 0.1f);
+
+                critDamage = damage * critDamageMult;
+                energyDrainPerSecond = energyUse * firingCooldown;
+
+                dps = damage / firingCooldown;
+                critDps = dps + (critChance * critDamageMult * dps);
+                float sustainPercent = 1;
+                float energyNet = energyRegen - energyDrainPerSecond;
+                if (energyNet < 0) {
+                    sustainPercent = energyRegen / energyDrainPerSecond;
+                }
+                sustainableDps = critDps * sustainPercent;
+                if (damage < 0) {
+                    hps = -dps * transferencePowerMult;
+                    critHps = -critDps * transferencePowerMult;
+                    float shieldPerSecond = critHps / transferenceEffMult;
+                    float shieldSustain = shieldRegen / shieldPerSecond;
+                    float acceptedSustain = MathF.Min(sustainPercent, shieldSustain);
+                    sustainableHps = critHps * acceptedSustain;
+                }
+
+                dpe = damage / energyUse;
+                float finalEnergyDrain = MathF.Max((float)(energyDrainPerSecond - energyRegen), 0.01f);
+                this.sustainableFor = (float)(energyBank / finalEnergyDrain);
+            }
+
+            public float GetHostilityPerSecond(float hostility) {
+                return dps * hostility;
             }
         }
 
 
-        public class Shield : ItemData
-        {
-            public double bank;
-            public double regen;
-            public double elec;
+        public class Shield: ItemData {
+            public float bank;
+            public float regen;
+            public float elec;
         }
 
-        public class Energy : ItemData
-        {
-            public double bank;
-            public double regen;
+        public class Energy: ItemData {
+            public float bank;
+            public float regen;
         }
 
-        public class Engine : ItemData
-        {
+        public class Engine: ItemData {
 
         }
-        public class Capacitor : ItemData
-        {
-            public double shieldBank;
-            public double energyBank;
+        public class Capacitor: ItemData {
+            public float shieldBank;
+            public float energyBank;
         }
-        public class Charger : ItemData
-        {
-            public double regen;
-            public double elec;
+        public class Charger: ItemData {
+            public float regen;
+            public float elec;
         }
-        public class Radar : ItemData
-        {
+        public class Radar: ItemData {
 
         }
-        public class Cloak : ItemData
-        {
+        public class Cloak: ItemData {
 
         }
-        public class Augmenter : ItemData
-        {
+        public class Augmenter: ItemData {
             public int tech;
         }
         public static List<Ship> ships = new() {
@@ -602,7 +642,7 @@ new Ship() {
     tech = 4,
     augSlots = 3,
     multipliers = new() {
-        rateOfFire = 0.25f,
+        firingCooldownDivider = 0.25f,
     }
 },
 
@@ -1114,7 +1154,7 @@ new Ship() {
         shieldRegen = 0.25f,
         energy = 0.4f,
         damage = 0.3f,
-        rateOfFire = 0.38f,
+        firingCooldownDivider = 0.38f,
     }
 },
 
@@ -1125,7 +1165,7 @@ new Ship() {
     multipliers = new() {
         shieldRegen = 0.25f,
         energy = 0.4f,
-        rateOfFire = 0.25f,
+        firingCooldownDivider = 0.25f,
     }
 },
 
@@ -1147,7 +1187,7 @@ new Ship() {
     multipliers = new() {
         energy = 0.5f,
         energyRegen = 0.2f,
-        rateOfFire = 0.1f,
+        firingCooldownDivider = 0.1f,
     }
 },
 
@@ -1193,7 +1233,7 @@ new Ship() {
     augSlots = 4,
     multipliers = new() {
         damage = 0.33f,
-        rateOfFire = 0.1f,
+        firingCooldownDivider = 0.1f,
     }
 },
 
@@ -1243,7 +1283,7 @@ new Ship() {
         shieldRegen = 0.25f,
         energy = 0.4f,
         damage = 0.3f,
-        rateOfFire = 0.38f,
+        firingCooldownDivider = 0.38f,
     }
 },
 
@@ -1335,7 +1375,7 @@ new Ship() {
     augSlots = 4,
     multipliers = new() {
         damage = 0.1f,
-        rateOfFire = 0.1f,
+        firingCooldownDivider = 0.1f,
         critChance = 0.2f,
         critDamage = 0.3f,
     }
@@ -1347,7 +1387,7 @@ new Ship() {
     augSlots = 4,
     multipliers = new() {
         damage = 0.1f,
-        rateOfFire = 0.1f,
+        firingCooldownDivider = 0.1f,
         critChance = 0.2f,
         critDamage = 0.3f,
     }
@@ -1383,7 +1423,7 @@ new Ship() {
     augSlots = 4,
     multipliers = new() {
         damage = 0.2f,
-        rateOfFire = 0.1f,
+        firingCooldownDivider = 0.1f,
         range = -0.1f,
         critChance = 0.05f,
         critDamage = 0.2f,
@@ -1409,7 +1449,7 @@ new Ship() {
         energy = 0.35f,
         energyRegen = 0.27f,
         damage = 0.1f,
-        rateOfFire = 0.1f,
+        firingCooldownDivider = 0.1f,
     }
 },
 
@@ -1492,7 +1532,7 @@ new Ship() {
     augSlots = 4,
     multipliers = new() {
         damage = 0.2f,
-        rateOfFire = 0.1f,
+        firingCooldownDivider = 0.1f,
         range = -0.1f,
         critChance = 0.05f,
         critDamage = 0.2f,
@@ -1582,7 +1622,7 @@ new Ship() {
     multipliers = new() {
         energyUseMultiplier = -0.14f,
         damage = 0.33f,
-        rateOfFire = 0.21f,
+        firingCooldownDivider = 0.21f,
         critChance = 0.2f,
     }
 },
@@ -1607,7 +1647,7 @@ new Ship() {
         energy = 0.25f,
         energyRegen = 0.35f,
         damage = 0.2f,
-        rateOfFire = 0.1f,
+        firingCooldownDivider = 0.1f,
         critChance = 0.2f,
     }
 },
@@ -1621,7 +1661,7 @@ new Ship() {
         energy = 0.35f,
         energyUseMultiplier = 0.1f,
         damage = 0.23f,
-        rateOfFire = 0.4f,
+        firingCooldownDivider = 0.4f,
     }
 },
 
@@ -1634,7 +1674,7 @@ new Ship() {
         energy = 0.35f,
         energyUseMultiplier = 0.1f,
         damage = 0.1f,
-        rateOfFire = 0.35f,
+        firingCooldownDivider = 0.35f,
     }
 },
 
@@ -1647,7 +1687,7 @@ new Ship() {
         energy = 0.35f,
         energyUseMultiplier = 0.1f,
         damage = 0.1f,
-        rateOfFire = 0.75f,
+        firingCooldownDivider = 0.75f,
     }
 },
 
@@ -1661,7 +1701,7 @@ new Ship() {
         energyRegen = -0.2f,
         energyUseMultiplier = 0.15f,
         damage = 0.51f,
-        rateOfFire = 0.86f,
+        firingCooldownDivider = 0.86f,
         critChance = -0.2f,
     }
 },
@@ -1720,7 +1760,7 @@ new Ship() {
     augSlots = 3,
     multipliers = new() {
         damage = 0.1f,
-        rateOfFire = 0.1f,
+        firingCooldownDivider = 0.1f,
     }
 },
 
@@ -1879,7 +1919,7 @@ new Ship() {
         shield = 0.27f,
         shieldRegen = 0.1f,
         energy = 0.4f,
-        rateOfFire = 0.05f,
+        firingCooldownDivider = 0.05f,
     }
 },
 
@@ -1906,7 +1946,7 @@ new Ship() {
     tech = 8,
     augSlots = 3,
     multipliers = new() {
-        rateOfFire = -0.05f,
+        firingCooldownDivider = -0.05f,
         range = 0.15f,
     }
 },
@@ -1916,7 +1956,7 @@ new Ship() {
     tech = 8,
     augSlots = 3,
     multipliers = new() {
-        rateOfFire = -0.05f,
+        firingCooldownDivider = -0.05f,
         range = 0.15f,
     }
 },
@@ -1964,7 +2004,7 @@ new Ship() {
     tech = 9,
     augSlots = 3,
     multipliers = new() {
-        rateOfFire = 0.19f,
+        firingCooldownDivider = 0.19f,
     }
 },
 
@@ -2032,7 +2072,7 @@ new Ship() {
         energy = 0.5f,
         energyRegen = -0.04f,
         energyUseMultiplier = 0.15f,
-        rateOfFire = -0.27f,
+        firingCooldownDivider = -0.27f,
     }
 },
 
@@ -2061,7 +2101,7 @@ new Ship() {
     augSlots = 3,
     multipliers = new() {
         damage = 0.2f,
-        rateOfFire = 0.1f,
+        firingCooldownDivider = 0.1f,
     }
 },
 
@@ -2072,7 +2112,7 @@ new Ship() {
     multipliers = new() {
         energy = 0.5f,
         energyRegen = 0.2f,
-        rateOfFire = -0.05f,
+        firingCooldownDivider = -0.05f,
         range = 0.15f,
     }
 },
@@ -2122,7 +2162,7 @@ new Ship() {
     augSlots = 3,
     multipliers = new() {
         damage = 0.44f,
-        rateOfFire = 0.51f,
+        firingCooldownDivider = 0.51f,
         hostility = 0.3f,
     }
 },
@@ -2212,7 +2252,7 @@ new Ship() {
         shieldRegen = 0.25f,
         energy = 0.4f,
         damage = 0.1f,
-        rateOfFire = 0.25f,
+        firingCooldownDivider = 0.25f,
     }
 },
 
@@ -2284,7 +2324,7 @@ new Ship() {
     multipliers = new() {
         shieldRegen = 0.3f,
         energy = 0.4f,
-        rateOfFire = 0.2f,
+        firingCooldownDivider = 0.2f,
     }
 },
 
@@ -2361,7 +2401,7 @@ new Ship() {
         shieldRegen = 0.25f,
         energy = 0.4f,
         damage = 0.1f,
-        rateOfFire = 0.25f,
+        firingCooldownDivider = 0.25f,
     }
 },
 
@@ -2380,7 +2420,7 @@ new Ship() {
     augSlots = 3,
     multipliers = new() {
         damage = 0.3f,
-        rateOfFire = -0.05f,
+        firingCooldownDivider = -0.05f,
     }
 },
 
@@ -2465,7 +2505,7 @@ new Ship() {
         shieldRegen = 0.3f,
         energy = 0.4f,
         damage = 0.1f,
-        rateOfFire = 0.2f,
+        firingCooldownDivider = 0.2f,
     }
 },
 
@@ -2515,7 +2555,7 @@ new Ship() {
     multipliers = new() {
         shield = 0.6f,
         shieldRegen = 0.25f,
-        rateOfFire = 0.15f,
+        firingCooldownDivider = 0.15f,
     }
 },
 
@@ -2544,7 +2584,7 @@ new Ship() {
     augSlots = 3,
     multipliers = new() {
         damage = 0.21f,
-        rateOfFire = 0.1f,
+        firingCooldownDivider = 0.1f,
     }
 },
 
@@ -2603,7 +2643,7 @@ new Ship() {
     augSlots = 3,
     multipliers = new() {
         damage = 0.1f,
-        rateOfFire = 0.1f,
+        firingCooldownDivider = 0.1f,
     }
 },
 
@@ -2616,7 +2656,7 @@ new Ship() {
         energy = 0.35f,
         energyRegen = 0.15f,
         energyUseMultiplier = -0.14f,
-        rateOfFire = 0.1f,
+        firingCooldownDivider = 0.1f,
     }
 },
 
@@ -2646,7 +2686,7 @@ new Ship() {
         shield = 0.2f,
         shieldRegen = 0.44f,
         energy = 0.4f,
-        rateOfFire = 0.25f,
+        firingCooldownDivider = 0.25f,
     }
 },
 
@@ -2658,7 +2698,7 @@ new Ship() {
         shield = 0.2f,
         shieldRegen = 0.44f,
         energy = 0.4f,
-        rateOfFire = 0.25f,
+        firingCooldownDivider = 0.25f,
     }
 },
 
@@ -2679,7 +2719,7 @@ new Ship() {
         shieldRegen = 0.25f,
         energy = 0.4f,
         damage = 0.1f,
-        rateOfFire = 0.25f,
+        firingCooldownDivider = 0.25f,
     }
 },
 
@@ -2722,7 +2762,7 @@ new Ship() {
     augSlots = 3,
     multipliers = new() {
         damage = 0.3f,
-        rateOfFire = 0.5f,
+        firingCooldownDivider = 0.5f,
         critChance = 0.2f,
     }
 },
@@ -2743,7 +2783,7 @@ new Ship() {
     tech = 21,
     augSlots = 3,
     multipliers = new() {
-        rateOfFire = 0.8f,
+        firingCooldownDivider = 0.8f,
     }
 },
 
@@ -2757,7 +2797,7 @@ new Ship() {
         energy = 0.35f,
         energyRegen = 0.27f,
         energyUseMultiplier = -0.14f,
-        rateOfFire = 0.1f,
+        firingCooldownDivider = 0.1f,
     }
 },
 
@@ -2813,7 +2853,7 @@ new Ship() {
     augSlots = 3,
     multipliers = new() {
         damage = 0.3f,
-        rateOfFire = 0.5f,
+        firingCooldownDivider = 0.5f,
         critDamage = 0.3f,
     }
 },
@@ -2934,7 +2974,7 @@ new Ship() {
     multipliers = new() {
         energyUseMultiplier = -0.3f,
         damage = 0.3f,
-        rateOfFire = 0.25f,
+        firingCooldownDivider = 0.25f,
         range = 0.15f,
     }
 },
@@ -3010,7 +3050,7 @@ new Ship() {
         energy = 1.03f,
         energyRegen = 0.2f,
         energyUseMultiplier = 0.1f,
-        rateOfFire = 0.35f,
+        firingCooldownDivider = 0.35f,
     }
 },
 
@@ -3023,7 +3063,7 @@ new Ship() {
         energy = 0.35f,
         energyUseMultiplier = 0.1f,
         damage = 0.1f,
-        rateOfFire = 0.35f,
+        firingCooldownDivider = 0.35f,
     }
 },
 
@@ -3036,7 +3076,7 @@ new Ship() {
         energy = 0.35f,
         energyUseMultiplier = 0.1f,
         damage = 0.1f,
-        rateOfFire = 0.35f,
+        firingCooldownDivider = 0.35f,
         critChance = 0.2f,
     }
 },
@@ -3049,7 +3089,7 @@ new Ship() {
         shieldRegen = 0.25f,
         energy = 0.4f,
         damage = 0.3f,
-        rateOfFire = 0.25f,
+        firingCooldownDivider = 0.25f,
         critChance = 0.2f,
     }
 },
@@ -3065,7 +3105,7 @@ new Ship() {
         energyRegen = -0.2f,
         energyUseMultiplier = 0.15f,
         damage = 0.62f,
-        rateOfFire = 0.32f,
+        firingCooldownDivider = 0.32f,
         critChance = -0.2f,
     }
 },
@@ -3183,7 +3223,7 @@ new Ship() {
     tech = 5,
     augSlots = 3,
     multipliers = new() {
-        rateOfFire = 0.25f,
+        firingCooldownDivider = 0.25f,
     }
 },
 
@@ -3250,7 +3290,7 @@ new Ship() {
     tech = 6,
     augSlots = 3,
     multipliers = new() {
-        rateOfFire = 0.25f,
+        firingCooldownDivider = 0.25f,
     }
 },
 
@@ -3485,7 +3525,7 @@ new Ship() {
     tech = 17,
     augSlots = 3,
     multipliers = new() {
-        rateOfFire = 0.1f,
+        firingCooldownDivider = 0.1f,
     }
 },
 
@@ -3528,7 +3568,7 @@ new Ship() {
     multipliers = new() {
         shield = 0.15f,
         damage = 0.1f,
-        rateOfFire = 0.25f,
+        firingCooldownDivider = 0.25f,
     }
 },
 
@@ -3589,7 +3629,7 @@ new Ship() {
         shield = 0.33f,
         energy = 0.5f,
         energyRegen = 0.2f,
-        rateOfFire = 0.25f,
+        firingCooldownDivider = 0.25f,
         range = 0.15f,
     }
 },
@@ -3602,7 +3642,7 @@ new Ship() {
         shield = 0.33f,
         energy = 0.5f,
         energyRegen = 0.2f,
-        rateOfFire = 0.25f,
+        firingCooldownDivider = 0.25f,
         range = 0.15f,
     }
 },
@@ -3624,7 +3664,7 @@ new Ship() {
         shield = 0.6f,
         shieldRegen = 0.5f,
         damage = 0.1f,
-        rateOfFire = 0.44f,
+        firingCooldownDivider = 0.44f,
         transferencePower = 0.35f,
     }
 },
@@ -3635,7 +3675,7 @@ new Ship() {
     augSlots = 3,
     multipliers = new() {
         shieldRegen = 0.3f,
-        rateOfFire = 0.1f,
+        firingCooldownDivider = 0.1f,
     }
 },
 
@@ -3645,7 +3685,7 @@ new Ship() {
     augSlots = 3,
     multipliers = new() {
         shieldRegen = 0.3f,
-        rateOfFire = 0.1f,
+        firingCooldownDivider = 0.1f,
     }
 },
 
@@ -3668,7 +3708,7 @@ new Ship() {
     augSlots = 3,
     multipliers = new() {
         shieldRegen = 0.3f,
-        rateOfFire = 0.1f,
+        firingCooldownDivider = 0.1f,
     }
 },
 
@@ -3712,7 +3752,7 @@ new Ship() {
     multipliers = new() {
         shieldRegen = 0.43f,
         energyRegen = 0.1f,
-        rateOfFire = 0.1f,
+        firingCooldownDivider = 0.1f,
     }
 },
 
@@ -3757,7 +3797,7 @@ new Ship() {
     augSlots = 3,
     multipliers = new() {
         shieldRegen = 0.3f,
-        rateOfFire = 0.1f,
+        firingCooldownDivider = 0.1f,
     }
 },
 
@@ -3791,7 +3831,7 @@ new Ship() {
     multipliers = new() {
         shieldRegen = 0.43f,
         energyRegen = 0.1f,
-        rateOfFire = 0.1f,
+        firingCooldownDivider = 0.1f,
     }
 },
 
@@ -3886,7 +3926,7 @@ new Ship() {
         shieldRegen = 0.46f,
         energy = 0.35f,
         energyUseMultiplier = 0.1f,
-        rateOfFire = 0.35f,
+        firingCooldownDivider = 0.35f,
         critChance = 0.2f,
         transferencePower = 0.15f,
     }
@@ -3926,7 +3966,7 @@ new Ship() {
         energyRegen = -0.2f,
         energyUseMultiplier = 0.15f,
         damage = 0.35f,
-        rateOfFire = 0.2f,
+        firingCooldownDivider = 0.2f,
         critChance = -0.2f,
         transferencePower = 0.32f,
         transferenceEfficiency = 0.1f,
@@ -4191,7 +4231,7 @@ new Ship() {
     multipliers = new() {
         shield = 0.05f,
         energy = 0.25f,
-        rateOfFire = 0.35f,
+        firingCooldownDivider = 0.35f,
     }
 },
 
@@ -4301,7 +4341,7 @@ new Ship() {
         shield = 2.4f,
         energy = 2.55f,
         energyRegen = 0.15f,
-        rateOfFire = 0.25f,
+        firingCooldownDivider = 0.25f,
     }
 },
 
@@ -4349,7 +4389,7 @@ new Ship() {
         shield = 2.6f,
         energy = 2.75f,
         energyRegen = 0.15f,
-        rateOfFire = 0.25f,
+        firingCooldownDivider = 0.25f,
     }
 },
 
@@ -4372,7 +4412,7 @@ new Ship() {
         energy = 2.5f,
         energyRegen = -0.34f,
         energyUseMultiplier = 0.5f,
-        rateOfFire = -0.3f,
+        firingCooldownDivider = -0.3f,
         hostility = 0.5f,
     }
 },
@@ -4502,7 +4542,7 @@ new Ship() {
         shieldRegen = 0.25f,
         energy = 3.4f,
         damage = 0.3f,
-        rateOfFire = 0.56f,
+        firingCooldownDivider = 0.56f,
     }
 },
 
@@ -4516,7 +4556,7 @@ new Ship() {
         energyRegen = -0.34f,
         energyUseMultiplier = 0.5f,
         damage = 0.1f,
-        rateOfFire = -0.12f,
+        firingCooldownDivider = -0.12f,
         hostility = 0.5f,
     }
 },
@@ -4530,7 +4570,7 @@ new Ship() {
         energy = 3.0f,
         energyRegen = 0.2f,
         damage = -0.1f,
-        rateOfFire = 1.0f,
+        firingCooldownDivider = 1.0f,
         range = 0.5f,
         critChance = 0.2f,
     }
@@ -4594,7 +4634,7 @@ new Ship() {
         shieldRegen = 0.3f,
         energy = 3.0f,
         damage = 1.0f,
-        rateOfFire = -0.33f,
+        firingCooldownDivider = -0.33f,
         critChance = 0.05f,
     }
 },
@@ -4619,7 +4659,7 @@ new Ship() {
         shield = 3.0f,
         energy = 3.0f,
         damage = 0.43f,
-        rateOfFire = 0.2f,
+        firingCooldownDivider = 0.2f,
         range = 0.15f,
     }
 },
@@ -4777,7 +4817,7 @@ new Ship() {
         shieldRegen = 0.1f,
         energy = 3.7f,
         energyRegen = 0.32f,
-        rateOfFire = 0.5f,
+        firingCooldownDivider = 0.5f,
     }
 },
 
@@ -4802,7 +4842,7 @@ new Ship() {
         shield = 3.2f,
         energy = 3.2f,
         energyRegen = 0.33f,
-        rateOfFire = 0.25f,
+        firingCooldownDivider = 0.25f,
     }
 },
 
@@ -4814,7 +4854,7 @@ new Ship() {
         shield = 3.2f,
         energy = 3.2f,
         energyRegen = 0.33f,
-        rateOfFire = 0.25f,
+        firingCooldownDivider = 0.25f,
     }
 },
 
@@ -4827,7 +4867,7 @@ new Ship() {
         energy = 3.2f,
         energyRegen = 0.33f,
         damage = 0.2f,
-        rateOfFire = 0.25f,
+        firingCooldownDivider = 0.25f,
         hostility = 0.2f,
     }
 },
@@ -4854,7 +4894,7 @@ new Ship() {
         shieldRegen = 0.3f,
         energy = 3.2f,
         energyUseMultiplier = -0.14f,
-        rateOfFire = 0.25f,
+        firingCooldownDivider = 0.25f,
     }
 },
 
@@ -4880,7 +4920,7 @@ new Ship() {
         energyRegen = 0.2f,
         energyUseMultiplier = -0.07f,
         damage = 0.3f,
-        rateOfFire = 0.63f,
+        firingCooldownDivider = 0.63f,
         critChance = 0.28f,
         critDamage = 0.45f,
     }
@@ -4905,7 +4945,7 @@ new Ship() {
         shield = 3.2f,
         energy = 4.7f,
         damage = 0.43f,
-        rateOfFire = 0.1f,
+        firingCooldownDivider = 0.1f,
     }
 },
 
@@ -4943,7 +4983,7 @@ new Ship() {
         energy = 3.65f,
         energyUseMultiplier = 0.1f,
         damage = 0.1f,
-        rateOfFire = 0.35f,
+        firingCooldownDivider = 0.35f,
     }
 },
 
@@ -4956,7 +4996,7 @@ new Ship() {
         energy = 3.65f,
         energyUseMultiplier = 0.1f,
         damage = 0.1f,
-        rateOfFire = 0.69f,
+        firingCooldownDivider = 0.69f,
     }
 },
 
@@ -4969,7 +5009,7 @@ new Ship() {
         energy = 3.0f,
         energyUseMultiplier = 0.2f,
         damage = 0.1f,
-        rateOfFire = 1.03f,
+        firingCooldownDivider = 1.03f,
         critChance = 0.07f,
         critDamage = 0.45f,
     }
@@ -4996,7 +5036,7 @@ new Ship() {
         energy = 3.0f,
         energyUseMultiplier = 0.2f,
         damage = 0.1f,
-        rateOfFire = 0.65f,
+        firingCooldownDivider = 0.65f,
         critChance = 0.07f,
         critDamage = 0.45f,
     }
@@ -5013,7 +5053,7 @@ new Ship() {
         energyRegen = -0.2f,
         energyUseMultiplier = 0.15f,
         damage = 0.35f,
-        rateOfFire = 0.2f,
+        firingCooldownDivider = 0.2f,
         range = 0.4f,
         critChance = -0.2f,
     }
@@ -5027,7 +5067,7 @@ new Ship() {
         shield = 4.3f,
         energy = 3.3f,
         energyUseMultiplier = -0.1f,
-        rateOfFire = 0.5f,
+        firingCooldownDivider = 0.5f,
         range = 0.15f,
         critChance = 0.2f,
         critDamage = 0.95f,
@@ -7036,7 +7076,7 @@ new Shield() {
     elec = 52,
     multipliers = new() {
         energy = 0.5f,
-        rateOfFire = 0.2f,
+        firingCooldownDivider = 0.2f,
     }
 },
 
@@ -8017,7 +8057,7 @@ new Shield() {
     size = 68,
     elec = 34,
     multipliers = new() {
-        rateOfFire = 0.15f,
+        firingCooldownDivider = 0.15f,
     }
 },
 
@@ -8850,7 +8890,7 @@ new Shield() {
     size = 286,
     elec = 78,
     multipliers = new() {
-        rateOfFire = 0.3f,
+        firingCooldownDivider = 0.3f,
     }
 },
 
@@ -8884,7 +8924,7 @@ new Shield() {
     elec = 681,
     multipliers = new() {
         energyRegen = 0.2f,
-        rateOfFire = 0.1f,
+        firingCooldownDivider = 0.1f,
     }
 },
 
@@ -9331,7 +9371,7 @@ new Shield() {
     elec = 49,
     multipliers = new() {
         energyRegen = 0.07f,
-        rateOfFire = 0.1f,
+        firingCooldownDivider = 0.1f,
     }
 },
 
@@ -9364,7 +9404,7 @@ new Shield() {
     size = 76,
     elec = 13,
     multipliers = new() {
-        rateOfFire = 0.2f,
+        firingCooldownDivider = 0.2f,
         resistances = -0.03f,
     }
 },
@@ -9499,7 +9539,7 @@ new Shield() {
     elec = 107,
     multipliers = new() {
         damage = 0.05f,
-        rateOfFire = 0.15f,
+        firingCooldownDivider = 0.15f,
     }
 },
 
@@ -9510,7 +9550,7 @@ new Shield() {
     size = 250,
     elec = 17,
     multipliers = new() {
-        rateOfFire = 0.15f,
+        firingCooldownDivider = 0.15f,
     }
 },
 
@@ -9612,7 +9652,7 @@ new Shield() {
     size = 306,
     elec = 108,
     multipliers = new() {
-        rateOfFire = 0.3f,
+        firingCooldownDivider = 0.3f,
     }
 },
 
@@ -9803,7 +9843,7 @@ new Shield() {
     size = 89,
     elec = 15,
     multipliers = new() {
-        rateOfFire = 0.2f,
+        firingCooldownDivider = 0.2f,
         resistances = -0.03f,
     }
 },
@@ -9918,7 +9958,7 @@ new Shield() {
     elec = 122,
     multipliers = new() {
         damage = 0.4f,
-        rateOfFire = -0.05f,
+        firingCooldownDivider = -0.05f,
     }
 },
 
@@ -9967,7 +10007,7 @@ new Shield() {
     elec = 815,
     multipliers = new() {
         energyUseMultiplier = 0.05f,
-        rateOfFire = 0.35f,
+        firingCooldownDivider = 0.35f,
     }
 },
 
@@ -9980,7 +10020,7 @@ new Shield() {
     multipliers = new() {
         energyRegen = 0.15f,
         damage = 0.4f,
-        rateOfFire = -0.1f,
+        firingCooldownDivider = -0.1f,
     }
 },
 
@@ -9992,7 +10032,7 @@ new Shield() {
     elec = 131,
     multipliers = new() {
         energyRegen = 0.1f,
-        rateOfFire = 0.3f,
+        firingCooldownDivider = 0.3f,
     }
 },
 
@@ -10017,7 +10057,7 @@ new Shield() {
     multipliers = new() {
         energyUseMultiplier = 0.1f,
         damage = 0.1f,
-        rateOfFire = 0.25f,
+        firingCooldownDivider = 0.25f,
     }
 },
         };
@@ -10043,7 +10083,7 @@ new Shield() {
             }
         };
         public static List<Charger> chargers = new() {
-            new() { 
+            new() {
                 name = "Placeholder" } };
         public static List<Radar> radars = new() { new() { name = "Placeholder" } };
         public static List<Cloak> cloaks = new() { new() { name = "Placeholder" } };
@@ -10055,7 +10095,7 @@ new Shield() {
         shield = 1.5f,
         energyUseMultiplier = -0.24f,
         damage = 0.59f,
-        rateOfFire = 0.2f,
+        firingCooldownDivider = 0.2f,
     }
 },
 
@@ -10064,7 +10104,7 @@ new() {
     tech = 20,
     multipliers = new() {
         damage = 0.33f,
-        rateOfFire = 0.66f,
+        firingCooldownDivider = 0.66f,
         critChance = 0.02f,
         critDamage = 0.66f,
     }
@@ -10076,7 +10116,7 @@ new() {
     multipliers = new() {
         energyRegen = 0.45f,
         damage = 0.68f,
-        rateOfFire = 0.3f,
+        firingCooldownDivider = 0.3f,
         range = 0.53f,
     }
 },
@@ -10086,7 +10126,7 @@ new() {
     tech = 20,
     multipliers = new() {
         damage = 0.76f,
-        rateOfFire = -0.35f,
+        firingCooldownDivider = -0.35f,
         range = 0.4f,
         critChance = 0.15f,
     }
@@ -10099,7 +10139,7 @@ new() {
         shield = 1.5f,
         energyUseMultiplier = -0.3f,
         damage = 0.59f,
-        rateOfFire = 0.2f,
+        firingCooldownDivider = 0.2f,
     }
 },
 
@@ -10108,7 +10148,7 @@ new() {
     tech = 23,
     multipliers = new() {
         damage = 0.33f,
-        rateOfFire = 0.66f,
+        firingCooldownDivider = 0.66f,
         critChance = 0.11f,
         critDamage = 0.66f,
     }
@@ -10120,7 +10160,7 @@ new() {
     multipliers = new() {
         energyRegen = 0.45f,
         damage = 0.68f,
-        rateOfFire = 0.3f,
+        firingCooldownDivider = 0.3f,
         range = 0.7f,
     }
 },
@@ -10130,7 +10170,7 @@ new() {
     tech = 23,
     multipliers = new() {
         damage = 0.76f,
-        rateOfFire = -0.17f,
+        firingCooldownDivider = -0.17f,
         range = 0.4f,
         critChance = 0.15f,
     }
@@ -10175,7 +10215,7 @@ new() {
     multipliers = new() {
         energyUseMultiplier = -0.25f,
         damage = -0.1f,
-        rateOfFire = 0.5f,
+        firingCooldownDivider = 0.5f,
         critDamage = -0.25f,
     }
 },
@@ -10196,7 +10236,7 @@ new() {
     multipliers = new() {
         shield = 0.9f,
         energyRegen = 0.5f,
-        rateOfFire = 0.5f,
+        firingCooldownDivider = 0.5f,
     }
 },
 
@@ -10241,7 +10281,7 @@ new() {
         shieldRegen = 0.73f,
         energyUseMultiplier = -0.31f,
         damage = 0.61f,
-        rateOfFire = 0.73f,
+        firingCooldownDivider = 0.73f,
     }
 },
 
@@ -10251,7 +10291,7 @@ new() {
     multipliers = new() {
         energyUseMultiplier = -0.15f,
         damage = 0.65f,
-        rateOfFire = 0.65f,
+        firingCooldownDivider = 0.65f,
         range = 0.4f,
         critChance = 0.12f,
     }
@@ -10262,7 +10302,7 @@ new() {
     tech = 23,
     multipliers = new() {
         damage = 0.89f,
-        rateOfFire = 0.72f,
+        firingCooldownDivider = 0.72f,
         critChance = 0.07f,
         critDamage = 0.7f,
     }
@@ -10308,7 +10348,7 @@ new() {
     multipliers = new() {
         energyUseMultiplier = 0.3f,
         damage = 0.86f,
-        rateOfFire = 0.75f,
+        firingCooldownDivider = 0.75f,
         range = 0.5f,
         critDamage = 1.1f,
     }
@@ -10319,7 +10359,7 @@ new() {
     tech = 23,
     multipliers = new() {
         damage = 0.8f,
-        rateOfFire = 1.55f,
+        firingCooldownDivider = 1.55f,
     }
 },
 
@@ -10352,7 +10392,7 @@ new() {
         shieldRegen = 0.4f,
         energyUseMultiplier = -0.1f,
         damage = 0.4f,
-        rateOfFire = 0.5f,
+        firingCooldownDivider = 0.5f,
         range = 0.46f,
     }
 },
@@ -10365,7 +10405,7 @@ new() {
         energyRegen = 0.4f,
         energyUseMultiplier = -0.14f,
         damage = 0.6f,
-        rateOfFire = 0.5f,
+        firingCooldownDivider = 0.5f,
         range = 0.47f,
     }
 },
@@ -10377,7 +10417,7 @@ new() {
         shieldRegen = 0.48f,
         energyRegen = 0.54f,
         damage = 0.3f,
-        rateOfFire = 0.38f,
+        firingCooldownDivider = 0.38f,
     }
 },
 
@@ -10387,7 +10427,7 @@ new() {
     multipliers = new() {
         shield = 1.0f,
         damage = 0.65f,
-        rateOfFire = 0.65f,
+        firingCooldownDivider = 0.65f,
         range = 0.5f,
         critDamage = 0.3f,
     }
@@ -10408,7 +10448,7 @@ new() {
     tech = 23,
     multipliers = new() {
         energyRegen = 0.6f,
-        rateOfFire = 0.5f,
+        firingCooldownDivider = 0.5f,
         range = 0.3f,
         critChance = 0.14f,
     }
@@ -10421,7 +10461,7 @@ new() {
         shield = 0.5f,
         energyUseMultiplier = 0.2f,
         damage = 0.82f,
-        rateOfFire = 1.0f,
+        firingCooldownDivider = 1.0f,
     }
 },
 
@@ -10440,7 +10480,7 @@ new() {
     multipliers = new() {
         shield = 0.3f,
         shieldRegen = 1.0f,
-        rateOfFire = 0.75f,
+        firingCooldownDivider = 0.75f,
         range = 0.5f,
     }
 },
@@ -10453,7 +10493,7 @@ new() {
         energyRegen = 0.7f,
         energyUseMultiplier = -0.1f,
         damage = -0.09f,
-        rateOfFire = 1.2f,
+        firingCooldownDivider = 1.2f,
     }
 },
 
@@ -10472,7 +10512,7 @@ new() {
     multipliers = new() {
         shield = 0.6f,
         damage = 0.5f,
-        rateOfFire = 0.5f,
+        firingCooldownDivider = 0.5f,
         critChance = 0.2f,
     }
 },
@@ -10481,7 +10521,7 @@ new() {
     name = "Celestial Rage Augmenter",
     tech = 23,
     multipliers = new() {
-        rateOfFire = 0.75f,
+        firingCooldownDivider = 0.75f,
         range = -0.25f,
         critChance = 0.2f,
         critDamage = 0.8f,
@@ -10567,7 +10607,7 @@ new() {
         shield = 1.3f,
         energyRegen = 0.25f,
         damage = 0.15f,
-        rateOfFire = 0.35f,
+        firingCooldownDivider = 0.35f,
         range = 0.2f,
     }
 },
@@ -10598,7 +10638,7 @@ new() {
     multipliers = new() {
         shield = 1.2f,
         damage = 0.22f,
-        rateOfFire = 0.3f,
+        firingCooldownDivider = 0.3f,
         range = 0.3f,
     }
 },
@@ -10609,7 +10649,7 @@ new() {
     multipliers = new() {
         energyUseMultiplier = -0.15f,
         damage = 0.6f,
-        rateOfFire = 1.85f,
+        firingCooldownDivider = 1.85f,
     }
 },
 
@@ -10631,7 +10671,7 @@ new() {
         shieldRegen = 0.5f,
         energyRegen = 0.25f,
         damage = 0.3f,
-        rateOfFire = 0.3f,
+        firingCooldownDivider = 0.3f,
         critChance = 0.13f,
     }
 },
@@ -10644,7 +10684,7 @@ new() {
         shieldRegen = 0.75f,
         energyUseMultiplier = 0.2f,
         damage = 0.5f,
-        rateOfFire = 0.25f,
+        firingCooldownDivider = 0.25f,
     }
 },
 
@@ -10701,7 +10741,7 @@ new() {
         energyRegen = 0.6f,
         energyUseMultiplier = -0.1f,
         damage = 0.9f,
-        rateOfFire = 0.3f,
+        firingCooldownDivider = 0.3f,
         critChance = 0.1f,
     }
 },
@@ -10732,7 +10772,7 @@ new() {
     multipliers = new() {
         shieldRegen = 0.2f,
         energyRegen = 0.2f,
-        rateOfFire = 0.5f,
+        firingCooldownDivider = 0.5f,
         range = 0.3f,
     }
 },
@@ -10774,7 +10814,7 @@ new() {
     multipliers = new() {
         shieldRegen = 0.4f,
         energyRegen = 0.3f,
-        rateOfFire = 0.5f,
+        firingCooldownDivider = 0.5f,
         range = 0.3f,
     }
 },
@@ -10816,7 +10856,7 @@ new() {
     multipliers = new() {
         shieldRegen = 0.5f,
         energyRegen = 0.4f,
-        rateOfFire = 0.7f,
+        firingCooldownDivider = 0.7f,
         range = 0.3f,
     }
 },
@@ -10858,7 +10898,7 @@ new() {
     multipliers = new() {
         shieldRegen = 0.6f,
         energyRegen = 0.5f,
-        rateOfFire = 0.7f,
+        firingCooldownDivider = 0.7f,
         range = 0.4f,
     }
 },
@@ -10900,7 +10940,7 @@ new() {
     multipliers = new() {
         shieldRegen = 0.6f,
         energyRegen = 0.6f,
-        rateOfFire = 0.7f,
+        firingCooldownDivider = 0.7f,
         range = 0.4f,
     }
 },
@@ -10954,7 +10994,7 @@ new() {
     multipliers = new() {
         shieldRegen = 0.8f,
         energyRegen = 0.8f,
-        rateOfFire = 0.8f,
+        firingCooldownDivider = 0.8f,
         range = 0.4f,
     }
 },
@@ -11018,7 +11058,7 @@ new() {
     multipliers = new() {
         shield = 2.0f,
         damage = 1.0f,
-        rateOfFire = -0.4f,
+        firingCooldownDivider = -0.4f,
     }
 },
 
@@ -11070,7 +11110,7 @@ new() {
         shieldRegen = 0.8f,
         energyRegen = 0.8f,
         energyUseMultiplier = -0.13f,
-        rateOfFire = 0.5f,
+        firingCooldownDivider = 0.5f,
         range = 0.3f,
         critChance = 0.1f,
     }
@@ -11084,7 +11124,7 @@ new() {
         shieldRegen = 0.7f,
         energyUseMultiplier = -0.15f,
         damage = 0.35f,
-        rateOfFire = 0.1f,
+        firingCooldownDivider = 0.1f,
         critDamage = 0.3f,
         transferencePower = 0.5f,
     }
@@ -11104,7 +11144,7 @@ new() {
     tech = 22,
     multipliers = new() {
         damage = 0.7f,
-        rateOfFire = 0.8f,
+        firingCooldownDivider = 0.8f,
     }
 },
 
@@ -11116,7 +11156,7 @@ new() {
         energyRegen = 0.44f,
         energyUseMultiplier = -0.05f,
         damage = 0.41f,
-        rateOfFire = 0.66f,
+        firingCooldownDivider = 0.66f,
     }
 },
 
@@ -11127,7 +11167,7 @@ new() {
         shield = 0.88f,
         energyRegen = 0.44f,
         damage = 0.31f,
-        rateOfFire = 0.66f,
+        firingCooldownDivider = 0.66f,
         range = 0.4f,
     }
 },
@@ -11139,7 +11179,7 @@ new() {
         shield = 0.88f,
         energyRegen = 0.44f,
         damage = 0.31f,
-        rateOfFire = 0.95f,
+        firingCooldownDivider = 0.95f,
     }
 },
 
@@ -11150,7 +11190,7 @@ new() {
         shield = 0.93f,
         energyRegen = 0.44f,
         damage = 0.46f,
-        rateOfFire = 0.66f,
+        firingCooldownDivider = 0.66f,
         transferencePower = 0.25f,
     }
 },
@@ -11163,7 +11203,7 @@ new() {
         energyRegen = 0.64f,
         energyUseMultiplier = -0.1f,
         damage = 0.31f,
-        rateOfFire = 0.66f,
+        firingCooldownDivider = 0.66f,
     }
 },
 
@@ -11175,7 +11215,7 @@ new() {
         energyRegen = 0.25f,
         energyUseMultiplier = -0.26f,
         damage = 0.3f,
-        rateOfFire = 0.6f,
+        firingCooldownDivider = 0.6f,
         range = 0.5f,
         critChance = 0.1f,
     }
@@ -11197,7 +11237,7 @@ new() {
         shield = 0.9f,
         energyUseMultiplier = -0.35f,
         damage = 0.45f,
-        rateOfFire = 0.3f,
+        firingCooldownDivider = 0.3f,
     }
 },
 
@@ -11209,7 +11249,7 @@ new() {
         energyRegen = 0.5f,
         energyUseMultiplier = -0.05f,
         damage = 0.35f,
-        rateOfFire = 0.1f,
+        firingCooldownDivider = 0.1f,
         range = 0.35f,
     }
 },
@@ -11221,7 +11261,7 @@ new() {
         energyRegen = 0.5f,
         energyUseMultiplier = -0.15f,
         damage = 0.5f,
-        rateOfFire = 0.4f,
+        firingCooldownDivider = 0.4f,
         critChance = 0.1f,
         critDamage = 0.4f,
     }
@@ -11245,7 +11285,7 @@ new() {
         shield = 0.7f,
         shieldRegen = 0.9f,
         energyRegen = 0.4f,
-        rateOfFire = 0.4f,
+        firingCooldownDivider = 0.4f,
         range = 0.25f,
         transferencePower = 0.6f,
     }
@@ -11256,7 +11296,7 @@ new() {
     tech = 22,
     multipliers = new() {
         damage = 0.9f,
-        rateOfFire = 0.2f,
+        firingCooldownDivider = 0.2f,
         range = 0.9f,
         critChance = 0.1f,
     }
@@ -11315,7 +11355,7 @@ new() {
     tech = 19,
     multipliers = new() {
         damage = 0.27f,
-        rateOfFire = 0.8f,
+        firingCooldownDivider = 0.8f,
         range = 0.5f,
     }
 },
@@ -11324,7 +11364,7 @@ new() {
     name = "La Buse Augmenter",
     tech = 19,
     multipliers = new() {
-        rateOfFire = 1.25f,
+        firingCooldownDivider = 1.25f,
         critDamage = 0.6f,
     }
 },
@@ -11366,7 +11406,7 @@ new() {
     multipliers = new() {
         shield = 0.9f,
         energyRegen = 0.8f,
-        rateOfFire = 0.8f,
+        firingCooldownDivider = 0.8f,
         range = 0.4f,
     }
 },
@@ -11433,7 +11473,7 @@ new() {
     tech = 20,
     multipliers = new() {
         energyRegen = 0.67f,
-        rateOfFire = 1.0f,
+        firingCooldownDivider = 1.0f,
         critDamage = 0.95f,
     }
 },
@@ -11466,7 +11506,7 @@ new() {
     tech = 20,
     multipliers = new() {
         damage = 0.32f,
-        rateOfFire = 0.88f,
+        firingCooldownDivider = 0.88f,
         range = 0.55f,
     }
 },
@@ -11476,7 +11516,7 @@ new() {
     tech = 20,
     multipliers = new() {
         energyRegen = 0.7f,
-        rateOfFire = 0.85f,
+        firingCooldownDivider = 0.85f,
     }
 },
 
@@ -11485,7 +11525,7 @@ new() {
     tech = 20,
     multipliers = new() {
         damage = 0.44f,
-        rateOfFire = 0.66f,
+        firingCooldownDivider = 0.66f,
     }
 },
 
@@ -11496,7 +11536,7 @@ new() {
         shield = 0.45f,
         shieldRegen = 0.45f,
         damage = 0.4f,
-        rateOfFire = 0.3f,
+        firingCooldownDivider = 0.3f,
     }
 },
 
@@ -11505,7 +11545,7 @@ new() {
     tech = 20,
     multipliers = new() {
         damage = 0.45f,
-        rateOfFire = 0.6f,
+        firingCooldownDivider = 0.6f,
     }
 },
 
@@ -11537,7 +11577,7 @@ new() {
         shield = 0.5f,
         energyRegen = 0.5f,
         damage = 0.49f,
-        rateOfFire = 0.5f,
+        firingCooldownDivider = 0.5f,
     }
 },
 
@@ -11547,7 +11587,7 @@ new() {
     multipliers = new() {
         energyUseMultiplier = -0.25f,
         damage = 0.4f,
-        rateOfFire = 0.8f,
+        firingCooldownDivider = 0.8f,
         critChance = -0.1f,
     }
 },
@@ -11558,7 +11598,7 @@ new() {
     multipliers = new() {
         shield = 0.5f,
         damage = 0.5f,
-        rateOfFire = 0.65f,
+        firingCooldownDivider = 0.65f,
         range = -0.2f,
     }
 },
@@ -11597,7 +11637,7 @@ new() {
         energyRegen = 0.6f,
         energyUseMultiplier = -0.2f,
         damage = 0.48f,
-        rateOfFire = 0.7f,
+        firingCooldownDivider = 0.7f,
         range = 0.3f,
     }
 },
@@ -11676,7 +11716,7 @@ new() {
     multipliers = new() {
         shield = 0.3f,
         shieldRegen = 0.5f,
-        rateOfFire = 0.8f,
+        firingCooldownDivider = 0.8f,
         range = 0.4f,
     }
 },
@@ -11686,7 +11726,7 @@ new() {
     tech = 21,
     multipliers = new() {
         damage = 0.2f,
-        rateOfFire = 0.2f,
+        firingCooldownDivider = 0.2f,
         range = 1.5f,
     }
 },
@@ -11698,7 +11738,7 @@ new() {
         shield = 1.4f,
         energyUseMultiplier = 0.24f,
         damage = 0.7f,
-        rateOfFire = 0.9f,
+        firingCooldownDivider = 0.9f,
         range = 0.5f,
     }
 },
@@ -11710,7 +11750,7 @@ new() {
         shieldRegen = 1.0f,
         energyUseMultiplier = 0.24f,
         damage = 0.4f,
-        rateOfFire = 0.8f,
+        firingCooldownDivider = 0.8f,
         range = 0.3f,
     }
 },
@@ -11728,7 +11768,7 @@ new() {
     tech = 21,
     multipliers = new() {
         damage = 0.8f,
-        rateOfFire = 0.8f,
+        firingCooldownDivider = 0.8f,
     }
 },
 
@@ -11738,7 +11778,7 @@ new() {
     multipliers = new() {
         shield = 1.0f,
         damage = 0.65f,
-        rateOfFire = 0.8f,
+        firingCooldownDivider = 0.8f,
     }
 },
 
@@ -11750,7 +11790,7 @@ new() {
         energyRegen = 0.4f,
         energyUseMultiplier = -0.18f,
         damage = -0.18f,
-        rateOfFire = 0.2f,
+        firingCooldownDivider = 0.2f,
         range = 0.4f,
         critChance = 0.05f,
     }
@@ -11762,7 +11802,7 @@ new() {
     multipliers = new() {
         energyUseMultiplier = 0.3f,
         damage = 1.35f,
-        rateOfFire = -0.25f,
+        firingCooldownDivider = -0.25f,
     }
 },
 
@@ -11790,7 +11830,7 @@ new() {
         shieldRegen = 0.3f,
         energyRegen = 0.4f,
         damage = 0.6f,
-        rateOfFire = 0.1f,
+        firingCooldownDivider = 0.1f,
     }
 },
 
@@ -11852,7 +11892,7 @@ new() {
         shield = 0.45f,
         shieldRegen = 0.45f,
         damage = 0.45f,
-        rateOfFire = 0.4f,
+        firingCooldownDivider = 0.4f,
     }
 },
 
@@ -11873,7 +11913,7 @@ new() {
         shield = 0.65f,
         energyUseMultiplier = -0.16f,
         damage = 0.58f,
-        rateOfFire = 0.7f,
+        firingCooldownDivider = 0.7f,
         range = 0.3f,
     }
 },
@@ -11886,7 +11926,7 @@ new() {
         energyRegen = 0.5f,
         energyUseMultiplier = -0.12f,
         damage = 0.6f,
-        rateOfFire = 0.8f,
+        firingCooldownDivider = 0.8f,
     }
 },
 
@@ -11906,7 +11946,7 @@ new() {
     multipliers = new() {
         shield = 1.3f,
         energyRegen = 0.45f,
-        rateOfFire = 0.7f,
+        firingCooldownDivider = 0.7f,
         range = 0.4f,
     }
 },
@@ -11919,7 +11959,7 @@ new() {
         shieldRegen = 0.6f,
         energyRegen = 0.3f,
         damage = 0.35f,
-        rateOfFire = 0.35f,
+        firingCooldownDivider = 0.35f,
         range = 1.0f,
         transferencePower = 0.1f,
     }
@@ -11943,7 +11983,7 @@ new() {
         shield = 1.5f,
         energyUseMultiplier = 0.2f,
         damage = 0.7f,
-        rateOfFire = 1.3f,
+        firingCooldownDivider = 1.3f,
     }
 },
 
@@ -11971,7 +12011,7 @@ new() {
     multipliers = new() {
         shield = 1.0f,
         energyUseMultiplier = -0.38f,
-        rateOfFire = 1.3f,
+        firingCooldownDivider = 1.3f,
         range = 0.7f,
     }
 },

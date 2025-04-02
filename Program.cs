@@ -126,6 +126,7 @@ namespace ssbot_6_cs {
                 _hookId = SetWindowsHookEx(WH_KEYBOARD_LL, HookCallback, GetModuleHandle(module.ModuleName), 0);
             }
 
+            ItemDatabase.FixMultiplierShittery();
             Application.Run(new BotWindow());
             UnhookWindowsHookEx(_hookId);
         }

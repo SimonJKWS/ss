@@ -1,52 +1,154 @@
-﻿namespace ssbot_6_cs
-{
-    internal static class ShipPlanner
-    {
-        public struct Stats
-        {
-            public double shield;
-            public double energy;
-            public double shieldRegen;
-            public double energyRegen;
-            public double passiveEnergyDrain;
-            public float energyEfficiency;
+﻿using ssbot_6_cs;
+using static ssbot_6_cs.ItemDatabase;
+using static ssbot_6_cs.ShipPlanner;
+
+namespace ssbot_6_cs {
+    internal partial class ShipPlanner {
+        public struct Stats {
+            public float shield;
+            public float energy;
+            public float shieldRegen;
+            public float energyRegen;
+            public float additionalEnergyRegen; // for external sources
+            public float passiveEnergyDrain;
+            public float energyUseMultiplier;
             public float hostility;
             public float resistances;
             public float dps;
             public float sustainableDps;
             public float hps;
             public float sustainableHps;
+            public float critChance;
+            public float critDamage;
 
-            public List<ItemDatabase.Weapon> weapons;
+            public List<ItemDatabase.Weapon> finalWeaponStats;
         }
 
-        public static List<ItemDatabase.Weapon> inputWeapons = new();
-        public static ItemDatabase.Multipliers? characterClassMultipliers = null;
-        public static float score_shield;
-        public static float score_shieldRegen;
-        public static float score_dps;
-        public static float score_sustainableDps;
-        public static float score_hps;
-        public static float score_sustainableHps;
-        public static float score_resist;
-        public static float score_elec;
+        #region SETUP
+        public List<ItemDatabase.Weapon> inputWeapons = new();
 
-        public static float minWeaponSustainability;
-        public static float extraElec;
-        public static double minElecRegen;
-        public static int maxShipTech = 99;
+        public float scoreValue_shield = 0;
+        public float scoreValue_shieldRegen = 0;
+        public float scoreValue_dps = 0;
+        public float scoreValue_sustainableDps = 0;
+        public float scoreValue_resist = 0;
+        public float scoreValue_elec = 0;
+        public float scoreValue_hostility = 0;
+        public float scoreValue_energy = 0;
+        public float scoreValue_range = 0;
+        public float scoreValue_critChance = 0;
+        public float scoreValue_critDamage = 0;
 
-        public static long PossibleCombinations()
-        {
-            return ItemDatabase.ships.Count * ItemDatabase.shields.Count * ItemDatabase.energies.Count
-                * ItemDatabase.engines.Count * ItemDatabase.capacitors.Count
-                * ItemDatabase.chargers.Count * ItemDatabase.radars.Count * ItemDatabase.cloaks.Count
-                * ItemDatabase.augmenters.Count * ItemDatabase.augmenters.Count
-                * ItemDatabase.augmenters.Count * ItemDatabase.augmenters.Count;
+        public int maxShipTech = 99;
+        public int minShipTech = 20;
+        public int minItemTech = 0;
+        public int minAugTech = 0;
+        public float minWeaponSustainability = 30f; // in seconds
+        public float minElecRegen = 1f;
+        public float additionalElec = 0;
+        public float additionalDPSStat = 0;
+
+        public List<ItemDatabase.Ship> ships = new();
+        public List<ItemDatabase.Shield> shields = new();
+        public List<ItemDatabase.Energy> energies = new();
+        public List<ItemDatabase.Engine> engines = new();
+        public List<ItemDatabase.Capacitor> capacitors = new();
+        public List<ItemDatabase.Charger> chargers = new();
+        public List<ItemDatabase.Radar> radars = new();
+        public List<ItemDatabase.Cloak> cloaks = new();
+        public List<ItemDatabase.Augmenter> augmenters = new();
+
+        #endregion
+        private int runningMode = 0;
+        private long possibleCombinations;
+        private long thisIteration;
+        private long startTimestamp;
+        BuildGeneticAlgorithm ga;
+
+        public void UpdateViableItems() {
+            ships = ItemDatabase.ships.Where(s => s.tech >= minShipTech && s.tech <= maxShipTech).ToList();
+            shields = ItemDatabase.shields.Where(s => s.tech >= minItemTech).ToList();
+            energies = ItemDatabase.energies.Where(s => s.tech >= minItemTech).ToList();
+            engines = ItemDatabase.engines.Where(s => s.tech >= minItemTech).ToList();
+            capacitors = ItemDatabase.capacitors.Where(s => s.tech >= minItemTech).ToList();
+            chargers = ItemDatabase.chargers.Where(s => s.tech >= minItemTech).ToList();
+            radars = ItemDatabase.radars.Where(s => s.tech >= minItemTech).ToList();
+            cloaks = ItemDatabase.cloaks.Where(s => s.tech >= minItemTech).ToList();
+            augmenters = ItemDatabase.augmenters.Where(s => s.tech >= minAugTech && s.tech <= maxShipTech).ToList();
+
+            shields = ItemDatabase.FilterItems(
+                shields,
+                new() {
+                    (s => s.bank, true),
+                    (s => s.regen, true),
+                },
+                2, false
+            );
+            energies = ItemDatabase.FilterItems(
+                energies,
+                new() {
+                    (s => s.bank, true),
+                    (s => s.regen, true),
+                },
+                2, false
+            );
+            engines = ItemDatabase.FilterItems(
+                engines,
+                new() {
+
+                },
+                2, false
+            );
+            capacitors = ItemDatabase.FilterItems(
+                capacitors,
+                new() {
+                    (s => s.shieldBank, true),
+                    (s => s.energyBank, true),
+                },
+                2, false
+            );
+            chargers = ItemDatabase.FilterItems(
+                chargers,
+                new() {
+                    (s => s.regen, true),
+                },
+                2, false
+            );
+            radars = ItemDatabase.FilterItems(
+                radars,
+                new() {
+
+                },
+                2, false
+            );
+            cloaks = ItemDatabase.FilterItems(
+                cloaks,
+                new() {
+                },
+                2, false
+            );
+
         }
 
-        public class Build
-        {
+        public long GetPossibleCombinations() {
+            long ret = 1;
+            ret *= ships.Count == 0 ? 1 : ships.Count;
+            ret *= shields.Count == 0 ? 1 : shields.Count;
+            ret *= energies.Count == 0 ? 1 : energies.Count;
+            ret *= engines.Count == 0 ? 1 : engines.Count;
+            ret *= capacitors.Count == 0 ? 1 : capacitors.Count;
+            ret *= chargers.Count == 0 ? 1 : chargers.Count;
+            ret *= radars.Count == 0 ? 1 : radars.Count;
+            ret *= cloaks.Count == 0 ? 1 : cloaks.Count;
+            ret *= augmenters.Count == 0 ? 1 : augmenters.Count;
+            ret *= augmenters.Count == 0 ? 1 : augmenters.Count;
+            ret *= augmenters.Count == 0 ? 1 : augmenters.Count;
+            ret *= augmenters.Count == 0 ? 1 : augmenters.Count;
+            possibleCombinations = ret;
+            return ret;
+        }
+
+        public class Build {
             public Stats stats;
             public ItemDatabase.Multipliers totalMultipliers = new();
             private List<ItemDatabase.Weapon> weapons = new();
@@ -64,244 +166,572 @@
             public ItemDatabase.Augmenter? augmenter4;
             public ItemDatabase.Augmenter? augmenter5;
             public ItemDatabase.Augmenter? augmenter6;
-
             public double score;
-            public void SumMultipliers()
-            {
-                totalMultipliers = new();
-                foreach (var weapon in inputWeapons)
-                {
-                    if (weapon.multipliers != null) totalMultipliers += weapon.multipliers;
+            public void SumMultipliers() {
+                var items = new ItemData[] {
+                    ship, shield, energy, engine, capacitor, charger,
+                    radar, cloak, augmenter1, augmenter2, augmenter3,
+                    augmenter4, augmenter5, augmenter6
+                };
+                foreach (var item in items) {
+                    if (item == null || item.hasAnyMultipiers == false) continue;
+                    totalMultipliers.Add(item.multipliers);
                 }
-
-                if (ship != null && ship.multipliers != null) totalMultipliers += ship.multipliers;
-                if (shield != null && shield.multipliers != null) totalMultipliers += shield.multipliers;
-                if (energy != null && energy.multipliers != null) totalMultipliers += energy.multipliers;
-                if (engine != null && engine.multipliers != null) totalMultipliers += engine.multipliers;
-                if (capacitor != null && capacitor.multipliers != null) totalMultipliers += capacitor.multipliers;
-                if (charger != null && charger.multipliers != null) totalMultipliers += charger.multipliers;
-                if (radar != null && radar.multipliers != null) totalMultipliers += radar.multipliers;
-                if (cloak != null && cloak.multipliers != null) totalMultipliers += cloak.multipliers;
-                if (augmenter1 != null && augmenter1.multipliers != null) totalMultipliers += augmenter1.multipliers;
-                if (augmenter2 != null && augmenter2.multipliers != null) totalMultipliers += augmenter2.multipliers;
-                if (augmenter3 != null && augmenter3.multipliers != null) totalMultipliers += augmenter3.multipliers;
-                if (augmenter4 != null && augmenter4.multipliers != null) totalMultipliers += augmenter4.multipliers;
-                if (augmenter5 != null && augmenter5.multipliers != null) totalMultipliers += augmenter5.multipliers;
-                if (augmenter6 != null && augmenter6.multipliers != null) totalMultipliers += augmenter6.multipliers;
-                totalMultipliers.FinalizeMultipliers();
-                if (characterClassMultipliers != null) totalMultipliers *= characterClassMultipliers;
             }
 
-            public void CalculateStats()
-            {
-                stats.shield = shield!.bank * totalMultipliers.shield;
-                stats.energy = energy!.bank * totalMultipliers.energy;
-                stats.shieldRegen = shield.regen * totalMultipliers.shieldRegen;
-                stats.energyRegen = energy.regen * totalMultipliers.energyRegen + extraElec;
+            public void CalculateStats(ShipPlanner plannerSettings) {
+                // Cache multiplier final values
+                float shieldMult = totalMultipliers.shield.GetFinalValue();
+                float energyMult = totalMultipliers.energy.GetFinalValue();
+                float shieldRegenMult = totalMultipliers.shieldRegen.GetFinalValue();
+                float energyRegenMult = totalMultipliers.energyRegen.GetFinalValue();
+                float energyUseMult = totalMultipliers.energyUseMultiplier.GetFinalValue();
+                float damageMult = totalMultipliers.damage.GetFinalValue();
+                float rangeMult = totalMultipliers.range.GetFinalValue();
+                float cooldownDiv = totalMultipliers.firingCooldownDivider.GetFinalValue();
+                float critDamageMult = 0.5f + totalMultipliers.critDamage.GetFinalValue();
+                float critChanceAdd = 1 - totalMultipliers.critChance.GetFinalValue();
+                float transferencePowerMult = totalMultipliers.transferencePower.GetFinalValue();
+                float transferenceEffMult = totalMultipliers.transferenceEfficiency.GetFinalValue();
+                float critChance = MathF.Min(0.05f + critChanceAdd, 1);
+
+                stats.shield = shield!.bank * shieldMult;
+                stats.energy = energy!.bank * energyMult;
+                stats.shieldRegen = shield.regen * shieldRegenMult;
+                stats.energyRegen = energy.regen * energyRegenMult + plannerSettings.additionalElec;
                 stats.passiveEnergyDrain = shield.elec + charger!.elec;
-                stats.energyEfficiency = 1 * totalMultipliers.energyUseMultiplier;
+                stats.energyUseMultiplier = energyUseMult;
+                stats.critChance = critChance;
+                stats.critDamage = critDamageMult;
 
-
-                float bestDps = 0;
-                float bestSustainableDps = 0;
-                float bestHps = 0;
-                float bestSustainableHps = 0;
+                float bestDps = 0, bestSustainableDps = 0;
+                float bestHps = 0, bestSustainableHps = 0;
                 weapons.Clear();
-                foreach (var weapon in inputWeapons)
-                {
+
+                float elec = stats.energyRegen + plannerSettings.additionalElec;
+
+                foreach (var weapon in plannerSettings.inputWeapons) {
                     ItemDatabase.Weapon w = new(weapon);
                     weapons.Add(w);
-                    w.electricity *= stats.energyEfficiency;
-                    w.range *= totalMultipliers.range;
-                    w.damage *= totalMultipliers.damage;
-                    w.rateOfFire *= totalMultipliers.rateOfFire;
-                    w.rateOfFire = MathF.Min(w.rateOfFire, 6);
 
-                    w.critDamage = w.damage * (totalMultipliers.critDamage);
-                    w.eps = w.electricity * w.rateOfFire;
+                    w.CalculateStats(elec, stats.energy, stats.energyUseMultiplier,
+                        rangeMult, damageMult, plannerSettings.additionalDPSStat, cooldownDiv,
+                        critDamageMult, critChance, transferencePowerMult, transferenceEffMult, stats.shieldRegen);
 
-                    w.CalculateSustain(stats.energyRegen, stats.energy);
-                    var critChance = MathF.Min(0.05f + totalMultipliers.critChance, 1);
-                    if (w.damage > 0)
-                    {
-                        w.dps = w.damage * w.rateOfFire;
-                        w.critDps = w.dps + (critChance * totalMultipliers.critDamage * w.dps);
-                        w.sustainableDps = w.critDps * MathF.Min(w.energySutainability, 1);
-                        if (w.critDps > bestDps)
-                        {
-                            bestDps = w.critDps;
-                        }
-                        if (w.sustainableDps > bestSustainableDps)
-                        {
-                            bestSustainableDps = w.sustainableDps;
-                        }
-                    }
-                    else if (w.damage < 0)
-                    {
-                        w.hps = (w.damage * -1) * w.rateOfFire * totalMultipliers.transferencePower;
-                        w.critHps = w.hps + (critChance * (1.5f * totalMultipliers.critDamage) * w.hps);
-                        var energySustain = (float)(stats.energyRegen / w.eps);
-                        var shieldPerSecond = w.critHps * (1 / totalMultipliers.transferenceEfficiency);
-                        float shieldSustain = (float)(stats.shieldRegen / shieldPerSecond);
-                        var acceptedSustain = MathF.Min(energySustain, shieldSustain);
-                        w.sustainableHps = w.critHps * acceptedSustain;
-
-                        if (w.critHps > bestHps)
-                        {
-                            bestHps = w.critHps;
-                        }
-                        if (w.sustainableHps > bestSustainableHps)
-                        {
-                            bestSustainableHps = w.sustainableHps;
-                        }
-                    }
+                    bestHps = MathF.Max(bestHps, w.critHps);
+                    bestSustainableHps = MathF.Max(bestSustainableHps, w.sustainableHps);
+                    bestDps = MathF.Max(bestDps, w.critDps);
+                    bestSustainableDps = MathF.Max(bestSustainableDps, w.sustainableDps);
                 }
-                if (bestDps != 0) stats.dps = bestDps;
-                if (bestSustainableDps != 0) stats.sustainableDps = bestSustainableDps;
-                if (bestHps != 0) stats.hps = bestHps;
-                if (bestSustainableHps != 0) stats.sustainableHps = bestSustainableHps;
+
+                stats.dps = bestDps;
+                stats.sustainableDps = bestSustainableDps;
+                stats.hps = bestHps;
+                stats.sustainableHps = bestSustainableHps;
             }
 
-            public double GetBuildScore()
-            {
-                if (!IsAcceptableBuild()) return 0;
+
+            public double GetBuildScore(ShipPlanner plannerSettings) {
+                if (!IsAcceptableBuild(plannerSettings)) return 0;
                 double total = 0;
-                total += stats.shield * score_shield;
-                total += stats.shieldRegen * score_shieldRegen;
-                total += stats.dps * score_dps;
-                total += stats.sustainableDps * score_sustainableDps;
-                total += stats.resistances * score_resist;
-                total += stats.energyRegen * score_elec;
+                total += stats.shield * plannerSettings.scoreValue_shield;
+                total += stats.shieldRegen * plannerSettings.scoreValue_shieldRegen;
+                total += stats.dps * plannerSettings.scoreValue_dps;
+                total += stats.sustainableDps * plannerSettings.scoreValue_sustainableDps;
+                total += stats.resistances * plannerSettings.scoreValue_resist;
+                total += stats.energyRegen * plannerSettings.scoreValue_elec;
                 return total;
             }
-            public bool IsAcceptableBuild()
-            {
+            public bool IsAcceptableBuild(ShipPlanner plannerSettings) {
                 bool ok = weapons.Count == 0;
-                foreach (var weapon in weapons)
-                {
-                    if (weapon.energySutainability >= minWeaponSustainability)
-                    {
+                foreach (var weapon in weapons) {
+                    if (weapon.sustainableFor >= plannerSettings.minWeaponSustainability) {
                         ok = true;
                         break;
                     }
                 }
                 if (!ok) return false;
-                if (minElecRegen >= stats.energyRegen) return false;
+                if (plannerSettings.minElecRegen >= stats.energyRegen) return false;
                 return true;
+            }
+
+            public void SaveToFile(ShipPlanner plannerSettings, string buildName) {
+                var path = "builds/" + buildName + ".txt";
+
+                if (!Directory.Exists("builds")) {
+                    Directory.CreateDirectory("builds");
+                }
+                using (StreamWriter sw = File.CreateText(path)) {
+                    // Write down scores first
+                    sw.WriteLine("=== Scores ");
+                    sw.WriteLine("Shield score: " + stats.shield * plannerSettings.scoreValue_shield);
+                    sw.WriteLine("Shield regen score: " + stats.shieldRegen * plannerSettings.scoreValue_shieldRegen);
+                    sw.WriteLine("DPS score: " + stats.dps * plannerSettings.scoreValue_dps);
+                    sw.WriteLine("Sustainable DPS score: " + stats.sustainableDps * plannerSettings.scoreValue_sustainableDps);
+                    sw.WriteLine("Resistances score: " + stats.resistances * plannerSettings.scoreValue_resist);
+                    sw.WriteLine("Energy regen score: " + stats.energyRegen * plannerSettings.scoreValue_elec);
+                    // Write down weapons
+                    sw.WriteLine("=== Weapons ");
+                    foreach (var weapon in weapons) {
+                        sw.WriteLine("Weapon: " + weapon.name);
+                        sw.WriteLine("DPE: " + weapon.dpe);
+                        sw.WriteLine("DPS: " + weapon.dps);
+                        sw.WriteLine("Crit DPS: " + weapon.critDps);
+                        sw.WriteLine("Sustainable DPS: " + weapon.sustainableDps);
+                        sw.WriteLine("HPS: " + weapon.hps);
+                        sw.WriteLine("Crit HPS: " + weapon.critHps);
+                        sw.WriteLine("Sustainable HPS: " + weapon.sustainableHps);
+                    }
+                    // Write down stats
+                    sw.WriteLine("=== Stats ");
+                    sw.WriteLine("Shield: " + stats.shield);
+                    sw.WriteLine("Energy: " + stats.energy);
+                    sw.WriteLine("Shield regen: " + stats.shieldRegen);
+                    sw.WriteLine("Energy regen: " + stats.energyRegen);
+                    sw.WriteLine("Passive energy drain: " + stats.passiveEnergyDrain);
+                    sw.WriteLine("Energy use multiplier: " + stats.energyUseMultiplier);
+                    sw.WriteLine("Hostility: " + stats.hostility);
+                    sw.WriteLine("Resistances: " + stats.resistances);
+                    sw.WriteLine("DPS: " + stats.dps);
+                    sw.WriteLine("Sustainable DPS: " + stats.sustainableDps);
+                    sw.WriteLine("HPS: " + stats.hps);
+                    sw.WriteLine("Sustainable HPS: " + stats.sustainableHps);
+                    sw.WriteLine("Additional energy regen: " + stats.additionalEnergyRegen);
+                    sw.WriteLine("Crit chance: " + stats.critChance);
+                    sw.WriteLine("Crit damage: " + stats.critDamage);
+                    // write down items
+                    sw.WriteLine("=== Items ");
+                    sw.WriteLine("Ship: " + ship!.name);
+                    sw.WriteLine("Shield: " + shield!.name);
+                    sw.WriteLine("Energy: " + energy!.name);
+                    sw.WriteLine("Engine: " + engine!.name);
+                    sw.WriteLine("Capacitor: " + capacitor!.name);
+                    sw.WriteLine("Charger: " + charger!.name);
+                    sw.WriteLine("Radar: " + radar!.name);
+                    sw.WriteLine("Cloak: " + cloak!.name);
+                    sw.WriteLine("Augmenter 1: " + augmenter1?.name);
+                    sw.WriteLine("Augmenter 2: " + augmenter2?.name);
+                    sw.WriteLine("Augmenter 3: " + augmenter3?.name);
+                    sw.WriteLine("Augmenter 4: " + augmenter4?.name);
+                    sw.WriteLine("Augmenter 5: " + augmenter5?.name);
+                    sw.WriteLine("Augmenter 6: " + augmenter6?.name);
+                    sw.WriteLine("=== End ");
+                }
             }
         }
 
-        public static List<Build> GetBestBuilds()
-        {
+        public async Task<List<Build>> GetBestBuilds(ShipPlanner plannerSettings, int limit) {
+            runningMode = 0;
+            startTimestamp = DateTimeOffset.Now.ToUnixTimeMilliseconds();
             List<Build> ret = new List<Build>();
+            thisIteration = 0;
 
-            int totalCombinations = ItemDatabase.ships.Count * ItemDatabase.shields.Count * ItemDatabase.energies.Count *
-                ItemDatabase.engines.Count * ItemDatabase.capacitors.Count * ItemDatabase.chargers.Count * ItemDatabase.radars.Count
-                * ItemDatabase.cloaks.Count * ItemDatabase.augmenters.Count * ItemDatabase.augmenters.Count * ItemDatabase.augmenters.Count
-                * ItemDatabase.augmenters.Count * ItemDatabase.augmenters.Count * ItemDatabase.augmenters.Count;
+            object[][] arrays = new object[12][];
+            arrays[0] = ships.ToArray();
+            arrays[1] = shields.ToArray();
+            arrays[2] = energies.ToArray();
+            arrays[3] = engines.ToArray();
+            arrays[4] = capacitors.ToArray();
+            arrays[5] = chargers.ToArray();
+            arrays[6] = radars.ToArray();
+            arrays[7] = cloaks.ToArray();
+            arrays[8] = augmenters.ToArray();
+            arrays[9] = augmenters.ToArray();
+            arrays[10] = augmenters.ToArray();
+            arrays[11] = augmenters.ToArray();
 
-            int thisCombination = 0;
-            // Generate all possible combinations of items
-            foreach (var ship in ItemDatabase.ships)
-            {
-                if (ship.tech > maxShipTech) continue;
-                foreach (var shield in ItemDatabase.shields)
-                {
-                    foreach (var energy in ItemDatabase.energies)
-                    {
-                        foreach (var engine in ItemDatabase.engines)
-                        {
-                            foreach (var capacitor in ItemDatabase.capacitors)
-                            {
-                                foreach (var charger in ItemDatabase.chargers)
-                                {
-                                    foreach (var radar in ItemDatabase.radars)
-                                    {
-                                        foreach (var cloak in ItemDatabase.cloaks)
-                                        {
-                                            foreach (var augmenter1 in ItemDatabase.augmenters)
-                                            {
-                                                if (ship.tech < augmenter1.tech) continue;
-                                                foreach (var augmenter2 in ItemDatabase.augmenters)
-                                                {
-                                                    if (ship.tech < augmenter2.tech) continue;
-                                                    foreach (var augmenter3 in ItemDatabase.augmenters)
-                                                    {
-                                                        if (ship.tech < augmenter3.tech) continue;
-                                                        foreach (var augmenter4 in ItemDatabase.augmenters)
-                                                        {
-                                                            if (ship.tech < augmenter4.tech) continue;
-                                                            Build build = new();
-                                                            thisCombination++;
+            const int delayThreshold = 10000;
+            foreach (object[] combination in CartesianProduct(arrays)) {
+                thisIteration++;
+                if (thisIteration % delayThreshold == 0)
+                    await Task.Delay(1);
 
-                                                            if (ship.augSlots >= 4) build.augmenter4 = augmenter4;
-                                                            if (ship.augSlots >= 3) build.augmenter3 = augmenter3;
-                                                            if (ship.augSlots >= 2) build.augmenter2 = augmenter2;
-                                                            if (ship.augSlots >= 1) build.augmenter1 = augmenter1;
+                var ship = (ItemDatabase.Ship)combination[0];
+                var augmenter1 = (ItemDatabase.Augmenter)combination[8];
+                var augmenter2 = (ItemDatabase.Augmenter)combination[9];
+                var augmenter3 = (ItemDatabase.Augmenter)combination[10];
+                var augmenter4 = (ItemDatabase.Augmenter)combination[11];
 
-                                                            // Set the items for the build
-                                                            build.ship = ship;
-                                                            build.shield = shield;
-                                                            build.energy = energy;
-                                                            build.engine = engine;
-                                                            build.capacitor = capacitor;
-                                                            build.charger = charger;
-                                                            build.radar = radar;
-                                                            build.cloak = cloak;
+                int shipTech = ship.tech;
+                if (shipTech < augmenter1.tech || shipTech < augmenter2.tech ||
+                    shipTech < augmenter3.tech || shipTech < augmenter4.tech)
+                    continue;
 
-                                                            build.SumMultipliers();
-                                                            build.CalculateStats();
+                var shield = (ItemDatabase.Shield)combination[1];
+                var energy = (ItemDatabase.Energy)combination[2];
+                var engine = (ItemDatabase.Engine)combination[3];
+                var capacitor = (ItemDatabase.Capacitor)combination[4];
+                var charger = (ItemDatabase.Charger)combination[5];
+                var radar = (ItemDatabase.Radar)combination[6];
+                var cloak = (ItemDatabase.Cloak)combination[7];
 
-                                                            build.score = build.GetBuildScore();
+                Build build = new Build();
+                int augSlots = ship.augSlots;
+                if (augSlots >= 1)
+                    build.augmenter1 = augmenter1;
+                if (augSlots >= 2)
+                    build.augmenter2 = augmenter2;
+                if (augSlots >= 3)
+                    build.augmenter3 = augmenter3;
+                if (augSlots >= 4)
+                    build.augmenter4 = augmenter4;
 
-                                                            if (ret.Count == 0)
-                                                            {
-                                                                ret.Add(build);
-                                                            }
-                                                            var lastScore = ret.Last().score;
-                                                            if (build.score > lastScore)
-                                                            {
-                                                                ret.Add(build);
-                                                            }
-                                                        }
-                                                    }
-                                                }
-                                            }
-                                        }
-                                    }
-                                }
-                            }
-                        }
-                    }
+                build.ship = ship;
+                build.shield = shield;
+                build.energy = energy;
+                build.engine = engine;
+                build.capacitor = capacitor;
+                build.charger = charger;
+                build.radar = radar;
+                build.cloak = cloak;
+
+                build.SumMultipliers();
+                build.CalculateStats(this);
+                build.score = build.GetBuildScore(this);
+                if (!build.IsAcceptableBuild(plannerSettings) || build.score < 0)
+                    continue;
+                ret.Add(build);
+            }
+
+            Program.Log($"GetBestBuild() finished, total evaluated: {thisIteration} out of {possibleCombinations} expected");
+            ret.Sort((a, b) => b.score.CompareTo(a.score));
+            if (ret.Count > limit)
+                ret = ret.GetRange(0, limit);
+            return ret;
+        }
+        public async Task<List<Build>> GetBestBuildsGenetic(ShipPlanner plannerSettings, int limit) {
+            runningMode = 1;
+            startTimestamp = DateTimeOffset.Now.ToUnixTimeMilliseconds();
+            object[][] arrays = new object[12][];
+            arrays[0] = ships.ToArray();
+            arrays[1] = shields.ToArray();
+            arrays[2] = energies.ToArray();
+            arrays[3] = engines.ToArray();
+            arrays[4] = capacitors.ToArray();
+            arrays[5] = chargers.ToArray();
+            arrays[6] = radars.ToArray();
+            arrays[7] = cloaks.ToArray();
+            arrays[8] = augmenters.ToArray();
+            arrays[9] = augmenters.ToArray();
+            arrays[10] = augmenters.ToArray();
+            arrays[11] = augmenters.ToArray();
+            ga = new BuildGeneticAlgorithm(arrays, this);
+            ga.PopulationSize = 1000;
+            ga.Generations = 1000;
+            ga.CrossoverRate = 0.7f;
+            ga.MutationRate = 0.1f;
+            List<Build> ret = await ga.Run(limit);
+            Program.Log($"GetBestBuildGenetic() finished, total evaluated: {ga.currentGeneration} generations");
+            return ret;
+        }
+
+        private static IEnumerable<object[]> CartesianProduct(object[][] arrays) {
+            if (arrays.Any(a => a == null || a.Length == 0))
+                yield break;
+
+            int[] indices = new int[arrays.Length];
+            object[] combination = new object[arrays.Length];
+
+            while (true) {
+                for (int i = 0; i < arrays.Length; i++) {
+                    combination[i] = arrays[i][indices[i]];
+                }
+                yield return combination;
+
+                for (int pos = arrays.Length - 1; pos >= 0; pos--) {
+                    if (++indices[pos] < arrays[pos].Length)
+                        break;
+                    indices[pos] = 0;
+                    if (pos == 0)
+                        yield break;
                 }
             }
+        }
 
-            void Build()
-            {
-
+        public float GetIterationSpeed() {
+            long now = DateTimeOffset.Now.ToUnixTimeMilliseconds();
+            long elapsed = now - startTimestamp;
+            if (runningMode == 0) {
+                return thisIteration / (elapsed / 1000f);
+            } else if (runningMode == 1) {
+                return ga.currentGeneration / (elapsed / 1000f);
             }
+            return 0;
+        }
 
-            Program.Log("total evaluated: " + thisCombination);
-            // Return the list of best builds sorted by score in descending order
-            return ret.OrderByDescending(bs => bs.score).ToList();
+        public float GetRemainingTimeSeconds() {
+            if(runningMode == 0) {
+                return (possibleCombinations - thisIteration) / GetIterationSpeed();
+            } else if (runningMode == 1) {
+                return (ga.Generations - ga.currentGeneration) / GetIterationSpeed();
+            }
+            return 0;
+        }
+
+        public string GetProgressString() {
+            double current = 0;
+            double total = 1;
+            float percent = 0;
+            float speed = 0;
+            float time = 0;
+            if (runningMode == 0) {
+                //return $"{thisIteration}/{possibleCombinations} ({(thisIteration / (float)possibleCombinations) * 100}%), {GetIterationSpeed()} iterations/s, {GetRemainingTimeSeconds()}s remaining";
+                current = thisIteration;
+                total = possibleCombinations;
+                percent = (float)(current / total) * 100;
+                speed = GetIterationSpeed();
+                time = GetRemainingTimeSeconds();
+            } else if (runningMode == 1) {
+                //return $"{ga.currentGeneration}/{ga.Generations} ({(ga.currentGeneration / (float)ga.Generations) * 100}%), {GetIterationSpeed()} generations/s, {GetRemainingTimeSeconds()}s remaining";
+                current = ga.currentGeneration;
+                total = ga.Generations;
+                percent = (float)(current / total) * 100;
+                speed = GetIterationSpeed();
+                time = GetRemainingTimeSeconds();
+            }
+            return $"{current}/{total} ({percent:F1}%), {speed:F1} iterations/s, {time:F0}s remaining";
         }
     }
 
-    internal class CharacterClass
-    {
+    #region CLASSES
+    internal class CharacterClass {
         public ItemDatabase.Multipliers multipliers;
 
-        public static CharacterClass sniper = new()
-        {
-            multipliers = new()
-            {
+        public static CharacterClass sniper = new() {
+            multipliers = new() {
                 shield = 0.04f * 3,
                 damage = (1.4f * 1.09f * 1.9f * 1.9f * 1.5f) - 1,
-                rateOfFire = -0.3f,
+                firingCooldownDivider = -0.3f,
                 energyUseMultiplier = (1 + .05f) * (1 + .01f * 50) - 1,
                 range = .4f * 3,
                 critChance = 0.21f
             }
         };
     }
+    #endregion
+
+    #region GENETIC
+    internal partial class ShipPlanner {
+        public class Candidate {
+            public int[] Genes;
+            public double Fitness;
+
+            public Candidate(int geneCount) {
+                Genes = new int[geneCount];
+            }
+        }
+
+        public class BuildGeneticAlgorithm {
+            private readonly object[][] _arrays;
+            private readonly ShipPlanner _planner;
+            private readonly int _geneCount;
+            private readonly Random _random = new Random();
+
+            public int PopulationSize { get; set; } = 1000;
+            public int Generations { get; set; } = 1000;
+            public float CrossoverRate { get; set; } = 0.7f;
+            public float MutationRate { get; set; } = 0.1f;
+
+            public int currentGeneration { get; private set; }
+
+            public BuildGeneticAlgorithm(object[][] arrays, ShipPlanner planner) {
+                _arrays = arrays;
+                _planner = planner;
+                _geneCount = arrays.Length;
+            }
+            private List<Candidate> InitializePopulation() {
+                var population = new List<Candidate>();
+                const int maxAttempts = 5000;
+
+                for (int i = 0; i < PopulationSize; i++) {
+                    Candidate candidate = null;
+                    double fitness = -1;
+                    int attempts = 0;
+                    while (attempts < maxAttempts && fitness < 0) {
+                        candidate = new Candidate(_geneCount);
+
+                        candidate.Genes[0] = _random.Next(_arrays[0].Length);
+                        var ship = (ItemDatabase.Ship)_arrays[0][candidate.Genes[0]];
+
+                        for (int gene = 1; gene < 8; gene++) {
+                            candidate.Genes[gene] = _random.Next(_arrays[gene].Length);
+                        }
+
+                        for (int gene = 8; gene < _geneCount; gene++) {
+                            List<int> validIndices = new List<int>();
+                            for (int j = 0; j < _arrays[gene].Length; j++) {
+                                var augmenter = (ItemDatabase.Augmenter)_arrays[gene][j];
+                                if (augmenter.tech <= ship.tech)
+                                    validIndices.Add(j);
+                            }
+                            if (validIndices.Count == 0)
+                                candidate.Genes[gene] = _random.Next(_arrays[gene].Length);
+                            else
+                                candidate.Genes[gene] = validIndices[_random.Next(validIndices.Count)];
+                        }
+
+                        fitness = EvaluateCandidate(candidate);
+                        attempts++;
+                    }
+
+                    if (candidate != null && fitness > 0) {
+                        candidate.Fitness = fitness;
+                        population.Add(candidate);
+                    }
+                }
+                return population;
+            }
+
+            private void Mutate(Candidate candidate) {
+                for (int i = 0; i < _geneCount; i++) {
+                    if (_random.NextDouble() < MutationRate) {
+                        if (i >= 8) {
+                            var ship = (ItemDatabase.Ship)_arrays[0][candidate.Genes[0]];
+                            List<int> validIndices = new List<int>();
+                            for (int j = 0; j < _arrays[i].Length; j++) {
+                                var augmenter = (ItemDatabase.Augmenter)_arrays[i][j];
+                                if (augmenter.tech <= ship.tech)
+                                    validIndices.Add(j);
+                            }
+                            if (validIndices.Count == 0)
+                                candidate.Genes[i] = _random.Next(_arrays[i].Length);
+                            else
+                                candidate.Genes[i] = validIndices[_random.Next(validIndices.Count)];
+                        } else {
+                            candidate.Genes[i] = _random.Next(_arrays[i].Length);
+                        }
+                    }
+                }
+            }
+
+            private (Candidate, Candidate) Crossover(Candidate parent1, Candidate parent2) {
+                Candidate child1 = new Candidate(_geneCount);
+                Candidate child2 = new Candidate(_geneCount);
+                int crossoverPoint = _random.Next(1, _geneCount);
+                for (int i = 0; i < _geneCount; i++) {
+                    if (i < crossoverPoint) {
+                        child1.Genes[i] = parent1.Genes[i];
+                        child2.Genes[i] = parent2.Genes[i];
+                    } else {
+                        child1.Genes[i] = parent2.Genes[i];
+                        child2.Genes[i] = parent1.Genes[i];
+                    }
+                }
+                return (child1, child2);
+            }
+            private Candidate TournamentSelection(List<Candidate> population, int tournamentSize = 5) {
+                Candidate best = null;
+                for (int i = 0; i < tournamentSize; i++) {
+                    Candidate candidate = population[_random.Next(population.Count)];
+                    if (best == null || candidate.Fitness > best.Fitness)
+                        best = candidate;
+                }
+                return best;
+            }
+            private double EvaluateCandidate(Candidate candidate) {
+                Build build = new Build();
+                build.ship = (ItemDatabase.Ship)_arrays[0][candidate.Genes[0]];
+                build.shield = (ItemDatabase.Shield)_arrays[1][candidate.Genes[1]];
+                build.energy = (ItemDatabase.Energy)_arrays[2][candidate.Genes[2]];
+                build.engine = (ItemDatabase.Engine)_arrays[3][candidate.Genes[3]];
+                build.capacitor = (ItemDatabase.Capacitor)_arrays[4][candidate.Genes[4]];
+                build.charger = (ItemDatabase.Charger)_arrays[5][candidate.Genes[5]];
+                build.radar = (ItemDatabase.Radar)_arrays[6][candidate.Genes[6]];
+                build.cloak = (ItemDatabase.Cloak)_arrays[7][candidate.Genes[7]];
+                build.augmenter1 = (ItemDatabase.Augmenter)_arrays[8][candidate.Genes[8]];
+                build.augmenter2 = (ItemDatabase.Augmenter)_arrays[9][candidate.Genes[9]];
+                build.augmenter3 = (ItemDatabase.Augmenter)_arrays[10][candidate.Genes[10]];
+                build.augmenter4 = (ItemDatabase.Augmenter)_arrays[11][candidate.Genes[11]];
+
+                int shipTech = build.ship.tech;
+                if (shipTech < build.augmenter1.tech || shipTech < build.augmenter2.tech ||
+                    shipTech < build.augmenter3.tech || shipTech < build.augmenter4.tech) {
+                    return -1;
+                }
+
+                build.SumMultipliers();
+                build.CalculateStats(_planner);
+                build.score = build.GetBuildScore(_planner);
+
+                if (!build.IsAcceptableBuild(_planner) || build.score < 0)
+                    return -1;
+
+                return build.score;
+            }
+
+            public async Task<List<Build>> Run(int builds) {
+                List<Candidate> population = InitializePopulation();
+                Candidate bestCandidate = population.OrderByDescending(c => c.Fitness).First();
+
+                for (currentGeneration = 0; currentGeneration < Generations; currentGeneration++) {
+                    var newPopulation = new List<Candidate>();
+
+                    while (newPopulation.Count < PopulationSize) {
+                        Candidate parent1 = TournamentSelection(population);
+                        Candidate parent2 = TournamentSelection(population);
+
+                        Candidate child1, child2;
+                        if (_random.NextDouble() < CrossoverRate) {
+                            (child1, child2) = Crossover(parent1, parent2);
+                        } else {
+                            child1 = new Candidate(_geneCount) { Genes = (int[])parent1.Genes.Clone() };
+                            child2 = new Candidate(_geneCount) { Genes = (int[])parent2.Genes.Clone() };
+                        }
+                        Mutate(child1);
+                        Mutate(child2);
+                        child1.Fitness = EvaluateCandidate(child1);
+                        child2.Fitness = EvaluateCandidate(child2);
+                        newPopulation.Add(child1);
+                        newPopulation.Add(child2);
+                    }
+
+                    population = newPopulation;
+                    Candidate genBest = population.OrderByDescending(c => c.Fitness).First();
+                    if (genBest.Fitness > bestCandidate.Fitness) {
+                        bestCandidate = genBest;
+                    }
+
+                    await Task.Delay(10);
+                }
+
+                void AddCandidate(ref List<Build> list, Candidate candidate) {
+                    Build build = new Build();
+                    build.ship = (ItemDatabase.Ship)_arrays[0][candidate.Genes[0]];
+                    build.shield = (ItemDatabase.Shield)_arrays[1][candidate.Genes[1]];
+                    build.energy = (ItemDatabase.Energy)_arrays[2][candidate.Genes[2]];
+                    build.engine = (ItemDatabase.Engine)_arrays[3][candidate.Genes[3]];
+                    build.capacitor = (ItemDatabase.Capacitor)_arrays[4][candidate.Genes[4]];
+                    build.charger = (ItemDatabase.Charger)_arrays[5][candidate.Genes[5]];
+                    build.radar = (ItemDatabase.Radar)_arrays[6][candidate.Genes[6]];
+                    build.cloak = (ItemDatabase.Cloak)_arrays[7][candidate.Genes[7]];
+                    build.augmenter1 = (ItemDatabase.Augmenter)_arrays[8][candidate.Genes[8]];
+                    build.augmenter2 = (ItemDatabase.Augmenter)_arrays[9][candidate.Genes[9]];
+                    build.augmenter3 = (ItemDatabase.Augmenter)_arrays[10][candidate.Genes[10]];
+                    build.augmenter4 = (ItemDatabase.Augmenter)_arrays[11][candidate.Genes[11]];
+                    int shipTech = build.ship.tech;
+                    if (shipTech < build.augmenter1.tech || shipTech < build.augmenter2.tech ||
+                        shipTech < build.augmenter3.tech || shipTech < build.augmenter4.tech) {
+                        return;
+                    }
+                    build.SumMultipliers();
+                    build.CalculateStats(_planner);
+                    build.score = build.GetBuildScore(_planner);
+                    if (!build.IsAcceptableBuild(_planner) || build.score < 0)
+                        return;
+                    list.Add(build);
+                }
+
+                List<Build> ret = new List<Build>();
+                AddCandidate(ref ret, bestCandidate);
+                foreach (var candidate in population) {
+                    AddCandidate(ref ret, candidate);
+                    if (ret.Count >= builds) break;
+                }
+
+                return ret;
+            }
+        }
+
+    }
+    #endregion
 }
