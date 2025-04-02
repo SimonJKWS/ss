@@ -352,7 +352,7 @@ namespace ssbot_6_cs {
             public float shieldBank;
             public float energyBank;
         }
-        public class Charger: ItemData {
+        public class ShieldCharger: ItemData {
             public float regen;
             public float elec;
         }
@@ -360,7 +360,7 @@ namespace ssbot_6_cs {
 
         }
         public class Cloak: ItemData {
-
+            public float elec;
         }
         public class Overloader: ItemData { 
         
@@ -20307,7 +20307,7 @@ new Capacitor() {
     }
 },
         };
-        public static List<Charger> chargers = new() {
+        public static List<ShieldCharger> shieldchargers = new() {
             new ShieldCharger() {
                 name = "Cadet Charger",
                 tech = 1,
