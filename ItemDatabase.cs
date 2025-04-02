@@ -362,6 +362,9 @@ namespace ssbot_6_cs {
         public class Cloak: ItemData {
 
         }
+        public class Overloader: ItemData { 
+        
+        }
         public class Augmenter: ItemData {
             public int tech;
         }
@@ -5201,11 +5204,1217 @@ new Ship() {
 },
         };
         public static List<Weapon> weapons = new() {
-            new Weapon("Mad Thorax", 1548, 1 / 2.9f, 450, 1190),
-            new Weapon("Lustrous Focused Ordnance Assemblage", 1062*3, 1/3.2f, 600, 5297),
-            new Weapon("Luminous Transmographic Nullification Wave", -2592, (1 / 3.1f), 300, 2540),
-            new Weapon("Imperiled Shield Revitalizer", -1157, (1 / 2.3f), 360, 972),
-            new Weapon("Luminous Transmographic Nullification Lineament", -1051, (1 / 2.1f), 470, 773)
+            // Name, Tech, Size, Damage, Range, 1 / Recoil, Elec
+            new Weapon("Arcadian Laser", 0, 28, 157, 260, 1/1.2f, 446),
+            new Weapon("Arcadian Pulse Gun", 0, 37, 214, 230, 1/1f, 445),
+            new Weapon("Dung Pellets", 0, 2, 22, 330, 1/0.5f, 31),
+            new Weapon("Fizzler", 0, 3, 38, 200, 1/0.5f, 45),
+            new Weapon("Gigantic Ion Peashooter", 0, 56, 75, 375, 1/0.6f, 125),
+            new Weapon("Gigantic Light Laser", 0, 32, 97, 262, 1/0.9f, 221),
+            new Weapon("Gigantic Pulse Gun", 0, 60, 111, 225, 1/0.7f, 185),
+            new Weapon("Ion Peashooter", 0, 14, 60, 300, 1/0.6f, 100),
+            new Weapon("Ion Peashooter+", 0, 13, 63, 315, 1/0.6f, 100),
+            new Weapon("IonCannon", 0, 13, 45, 500, 1/0.7f, 90),
+            new Weapon("Light Laser", 0, 8, 78, 210, 1/0.9f, 177),
+            new Weapon("Light Laser+", 0, 7, 81, 220, 1/0.9f, 177),
+            new Weapon("Micro Ion Peashooter", 0, 7, 56, 270, 1/0.6f, 90),
+            new Weapon("Micro Light Laser", 0, 4, 73, 189, 1/0.9f, 159),
+            new Weapon("Micro Pulse Gun", 0, 8, 84, 162, 1/0.7f, 133),
+            new Weapon("Nano Ion Peashooter", 0, 4, 55, 255, 1/0.6f, 85),
+            new Weapon("Nano Light Laser", 0, 2, 71, 178, 1/0.9f, 150),
+            new Weapon("Nano Pulse Gun", 0, 4, 82, 153, 1/0.7f, 125),
+            new Weapon("Oversized Ion Peashooter", 0, 28, 69, 345, 1/0.6f, 114),
+            new Weapon("Oversized Light Laser", 0, 16, 89, 241, 1/0.9f, 203),
+            new Weapon("Oversized Pulse Gun", 0, 30, 102, 206, 1/0.7f, 170),
+            new Weapon("Plasma Vents", 0, 9, 39, 400, 1/0.7f, 70),
+            new Weapon("Pulse Gun", 0, 15, 89, 180, 1/0.7f, 148),
+            new Weapon("Pulse Gun+", 0, 14, 93, 189, 1/0.7f, 148),
+            new Weapon("Santa's Coal Shooter", 0, 1, 10, 200, 1/3f, 10),
+            new Weapon("SludgeSpewer", 0, 4, 10, 200, 1/0.5f, 8),
+            new Weapon("Apricot Jux", 1, 8, 65, 310, 1/2.55f, 130),
+            new Weapon("Gigantic Invertoblast", 1, 76, 122, 375, 1/0.7f, 200),
+            new Weapon("Gigantic Sebastapol", 1, 72, 150, 187, 1/0.6f, 163),
+            new Weapon("Gigantic Torpedo", 1, 84, 575, 637, 1/2.3f, 1250),
+            new Weapon("Invertoblast", 1, 19, 98, 300, 1/0.7f, 160),
+            new Weapon("Invertoblast+", 1, 17, 102, 315, 1/0.7f, 160),
+            new Weapon("IonBlaster", 1, 18, 76, 300, 1/0.8f, 149),
+            new Weapon("Micro Invertoblast", 1, 10, 92, 270, 1/0.7f, 144),
+            new Weapon("Micro Sebastapol", 1, 9, 111, 135, 1/0.6f, 117),
+            new Weapon("Micro Torpedo", 1, 11, 436, 459, 1/2.3f, 900),
+            new Weapon("Nano Invertoblast", 1, 5, 90, 255, 1/0.7f, 136),
+            new Weapon("Oversized Invertoblast", 1, 38, 112, 345, 1/0.7f, 184),
+            new Weapon("Oversized Sebastapol", 1, 36, 138, 172, 1/0.6f, 150),
+            new Weapon("Oversized Torpedo", 1, 42, 529, 586, 1/2.3f, 1150),
+            new Weapon("Parasitic Flare Gun", 1, 2, 10, 200, 1/1.5f, 25),
+            new Weapon("Pulse Shotgun", 1, 18, 114, 80, 1/0.7f, 186),
+            new Weapon("Pulse Shotgun+", 1, 16, 118, 84, 1/0.7f, 186),
+            new Weapon("Sebastapol", 1, 18, 120, 150, 1/0.6f, 131),
+            new Weapon("Sebastapol+", 1, 16, 126, 157, 1/0.6f, 131),
+            new Weapon("Torpedo", 1, 21, 460, 510, 1/2.3f, 1000),
+            new Weapon("Torpedo+", 1, 19, 483, 535, 1/2.3f, 1000),
+            new Weapon("Bule Blaster", 2, 23, 137, 300, 1/0.8f, 220),
+            new Weapon("Bule Craziness", 2, 29, 171, 200, 1/0.6f, 185),
+            new Weapon("Faranji Gatling Laser", 2, 13, 79, 210, 1/0.5f, 125),
+            new Weapon("Ganglinite MagCannon", 2, 16, 83, 400, 1/0.8f, 145),
+            new Weapon("Gigantic MagCannon", 2, 76, 115, 625, 1/0.9f, 220),
+            new Weapon("Gigantic Medium Laser", 2, 48, 147, 262, 1/1f, 318),
+            new Weapon("Jelly's Spit Spitter", 2, 10, 10, 150, 1/0.5f, 25),
+            new Weapon("MagCannon", 2, 19, 92, 500, 1/0.9f, 176),
+            new Weapon("MagCannon+", 2, 17, 96, 525, 1/0.9f, 176),
+            new Weapon("Medium Laser", 2, 12, 118, 210, 1/1f, 255),
+            new Weapon("Medium Laser+", 2, 11, 123, 220, 1/1f, 255),
+            new Weapon("Micro MagCannon", 2, 10, 87, 450, 1/0.9f, 158),
+            new Weapon("Micro Medium Laser", 2, 6, 111, 189, 1/1f, 229),
+            new Weapon("Mzungu Invertoblast", 2, 23, 137, 300, 1/0.8f, 220),
+            new Weapon("Nano MagCannon", 2, 5, 84, 425, 1/0.9f, 149),
+            new Weapon("Nano Medium Laser", 2, 3, 108, 178, 1/1f, 216),
+            new Weapon("Oversized MagCannon", 2, 38, 105, 575, 1/0.9f, 202),
+            new Weapon("Oversized Medium Laser", 2, 24, 135, 241, 1/1f, 293),
+            new Weapon("Antimatter Device", 3, 5, 1, 100, 1/1.5f, 50),
+            new Weapon("Antimatter Device+", 3, 4, 1, 115, 1/1.3f, 45),
+            new Weapon("Black Hole Generator", 3, 17, 90, 400, 1/0.9f, 154),
+            new Weapon("Black Hole Pulse Gun", 3, 19, 106, 240, 1/0.7f, 152),
+            new Weapon("Blue Bullets Mini Alpha", 3, 18, 125, 240, 1/0.8f, 180),
+            new Weapon("Bronze Thorax", 3, 28, 426, 390, 1/2f, 443),
+            new Weapon("Bronze Thorax+", 3, 25, 447, 409, 1/2f, 443),
+            new Weapon("C-beam", 3, 14, 108, 210, 1/1.1f, 345),
+            new Weapon("C-beam+", 3, 13, 113, 220, 1/1.1f, 345),
+            new Weapon("Faranji Oversized Gatling Laser", 3, 54, 116, 260, 1/0.5f, 306),
+            new Weapon("Frost Shards", 3, 27, 172, 300, 1/0.9f, 273),
+            new Weapon("Gigantic Bronze Thorax", 3, 112, 532, 487, 1/2f, 553),
+            new Weapon("Gigantic C-beam", 3, 56, 135, 262, 1/1.1f, 431),
+            new Weapon("Gigantic Squat Laser", 3, 48, 478, 137, 1/1.7f, 927),
+            new Weapon("Ice Shards", 3, 23, 151, 300, 1/0.9f, 239),
+            new Weapon("MagCannon Turret", 3, 23, 96, 500, 1/0.9f, 181),
+            new Weapon("MagCannon Turret+", 3, 21, 100, 525, 1/0.9f, 181),
+            new Weapon("Micro Bronze Thorax", 3, 14, 404, 351, 1/2f, 398),
+            new Weapon("Micro C-beam", 3, 7, 102, 189, 1/1.1f, 310),
+            new Weapon("Micro Squat Laser", 3, 6, 363, 99, 1/1.7f, 667),
+            new Weapon("Mzungu Pulse Shotgun", 3, 27, 190, 180, 1/0.9f, 301),
+            new Weapon("Nano C-beam", 3, 4, 99, 178, 1/1.1f, 293),
+            new Weapon("Nano Squat Laser", 3, 3, 353, 93, 1/1.7f, 630),
+            new Weapon("Oversized Bronze Thorax", 3, 56, 489, 448, 1/2f, 509),
+            new Weapon("Oversized C-beam", 3, 28, 124, 241, 1/1.1f, 396),
+            new Weapon("Oversized Squat Laser", 3, 24, 440, 126, 1/1.7f, 853),
+            new Weapon("Pulsating Shotgun", 3, 24, 174, 180, 1/0.9f, 276),
+            new Weapon("Santa's Naughty Beam", 3, 15, 116, 210, 1/1.1f, 371),
+            new Weapon("Squat Laser", 3, 12, 383, 110, 1/1.7f, 742),
+            new Weapon("Squat Laser+", 3, 11, 402, 115, 1/1.7f, 742),
+            new Weapon("Stapleton Acid Shooter", 3, 10, 33, 320, 1/0.75f, 96),
+            new Weapon("Stapleton's Acid Shooter", 3, 10, 11, 320, 1/0.75f, 32),
+            new Weapon("Stemworm Syringe", 3, 2, 10, 200, 1/1.5f, 210),
+            new Weapon("Vazaha Invertoblast", 3, 27, 173, 300, 1/0.9f, 274),
+            new Weapon("Volcom's Mini-Pulse", 3, 29, 190, 300, 1/0.9f, 301),
+            new Weapon("Volcom's Pulse", 3, 27, 190, 180, 1/0.9f, 301),
+            new Weapon("Aurora Beam", 4, 17, 129, 210, 1/1.2f, 380),
+            new Weapon("Aurora Bloom", 4, 38, 124, 350, 1/1.2f, 365),
+            new Weapon("Bule Insanity", 4, 37, 252, 200, 1/0.7f, 268),
+            new Weapon("Dung Pellets 2", 4, 11, 81, 230, 1/0.8f, 120),
+            new Weapon("Faranji Gigantic Gatling Laser", 4, 148, 166, 320, 1/0.5f, 359),
+            new Weapon("Fighter Pulse Gun II", 4, 28, 300, 300, 1/1.5f, 468),
+            new Weapon("Frosty Shards", 4, 18, 116, 240, 1/0.8f, 257),
+            new Weapon("Gigantic Heavy Tracking Laser", 4, 296, 255, 325, 1/1.1f, 723),
+            new Weapon("Gigantic MagCannon II", 4, 100, 173, 625, 1/1.1f, 321),
+            new Weapon("Gigantic Pulse Gun II", 4, 112, 225, 375, 1/0.9f, 351),
+            new Weapon("Heavy Tracking Laser", 4, 74, 204, 260, 1/1.1f, 579),
+            new Weapon("Heavy Tracking Laser+", 4, 67, 214, 273, 1/1.1f, 579),
+            new Weapon("MagCannon II", 4, 25, 139, 500, 1/1.1f, 257),
+            new Weapon("MagCannon II+", 4, 23, 145, 525, 1/1.1f, 257),
+            new Weapon("Micro Heavy Tracking Laser", 4, 37, 193, 234, 1/1.1f, 521),
+            new Weapon("Micro MagCannon II", 4, 13, 131, 450, 1/1.1f, 231),
+            new Weapon("Micro Pulse Gun II", 4, 14, 170, 270, 1/0.9f, 252),
+            new Weapon("Mini Shockwave", 4, 21, 155, 360, 1/0.9f, 220),
+            new Weapon("Mzungu Cannon", 4, 27, 122, 500, 1/1f, 225),
+            new Weapon("Mzungu Super Pulse Gun", 4, 30, 213, 400, 1/1f, 332),
+            new Weapon("Nano Heavy Tracking Laser", 4, 19, 188, 221, 1/1.1f, 492),
+            new Weapon("Nano MagCannon II", 4, 6, 128, 425, 1/1.1f, 218),
+            new Weapon("Nano Pulse Gun II", 4, 7, 165, 255, 1/0.9f, 238),
+            new Weapon("Oversized Heavy Tracking Laser", 4, 148, 234, 299, 1/1.1f, 665),
+            new Weapon("Oversized MagCannon II", 4, 50, 159, 575, 1/1.1f, 295),
+            new Weapon("Oversized Pulse Gun II", 4, 56, 206, 345, 1/0.9f, 323),
+            new Weapon("Peach Jux", 4, 12, 100, 340, 1/2.75f, 200),
+            new Weapon("Pink Aurora Beam", 4, 17, 185, 210, 1/1.2f, 382),
+            new Weapon("Pulse Gun II", 4, 28, 180, 300, 1/0.9f, 281),
+            new Weapon("Pulse Gun II+", 4, 25, 189, 315, 1/0.9f, 281),
+            new Weapon("Blue Bullets Alpha", 5, 31, 197, 400, 1/1f, 303),
+            new Weapon("Bule Invertoblast", 5, 33, 233, 300, 1/1f, 358),
+            new Weapon("Bule Pulse Shotgun", 5, 33, 232, 300, 1/1f, 356),
+            new Weapon("Bule Tracking Laser", 5, 27, 175, 210, 1/1f, 388),
+            new Weapon("Gigantic Heavy Laser", 5, 292, 227, 487, 1/1.4f, 772),
+            new Weapon("Gigantic Nova", 5, 128, 337, 100, 1/1f, 518),
+            new Weapon("Heavy Laser", 5, 73, 182, 390, 1/1.4f, 618),
+            new Weapon("Heavy Laser+", 5, 66, 191, 409, 1/1.4f, 618),
+            new Weapon("Light of Mythos", 5, 19, 201, 210, 1/1.2f, 406),
+            new Weapon("Micro Heavy Laser", 5, 37, 172, 351, 1/1.4f, 556),
+            new Weapon("Micro Nova", 5, 16, 256, 72, 1/1f, 373),
+            new Weapon("Mini Pulse", 5, 22, 187, 140, 1/0.9f, 261),
+            new Weapon("Mzungu Oversized Pulse Gun", 5, 77, 436, 380, 1/1.3f, 838),
+            new Weapon("Nano Heavy Laser", 5, 18, 167, 331, 1/1.4f, 525),
+            new Weapon("Nano Nova", 5, 8, 248, 68, 1/1f, 352),
+            new Weapon("Nova", 5, 32, 270, 80, 1/1f, 415),
+            new Weapon("Nova+", 5, 29, 283, 84, 1/1f, 415),
+            new Weapon("Oversized Heavy Laser", 5, 146, 209, 448, 1/1.4f, 710),
+            new Weapon("Oversized Nova", 5, 64, 310, 92, 1/1f, 477),
+            new Weapon("Particle Blaster I", 5, 31, 214, 300, 1/1f, 329),
+            new Weapon("Redgrove's Thumper", 5, 38, 833, 530, 1/2.5f, 1666),
+            new Weapon("Silver Thorax", 5, 36, 547, 390, 1/2.1f, 547),
+            new Weapon("Surge", 5, 31, 219, 300, 1/1f, 336),
+            new Weapon("Vervaardiger EM-D", 5, 33, 309, 90, 1/0.8f, 325),
+            new Weapon("Ares Laser", 6, 135, 391, 440, 1/1.8f, 965),
+            new Weapon("Ares Laser+", 6, 122, 410, 462, 1/1.8f, 965),
+            new Weapon("Blowworm Syringe", 6, 2, 10, 200, 1/2f, 348),
+            new Weapon("Bule OversizedTracking Laser", 6, 94, 407, 260, 1/1.5f, 1105),
+            new Weapon("Faranji Gatling Laser II", 6, 20, 113, 210, 1/0.5f, 163),
+            new Weapon("Gigantic Pulse Gun III", 6, 136, 296, 375, 1/1f, 448),
+            new Weapon("Gigantic Torpedo II", 6, 152, 1032, 662, 1/2.5f, 2023),
+            new Weapon("Ice Sludger", 6, 3, 25, 200, 1/2f, 40),
+            new Weapon("Micro Pulse Gun III", 6, 17, 224, 270, 1/1f, 323),
+            new Weapon("Micro Torpedo II", 6, 19, 783, 477, 1/2.5f, 1457),
+            new Weapon("Mzungu Gigantic Pulse Gun", 6, 178, 867, 450, 1/1.8f, 1876),
+            new Weapon("Nano Pulse Gun III", 6, 9, 218, 255, 1/1f, 305),
+            new Weapon("Oversized Pulse Gun III", 6, 68, 272, 345, 1/1f, 412),
+            new Weapon("Oversized Torpedo II", 6, 76, 949, 609, 1/2.5f, 1861),
+            new Weapon("Pulse Gun III", 6, 34, 237, 300, 1/1f, 359),
+            new Weapon("Pulse Gun III+", 6, 31, 248, 315, 1/1f, 359),
+            new Weapon("Tinted Torpedo", 6, 42, 895, 530, 1/2.5f, 1762),
+            new Weapon("Torpedo II", 6, 38, 826, 530, 1/2.5f, 1619),
+            new Weapon("Torpedo II+", 6, 34, 867, 556, 1/2.5f, 1619),
+            new Weapon("Vazaha Blast", 6, 37, 303, 80, 1/1f, 459),
+            new Weapon("Blue Bullets Alpha Advanced", 7, 40, 224, 300, 1/1.1f, 928),
+            new Weapon("Bule Big Pulse", 7, 40, 299, 300, 1/1.1f, 446),
+            new Weapon("Bule Gigantic Tracking Laser", 7, 292, 622, 320, 1/1.8f, 1890),
+            new Weapon("Bule Random Craziness", 7, 50, 372, 200, 1/0.8f, 383),
+            new Weapon("Faranji Oversized Gatling Laser II", 7, 69, 174, 260, 1/0.5f, 308),
+            new Weapon("Gigantic Golden Thorax", 7, 172, 827, 500, 1/2.2f, 795),
+            new Weapon("Gigantic Huge Tracking Laser", 7, 888, 342, 550, 1/1.3f, 910),
+            new Weapon("Gigantic MagCannon III", 7, 132, 260, 625, 1/1.3f, 455),
+            new Weapon("Gigantic Vortex Laser", 7, 52, 453, 125, 1/1.6f, 975),
+            new Weapon("Golden Thorax", 7, 43, 662, 400, 1/2.2f, 636),
+            new Weapon("Golden Thorax+", 7, 39, 695, 420, 1/2.2f, 636),
+            new Weapon("Huge Tracking Laser", 7, 222, 274, 440, 1/1.3f, 728),
+            new Weapon("Huge Tracking Laser+", 7, 200, 287, 462, 1/1.3f, 728),
+            new Weapon("MagCannon III", 7, 33, 208, 500, 1/1.3f, 364),
+            new Weapon("MagCannon III+", 7, 30, 218, 525, 1/1.3f, 364),
+            new Weapon("Micro Golden Thorax", 7, 22, 628, 360, 1/2.2f, 572),
+            new Weapon("Micro Huge Tracking Laser", 7, 111, 259, 396, 1/1.3f, 655),
+            new Weapon("Micro MagCannon III", 7, 17, 197, 450, 1/1.3f, 327),
+            new Weapon("Micro Vortex Laser", 7, 7, 344, 90, 1/1.6f, 702),
+            new Weapon("Molten Copper", 7, 38, 224, 450, 1/1.1f, 334),
+            new Weapon("Nano Huge Tracking Laser", 7, 56, 252, 374, 1/1.3f, 618),
+            new Weapon("Nano MagCannon III", 7, 8, 191, 425, 1/1.3f, 309),
+            new Weapon("Nano Vortex Laser", 7, 3, 334, 85, 1/1.6f, 663),
+            new Weapon("Oversized Golden Thorax", 7, 86, 761, 459, 1/2.2f, 731),
+            new Weapon("Oversized Huge Tracking Laser", 7, 444, 315, 505, 1/1.3f, 837),
+            new Weapon("Oversized MagCannon III", 7, 66, 239, 575, 1/1.3f, 418),
+            new Weapon("Oversized Vortex Laser", 7, 26, 417, 114, 1/1.6f, 896),
+            new Weapon("Smashing Shiv", 7, 37, 273, 80, 1/1f, 407),
+            new Weapon("Ur Pulsegun", 7, 93, 602, 230, 1/1.4f, 1123),
+            new Weapon("Vazaha Cannon", 7, 36, 220, 500, 1/1.3f, 385),
+            new Weapon("Vazaha Pulse Shotgun", 7, 40, 298, 300, 1/1.1f, 444),
+            new Weapon("Vervaardiger 'Berhinger I' EX", 7, 73, 501, 170, 1/0.9f, 573),
+            new Weapon("Vortex Laser", 7, 13, 363, 100, 1/1.6f, 780),
+            new Weapon("Vortex Laser+", 7, 12, 381, 105, 1/1.6f, 780),
+            new Weapon("Bule Blaster 2", 8, 43, 319, 300, 1/1.1f, 469),
+            new Weapon("Faranji Gigantic Gatling Laser II", 8, 253, 201, 320, 1/0.5f, 543),
+            new Weapon("Faranji Side Blast", 8, 39, 198, 500, 1/1.2f, 341),
+            new Weapon("Gigantic Jade Ion Laser", 8, 240, 848, 325, 1/2.3f, 1472),
+            new Weapon("Great Vortex Laser", 8, 39, 286, 110, 1/1.4f, 1063),
+            new Weapon("Jade Ion Laser", 8, 60, 679, 260, 1/2.3f, 1178),
+            new Weapon("Jade Ion Laser+", 8, 54, 712, 273, 1/2.3f, 1178),
+            new Weapon("Micro Jade Ion Laser", 8, 30, 644, 234, 1/2.3f, 1060),
+            new Weapon("Nano Jade Ion Laser", 8, 15, 626, 221, 1/2.3f, 1001),
+            new Weapon("Oversized Jade Ion Laser", 8, 120, 780, 299, 1/2.3f, 1354),
+            new Weapon("Plum Jux", 8, 12, 170, 380, 1/2.1f, 340),
+            new Weapon("Shockwave", 8, 100, 705, 500, 1/1.7f, 1295),
+            new Weapon("Ariba Torpedo", 9, 49, 1073, 550, 1/2.7f, 1987),
+            new Weapon("Bule Random Insanity", 9, 58, 480, 200, 1/0.9f, 484),
+            new Weapon("Gigantic MagCannon IV", 9, 152, 306, 625, 1/1.4f, 520),
+            new Weapon("Jade Thorax", 9, 53, 828, 410, 1/2.3f, 766),
+            new Weapon("MagCannon IV", 9, 38, 246, 500, 1/1.4f, 416),
+            new Weapon("MagCannon IV+", 9, 34, 258, 525, 1/1.4f, 416),
+            new Weapon("Oversized MagCannon IV", 9, 76, 282, 575, 1/1.4f, 478),
+            new Weapon("Particle Blaster II", 9, 43, 340, 300, 1/1.2f, 492),
+            new Weapon("Semi Big Pulse", 9, 44, 347, 300, 1/1.2f, 502),
+            new Weapon("Armageddon Laser", 10, 291, 390, 440, 1/1.5f, 975),
+            new Weapon("Armageddon Laser+", 10, 262, 409, 462, 1/1.5f, 975),
+            new Weapon("Baby Troll Laser", 10, 144, 552, 390, 1/1.9f, 1115),
+            new Weapon("Blue Bullets Beta", 10, 46, 323, 400, 1/1.2f, 461),
+            new Weapon("Condemned Jade Ion Laser", 10, 228, 507, 440, 1/2.2f, 1646),
+            new Weapon("Faranji Gatling Laser III", 10, 33, 130, 210, 1/0.5f, 236),
+            new Weapon("Gigantic Pulsification", 10, 184, 493, 225, 1/1.2f, 705),
+            new Weapon("Gremcannon", 10, 29, 65, 240, 1/1.3f, 98),
+            new Weapon("Hairsprayer", 10, 41, 172, 500, 1/1.4f, 286),
+            new Weapon("Ice Cannon", 10, 43, 272, 500, 1/1.4f, 453),
+            new Weapon("Micro Armageddon Laser", 10, 146, 369, 396, 1/1.5f, 877),
+            new Weapon("Micro Pulsification", 10, 23, 374, 162, 1/1.2f, 507),
+            new Weapon("Mzungu Blackhole Generator", 10, 50, 2, 300, 1/1.2f, 100),
+            new Weapon("Mzungu Great Sebastapol", 10, 63, 630, 150, 1/1f, 630),
+            new Weapon("Mzungu Greatest Sebastapol", 10, 105, 855, 170, 1/1.1f, 950),
+            new Weapon("Nano Armageddon Laser", 10, 73, 359, 374, 1/1.5f, 828),
+            new Weapon("Nano Pulsification", 10, 12, 364, 153, 1/1.2f, 479),
+            new Weapon("Oversized Armageddon Laser", 10, 582, 448, 505, 1/1.5f, 1121),
+            new Weapon("Oversized Pulsification", 10, 92, 454, 206, 1/1.2f, 648),
+            new Weapon("Pulsification", 10, 46, 395, 180, 1/1.2f, 564),
+            new Weapon("Pulsification+", 10, 41, 414, 189, 1/1.2f, 564),
+            new Weapon("Sawed Off", 10, 48, 414, 180, 1/1.2f, 591),
+            new Weapon("Sawed Off+", 10, 43, 434, 189, 1/1.2f, 591),
+            new Weapon("Seer's Blinder", 10, 2, 10, 150, 1/2f, 100),
+            new Weapon("Suicidal Tendency", 10, 54, 603, 90, 1/1f, 603),
+            new Weapon("Acolyte's Plasma Bore", 11, 54, 532, 300, 1/1.4f, 749),
+            new Weapon("Faranji Flower", 11, 80, 444, 550, 1/1.7f, 808),
+            new Weapon("Faranji Oversized Gatling Laser III", 11, 93, 213, 260, 1/0.5f, 348),
+            new Weapon("Gigantic Torpedo III", 11, 224, 1532, 700, 1/2.8f, 2736),
+            new Weapon("MagCannon V", 11, 45, 297, 500, 1/1.5f, 486),
+            new Weapon("MagCannon V+", 11, 41, 309, 525, 1/1.5f, 486),
+            new Weapon("Micro Torpedo III", 11, 28, 1163, 504, 1/2.8f, 1970),
+            new Weapon("Mzungu Big Pulse", 11, 90, 751, 330, 1/1.6f, 1175),
+            new Weapon("Oversized Torpedo III", 11, 112, 1409, 644, 1/2.8f, 2517),
+            new Weapon("Torpedo III", 11, 56, 1226, 560, 1/2.8f, 2189),
+            new Weapon("Torpedo III+", 11, 50, 1287, 588, 1/2.8f, 2189),
+            new Weapon("Vervaardiger EM-U", 11, 53, 585, 90, 1/1f, 579),
+            new Weapon("Banana Jux", 12, 24, 250, 380, 1/2.5f, 500),
+            new Weapon("Bule Chaotic Craziness", 12, 71, 630, 200, 1/1f, 617),
+            new Weapon("Crimson Fist", 12, 135, 2606, 770, 1/3.4f, 7619),
+            new Weapon("Crimson Fist+", 12, 122, 2736, 808, 1/3.4f, 7619),
+            new Weapon("Faranji Blossom", 12, 51, 390, 300, 1/1.6f, 629),
+            new Weapon("Faranji Gigantic Gatling Laser III", 12, 281, 265, 320, 1/0.5f, 485),
+            new Weapon("Gigantic Crimson Fist", 12, 540, 3257, 962, 1/3.4f, 9523),
+            new Weapon("Light of Peace", 12, 30, 409, 210, 1/1.8f, 715),
+            new Weapon("Light of Truce", 12, 69, 692, 230, 1/2f, 1344),
+            new Weapon("Micro Crimson Fist", 12, 68, 2472, 693, 1/3.4f, 6857),
+            new Weapon("Monkey Cannon", 12, 78, 389, 550, 1/1.7f, 697),
+            new Weapon("Mzungu Oversized Pulse", 12, 95, 836, 330, 1/1.7f, 1290),
+            new Weapon("Oversized Crimson Fist", 12, 270, 2996, 885, 1/3.4f, 8761),
+            new Weapon("Super Ice Sludger", 12, 30, 50, 200, 1/1.2f, 125),
+            new Weapon("Troll Laser", 12, 163, 634, 390, 1/2f, 1231),
+            new Weapon("Vazaha Twit", 12, 57, 741, 180, 1/1.6f, 1029),
+            new Weapon("Bule Chaotic Insanity", 13, 75, 726, 200, 1/1.1f, 704),
+            new Weapon("Faranji Paragon", 13, 124, 804, 380, 1/2.2f, 1595),
+            new Weapon("Gigantic Hunleyite", 13, 236, 2042, 775, 1/3.1f, 4695),
+            new Weapon("Heavenly Laser", 13, 34, 462, 210, 1/1.8f, 792),
+            new Weapon("Hunleyite", 13, 59, 1634, 620, 1/3.1f, 3756),
+            new Weapon("Hunleyite+", 13, 53, 1715, 651, 1/3.1f, 3756),
+            new Weapon("MagCannon VI", 13, 50, 346, 500, 1/1.6f, 549),
+            new Weapon("MagCannon VI+", 13, 45, 362, 525, 1/1.6f, 549),
+            new Weapon("Micro Hunleyite", 13, 30, 1550, 558, 1/3.1f, 3380),
+            new Weapon("Mzungu Gigantic Pulse", 13, 139, 1256, 380, 1/2.1f, 2150),
+            new Weapon("Oversized Hunleyite", 13, 118, 1879, 713, 1/3.1f, 4319),
+            new Weapon("Particle Blaster III", 13, 55, 482, 300, 1/1.4f, 660),
+            new Weapon("Rackham's Bigger Pulse", 13, 101, 924, 330, 1/1.8f, 1406),
+            new Weapon("Vervaardiger 'Berhinger II' EX-U", 13, 109, 945, 170, 1/1.2f, 1019),
+            new Weapon("Bule Blaster 3", 14, 64, 545, 300, 1/1.4f, 736),
+            new Weapon("Corundum Thorax", 14, 81, 1318, 430, 1/2.6f, 1116),
+            new Weapon("Gnarly Troll Laser", 14, 182, 750, 390, 1/2.2f, 1402),
+            new Weapon("Lance", 14, 125, 627, 470, 1/2.2f, 774),
+            new Weapon("Micro Really Big Laser", 14, 167, 471, 396, 1/1.8f, 1035),
+            new Weapon("Nano Really Big Laser", 14, 84, 458, 374, 1/1.8f, 977),
+            new Weapon("Oversized Really Big Laser", 14, 668, 571, 505, 1/1.8f, 1322),
+            new Weapon("Primal Monkey Cannon", 14, 111, 328, 500, 1/1.6f, 512),
+            new Weapon("Really Big Laser", 14, 334, 497, 440, 1/1.8f, 1150),
+            new Weapon("Really Big Laser+", 14, 301, 521, 462, 1/1.8f, 1150),
+            new Weapon("Topaz Thorax", 14, 72, 1162, 430, 1/2.6f, 984),
+            new Weapon("Basil Bacteria Blaster", 15, 81, 653, 400, 1/1.5f, 874),
+            new Weapon("Blacklight", 15, 121, 381, 90, 1/1.4f, 692),
+            new Weapon("Blue Bullets Gamma", 15, 58, 477, 400, 1/1.5f, 636),
+            new Weapon("Blue Bullets Omega", 15, 70, 574, 400, 1/1.5f, 765),
+            new Weapon("Defender Beam MkIII", 15, 74, 460, 350, 1/2f, 760),
+            new Weapon("Delayed Blast Hunleyite", 15, 135, 2936, 700, 1/3.4f, 7249),
+            new Weapon("Equalazer", 15, 121, 318, 350, 1/1.4f, 578),
+            new Weapon("Equaray", 15, 138, 360, 350, 1/1.4f, 654),
+            new Weapon("Faranji Flower Power", 15, 100, 384, 550, 1/2.1f, 2336),
+            new Weapon("Fist of Light", 15, 69, 1907, 630, 1/3.2f, 4237),
+            new Weapon("Globule Smasher", 15, 70, 637, 300, 1/1.5f, 849),
+            new Weapon("Gremconjuror", 15, 39, 79, 400, 1/1.6f, 110),
+            new Weapon("Hyper Nova", 15, 70, 765, 80, 1/1.5f, 1020),
+            new Weapon("Impulse", 15, 63, 570, 300, 1/1.5f, 760),
+            new Weapon("MagCannon VII", 15, 56, 420, 500, 1/1.8f, 646),
+            new Weapon("MagCannon VII+", 15, 50, 441, 525, 1/1.8f, 646),
+            new Weapon("McCoy's Bubble Splatterer", 15, 67, 810, 300, 1/1.7f, 1080),
+            new Weapon("Rackham's Bigger MagCannon", 15, 138, 716, 630, 1/2.2f, 1376),
+            new Weapon("Shattering Hunyelite", 15, 142, 3083, 700, 1/3.4f, 7612),
+            new Weapon("Super Nova", 15, 58, 637, 80, 1/1.5f, 849),
+            new Weapon("Vazaha Blackhole Generator", 15, 65, 8, 325, 1/1.8f, 400),
+            new Weapon("Warden Sidearm", 15, 87, 540, 350, 1/2f, 892),
+            new Weapon("Zazatamzu Tra", 15, 69, 470, 350, 1/2.3f, 863),
+            new Weapon("Greater Vortex Laser", 16, 294, 537, 110, 1/1.9f, 1712),
+            new Weapon("Jade Quark Laser", 16, 120, 972, 390, 1/2.8f, 1285),
+            new Weapon("Rock Troll Laser", 16, 201, 873, 390, 1/2.4f, 1574),
+            new Weapon("Sleet Sludger", 16, 39, 561, 140, 1/1.3f, 626),
+            new Weapon("The Fast and the Pulsius", 16, 124, 712, 440, 1/1.6f, 1040),
+            new Weapon("Vervaardiger EM-T", 16, 76, 954, 90, 1/1.2f, 900),
+            new Weapon("Defender Beam MkIV", 17, 82, 512, 350, 1/2.1f, 816),
+            new Weapon("Gigo Laser", 17, 134, 325, 470, 1/1.5f, 570),
+            new Weapon("Improved Massive Defensive Tracking Laser", 17, 944, 1434, 700, 1/3.2f, 3870),
+            new Weapon("Oversized Gigo Laser", 17, 308, 693, 440, 1/2f, 1519),
+            new Weapon("Particle Blaster IV", 17, 68, 638, 300, 1/1.6f, 828),
+            new Weapon("Vervaardiger 'Berhinger III' EX-T", 17, 134, 1299, 170, 1/1.4f, 1348),
+            new Weapon("Capital Light of Peace", 18, 143, 301, 470, 1/1.7f, 741),
+            new Weapon("Faranji Gatling Laser X", 18, 43, 188, 210, 1/0.5f, 216),
+            new Weapon("Levasseur's Large Pulse", 18, 129, 1430, 330, 1/2.2f, 2037),
+            new Weapon("MagCannon VIII", 18, 64, 514, 500, 1/2f, 755),
+            new Weapon("MagCannon VIII+", 18, 58, 538, 525, 1/2f, 755),
+            new Weapon("More Molten Copper", 18, 72, 642, 400, 1/1.7f, 823),
+            new Weapon("Morgan's Explosive Pulse", 18, 129, 645, 330, 1/2.1f, 2449),
+            new Weapon("Omega Beam", 18, 85, 668, 530, 1/2.6f, 767),
+            new Weapon("Reaver Laser", 18, 242, 675, 390, 1/2.3f, 1293),
+            new Weapon("Super Duper Ice Sludger", 18, 45, 280, 200, 1/1.4f, 560),
+            new Weapon("Unt Faranji Gatling X", 18, 210, 245, 260, 1/0.5f, 352),
+            new Weapon("Bule Blaster 4", 19, 135, 1139, 330, 1/2f, 1601),
+            new Weapon("Damaged Nemesis Pulse Cannon", 19, 186, 1372, 500, 1/2.3f, 2170),
+            new Weapon("Golagoay Vazaha Big Pulse", 19, 85, 1022, 300, 1/1.9f, 1293),
+            new Weapon("Venusian Jackhammer", 19, 34, 668, 60, 1/1.5f, 676),
+            new Weapon("Venusian MagCannon", 19, 152, 938, 830, 1/2.8f, 1699),
+            new Weapon("Venusian Pulse Gun", 19, 74, 649, 400, 1/1.7f, 821),
+            new Weapon("Venusian Ray", 19, 97, 643, 350, 1/2.3f, 990),
+            new Weapon("Zazatamzu Katur", 19, 82, 594, 350, 1/2.6f, 1016),
+            new Weapon("Anise Energy Rocket", 20, 168, 898, 330, 1/2.3f, 3325),
+            new Weapon("Brutal Thorax", 20, 245, 2871, 560, 1/3.3f, 2760),
+            new Weapon("Bule Abadi Blaster", 20, 88, 897, 300, 1/1.8f, 1121),
+            new Weapon("Bule Blackhole Generator", 20, 80, 16, 350, 1/2.4f, 800),
+            new Weapon("Dark Fist", 20, 87, 2406, 660, 1/3.5f, 4935),
+            new Weapon("Greminvoker", 20, 49, 92, 400, 1/1.8f, 119),
+            new Weapon("Hephaestus' Blazing Mallet", 20, 93, 606, 350, 1/2.3f, 918),
+            new Weapon("Hephaestus' Flashing Mallet", 20, 93, 606, 350, 1/2.3f, 918),
+            new Weapon("Ice Laser", 20, 134, 721, 210, 1/2.1f, 1201),
+            new Weapon("Kalos Anthos Pulse Cannon", 20, 101, 828, 300, 1/1.6f, 1035),
+            new Weapon("Lion V1 Bomb", 20, 216, 2187, 190, 1/1.9f, 2102),
+            new Weapon("Lion V2 Rocket", 20, 199, 2795, 680, 1/3.6f, 5375),
+            new Weapon("Lion V3 Rocket", 20, 251, 1762, 680, 1/3.6f, 5533),
+            new Weapon("Mad Thorax", 20, 94, 1548, 450, 1/2.9f, 1190),
+            new Weapon("Mercurian Disentegrator", 20, 65, 1004, 60, 1/1.7f, 1140),
+            new Weapon("Mercurian Emission", 20, 109, 711, 350, 1/2.3f, 1077),
+            new Weapon("Mercurian MagCannon", 20, 186, 1172, 830, 1/2.9f, 2092),
+            new Weapon("Mercurian Pulse Gun", 20, 151, 1328, 330, 1/2.1f, 1844),
+            new Weapon("Midas Touch", 20, 78, 1859, 360, 1/2.6f, 1733),
+            new Weapon("Nemesis Heavy Pulse Cannon", 20, 437, 2811, 600, 1/3.2f, 5019),
+            new Weapon("Nemesis Pulse Cannon", 20, 209, 1590, 500, 1/2.4f, 2484),
+            new Weapon("Panther Paws", 20, 58, 698, 140, 1/1.6f, 793),
+            new Weapon("Primal Lion V2 Rocket", 20, 216, 2979, 680, 1/3.6f, 5728),
+            new Weapon("Primal Panther Paws", 20, 63, 759, 140, 1/1.6f, 862),
+            new Weapon("Ruination Pulse Cannon", 20, 209, 1473, 380, 1/2.2f, 2301),
+            new Weapon("Shorted Zeus Bolt", 20, 75, 702, 350, 1/2.7f, 780),
+            new Weapon("Smashing Tusks", 20, 84, 828, 80, 1/1.6f, 1035),
+            new Weapon("Solarblast Pulse Cannon", 20, 97, 984, 300, 1/1.8f, 1257),
+            new Weapon("Solarlance Pulse Cannon", 20, 469, 2424, 600, 1/2.9f, 4427),
+            new Weapon("Stygian Fist", 20, 227, 4511, 830, 1/4f, 11566),
+            new Weapon("Titan Laser", 20, 73, 474, 350, 1/2.3f, 718),
+            new Weapon("Titan Laser+", 20, 65, 497, 367, 1/2.3f, 718),
+            new Weapon("Titan Laser+2", 20, 58, 521, 385, 1/2.3f, 718),
+            new Weapon("Titan MagCannon", 20, 124, 868, 630, 1/2.9f, 1550),
+            new Weapon("Titan MagCannon+", 20, 112, 911, 661, 1/2.9f, 1550),
+            new Weapon("Titan MagCannon+2", 20, 100, 954, 693, 1/2.9f, 1550),
+            new Weapon("Titan Pulse Gun", 20, 139, 1178, 380, 1/2.4f, 1840),
+            new Weapon("Titan Pulse Gun+", 20, 125, 1236, 399, 1/2.4f, 1840),
+            new Weapon("Titan Pulse Gun+2", 20, 113, 1295, 418, 1/2.4f, 1840),
+            new Weapon("Titan Torpedo", 20, 156, 2519, 750, 1/3.8f, 4844),
+            new Weapon("Titan Torpedo+", 20, 140, 2644, 787, 1/3.8f, 4844),
+            new Weapon("Unt Faranji Paragon", 20, 125, 852, 550, 1/2.4f, 1352),
+            new Weapon("Amped Chain Lightning", 21, 214, 1382, 440, 1/3.9f, 2860),
+            new Weapon("Amped Jupiter Bolt", 21, 214, 1438, 390, 1/3.3f, 1746),
+            new Weapon("Amped Zeus Bolt", 21, 155, 1339, 390, 1/3.3f, 1625),
+            new Weapon("Amplified Jupiter Arc Lightning", 21, 230, 1484, 440, 1/3.9f, 3071),
+            new Weapon("Ball Lightning", 21, 249, 571, 390, 1/2.3f, 1485),
+            new Weapon("Bule Outbreak", 21, 122, 1227, 300, 1/1.8f, 1514),
+            new Weapon("Captain Kidd Blaster", 21, 217, 1702, 500, 1/2.5f, 2626),
+            new Weapon("Chain Lightning", 21, 223, 921, 440, 1/3.9f, 2859),
+            new Weapon("Dark Ion Laser", 21, 114, 759, 350, 1/2.4f, 1131),
+            new Weapon("Flaming SnowCannon", 21, 179, 1146, 830, 1/3f, 2025),
+            new Weapon("Hephaestus' Blazing Hammer", 21, 96, 966, 350, 1/2.8f, 1055),
+            new Weapon("Hephaestus' Blazing Maul", 21, 114, 531, 350, 1/2.4f, 1130),
+            new Weapon("Hephaestus' Blazing Striker", 21, 114, 569, 350, 1/2.4f, 1284),
+            new Weapon("Hephaestus' Flashing Hammer", 21, 96, 966, 350, 1/2.8f, 1055),
+            new Weapon("Hephaestus' Flashing Maul", 21, 114, 531, 350, 1/2.4f, 1130),
+            new Weapon("Hephaestus' Flashing Striker", 21, 114, 569, 350, 1/2.4f, 1284),
+            new Weapon("Jupiter Arc Lightning", 21, 239, 989, 440, 1/3.9f, 3070),
+            new Weapon("Jupiter Radial Lightning", 21, 348, 675, 390, 1/2.3f, 1756),
+            new Weapon("MagCannon IX", 21, 73, 612, 500, 1/2.2f, 861),
+            new Weapon("MagCannon IX+", 21, 66, 642, 525, 1/2.2f, 861),
+            new Weapon("Massif Torch", 21, 0, 20, 30, 1/0.1f, 60),
+            new Weapon("Nectar Torch", 21, 25, 20, 30, 1/0.1f, 60),
+            new Weapon("Prometheus' Death Trebuchet", 21, 78, 642, 500, 1/2.2f, 924),
+            new Weapon("Really Big Lightning Bolt", 21, 580, 321, 510, 1/1.9f, 1328),
+            new Weapon("Singular Jupiter Bolt", 21, 103, 433, 260, 1/1.8f, 516),
+            new Weapon("Singular Zeus Bolt", 21, 53, 403, 260, 1/1.8f, 480),
+            new Weapon("Smashing Cestus", 21, 94, 975, 80, 1/1.7f, 1203),
+            new Weapon("Solarian Beam", 21, 105, 703, 350, 1/2.4f, 1047),
+            new Weapon("Solarian MagCannon", 21, 179, 1151, 830, 1/3f, 2026),
+            new Weapon("Solarian Pulse Gun", 21, 201, 1751, 380, 1/2.5f, 2702),
+            new Weapon("Solarian Pulverizer", 21, 62, 1012, 60, 1/1.8f, 1135),
+            new Weapon("Vervaardiger EM-X", 21, 102, 1422, 90, 1/1.4f, 1281),
+            new Weapon("Vulcan's Blazing Impact", 21, 122, 571, 350, 1/2.4f, 1215),
+            new Weapon("Vulcan's Blazing Malleus", 21, 122, 815, 350, 1/2.4f, 1214),
+            new Weapon("Vulcan's Blazing Percussor", 21, 122, 611, 350, 1/2.4f, 1379),
+            new Weapon("Vulcan's Flashing Impact", 21, 122, 571, 350, 1/2.4f, 1215),
+            new Weapon("Zeus Bolt", 21, 89, 852, 350, 1/2.8f, 931),
+            new Weapon("Zeus Lightning Torpedo", 21, 259, 1914, 830, 1/4f, 7269),
+            new Weapon("Antu Zakti", 22, 145, 1378, 400, 1/2.2f, 1718),
+            new Weapon("Antu Zaktisamvita", 22, 156, 1378, 400, 1/2.2f, 1718),
+            new Weapon("Cara Zuladur'ara", 22, 212, 1042, 730, 1/2.6f, 1608),
+            new Weapon("Cara Zuladura", 22, 186, 965, 730, 1/2.6f, 1489),
+            new Weapon("Corrupted Cyborg Emission", 22, 299, 1440, 260, 1/3.1f, 2903),
+            new Weapon("Corrupted Cyborg Thorax", 22, 110, 1812, 460, 1/3f, 1352),
+            new Weapon("Dark Wave", 22, 226, 1009, 380, 1/2.6f, 4101),
+            new Weapon("Faded Omega Laser", 22, 248, 2178, 440, 1/4f, 2927),
+            new Weapon("Flicker Clench", 22, 79, 1883, 370, 1/2.7f, 1703),
+            new Weapon("Fractal Beam", 22, 93, 947, 350, 1/2.9f, 1018),
+            new Weapon("Gigantic Solarian MagCannon", 22, 419, 1564, 1000, 1/3.4f, 3103),
+            new Weapon("Gigantic Solarian Pulse Gun", 22, 472, 2583, 600, 1/3.1f, 4500),
+            new Weapon("Gigantic Solarian Pulverizer", 22, 472, 3846, 270, 1/3.4f, 6700),
+            new Weapon("Hazardous Psycho Nuclear Burst", 22, 137, 1435, 300, 1/1.9f, 1750),
+            new Weapon("Hazardous Psycho Nuclear Burst+", 22, 123, 1505, 315, 1/1.9f, 1750),
+            new Weapon("Light of War", 22, 78, 513, 370, 1/2.2f, 683),
+            new Weapon("MagCannon X", 22, 74, 614, 500, 1/2.2f, 852),
+            new Weapon("Omega Laser", 22, 167, 1480, 390, 1/3.4f, 1768),
+            new Weapon("Paxian Purifier", 22, 186, 1104, 630, 1/2.8f, 1960),
+            new Weapon("Quantum Cannon", 22, 209, 1869, 380, 1/2.6f, 2849),
+            new Weapon("Smashing Talon", 22, 105, 1072, 80, 1/1.7f, 1307),
+            new Weapon("Solarian Nova", 22, 255, 1300, 90, 1/2.6f, 5284),
+            new Weapon("Spiral Surge", 22, 228, 695, 510, 1/2.3f, 1245),
+            new Weapon("Twisted Torch", 22, 25, 20, 30, 1/0.1f, 60),
+            new Weapon("Vigorous Clench", 22, 79, 1883, 370, 1/2.7f, 1703),
+            new Weapon("Vyakula Zakti", 22, 44, 153, 380, 1/1.8f, 170),
+            new Weapon("Zazatamzu Pajca", 22, 108, 824, 350, 1/2.9f, 1342),
+            new Weapon("Celestial Particle Cannon", 23, 234, 1464, 380, 1/2.9f, 7849),
+            new Weapon("Celestial Wither", 23, 240, 2333, 260, 1/4.1f, 3085),
+            new Weapon("Empyreal Pulse Cannon", 23, 234, 2563, 380, 1/2.9f, 3859),
+            new Weapon("Fallen Secondary Desolation Beam", 23, 551, 3660, 320, 1/5f, 5532),
+            new Weapon("Fleeting Strikes", 23, 310, 1656, 110, 1/3.2f, 3285),
+            new Weapon("Imperiled Fractal Beam", 23, 104, 1080, 350, 1/3f, 1142),
+            new Weapon("Imperiled Quantum Cannon", 23, 234, 2068, 380, 1/2.6f, 3114),
+            new Weapon("Imperiled Spiral Surge", 23, 255, 800, 510, 1/2.4f, 1410),
+            new Weapon("Lustrous Focused Ordnance Assemblage", 23, 552, 3078, 600, 1/3.2f, 5297),
+            new Weapon("Pretty Spray", 23, 64, 348, 530, 1/2f, 433),
+            new Weapon("Red Bullets Alpha", 23, 182, 669, 200, 1/2.1f, 3504),
+            new Weapon("Super Molten Copper", 24, 163, 1339, 440, 1/2.3f, 1771),
+            new Weapon("Basic Welding Beam", 1, 4, 71, 90, 1/1f, 211),
+            new Weapon("Zobitan Beam", 2, 14, 88, 210, 1/1f, 238),
+            new Weapon("Urqa'Qii", 3, 22, 77, 500, 1/1f, 167),
+            new Weapon("Heat Pulse", 4, 26, 94, 300, 1/0.8f, 169),
+            new Weapon("Molten Splash", 4, 17, 83, 210, 1/1.2f, 306),
+            new Weapon("Orange Aurora Beam", 4, 17, 148, 210, 1/1.2f, 305),
+            new Weapon("Fire Cannon", 5, 30, 111, 500, 1/1.1f, 233),
+            new Weapon("Vulcanite Magma Pulse", 5, 29, 141, 300, 1/1f, 250),
+            new Weapon("Immolation", 6, 40, 234, 90, 1/0.8f, 304),
+            new Weapon("Incineration", 6, 43, 252, 90, 1/0.8f, 328),
+            new Weapon("Molten Chain", 6, 21, 112, 210, 1/1.3f, 419),
+            new Weapon("Vulcanite Bigger Magma Pulse", 7, 67, 279, 330, 1/1.2f, 534),
+            new Weapon("Vulcanite Fire Spray", 7, 38, 194, 300, 1/1.1f, 334),
+            new Weapon("Ray of Mythos", 8, 88, 347, 390, 1/2f, 618),
+            new Weapon("Urqa'ka", 9, 38, 171, 500, 1/1.4f, 334),
+            new Weapon("Condemned Immolation", 10, 62, 435, 90, 1/1f, 543),
+            new Weapon("Fire Beam", 10, 59, 277, 230, 1/1.7f, 769),
+            new Weapon("Fire Bolt", 10, 28, 181, 230, 1/0.9f, 238),
+            new Weapon("Searing Beam", 10, 35, 224, 210, 1/1.5f, 560),
+            new Weapon("Seer's Fire", 10, 21, 696, 100, 1/2.2f, 1031),
+            new Weapon("Jack 'o Lantern Thorax", 11, 60, 687, 420, 1/2.5f, 708),
+            new Weapon("Cremater", 12, 70, 486, 90, 1/1f, 595),
+            new Weapon("Tiger Breath", 12, 57, 393, 90, 1/1f, 481),
+            new Weapon("Burning Petals", 13, 82, 280, 550, 1/1.7f, 570),
+            new Weapon("Conflagrater", 14, 131, 855, 100, 1/1.3f, 1141),
+            new Weapon("Great Immolation", 14, 69, 507, 150, 1/1.1f, 562),
+            new Weapon("Hell Fire", 14, 60, 354, 300, 1/1.4f, 552),
+            new Weapon("Hell Raiser", 14, 67, 397, 300, 1/1.4f, 619),
+            new Weapon("Primal Tiger Breath", 14, 69, 516, 90, 1/1.1f, 620),
+            new Weapon("Calcinator", 16, 145, 999, 100, 1/1.4f, 1869),
+            new Weapon("Death Heated Over", 16, 74, 488, 300, 1/1.6f, 943),
+            new Weapon("Death Warmed Over", 16, 65, 427, 300, 1/1.6f, 825),
+            new Weapon("Reach of Prometheus", 16, 93, 287, 470, 1/1.9f, 679),
+            new Weapon("Scorch's Immolation", 16, 145, 999, 100, 1/1.4f, 1869),
+            new Weapon("Seer's Fiery Fire", 16, 137, 1008, 100, 1/2.8f, 1333),
+            new Weapon("Snipers Fire", 16, 73, 481, 300, 1/1.6f, 930),
+            new Weapon("Prometheus' Thorax", 17, 83, 956, 440, 1/2.8f, 1133),
+            new Weapon("Uu Quu", 17, 66, 288, 300, 1/1.7f, 767),
+            new Weapon("Doomed Great Immolation", 18, 110, 807, 90, 1/1.3f, 1334),
+            new Weapon("Jelly Laser", 18, 149, 675, 350, 1/2.6f, 895),
+            new Weapon("Plasmite Laser", 18, 85, 388, 210, 1/2.2f, 1085),
+            new Weapon("Sivar's Broken Glare", 18, 73, 369, 350, 1/2.6f, 944),
+            new Weapon("Great Uu Quu", 19, 94, 783, 150, 1/1.3f, 1055),
+            new Weapon("Burning Bloom", 20, 125, 460, 730, 1/2.2f, 967),
+            new Weapon("Faulty Hermes Fire Starter", 20, 173, 626, 630, 1/2.6f, 1642),
+            new Weapon("Hephaestus' Burning Mallet", 20, 93, 419, 350, 1/2.3f, 932),
+            new Weapon("Jiji Quu", 20, 120, 409, 350, 1/2.1f, 1001),
+            new Weapon("Lion Breath", 20, 129, 784, 330, 1/2.1f, 1600),
+            new Weapon("Lion Incinerator", 20, 84, 753, 90, 1/1.4f, 1222),
+            new Weapon("Primal Lion Breath", 20, 140, 835, 330, 1/2.1f, 1704),
+            new Weapon("Primal Lion Incinerator", 20, 91, 819, 90, 1/1.4f, 1329),
+            new Weapon("Radish Torch", 20, 25, 20, 30, 1/0.1f, 60),
+            new Weapon("Seer's Searing Fire", 20, 163, 1280, 100, 1/3.2f, 1580),
+            new Weapon("Sivar's Glare", 20, 93, 473, 350, 1/2.7f, 1170),
+            new Weapon("Ukukuu Qu", 20, 91, 516, 300, 1/1.6f, 947),
+            new Weapon("Burning Flower", 21, 193, 726, 830, 1/2.7f, 1693),
+            new Weapon("Dark Immolation", 21, 171, 1284, 100, 1/1.6f, 2295),
+            new Weapon("Dark Infernal Armament", 21, 53, 1534, 660, 1/3.6f, 2767),
+            new Weapon("Darkness Warmed Over", 21, 157, 945, 330, 1/2.1f, 1905),
+            new Weapon("De-Focused Plasma Particle Distributor", 21, 237, 1730, 330, 1/2.3f, 3487),
+            new Weapon("Hephaestus' Burning Hammer", 21, 96, 669, 350, 1/2.8f, 1074),
+            new Weapon("Hephaestus' Burning Maul", 21, 114, 368, 350, 1/2.4f, 1151),
+            new Weapon("Hephaestus' Burning Striker", 21, 114, 394, 350, 1/2.4f, 1307),
+            new Weapon("Hermes Fire Maker", 21, 208, 782, 630, 1/2.7f, 2023),
+            new Weapon("Hermes Fire Starter", 21, 194, 725, 630, 1/2.7f, 1875),
+            new Weapon("Mercurius Comet Blazer", 21, 223, 840, 630, 1/2.7f, 2173),
+            new Weapon("Vulcan's Burning Impact", 21, 122, 395, 350, 1/2.4f, 1235),
+            new Weapon("Vulcan's Burning Malleus", 21, 122, 565, 350, 1/2.4f, 1237),
+            new Weapon("Vulcan's Burning Percussor", 21, 122, 423, 350, 1/2.4f, 1403),
+            new Weapon("Amzuadizagni'a", 22, 349, 594, 390, 1/2f, 1564),
+            new Weapon("Amzuagni", 22, 195, 483, 210, 1/1.7f, 779),
+            new Weapon("Antu Agniparvata", 22, 263, 309, 390, 1/2.3f, 1849),
+            new Weapon("Antu Agniparvatasamvita", 22, 300, 333, 390, 1/2.3f, 1993),
+            new Weapon("Burning Blossom", 22, 216, 824, 830, 1/2.8f, 1895),
+            new Weapon("Caracara Talons", 22, 186, 782, 380, 1/2.8f, 1697),
+            new Weapon("Cracked Kalthi Fist", 22, 122, 1881, 740, 1/3.9f, 6112),
+            new Weapon("Divine Immolation", 22, 264, 984, 110, 1/1.9f, 5229),
+            new Weapon("Faded Assault Cannon", 22, 97, 891, 500, 1/2.6f, 1237),
+            new Weapon("Faulty Kalthi Fiery Pulse", 22, 65, 441, 400, 1/1.9f, 712),
+            new Weapon("Faulty Kalthi Fire", 22, 67, 472, 350, 1/2.9f, 745),
+            new Weapon("Flaming Clench", 22, 79, 1305, 370, 1/2.7f, 1734),
+            new Weapon("Fractured Kalthi Maul", 22, 144, 277, 390, 1/2.6f, 1042),
+            new Weapon("Hazardous Ruthless Burst", 22, 137, 995, 300, 1/1.9f, 1783),
+            new Weapon("Hazardous Ruthless Burst+", 22, 123, 1040, 315, 1/1.9f, 1401),
+            new Weapon("Janayitrideva Zazatagni", 22, 102, 270, 370, 1/2f, 794),
+            new Weapon("Jiqaz'Uu qa", 22, 183, 2294, 670, 1/3.7f, 4392),
+            new Weapon("Kalthi Fiery Pulse", 22, 98, 660, 400, 1/1.9f, 1066),
+            new Weapon("Kalthi Fire", 22, 100, 708, 350, 1/2.9f, 1118),
+            new Weapon("Kalthi Fist", 22, 183, 2821, 740, 1/3.9f, 9167),
+            new Weapon("Kalthi Immolation", 22, 114, 1146, 90, 1/1.5f, 1827),
+            new Weapon("Kalthi Maul", 22, 217, 435, 390, 1/2.6f, 1636),
+            new Weapon("Lunarian Pulse Gun", 22, 164, 946, 440, 1/2.2f, 1698),
+            new Weapon("Malfunctioning Kalthi Immolation", 22, 76, 760, 90, 1/1.5f, 1211),
+            new Weapon("Titan's Fire", 22, 201, 1011, 630, 1/3.1f, 2579),
+            new Weapon("Ukukuu Quu", 22, 226, 1173, 380, 1/2.4f, 2064),
+            new Weapon("Urqa Ukukuu Ki Qu", 22, 109, 642, 300, 1/1.7f, 904),
+            new Weapon("Cyborg Pulse Gun", 23, 170, 903, 330, 1/2.1f, 1776),
+            new Weapon("Empyreal Cascade", 23, 504, 1680, 230, 1/2.2f, 3929),
+            new Weapon("Empyreal Flame Cannon", 23, 234, 1432, 380, 1/2.6f, 3169),
+            new Weapon("Empyreal Incinerator", 23, 184, 1620, 100, 1/1.8f, 2844),
+            new Weapon("Empyreal Wave Manipulator", 23, 826, 2313, 600, 1/3.9f, 6300),
+            new Weapon("Fallen Firestarter", 23, 310, 956, 440, 1/3.2f, 2787),
+            new Weapon("Incineration Rocket", 23, 261, 2569, 690, 1/3.8f, 6940),
+            new Weapon("Wildfire Bomb", 23, 545, 2419, 230, 1/2.2f, 3734),
+            new Weapon("Gigantic Mining Laser", 1, 12, 122, 112, 1/1f, 301),
+            new Weapon("Micro Mining Laser", 1, 2, 92, 81, 1/1f, 216),
+            new Weapon("Mining Laser", 1, 3, 98, 90, 1/1f, 241),
+            new Weapon("Mining Laser Deluxe", 1, 4, 87, 90, 1/0.9f, 235),
+            new Weapon("Mining Laser+", 1, 3, 102, 94, 1/1f, 241),
+            new Weapon("Nano Mining Laser", 1, 1, 90, 76, 1/1f, 204),
+            new Weapon("Oversized Mining Laser", 1, 6, 112, 103, 1/1f, 277),
+            new Weapon("Gigantic Mining Laser II", 4, 60, 188, 262, 1/1.2f, 432),
+            new Weapon("Green Aurora Beam", 4, 17, 165, 210, 1/1.2f, 378),
+            new Weapon("Micro Mining Laser II", 4, 8, 143, 189, 1/1.2f, 311),
+            new Weapon("Mining Laser II", 4, 15, 151, 210, 1/1.2f, 346),
+            new Weapon("Mining Laser II+", 4, 14, 158, 220, 1/1.2f, 346),
+            new Weapon("Mining Laser Supreme", 4, 49, 146, 230, 1/0.9f, 409),
+            new Weapon("Nano Mining Laser II", 4, 4, 139, 178, 1/1.2f, 294),
+            new Weapon("Oversized Mining Laser II", 4, 30, 173, 241, 1/1.2f, 397),
+            new Weapon("Mzungu Trading Defense", 5, 69, 127, 350, 1/0.9f, 313),
+            new Weapon("Gigantic Mining Laser III", 7, 180, 255, 437, 1/1.4f, 547),
+            new Weapon("Micro Mining Laser III", 7, 23, 193, 315, 1/1.4f, 394),
+            new Weapon("Mining Laser III", 7, 45, 204, 350, 1/1.4f, 438),
+            new Weapon("Mining Laser III+", 7, 41, 214, 367, 1/1.4f, 438),
+            new Weapon("Nano Mining Laser III", 7, 11, 188, 297, 1/1.4f, 372),
+            new Weapon("Oversized Mining Laser III", 7, 90, 234, 402, 1/1.4f, 503),
+            new Weapon("Abstructor", 9, 42, 200, 500, 1/1.3f, 376),
+            new Weapon("Mining Laser IV", 10, 60, 293, 350, 1/1.6f, 591),
+            new Weapon("Mzungu Trading Cover", 10, 104, 210, 350, 1/1.1f, 466),
+            new Weapon("Anti-Capital System Mk I", 12, 51, 276, 300, 1/1.4f, 494),
+            new Weapon("Bear Maul", 12, 183, 336, 390, 1/1.5f, 797),
+            new Weapon("Capital Armageddon Laser Core", 13, 184, 231, 470, 1/1.3f, 484),
+            new Weapon("Cardinal's Excommunicator", 13, 124, 535, 630, 1/2f, 1179),
+            new Weapon("Excommunicator", 13, 54, 280, 500, 1/1.5f, 493),
+            new Weapon("Primal Bear Fury", 14, 100, 246, 350, 1/1.6f, 766),
+            new Weapon("Primal Bear Maul", 14, 246, 293, 390, 1/1.5f, 1014),
+            new Weapon("Mining Laser V", 15, 74, 408, 350, 1/2f, 749),
+            new Weapon("Mzungu Trading Riposte", 15, 140, 325, 350, 1/1.4f, 656),
+            new Weapon("Seer's Underminer", 15, 130, 999, 100, 1/2.7f, 1494),
+            new Weapon("The Preacher", 15, 63, 335, 500, 1/1.6f, 585),
+            new Weapon("Anti-Capital System Mk II", 16, 63, 352, 500, 1/1.7f, 592),
+            new Weapon("Capital Armageddon Laser Prototype", 16, 145, 297, 470, 1/1.4f, 589),
+            new Weapon("Capital Laser Prototype", 16, 134, 275, 470, 1/1.4f, 545),
+            new Weapon("Demolishing Discharge", 17, 157, 1000, 500, 1/2.2f, 1803),
+            new Weapon("Capital Armageddon Laser", 18, 158, 337, 470, 1/1.5f, 645),
+            new Weapon("Capital Laser", 18, 147, 312, 470, 1/1.5f, 597),
+            new Weapon("Green Battle Laser", 18, 235, 312, 470, 1/1.5f, 597),
+            new Weapon("Anti-Capital System Mk III", 19, 72, 432, 500, 1/1.9f, 695),
+            new Weapon("Seer's Over-underminer", 19, 156, 1345, 100, 1/3.1f, 1876),
+            new Weapon("Vervaardiger 'Rock Crusher' MG-X", 19, 87, 930, 150, 1/1.3f, 948),
+            new Weapon("Advanced Capital Armageddon Laser", 20, 172, 378, 470, 1/1.6f, 700),
+            new Weapon("Advanced Capital Laser", 20, 159, 350, 470, 1/1.6f, 648),
+            new Weapon("Anti-Capital System Mk IV", 20, 75, 444, 500, 1/1.9f, 704),
+            new Weapon("Demolishing Pulse", 20, 194, 1296, 500, 1/2.4f, 2250),
+            new Weapon("Great Open Uu Quu Excommunicator", 20, 100, 724, 300, 1/1.6f, 1028),
+            new Weapon("Hephaestus' Forging Mallet", 20, 93, 592, 210, 1/2.3f, 996),
+            new Weapon("Kikale Mzungu Warfare", 20, 175, 425, 350, 1/1.6f, 787),
+            new Weapon("Mzungu Mkingaji", 20, 603, 878, 440, 1/2.2f, 2032),
+            new Weapon("Urquan Uppercut", 20, 151, 357, 350, 1/1.9f, 1001),
+            new Weapon("Zebra Spitter", 20, 76, 546, 500, 1/2.1f, 866),
+            new Weapon("Advanced Red Photon Asteroid Drill", 21, 249, 747, 390, 1/2.3f, 1511),
+            new Weapon("Anti-Capital System Mk V", 21, 78, 476, 500, 1/2f, 744),
+            new Weapon("Dark Diablo's Fork", 21, 209, 820, 390, 1/2.6f, 1659),
+            new Weapon("Dark Flaming Excommunicator", 21, 84, 515, 500, 1/2f, 824),
+            new Weapon("Dark Gyre Mining Laser", 21, 190, 1069, 230, 1/2.8f, 1966),
+            new Weapon("Demolishing Surge", 21, 217, 1498, 500, 1/2.5f, 2568),
+            new Weapon("Hephaestus' Forging Hammer", 21, 96, 945, 210, 1/2.8f, 1147),
+            new Weapon("Hephaestus' Forging Maul", 21, 114, 519, 210, 1/2.4f, 1227),
+            new Weapon("Hephaestus' Forging Striker", 21, 114, 556, 210, 1/2.4f, 1394),
+            new Weapon("Red Photon Asteroid Drill", 21, 231, 692, 390, 1/2.3f, 1400),
+            new Weapon("Strontium Miner", 21, 121, 518, 350, 1/2.2f, 965),
+            new Weapon("Vulcan's Forging Impact", 21, 122, 558, 210, 1/2.4f, 1319),
+            new Weapon("Vulcan's Forging Malleus", 21, 122, 797, 210, 1/2.4f, 1319),
+            new Weapon("Vulcan's Forging Percussor", 21, 122, 598, 210, 1/2.4f, 1500),
+            new Weapon("Adamantiumized Titan Mining Laser", 22, 519, 2771, 530, 1/4.8f, 4729),
+            new Weapon("Akara Zuladura", 22, 160, 694, 730, 1/2.6f, 3305),
+            new Weapon("Amzuzazat Rasas", 22, 180, 1413, 390, 1/3.4f, 1875),
+            new Weapon("Antu Pralinata", 22, 263, 595, 390, 1/2.3f, 1795),
+            new Weapon("Antu Pralinatasamvita", 22, 300, 642, 390, 1/2.3f, 1936),
+            new Weapon("Defective Kalthi Planetary Blaster", 22, 150, 657, 230, 1/2.6f, 2967),
+            new Weapon("Defective Kalthi Planetary Demolisher", 22, 154, 1442, 110, 1/4f, 2153),
+            new Weapon("Demolishing Blast", 22, 243, 1717, 500, 1/2.6f, 2908),
+            new Weapon("Dhatri Akramavar", 22, 210, 1352, 550, 1/2.6f, 2318),
+            new Weapon("Dhatri Devazaktirasa", 22, 222, 1025, 550, 1/2.6f, 1757),
+            new Weapon("Dhatri Zaktirasa", 22, 186, 950, 550, 1/2.6f, 1628),
+            new Weapon("Empyreal Comet Cracker", 22, 525, 2376, 1140, 1/4.8f, 11605),
+            new Weapon("Gigantic Mining Rocket", 22, 376, 2075, 687, 1/3.3f, 3440),
+            new Weapon("Kalthi Capital Planetary Demolisher", 22, 518, 2333, 320, 1/4.1f, 5429),
+            new Weapon("Kalthi Planetary Blaster", 22, 226, 986, 230, 1/2.6f, 4453),
+            new Weapon("Kalthi Planetary Demolisher", 22, 231, 2163, 110, 1/4f, 3230),
+            new Weapon("Lunarian Beam", 22, 228, 686, 390, 1/2.3f, 1365),
+            new Weapon("Lunarian Ray", 22, 246, 741, 390, 1/2.3f, 1475),
+            new Weapon("Micro Mining Rocket", 22, 47, 1574, 495, 1/3.3f, 2476),
+            new Weapon("Mining Rocket", 22, 94, 1660, 550, 1/3.3f, 2752),
+            new Weapon("Mining Rocket+", 22, 85, 1743, 577, 1/3.3f, 2752),
+            new Weapon("Mining Rocket+2", 22, 76, 1826, 605, 1/3.3f, 2752),
+            new Weapon("Nano Mining Rocket", 22, 24, 1530, 467, 1/3.3f, 2339),
+            new Weapon("Oversized Mining Rocket", 22, 188, 1908, 632, 1/3.3f, 3164),
+            new Weapon("Seer's Sideminer", 22, 176, 1579, 100, 1/3.4f, 2096),
+            new Weapon("Selenite Pulverizer", 22, 98, 1002, 180, 1/1.9f, 1357),
+            new Weapon("Titan Mining Laser", 22, 231, 1802, 440, 1/4f, 2691),
+            new Weapon("Empyreal Extracting Cannon", 23, 170, 910, 440, 1/2.5f, 4818),
+            new Weapon("Kuhani Repeater", 23, 224, 1214, 630, 1/2.9f, 2309),
+            new Weapon("Luminous Focused Excavation Distributor", 23, 269, 2454, 190, 1/2.1f, 3016),
+            new Weapon("Lustrous Continuous Gyroscopic Borer", 23, 109, 1070, 440, 1/2.6f, 2358),
+            new Weapon("Operative's Crusher", 23, 353, 966, 580, 1/2.8f, 2129),
+            new Weapon("Wondrous Engrossed Boring Distributor", 23, 94, 954, 150, 1/1.5f, 938),
+            new Weapon("Arcadian Dung Spray", 0, 1, 30, 130, 1/1f, 0),
+            new Weapon("Fly Pellet", 0, 3, 27, 200, 1/0.5f, 21),
+            new Weapon("Harassment Pellets", 0, 10, 23, 320, 1/0.6f, 23),
+            new Weapon("Ogvassal Pellet Gun", 1, 18, 66, 300, 1/0.9f, 86),
+            new Weapon("Cadet Catapult", 2, 23, 104, 180, 1/0.8f, 111),
+            new Weapon("Gigantic Retreator", 3, 100, 113, 375, 1/0.9f, 120),
+            new Weapon("Oversized Retreator", 3, 50, 104, 345, 1/0.9f, 110),
+            new Weapon("Retreator", 3, 25, 91, 300, 1/0.9f, 96),
+            new Weapon("Retreator+", 3, 23, 95, 315, 1/0.9f, 96),
+            new Weapon("Vulcanite Shards", 3, 23, 111, 300, 1/0.9f, 117),
+            new Weapon("Paint Abuser", 4, 27, 124, 300, 1/0.9f, 129),
+            new Weapon("Paint Abuser+", 4, 24, 130, 315, 1/0.9f, 129),
+            new Weapon("Egg Shooter", 5, 33, 152, 400, 1/1f, 155),
+            new Weapon("Enforcer Catapult", 5, 33, 181, 180, 1/1f, 185),
+            new Weapon("Undead Dungspray", 5, 30, 124, 300, 1/1.1f, 150),
+            new Weapon("Gigantic Ploughboy", 6, 140, 258, 100, 1/1f, 261),
+            new Weapon("Mason Mini Mass D", 6, 20, 127, 230, 1/0.8f, 102),
+            new Weapon("Micro Ploughboy", 6, 18, 196, 72, 1/1f, 188),
+            new Weapon("Nano Ploughboy", 6, 9, 190, 68, 1/1f, 177),
+            new Weapon("Oversized Ploughboy", 6, 70, 238, 92, 1/1f, 240),
+            new Weapon("Ploughboy", 6, 35, 207, 80, 1/1f, 209),
+            new Weapon("Ploughboy+", 6, 32, 217, 84, 1/1f, 209),
+            new Weapon("Swabbies Musket", 6, 52, 291, 180, 1/1.2f, 293),
+            new Weapon("Big ol' Rifle", 8, 70, 431, 330, 1/1.5f, 469),
+            new Weapon("Buccaneer's Blunderbuss", 8, 68, 338, 300, 1/1.3f, 331),
+            new Weapon("Gigantic Mass Driver", 8, 164, 263, 375, 1/1.1f, 257),
+            new Weapon("Mass Driver", 8, 41, 211, 300, 1/1.1f, 206),
+            new Weapon("Mass Driver+", 8, 37, 221, 315, 1/1.1f, 206),
+            new Weapon("Micro Mass Driver", 8, 21, 200, 270, 1/1.1f, 185),
+            new Weapon("Nano Mass Driver", 8, 10, 194, 255, 1/1.1f, 175),
+            new Weapon("Oversized Mass Driver", 8, 82, 242, 345, 1/1.1f, 236),
+            new Weapon("Rinduan Missilecannon", 8, 34, 120, 500, 1/1.2f, 137),
+            new Weapon("Scratch Maker", 8, 38, 196, 300, 1/1.1f, 192),
+            new Weapon("Scratch Maker+", 8, 34, 205, 315, 1/1.1f, 192),
+            new Weapon("Sergeant's Catapult", 8, 43, 344, 180, 1/1.3f, 337),
+            new Weapon("Mzungu Pellet Stream", 9, 47, 260, 300, 1/1.2f, 251),
+            new Weapon("Astral Pellets", 10, 45, 198, 500, 1/1.4f, 220),
+            new Weapon("Barbe Rouge's Cannon", 10, 89, 448, 180, 1/1.4f, 426),
+            new Weapon("Constable Catapult", 10, 53, 436, 180, 1/1.4f, 415),
+            new Weapon("Dust Launcher", 10, 41, 184, 500, 1/1.4f, 204),
+            new Weapon("Mzungu Oversized Pellet Stream", 10, 50, 275, 300, 1/1.2f, 261),
+            new Weapon("Shaolin Kick Torpedo", 10, 57, 942, 550, 1/2.8f, 1141),
+            new Weapon("Shaolin Strike Torpedo", 10, 64, 1069, 550, 1/2.8f, 1295),
+            new Weapon("Earthshaking Driver", 11, 114, 740, 230, 1/1.9f, 868),
+            new Weapon("Mzungu Gigantic Pellet Stream", 11, 90, 447, 330, 1/1.5f, 466),
+            new Weapon("Hole Driller", 12, 41, 236, 300, 1/1.3f, 218),
+            new Weapon("Hole Driller+", 12, 37, 247, 315, 1/1.3f, 218),
+            new Weapon("Monkey Fling", 12, 87, 450, 330, 1/1.5f, 464),
+            new Weapon("Elmer's Rifle", 13, 101, 688, 440, 1/1.9f, 698),
+            new Weapon("Vazaha Twerp", 13, 60, 546, 180, 1/1.6f, 498),
+            new Weapon("Primal Monkey Fling", 14, 100, 509, 330, 1/1.7f, 799),
+            new Weapon("Vazaha Lout", 14, 64, 603, 180, 1/1.7f, 543),
+            new Weapon("Face Hugger Acid Spit", 15, 63, 634, 140, 1/1.5f, 512),
+            new Weapon("Vervaardiger 'Kamikaze' PS-Y", 15, 141, 1059, 100, 1/1.3f, 747),
+            new Weapon("Glue Gun", 16, 69, 478, 300, 1/1.6f, 428),
+            new Weapon("Metal Decapitator", 16, 51, 341, 300, 1/1.6f, 299),
+            new Weapon("Metal Decapitator+", 16, 46, 358, 315, 1/1.6f, 299),
+            new Weapon("Shard Grenade", 16, 141, 568, 330, 1/2.1f, 1476),
+            new Weapon("Catapult", 17, 113, 899, 330, 1/2.2f, 864),
+            new Weapon("Executionner Catapult", 17, 129, 1027, 330, 1/2.2f, 987),
+            new Weapon("Gigantic Catapult", 17, 452, 1123, 412, 1/2.2f, 1080),
+            new Weapon("Glue Sprayer", 17, 77, 525, 300, 1/1.6f, 464),
+            new Weapon("Oversized Catapult", 17, 226, 1033, 379, 1/2.2f, 993),
+            new Weapon("Repulsor", 17, 52, 426, 60, 1/1.4f, 335),
+            new Weapon("Vervaardiger 'Lance IV' PS-T", 17, 95, 810, 90, 1/2.5f, 631),
+            new Weapon("Egg Chain Gun", 18, 77, 726, 300, 1/1.9f, 620),
+            new Weapon("Rock Launcher", 18, 66, 500, 300, 1/2.2f, 490),
+            new Weapon("Hot Glue Gun", 19, 79, 558, 300, 1/1.7f, 481),
+            new Weapon("Siege Catapult", 19, 85, 804, 300, 1/2f, 678),
+            new Weapon("Vigilante Catapult", 19, 81, 765, 300, 1/2f, 645),
+            new Weapon("Warm Death Catapult", 19, 72, 508, 500, 1/2.2f, 501),
+            new Weapon("Antimatter Driver", 20, 88, 632, 300, 1/1.8f, 526),
+            new Weapon("Earthshaking Cannon", 20, 194, 1587, 230, 1/2.7f, 1653),
+            new Weapon("Faulty Hermes Caduceus", 20, 185, 741, 100, 1/2.7f, 831),
+            new Weapon("Flaming Swingarm Catapult", 20, 209, 1268, 230, 1/2.4f, 1501),
+            new Weapon("Hailstorm", 20, 72, 578, 240, 1/1.6f, 437),
+            new Weapon("Hot Glue Sprayer", 20, 83, 750, 300, 1/2f, 639),
+            new Weapon("Lion Quick Snap", 20, 144, 1886, 660, 1/3.5f, 2149),
+            new Weapon("Medium Powered Knocker", 20, 84, 532, 400, 1/1.8f, 443),
+            new Weapon("Primal Lion Quick Snap", 20, 94, 1899, 660, 1/3.5f, 2596),
+            new Weapon("Primal Rhino Cannon", 20, 181, 893, 630, 1/2.9f, 1063),
+            new Weapon("Primal Rhino Cannons", 20, 217, 1314, 630, 1/3.2f, 1564),
+            new Weapon("Primal Rhino Ray", 20, 117, 464, 90, 1/2.1f, 515),
+            new Weapon("Primal Rhino Rays", 20, 211, 486, 350, 1/2.1f, 540),
+            new Weapon("Primal Zebra Bite Lasergun", 20, 151, 1097, 100, 1/3.2f, 902),
+            new Weapon("Primal Zebra Hooves Torpedoe", 20, 99, 1412, 600, 1/3.4f, 1448),
+            new Weapon("Pulsius Sharpshooter", 20, 95, 546, 450, 1/1.8f, 455),
+            new Weapon("Pulsius Sharpshooter+", 20, 86, 573, 472, 1/1.8f, 455),
+            new Weapon("Rhino Cannon", 20, 166, 821, 630, 1/2.9f, 977),
+            new Weapon("Rhino Cannons", 20, 217, 1314, 630, 1/3.2f, 1564),
+            new Weapon("Rhino Ray", 20, 98, 565, 90, 1/2.3f, 570),
+            new Weapon("Rhino Rays", 20, 191, 585, 350, 1/2.3f, 590),
+            new Weapon("Titanium Shredder", 20, 60, 433, 300, 1/1.8f, 360),
+            new Weapon("Titanium Shredder+", 20, 54, 454, 315, 1/1.8f, 360),
+            new Weapon("Undead Rat Breath", 20, 72, 657, 240, 1/1.7f, 497),
+            new Weapon("Veneration Cylinder", 20, 147, 910, 330, 1/2.1f, 842),
+            new Weapon("Vervaardiger 'Lance V' PS-Y", 20, 108, 945, 90, 1/2.7f, 700),
+            new Weapon("Zebra Bite Lasergun", 20, 138, 1060, 100, 1/3.2f, 872),
+            new Weapon("Zebra Hooves Torpedoe", 20, 91, 1558, 600, 1/3.4f, 1597),
+            new Weapon("Blockade Runner", 21, 84, 528, 400, 1/1.8f, 434),
+            new Weapon("Captain Bling Mass Driver", 21, 242, 1334, 500, 1/2.5f, 1372),
+            new Weapon("Corrupted Pulse", 21, 201, 1538, 380, 1/2.8f, 1582),
+            new Weapon("Earthshaking Onslaught", 21, 217, 1824, 230, 1/2.8f, 1876),
+            new Weapon("Frag Grenade", 21, 242, 1062, 380, 1/2.9f, 2913),
+            new Weapon("Giant High Powered Knockers", 21, 217, 1178, 500, 1/2.5f, 1211),
+            new Weapon("Hermes Caduceus", 21, 213, 900, 100, 1/2.8f, 993),
+            new Weapon("Hermes Stinging Caduceus", 21, 260, 1720, 110, 1/3.9f, 1566),
+            new Weapon("Hermes Triflic Caduceus", 21, 227, 972, 100, 1/2.8f, 1073),
+            new Weapon("High Powered Knocker", 21, 87, 546, 400, 1/1.8f, 449),
+            new Weapon("High Powered Knockers", 21, 94, 590, 400, 1/1.8f, 485),
+            new Weapon("Scythe's Edge", 21, 23, 428, 200, 1/1.3f, 257),
+            new Weapon("Trident Prongs", 21, 87, 591, 180, 1/1.8f, 486),
+            new Weapon("Undead Narwhal Horn", 21, 161, 1250, 100, 1/3.3f, 1011),
+            new Weapon("Ayudhin Dvezakti", 22, 137, 984, 300, 1/2.2f, 800),
+            new Weapon("Ayudhin Dvezaktikrura", 22, 175, 1064, 300, 1/2.2f, 865),
+            new Weapon("Dangerous Dung", 22, 272, 1507, 500, 1/2.6f, 1566),
+            new Weapon("Delquadrikamdon's Cannon", 22, 251, 1424, 500, 1/2.6f, 1447),
+            new Weapon("Earthshaking Barrage", 22, 243, 2010, 230, 1/2.8f, 2042),
+            new Weapon("Faded Torpedo", 22, 28, 1124, 410, 1/2.9f, 798),
+            new Weapon("Savika Azurasa", 22, 108, 716, 300, 1/1.9f, 582),
+            new Weapon("Bors Lance", 23, 489, 2621, 600, 1/3.7f, 3007),
+            new Weapon("Carcinizer Claw", 23, 234, 1574, 230, 1/2.6f, 1580),
+            new Weapon("Celestial Trebuchet", 23, 261, 3614, 960, 1/4.5f, 4921),
+            new Weapon("Empyreal Breaker Cannon", 23, 234, 904, 380, 1/2.9f, 2420),
+            new Weapon("Empyreal Heavy Driver", 23, 234, 1879, 380, 1/2.9f, 1886),
+            new Weapon("Luminous Impeded Trifurcated Arsenal", 23, 251, 1230, 630, 1/3f, 1404),
+            new Weapon("Lustrous Tempered Bifurcated Arsenal", 23, 224, 1096, 630, 1/3f, 1251),
+            new Weapon("Molten Metal Sprayer", 23, 217, 1380, 380, 1/2.6f, 1417),
+            new Weapon("Outrider Light Torpedo", 23, 114, 2432, 680, 1/3.8f, 3179),
+            new Weapon("Ruined Forerunner Torpedo", 23, 122, 908, 370, 1/2.8f, 1453),
+            new Weapon("The Five Piece", 23, 234, 1805, 380, 1/2.9f, 1812),
+            new Weapon("Bule Systems Jammer", 0, 15, 0, 300, 1/5f, 5000),
+            new Weapon("Ethereal Prototype", 1, 11, 92, 210, 1/1f, 254),
+            new Weapon("Gigantic Neutron Laser", 1, 12, 108, 112, 1/1f, 301),
+            new Weapon("Micro Neutron Laser", 1, 2, 82, 81, 1/1f, 216),
+            new Weapon("Nano Neutron Laser", 1, 1, 80, 76, 1/1f, 204),
+            new Weapon("Neutron Laser", 1, 3, 87, 90, 1/1f, 241),
+            new Weapon("Neutron Laser+", 1, 3, 91, 94, 1/1f, 241),
+            new Weapon("Oversized Neutron Laser", 1, 6, 100, 103, 1/1f, 277),
+            new Weapon("Jelly's Laser Beam", 2, 10, 84, 210, 1/1.2f, 238),
+            new Weapon("Point Defense", 2, 18, 43, 210, 1/0.5f, 127),
+            new Weapon("Prototype Prismatic Conversion", 2, 9, 0, 60, 1/0.6f, 0),
+            new Weapon("Ethereal Laser", 3, 14, 121, 210, 1/1.1f, 319),
+            new Weapon("Ethereal Laser+", 3, 13, 127, 220, 1/1.1f, 319),
+            new Weapon("Gigantic Ethereal Laser", 3, 56, 151, 262, 1/1.1f, 398),
+            new Weapon("Micro Ethereal Laser", 3, 7, 114, 189, 1/1.1f, 287),
+            new Weapon("Nano Ethereal Laser", 3, 4, 111, 178, 1/1.1f, 271),
+            new Weapon("Oversized Ethereal Laser", 3, 28, 139, 241, 1/1.1f, 366),
+            new Weapon("Prismatic Conversion", 3, 11, 0, 230, 1/0.6f, 0),
+            new Weapon("Beta Gatling Laser", 4, 15, 75, 210, 1/0.5f, 142),
+            new Weapon("Gigantic Neutron Laser II", 4, 64, 181, 262, 1/1.2f, 467),
+            new Weapon("Micro Neutron Laser II", 4, 8, 137, 189, 1/1.2f, 336),
+            new Weapon("Nano Neutron Laser II", 4, 4, 133, 178, 1/1.2f, 317),
+            new Weapon("Neutron Laser II", 4, 16, 145, 210, 1/1.2f, 374),
+            new Weapon("Neutron Laser II+", 4, 14, 152, 220, 1/1.2f, 374),
+            new Weapon("Oversized Neutron Laser II", 4, 32, 166, 241, 1/1.2f, 430),
+            new Weapon("Point Defense Beta", 4, 23, 53, 210, 1/0.5f, 150),
+            new Weapon("White Aurora Beam", 4, 17, 154, 210, 1/1.2f, 397),
+            new Weapon("Radiation Blast", 5, 40, 302, 300, 1/1.1f, 580),
+            new Weapon("Radiation Gun", 5, 26, 143, 500, 1/1.2f, 325),
+            new Weapon("Voltage Laser", 5, 19, 128, 210, 1/1.1f, 355),
+            new Weapon("Bule Invader", 6, 33, 132, 500, 1/1.1f, 294),
+            new Weapon("Bule Trans-Dim Laser", 6, 51, 204, 350, 1/1.3f, 503),
+            new Weapon("Ethereal Laser II", 6, 21, 154, 210, 1/1.2f, 418),
+            new Weapon("Ethereal Laser II+", 6, 19, 161, 220, 1/1.2f, 418),
+            new Weapon("Gigantic Ethereal Laser II", 6, 84, 192, 262, 1/1.2f, 522),
+            new Weapon("Micro Ethereal Laser II", 6, 11, 146, 189, 1/1.2f, 376),
+            new Weapon("Nano Ethereal Laser II", 6, 5, 141, 178, 1/1.2f, 355),
+            new Weapon("Oversized Ethereal Laser II", 6, 42, 177, 241, 1/1.2f, 480),
+            new Weapon("Swabbies Dirk", 6, 28, 222, 210, 1/1.3f, 548),
+            new Weapon("Corsair's Convertor", 7, 18, 0, 230, 1/0.7f, 0),
+            new Weapon("Momma's Slicer", 7, 28, 160, 210, 1/1.1f, 425),
+            new Weapon("Buccaneer's Cutlass", 8, 38, 290, 210, 1/1.5f, 686),
+            new Weapon("Gamma Gatling Laser", 8, 22, 100, 210, 1/0.5f, 173),
+            new Weapon("Ghostly Beam", 8, 60, 192, 350, 1/1.3f, 500),
+            new Weapon("Jij'uku Qo", 8, 50, 386, 230, 1/1.7f, 1015),
+            new Weapon("Point Defense Gamma", 8, 34, 71, 210, 1/0.5f, 184),
+            new Weapon("Sangrenel Cannon", 8, 46, 426, 180, 1/1.3f, 783),
+            new Weapon("Soul Beam", 8, 57, 183, 350, 1/1.3f, 476),
+            new Weapon("Soul Beam Refraction", 8, 24, 120, 210, 1/1.5f, 405),
+            new Weapon("Capital Vortex Laser", 9, 129, 216, 390, 1/1.6f, 874),
+            new Weapon("Gigantic Neutron Laser III", 9, 36, 345, 112, 1/1.5f, 800),
+            new Weapon("Micro Neutron Laser III", 9, 5, 261, 81, 1/1.5f, 576),
+            new Weapon("Nano Neutron Laser III", 9, 2, 254, 76, 1/1.5f, 544),
+            new Weapon("Neutron Laser III", 9, 9, 276, 90, 1/1.5f, 640),
+            new Weapon("Neutron Laser III+", 9, 8, 289, 94, 1/1.5f, 640),
+            new Weapon("Oversized Neutron Laser III", 9, 18, 317, 103, 1/1.5f, 736),
+            new Weapon("Oversized Soul Beam", 9, 206, 406, 440, 1/1.9f, 1294),
+            new Weapon("Swirlation", 9, 11, 334, 90, 1/1.5f, 774),
+            new Weapon("Zig Zag and Swirl", 9, 10, 294, 90, 1/1.5f, 681),
+            new Weapon("Ethereal Laser III", 10, 61, 215, 350, 1/1.5f, 537),
+            new Weapon("Ethereal Laser III+", 10, 55, 225, 367, 1/1.5f, 537),
+            new Weapon("Gigantic Ethereal Laser III", 10, 244, 268, 437, 1/1.5f, 671),
+            new Weapon("Gigantic Soul Beam", 10, 279, 707, 320, 1/2.4f, 2525),
+            new Weapon("Micro Ethereal Laser III", 10, 31, 203, 315, 1/1.5f, 483),
+            new Weapon("Nano Ethereal Laser III", 10, 15, 198, 297, 1/1.5f, 456),
+            new Weapon("Oversized Ethereal Laser III", 10, 122, 247, 402, 1/1.5f, 617),
+            new Weapon("Sniper's Spotty Beam", 10, 25, 84, 350, 1/1.2f, 100),
+            new Weapon("Bule Calumniator", 12, 65, 440, 300, 1/1.3f, 763),
+            new Weapon("Bule Inquisitor", 12, 57, 388, 300, 1/1.3f, 673),
+            new Weapon("Delta Gatling Laser", 12, 29, 121, 210, 1/0.5f, 193),
+            new Weapon("Ethereal Laser X", 12, 95, 667, 260, 1/2.4f, 1822),
+            new Weapon("Ethereal Laser X+", 12, 86, 700, 273, 1/2.4f, 1822),
+            new Weapon("Gigantic Ethereal Laser X", 12, 380, 833, 325, 1/2.4f, 2277),
+            new Weapon("Micro Ethereal Laser X", 12, 48, 632, 234, 1/2.4f, 1639),
+            new Weapon("Nano Ethereal Laser X", 12, 24, 614, 221, 1/2.4f, 1548),
+            new Weapon("Oversized Ethereal Laser X", 12, 190, 767, 299, 1/2.4f, 2095),
+            new Weapon("Point Defense Delta", 12, 45, 86, 210, 1/0.5f, 206),
+            new Weapon("Tiger Claw", 12, 86, 904, 260, 1/2.8f, 1810),
+            new Weapon("Green Point Defense", 13, 30, 90, 170, 1/0.5f, 192),
+            new Weapon("Green Radiation Blast", 13, 52, 389, 240, 1/1.2f, 605),
+            new Weapon("Alpha Beam", 14, 254, 753, 440, 1/2.6f, 1980),
+            new Weapon("Primal Tiger Claw", 14, 108, 1126, 260, 1/3f, 2172),
+            new Weapon("Basil Chill Ray", 15, 106, 272, 350, 1/1.8f, 618),
+            new Weapon("Ethereal Laser U", 15, 89, 375, 210, 1/1.8f, 852),
+            new Weapon("Gigantic Neutronia", 15, 240, 672, 287, 1/2.3f, 1543),
+            new Weapon("Mercedian Nano Reaver", 15, 127, 306, 210, 1/1.4f, 695),
+            new Weapon("Micro Neutronia", 15, 30, 510, 207, 1/2.3f, 1111),
+            new Weapon("Nano Neutronia", 15, 15, 496, 195, 1/2.3f, 1049),
+            new Weapon("Neutronia", 15, 112, 538, 230, 1/2.3f, 1235),
+            new Weapon("Neutronia+", 15, 54, 564, 241, 1/2.3f, 1235),
+            new Weapon("Oversized Neutronia", 15, 120, 618, 264, 1/2.3f, 1420),
+            new Weapon("Reaver's Convertor", 15, 32, 47, 230, 1/1f, 64),
+            new Weapon("Epsilon Gatling Laser", 16, 78, 139, 210, 1/0.5f, 206),
+            new Weapon("Point Defense Epsilon", 16, 117, 98, 210, 1/0.5f, 218),
+            new Weapon("Radiation Cone", 16, 76, 875, 180, 1/1.8f, 1439),
+            new Weapon("Gigantic Gigo Laser", 17, 729, 937, 530, 1/2.4f, 2935),
+            new Weapon("Reaver's Breath", 17, 69, 486, 300, 1/1.9f, 906),
+            new Weapon("Bule Defiler", 18, 77, 634, 300, 1/1.7f, 1016),
+            new Weapon("Ethereal Laser S", 18, 102, 454, 210, 1/2f, 978),
+            new Weapon("Neutron Point Defense", 18, 126, 111, 350, 1/0.5f, 239),
+            new Weapon("Damaged Irradiating Pulse", 19, 81, 588, 300, 1/1.7f, 1453),
+            new Weapon("Doomsday Bomb", 19, 95, 2231, 650, 1/3.5f, 5809),
+            new Weapon("MoveZigZagger", 19, 110, 668, 210, 1/2.3f, 1286),
+            new Weapon("Neutralizing Discharge", 19, 171, 1042, 500, 1/2.3f, 2060),
+            new Weapon("Neutron Bomb", 19, 90, 1718, 600, 1/3.3f, 3355),
+            new Weapon("Neutronia Big MagCannon", 19, 178, 1122, 380, 1/2.8f, 2540),
+            new Weapon("ZigZagger", 19, 105, 694, 90, 1/2.3f, 1336),
+            new Weapon("Brackish Poseidon Current", 20, 97, 379, 350, 1/2.1f, 789),
+            new Weapon("Bule Abadi Befouler", 20, 88, 746, 300, 1/1.8f, 1165),
+            new Weapon("Dark Curse Gatling", 20, 175, 215, 230, 1/0.5f, 331),
+            new Weapon("Hephaestus' Glowing Mallet", 20, 93, 555, 210, 1/2.3f, 1051),
+            new Weapon("Irradiating Pulse", 20, 209, 1326, 380, 1/2.4f, 4046),
+            new Weapon("Lion Scratch", 20, 102, 461, 210, 1/2.1f, 960),
+            new Weapon("Neutralizing Pulse", 20, 194, 1215, 500, 1/2.4f, 2373),
+            new Weapon("Point Defense Zeta", 20, 140, 109, 210, 1/0.5f, 227),
+            new Weapon("Primal Lion Scratch", 20, 111, 501, 210, 1/2.1f, 1043),
+            new Weapon("Sterile Cannon", 20, 172, 655, 940, 1/2.6f, 1462),
+            new Weapon("Sucky Ares Sapper", 20, 53, 370, 420, 1/2.4f, 467),
+            new Weapon("The Emperor's Drone Controller", 20, 137, 489, 210, 1/1.9f, 1018),
+            new Weapon("The Emperor's Ray", 20, 182, 859, 390, 1/2.7f, 1807),
+            new Weapon("The Emperors Ray", 20, 23, 232, 230, 1/1.5f, 313),
+            new Weapon("Unholy Laser", 20, 93, 835, 210, 1/2.7f, 1159),
+            new Weapon("Zeta Gatling Laser", 20, 93, 154, 210, 1/0.5f, 213),
+            new Weapon("Amplificative Oscillation Ion Emitter", 21, 224, 578, 390, 1/2.6f, 1880),
+            new Weapon("Ares Sapper", 21, 64, 452, 420, 1/2.5f, 561),
+            new Weapon("Bloodstained Ares Sapper", 21, 69, 538, 370, 1/2.5f, 668),
+            new Weapon("Bloodstained Mars Sapper", 21, 74, 578, 370, 1/2.5f, 717),
+            new Weapon("Dark Maelstrom's Rocket", 21, 114, 1860, 540, 1/3.2f, 3522),
+            new Weapon("Dark Scorch's Hecatomb", 21, 72, 999, 70, 1/1.3f, 1022),
+            new Weapon("Distilled Neptune Current", 21, 96, 403, 280, 1/1.9f, 750),
+            new Weapon("Distilled Poseidon Current", 21, 89, 375, 280, 1/1.9f, 698),
+            new Weapon("Ethereal Laser Z", 21, 116, 537, 210, 1/2.2f, 1100),
+            new Weapon("Heavy Ares Sapper", 21, 96, 631, 530, 1/2.8f, 862),
+            new Weapon("Heavy Bloodstained Ares Sapper", 21, 96, 697, 470, 1/2.8f, 952),
+            new Weapon("Heavy Bloodstained Mars Sapper", 21, 104, 748, 470, 1/2.8f, 1021),
+            new Weapon("Heavy Mars Sapper", 21, 104, 678, 530, 1/2.8f, 926),
+            new Weapon("Hephaestus' Glowing Hammer", 21, 96, 886, 210, 1/2.8f, 1210),
+            new Weapon("Hephaestus' Glowing Maul", 21, 114, 487, 210, 1/2.4f, 1296),
+            new Weapon("Hephaestus' Glowing Striker", 21, 114, 522, 210, 1/2.4f, 1473),
+            new Weapon("Nanite Ares Sapper", 21, 45, 326, 390, 1/2.1f, 356),
+            new Weapon("Nanite Mars Sapper", 21, 48, 351, 390, 1/2.1f, 383),
+            new Weapon("Neptune Hippios Current", 21, 134, 472, 470, 1/2.2f, 967),
+            new Weapon("Neutralizing Surge", 21, 217, 1405, 500, 1/2.5f, 2710),
+            new Weapon("Poseidon Current", 21, 116, 465, 350, 1/2.2f, 952),
+            new Weapon("Poseidon Hippios Current", 21, 125, 439, 470, 1/2.2f, 899),
+            new Weapon("Surging Neptune Current", 21, 224, 787, 390, 1/2.6f, 1791),
+            new Weapon("Surging Neptune Hippios Current", 21, 224, 688, 510, 1/2.6f, 1566),
+            new Weapon("Surging Poseidon Current", 21, 209, 732, 390, 1/2.6f, 1666),
+            new Weapon("Surging Poseidon Hippios Current", 21, 209, 641, 510, 1/2.6f, 1459),
+            new Weapon("Vulcan's Flashing Malleus", 21, 122, 679, 350, 1/2.4f, 1264),
+            new Weapon("Vulcan's Flashing Percussor", 21, 122, 509, 350, 1/2.4f, 1436),
+            new Weapon("Vulcan's Glowing Impact", 21, 122, 523, 210, 1/2.4f, 1391),
+            new Weapon("Vulcan's Glowing Malleus", 21, 122, 747, 210, 1/2.4f, 1391),
+            new Weapon("Vulcan's Glowing Percussor", 21, 122, 560, 210, 1/2.4f, 1580),
+            new Weapon("Ayudhin Akrama", 22, 120, 686, 350, 1/2.5f, 1257),
+            new Weapon("Ayudhin Akramakrura", 22, 149, 741, 350, 1/2.5f, 1358),
+            new Weapon("Bule Abadi Transgressor", 22, 91, 789, 300, 1/1.9f, 1202),
+            new Weapon("Cirdan's Proton Stream", 22, 172, 1283, 330, 1/2.2f, 2173),
+            new Weapon("Corrupted Conversion Ray", 22, 22, 21, 310, 1/1.6f, 28),
+            new Weapon("Corrupted Cyborg Neutronizer", 22, 231, 1859, 260, 1/4f, 3123),
+            new Weapon("Damaged Kalthi Scopic Blaster", 22, 134, 989, 630, 1/3.4f, 2146),
+            new Weapon("Damaged Kalthi Striker", 22, 98, 269, 210, 1/2f, 821),
+            new Weapon("Hazardous Oomping Burst", 22, 137, 1195, 300, 1/1.9f, 1821),
+            new Weapon("Hazardous Oomping Burst+", 22, 123, 1250, 315, 1/1.9f, 1821),
+            new Weapon("Kalthi Elucidator Beam", 22, 260, 1207, 260, 1/3.4f, 2765),
+            new Weapon("Kalthi Scopic Blaster", 22, 201, 1484, 630, 1/3.4f, 3220),
+            new Weapon("Kalthi Striker", 22, 148, 404, 210, 1/2f, 1234),
+            new Weapon("Lunarian Pulverizer", 22, 98, 1026, 80, 1/1.9f, 1564),
+            new Weapon("Neutralizing Blast", 22, 243, 1609, 500, 1/2.6f, 3065),
+            new Weapon("Neutron Clench", 22, 79, 1569, 370, 1/2.7f, 1774),
+            new Weapon("Point Defense Xray", 22, 34, 55, 140, 1/0.5f, 120),
+            new Weapon("Polarized Catapult", 22, 209, 1542, 380, 1/2.6f, 2938),
+            new Weapon("Rajanicaravizvadrz Matra", 22, 271, 589, 230, 1/2.3f, 1884),
+            new Weapon("Salvaged Kalthi Elucidator Beam", 22, 173, 804, 260, 1/3.4f, 1842),
+            new Weapon("Selenite Beam", 22, 277, 1111, 260, 1/3.1f, 2799),
+            new Weapon("Selenite Ray", 22, 299, 1200, 260, 1/3.1f, 3024),
+            new Weapon("Subjugator Laser", 22, 197, 203, 350, 1/1.7f, 759),
+            new Weapon("Vazi Pralinata", 22, 263, 371, 390, 1/2.3f, 1888),
+            new Weapon("Vazi Pralinatasamvita", 22, 300, 401, 390, 1/2.3f, 2041),
+            new Weapon("Withering Burst", 22, 102, 1957, 610, 1/3.5f, 3651),
+            new Weapon("Celestial Defiler", 23, 114, 2736, 680, 1/3.8f, 6705),
+            new Weapon("Empyreal Solar Pulse", 23, 234, 1281, 380, 1/2.9f, 8584),
+            new Weapon("Imperiled Polarized Catapult", 23, 234, 1704, 380, 1/2.6f, 3207),
+            new Weapon("Imperiled Withering Burst", 23, 114, 2222, 620, 1/3.6f, 4084),
+            new Weapon("Luminous Accelerated Accretion Applicator", 23, 300, 4991, 850, 1/4.2f, 15291),
+            new Weapon("Luminous Distended Refractive Emission", 23, 356, 1747, 440, 1/3.5f, 3938),
+            new Weapon("Operative's Blaster", 23, 234, 1302, 230, 1/2.5f, 6808),
+            new Weapon("Out of Phase", 23, 435, 1564, 750, 1/3.6f, 3825),
+            new Weapon("Point Defense Omega", 23, 261, 201, 260, 1/0.5f, 453),
+            new Weapon("Red Beam Alpha", 23, 186, 1375, 230, 1/3.5f, 2296),
+            new Weapon("Wondrous Swelled Refractive Emission", 23, 106, 687, 350, 1/3f, 1376),
+            new Weapon("Cadet Beam", 1, 7, 65, 250, 1/0.6f, 159),
+            new Weapon("Cadet's Beam", 1, 12, 95, 210, 1/0.9f, 331),
+            new Weapon("Gigantic Surgical Laser", 1, 28, 198, 125, 1/1.1f, 698),
+            new Weapon("Micro Surgical Laser", 1, 4, 150, 90, 1/1.1f, 503),
+            new Weapon("Nano Surgical Laser", 1, 2, 146, 85, 1/1.1f, 475),
+            new Weapon("Oversized Surgical Laser", 1, 14, 182, 114, 1/1.1f, 642),
+            new Weapon("Surgical Laser", 1, 7, 159, 100, 1/1.1f, 559),
+            new Weapon("Surgical Laser+", 1, 6, 166, 105, 1/1.1f, 559),
+            new Weapon("Volcom's Beam", 3, 30, 191, 350, 1/1.3f, 423),
+            new Weapon("Gigantic X-Surgical Laser", 4, 64, 471, 137, 1/1.6f, 1737),
+            new Weapon("Micro X-Surgical Laser", 4, 8, 357, 99, 1/1.6f, 1251),
+            new Weapon("Nano X-Surgical Laser", 4, 4, 347, 93, 1/1.6f, 1181),
+            new Weapon("Oversized X-Surgical Laser", 4, 32, 433, 126, 1/1.6f, 1598),
+            new Weapon("X-Surgical Laser", 4, 16, 377, 110, 1/1.6f, 1390),
+            new Weapon("X-Surgical Laser+", 4, 14, 395, 115, 1/1.6f, 1390),
+            new Weapon("Precision X-Surgical Laser", 5, 11, 466, 100, 1/1.7f, 1095),
+            new Weapon("Psionic Wave Amplifier Alpha", 7, 23, 657, 110, 1/2.2f, 1664),
+            new Weapon("Stock Cutting Beam", 7, 23, 286, 210, 1/1.4f, 790),
+            new Weapon("Corticotomy Laser", 8, 22, 422, 210, 1/1.7f, 837),
+            new Weapon("Plunder Beam", 8, 26, 341, 210, 1/1.5f, 922),
+            new Weapon("Lancing Shiv", 9, 43, 360, 80, 1/1.1f, 745),
+            new Weapon("Lobectomy Laser", 11, 34, 484, 210, 1/1.7f, 1232),
+            new Weapon("Vazaha Kiss", 11, 79, 2141, 130, 1/3.2f, 5711),
+            new Weapon("Leopard Scratch", 12, 32, 470, 210, 1/1.8f, 1173),
+            new Weapon("Psionic Wave Amplifier Beta", 12, 36, 1250, 110, 1/2.8f, 2861),
+            new Weapon("Slate Thorax", 12, 64, 1095, 420, 1/2.5f, 1372),
+            new Weapon("Thyme Cannon", 12, 85, 520, 550, 1/1.8f, 1336),
+            new Weapon("Vervaardiger 'Lancetor' SG-U", 12, 62, 708, 90, 1/1f, 991),
+            new Weapon("Liposuction", 13, 55, 510, 300, 1/1.4f, 998),
+            new Weapon("The Swan Maker", 13, 63, 582, 300, 1/1.4f, 1138),
+            new Weapon("Mass Lipo Driver", 14, 64, 571, 300, 1/1.4f, 1102),
+            new Weapon("Open Heart Laser", 14, 76, 486, 350, 1/1.9f, 1168),
+            new Weapon("Primal Leopard Scratch", 14, 54, 577, 210, 1/1.9f, 1387),
+            new Weapon("Transmyocardial Revascularization Laser", 14, 74, 696, 350, 1/2.2f, 1227),
+            new Weapon("Vazaha Embrace", 14, 94, 2777, 130, 1/3.7f, 6996),
+            new Weapon("Cutpurse Laser", 15, 235, 1552, 110, 1/2.7f, 4580),
+            new Weapon("Horoscopist Thorax", 15, 79, 1337, 430, 1/2.6f, 1591),
+            new Weapon("Lacerating Petals", 15, 92, 514, 550, 1/1.9f, 1283),
+            new Weapon("Open Heart Lantern", 15, 142, 536, 390, 1/2.3f, 2130),
+            new Weapon("Open Heart Excommunication", 16, 63, 420, 500, 1/1.7f, 909),
+            new Weapon("Overdone Liposuction", 16, 65, 653, 300, 1/1.6f, 1227),
+            new Weapon("Psionic Wave Amplifier Gamma", 16, 189, 1477, 110, 1/3.3f, 3139),
+            new Weapon("Anterolateral Thoracotomy Laser", 17, 86, 868, 350, 1/2.5f, 1450),
+            new Weapon("Improved Massive Offensive Tracking Laser", 17, 518, 1183, 530, 1/2.8f, 4235),
+            new Weapon("Nyunachid Amzu", 17, 159, 500, 210, 1/1.5f, 1253),
+            new Weapon("Vazaha Caress", 17, 419, 3127, 130, 1/4.1f, 7463),
+            new Weapon("Vervaardiger 'Luxator' SG-T", 17, 80, 1050, 90, 1/1.2f, 1401),
+            new Weapon("Bule Stethl", 18, 438, 3201, 130, 1/4.3f, 7508),
+            new Weapon("Larceny Laser", 18, 270, 1881, 110, 1/3f, 5264),
+            new Weapon("Love Cylinder", 18, 63, 532, 500, 1/2f, 1117),
+            new Weapon("Morgan's Liposuction", 18, 55, 802, 140, 1/1.6f, 1335),
+            new Weapon("Prognosticator Cylinder", 18, 72, 592, 500, 1/2f, 1243),
+            new Weapon("Vampyre Fang", 18, 140, 432, 210, 1/1.5f, 1064),
+            new Weapon("Damaged Excise Pulse Cannon", 19, 186, 1452, 500, 1/2.3f, 3282),
+            new Weapon("Toomuch Liposuction", 19, 74, 763, 300, 1/1.7f, 1379),
+            new Weapon("Excise Pulse Cannon", 20, 209, 1684, 500, 1/2.4f, 3758),
+            new Weapon("Hephaestus' Paring Mallet", 20, 93, 641, 350, 1/2.3f, 1387),
+            new Weapon("Lacerating Bloom", 20, 125, 676, 730, 1/2.2f, 1567),
+            new Weapon("Lancing Tusks", 20, 84, 876, 80, 1/1.6f, 1564),
+            new Weapon("Panther Fang", 20, 138, 1514, 100, 1/3.2f, 2670),
+            new Weapon("Panther Fangs", 20, 271, 1881, 100, 1/3.2f, 3317),
+            new Weapon("Primal Panther Fangs", 20, 151, 1567, 100, 1/3.2f, 2763),
+            new Weapon("Psionic Wave Amplifier Delta", 20, 225, 1890, 110, 1/3.8f, 3750),
+            new Weapon("Sweeney T's Razor", 20, 120, 625, 350, 1/2.1f, 1488),
+            new Weapon("Dark Diablo's Trident", 21, 209, 977, 390, 1/2.6f, 2542),
+            new Weapon("Hephaestus' Paring Hammer", 21, 96, 1022, 350, 1/2.8f, 1595),
+            new Weapon("Hephaestus' Paring Maul", 21, 114, 562, 350, 1/2.4f, 1709),
+            new Weapon("Hephaestus' Paring Striker", 21, 114, 602, 350, 1/2.4f, 1941),
+            new Weapon("Kleptomaniac Laser", 21, 306, 2224, 110, 1/3.3f, 5918),
+            new Weapon("Lacerating Flower", 21, 193, 1068, 830, 1/2.7f, 2747),
+            new Weapon("Lancing Cestus", 21, 94, 1032, 80, 1/1.7f, 1820),
+            new Weapon("Strontium Cannon", 21, 188, 1412, 630, 1/3f, 3632),
+            new Weapon("Vervaardiger 'Lacerator' SG-X", 21, 102, 1506, 90, 1/1.4f, 1938),
+            new Weapon("Vulcan's Paring Impact", 21, 122, 604, 350, 1/2.4f, 1837),
+            new Weapon("Vulcan's Paring Malleus", 21, 122, 863, 350, 1/2.4f, 1837),
+            new Weapon("Vulcan's Paring Percussor", 21, 122, 647, 350, 1/2.4f, 2087),
+            new Weapon("Capital Death Trebuchet Driver", 22, 496, 3144, 450, 1/3.1f, 8002),
+            new Weapon("Capital Lipo Driver", 22, 159, 1811, 330, 1/2.4f, 3505),
+            new Weapon("Cara Amzuchid", 22, 73, 905, 170, 1/2.5f, 1263),
+            new Weapon("Cara Amzuchidara", 22, 99, 977, 170, 1/2.5f, 1364),
+            new Weapon("Chid Adiz Mardana", 22, 84, 1191, 240, 1/1.8f, 1886),
+            new Weapon("Corrupted Cyborg Incision", 22, 299, 1524, 260, 1/3.1f, 4389),
+            new Weapon("Corrupted Cyborg Reach", 22, 46, 457, 390, 1/2.1f, 561),
+            new Weapon("Harrier Talons", 22, 186, 1176, 630, 1/2.8f, 2916),
+            new Weapon("Hazardous PUT-TY Burst", 22, 137, 1520, 300, 1/1.9f, 2648),
+            new Weapon("Hazardous PUT-TY Burst+", 22, 123, 1595, 315, 1/1.9f, 2648),
+            new Weapon("Lacerating Blossom", 22, 216, 1216, 830, 1/2.8f, 3084),
+            new Weapon("Lancing Talon", 22, 105, 1136, 80, 1/1.7f, 1979),
+            new Weapon("Phased Cannon", 22, 151, 1306, 200, 1/2f, 2528),
+            new Weapon("Rajanicaragupta Amzuchid", 22, 110, 1134, 350, 1/2.9f, 1741),
+            new Weapon("Resection Clench", 22, 79, 1992, 370, 1/2.7f, 2574),
+            new Weapon("Selenite Pulse Gun", 22, 226, 2136, 380, 1/2.6f, 4651),
+            new Weapon("Single Lacerating Blossom", 22, 216, 1222, 830, 1/2.8f, 3099),
+            new Weapon("Vampyre Large Fang", 22, 274, 782, 230, 1/2f, 2002),
+            new Weapon("Crystalline Cannon", 23, 193, 1803, 380, 1/3.3f, 4410),
+            new Weapon("Empyreal Divide", 23, 464, 2494, 320, 1/5f, 8160),
+            new Weapon("Imperiled Phased Cannon", 23, 170, 1518, 200, 1/2.1f, 2903),
+            new Weapon("Luminous Destabilizing Implosion Rigidifier", 23, 618, 2450, 600, 1/3.4f, 21445),
+            new Weapon("Luminous Discrete Oscillator Cluster", 23, 575, 4089, 130, 1/5f, 8830),
+            new Weapon("Luminous Iterative Focusing Emitter", 23, 131, 3099, 460, 1/3.1f, 4340),
+            new Weapon("Operative's Barrage", 23, 435, 2562, 750, 1/4f, 7162),
+            new Weapon("Slice and Dice", 23, 170, 1590, 330, 1/2.2f, 3040),
+            new Weapon("Wondrous Weakened Ruptured Rigidifier", 23, 74, 877, 240, 1/1.7f, 1372),
+            new Weapon("Gigantic Shield Transference", 1, 24, 47, 237, 1/0.5f, 40),
+            new Weapon("Micro Shield Transference", 1, 3, 36, 171, 1/0.5f, 28),
+            new Weapon("Monkey Shield Transference", 1, 12, 38, 240, 1/0.5f, 35),
+            new Weapon("Nano Shield Transference", 1, 2, 35, 161, 1/0.5f, 27),
+            new Weapon("Oversized Shield Transference", 1, 12, 43, 218, 1/0.5f, 36),
+            new Weapon("Shield Transference", 1, 6, 38, 190, 1/0.5f, 32),
+            new Weapon("Shield Transference+", 1, 5, 39, 199, 1/0.5f, 32),
+            new Weapon("Jack Healer", 2, 14, 51, 240, 1/0.5f, 45),
+            new Weapon("Gigantic Shield Transference II", 4, 104, 76, 375, 1/0.6f, 65),
+            new Weapon("Micro Shield Transference II", 4, 13, 57, 270, 1/0.6f, 46),
+            new Weapon("Monkey Shield Transference II", 4, 28, 53, 300, 1/0.6f, 45),
+            new Weapon("Nano Shield Transference II", 4, 7, 56, 255, 1/0.6f, 44),
+            new Weapon("Oversized Shield Transference II", 4, 52, 70, 345, 1/0.6f, 59),
+            new Weapon("Rime Shield Transference", 4, 18, 75, 240, 1/0.6f, 64),
+            new Weapon("Shield Transference II", 4, 26, 61, 300, 1/0.6f, 52),
+            new Weapon("Shield Transference II+", 4, 23, 64, 315, 1/0.6f, 52),
+            new Weapon("Healing Burst I", 7, 35, 183, 250, 1/0.9f, 161),
+            new Weapon("Parasitic Shield Transference I", 7, 35, 75, 190, 1/0.6f, 54),
+            new Weapon("Gigantic Shield Transference III", 8, 80, 87, 300, 1/0.6f, 62),
+            new Weapon("Micro Shield Transference III", 8, 10, 66, 216, 1/0.6f, 45),
+            new Weapon("Monkey Shield Transference III", 8, 41, 82, 300, 1/0.7f, 64),
+            new Weapon("Nano Shield Transference III", 8, 5, 64, 204, 1/0.6f, 42),
+            new Weapon("Oversized Shield Transference III", 8, 40, 80, 276, 1/0.6f, 57),
+            new Weapon("Shield Transference III", 8, 20, 70, 240, 1/0.6f, 50),
+            new Weapon("Shield Transference III+", 8, 18, 73, 252, 1/0.6f, 50),
+            new Weapon("Constable Wand", 10, 56, 176, 240, 1/0.8f, 131),
+            new Weapon("Engineer Chain Gatling Transfer MK I", 10, 65, 81, 300, 1/0.5f, 60),
+            new Weapon("Anti UnDe-Puzzler", 11, 55, 145, 300, 1/0.8f, 106),
+            new Weapon("De-Puzzeler", 11, 48, 128, 300, 1/0.8f, 93),
+            new Weapon("Healing Burst II", 11, 47, 274, 250, 1/1.1f, 222),
+            new Weapon("Monkey De-Puzzeler", 11, 55, 116, 300, 1/0.8f, 85),
+            new Weapon("Parasitic Shield Transference II", 11, 63, 123, 190, 1/0.8f, 82),
+            new Weapon("Elephant Beam", 12, 218, 169, 550, 1/0.9f, 134),
+            new Weapon("De-UnMaker", 14, 65, 183, 300, 1/0.9f, 126),
+            new Weapon("Engineer Chain Gatling Transfer MK II", 14, 180, 86, 500, 1/0.5f, 59),
+            new Weapon("Monkey Reformatter", 14, 65, 147, 300, 1/0.9f, 101),
+            new Weapon("Primal Elephant Beam", 14, 264, 174, 550, 1/1f, 133),
+            new Weapon("Reformatter", 14, 58, 162, 300, 1/0.9f, 112),
+            new Weapon("Healing Burst III", 15, 166, 375, 250, 1/1.3f, 281),
+            new Weapon("Parasitic Shield Transference III", 15, 152, 160, 190, 1/0.9f, 98),
+            new Weapon("Parasitic Shield Transference III+", 15, 82, 168, 199, 1/0.9f, 98),
+            new Weapon("Lover's Embrace", 16, 234, 260, 330, 1/1.1f, 192),
+            new Weapon("Engineer Chain Gatling Transfer MK III", 17, 211, 94, 500, 1/0.5f, 62),
+            new Weapon("Monkey Un-Reformatter", 17, 167, 179, 300, 1/1f, 117),
+            new Weapon("Re-Engineerer", 17, 129, 438, 90, 1/1.2f, 285),
+            new Weapon("Un-Reformatter", 17, 159, 213, 300, 1/1f, 139),
+            new Weapon("Vazaha Monkey Re-structron", 17, 137, 373, 90, 1/1.2f, 243),
+            new Weapon("Vazaha Re-structron", 17, 131, 444, 90, 1/1.2f, 289),
+            new Weapon("Apprentice's Wand", 18, 118, 170, 240, 1/0.9f, 99),
+            new Weapon("Master Chain Gatling Transfer Prototype", 18, 367, 131, 330, 1/0.5f, 93),
+            new Weapon("Golagoay Vazaha Re-structron", 19, 168, 286, 100, 1/1.1f, 180),
+            new Weapon("Healing Burst IV", 19, 200, 484, 250, 1/1.5f, 338),
+            new Weapon("Parasitic Shield Transference IV", 19, 192, 199, 190, 1/1f, 114),
+            new Weapon("Parasitic Shield Transference IV+", 19, 107, 208, 199, 1/1f, 114),
+            new Weapon("Armada Chain Gatling Transfer", 20, 239, 102, 500, 1/0.5f, 63),
+            new Weapon("Armada Charge Wand", 20, 201, 255, 300, 1/1f, 158),
+            new Weapon("Armada Wand", 20, 154, 194, 300, 1/1f, 120),
+            new Weapon("Brackish Poseidon Shield Transference", 20, 146, 147, 500, 1/1f, 91),
+            new Weapon("Bunny Resurrection", 20, 129, 339, 500, 1/1.3f, 210),
+            new Weapon("Chain Gatling Overcharger", 20, 276, 91, 330, 1/0.5f, 63),
+            new Weapon("Lover's Protection", 20, 279, 315, 330, 1/1.2f, 217),
+            new Weapon("Master Chain Gatling Transfer", 20, 399, 126, 330, 1/0.5f, 87),
+            new Weapon("Primal Rhino Restructuranter", 20, 312, 692, 280, 1/1.8f, 534),
+            new Weapon("Rhino Restructuranter", 20, 338, 531, 300, 1/1.5f, 410),
+            new Weapon("The Emperor's Wand", 20, 164, 250, 400, 1/1.1f, 155),
+            new Weapon("Distilled Neptune Shield Transference", 21, 131, 183, 320, 1/1f, 102),
+            new Weapon("Distilled Poseidon Shield Transference", 21, 134, 142, 400, 1/1f, 79),
+            new Weapon("Faranji Gatling Shield Transference", 21, 332, 125, 300, 1/0.5f, 76),
+            new Weapon("Neptune Hippios Shield Transference", 21, 202, 210, 500, 1/1.1f, 128),
+            new Weapon("Parasitic Shield Transference V", 21, 224, 208, 190, 1/1f, 115),
+            new Weapon("Parasitic Shield Transference V+", 21, 131, 218, 199, 1/1f, 115),
+            new Weapon("Poseidon Hippios Shield Transference", 21, 188, 196, 500, 1/1.1f, 120),
+            new Weapon("Poseidon Shield Transference", 21, 174, 181, 500, 1/1.1f, 110),
+            new Weapon("Surging Neptune Hippios Shield Transference", 21, 359, 850, 280, 1/1.8f, 646),
+            new Weapon("Surging Neptune Shield Transference", 21, 422, 556, 300, 1/1.6f, 422),
+            new Weapon("Surging Poseidon Hippios Shield Transference", 21, 393, 563, 300, 1/1.6f, 428),
+            new Weapon("Surging Poseidon Shield Transference", 21, 432, 378, 380, 1/1.4f, 287),
+            new Weapon("Vazaha Chain Gatling Bound", 21, 584, 189, 380, 1/0.5f, 144),
+            new Weapon("Alien Regenerative Burst", 22, 197, 347, 400, 1/1.2f, 209),
+            new Weapon("Dhatri Bhisaj", 22, 180, 220, 500, 1/1.1f, 132),
+            new Weapon("Dhatri Bhisajdeva", 22, 195, 233, 500, 1/1.1f, 140),
+            new Weapon("Dhatri Bhisajdeva'a", 22, 209, 258, 500, 1/1.1f, 155),
+            new Weapon("Healing Burst V", 22, 225, 552, 250, 1/1.6f, 367),
+            new Weapon("Kalthi Aid", 22, 177, 299, 400, 1/1.2f, 179),
+            new Weapon("Mythos Stream", 22, 180, 222, 500, 1/1.1f, 133),
+            new Weapon("Oozing Parasitic Shield Transference", 22, 281, 254, 190, 1/1.1f, 138),
+            new Weapon("Oozing Parasitic Shield Transference+", 22, 174, 266, 199, 1/1.1f, 138),
+            new Weapon("Oozing Parasitic Shield Transference+2", 22, 156, 279, 209, 1/1.1f, 138),
+            new Weapon("Point Defense Gatling Shield Transference", 22, 63, 60, 500, 1/0.5f, 26),
+            new Weapon("Shattered Kalthi Aid", 22, 118, 191, 400, 1/1.2f, 115),
+            new Weapon("Shield Revitalizer", 22, 789, 830, 360, 1/2f, 709),
+            new Weapon("Vaidaya Bhisajamzu", 22, 485, 385, 330, 1/1.3f, 256),
+            new Weapon("Celestial Astrarium Wand", 23, 972, 686, 750, 1/1.8f, 577),
+            new Weapon("Celestial Surge Transference", 23, 423, 598, 300, 1/1.7f, 440),
+            new Weapon("Empyreal Transference", 23, 392, 664, 300, 1/1.7f, 488),
+            new Weapon("Imperiled Shield Revitalizer", 23, 884, 915, 360, 1/2f, 769),
+            new Weapon("Luminous Transmographic Nullification Lineament", 23, 413, 951, 470, 1/1.9f, 699),
         };
         public static List<Shield> shields = new() {
             new Shield() {
@@ -10062,31 +11271,14802 @@ new Shield() {
 },
         };
         public static List<Energy> energies = new() {
-            new() {
-                name = "Amped Zeus Olympios Energy",
-                bank = 14800,
-                regen = 1043,
-                size = 1071,
-                multipliers = new() {
-                    energyUseMultiplier = -0.12f
-                }
-            }
+            new Energy() {
+    name = "Arcadian Energy",
+    tech = 0,
+    size = 18,
+    bank = 780,
+    regen = 107.5,
+    multipliers = new() {
+        damage = 0.2f,
+    }
+},
+
+new Energy() {
+    name = "Cadet Energybank",
+    tech = 0,
+    size = 10,
+    bank = 1500,
+    regen = 75.0,
+    multipliers = new() {
+        shield = 0.1f,
+        shieldRegen = 0.1f,
+    }
+},
+
+new Energy() {
+    name = "Core Power",
+    tech = 0,
+    size = 10,
+    bank = 500,
+    regen = 125.0,
+    multipliers = new() {
+        energyUseMultiplier = -0.2f,
+    }
+},
+
+new Energy() {
+    name = "Core Power+",
+    tech = 0,
+    size = 9,
+    bank = 525,
+    regen = 130.83,
+    multipliers = new() {
+        energyUseMultiplier = -0.2f,
+    }
+},
+
+new Energy() {
+    name = "Flux Capacitor",
+    tech = 0,
+    size = 6,
+    bank = 610,
+    regen = 83.33,
+    multipliers = new() {
+        shield = 0.1f,
+        shieldRegen = 0.1f,
+    }
+},
+
+new Energy() {
+    name = "Flux Capacitor+",
+    tech = 0,
+    size = 5,
+    bank = 640,
+    regen = 87.5,
+    multipliers = new() {
+        shield = 0.1f,
+        shieldRegen = 0.1f,
+    }
+},
+
+new Energy() {
+    name = "Gigantic Core Power",
+    tech = 0,
+    size = 40,
+    bank = 625,
+    regen = 155.83,
+    multipliers = new() {
+        energyUseMultiplier = -0.2f,
+    }
+},
+
+new Energy() {
+    name = "Micro Core Power",
+    tech = 0,
+    size = 5,
+    bank = 450,
+    regen = 112.5,
+    multipliers = new() {
+        energyUseMultiplier = -0.2f,
+    }
+},
+
+new Energy() {
+    name = "Nano Core Power",
+    tech = 0,
+    size = 3,
+    bank = 425,
+    regen = 105.83,
+    multipliers = new() {
+        energyUseMultiplier = -0.2f,
+    }
+},
+
+new Energy() {
+    name = "Oversized Core Power",
+    tech = 0,
+    size = 20,
+    bank = 575,
+    regen = 143.33,
+    multipliers = new() {
+        energyUseMultiplier = -0.2f,
+    }
+},
+
+new Energy() {
+    name = "Vazaha Flicker Array",
+    tech = 0,
+    size = 59,
+    bank = 1200,
+    regen = 192.5,
+    multipliers = new() {
+        rateOfFire = 0.3f,
+    }
+},
+
+new Energy() {
+    name = "Vazaha Flicker Cluster",
+    tech = 0,
+    size = 19,
+    bank = 1100,
+    regen = 154.16,
+    multipliers = new() {
+        rateOfFire = 0.4f,
+    }
+},
+
+new Energy() {
+    name = "Vazaha Flicker Pack",
+    tech = 0,
+    size = 10,
+    bank = 980,
+    regen = 134.16,
+    multipliers = new() {
+        rateOfFire = 0.2f,
+    }
+},
+
+new Energy() {
+    name = "ColdFusion",
+    tech = 1,
+    size = 7,
+    bank = 630,
+    regen = 128.33,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "ColdFusion+",
+    tech = 1,
+    size = 6,
+    bank = 661,
+    regen = 134.16,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Gigantic HotFusion",
+    tech = 1,
+    size = 36,
+    bank = 1212,
+    regen = 138.33,
+    multipliers = new() {
+        shieldRegen = 0.2f,
+        energyUseMultiplier = -0.2f,
+    }
+},
+
+new Energy() {
+    name = "HotFusion",
+    tech = 1,
+    size = 9,
+    bank = 970,
+    regen = 110.83,
+    multipliers = new() {
+        shieldRegen = 0.2f,
+        energyUseMultiplier = -0.2f,
+    }
+},
+
+new Energy() {
+    name = "HotFusion+",
+    tech = 1,
+    size = 8,
+    bank = 1018,
+    regen = 115.83,
+    multipliers = new() {
+        shieldRegen = 0.2f,
+        energyUseMultiplier = -0.2f,
+    }
+},
+
+new Energy() {
+    name = "LithiumIon Pack",
+    tech = 1,
+    size = 68,
+    bank = 2800,
+    regen = 76.66,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "LithiumIon Pack+",
+    tech = 1,
+    size = 61,
+    bank = 2940,
+    regen = 80.0,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Micro HotFusion",
+    tech = 1,
+    size = 5,
+    bank = 873,
+    regen = 99.16,
+    multipliers = new() {
+        shieldRegen = 0.2f,
+        energyUseMultiplier = -0.2f,
+    }
+},
+
+new Energy() {
+    name = "Mzungu Clang",
+    tech = 1,
+    size = 34,
+    bank = 3200,
+    regen = 159.16,
+    multipliers = new() {
+        energyUseMultiplier = -0.05f,
+        range = 0.1f,
+    }
+},
+
+new Energy() {
+    name = "Mzungu Clap",
+    tech = 1,
+    size = 20,
+    bank = 2900,
+    regen = 142.5,
+    multipliers = new() {
+        energyUseMultiplier = -0.05f,
+        range = 0.2f,
+    }
+},
+
+new Energy() {
+    name = "Mzungu Clash",
+    tech = 1,
+    size = 21,
+    bank = 3000,
+    regen = 145.83,
+    multipliers = new() {
+        energyUseMultiplier = -0.05f,
+        range = 0.1f,
+    }
+},
+
+new Energy() {
+    name = "Nano HotFusion",
+    tech = 1,
+    size = 2,
+    bank = 824,
+    regen = 94.16,
+    multipliers = new() {
+        shieldRegen = 0.2f,
+        energyUseMultiplier = -0.2f,
+    }
+},
+
+new Energy() {
+    name = "Oversized HotFusion",
+    tech = 1,
+    size = 18,
+    bank = 1115,
+    regen = 126.66,
+    multipliers = new() {
+        shieldRegen = 0.2f,
+        energyUseMultiplier = -0.2f,
+    }
+},
+
+new Energy() {
+    name = "Bubble and Squeak",
+    tech = 2,
+    size = 25,
+    bank = 1700,
+    regen = 168.33,
+    multipliers = new() {
+        shield = 0.3f,
+        rateOfFire = 0.3f,
+    }
+},
+
+new Energy() {
+    name = "Cadet Stamina",
+    tech = 2,
+    size = 23,
+    bank = 1700,
+    regen = 168.33,
+    multipliers = new() {
+        energyUseMultiplier = -0.1f,
+        range = 0.1f,
+    }
+},
+
+new Energy() {
+    name = "Faranji Energy 1",
+    tech = 2,
+    size = 10,
+    bank = 1200,
+    regen = 203.33,
+    multipliers = new() {
+        damage = 0.05f,
+    }
+},
+
+new Energy() {
+    name = "Faranji Force 1",
+    tech = 2,
+    size = 14,
+    bank = 1300,
+    regen = 230.0,
+    multipliers = new() {
+        damage = 0.05f,
+    }
+},
+
+new Energy() {
+    name = "Faranji Power 1",
+    tech = 2,
+    size = 15,
+    bank = 1300,
+    regen = 256.66,
+    multipliers = new() {
+        damage = 0.05f,
+    }
+},
+
+new Energy() {
+    name = "Freon Foundation",
+    tech = 2,
+    size = 19,
+    bank = 1400,
+    regen = 137.5,
+    multipliers = new() {
+        range = 0.4f,
+    }
+},
+
+new Energy() {
+    name = "Freon Foundation+",
+    tech = 2,
+    size = 17,
+    bank = 1470,
+    regen = 144.16,
+    multipliers = new() {
+        range = 0.4f,
+    }
+},
+
+new Energy() {
+    name = "Gigantic Freon Foundation",
+    tech = 2,
+    size = 76,
+    bank = 1750,
+    regen = 171.66,
+    multipliers = new() {
+        range = 0.4f,
+    }
+},
+
+new Energy() {
+    name = "Jelly's Heart",
+    tech = 2,
+    size = 23,
+    bank = 1400,
+    regen = 246.66,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Micro Freon Foundation",
+    tech = 2,
+    size = 10,
+    bank = 1260,
+    regen = 123.33,
+    multipliers = new() {
+        range = 0.4f,
+    }
+},
+
+new Energy() {
+    name = "Nano Freon Foundation",
+    tech = 2,
+    size = 5,
+    bank = 1190,
+    regen = 116.66,
+    multipliers = new() {
+        range = 0.4f,
+    }
+},
+
+new Energy() {
+    name = "Oversized Freon Foundation",
+    tech = 2,
+    size = 38,
+    bank = 1609,
+    regen = 157.5,
+    multipliers = new() {
+        range = 0.4f,
+    }
+},
+
+new Energy() {
+    name = "Volcom Dynamo",
+    tech = 2,
+    size = 10,
+    bank = 1500,
+    regen = 144.16,
+    multipliers = new() {
+        damage = 0.1f,
+    }
+},
+
+new Energy() {
+    name = "Bule BrightBank",
+    tech = 3,
+    size = 6,
+    bank = 1300,
+    regen = 200.0,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Faranji Energy 2",
+    tech = 3,
+    size = 16,
+    bank = 1600,
+    regen = 241.66,
+    multipliers = new() {
+        damage = 0.05f,
+    }
+},
+
+new Energy() {
+    name = "Faranji Force 2",
+    tech = 3,
+    size = 17,
+    bank = 1700,
+    regen = 260.0,
+    multipliers = new() {
+        damage = 0.05f,
+    }
+},
+
+new Energy() {
+    name = "Faranji Power 2",
+    tech = 3,
+    size = 19,
+    bank = 1700,
+    regen = 290.83,
+    multipliers = new() {
+        damage = 0.05f,
+    }
+},
+
+new Energy() {
+    name = "Gigantic Ion Bank",
+    tech = 3,
+    size = 92,
+    bank = 4125,
+    regen = 151.66,
+    multipliers = new() {
+        damage = 0.15f,
+    }
+},
+
+new Energy() {
+    name = "Ginmill",
+    tech = 3,
+    size = 30,
+    bank = 2300,
+    regen = 202.5,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Ion Bank",
+    tech = 3,
+    size = 23,
+    bank = 3300,
+    regen = 121.66,
+    multipliers = new() {
+        damage = 0.15f,
+    }
+},
+
+new Energy() {
+    name = "Ion Bank+",
+    tech = 3,
+    size = 21,
+    bank = 3465,
+    regen = 127.5,
+    multipliers = new() {
+        damage = 0.15f,
+    }
+},
+
+new Energy() {
+    name = "Micro Ion Bank",
+    tech = 3,
+    size = 12,
+    bank = 2970,
+    regen = 109.16,
+    multipliers = new() {
+        damage = 0.15f,
+    }
+},
+
+new Energy() {
+    name = "Nano Ion Bank",
+    tech = 3,
+    size = 6,
+    bank = 2805,
+    regen = 103.33,
+    multipliers = new() {
+        damage = 0.15f,
+    }
+},
+
+new Energy() {
+    name = "NiCad Pack",
+    tech = 3,
+    size = 58,
+    bank = 5600,
+    regen = 30.83,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "NiCad Pack+",
+    tech = 3,
+    size = 52,
+    bank = 5880,
+    regen = 31.66,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Oversized Ion Bank",
+    tech = 3,
+    size = 46,
+    bank = 3794,
+    regen = 139.16,
+    multipliers = new() {
+        damage = 0.15f,
+    }
+},
+
+new Energy() {
+    name = "Paximinus Mythos",
+    tech = 3,
+    size = 35,
+    bank = 1700,
+    regen = 260.83,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Prototype Blue Energy",
+    tech = 3,
+    size = 14,
+    bank = 1400,
+    regen = 205.83,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Vazaha Glint Array",
+    tech = 3,
+    size = 23,
+    bank = 2600,
+    regen = 242.5,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Vazaha Glint Cluster",
+    tech = 3,
+    size = 20,
+    bank = 2400,
+    regen = 210.0,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Vazaha Glint Pack",
+    tech = 3,
+    size = 20,
+    bank = 2400,
+    regen = 200.83,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Vulcanite Core",
+    tech = 3,
+    size = 8,
+    bank = 1100,
+    regen = 163.33,
+    multipliers = new() {
+        rateOfFire = 0.05f,
+    }
+},
+
+new Energy() {
+    name = "Atoms and Bits",
+    tech = 4,
+    size = 27,
+    bank = 1900,
+    regen = 255.0,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Cyanotic Fission",
+    tech = 4,
+    size = 17,
+    bank = 2100,
+    regen = 155.83,
+    multipliers = new() {
+        shield = 0.25f,
+    }
+},
+
+new Energy() {
+    name = "Cyanotic Fission+",
+    tech = 4,
+    size = 15,
+    bank = 2205,
+    regen = 163.33,
+    multipliers = new() {
+        shield = 0.25f,
+    }
+},
+
+new Energy() {
+    name = "Gigantic Cyanotic Fission",
+    tech = 4,
+    size = 68,
+    bank = 2625,
+    regen = 194.16,
+    multipliers = new() {
+        shield = 0.25f,
+    }
+},
+
+new Energy() {
+    name = "Gigantic Quantum Bank",
+    tech = 4,
+    size = 80,
+    bank = 3125,
+    regen = 235.0,
+    multipliers = new() {
+        energyUseMultiplier = -0.2f,
+    }
+},
+
+new Energy() {
+    name = "Oversized Cyanotic Fission",
+    tech = 4,
+    size = 34,
+    bank = 2415,
+    regen = 179.16,
+    multipliers = new() {
+        shield = 0.25f,
+    }
+},
+
+new Energy() {
+    name = "Oversized Quantum Bank",
+    tech = 4,
+    size = 40,
+    bank = 2875,
+    regen = 215.83,
+    multipliers = new() {
+        energyUseMultiplier = -0.2f,
+    }
+},
+
+new Energy() {
+    name = "Quantum Bank",
+    tech = 4,
+    size = 20,
+    bank = 2500,
+    regen = 188.33,
+    multipliers = new() {
+        energyUseMultiplier = -0.2f,
+    }
+},
+
+new Energy() {
+    name = "Quantum Bank+",
+    tech = 4,
+    size = 18,
+    bank = 2625,
+    regen = 197.5,
+    multipliers = new() {
+        energyUseMultiplier = -0.2f,
+    }
+},
+
+new Energy() {
+    name = "Steam Power",
+    tech = 4,
+    size = 111,
+    bank = 3400,
+    regen = 260.0,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Blue Energy",
+    tech = 5,
+    size = 18,
+    bank = 2100,
+    regen = 252.5,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Faranji Energy 3",
+    tech = 5,
+    size = 16,
+    bank = 2400,
+    regen = 282.5,
+    multipliers = new() {
+        damage = 0.05f,
+    }
+},
+
+new Energy() {
+    name = "Faranji Force 3",
+    tech = 5,
+    size = 17,
+    bank = 2400,
+    regen = 304.16,
+    multipliers = new() {
+        damage = 0.05f,
+    }
+},
+
+new Energy() {
+    name = "Faranji Power 3",
+    tech = 5,
+    size = 18,
+    bank = 2500,
+    regen = 340.0,
+    multipliers = new() {
+        damage = 0.05f,
+    }
+},
+
+new Energy() {
+    name = "Gigantic Synergy Pack",
+    tech = 5,
+    size = 284,
+    bank = 11500,
+    regen = 50.0,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Gigantic Tesslator",
+    tech = 5,
+    size = 116,
+    bank = 2750,
+    regen = 329.16,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Heated Vulcanite Core",
+    tech = 5,
+    size = 11,
+    bank = 1700,
+    regen = 200.83,
+    multipliers = new() {
+        rateOfFire = 0.06f,
+    }
+},
+
+new Energy() {
+    name = "Lapis Power",
+    tech = 5,
+    size = 40,
+    bank = 3400,
+    regen = 226.66,
+    multipliers = new() {
+        shield = 0.1f,
+        shieldRegen = 0.05f,
+        energyUseMultiplier = -0.05f,
+    }
+},
+
+new Energy() {
+    name = "Micro Synergy Pack",
+    tech = 5,
+    size = 36,
+    bank = 8280,
+    regen = 35.83,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Micro Tesslator",
+    tech = 5,
+    size = 15,
+    bank = 1980,
+    regen = 236.66,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Mzungu Bang",
+    tech = 5,
+    size = 21,
+    bank = 3700,
+    regen = 242.5,
+    multipliers = new() {
+        energyUseMultiplier = -0.05f,
+        range = 0.1f,
+    }
+},
+
+new Energy() {
+    name = "Mzungu Boom",
+    tech = 5,
+    size = 87,
+    bank = 9000,
+    regen = 294.16,
+    multipliers = new() {
+        energyUseMultiplier = -0.05f,
+        range = 0.1f,
+    }
+},
+
+new Energy() {
+    name = "Mzungu Burst",
+    tech = 5,
+    size = 31,
+    bank = 4000,
+    regen = 263.33,
+    multipliers = new() {
+        energyUseMultiplier = -0.05f,
+        range = 0.1f,
+    }
+},
+
+new Energy() {
+    name = "Nano Synergy Pack",
+    tech = 5,
+    size = 18,
+    bank = 7820,
+    regen = 33.33,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Nano Tesslator",
+    tech = 5,
+    size = 7,
+    bank = 1870,
+    regen = 223.33,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Oversized Synergy Pack",
+    tech = 5,
+    size = 142,
+    bank = 10580,
+    regen = 45.83,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Oversized Tesslator",
+    tech = 5,
+    size = 58,
+    bank = 2530,
+    regen = 302.5,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Prototype Berserker Core",
+    tech = 5,
+    size = 27,
+    bank = 3400,
+    regen = 225.0,
+    multipliers = new() {
+        damage = 0.1f,
+    }
+},
+
+new Energy() {
+    name = "Prototype Speed Demon Bank",
+    tech = 5,
+    size = 13,
+    bank = 2000,
+    regen = 236.66,
+    multipliers = new() {
+        energyUseMultiplier = -0.05f,
+    }
+},
+
+new Energy() {
+    name = "Synergy Pack",
+    tech = 5,
+    size = 71,
+    bank = 9200,
+    regen = 40.0,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Synergy Pack+",
+    tech = 5,
+    size = 64,
+    bank = 9660,
+    regen = 41.66,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Tesslator",
+    tech = 5,
+    size = 29,
+    bank = 2200,
+    regen = 263.33,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Tesslator+",
+    tech = 5,
+    size = 26,
+    bank = 2310,
+    regen = 275.83,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Ares Energy",
+    tech = 6,
+    size = 28,
+    bank = 3300,
+    regen = 200.0,
+    multipliers = new() {
+        shield = 0.2f,
+        damage = 0.2f,
+        range = 0.2f,
+    }
+},
+
+new Energy() {
+    name = "Ares Energy+",
+    tech = 6,
+    size = 25,
+    bank = 3465,
+    regen = 210.0,
+    multipliers = new() {
+        shield = 0.2f,
+        damage = 0.2f,
+        range = 0.2f,
+    }
+},
+
+new Energy() {
+    name = "Bule LightBank",
+    tech = 6,
+    size = 10,
+    bank = 2500,
+    regen = 268.33,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Flapping Wings",
+    tech = 6,
+    size = 16,
+    bank = 1900,
+    regen = 207.5,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Gigantic Joie de Vivre",
+    tech = 6,
+    size = 64,
+    bank = 2375,
+    regen = 250.0,
+    multipliers = new() {
+        energyUseMultiplier = -0.25f,
+    }
+},
+
+new Energy() {
+    name = "Joie de Vivre",
+    tech = 6,
+    size = 16,
+    bank = 1900,
+    regen = 200.0,
+    multipliers = new() {
+        energyUseMultiplier = -0.25f,
+    }
+},
+
+new Energy() {
+    name = "Joie de Vivre+",
+    tech = 6,
+    size = 14,
+    bank = 1995,
+    regen = 210.0,
+    multipliers = new() {
+        energyUseMultiplier = -0.25f,
+    }
+},
+
+new Energy() {
+    name = "Micro Joie de Vivre",
+    tech = 6,
+    size = 8,
+    bank = 1710,
+    regen = 180.0,
+    multipliers = new() {
+        energyUseMultiplier = -0.25f,
+    }
+},
+
+new Energy() {
+    name = "Nano Joie de Vivre",
+    tech = 6,
+    size = 4,
+    bank = 1615,
+    regen = 170.0,
+    multipliers = new() {
+        energyUseMultiplier = -0.25f,
+    }
+},
+
+new Energy() {
+    name = "Oversized Joie de Vivre",
+    tech = 6,
+    size = 32,
+    bank = 2185,
+    regen = 230.0,
+    multipliers = new() {
+        energyUseMultiplier = -0.25f,
+    }
+},
+
+new Energy() {
+    name = "Swabbies Kitchen",
+    tech = 6,
+    size = 27,
+    bank = 2800,
+    regen = 318.33,
+    multipliers = new() {
+        damage = 0.05f,
+        rateOfFire = 0.05f,
+    }
+},
+
+new Energy() {
+    name = "Vazaha Spark Array",
+    tech = 6,
+    size = 28,
+    bank = 3100,
+    regen = 377.5,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Vazaha Spark Cluster",
+    tech = 6,
+    size = 26,
+    bank = 3100,
+    regen = 334.16,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Vazaha Spark Pack",
+    tech = 6,
+    size = 25,
+    bank = 2900,
+    regen = 317.5,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Aratta Hrdayalaghu",
+    tech = 7,
+    size = 12,
+    bank = 1600,
+    regen = 240.83,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Berserker Core",
+    tech = 7,
+    size = 38,
+    bank = 4900,
+    regen = 266.66,
+    multipliers = new() {
+        damage = 0.15f,
+    }
+},
+
+new Energy() {
+    name = "Emerald Energy",
+    tech = 7,
+    size = 34,
+    bank = 4600,
+    regen = 254.16,
+    multipliers = new() {
+        shield = 0.1f,
+        shieldRegen = 0.08f,
+        energyUseMultiplier = -0.1f,
+    }
+},
+
+new Energy() {
+    name = "Enforcer Stamina",
+    tech = 7,
+    size = 26,
+    bank = 3200,
+    regen = 314.16,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Faranji Energy 4",
+    tech = 7,
+    size = 18,
+    bank = 2400,
+    regen = 355.83,
+    multipliers = new() {
+        damage = 0.05f,
+    }
+},
+
+new Energy() {
+    name = "Faranji Force 4",
+    tech = 7,
+    size = 19,
+    bank = 2500,
+    regen = 383.33,
+    multipliers = new() {
+        damage = 0.05f,
+    }
+},
+
+new Energy() {
+    name = "Faranji Power 4",
+    tech = 7,
+    size = 30,
+    bank = 2700,
+    regen = 450.83,
+    multipliers = new() {
+        damage = 0.05f,
+    }
+},
+
+new Energy() {
+    name = "Gigantic Mobious Coil",
+    tech = 7,
+    size = 112,
+    bank = 4625,
+    regen = 254.16,
+    multipliers = new() {
+        energyUseMultiplier = -0.1f,
+        damage = 0.1f,
+    }
+},
+
+new Energy() {
+    name = "Interceptor Energy Coil",
+    tech = 7,
+    size = 24,
+    bank = 3000,
+    regen = 298.33,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Micro Mobious Coil",
+    tech = 7,
+    size = 14,
+    bank = 3330,
+    regen = 182.5,
+    multipliers = new() {
+        energyUseMultiplier = -0.1f,
+        damage = 0.1f,
+    }
+},
+
+new Energy() {
+    name = "Mobious Coil",
+    tech = 7,
+    size = 28,
+    bank = 3700,
+    regen = 203.33,
+    multipliers = new() {
+        energyUseMultiplier = -0.1f,
+        damage = 0.1f,
+    }
+},
+
+new Energy() {
+    name = "Mobious Coil+",
+    tech = 7,
+    size = 25,
+    bank = 3885,
+    regen = 213.33,
+    multipliers = new() {
+        energyUseMultiplier = -0.1f,
+        damage = 0.1f,
+    }
+},
+
+new Energy() {
+    name = "Molten Vulcanite Core",
+    tech = 7,
+    size = 13,
+    bank = 1700,
+    regen = 254.16,
+    multipliers = new() {
+        rateOfFire = 0.07f,
+    }
+},
+
+new Energy() {
+    name = "Nano Mobious Coil",
+    tech = 7,
+    size = 7,
+    bank = 3145,
+    regen = 172.5,
+    multipliers = new() {
+        energyUseMultiplier = -0.1f,
+        damage = 0.1f,
+    }
+},
+
+new Energy() {
+    name = "Neutrino Schism",
+    tech = 7,
+    size = 24,
+    bank = 2900,
+    regen = 285.83,
+    multipliers = new() {
+        energyUseMultiplier = -0.2f,
+    }
+},
+
+new Energy() {
+    name = "Neutrino Schism+",
+    tech = 7,
+    size = 22,
+    bank = 3045,
+    regen = 300.0,
+    multipliers = new() {
+        energyUseMultiplier = -0.2f,
+    }
+},
+
+new Energy() {
+    name = "Oversized Mobious Coil",
+    tech = 7,
+    size = 56,
+    bank = 4255,
+    regen = 233.33,
+    multipliers = new() {
+        energyUseMultiplier = -0.1f,
+        damage = 0.1f,
+    }
+},
+
+new Energy() {
+    name = "Speed Demon Bank",
+    tech = 7,
+    size = 17,
+    bank = 2900,
+    regen = 280.0,
+    multipliers = new() {
+        energyUseMultiplier = -0.1f,
+    }
+},
+
+new Energy() {
+    name = "Subspace Enforcer's Power Core",
+    tech = 7,
+    size = 21,
+    bank = 3900,
+    regen = 215.83,
+    multipliers = new() {
+        energyUseMultiplier = -0.1f,
+    }
+},
+
+new Energy() {
+    name = "Undead Squeaks",
+    tech = 7,
+    size = 22,
+    bank = 2800,
+    regen = 275.0,
+    multipliers = new() {
+        shield = 0.03f,
+        shieldRegen = -0.02f,
+    }
+},
+
+new Energy() {
+    name = "Buccaneer's Rum Keg",
+    tech = 8,
+    size = 52,
+    bank = 6400,
+    regen = 334.16,
+    multipliers = new() {
+        damage = 0.1f,
+        rateOfFire = 0.1f,
+    }
+},
+
+new Energy() {
+    name = "Faraday Collapse",
+    tech = 8,
+    size = 25,
+    bank = 2800,
+    regen = 257.5,
+    multipliers = new() {
+        damage = 0.2f,
+        rateOfFire = 0.2f,
+    }
+},
+
+new Energy() {
+    name = "Faranji Energy 5",
+    tech = 8,
+    size = 20,
+    bank = 2800,
+    regen = 383.33,
+    multipliers = new() {
+        damage = 0.05f,
+    }
+},
+
+new Energy() {
+    name = "Faranji Force 5",
+    tech = 8,
+    size = 22,
+    bank = 2900,
+    regen = 412.5,
+    multipliers = new() {
+        damage = 0.05f,
+    }
+},
+
+new Energy() {
+    name = "Faranji Power 5",
+    tech = 8,
+    size = 32,
+    bank = 3100,
+    regen = 470.0,
+    multipliers = new() {
+        damage = 0.05f,
+    }
+},
+
+new Energy() {
+    name = "Gigantic Faraday Collapse",
+    tech = 8,
+    size = 100,
+    bank = 3500,
+    regen = 321.66,
+    multipliers = new() {
+        damage = 0.2f,
+        rateOfFire = 0.2f,
+    }
+},
+
+new Energy() {
+    name = "Gigantic Uncoiler",
+    tech = 8,
+    size = 140,
+    bank = 5625,
+    regen = 281.66,
+    multipliers = new() {
+        damage = 0.2f,
+        range = 0.25f,
+    }
+},
+
+new Energy() {
+    name = "Hessonite Energy",
+    tech = 8,
+    size = 111,
+    bank = 7700,
+    regen = 402.5,
+    multipliers = new() {
+        shield = 0.03f,
+    }
+},
+
+new Energy() {
+    name = "Infernal Battery",
+    tech = 8,
+    size = 175,
+    bank = 14700,
+    regen = 298.33,
+    multipliers = new() {
+        energyUseMultiplier = -0.2f,
+    }
+},
+
+new Energy() {
+    name = "Infernal Energy",
+    tech = 8,
+    size = 28,
+    bank = 3500,
+    regen = 316.66,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Micro Faraday Collapse",
+    tech = 8,
+    size = 13,
+    bank = 2520,
+    regen = 231.66,
+    multipliers = new() {
+        damage = 0.2f,
+        rateOfFire = 0.2f,
+    }
+},
+
+new Energy() {
+    name = "Micro Uncoiler",
+    tech = 8,
+    size = 18,
+    bank = 4050,
+    regen = 202.5,
+    multipliers = new() {
+        damage = 0.2f,
+        range = 0.25f,
+    }
+},
+
+new Energy() {
+    name = "Nano Faraday Collapse",
+    tech = 8,
+    size = 6,
+    bank = 2380,
+    regen = 218.33,
+    multipliers = new() {
+        damage = 0.2f,
+        rateOfFire = 0.2f,
+    }
+},
+
+new Energy() {
+    name = "Nano Uncoiler",
+    tech = 8,
+    size = 9,
+    bank = 3825,
+    regen = 191.66,
+    multipliers = new() {
+        damage = 0.2f,
+        range = 0.25f,
+    }
+},
+
+new Energy() {
+    name = "Oversized Faraday Collapse",
+    tech = 8,
+    size = 50,
+    bank = 3219,
+    regen = 295.83,
+    multipliers = new() {
+        damage = 0.2f,
+        rateOfFire = 0.2f,
+    }
+},
+
+new Energy() {
+    name = "Oversized Uncoiler",
+    tech = 8,
+    size = 70,
+    bank = 5175,
+    regen = 259.16,
+    multipliers = new() {
+        damage = 0.2f,
+        range = 0.25f,
+    }
+},
+
+new Energy() {
+    name = "Paxian Mythos Forge",
+    tech = 8,
+    size = 34,
+    bank = 4300,
+    regen = 389.16,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Reanimated Alien Heart",
+    tech = 8,
+    size = 15,
+    bank = 2200,
+    regen = 296.66,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Uncoiler",
+    tech = 8,
+    size = 35,
+    bank = 4500,
+    regen = 225.83,
+    multipliers = new() {
+        damage = 0.2f,
+        range = 0.25f,
+    }
+},
+
+new Energy() {
+    name = "Uncoiler+",
+    tech = 8,
+    size = 32,
+    bank = 4725,
+    regen = 236.66,
+    multipliers = new() {
+        damage = 0.2f,
+        range = 0.25f,
+    }
+},
+
+new Energy() {
+    name = "Bule PhotonBank",
+    tech = 9,
+    size = 13,
+    bank = 2900,
+    regen = 357.5,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Burns Plant",
+    tech = 9,
+    size = 24,
+    bank = 2500,
+    regen = 309.16,
+    multipliers = new() {
+        shieldRegen = 0.3f,
+        damage = 0.1f,
+    }
+},
+
+new Energy() {
+    name = "Burns Plant+",
+    tech = 9,
+    size = 22,
+    bank = 2625,
+    regen = 324.16,
+    multipliers = new() {
+        shieldRegen = 0.3f,
+        damage = 0.1f,
+    }
+},
+
+new Energy() {
+    name = "Lux et Veritas",
+    tech = 9,
+    size = 40,
+    bank = 5500,
+    regen = 255.83,
+    multipliers = new() {
+        shield = 0.3f,
+        shieldRegen = 0.3f,
+    }
+},
+
+new Energy() {
+    name = "Mzungu Bolt",
+    tech = 9,
+    size = 53,
+    bank = 7200,
+    regen = 336.66,
+    multipliers = new() {
+        energyUseMultiplier = -0.05f,
+        damage = 0.1f,
+        range = 0.1f,
+    }
+},
+
+new Energy() {
+    name = "Mzungu Whack",
+    tech = 9,
+    size = 84,
+    bank = 8000,
+    regen = 374.16,
+    multipliers = new() {
+        energyUseMultiplier = -0.05f,
+        range = 0.1f,
+    }
+},
+
+new Energy() {
+    name = "Mzungu Wham",
+    tech = 9,
+    size = 94,
+    bank = 8600,
+    regen = 450.83,
+    multipliers = new() {
+        energyUseMultiplier = -0.05f,
+        range = 0.1f,
+    }
+},
+
+new Energy() {
+    name = "Simple Power",
+    tech = 9,
+    size = 30,
+    bank = 3900,
+    regen = 323.33,
+    multipliers = new() {
+        energyUseMultiplier = -0.25f,
+    }
+},
+
+new Energy() {
+    name = "Vazaha Flash Array",
+    tech = 9,
+    size = 25,
+    bank = 3400,
+    regen = 479.16,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Vazaha Flash Cluster",
+    tech = 9,
+    size = 22,
+    bank = 3300,
+    regen = 410.83,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Vazaha Flash Pack",
+    tech = 9,
+    size = 22,
+    bank = 3200,
+    regen = 402.5,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Vazaha PureSource",
+    tech = 9,
+    size = 18,
+    bank = 2700,
+    regen = 335.0,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Advanced Berserker Core",
+    tech = 10,
+    size = 56,
+    bank = 7600,
+    regen = 327.5,
+    multipliers = new() {
+        damage = 0.2f,
+    }
+},
+
+new Energy() {
+    name = "Advanced Speed Demon Bank",
+    tech = 10,
+    size = 24,
+    bank = 4400,
+    regen = 344.16,
+    multipliers = new() {
+        energyUseMultiplier = -0.15f,
+    }
+},
+
+new Energy() {
+    name = "Blue Power",
+    tech = 10,
+    size = 30,
+    bank = 4100,
+    regen = 320.83,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Condemned Cage",
+    tech = 10,
+    size = 23,
+    bank = 3400,
+    regen = 399.16,
+    multipliers = new() {
+        rateOfFire = 0.2f,
+    }
+},
+
+new Energy() {
+    name = "Constable Stamina",
+    tech = 10,
+    size = 37,
+    bank = 5000,
+    regen = 385.83,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Entropy Cascade",
+    tech = 10,
+    size = 69,
+    bank = 6600,
+    regen = 285.83,
+    multipliers = new() {
+        energyUseMultiplier = -0.25f,
+    }
+},
+
+new Energy() {
+    name = "Entropy Cascade+",
+    tech = 10,
+    size = 62,
+    bank = 6930,
+    regen = 300.0,
+    multipliers = new() {
+        energyUseMultiplier = -0.25f,
+    }
+},
+
+new Energy() {
+    name = "Gigantic Entropy Cascade",
+    tech = 10,
+    size = 276,
+    bank = 8250,
+    regen = 356.66,
+    multipliers = new() {
+        energyUseMultiplier = -0.25f,
+    }
+},
+
+new Energy() {
+    name = "Hot Goods",
+    tech = 10,
+    size = 6,
+    bank = 2600,
+    regen = 296.66,
+    multipliers = new() {
+        damage = 0.2f,
+        rateOfFire = 0.2f,
+        range = 0.25f,
+    }
+},
+
+new Energy() {
+    name = "Micro Entropy Cascade",
+    tech = 10,
+    size = 35,
+    bank = 5940,
+    regen = 256.66,
+    multipliers = new() {
+        energyUseMultiplier = -0.25f,
+    }
+},
+
+new Energy() {
+    name = "Multi Mythos Energizer",
+    tech = 10,
+    size = 85,
+    bank = 5700,
+    regen = 443.33,
+    multipliers = new() {
+        energyUseMultiplier = -0.05f,
+    }
+},
+
+new Energy() {
+    name = "Mythos Energizer",
+    tech = 10,
+    size = 21,
+    bank = 3200,
+    regen = 368.33,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Nano Entropy Cascade",
+    tech = 10,
+    size = 17,
+    bank = 5610,
+    regen = 242.5,
+    multipliers = new() {
+        energyUseMultiplier = -0.25f,
+    }
+},
+
+new Energy() {
+    name = "Oversized Entropy Cascade",
+    tech = 10,
+    size = 138,
+    bank = 7589,
+    regen = 328.33,
+    multipliers = new() {
+        energyUseMultiplier = -0.25f,
+    }
+},
+
+new Energy() {
+    name = "Paxius Mythos",
+    tech = 10,
+    size = 31,
+    bank = 3600,
+    regen = 411.66,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Acolyte's Fusion Core",
+    tech = 11,
+    size = 25,
+    bank = 4600,
+    regen = 351.66,
+    multipliers = new() {
+        shieldRegen = 0.05f,
+    }
+},
+
+new Energy() {
+    name = "Aratta Hrday'aguru",
+    tech = 11,
+    size = 18,
+    bank = 2900,
+    regen = 314.16,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Faranji Energy 6",
+    tech = 11,
+    size = 46,
+    bank = 6300,
+    regen = 456.66,
+    multipliers = new() {
+        damage = 0.05f,
+    }
+},
+
+new Energy() {
+    name = "Faranji Force 6",
+    tech = 11,
+    size = 49,
+    bank = 6500,
+    regen = 491.66,
+    multipliers = new() {
+        damage = 0.05f,
+    }
+},
+
+new Energy() {
+    name = "Faranji Power 6",
+    tech = 11,
+    size = 52,
+    bank = 6700,
+    regen = 550.0,
+    multipliers = new() {
+        damage = 0.05f,
+    }
+},
+
+new Energy() {
+    name = "Infernal Supercollider",
+    tech = 11,
+    size = 96,
+    bank = 6800,
+    regen = 555.0,
+    multipliers = new() {
+        damage = 0.5f,
+    }
+},
+
+new Energy() {
+    name = "Momma's Furnace",
+    tech = 11,
+    size = 39,
+    bank = 5400,
+    regen = 406.66,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Nuclear Steam Power",
+    tech = 11,
+    size = 38,
+    bank = 4200,
+    regen = 470.83,
+    multipliers = new() {
+        shield = 0.5f,
+    }
+},
+
+new Energy() {
+    name = "Bear Strength",
+    tech = 12,
+    size = 137,
+    bank = 10400,
+    regen = 394.16,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Bule BrightPack",
+    tech = 12,
+    size = 14,
+    bank = 2900,
+    regen = 445.0,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Doomed Box",
+    tech = 12,
+    size = 51,
+    bank = 6700,
+    regen = 454.16,
+    multipliers = new() {
+        damage = 0.1f,
+        rateOfFire = 0.2f,
+    }
+},
+
+new Energy() {
+    name = "Elephant Endurance",
+    tech = 12,
+    size = 90,
+    bank = 6400,
+    regen = 435.83,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Ka' Qur",
+    tech = 12,
+    size = 31,
+    bank = 3800,
+    regen = 384.16,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Leopard Will",
+    tech = 12,
+    size = 33,
+    bank = 4000,
+    regen = 404.16,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Monkey Heart",
+    tech = 12,
+    size = 58,
+    bank = 4700,
+    regen = 472.5,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Restored Alien Heart",
+    tech = 12,
+    size = 23,
+    bank = 3700,
+    regen = 380.0,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Simple Space Troll Technical Tummy",
+    tech = 12,
+    size = 80,
+    bank = 4700,
+    regen = 495.0,
+    multipliers = new() {
+        shieldRegen = 0.1f,
+    }
+},
+
+new Energy() {
+    name = "Tiger Blood",
+    tech = 12,
+    size = 83,
+    bank = 5000,
+    regen = 505.0,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Vazaha Sparkle Array",
+    tech = 12,
+    size = 77,
+    bank = 5800,
+    regen = 668.33,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Vazaha Sparkle Cluster",
+    tech = 12,
+    size = 42,
+    bank = 5100,
+    regen = 515.83,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Vazaha Sparkle Pack",
+    tech = 12,
+    size = 16,
+    bank = 3300,
+    regen = 499.16,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Faranji Energy 7",
+    tech = 13,
+    size = 33,
+    bank = 5400,
+    regen = 517.5,
+    multipliers = new() {
+        damage = 0.05f,
+    }
+},
+
+new Energy() {
+    name = "Faranji Force 7",
+    tech = 13,
+    size = 35,
+    bank = 5600,
+    regen = 556.66,
+    multipliers = new() {
+        damage = 0.05f,
+    }
+},
+
+new Energy() {
+    name = "Faranji Power 7",
+    tech = 13,
+    size = 38,
+    bank = 5800,
+    regen = 623.33,
+    multipliers = new() {
+        damage = 0.05f,
+    }
+},
+
+new Energy() {
+    name = "Gigantic HeBr Pack",
+    tech = 13,
+    size = 672,
+    bank = 25125,
+    regen = 320.83,
+    multipliers = new() {
+        energyUseMultiplier = -0.1f,
+    }
+},
+
+new Energy() {
+    name = "HeBr Pack",
+    tech = 13,
+    size = 168,
+    bank = 20100,
+    regen = 256.66,
+    multipliers = new() {
+        energyUseMultiplier = -0.1f,
+    }
+},
+
+new Energy() {
+    name = "HeBr Pack+",
+    tech = 13,
+    size = 151,
+    bank = 21105,
+    regen = 269.16,
+    multipliers = new() {
+        energyUseMultiplier = -0.1f,
+    }
+},
+
+new Energy() {
+    name = "Micro HeBr Pack",
+    tech = 13,
+    size = 84,
+    bank = 18090,
+    regen = 230.83,
+    multipliers = new() {
+        energyUseMultiplier = -0.1f,
+    }
+},
+
+new Energy() {
+    name = "Nano HeBr Pack",
+    tech = 13,
+    size = 42,
+    bank = 17085,
+    regen = 217.5,
+    multipliers = new() {
+        energyUseMultiplier = -0.1f,
+    }
+},
+
+new Energy() {
+    name = "Oversized HeBr Pack",
+    tech = 13,
+    size = 336,
+    bank = 23115,
+    regen = 295.0,
+    multipliers = new() {
+        energyUseMultiplier = -0.1f,
+    }
+},
+
+new Energy() {
+    name = "Splitting Heavens",
+    tech = 13,
+    size = 36,
+    bank = 4500,
+    regen = 425.83,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Alien Steam Power",
+    tech = 14,
+    size = 99,
+    bank = 9100,
+    regen = 575.0,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Half Point Module",
+    tech = 14,
+    size = 26,
+    bank = 4500,
+    regen = 402.5,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Mzungu Lightning",
+    tech = 14,
+    size = 215,
+    bank = 16600,
+    regen = 558.33,
+    multipliers = new() {
+        energyUseMultiplier = -0.05f,
+        range = 0.1f,
+    }
+},
+
+new Energy() {
+    name = "Mzungu Slam",
+    tech = 14,
+    size = 153,
+    bank = 15700,
+    regen = 528.33,
+    multipliers = new() {
+        energyUseMultiplier = -0.05f,
+        range = 0.1f,
+    }
+},
+
+new Energy() {
+    name = "Mzungu Smash",
+    tech = 14,
+    size = 157,
+    bank = 15700,
+    regen = 596.66,
+    multipliers = new() {
+        energyUseMultiplier = -0.05f,
+        range = 0.1f,
+    }
+},
+
+new Energy() {
+    name = "Paxian Mythos Fire",
+    tech = 14,
+    size = 51,
+    bank = 6300,
+    regen = 620.83,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Primal Bear Strength",
+    tech = 14,
+    size = 181,
+    bank = 14100,
+    regen = 475.0,
+    multipliers = new() {
+        range = 0.04f,
+    }
+},
+
+new Energy() {
+    name = "Primal Elephant Endurance",
+    tech = 14,
+    size = 118,
+    bank = 8700,
+    regen = 525.0,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Primal Leopard Will",
+    tech = 14,
+    size = 42,
+    bank = 5400,
+    regen = 486.66,
+    multipliers = new() {
+        shieldRegen = 0.03f,
+    }
+},
+
+new Energy() {
+    name = "Primal Monkey Heart",
+    tech = 14,
+    size = 75,
+    bank = 6300,
+    regen = 569.16,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Primal Tiger Blood",
+    tech = 14,
+    size = 106,
+    bank = 6700,
+    regen = 608.33,
+    multipliers = new() {
+        shield = 0.05f,
+    }
+},
+
+new Energy() {
+    name = "Aratta Hrdayaguruka",
+    tech = 15,
+    size = 26,
+    bank = 4500,
+    regen = 385.83,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Basil's Energy",
+    tech = 15,
+    size = 34,
+    bank = 4800,
+    regen = 607.5,
+    multipliers = new() {
+        range = 0.2f,
+    }
+},
+
+new Energy() {
+    name = "Bule LightPack",
+    tech = 15,
+    size = 22,
+    bank = 5800,
+    regen = 495.83,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "CeBo Pack",
+    tech = 15,
+    size = 154,
+    bank = 18500,
+    regen = 256.66,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "CeBo Pack+",
+    tech = 15,
+    size = 139,
+    bank = 19425,
+    regen = 269.16,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Face Hugger's Heart",
+    tech = 15,
+    size = 54,
+    bank = 16100,
+    regen = 512.5,
+    multipliers = new() {
+        energyUseMultiplier = -0.25f,
+        damage = 0.1f,
+    }
+},
+
+new Energy() {
+    name = "Gigantic CeBo Pack",
+    tech = 15,
+    size = 616,
+    bank = 23125,
+    regen = 320.83,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Gigantic Ion Justice",
+    tech = 15,
+    size = 148,
+    bank = 6125,
+    regen = 520.83,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Ion Justice",
+    tech = 15,
+    size = 37,
+    bank = 4900,
+    regen = 416.66,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Micro CeBo Pack",
+    tech = 15,
+    size = 77,
+    bank = 16650,
+    regen = 230.83,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Micro Ion Justice",
+    tech = 15,
+    size = 19,
+    bank = 4410,
+    regen = 375.0,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Nano CeBo Pack",
+    tech = 15,
+    size = 39,
+    bank = 15725,
+    regen = 217.5,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Nano Ion Justice",
+    tech = 15,
+    size = 9,
+    bank = 4165,
+    regen = 354.16,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Oversized CeBo Pack",
+    tech = 15,
+    size = 308,
+    bank = 21275,
+    regen = 295.0,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Oversized Ion Justice",
+    tech = 15,
+    size = 74,
+    bank = 5635,
+    regen = 479.16,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Vazaha Discharge Array",
+    tech = 15,
+    size = 70,
+    bank = 10100,
+    regen = 654.16,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Vazaha Discharge Cluster",
+    tech = 15,
+    size = 46,
+    bank = 9300,
+    regen = 534.16,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Vazaha Discharge Pack",
+    tech = 15,
+    size = 29,
+    bank = 8900,
+    regen = 511.66,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Faranji Energy 8",
+    tech = 16,
+    size = 23,
+    bank = 5000,
+    regen = 606.66,
+    multipliers = new() {
+        damage = 0.05f,
+    }
+},
+
+new Energy() {
+    name = "Gigantic Halved Antimatter",
+    tech = 16,
+    size = 208,
+    bank = 13375,
+    regen = 405.0,
+    multipliers = new() {
+        damage = 0.1f,
+    }
+},
+
+new Energy() {
+    name = "Halved Antimatter",
+    tech = 16,
+    size = 52,
+    bank = 10700,
+    regen = 324.16,
+    multipliers = new() {
+        damage = 0.1f,
+    }
+},
+
+new Energy() {
+    name = "Halved Antimatter+",
+    tech = 16,
+    size = 47,
+    bank = 11235,
+    regen = 340.0,
+    multipliers = new() {
+        damage = 0.1f,
+    }
+},
+
+new Energy() {
+    name = "Micro Halved Antimatter",
+    tech = 16,
+    size = 26,
+    bank = 9630,
+    regen = 291.66,
+    multipliers = new() {
+        damage = 0.1f,
+    }
+},
+
+new Energy() {
+    name = "Mzungu Beteri",
+    tech = 16,
+    size = 72,
+    bank = 11000,
+    regen = 600.0,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Nano Halved Antimatter",
+    tech = 16,
+    size = 13,
+    bank = 9095,
+    regen = 275.0,
+    multipliers = new() {
+        damage = 0.1f,
+    }
+},
+
+new Energy() {
+    name = "Oversized Halved Antimatter",
+    tech = 16,
+    size = 104,
+    bank = 12304,
+    regen = 372.5,
+    multipliers = new() {
+        damage = 0.1f,
+    }
+},
+
+new Energy() {
+    name = "Reinvigorated Alien Heart",
+    tech = 16,
+    size = 32,
+    bank = 5700,
+    regen = 461.66,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Space Troll Technical Tummy",
+    tech = 16,
+    size = 115,
+    bank = 7300,
+    regen = 620.0,
+    multipliers = new() {
+        shieldRegen = 0.2f,
+    }
+},
+
+new Energy() {
+    name = "Faranji Force 8",
+    tech = 17,
+    size = 26,
+    bank = 5700,
+    regen = 681.66,
+    multipliers = new() {
+        damage = 0.05f,
+    }
+},
+
+new Energy() {
+    name = "Faranji Power 8",
+    tech = 17,
+    size = 43,
+    bank = 6000,
+    regen = 780.83,
+    multipliers = new() {
+        damage = 0.05f,
+    }
+},
+
+new Energy() {
+    name = "Gigantic Obsidian Ionizer",
+    tech = 17,
+    size = 108,
+    bank = 9125,
+    regen = 704.16,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Gigantic Yallow",
+    tech = 17,
+    size = 216,
+    bank = 9125,
+    regen = 710.0,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Obsidian Ionizer",
+    tech = 17,
+    size = 27,
+    bank = 7300,
+    regen = 563.33,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Oversized Obsidian Ionizer",
+    tech = 17,
+    size = 54,
+    bank = 8395,
+    regen = 647.5,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Oversized Yallow",
+    tech = 17,
+    size = 108,
+    bank = 8395,
+    regen = 653.33,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "UrQa Broken Aku' Qa",
+    tech = 17,
+    size = 12,
+    bank = 6500,
+    regen = 505.83,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Yallow",
+    tech = 17,
+    size = 54,
+    bank = 7300,
+    regen = 568.33,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Bule PhotonPack",
+    tech = 18,
+    size = 27,
+    bank = 7600,
+    regen = 564.16,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Hot Little Candle",
+    tech = 18,
+    size = 69,
+    bank = 10800,
+    regen = 535.83,
+    multipliers = new() {
+        energyUseMultiplier = -0.05f,
+        range = 0.1f,
+    }
+},
+
+new Energy() {
+    name = "Mzungu Rumble",
+    tech = 18,
+    size = 201,
+    bank = 21000,
+    regen = 655.0,
+    multipliers = new() {
+        energyUseMultiplier = -0.05f,
+        range = 0.1f,
+    }
+},
+
+new Energy() {
+    name = "Mzungu Strike",
+    tech = 18,
+    size = 85,
+    bank = 13300,
+    regen = 658.33,
+    multipliers = new() {
+        energyUseMultiplier = -0.05f,
+        range = 0.1f,
+    }
+},
+
+new Energy() {
+    name = "Mzungu Thunder",
+    tech = 18,
+    size = 59,
+    bank = 12300,
+    regen = 607.5,
+    multipliers = new() {
+        energyUseMultiplier = -0.05f,
+        range = 0.1f,
+    }
+},
+
+new Energy() {
+    name = "Pirate's Whisky Generator",
+    tech = 18,
+    size = 307,
+    bank = 10200,
+    regen = 785.0,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Pirate's Whisky Reservoir",
+    tech = 18,
+    size = 273,
+    bank = 32900,
+    regen = 411.66,
+    multipliers = new() {
+        energyUseMultiplier = -0.03f,
+    }
+},
+
+new Energy() {
+    name = "Vampyre Heart",
+    tech = 18,
+    size = 70,
+    bank = 11000,
+    regen = 544.16,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Vazaha Voltage Array",
+    tech = 18,
+    size = 167,
+    bank = 10900,
+    regen = 913.33,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Vazaha Voltage Cluster",
+    tech = 18,
+    size = 67,
+    bank = 9200,
+    regen = 680.83,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Vazaha Voltage Pack",
+    tech = 18,
+    size = 47,
+    bank = 8600,
+    regen = 635.83,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Warrior Energy",
+    tech = 18,
+    size = 103,
+    bank = 37500,
+    regen = 449.16,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Aratta Hrday'alasa",
+    tech = 19,
+    size = 34,
+    bank = 6500,
+    regen = 456.66,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Broodmother's Squeaks",
+    tech = 19,
+    size = 66,
+    bank = 9200,
+    regen = 651.66,
+    multipliers = new() {
+        shield = 0.05f,
+        shieldRegen = -0.03f,
+    }
+},
+
+new Energy() {
+    name = "Crystalline Pulsini",
+    tech = 19,
+    size = 51,
+    bank = 9400,
+    regen = 663.33,
+    multipliers = new() {
+        shield = 0.05f,
+        shieldRegen = 0.05f,
+    }
+},
+
+new Energy() {
+    name = "Faranji Energy 9",
+    tech = 19,
+    size = 28,
+    bank = 6500,
+    regen = 685.83,
+    multipliers = new() {
+        damage = 0.05f,
+    }
+},
+
+new Energy() {
+    name = "Fire of the Gods",
+    tech = 19,
+    size = 46,
+    bank = 8300,
+    regen = 637.5,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Forge of the Gods",
+    tech = 19,
+    size = 173,
+    bank = 11500,
+    regen = 920.83,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Furnace of the Gods",
+    tech = 19,
+    size = 68,
+    bank = 9300,
+    regen = 712.5,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Petroleum Vitality",
+    tech = 19,
+    size = 64,
+    bank = 8700,
+    regen = 669.16,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Thanar's Astral Fire",
+    tech = 19,
+    size = 102,
+    bank = 15800,
+    regen = 814.16,
+    multipliers = new() {
+        energyUseMultiplier = -0.1f,
+    }
+},
+
+new Energy() {
+    name = "Venusian Vitality",
+    tech = 19,
+    size = 62,
+    bank = 8700,
+    regen = 615.83,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Aku' Qa",
+    tech = 20,
+    size = 82,
+    bank = 11700,
+    regen = 790.0,
+    multipliers = new() {
+        energyUseMultiplier = -0.07f,
+    }
+},
+
+new Energy() {
+    name = "Brackish Poseidon Energy",
+    tech = 20,
+    size = 110,
+    bank = 26600,
+    regen = 291.66,
+    multipliers = new() {
+        shieldRegen = 0.15f,
+    }
+},
+
+new Energy() {
+    name = "Capital Crystalline Reserve",
+    tech = 20,
+    size = 150,
+    bank = 54600,
+    regen = 493.33,
+    multipliers = new() {
+        energyUseMultiplier = -0.1f,
+        rateOfFire = 0.05f,
+    }
+},
+
+new Energy() {
+    name = "Crystalline Pulsations",
+    tech = 20,
+    size = 74,
+    bank = 10400,
+    regen = 703.33,
+    multipliers = new() {
+        shield = 0.05f,
+        shieldRegen = 0.05f,
+    }
+},
+
+new Energy() {
+    name = "Crystalline Reserve",
+    tech = 20,
+    size = 114,
+    bank = 42400,
+    regen = 383.33,
+    multipliers = new() {
+        energyUseMultiplier = -0.05f,
+    }
+},
+
+new Energy() {
+    name = "Damaged Hermes Energy",
+    tech = 20,
+    size = 46,
+    bank = 9900,
+    regen = 447.5,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Damaged Pretender Ares Energy",
+    tech = 20,
+    size = 35,
+    bank = 6700,
+    regen = 451.66,
+    multipliers = new() {
+        damage = 0.03f,
+    }
+},
+
+new Energy() {
+    name = "Dark Infernal Battery",
+    tech = 20,
+    size = 130,
+    bank = 12100,
+    regen = 852.5,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Faranji Force 9",
+    tech = 20,
+    size = 31,
+    bank = 7300,
+    regen = 766.66,
+    multipliers = new() {
+        damage = 0.05f,
+    }
+},
+
+new Energy() {
+    name = "Faranji Power 9",
+    tech = 20,
+    size = 73,
+    bank = 8100,
+    regen = 922.5,
+    multipliers = new() {
+        damage = 0.05f,
+    }
+},
+
+new Energy() {
+    name = "Giant Space Alien Heart",
+    tech = 20,
+    size = 78,
+    bank = 25800,
+    regen = 649.16,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Golagoay Vazaha Atomic Pack",
+    tech = 20,
+    size = 232,
+    bank = 18100,
+    regen = 817.5,
+    multipliers = new() {
+        shield = 0.15f,
+        shieldRegen = 0.15f,
+        energyUseMultiplier = -0.05f,
+    }
+},
+
+new Energy() {
+    name = "Kikale Mzungu Outburst",
+    tech = 20,
+    size = 169,
+    bank = 18000,
+    regen = 815.83,
+    multipliers = new() {
+        energyUseMultiplier = -0.05f,
+        range = 0.1f,
+    }
+},
+
+new Energy() {
+    name = "Lion Heart",
+    tech = 20,
+    size = 100,
+    bank = 9500,
+    regen = 640.0,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Mercurian Zeal",
+    tech = 20,
+    size = 69,
+    bank = 9800,
+    regen = 659.16,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Myriad Crystalline Reserve",
+    tech = 20,
+    size = 135,
+    bank = 49000,
+    regen = 536.66,
+    multipliers = new() {
+        energyUseMultiplier = -0.15f,
+    }
+},
+
+new Energy() {
+    name = "Panther Will",
+    tech = 20,
+    size = 30,
+    bank = 8800,
+    regen = 592.5,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Primal Lion Heart",
+    tech = 20,
+    size = 173,
+    bank = 11800,
+    regen = 870.0,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Primal Panther Will",
+    tech = 20,
+    size = 35,
+    bank = 10100,
+    regen = 680.0,
+    multipliers = new() {
+        shield = 0.06f,
+    }
+},
+
+new Energy() {
+    name = "Primal Rhino Endurance",
+    tech = 20,
+    size = 134,
+    bank = 22200,
+    regen = 558.33,
+    multipliers = new() {
+        energyUseMultiplier = -0.05f,
+    }
+},
+
+new Energy() {
+    name = "Primal Zebra Life",
+    tech = 20,
+    size = 76,
+    bank = 10800,
+    regen = 730.83,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Privateer's Whisky Generator",
+    tech = 20,
+    size = 375,
+    bank = 12600,
+    regen = 891.66,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Privateer's Whisky Reservoir",
+    tech = 20,
+    size = 235,
+    bank = 42800,
+    regen = 489.16,
+    multipliers = new() {
+        energyUseMultiplier = -0.07f,
+    }
+},
+
+new Energy() {
+    name = "Quantumum Zeal",
+    tech = 20,
+    size = 71,
+    bank = 9800,
+    regen = 716.66,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Rejuvinated Alien Heart",
+    tech = 20,
+    size = 42,
+    bank = 8000,
+    regen = 542.5,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Rhino Endurance",
+    tech = 20,
+    size = 123,
+    bank = 20400,
+    regen = 514.16,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Shorted Zeus Energy",
+    tech = 20,
+    size = 118,
+    bank = 8100,
+    regen = 593.33,
+    multipliers = new() {
+        energyUseMultiplier = -0.06f,
+    }
+},
+
+new Energy() {
+    name = "Sivar's Purpose",
+    tech = 20,
+    size = 130,
+    bank = 20400,
+    regen = 515.0,
+    multipliers = new() {
+        rateOfFire = 0.2f,
+        range = 0.2f,
+    }
+},
+
+new Energy() {
+    name = "Strontium Energy",
+    tech = 20,
+    size = 77,
+    bank = 10600,
+    regen = 715.0,
+    multipliers = new() {
+        damage = 0.08f,
+    }
+},
+
+new Energy() {
+    name = "Titan Energy",
+    tech = 20,
+    size = 85,
+    bank = 8100,
+    regen = 545.0,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Titan Energy+",
+    tech = 20,
+    size = 77,
+    bank = 8505,
+    regen = 571.66,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Unt Faranji Energy X",
+    tech = 20,
+    size = 49,
+    bank = 7700,
+    regen = 776.66,
+    multipliers = new() {
+        damage = 0.05f,
+    }
+},
+
+new Energy() {
+    name = "Vampyre Black Heart",
+    tech = 20,
+    size = 87,
+    bank = 13700,
+    regen = 671.66,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Zebra Life",
+    tech = 20,
+    size = 66,
+    bank = 9400,
+    regen = 636.66,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Advanced Eucration Flux",
+    tech = 21,
+    size = 49,
+    bank = 15300,
+    regen = 722.5,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Advanced Eucration Fusion",
+    tech = 21,
+    size = 238,
+    bank = 18900,
+    regen = 857.5,
+    multipliers = new() {
+        range = -0.05f,
+    }
+},
+
+new Energy() {
+    name = "Amped Jupiter Energy",
+    tech = 21,
+    size = 441,
+    bank = 15300,
+    regen = 1080.83,
+    multipliers = new() {
+        energyUseMultiplier = -0.08f,
+    }
+},
+
+new Energy() {
+    name = "Amped Zeus Energy",
+    tech = 21,
+    size = 374,
+    bank = 13000,
+    regen = 915.0,
+    multipliers = new() {
+        energyUseMultiplier = -0.06f,
+    }
+},
+
+new Energy() {
+    name = "Bloodstained Ares Energy",
+    tech = 21,
+    size = 60,
+    bank = 11200,
+    regen = 725.83,
+    multipliers = new() {
+        damage = 0.06f,
+    }
+},
+
+new Energy() {
+    name = "Bloodstained Mars Energy",
+    tech = 21,
+    size = 71,
+    bank = 13200,
+    regen = 858.33,
+    multipliers = new() {
+        damage = 0.09f,
+    }
+},
+
+new Energy() {
+    name = "Dark Cage",
+    tech = 21,
+    size = 157,
+    bank = 9700,
+    regen = 934.16,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Dark Doom Battery",
+    tech = 21,
+    size = 148,
+    bank = 24600,
+    regen = 595.83,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Distilled Neptune Energy",
+    tech = 21,
+    size = 68,
+    bank = 48700,
+    regen = 511.66,
+    multipliers = new() {
+        shieldRegen = 0.25f,
+    }
+},
+
+new Energy() {
+    name = "Distilled Poseidon Energy",
+    tech = 21,
+    size = 57,
+    bank = 41200,
+    regen = 433.33,
+    multipliers = new() {
+        shieldRegen = 0.15f,
+    }
+},
+
+new Energy() {
+    name = "Energon Vigor",
+    tech = 21,
+    size = 82,
+    bank = 11100,
+    regen = 847.5,
+    multipliers = new() {
+        energyUseMultiplier = -0.1f,
+    }
+},
+
+new Energy() {
+    name = "Eridium Furnace",
+    tech = 21,
+    size = 69,
+    bank = 15200,
+    regen = 659.16,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Eucration Flux",
+    tech = 21,
+    size = 44,
+    bank = 13700,
+    regen = 648.33,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Eucration Fusion",
+    tech = 21,
+    size = 220,
+    bank = 17500,
+    regen = 794.16,
+    multipliers = new() {
+        range = -0.05f,
+    }
+},
+
+new Energy() {
+    name = "Globular Energy",
+    tech = 21,
+    size = 62,
+    bank = 7500,
+    regen = 756.66,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Heavy Bloodstained Ares Energy",
+    tech = 21,
+    size = 85,
+    bank = 12000,
+    regen = 779.16,
+    multipliers = new() {
+        damage = 0.06f,
+    }
+},
+
+new Energy() {
+    name = "Heavy Bloodstained Mars Energy",
+    tech = 21,
+    size = 103,
+    bank = 14200,
+    regen = 920.83,
+    multipliers = new() {
+        damage = 0.09f,
+    }
+},
+
+new Energy() {
+    name = "Heavy Pretender Ares Energy",
+    tech = 21,
+    size = 83,
+    bank = 11800,
+    regen = 762.5,
+    multipliers = new() {
+        damage = 0.03f,
+    }
+},
+
+new Energy() {
+    name = "Heavy Pretender Mars Energy",
+    tech = 21,
+    size = 99,
+    bank = 13900,
+    regen = 900.83,
+    multipliers = new() {
+        damage = 0.05f,
+    }
+},
+
+new Energy() {
+    name = "Hermes Energy",
+    tech = 21,
+    size = 65,
+    bank = 14100,
+    regen = 610.0,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Hermes Quicksilver Reserve",
+    tech = 21,
+    size = 74,
+    bank = 16000,
+    regen = 695.83,
+    multipliers = new() {
+        energyUseMultiplier = -0.03f,
+    }
+},
+
+new Energy() {
+    name = "Honey Comb Matrix",
+    tech = 21,
+    size = 126,
+    bank = 21000,
+    regen = 507.5,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Hydra Belly",
+    tech = 21,
+    size = 69,
+    bank = 10000,
+    regen = 649.16,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Jupiter Olympios Energy",
+    tech = 21,
+    size = 213,
+    bank = 14700,
+    regen = 1035.83,
+    multipliers = new() {
+        energyUseMultiplier = -0.14f,
+    }
+},
+
+new Energy() {
+    name = "Kidd's Energy Grid",
+    tech = 21,
+    size = 69,
+    bank = 52500,
+    regen = 307.5,
+    multipliers = new() {
+        energyUseMultiplier = -0.17f,
+    }
+},
+
+new Energy() {
+    name = "Mercury Quicksilver Reserve",
+    tech = 21,
+    size = 88,
+    bank = 18900,
+    regen = 822.5,
+    multipliers = new() {
+        energyUseMultiplier = -0.03f,
+    }
+},
+
+new Energy() {
+    name = "Micro Xeno Energy",
+    tech = 21,
+    size = 126,
+    bank = 11400,
+    regen = 768.33,
+    multipliers = new() {
+        damage = 0.1f,
+    }
+},
+
+new Energy() {
+    name = "Nanite Pretender Ares Energy",
+    tech = 21,
+    size = 18,
+    bank = 10700,
+    regen = 693.33,
+    multipliers = new() {
+        damage = 0.03f,
+    }
+},
+
+new Energy() {
+    name = "Nanite Pretender Mars Energy",
+    tech = 21,
+    size = 22,
+    bank = 12600,
+    regen = 819.16,
+    multipliers = new() {
+        damage = 0.05f,
+    }
+},
+
+new Energy() {
+    name = "Neptune Hippios Energy",
+    tech = 21,
+    size = 230,
+    bank = 53700,
+    regen = 565.0,
+    multipliers = new() {
+        shieldRegen = 0.4f,
+    }
+},
+
+new Energy() {
+    name = "Paxian Bloodstone",
+    tech = 21,
+    size = 252,
+    bank = 27400,
+    regen = 661.66,
+    multipliers = new() {
+        energyUseMultiplier = -0.15f,
+        rateOfFire = 0.05f,
+    }
+},
+
+new Energy() {
+    name = "Paxian Bloodstone Reserve",
+    tech = 21,
+    size = 246,
+    bank = 59800,
+    regen = 518.33,
+    multipliers = new() {
+        shield = 0.05f,
+        energyUseMultiplier = -0.12f,
+        rateOfFire = 0.05f,
+    }
+},
+
+new Energy() {
+    name = "Poseidon Energy",
+    tech = 21,
+    size = 166,
+    bank = 40000,
+    regen = 420.0,
+    multipliers = new() {
+        shieldRegen = 0.15f,
+    }
+},
+
+new Energy() {
+    name = "Poseidon Hippios Energy",
+    tech = 21,
+    size = 192,
+    bank = 45500,
+    regen = 477.5,
+    multipliers = new() {
+        shieldRegen = 0.3f,
+    }
+},
+
+new Energy() {
+    name = "Pretender Ares Energy",
+    tech = 21,
+    size = 35,
+    bank = 10100,
+    regen = 656.66,
+    multipliers = new() {
+        damage = 0.03f,
+    }
+},
+
+new Energy() {
+    name = "Red Photon Power Matrix",
+    tech = 21,
+    size = 233,
+    bank = 18400,
+    regen = 903.33,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Scopic Hermes Energy",
+    tech = 21,
+    size = 98,
+    bank = 15900,
+    regen = 692.5,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Scopic Hermes Quicksilver Reserve",
+    tech = 21,
+    size = 174,
+    bank = 18700,
+    regen = 811.66,
+    multipliers = new() {
+        energyUseMultiplier = -0.03f,
+    }
+},
+
+new Energy() {
+    name = "Scopic Mercury Energy",
+    tech = 21,
+    size = 117,
+    bank = 18800,
+    regen = 818.33,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Scopic Mercury Quicksilver Reserve",
+    tech = 21,
+    size = 207,
+    bank = 22100,
+    regen = 959.16,
+    multipliers = new() {
+        energyUseMultiplier = -0.03f,
+    }
+},
+
+new Energy() {
+    name = "Singular Jupiter Energy",
+    tech = 21,
+    size = 65,
+    bank = 12200,
+    regen = 858.33,
+    multipliers = new() {
+        energyUseMultiplier = -0.08f,
+    }
+},
+
+new Energy() {
+    name = "Singular Zeus Energy",
+    tech = 21,
+    size = 55,
+    bank = 10300,
+    regen = 725.83,
+    multipliers = new() {
+        energyUseMultiplier = -0.06f,
+    }
+},
+
+new Energy() {
+    name = "Solarian Vigor",
+    tech = 21,
+    size = 77,
+    bank = 11100,
+    regen = 721.66,
+    multipliers = new() {
+        energyUseMultiplier = -0.1f,
+    }
+},
+
+new Energy() {
+    name = "Surging Neptune Energy",
+    tech = 21,
+    size = 691,
+    bank = 61600,
+    regen = 647.5,
+    multipliers = new() {
+        shieldRegen = 0.25f,
+    }
+},
+
+new Energy() {
+    name = "Surging Neptune Hippios Energy",
+    tech = 21,
+    size = 740,
+    bank = 64800,
+    regen = 681.66,
+    multipliers = new() {
+        shieldRegen = 0.4f,
+    }
+},
+
+new Energy() {
+    name = "Surging Poseidon Energy",
+    tech = 21,
+    size = 577,
+    bank = 52100,
+    regen = 548.33,
+    multipliers = new() {
+        shieldRegen = 0.15f,
+    }
+},
+
+new Energy() {
+    name = "Surging Poseidon Hippios Energy",
+    tech = 21,
+    size = 619,
+    bank = 54900,
+    regen = 576.66,
+    multipliers = new() {
+        shieldRegen = 0.3f,
+    }
+},
+
+new Energy() {
+    name = "Tapered Hermes Energy",
+    tech = 21,
+    size = 42,
+    bank = 13700,
+    regen = 595.83,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Tapered Mercury Energy",
+    tech = 21,
+    size = 54,
+    bank = 17500,
+    regen = 760.83,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Undead Narwhal Energy",
+    tech = 21,
+    size = 178,
+    bank = 12700,
+    regen = 823.33,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Zeus Energy",
+    tech = 21,
+    size = 165,
+    bank = 11500,
+    regen = 811.66,
+    multipliers = new() {
+        energyUseMultiplier = -0.06f,
+    }
+},
+
+new Energy() {
+    name = "Zeus Olympios Energy",
+    tech = 21,
+    size = 189,
+    bank = 13100,
+    regen = 923.33,
+    multipliers = new() {
+        energyUseMultiplier = -0.12f,
+    }
+},
+
+new Energy() {
+    name = "Antu Vrkka",
+    tech = 22,
+    size = 81,
+    bank = 11700,
+    regen = 762.5,
+    multipliers = new() {
+        shieldRegen = 0.05f,
+    }
+},
+
+new Energy() {
+    name = "Antu Vrkkasamvita",
+    tech = 22,
+    size = 91,
+    bank = 12900,
+    regen = 842.5,
+    multipliers = new() {
+        shieldRegen = 0.07f,
+        energyUseMultiplier = -0.06f,
+    }
+},
+
+new Energy() {
+    name = "Ayudhin Bala",
+    tech = 22,
+    size = 62,
+    bank = 7600,
+    regen = 730.83,
+    multipliers = new() {
+        shieldRegen = 0.05f,
+    }
+},
+
+new Energy() {
+    name = "Ayudhin Balakrura",
+    tech = 22,
+    size = 124,
+    bank = 9900,
+    regen = 953.33,
+    multipliers = new() {
+        shieldRegen = 0.07f,
+        damage = 0.04f,
+    }
+},
+
+new Energy() {
+    name = "Bacteria Vat",
+    tech = 22,
+    size = 735,
+    bank = 70000,
+    regen = 428.33,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Cara Hrday'ara",
+    tech = 22,
+    size = 54,
+    bank = 8600,
+    regen = 835.83,
+    multipliers = new() {
+        shieldRegen = 0.07f,
+        rateOfFire = 0.1f,
+    }
+},
+
+new Energy() {
+    name = "Cara Hrdaya",
+    tech = 22,
+    size = 40,
+    bank = 6500,
+    regen = 632.5,
+    multipliers = new() {
+        shieldRegen = 0.05f,
+    }
+},
+
+new Energy() {
+    name = "Dark Ionizer",
+    tech = 22,
+    size = 42,
+    bank = 10900,
+    regen = 768.33,
+    multipliers = new() {
+        energyUseMultiplier = -0.1f,
+        damage = 0.1f,
+        rateOfFire = 0.1f,
+    }
+},
+
+new Energy() {
+    name = "Darkened Power",
+    tech = 22,
+    size = 17,
+    bank = 8200,
+    regen = 761.66,
+    multipliers = new() {
+        damage = 0.08f,
+        range = 0.18f,
+    }
+},
+
+new Energy() {
+    name = "Dhatri Jivika",
+    tech = 22,
+    size = 128,
+    bank = 12200,
+    regen = 795.83,
+    multipliers = new() {
+        shieldRegen = 0.05f,
+    }
+},
+
+new Energy() {
+    name = "Dhatri Jivikadeva",
+    tech = 22,
+    size = 153,
+    bank = 14400,
+    regen = 935.83,
+    multipliers = new() {
+        shieldRegen = 0.07f,
+    }
+},
+
+new Energy() {
+    name = "Essential Kalthi Power",
+    tech = 22,
+    size = 234,
+    bank = 18900,
+    regen = 856.66,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Fission Pack",
+    tech = 22,
+    size = 263,
+    bank = 20800,
+    regen = 980.0,
+    multipliers = new() {
+        energyUseMultiplier = -0.1f,
+    }
+},
+
+new Energy() {
+    name = "Flux Matrix",
+    tech = 22,
+    size = 52,
+    bank = 16300,
+    regen = 738.33,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Fusion Bank",
+    tech = 22,
+    size = 271,
+    bank = 20800,
+    regen = 905.0,
+    multipliers = new() {
+        rateOfFire = 0.25f,
+        range = -0.05f,
+    }
+},
+
+new Energy() {
+    name = "Gargantuan Ion Justice",
+    tech = 22,
+    size = 801,
+    bank = 10000,
+    regen = 930.83,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Gargantuan Obsidian Ionizer",
+    tech = 22,
+    size = 989,
+    bank = 14000,
+    regen = 950.0,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Gargantuan Yallow",
+    tech = 22,
+    size = 804,
+    bank = 9500,
+    regen = 996.66,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Kalthi Power",
+    tech = 22,
+    size = 204,
+    bank = 14900,
+    regen = 928.33,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Lunarian Bank",
+    tech = 22,
+    size = 130,
+    bank = 12600,
+    regen = 786.66,
+    multipliers = new() {
+        range = 0.1f,
+    }
+},
+
+new Energy() {
+    name = "Malfunctioning Kalthi Power",
+    tech = 22,
+    size = 165,
+    bank = 13600,
+    regen = 567.5,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Mythos Furnace",
+    tech = 22,
+    size = 75,
+    bank = 10800,
+    regen = 701.66,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Resilient Generator",
+    tech = 22,
+    size = 32,
+    bank = 7900,
+    regen = 731.66,
+    multipliers = new() {
+        shield = 0.15f,
+        shieldRegen = 0.2f,
+    }
+},
+
+new Energy() {
+    name = "Retributive Dynamo",
+    tech = 22,
+    size = 50,
+    bank = 8100,
+    regen = 749.16,
+    multipliers = new() {
+        rateOfFire = 0.15f,
+    }
+},
+
+new Energy() {
+    name = "Sahvika Vrkka",
+    tech = 22,
+    size = 236,
+    bank = 59200,
+    regen = 471.66,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Sahvitra Hrdaya",
+    tech = 22,
+    size = 87,
+    bank = 14200,
+    regen = 617.5,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Selenite Bank",
+    tech = 22,
+    size = 150,
+    bank = 14400,
+    regen = 896.66,
+    multipliers = new() {
+        range = 0.15f,
+    }
+},
+
+new Energy() {
+    name = "Subhatta Hrdaya",
+    tech = 22,
+    size = 132,
+    bank = 12200,
+    regen = 795.83,
+    multipliers = new() {
+        range = 0.4f,
+    }
+},
+
+new Energy() {
+    name = "Aberrant Power",
+    tech = 23,
+    size = 170,
+    bank = 18400,
+    regen = 739.16,
+    multipliers = new() {
+        shieldRegen = 0.2f,
+    }
+},
+
+new Energy() {
+    name = "Aberrant Vigor",
+    tech = 23,
+    size = 186,
+    bank = 19900,
+    regen = 798.33,
+    multipliers = new() {
+        shieldRegen = 0.3f,
+    }
+},
+
+new Energy() {
+    name = "Celestial Bank",
+    tech = 23,
+    size = 494,
+    bank = 37500,
+    regen = 875.83,
+    multipliers = new() {
+        shield = 0.25f,
+        damage = 0.15f,
+        range = 0.1f,
+    }
+},
+
+new Energy() {
+    name = "Celestial Nova Core",
+    tech = 23,
+    size = 137,
+    bank = 10800,
+    regen = 1091.66,
+    multipliers = new() {
+        energyUseMultiplier = -0.2f,
+    }
+},
+
+new Energy() {
+    name = "Celestial Power Core",
+    tech = 23,
+    size = 248,
+    bank = 20200,
+    regen = 810.0,
+    multipliers = new() {
+        shield = 0.2f,
+        range = 0.1f,
+    }
+},
+
+new Energy() {
+    name = "Celestial Stellar Battery",
+    tech = 23,
+    size = 932,
+    bank = 83000,
+    regen = 489.16,
+    multipliers = new() {
+        rateOfFire = 0.35f,
+    }
+},
+
+new Energy() {
+    name = "Empyreal Blaze Furnace",
+    tech = 23,
+    size = 171,
+    bank = 18400,
+    regen = 803.33,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Empyreal Collider",
+    tech = 23,
+    size = 51,
+    bank = 14800,
+    regen = 595.0,
+    multipliers = new() {
+        damage = 0.2f,
+        rateOfFire = 0.2f,
+    }
+},
+
+new Energy() {
+    name = "Empyreal Inferno Core",
+    tech = 23,
+    size = 192,
+    bank = 19900,
+    regen = 902.5,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Empyreal Radiance Reactor",
+    tech = 23,
+    size = 489,
+    bank = 16700,
+    regen = 1088.33,
+    multipliers = new() {
+        resistances = 0.13f,
+    }
+},
+
+new Energy() {
+    name = "HBT-900 Energy",
+    tech = 23,
+    size = 71,
+    bank = 12000,
+    regen = 782.5,
+    multipliers = new() {
+        shield = 0.2f,
+        damage = 0.2f,
+        range = 0.2f,
+    }
+},
+
+new Energy() {
+    name = "Imperiled Darkened Power",
+    tech = 23,
+    size = 18,
+    bank = 9000,
+    regen = 805.0,
+    multipliers = new() {
+        damage = 0.08f,
+        range = 0.18f,
+    }
+},
+
+new Energy() {
+    name = "Imperiled Fission Pack",
+    tech = 23,
+    size = 285,
+    bank = 22800,
+    regen = 1035.83,
+    multipliers = new() {
+        energyUseMultiplier = -0.1f,
+    }
+},
+
+new Energy() {
+    name = "Imperiled Flux Matrix",
+    tech = 23,
+    size = 57,
+    bank = 18100,
+    regen = 788.33,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Energy() {
+    name = "Imperiled Fusion Bank",
+    tech = 23,
+    size = 295,
+    bank = 22800,
+    regen = 955.83,
+    multipliers = new() {
+        rateOfFire = 0.25f,
+        range = -0.05f,
+    }
+},
+
+new Energy() {
+    name = "Imperiled Resilient Generator",
+    tech = 23,
+    size = 35,
+    bank = 8700,
+    regen = 780.0,
+    multipliers = new() {
+        shield = 0.15f,
+        shieldRegen = 0.2f,
+    }
+},
+
+new Energy() {
+    name = "Imperiled Retributive Dynamo",
+    tech = 23,
+    size = 54,
+    bank = 9000,
+    regen = 799.16,
+    multipliers = new() {
+        rateOfFire = 0.15f,
+    }
+},
+
+new Energy() {
+    name = "Insanity Agitator",
+    tech = 23,
+    size = 819,
+    bank = 31700,
+    regen = 770.0,
+    multipliers = new() {
+        rateOfFire = 0.25f,
+        range = -0.2f,
+    }
+},
+
+new Energy() {
+    name = "Luminous Amplificative Gyrating Generator",
+    tech = 23,
+    size = 150,
+    bank = 12200,
+    regen = 1085.0,
+    multipliers = new() {
+        range = 0.5f,
+    }
+},
+
+new Energy() {
+    name = "Operative's Power",
+    tech = 23,
+    size = 410,
+    bank = 31800,
+    regen = 710.0,
+    multipliers = new() {
+        rateOfFire = 0.25f,
+        resistances = 0.1f,
+    }
+},
+
+new Energy() {
+    name = "QWV-3000 Energy",
+    tech = 23,
+    size = 309,
+    bank = 57000,
+    regen = 457.5,
+    multipliers = new() {
+        energyUseMultiplier = -0.2f,
+    }
+},
+
+new Energy() {
+    name = "Redbeard's Bank",
+    tech = 23,
+    size = 315,
+    bank = 23500,
+    regen = 945.0,
+    multipliers = new() {
+        shield = -0.05f,
+        damage = 0.15f,
+        rateOfFire = 0.2f,
+        hostility = 0.2f,
+    }
+},
+
+new Energy() {
+    name = "Uplifted Charge Cluster",
+    tech = 23,
+    size = 263,
+    bank = 20600,
+    regen = 825.83,
+    multipliers = new() {
+        shieldRegen = 0.3f,
+    }
+},
+
+new Energy() {
+    name = "Wondrous Shifting Scintillating Dynamo",
+    tech = 23,
+    size = 251,
+    bank = 19700,
+    regen = 789.16,
+    multipliers = new() {
+        rateOfFire = 0.2f,
+    }
+},
+
+new Energy() {
+    name = "ZYR-200 Energy",
+    tech = 23,
+    size = 260,
+    bank = 27600,
+    regen = 615.83,
+    multipliers = new() {
+        shield = 0.3f,
+        shieldRegen = 0.3f,
+    }
+},
         };
         public static List<Engine> engines = new() {
-            new() {
-                name = "Placeholder"
-            }
+            new Engine() {
+    name = "Coalfurnace",
+    tech = 0,
+    size = 2,
+    thrust = 2600,
+    turn = 450,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Coalfurnace+",
+    tech = 0,
+    size = 2,
+    thrust = 2730,
+    turn = 472,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Eddison Furnace",
+    tech = 0,
+    size = 4,
+    thrust = 2300,
+    turn = 470,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Eddison Furnace+",
+    tech = 0,
+    size = 4,
+    thrust = 2415,
+    turn = 493,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Gigantic Eddison Furnace",
+    tech = 0,
+    size = 16,
+    thrust = 2875,
+    turn = 587,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Micro Eddison Furnace",
+    tech = 0,
+    size = 2,
+    thrust = 2070,
+    turn = 423,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Oversized Eddison Furnace",
+    tech = 0,
+    size = 8,
+    thrust = 2645,
+    turn = 540,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Benz",
+    tech = 1,
+    size = 12,
+    thrust = 5200,
+    turn = 750,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Benz+",
+    tech = 1,
+    size = 11,
+    thrust = 5460,
+    turn = 787,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Bule Pusher",
+    tech = 1,
+    size = 7,
+    thrust = 4900,
+    turn = 1440,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Gigantic Benz",
+    tech = 1,
+    size = 48,
+    thrust = 6500,
+    turn = 937,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Micro Benz",
+    tech = 1,
+    size = 6,
+    thrust = 4680,
+    turn = 675,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Old Lady Furnace",
+    tech = 1,
+    size = 7,
+    thrust = 3800,
+    turn = 850,
+    multipliers = new() {
+        energyRegen = 0.05f,
+    }
+},
+
+new Engine() {
+    name = "Oversized Benz",
+    tech = 1,
+    size = 24,
+    thrust = 5980,
+    turn = 862,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "StarFeather",
+    tech = 1,
+    size = 2,
+    thrust = 2200,
+    turn = 470,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "StarFeather+",
+    tech = 1,
+    size = 2,
+    thrust = 2310,
+    turn = 493,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Bule Propeller",
+    tech = 2,
+    size = 17,
+    thrust = 4900,
+    turn = 1100,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Cadet Zoomer",
+    tech = 2,
+    size = 11,
+    thrust = 4800,
+    turn = 1260,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Enzyme Thrust",
+    tech = 2,
+    size = 13,
+    thrust = 5500,
+    turn = 1210,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Enzyme Thrust+",
+    tech = 2,
+    size = 12,
+    thrust = 5775,
+    turn = 1270,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Ganglinite Push Alpha",
+    tech = 2,
+    size = 6,
+    thrust = 5100,
+    turn = 1100,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Gigantic Enzyme Thrust",
+    tech = 2,
+    size = 52,
+    thrust = 6875,
+    turn = 1512,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Jelly's Tentacle",
+    tech = 2,
+    size = 13,
+    thrust = 5600,
+    turn = 1160,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Micro Enzyme Thrust",
+    tech = 2,
+    size = 7,
+    thrust = 4950,
+    turn = 1089,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Mzungu Pusher",
+    tech = 2,
+    size = 17,
+    thrust = 7600,
+    turn = 840,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Oversized Enzyme Thrust",
+    tech = 2,
+    size = 26,
+    thrust = 6324,
+    turn = 1391,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Slimebottle's Pusher",
+    tech = 2,
+    size = 6,
+    thrust = 5100,
+    turn = 1100,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Bule Rusher",
+    tech = 3,
+    size = 25,
+    thrust = 5600,
+    turn = 1560,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Crippled Glissom",
+    tech = 3,
+    size = 6,
+    thrust = 3400,
+    turn = 920,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Gigantic Glissom",
+    tech = 3,
+    size = 32,
+    thrust = 5750,
+    turn = 1537,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Glissom",
+    tech = 3,
+    size = 8,
+    thrust = 4600,
+    turn = 1230,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Glissom+",
+    tech = 3,
+    size = 7,
+    thrust = 4830,
+    turn = 1291,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Hermit Power",
+    tech = 3,
+    size = 16,
+    thrust = 7000,
+    turn = 1420,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Icy Thrust",
+    tech = 3,
+    size = 17,
+    thrust = 7300,
+    turn = 740,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Micro Glissom",
+    tech = 3,
+    size = 4,
+    thrust = 4140,
+    turn = 1107,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Mythos Power",
+    tech = 3,
+    size = 28,
+    thrust = 8200,
+    turn = 1570,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Nuclear Thruster",
+    tech = 3,
+    size = 217,
+    thrust = 30900,
+    turn = 3620,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Oversized Glissom",
+    tech = 3,
+    size = 16,
+    thrust = 5290,
+    turn = 1414,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Paired Drive",
+    tech = 3,
+    size = 109,
+    thrust = 15400,
+    turn = 7240,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Starburst Engine",
+    tech = 3,
+    size = 24,
+    thrust = 7100,
+    turn = 990,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Vazaha Blastoff",
+    tech = 3,
+    size = 7,
+    thrust = 12000,
+    turn = 580,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Aqua Advance",
+    tech = 4,
+    size = 38,
+    thrust = 8000,
+    turn = 1010,
+    multipliers = new() {
+        shield = 0.05f,
+        energy = 0.05f,
+    }
+},
+
+new Engine() {
+    name = "Arrow Zest",
+    tech = 4,
+    size = 19,
+    thrust = 8200,
+    turn = 830,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Arrow Zest+",
+    tech = 4,
+    size = 17,
+    thrust = 8610,
+    turn = 871,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Gigantic Arrow Zest",
+    tech = 4,
+    size = 76,
+    thrust = 10250,
+    turn = 1037,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Lunar Propeller",
+    tech = 4,
+    size = 21,
+    thrust = 9400,
+    turn = 850,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Micro Arrow Zest",
+    tech = 4,
+    size = 10,
+    thrust = 7380,
+    turn = 747,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Oversized Arrow Zest",
+    tech = 4,
+    size = 38,
+    thrust = 9430,
+    turn = 954,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Stealth Mobilizer",
+    tech = 4,
+    size = 7,
+    thrust = 3100,
+    turn = 530,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Stealth Mobilizer+",
+    tech = 4,
+    size = 6,
+    thrust = 3255,
+    turn = 556,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Straight Thrust",
+    tech = 4,
+    size = 12,
+    thrust = 20100,
+    turn = 480,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Vazaha Slipstream",
+    tech = 4,
+    size = 5,
+    thrust = 8300,
+    turn = 880,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Blue Engine",
+    tech = 5,
+    size = 13,
+    thrust = 5800,
+    turn = 2250,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Bule Puller",
+    tech = 5,
+    size = 39,
+    thrust = 4400,
+    turn = 850,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Bule Shover",
+    tech = 5,
+    size = 21,
+    thrust = 9200,
+    turn = 2220,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Combat Engine I",
+    tech = 5,
+    size = 21,
+    thrust = 6200,
+    turn = 2440,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Combat Engine I+",
+    tech = 5,
+    size = 19,
+    thrust = 6510,
+    turn = 2562,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Fine Tuned Blue Engine",
+    tech = 5,
+    size = 57,
+    thrust = 6300,
+    turn = 2460,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Gigantic Combat Engine I",
+    tech = 5,
+    size = 84,
+    thrust = 7750,
+    turn = 3050,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Glacial Thrust",
+    tech = 5,
+    size = 88,
+    thrust = 9900,
+    turn = 1250,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Micro Combat Engine I",
+    tech = 5,
+    size = 11,
+    thrust = 5580,
+    turn = 2196,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Oversized Combat Engine I",
+    tech = 5,
+    size = 42,
+    thrust = 7130,
+    turn = 2806,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "String Displacer",
+    tech = 5,
+    size = 18,
+    thrust = 8000,
+    turn = 1640,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "String Displacer+",
+    tech = 5,
+    size = 16,
+    thrust = 8400,
+    turn = 1722,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Trader's Propulsion",
+    tech = 5,
+    size = 58,
+    thrust = 13000,
+    turn = 4960,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Bule Impulsor",
+    tech = 6,
+    size = 41,
+    thrust = 9100,
+    turn = 1990,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Combat Engine II",
+    tech = 6,
+    size = 23,
+    thrust = 6900,
+    turn = 2660,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Combat Engine II+",
+    tech = 6,
+    size = 21,
+    thrust = 7245,
+    turn = 2793,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Fine Tuned Voltage Thruster",
+    tech = 6,
+    size = 48,
+    thrust = 8300,
+    turn = 1630,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Gigantic Combat Engine II",
+    tech = 6,
+    size = 92,
+    thrust = 8625,
+    turn = 3325,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Micro Combat Engine II",
+    tech = 6,
+    size = 12,
+    thrust = 6210,
+    turn = 2394,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Oversized Combat Engine II",
+    tech = 6,
+    size = 46,
+    thrust = 7934,
+    turn = 3058,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Swabbies Oar",
+    tech = 6,
+    size = 58,
+    thrust = 8900,
+    turn = 2320,
+    multipliers = new() {
+        energyRegen = 0.05f,
+    }
+},
+
+new Engine() {
+    name = "Voltage Thruster",
+    tech = 6,
+    size = 4,
+    thrust = 6900,
+    turn = 1340,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Bule Impetuor",
+    tech = 7,
+    size = 46,
+    thrust = 10400,
+    turn = 2580,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Gigantic Particle Churn",
+    tech = 7,
+    size = 112,
+    thrust = 10500,
+    turn = 2212,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Micro Particle Churn",
+    tech = 7,
+    size = 14,
+    thrust = 7560,
+    turn = 1593,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Mzungu Mobilizer",
+    tech = 7,
+    size = 48,
+    thrust = 8100,
+    turn = 1500,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Oversized Particle Churn",
+    tech = 7,
+    size = 56,
+    thrust = 9660,
+    turn = 2035,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Particle Churn",
+    tech = 7,
+    size = 28,
+    thrust = 8400,
+    turn = 1770,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Particle Churn+",
+    tech = 7,
+    size = 25,
+    thrust = 8820,
+    turn = 1858,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Plasma Pusher",
+    tech = 7,
+    size = 325,
+    thrust = 46300,
+    turn = 5430,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Subspace Manuvering Thrusters",
+    tech = 7,
+    size = 15,
+    thrust = 11100,
+    turn = 1740,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Buccaneer's Topsail",
+    tech = 8,
+    size = 152,
+    thrust = 13700,
+    turn = 2740,
+    multipliers = new() {
+        energyRegen = 0.1f,
+        energyUseMultiplier = -0.05f,
+    }
+},
+
+new Engine() {
+    name = "Fine Tuned Infernal Thruster",
+    tech = 8,
+    size = 195,
+    thrust = 16400,
+    turn = 1690,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Gigantic Winsblatt",
+    tech = 8,
+    size = 132,
+    thrust = 12500,
+    turn = 2200,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Infernal Thruster",
+    tech = 8,
+    size = 149,
+    thrust = 14300,
+    turn = 1470,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Micro Winsblatt",
+    tech = 8,
+    size = 17,
+    thrust = 9000,
+    turn = 1584,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Mythic Power",
+    tech = 8,
+    size = 41,
+    thrust = 12300,
+    turn = 2360,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Oversized Winsblatt",
+    tech = 8,
+    size = 66,
+    thrust = 11499,
+    turn = 2023,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Strontium Starter Engine",
+    tech = 8,
+    size = 150,
+    thrust = 10200,
+    turn = 1600,
+    multipliers = new() {
+        energyUseMultiplier = -0.1f,
+    }
+},
+
+new Engine() {
+    name = "Twin Drive",
+    tech = 8,
+    size = 176,
+    thrust = 25100,
+    turn = 11770,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Winsblatt",
+    tech = 8,
+    size = 33,
+    thrust = 10000,
+    turn = 1760,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Winsblatt+",
+    tech = 8,
+    size = 30,
+    thrust = 10500,
+    turn = 1848,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Bile Displacer",
+    tech = 9,
+    size = 34,
+    thrust = 10100,
+    turn = 1990,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Bule Real Keeper",
+    tech = 9,
+    size = 34,
+    thrust = 15400,
+    turn = 2610,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Fine Tuned Bile Displacer",
+    tech = 9,
+    size = 81,
+    thrust = 11600,
+    turn = 2290,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Bule Blitzer",
+    tech = 10,
+    size = 143,
+    thrust = 14200,
+    turn = 2400,
+    multipliers = new() {
+        rateOfFire = 0.2f,
+    }
+},
+
+new Engine() {
+    name = "Cloud Flow",
+    tech = 10,
+    size = 81,
+    thrust = 24400,
+    turn = 3810,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Cloud Flow+",
+    tech = 10,
+    size = 73,
+    thrust = 25620,
+    turn = 4000,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Condemned Thruster",
+    tech = 10,
+    size = 103,
+    thrust = 24200,
+    turn = 2500,
+    multipliers = new() {
+        shield = 0.2f,
+    }
+},
+
+new Engine() {
+    name = "Constable Mount",
+    tech = 10,
+    size = 47,
+    thrust = 14100,
+    turn = 2180,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Cute Drive",
+    tech = 10,
+    size = 12,
+    thrust = 10500,
+    turn = 2610,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Fine Tuned Cute Drive",
+    tech = 10,
+    size = 71,
+    thrust = 11400,
+    turn = 2850,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Gigantic Cloud Flow",
+    tech = 10,
+    size = 324,
+    thrust = 30500,
+    turn = 4762,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Micro Cloud Flow",
+    tech = 10,
+    size = 41,
+    thrust = 21960,
+    turn = 3429,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Nikqo Qa",
+    tech = 10,
+    size = 131,
+    thrust = 18700,
+    turn = 2340,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Oversized Cloud Flow",
+    tech = 10,
+    size = 162,
+    thrust = 28059,
+    turn = 4381,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Plasma Thruster",
+    tech = 10,
+    size = 406,
+    thrust = 57900,
+    turn = 6790,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Acolyte's Thruster",
+    tech = 11,
+    size = 20,
+    thrust = 14800,
+    turn = 2320,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Bule Momentumer",
+    tech = 11,
+    size = 142,
+    thrust = 53900,
+    turn = 12060,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Nikqo Vazuk",
+    tech = 11,
+    size = 14,
+    thrust = 15400,
+    turn = 2510,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Vazaha Space Blue",
+    tech = 11,
+    size = 55,
+    thrust = 30900,
+    turn = 6840,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Bear Force",
+    tech = 12,
+    size = 118,
+    thrust = 33600,
+    turn = 6300,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Doomed Engine",
+    tech = 12,
+    size = 228,
+    thrust = 31300,
+    turn = 2890,
+    multipliers = new() {
+        shield = 0.2f,
+        energyRegen = 0.15f,
+    }
+},
+
+new Engine() {
+    name = "Elephant Charge",
+    tech = 12,
+    size = 66,
+    thrust = 18700,
+    turn = 3650,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Fine Tuned Striped Emphasis+",
+    tech = 12,
+    size = 114,
+    thrust = 21200,
+    turn = 4280,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Gigantic Striped Emphasis",
+    tech = 12,
+    size = 200,
+    thrust = 35250,
+    turn = 7037,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Leopard Prowl",
+    tech = 12,
+    size = 21,
+    thrust = 7100,
+    turn = 1740,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Micro Striped Emphasis",
+    tech = 12,
+    size = 25,
+    thrust = 25380,
+    turn = 5067,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Monkey Twirl",
+    tech = 12,
+    size = 33,
+    thrust = 9800,
+    turn = 2760,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Oversized Striped Emphasis",
+    tech = 12,
+    size = 100,
+    thrust = 32429,
+    turn = 6474,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Striped Emphasis",
+    tech = 12,
+    size = 50,
+    thrust = 28200,
+    turn = 5630,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Striped Emphasis+",
+    tech = 12,
+    size = 45,
+    thrust = 29610,
+    turn = 5911,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Tiger Thruster",
+    tech = 12,
+    size = 65,
+    thrust = 19600,
+    turn = 2150,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Archaic Knight Engine",
+    tech = 13,
+    size = 17,
+    thrust = 36700,
+    turn = 6900,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Bule Stroller",
+    tech = 13,
+    size = 46,
+    thrust = 25900,
+    turn = 4030,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Doomed Thruster",
+    tech = 13,
+    size = 46,
+    thrust = 25900,
+    turn = 2840,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Fine Tuned Doomed Thruster",
+    tech = 13,
+    size = 107,
+    thrust = 28200,
+    turn = 3090,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Fine Tuned Quiet Thrust",
+    tech = 13,
+    size = 87,
+    thrust = 6600,
+    turn = 1220,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Quiet Thrust",
+    tech = 13,
+    size = 28,
+    thrust = 6200,
+    turn = 1140,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Bule Booster",
+    tech = 14,
+    size = 68,
+    thrust = 25600,
+    turn = 3980,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Dime Motion",
+    tech = 14,
+    size = 27,
+    thrust = 10200,
+    turn = 6390,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Dime Motion+",
+    tech = 14,
+    size = 24,
+    thrust = 10710,
+    turn = 6709,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Gigantic Dime Motion",
+    tech = 14,
+    size = 108,
+    thrust = 12750,
+    turn = 7987,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Micro Dime Motion",
+    tech = 14,
+    size = 14,
+    thrust = 9180,
+    turn = 5751,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Oversized Dime Motion",
+    tech = 14,
+    size = 54,
+    thrust = 11730,
+    turn = 7348,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Primal Bear Force",
+    tech = 14,
+    size = 145,
+    thrust = 36700,
+    turn = 7190,
+    multipliers = new() {
+        shield = 0.04f,
+        energy = 0.04f,
+    }
+},
+
+new Engine() {
+    name = "Primal Elephant Charge",
+    tech = 14,
+    size = 94,
+    thrust = 20900,
+    turn = 4080,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Primal Leopard Prowl",
+    tech = 14,
+    size = 44,
+    thrust = 8000,
+    turn = 1940,
+    multipliers = new() {
+        shieldRegen = 0.04f,
+    }
+},
+
+new Engine() {
+    name = "Primal Monkey Twirl",
+    tech = 14,
+    size = 41,
+    thrust = 10900,
+    turn = 3090,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Primal Tiger Thruster",
+    tech = 14,
+    size = 85,
+    thrust = 21900,
+    turn = 2410,
+    multipliers = new() {
+        energyUseMultiplier = -0.02f,
+    }
+},
+
+new Engine() {
+    name = "Slimeberg Slimer",
+    tech = 14,
+    size = 95,
+    thrust = 36000,
+    turn = 5630,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Zombie Rat Tail",
+    tech = 14,
+    size = 27,
+    thrust = 20300,
+    turn = 4700,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Bule Upshoter",
+    tech = 15,
+    size = 151,
+    thrust = 42800,
+    turn = 8830,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Chemical Reactant",
+    tech = 15,
+    size = 245,
+    thrust = 45400,
+    turn = 7110,
+    multipliers = new() {
+        shieldRegen = 0.1f,
+        energyRegen = 0.1f,
+    }
+},
+
+new Engine() {
+    name = "Face Hugger Legs",
+    tech = 15,
+    size = 47,
+    thrust = 26800,
+    turn = 4770,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Fine Tuned Purgatory Thrust",
+    tech = 15,
+    size = 134,
+    thrust = 9300,
+    turn = 1850,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Photon Radiation Emitter",
+    tech = 15,
+    size = 44,
+    thrust = 24900,
+    turn = 2920,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Prime Force Drive",
+    tech = 15,
+    size = 605,
+    thrust = 86300,
+    turn = 8100,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Purgatory Thrust",
+    tech = 15,
+    size = 57,
+    thrust = 8600,
+    turn = 1700,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Rear-Mounted Dihydrogenic Monoxide Stream",
+    tech = 15,
+    size = 426,
+    thrust = 60800,
+    turn = 5700,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Strontium Engine",
+    tech = 15,
+    size = 183,
+    thrust = 15700,
+    turn = 2470,
+    multipliers = new() {
+        transferencePower = 0.1f,
+        transferenceEfficiency = 0.1f,
+    }
+},
+
+new Engine() {
+    name = "UrQa KoQuii Vazuk",
+    tech = 15,
+    size = 10,
+    thrust = 9000,
+    turn = 1640,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Wave Particle Emitter",
+    tech = 15,
+    size = 128,
+    thrust = 36300,
+    turn = 2840,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Archaic Knight Engine II",
+    tech = 16,
+    size = 19,
+    thrust = 42900,
+    turn = 8050,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Mzungu Flying Contrast",
+    tech = 16,
+    size = 61,
+    thrust = 34600,
+    turn = 4110,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Atomic Thrust",
+    tech = 17,
+    size = 40,
+    thrust = 22600,
+    turn = 3540,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Bule Magnetoplasmadynamic Thruster",
+    tech = 17,
+    size = 57,
+    thrust = 32200,
+    turn = 4840,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Fine Tuned Fission Thrust",
+    tech = 17,
+    size = 136,
+    thrust = 35900,
+    turn = 3280,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Fine Tuned Moral Emphasis",
+    tech = 17,
+    size = 130,
+    thrust = 13100,
+    turn = 2300,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Fission Thrust",
+    tech = 17,
+    size = 58,
+    thrust = 33100,
+    turn = 3020,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Flower Power",
+    tech = 17,
+    size = 59,
+    thrust = 22200,
+    turn = 2900,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Fusion Thrust",
+    tech = 17,
+    size = 42,
+    thrust = 23700,
+    turn = 14850,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Moral Emphasis",
+    tech = 17,
+    size = 53,
+    thrust = 12000,
+    turn = 2120,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Nuclear Thrust",
+    tech = 17,
+    size = 605,
+    thrust = 86400,
+    turn = 13500,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Universal Expansion Engine",
+    tech = 17,
+    size = 727,
+    thrust = 52800,
+    turn = 8250,
+    multipliers = new() {
+        energyUseMultiplier = 0.2f,
+        damage = 0.2f,
+    }
+},
+
+new Engine() {
+    name = "Vampyre Engine",
+    tech = 17,
+    size = 76,
+    thrust = 12100,
+    turn = 1900,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Archaic Knight Engine III",
+    tech = 18,
+    size = 21,
+    thrust = 47000,
+    turn = 8820,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Bule Blackness",
+    tech = 18,
+    size = 56,
+    thrust = 19100,
+    turn = 3200,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Bule Magnetoplasmadynamic Propulsion",
+    tech = 18,
+    size = 60,
+    thrust = 33700,
+    turn = 5060,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Damned Thruster",
+    tech = 18,
+    size = 114,
+    thrust = 32300,
+    turn = 4270,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Fine Tuned Infinite Improbability Drive",
+    tech = 18,
+    size = 369,
+    thrust = 42200,
+    turn = 4250,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Fishy Engine",
+    tech = 18,
+    size = 66,
+    thrust = 22300,
+    turn = 6740,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Foresail",
+    tech = 18,
+    size = 98,
+    thrust = 34200,
+    turn = 2670,
+    multipliers = new() {
+        range = 0.02f,
+    }
+},
+
+new Engine() {
+    name = "Herbal Power",
+    tech = 18,
+    size = 95,
+    thrust = 26900,
+    turn = 3670,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Infinite Improbability Drive",
+    tech = 18,
+    size = 274,
+    thrust = 39000,
+    turn = 3930,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Mizzensail",
+    tech = 18,
+    size = 132,
+    thrust = 17700,
+    turn = 5540,
+    multipliers = new() {
+        range = 0.02f,
+    }
+},
+
+new Engine() {
+    name = "Oversized Fission Thrust",
+    tech = 18,
+    size = 96,
+    thrust = 36400,
+    turn = 3320,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Oversized Moral Emphasis",
+    tech = 18,
+    size = 74,
+    thrust = 16700,
+    turn = 3060,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Terror",
+    tech = 18,
+    size = 38,
+    thrust = 17200,
+    turn = 2300,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Bule Abadi Darkness",
+    tech = 19,
+    size = 73,
+    thrust = 12600,
+    turn = 2360,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Bule Magnetoplasmadynamic Force",
+    tech = 19,
+    size = 153,
+    thrust = 48800,
+    turn = 9750,
+    multipliers = new() {
+        energyUseMultiplier = -0.1f,
+    }
+},
+
+new Engine() {
+    name = "Fine Tuned Grape Influence",
+    tech = 19,
+    size = 95,
+    thrust = 25100,
+    turn = 4110,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Fine Tuned Venusian Motor",
+    tech = 19,
+    size = 120,
+    thrust = 21200,
+    turn = 4230,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Flaming Snowplow",
+    tech = 19,
+    size = 57,
+    thrust = 32500,
+    turn = 4320,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Fore Topsail",
+    tech = 19,
+    size = 132,
+    thrust = 44300,
+    turn = 2770,
+    multipliers = new() {
+        range = 0.04f,
+    }
+},
+
+new Engine() {
+    name = "Gigantic Fission Thrust",
+    tech = 19,
+    size = 239,
+    thrust = 68100,
+    turn = 5120,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Gigantic Moral Emphasis",
+    tech = 19,
+    size = 179,
+    thrust = 20300,
+    turn = 4450,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Grape Influence",
+    tech = 19,
+    size = 21,
+    thrust = 23100,
+    turn = 3780,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Gyroscopic Thrusters",
+    tech = 19,
+    size = 353,
+    thrust = 28800,
+    turn = 18000,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Main Topsail",
+    tech = 19,
+    size = 115,
+    thrust = 28500,
+    turn = 4460,
+    multipliers = new() {
+        range = 0.04f,
+    }
+},
+
+new Engine() {
+    name = "Particle Stream",
+    tech = 19,
+    size = 578,
+    thrust = 77100,
+    turn = 6030,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Plant Power",
+    tech = 19,
+    size = 251,
+    thrust = 35700,
+    turn = 3960,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Quantum Field Theory",
+    tech = 19,
+    size = 396,
+    thrust = 56500,
+    turn = 8840,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Vacuum Thruster",
+    tech = 19,
+    size = 353,
+    thrust = 28800,
+    turn = 4500,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Venusian Motor",
+    tech = 19,
+    size = 42,
+    thrust = 18900,
+    turn = 3760,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Blue Photon Capital Engine",
+    tech = 20,
+    size = 303,
+    thrust = 69100,
+    turn = 16210,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Brackish Poseidon Engine",
+    tech = 20,
+    size = 38,
+    thrust = 12700,
+    turn = 3980,
+    multipliers = new() {
+        energy = 0.15f,
+    }
+},
+
+new Engine() {
+    name = "Bunny Legs",
+    tech = 20,
+    size = 44,
+    thrust = 20000,
+    turn = 3130,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Capital Engine",
+    tech = 20,
+    size = 36,
+    thrust = 81100,
+    turn = 17110,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Cold Fusion Thrust",
+    tech = 20,
+    size = 368,
+    thrust = 30000,
+    turn = 18750,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Damaged Hermes Engine",
+    tech = 20,
+    size = 31,
+    thrust = 10500,
+    turn = 1650,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Dark Thruster",
+    tech = 20,
+    size = 84,
+    thrust = 32900,
+    turn = 9770,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Fine Tuned Mercurian Ramjet",
+    tech = 20,
+    size = 149,
+    thrust = 34600,
+    turn = 5140,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Fine Tuned Qua Vazuk",
+    tech = 20,
+    size = 123,
+    thrust = 15700,
+    turn = 2620,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Fine Tuned Titan Engine+",
+    tech = 20,
+    size = 165,
+    thrust = 29100,
+    turn = 6760,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Fore Skysail",
+    tech = 20,
+    size = 201,
+    thrust = 64800,
+    turn = 3040,
+    multipliers = new() {
+        range = 0.08f,
+    }
+},
+
+new Engine() {
+    name = "Giant Space Alien Legs",
+    tech = 20,
+    size = 180,
+    thrust = 38100,
+    turn = 4470,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Knackered Ares War Horses",
+    tech = 20,
+    size = 49,
+    thrust = 17300,
+    turn = 2710,
+    multipliers = new() {
+        damage = 0.03f,
+    }
+},
+
+new Engine() {
+    name = "Lion Thruster",
+    tech = 20,
+    size = 109,
+    thrust = 41100,
+    turn = 8900,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Lorentz Force Accelerator",
+    tech = 20,
+    size = 127,
+    thrust = 36100,
+    turn = 5640,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Main Skysail",
+    tech = 20,
+    size = 157,
+    thrust = 36100,
+    turn = 5640,
+    multipliers = new() {
+        range = 0.08f,
+    }
+},
+
+new Engine() {
+    name = "Mercurian Ramjet",
+    tech = 20,
+    size = 57,
+    thrust = 32000,
+    turn = 4760,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Mizzen Skysail",
+    tech = 20,
+    size = 179,
+    thrust = 21200,
+    turn = 9960,
+    multipliers = new() {
+        range = 0.08f,
+    }
+},
+
+new Engine() {
+    name = "Nyan Power",
+    tech = 20,
+    size = 222,
+    thrust = 126300,
+    turn = 27260,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Panther Prowl",
+    tech = 20,
+    size = 20,
+    thrust = 13000,
+    turn = 3160,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Paxian Thruster",
+    tech = 20,
+    size = 111,
+    thrust = 81100,
+    turn = 17110,
+    multipliers = new() {
+        energyRegen = 0.1f,
+    }
+},
+
+new Engine() {
+    name = "Primal Lion Thruster",
+    tech = 20,
+    size = 140,
+    thrust = 47100,
+    turn = 9180,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Primal Panther Prowl",
+    tech = 20,
+    size = 34,
+    thrust = 14100,
+    turn = 3440,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Primal Rhino Charge",
+    tech = 20,
+    size = 420,
+    thrust = 83400,
+    turn = 18000,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Primal Zebra Muscles",
+    tech = 20,
+    size = 197,
+    thrust = 26400,
+    turn = 7740,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Pulsed Plasma Thruster",
+    tech = 20,
+    size = 46,
+    thrust = 25700,
+    turn = 4020,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Qua Vazuk",
+    tech = 20,
+    size = 32,
+    thrust = 14500,
+    turn = 2410,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Quantum Vacuum Hydro Thruster",
+    tech = 20,
+    size = 477,
+    thrust = 68000,
+    turn = 7970,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Rhino Charge",
+    tech = 20,
+    size = 257,
+    thrust = 73300,
+    turn = 17340,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Shorted Zeus Engine",
+    tech = 20,
+    size = 148,
+    thrust = 31400,
+    turn = 7370,
+    multipliers = new() {
+        energyRegen = 0.05f,
+    }
+},
+
+new Engine() {
+    name = "The Emperor's Propulsor",
+    tech = 20,
+    size = 108,
+    thrust = 28200,
+    turn = 7070,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Thrust in Shadows",
+    tech = 20,
+    size = 74,
+    thrust = 33400,
+    turn = 8250,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Titan Engine",
+    tech = 20,
+    size = 59,
+    thrust = 22300,
+    turn = 5180,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Titan Engine+",
+    tech = 20,
+    size = 53,
+    thrust = 23415,
+    turn = 5439,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Unholy Lion Thruster",
+    tech = 20,
+    size = 154,
+    thrust = 44200,
+    turn = 9780,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "UrQa Qi Vazuk",
+    tech = 20,
+    size = 40,
+    thrust = 9000,
+    turn = 2820,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Zaphragi Capital Engine",
+    tech = 20,
+    size = 651,
+    thrust = 92900,
+    turn = 19600,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Zebra Muscles",
+    tech = 20,
+    size = 62,
+    thrust = 23400,
+    turn = 7390,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Amped Jupiter Olympios Thruster",
+    tech = 21,
+    size = 777,
+    thrust = 100100,
+    turn = 22700,
+    multipliers = new() {
+        energyRegen = 0.1f,
+    }
+},
+
+new Engine() {
+    name = "Amped Jupiter Thruster",
+    tech = 21,
+    size = 382,
+    thrust = 98200,
+    turn = 22260,
+    multipliers = new() {
+        energyRegen = 0.05f,
+    }
+},
+
+new Engine() {
+    name = "Amped Zeus Engine",
+    tech = 21,
+    size = 329,
+    thrust = 83100,
+    turn = 18840,
+    multipliers = new() {
+        energyRegen = 0.05f,
+    }
+},
+
+new Engine() {
+    name = "Amped Zeus Olympios Engine",
+    tech = 21,
+    size = 669,
+    thrust = 84700,
+    turn = 19210,
+    multipliers = new() {
+        energyRegen = 0.1f,
+    }
+},
+
+new Engine() {
+    name = "Ares Black Stallions",
+    tech = 21,
+    size = 148,
+    thrust = 26100,
+    turn = 4490,
+    multipliers = new() {
+        damage = 0.06f,
+    }
+},
+
+new Engine() {
+    name = "Ares War Horses",
+    tech = 21,
+    size = 58,
+    thrust = 25000,
+    turn = 3920,
+    multipliers = new() {
+        damage = 0.03f,
+    }
+},
+
+new Engine() {
+    name = "Ares War Ponies",
+    tech = 21,
+    size = 44,
+    thrust = 19100,
+    turn = 3290,
+    multipliers = new() {
+        damage = 0.03f,
+    }
+},
+
+new Engine() {
+    name = "Astro-Grinch's Humbug",
+    tech = 21,
+    size = 95,
+    thrust = 36000,
+    turn = 5080,
+    multipliers = new() {
+        range = 0.1f,
+        hostility = 0.1f,
+    }
+},
+
+new Engine() {
+    name = "Boson Blower",
+    tech = 21,
+    size = 413,
+    thrust = 103600,
+    turn = 12960,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Charging Ares War Horses",
+    tech = 21,
+    size = 90,
+    thrust = 27000,
+    turn = 4230,
+    multipliers = new() {
+        damage = 0.06f,
+    }
+},
+
+new Engine() {
+    name = "Charging Mars War Marcher",
+    tech = 21,
+    size = 95,
+    thrust = 31900,
+    turn = 5000,
+    multipliers = new() {
+        damage = 0.06f,
+    }
+},
+
+new Engine() {
+    name = "Dark Doom Engine",
+    tech = 21,
+    size = 127,
+    thrust = 35100,
+    turn = 10970,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Distilled Neptune Engine",
+    tech = 21,
+    size = 32,
+    thrust = 15400,
+    turn = 6020,
+    multipliers = new() {
+        energy = 0.15f,
+    }
+},
+
+new Engine() {
+    name = "Distilled Poseidon Engine",
+    tech = 21,
+    size = 30,
+    thrust = 13000,
+    turn = 5090,
+    multipliers = new() {
+        energy = 0.15f,
+    }
+},
+
+new Engine() {
+    name = "Gigantic Wasp Wings",
+    tech = 21,
+    size = 156,
+    thrust = 88600,
+    turn = 18690,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Gluon Thruster",
+    tech = 21,
+    size = 299,
+    thrust = 85200,
+    turn = 18380,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Heavy Ares War Horses",
+    tech = 21,
+    size = 94,
+    thrust = 28800,
+    turn = 4280,
+    multipliers = new() {
+        damage = 0.03f,
+    }
+},
+
+new Engine() {
+    name = "Heavy Charging Ares War Horses",
+    tech = 21,
+    size = 195,
+    thrust = 30800,
+    turn = 4570,
+    multipliers = new() {
+        damage = 0.06f,
+    }
+},
+
+new Engine() {
+    name = "Heavy Charging Mars War Marcher",
+    tech = 21,
+    size = 220,
+    thrust = 36400,
+    turn = 5400,
+    multipliers = new() {
+        damage = 0.06f,
+    }
+},
+
+new Engine() {
+    name = "Heavy Mars War Marcher",
+    tech = 21,
+    size = 105,
+    thrust = 34000,
+    turn = 5050,
+    multipliers = new() {
+        damage = 0.03f,
+    }
+},
+
+new Engine() {
+    name = "Hermes Engine",
+    tech = 21,
+    size = 56,
+    thrust = 15200,
+    turn = 2380,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Hermes Sandals",
+    tech = 21,
+    size = 79,
+    thrust = 18700,
+    turn = 3520,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Higgs' Boson Emitter",
+    tech = 21,
+    size = 392,
+    thrust = 111900,
+    turn = 13990,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Hydra Tail",
+    tech = 21,
+    size = 133,
+    thrust = 14700,
+    turn = 4600,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Industrial Coalfurnace",
+    tech = 21,
+    size = 141,
+    thrust = 63300,
+    turn = 29680,
+    multipliers = new() {
+        energyRegen = 2.1f,
+    }
+},
+
+new Engine() {
+    name = "Jupiter Olympios Thruster",
+    tech = 21,
+    size = 278,
+    thrust = 57900,
+    turn = 13580,
+    multipliers = new() {
+        energyRegen = 0.1f,
+    }
+},
+
+new Engine() {
+    name = "Kidd's Thrusters",
+    tech = 21,
+    size = 132,
+    thrust = 30400,
+    turn = 6190,
+    multipliers = new() {
+        energyUseMultiplier = -0.04f,
+    }
+},
+
+new Engine() {
+    name = "Lepton Lurcher",
+    tech = 21,
+    size = 94,
+    thrust = 36300,
+    turn = 4540,
+    multipliers = new() {
+        shield = 0.1f,
+    }
+},
+
+new Engine() {
+    name = "Mars Battle Mover",
+    tech = 21,
+    size = 47,
+    thrust = 22500,
+    turn = 3880,
+    multipliers = new() {
+        damage = 0.03f,
+    }
+},
+
+new Engine() {
+    name = "Mars Black Thruster",
+    tech = 21,
+    size = 156,
+    thrust = 30800,
+    turn = 5300,
+    multipliers = new() {
+        damage = 0.06f,
+    }
+},
+
+new Engine() {
+    name = "Mercury Boosters",
+    tech = 21,
+    size = 86,
+    thrust = 22100,
+    turn = 4160,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Muon The Moon",
+    tech = 21,
+    size = 112,
+    thrust = 42600,
+    turn = 5000,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Neptune Hippios Engine",
+    tech = 21,
+    size = 76,
+    thrust = 26000,
+    turn = 8150,
+    multipliers = new() {
+        energy = 0.3f,
+    }
+},
+
+new Engine() {
+    name = "Neutron Pusher",
+    tech = 21,
+    size = 156,
+    thrust = 59100,
+    turn = 9240,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Poseidon Engine",
+    tech = 21,
+    size = 48,
+    thrust = 18300,
+    turn = 5750,
+    multipliers = new() {
+        energy = 0.15f,
+    }
+},
+
+new Engine() {
+    name = "Poseidon Hippios Engine",
+    tech = 21,
+    size = 69,
+    thrust = 22000,
+    turn = 6890,
+    multipliers = new() {
+        energy = 0.3f,
+    }
+},
+
+new Engine() {
+    name = "Proton Pusher",
+    tech = 21,
+    size = 112,
+    thrust = 58100,
+    turn = 7270,
+    multipliers = new() {
+        hostility = 0.1f,
+    }
+},
+
+new Engine() {
+    name = "Quark Controller",
+    tech = 21,
+    size = 91,
+    thrust = 34600,
+    turn = 4330,
+    multipliers = new() {
+        energyRegen = 0.1f,
+    }
+},
+
+new Engine() {
+    name = "Red Photon Capital Engine",
+    tech = 21,
+    size = 156,
+    thrust = 88600,
+    turn = 18690,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Scopic Hermes Engine",
+    tech = 21,
+    size = 72,
+    thrust = 16800,
+    turn = 2630,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Scopic Hermes Sandals",
+    tech = 21,
+    size = 127,
+    thrust = 20200,
+    turn = 3790,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Scopic Mercury Boosters",
+    tech = 21,
+    size = 143,
+    thrust = 23900,
+    turn = 4480,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Scopic Mercury Engine",
+    tech = 21,
+    size = 81,
+    thrust = 19900,
+    turn = 3110,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Singular Jupiter Thruster",
+    tech = 21,
+    size = 91,
+    thrust = 24400,
+    turn = 6100,
+    multipliers = new() {
+        energyRegen = 0.05f,
+    }
+},
+
+new Engine() {
+    name = "Singular Zeus Engine",
+    tech = 21,
+    size = 87,
+    thrust = 22100,
+    turn = 5550,
+    multipliers = new() {
+        energyRegen = 0.05f,
+    }
+},
+
+new Engine() {
+    name = "Solarian Flare",
+    tech = 21,
+    size = 59,
+    thrust = 33300,
+    turn = 4950,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Surging Neptune Engine",
+    tech = 21,
+    size = 99,
+    thrust = 31600,
+    turn = 9400,
+    multipliers = new() {
+        energy = 0.15f,
+    }
+},
+
+new Engine() {
+    name = "Surging Neptune Hippios Engine",
+    tech = 21,
+    size = 398,
+    thrust = 52500,
+    turn = 15590,
+    multipliers = new() {
+        energy = 0.3f,
+    }
+},
+
+new Engine() {
+    name = "Surging Poseidon Engine",
+    tech = 21,
+    size = 86,
+    thrust = 26800,
+    turn = 7960,
+    multipliers = new() {
+        energy = 0.15f,
+    }
+},
+
+new Engine() {
+    name = "Tapered Hermes Engine",
+    tech = 21,
+    size = 47,
+    thrust = 16200,
+    turn = 2540,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Tapered Mercury Engine",
+    tech = 21,
+    size = 51,
+    thrust = 19100,
+    turn = 3000,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Twisted Dual Thruster",
+    tech = 21,
+    size = 460,
+    thrust = 93000,
+    turn = 20360,
+    multipliers = new() {
+        shield = 0.02f,
+    }
+},
+
+new Engine() {
+    name = "Twisted Thruster",
+    tech = 21,
+    size = 241,
+    thrust = 30500,
+    turn = 7630,
+    multipliers = new() {
+        range = 0.1f,
+        resistances = 0.1f,
+    }
+},
+
+new Engine() {
+    name = "Zeus Engine",
+    tech = 21,
+    size = 197,
+    thrust = 45400,
+    turn = 10650,
+    multipliers = new() {
+        energyRegen = 0.05f,
+    }
+},
+
+new Engine() {
+    name = "Zeus Olympios Engine",
+    tech = 21,
+    size = 247,
+    thrust = 49000,
+    turn = 11500,
+    multipliers = new() {
+        energyRegen = 0.1f,
+    }
+},
+
+new Engine() {
+    name = "Antu Zrgga",
+    tech = 22,
+    size = 350,
+    thrust = 121700,
+    turn = 11510,
+    multipliers = new() {
+        shieldRegen = 0.03f,
+        energyRegen = 0.02f,
+    }
+},
+
+new Engine() {
+    name = "Antu Zrggasamvita",
+    tech = 22,
+    size = 438,
+    thrust = 131500,
+    turn = 12430,
+    multipliers = new() {
+        shieldRegen = 0.05f,
+        energyRegen = 0.05f,
+        resistances = 0.02f,
+    }
+},
+
+new Engine() {
+    name = "Ayudhin Puccha",
+    tech = 22,
+    size = 160,
+    thrust = 49200,
+    turn = 10240,
+    multipliers = new() {
+        shieldRegen = 0.03f,
+        energyRegen = 0.02f,
+    }
+},
+
+new Engine() {
+    name = "Ayudhin Pucchakrura",
+    tech = 22,
+    size = 233,
+    thrust = 53200,
+    turn = 11060,
+    multipliers = new() {
+        shieldRegen = 0.05f,
+        energyRegen = 0.05f,
+        damage = 0.03f,
+    }
+},
+
+new Engine() {
+    name = "BFE",
+    tech = 22,
+    size = 711,
+    thrust = 136100,
+    turn = 10640,
+    multipliers = new() {
+        energyRegen = 2.5f,
+    }
+},
+
+new Engine() {
+    name = "Broken Kalthi Advance",
+    tech = 22,
+    size = 76,
+    thrust = 28500,
+    turn = 3570,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Cara Sur'ara",
+    tech = 22,
+    size = 111,
+    thrust = 28600,
+    turn = 6720,
+    multipliers = new() {
+        shieldRegen = 0.05f,
+        energyRegen = 0.05f,
+    }
+},
+
+new Engine() {
+    name = "Cara Sura",
+    tech = 22,
+    size = 54,
+    thrust = 26500,
+    turn = 6230,
+    multipliers = new() {
+        shieldRegen = 0.03f,
+        energyRegen = 0.02f,
+    }
+},
+
+new Engine() {
+    name = "Dhatri Yantra",
+    tech = 22,
+    size = 182,
+    thrust = 86400,
+    turn = 14650,
+    multipliers = new() {
+        shieldRegen = 0.03f,
+        energyRegen = 0.02f,
+    }
+},
+
+new Engine() {
+    name = "Dhatri Yantradeva",
+    tech = 22,
+    size = 259,
+    thrust = 93300,
+    turn = 15820,
+    multipliers = new() {
+        shieldRegen = 0.05f,
+        energyRegen = 0.05f,
+        range = 0.05f,
+    }
+},
+
+new Engine() {
+    name = "Gargantuan Fission Thrust",
+    tech = 22,
+    size = 584,
+    thrust = 83300,
+    turn = 6510,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Invigorated Propulsor",
+    tech = 22,
+    size = 124,
+    thrust = 23100,
+    turn = 3620,
+    multipliers = new() {
+        energyRegen = 0.25f,
+    }
+},
+
+new Engine() {
+    name = "Janella Propella",
+    tech = 22,
+    size = 37,
+    thrust = 11800,
+    turn = 1390,
+    multipliers = new() {
+        energyRegen = 0.25f,
+    }
+},
+
+new Engine() {
+    name = "Janella Propella+",
+    tech = 22,
+    size = 33,
+    thrust = 12390,
+    turn = 1459,
+    multipliers = new() {
+        energyRegen = 0.25f,
+    }
+},
+
+new Engine() {
+    name = "Kalthi Advance",
+    tech = 22,
+    size = 171,
+    thrust = 42800,
+    turn = 5360,
+    multipliers = new() {
+        energyRegen = 0.05f,
+        hostility = 0.2f,
+    }
+},
+
+new Engine() {
+    name = "Lunarian Thruster",
+    tech = 22,
+    size = 133,
+    thrust = 60300,
+    turn = 7550,
+    multipliers = new() {
+        energyUseMultiplier = -0.02f,
+        resistances = 0.01f,
+    }
+},
+
+new Engine() {
+    name = "Miniaturized Nuclear Thruster",
+    tech = 22,
+    size = 82,
+    thrust = 46200,
+    turn = 5430,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Mythos Pusher",
+    tech = 22,
+    size = 145,
+    thrust = 82800,
+    turn = 5500,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Phased Delver",
+    tech = 22,
+    size = 114,
+    thrust = 19800,
+    turn = 3090,
+    multipliers = new() {
+        shield = 0.15f,
+    }
+},
+
+new Engine() {
+    name = "SPIRE Drive",
+    tech = 22,
+    size = 268,
+    thrust = 31200,
+    turn = 4880,
+    multipliers = new() {
+        energyUseMultiplier = -0.07f,
+        hostility = 0.2f,
+    }
+},
+
+new Engine() {
+    name = "Selenite Thruster",
+    tech = 22,
+    size = 176,
+    thrust = 65200,
+    turn = 8150,
+    multipliers = new() {
+        energyUseMultiplier = -0.05f,
+        resistances = 0.02f,
+    }
+},
+
+new Engine() {
+    name = "Triple Destroyer Ion Engine Frame",
+    tech = 22,
+    size = 903,
+    thrust = 134600,
+    turn = 15780,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Twisted Quadruple Thruster",
+    tech = 22,
+    size = 361,
+    thrust = 90300,
+    turn = 19770,
+    multipliers = new() {
+        shield = 0.05f,
+    }
+},
+
+new Engine() {
+    name = "Wave Splitter",
+    tech = 22,
+    size = 340,
+    thrust = 39700,
+    turn = 6210,
+    multipliers = new() {
+        damage = 0.05f,
+        resistances = 0.05f,
+    }
+},
+
+new Engine() {
+    name = "Zero Point Energized",
+    tech = 22,
+    size = 232,
+    thrust = 61300,
+    turn = 9590,
+    multipliers = new() {
+        energy = 0.4f,
+        energyRegen = 0.2f,
+        energyUseMultiplier = 0.2f,
+    }
+},
+
+new Engine() {
+    name = "BWV-3000 Engine",
+    tech = 23,
+    size = 766,
+    thrust = 253600,
+    turn = 5950,
+    multipliers = new() {
+        damage = 0.05f,
+        transferencePower = 0.15f,
+    }
+},
+
+new Engine() {
+    name = "CXY-4000 Engine",
+    tech = 23,
+    size = 329,
+    thrust = 112000,
+    turn = 4380,
+    multipliers = new() {
+        shieldRegen = 0.07f,
+        energyRegen = 0.07f,
+        energyUseMultiplier = -0.07f,
+    }
+},
+
+new Engine() {
+    name = "Carrier Force",
+    tech = 23,
+    size = 326,
+    thrust = 143100,
+    turn = 9510,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Celestial Drive",
+    tech = 23,
+    size = 388,
+    thrust = 105100,
+    turn = 3280,
+    multipliers = new() {
+        damage = 0.08f,
+        rateOfFire = 0.08f,
+    }
+},
+
+new Engine() {
+    name = "Celestial Thruster",
+    tech = 23,
+    size = 266,
+    thrust = 88900,
+    turn = 2780,
+    multipliers = new() {
+        rateOfFire = 0.08f,
+    }
+},
+
+new Engine() {
+    name = "Empyreal Churn",
+    tech = 23,
+    size = 287,
+    thrust = 82900,
+    turn = 2980,
+    multipliers = new() {
+        energyUseMultiplier = -0.05f,
+    }
+},
+
+new Engine() {
+    name = "Empyreal Displacer",
+    tech = 23,
+    size = 417,
+    thrust = 168000,
+    turn = 9450,
+    multipliers = new() {
+        shield = 0.15f,
+    }
+},
+
+new Engine() {
+    name = "Empyreal Glider",
+    tech = 23,
+    size = 191,
+    thrust = 57000,
+    turn = 2940,
+    multipliers = new() {
+        energyUseMultiplier = -0.03f,
+    }
+},
+
+new Engine() {
+    name = "Fallen Propulsor",
+    tech = 23,
+    size = 348,
+    thrust = 50700,
+    turn = 9520,
+    multipliers = new() {
+        damage = 0.1f,
+    }
+},
+
+new Engine() {
+    name = "Glorious Resolve",
+    tech = 23,
+    size = 190,
+    thrust = 83800,
+    turn = 5570,
+    multipliers = new() {
+        energyUseMultiplier = -0.07f,
+        damage = 0.1f,
+    }
+},
+
+new Engine() {
+    name = "HBT-900 Engine",
+    tech = 23,
+    size = 303,
+    thrust = 69400,
+    turn = 21710,
+    multipliers = new() {
+        rateOfFire = 0.15f,
+    }
+},
+
+new Engine() {
+    name = "Imperiled Invigorated Propulsor",
+    tech = 23,
+    size = 129,
+    thrust = 32400,
+    turn = 5070,
+    multipliers = new() {
+        energyRegen = 0.25f,
+    }
+},
+
+new Engine() {
+    name = "Imperiled Phased Delver",
+    tech = 23,
+    size = 121,
+    thrust = 22100,
+    turn = 3470,
+    multipliers = new() {
+        shield = 0.15f,
+    }
+},
+
+new Engine() {
+    name = "Imperiled SPIRE Drive",
+    tech = 23,
+    size = 281,
+    thrust = 35000,
+    turn = 5470,
+    multipliers = new() {
+        energyUseMultiplier = -0.07f,
+        hostility = 0.2f,
+    }
+},
+
+new Engine() {
+    name = "Imperiled Wave Splitter",
+    tech = 23,
+    size = 356,
+    thrust = 44400,
+    turn = 6950,
+    multipliers = new() {
+        damage = 0.05f,
+        resistances = 0.05f,
+    }
+},
+
+new Engine() {
+    name = "Luminous Diametrical Harmonization Shunt",
+    tech = 23,
+    size = 584,
+    thrust = 115700,
+    turn = 18080,
+    multipliers = new() {
+        range = -0.1f,
+        resistances = 0.15f,
+        energyRegen = 3.0f,
+    }
+},
+
+new Engine() {
+    name = "Luminous Orthogonal Parallel Ionizer",
+    tech = 23,
+    size = 287,
+    thrust = 60200,
+    turn = 12510,
+    multipliers = new() {
+        energyUseMultiplier = -0.15f,
+        resistances = 0.05f,
+    }
+},
+
+new Engine() {
+    name = "Matriarchal Drive",
+    tech = 23,
+    size = 349,
+    thrust = 398200,
+    turn = 12450,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Mercenary Drive",
+    tech = 23,
+    size = 233,
+    thrust = 85900,
+    turn = 5700,
+    multipliers = new() {
+        energyRegen = 0.08f,
+    }
+},
+
+new Engine() {
+    name = "RDX-7000 Engine",
+    tech = 23,
+    size = 397,
+    thrust = 70600,
+    turn = 22060,
+    multipliers = new() {
+        damage = -0.07f,
+        resistances = 0.15f,
+    }
+},
+
+new Engine() {
+    name = "Redbeard's Impeller",
+    tech = 23,
+    size = 205,
+    thrust = 104000,
+    turn = 6340,
+    multipliers = new() {
+        energyRegen = -0.1f,
+        energyUseMultiplier = -0.15f,
+    }
+},
+
+new Engine() {
+    name = "VZN-1000 Engine",
+    tech = 23,
+    size = 269,
+    thrust = 97400,
+    turn = 5030,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "Wondrous Propulsive Retroactive Dimunizer",
+    tech = 23,
+    size = 133,
+    thrust = 39500,
+    turn = 3090,
+    multipliers = new() {
+        damage = 0.2f,
+        resistances = -0.1f,
+    }
+},
+
+new Engine() {
+    name = "XJQ-5000 Engine",
+    tech = 23,
+    size = 247,
+    thrust = 60900,
+    turn = 3140,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Engine() {
+    name = "ZYR-200 Engine",
+    tech = 23,
+    size = 230,
+    thrust = 59900,
+    turn = 9360,
+    multipliers = new() {
+        energy = 0.2f,
+    }
+},
         };
         public static List<Capacitor> capacitors = new() {
-            new() {
-                name = "Placeholder"
-            }
+            new Capacitor() {
+    name = "Luxurious Liberty Shield Capacitor",
+    tech = 1,
+    size = 14,
+    shieldBonus = 8200,
+    energyBonus = 0,
+    multipliers = new() {
+        resistances = 0.02f,
+    }
+},
+
+new Capacitor() {
+    name = "Luxurious Liberty Shield Capacitor II",
+    tech = 4,
+    size = 26,
+    shieldBonus = 13000,
+    energyBonus = 0,
+    multipliers = new() {
+        resistances = 0.02f,
+    }
+},
+
+new Capacitor() {
+    name = "Infernus Plating",
+    tech = 7,
+    size = 45,
+    shieldBonus = 24400,
+    energyBonus = 0,
+    multipliers = new() {
+        shield = 0.03f,
+    }
+},
+
+new Capacitor() {
+    name = "Juj'uka Qo",
+    tech = 8,
+    size = 45,
+    shieldBonus = 26600,
+    energyBonus = 0,
+    multipliers = new() {
+        damage = 0.03f,
+    }
+},
+
+new Capacitor() {
+    name = "Luxurious Liberty Shield Capacitor III",
+    tech = 8,
+    size = 42,
+    shieldBonus = 24400,
+    energyBonus = 0,
+    multipliers = new() {
+        resistances = 0.02f,
+    }
+},
+
+new Capacitor() {
+    name = "Oscillating Planck Skein Attractor",
+    tech = 11,
+    size = 90,
+    shieldBonus = 39400,
+    energyBonus = 0,
+    multipliers = new() {
+        speed = -0.01f,
+        inertialDampening = -0.15f,
+    }
+},
+
+new Capacitor() {
+    name = "Luxurious Liberty Shield Capacitor IV",
+    tech = 12,
+    size = 58,
+    shieldBonus = 43200,
+    energyBonus = 0,
+    multipliers = new() {
+        resistances = 0.02f,
+    }
+},
+
+new Capacitor() {
+    name = "Point Planck Skein Attractor",
+    tech = 14,
+    size = 110,
+    shieldBonus = 54400,
+    energyBonus = 0,
+    multipliers = new() {
+        speed = -0.02f,
+        inertialDampening = -0.2f,
+    }
+},
+
+new Capacitor() {
+    name = "Luxurious Liberty Shield Capacitor V",
+    tech = 16,
+    size = 74,
+    shieldBonus = 70200,
+    energyBonus = 0,
+    multipliers = new() {
+        resistances = 0.02f,
+    }
+},
+
+new Capacitor() {
+    name = "Luxurious Oversized Liberty Shield Capacitor",
+    tech = 17,
+    size = 312,
+    shieldBonus = 158000,
+    energyBonus = 0,
+    multipliers = new() {
+        resistances = 0.03f,
+    }
+},
+
+new Capacitor() {
+    name = "Periodic Planck Skein Attractor",
+    tech = 18,
+    size = 130,
+    shieldBonus = 78000,
+    energyBonus = 0,
+    multipliers = new() {
+        speed = -0.03f,
+        inertialDampening = -0.25f,
+    }
+},
+
+new Capacitor() {
+    name = "Luxurious Liberty Shield Capacitor VI",
+    tech = 20,
+    size = 90,
+    shieldBonus = 106600,
+    energyBonus = 0,
+    multipliers = new() {
+        resistances = 0.02f,
+    }
+},
+
+new Capacitor() {
+    name = "Strange Planck Skein Attractor",
+    tech = 20,
+    size = 150,
+    shieldBonus = 91400,
+    energyBonus = 0,
+    multipliers = new() {
+        speed = -0.04f,
+        inertialDampening = -0.3f,
+    }
+},
+
+new Capacitor() {
+    name = "Twisted Planck Skein Attractor",
+    tech = 21,
+    size = 75,
+    shieldBonus = 67000,
+    energyBonus = 0,
+    multipliers = new() {
+        speed = -0.05f,
+        inertialDampening = -0.35f,
+    }
+},
+
+new Capacitor() {
+    name = "Antu Kostha",
+    tech = 22,
+    size = 85,
+    shieldBonus = 135200,
+    energyBonus = 0,
+    multipliers = new() {
+        hostility = 0.05f,
+    }
+},
+
+new Capacitor() {
+    name = "ZYR-200 Capacitor",
+    tech = 23,
+    size = 443,
+    shieldBonus = 263000,
+    energyBonus = 0,
+    multipliers = new() {
+        energyRegen = 0.1f,
+    }
+},
+new Capacitor() {
+    name = "Luxurious Ono Energy Capacitor",
+    tech = 2,
+    size = 18,
+    shieldBonus = 0,
+    energyBonus = 1400,
+    multipliers = new() {
+        resistances = 0.02f,
+    }
+},
+
+new Capacitor() {
+    name = "Luxurious Ono Energy Capacitor II",
+    tech = 6,
+    size = 34,
+    shieldBonus = 0,
+    energyBonus = 2800,
+    multipliers = new() {
+        resistances = 0.02f,
+    }
+},
+
+new Capacitor() {
+    name = "Vulcanox Plating",
+    tech = 7,
+    size = 35,
+    shieldBonus = 0,
+    energyBonus = 3600,
+    multipliers = new() {
+        energy = 0.03f,
+    }
+},
+
+new Capacitor() {
+    name = "Luxurious Ono Energy Capacitor III",
+    tech = 10,
+    size = 50,
+    shieldBonus = 0,
+    energyBonus = 5400,
+    multipliers = new() {
+        resistances = 0.02f,
+    }
+},
+
+new Capacitor() {
+    name = "Oscillating Planck Gravity Transmuter",
+    tech = 11,
+    size = 90,
+    shieldBonus = 0,
+    energyBonus = 6400,
+    multipliers = new() {
+        speed = -0.01f,
+        inertialDampening = -0.15f,
+    }
+},
+
+new Capacitor() {
+    name = "Monkey Capacitor",
+    tech = 12,
+    size = 15,
+    shieldBonus = 0,
+    energyBonus = 4400,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Capacitor() {
+    name = "Luxurious Ono Energy Capacitor IV",
+    tech = 14,
+    size = 66,
+    shieldBonus = 0,
+    energyBonus = 9200,
+    multipliers = new() {
+        resistances = 0.02f,
+    }
+},
+
+new Capacitor() {
+    name = "Point Planck Gravity Transmuter",
+    tech = 14,
+    size = 110,
+    shieldBonus = 0,
+    energyBonus = 9000,
+    multipliers = new() {
+        speed = -0.02f,
+        inertialDampening = -0.2f,
+    }
+},
+
+new Capacitor() {
+    name = "Luxurious Oversized Ono Energy Capacitor",
+    tech = 15,
+    size = 280,
+    shieldBonus = 0,
+    energyBonus = 20800,
+    multipliers = new() {
+        resistances = 0.03f,
+    }
+},
+
+new Capacitor() {
+    name = "Luxurious Ono Energy Capacitor V",
+    tech = 18,
+    size = 82,
+    shieldBonus = 0,
+    energyBonus = 14400,
+    multipliers = new() {
+        resistances = 0.02f,
+    }
+},
+
+new Capacitor() {
+    name = "Periodic Planck Gravity Transmuter",
+    tech = 18,
+    size = 130,
+    shieldBonus = 0,
+    energyBonus = 13000,
+    multipliers = new() {
+        speed = -0.03f,
+        inertialDampening = -0.25f,
+    }
+},
+
+new Capacitor() {
+    name = "Strange Planck Gravity Transmuter",
+    tech = 20,
+    size = 150,
+    shieldBonus = 0,
+    energyBonus = 15200,
+    multipliers = new() {
+        speed = -0.04f,
+        inertialDampening = -0.3f,
+    }
+},
+
+new Capacitor() {
+    name = "Dark Kobaldstein's Circuit",
+    tech = 21,
+    size = 150,
+    shieldBonus = 0,
+    energyBonus = 28600,
+    multipliers = new() {
+        energy = 0.2f,
+    }
+},
+
+new Capacitor() {
+    name = "Twisted Planck Gravity Transmuter",
+    tech = 21,
+    size = 75,
+    shieldBonus = 0,
+    energyBonus = 11000,
+    multipliers = new() {
+        speed = -0.05f,
+        inertialDampening = -0.35f,
+    }
+},
+
+new Capacitor() {
+    name = "Watt Capacitor",
+    tech = 21,
+    size = 25,
+    shieldBonus = 0,
+    energyBonus = 18800,
+    multipliers = new() {
+        energy = 0.1f,
+    }
+},
+
+new Capacitor() {
+    name = "Zebucapacitor",
+    tech = 21,
+    size = 200,
+    shieldBonus = 0,
+    energyBonus = 29400,
+    multipliers = new() {
+        energy = 0.1f,
+    }
+},
+
+new Capacitor() {
+    name = "Aku Qui'Oj",
+    tech = 22,
+    size = 105,
+    shieldBonus = 0,
+    energyBonus = 25800,
+    multipliers = new() {
+        energyRegen = 0.05f,
+        energyUseMultiplier = -0.05f,
+    }
+},
+
+new Capacitor() {
+    name = "Janayitri Kostha",
+    tech = 22,
+    size = 85,
+    shieldBonus = 0,
+    energyBonus = 21800,
+    multipliers = new() {
+        rateOfFire = 0.05f,
+    }
+},
+
+new Capacitor() {
+    name = "Empyreal Reserve Capacitor",
+    tech = 23,
+    size = 470,
+    shieldBonus = 0,
+    energyBonus = 50000,
+    multipliers = new() {
+        damage = 0.1f,
+    }
+},
+
+new Capacitor() {
+    name = "XJQ-5000 Capacitor",
+    tech = 23,
+    size = 353,
+    shieldBonus = 0,
+    energyBonus = 39200,
+    multipliers = new() {
+        shieldRegen = 0.15f,
+    }
+},
+new Capacitor() {
+    name = "Magmarar Plating",
+    tech = 4,
+    size = 25,
+    shieldBonus = 8600,
+    energyBonus = 1250,
+    multipliers = new() {
+        tracking = 0.1f,
+    }
+},
+
+new Capacitor() {
+    name = "Luxurious Combined Capacitor I",
+    tech = 5,
+    size = 30,
+    shieldBonus = 10000,
+    energyBonus = 1650,
+    multipliers = new() {
+        resistances = 0.02f,
+    }
+},
+
+new Capacitor() {
+    name = "Luxurious Oversized Combined Capacitor I",
+    tech = 6,
+    size = 136,
+    shieldBonus = 20600,
+    energyBonus = 3250,
+    multipliers = new() {
+        resistances = 0.03f,
+    }
+},
+
+new Capacitor() {
+    name = "Luxurious Combined Capacitor II",
+    tech = 7,
+    size = 38,
+    shieldBonus = 14000,
+    energyBonus = 2250,
+    multipliers = new() {
+        resistances = 0.02f,
+    }
+},
+
+new Capacitor() {
+    name = "Luxurious Oversized Combined Capacitor II",
+    tech = 8,
+    size = 168,
+    shieldBonus = 29800,
+    energyBonus = 4850,
+    multipliers = new() {
+        resistances = 0.03f,
+    }
+},
+
+new Capacitor() {
+    name = "Luxurious Combined Capacitor III",
+    tech = 9,
+    size = 46,
+    shieldBonus = 19000,
+    energyBonus = 3050,
+    multipliers = new() {
+        resistances = 0.02f,
+    }
+},
+
+new Capacitor() {
+    name = "Luxurious Oversized Combined Capacitor III",
+    tech = 10,
+    size = 200,
+    shieldBonus = 41600,
+    energyBonus = 6650,
+    multipliers = new() {
+        resistances = 0.03f,
+    }
+},
+
+new Capacitor() {
+    name = "Luxurious Combined Capacitor IV",
+    tech = 11,
+    size = 54,
+    shieldBonus = 25200,
+    energyBonus = 4050,
+    multipliers = new() {
+        resistances = 0.02f,
+    }
+},
+
+new Capacitor() {
+    name = "Luxurious Oversized Combined Capacitor IV",
+    tech = 12,
+    size = 232,
+    shieldBonus = 56200,
+    energyBonus = 9050,
+    multipliers = new() {
+        resistances = 0.03f,
+    }
+},
+
+new Capacitor() {
+    name = "Luxurious Combined Capacitor V",
+    tech = 13,
+    size = 62,
+    shieldBonus = 32800,
+    energyBonus = 5250,
+    multipliers = new() {
+        resistances = 0.02f,
+    }
+},
+
+new Capacitor() {
+    name = "Luxurious Oversized Combined Capacitor V",
+    tech = 14,
+    size = 264,
+    shieldBonus = 73600,
+    energyBonus = 11850,
+    multipliers = new() {
+        resistances = 0.03f,
+    }
+},
+
+new Capacitor() {
+    name = "Luxurious Combined Capacitor VI",
+    tech = 15,
+    size = 70,
+    shieldBonus = 41800,
+    energyBonus = 6650,
+    multipliers = new() {
+        resistances = 0.02f,
+    }
+},
+
+new Capacitor() {
+    name = "Luxurious Oversized Combined Capacitor VI",
+    tech = 16,
+    size = 296,
+    shieldBonus = 94000,
+    energyBonus = 15250,
+    multipliers = new() {
+        resistances = 0.03f,
+    }
+},
+
+new Capacitor() {
+    name = "Luxurious Combined Capacitor VII",
+    tech = 17,
+    size = 78,
+    shieldBonus = 52200,
+    energyBonus = 8450,
+    multipliers = new() {
+        resistances = 0.02f,
+    }
+},
+
+new Capacitor() {
+    name = "Luxurious Oversized Combined Capacitor VII",
+    tech = 18,
+    size = 328,
+    shieldBonus = 117600,
+    energyBonus = 19050,
+    multipliers = new() {
+        resistances = 0.03f,
+    }
+},
+
+new Capacitor() {
+    name = "Luxurious Combined Capacitor VIII",
+    tech = 19,
+    size = 86,
+    shieldBonus = 64400,
+    energyBonus = 10450,
+    multipliers = new() {
+        resistances = 0.02f,
+    }
+},
+
+new Capacitor() {
+    name = "Luxurious Oversized Combined Capacitor VIII",
+    tech = 20,
+    size = 360,
+    shieldBonus = 144600,
+    energyBonus = 23450,
+    multipliers = new() {
+        resistances = 0.03f,
+    }
+},
+
+new Capacitor() {
+    name = "Hydra Awesomeness",
+    tech = 21,
+    size = 15,
+    shieldBonus = 34400,
+    energyBonus = 5450,
+    multipliers = new() {
+        rateOfFire = 0.04f,
+    }
+},
+
+new Capacitor() {
+    name = "CXY-4000 Capacitor",
+    tech = 23,
+    size = 75,
+    shieldBonus = 86500,
+    energyBonus = 8650,
+    multipliers = new() {
+        range = 0.15f,
+    }
+},
+
+new Capacitor() {
+    name = "VZN-1000 Capacitor",
+    tech = 23,
+    size = 200,
+    shieldBonus = 127000,
+    energyBonus = 20450,
+    multipliers = new() {
+        rateOfFire = 0.1f,
+    }
+},
         };
         public static List<Charger> chargers = new() {
-            new() {
-                name = "Placeholder" } };
-        public static List<Radar> radars = new() { new() { name = "Placeholder" } };
-        public static List<Cloak> cloaks = new() { new() { name = "Placeholder" } };
+            new ShieldCharger() {
+                name = "Cadet Charger",
+                tech = 1,
+                size = 2,
+                regen = 417,
+                elec = 1,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Gigantic Quartz Charger",
+                tech = 1,
+                size = 19,
+                regen = 457,
+                elec = 1,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Oversized Quartz Charger",
+                tech = 1,
+                size = 6,
+                regen = 403,
+                elec = 1,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Quartz Charger",
+                tech = 1,
+                size = 2,
+                regen = 344,
+                elec = 0,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Gigantic Quartz Charger X",
+                tech = 2,
+                size = 23,
+                regen = 562,
+                elec = 2,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Nexus Charger",
+                tech = 2,
+                size = 3,
+                regen = 442,
+                elec = 1,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Oversized Quartz Charger X",
+                tech = 2,
+                size = 8,
+                regen = 518,
+                elec = 2,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Quartz Charger X",
+                tech = 2,
+                size = 3,
+                regen = 442,
+                elec = 1,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Paximinus Charger",
+                tech = 3,
+                size = 3,
+                regen = 506,
+                elec = 0,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Vazaha Fusion Charger",
+                tech = 3,
+                size = 4,
+                regen = 644,
+                elec = 3,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Alien Regenerative Carapace",
+                tech = 4,
+                size = 3,
+                regen = 566,
+                elec = 2,
+                multipliers = new() {
+                    shieldRegen = 0.05f,
+                    energyUseMultiplier = 0.04f,
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Celestica Charger",
+                tech = 4,
+                size = 4,
+                regen = 643,
+                elec = 3,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Enhanced Quartz Charger",
+                tech = 4,
+                size = 4,
+                regen = 626,
+                elec = 3,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Entropy Quartz Charger",
+                tech = 4,
+                size = 4,
+                regen = 621,
+                elec = 3,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Gigantic Enhanced Quartz Charger",
+                tech = 4,
+                size = 32,
+                regen = 787,
+                elec = 5,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Hybrid Regenerative Carapace",
+                tech = 4,
+                size = 4,
+                regen = 604,
+                elec = 2,
+                multipliers = new() {
+                    shieldRegen = 0.07f,
+                    energyUseMultiplier = 0.04f,
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Oversized Enhanced Quartz Charger",
+                tech = 4,
+                size = 11,
+                regen = 720,
+                elec = 4,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Super Quartz Charger",
+                tech = 6,
+                size = 4,
+                regen = 792,
+                elec = 5,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Alien Regenerative Plating",
+                tech = 7,
+                size = 5,
+                regen = 888,
+                elec = 6,
+                multipliers = new() {
+                    shieldRegen = 0.05f,
+                    energyUseMultiplier = 0.04f,
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Hybrid Regenerative Plating",
+                tech = 7,
+                size = 5,
+                regen = 948,
+                elec = 7,
+                multipliers = new() {
+                    shieldRegen = 0.07f,
+                    energyUseMultiplier = 0.04f,
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Mini Mad Charger",
+                tech = 7,
+                size = 10,
+                regen = 989,
+                elec = 2,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Oversized Super Quartz Charger",
+                tech = 7,
+                size = 15,
+                regen = 993,
+                elec = 7,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Gigantic Super Quartz Charger",
+                tech = 8,
+                size = 49,
+                regen = 1221,
+                elec = 10,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Zirconium Charger",
+                tech = 9,
+                size = 6,
+                regen = 1181,
+                elec = 15,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Mythic Celestica Charger",
+                tech = 10,
+                size = 15,
+                regen = 1542,
+                elec = 24,
+                multipliers = new() {
+                    speed = 0.02f,
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Oversized Zirconium Charger",
+                tech = 10,
+                size = 21,
+                regen = 1455,
+                elec = 22,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Sponge Charger",
+                tech = 10,
+                size = 25,
+                regen = 1709,
+                elec = 44,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Sponge Charger Udu",
+                tech = 10,
+                size = 25,
+                regen = 1743,
+                elec = 46,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Alien Regenerative Armor",
+                tech = 11,
+                size = 7,
+                regen = 1289,
+                elec = 15,
+                multipliers = new() {
+                    shieldRegen = 0.05f,
+                    energyUseMultiplier = 0.04f,
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Gigantic Zirconium Charger",
+                tech = 11,
+                size = 66,
+                regen = 1639,
+                elec = 20,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Hybrid Regenerative Armor",
+                tech = 11,
+                size = 7,
+                regen = 1376,
+                elec = 17,
+                multipliers = new() {
+                    shieldRegen = 0.07f,
+                    energyUseMultiplier = 0.04f,
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Oversized Sponge Charger",
+                tech = 11,
+                size = 28,
+                regen = 1923,
+                elec = 67,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Argonium Charger",
+                tech = 12,
+                size = 15,
+                regen = 1539,
+                elec = 26,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Gigantic Sponge Charger",
+                tech = 12,
+                size = 85,
+                regen = 2105,
+                elec = 73,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Jungle Charger",
+                tech = 12,
+                size = 8,
+                regen = 1579,
+                elec = 30,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Oversized Argonium Charger",
+                tech = 13,
+                size = 28,
+                regen = 1923,
+                elec = 42,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Charged Ectoplasm",
+                tech = 14,
+                size = 10,
+                regen = 1848,
+                elec = 39,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Gigantic Argonium Charger",
+                tech = 14,
+                size = 88,
+                regen = 2191,
+                elec = 50,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Alien Regenerative Shield",
+                tech = 15,
+                size = 9,
+                regen = 1783,
+                elec = 31,
+                multipliers = new() {
+                    shieldRegen = 0.05f,
+                    energyUseMultiplier = 0.04f,
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Cowboy Charger",
+                tech = 15,
+                size = 11,
+                regen = 2038,
+                elec = 51,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Hybrid Regenerative Shield",
+                tech = 15,
+                size = 10,
+                regen = 1903,
+                elec = 35,
+                multipliers = new() {
+                    shieldRegen = 0.07f,
+                    energyUseMultiplier = 0.04f,
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Oversized Cowboy Charger",
+                tech = 16,
+                size = 34,
+                regen = 2387,
+                elec = 62,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Spectral Charger",
+                tech = 16,
+                size = 12,
+                regen = 2301,
+                elec = 60,
+                multipliers = new() {
+                    tracking = 0.07f,
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Gigantic Cowboy Charger",
+                tech = 17,
+                size = 106,
+                regen = 2648,
+                elec = 59,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Selenologica Charger",
+                tech = 17,
+                size = 17,
+                regen = 1814,
+                elec = 4,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Madman Charger",
+                tech = 18,
+                size = 13,
+                regen = 2542,
+                elec = 64,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Alien Regenerative Bulwark",
+                tech = 19,
+                size = 12,
+                regen = 2286,
+                elec = 52,
+                multipliers = new() {
+                    shieldRegen = 0.05f,
+                    energyUseMultiplier = 0.04f,
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Calypso Charger",
+                tech = 19,
+                size = 18,
+                regen = 1880,
+                elec = 4,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Hybrid Regenerative Bulwark",
+                tech = 19,
+                size = 12,
+                regen = 2324,
+                elec = 46,
+                multipliers = new() {
+                    shieldRegen = 0.07f,
+                    energyUseMultiplier = 0.04f,
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Astronomica Charger",
+                tech = 20,
+                size = 20,
+                regen = 2077,
+                elec = 7,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Panther Charger",
+                tech = 20,
+                size = 4,
+                regen = 2402,
+                elec = 48,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Primal Zebra Charger",
+                tech = 20,
+                size = 13,
+                regen = 2577,
+                elec = 53,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Rhino Charger",
+                tech = 20,
+                size = 43,
+                regen = 3008,
+                elec = 73,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Zebra Charger",
+                tech = 20,
+                size = 13,
+                regen = 2595,
+                elec = 61,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Ares Charger",
+                tech = 21,
+                size = 9,
+                regen = 2242,
+                elec = 54,
+                multipliers = new() {
+                    tracking = 0.2f,
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Hephaestus Charger",
+                tech = 21,
+                size = 47,
+                regen = 3224,
+                elec = 91,
+                multipliers = new() {
+                    speed = 0.07f,
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Hermes Charger",
+                tech = 21,
+                size = 9,
+                regen = 2199,
+                elec = 48,
+                multipliers = new() {
+                    critDamage = 0.1f,
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Poseidon Charger",
+                tech = 21,
+                size = 29,
+                regen = 3053,
+                elec = 82,
+                multipliers = new() {
+                    shield = 0.03f,
+                    hostility = -0.2f,
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Zeus Charger",
+                tech = 21,
+                size = 47,
+                regen = 3204,
+                elec = 102,
+                multipliers = new() {
+                    resistances = 0.04f,
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Alien Regenerative Aegis",
+                tech = 22,
+                size = 11,
+                regen = 2727,
+                elec = 73,
+                multipliers = new() {
+                    shieldRegen = 0.05f,
+                    energyUseMultiplier = 0.04f,
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Bhisaj Panaka",
+                tech = 22,
+                size = 142,
+                regen = 3499,
+                elec = 85,
+                multipliers = new() {
+                    shieldRegen = 0.05f,
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Hybrid Regenerative Aegis",
+                tech = 22,
+                size = 14,
+                regen = 2724,
+                elec = 64,
+                multipliers = new() {
+                    shieldRegen = 0.07f,
+                    energyUseMultiplier = 0.04f,
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Mechanical Microcharger",
+                tech = 22,
+                size = 3,
+                regen = 2348,
+                elec = 42,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Mechanical Supercharger",
+                tech = 22,
+                size = 13,
+                regen = 2491,
+                elec = 43,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Re-Materializer",
+                tech = 22,
+                size = 141,
+                regen = 3502,
+                elec = 99,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Empyreal Regaled Charger",
+                tech = 23,
+                size = 65,
+                regen = 4443,
+                elec = 367,
+                multipliers = new() {
+                    tracking = -0.1f,
+                    critChance = 0.03f,
+                    critDamage = 0.15f,
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Glamorous Deification Inversion Converter",
+                tech = 23,
+                size = 12,
+                regen = 2217,
+                elec = 18,
+                multipliers = new() {
+                    rateOfFire = 0.05f,
+                    critChance = 0.05f,
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Luminous Deification Inversion Converter",
+                tech = 23,
+                size = 165,
+                regen = 3716,
+                elec = 154,
+                multipliers = new() {
+                    damage = 0.1f,
+                    rateOfFire = 0.1f,
+                    critChance = 0.1f,
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Luminous Entangled Divestment Shunt",
+                tech = 23,
+                size = 378,
+                regen = 3479,
+                elec = 180,
+                multipliers = new() {
+                    energyUseMultiplier = -0.15f,
+                    resistances = 0.15f,
+                }
+            },
+
+            new ShieldCharger() {
+                name = "Lustrous Deification Inversion Converter",
+                tech = 23,
+                size = 31,
+                regen = 3105,
+                elec = 71,
+                multipliers = new() {
+                    damage = 0.05f,
+                    rateOfFire = 0.07f,
+                    critChance = 0.07f,
+                }
+            }, 
+        };
+        public static List<Radar> radars = new() {
+            new Radar() {
+                name = "Ande Radar",
+                tech = 0,
+                size = 10,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Ande Radar+",
+                tech = 0,
+                size = 10,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Gigantic Ande Radar",
+                tech = 0,
+                size = 45,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Micro Ande Radar",
+                tech = 0,
+                size = 8,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Nano Ande Radar",
+                tech = 0,
+                size = 5,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Oversized Ande Radar",
+                tech = 0,
+                size = 24,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Volcom Radar",
+                tech = 0,
+                size = 6,
+                multipliers = new() {
+                    range = 0.05f,
+                    tracking = 0.05f,
+                }
+            },
+
+            new Radar() {
+                name = "Arat Radar",
+                tech = 1,
+                size = 13,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Arat Radar+",
+                tech = 1,
+                size = 15,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Arcadian Radar",
+                tech = 1,
+                size = 28,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Fine Tuned Tibsi Radar",
+                tech = 1,
+                size = 9,
+                multipliers = new() {
+                    energyRegen = 0.05f,
+                    tracking = 0.06f,
+                }
+            },
+
+            new Radar() {
+                name = "Gigantic Arat Radar",
+                tech = 1,
+                size = 55,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Micro Arat Radar",
+                tech = 1,
+                size = 9,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Nano Arat Radar",
+                tech = 1,
+                size = 6,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Oversized Arat Radar",
+                tech = 1,
+                size = 28,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Tibsi Radar",
+                tech = 1,
+                size = 9,
+                multipliers = new() {
+                    energyRegen = 0.05f,
+                }
+            },
+
+            new Radar() {
+                name = "Jelly's Eye",
+                tech = 2,
+                size = 8,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Gigantic Sost Radar",
+                tech = 3,
+                size = 37,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Micro Sost Radar",
+                tech = 3,
+                size = 11,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Nano Sost Radar",
+                tech = 3,
+                size = 7,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Oversized Sost Radar",
+                tech = 3,
+                size = 28,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Sost Radar",
+                tech = 3,
+                size = 13,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Sost Radar+",
+                tech = 3,
+                size = 15,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Vazaha Locator",
+                tech = 3,
+                size = 16,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Enforcer Radar",
+                tech = 5,
+                size = 22,
+                multipliers = new() {
+                    damage = 0.05f,
+                }
+            },
+
+            new Radar() {
+                name = "Gigantic Revealer",
+                tech = 5,
+                size = 87,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Micro Revealer",
+                tech = 5,
+                size = 11,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Nano Revealer",
+                tech = 5,
+                size = 7,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Oversized Revealer",
+                tech = 5,
+                size = 34,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Revealer",
+                tech = 5,
+                size = 14,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Revealer+",
+                tech = 5,
+                size = 13,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Ares Radar",
+                tech = 6,
+                size = 20,
+                multipliers = new() {
+                    damage = 0.01f,
+                }
+            },
+
+            new Radar() {
+                name = "Ares Radar+",
+                tech = 6,
+                size = 22,
+                multipliers = new() {
+                    damage = 0.01f,
+                }
+            },
+
+            new Radar() {
+                name = "Swabbies Radar",
+                tech = 6,
+                size = 24,
+                multipliers = new() {
+                    speed = 0.03f,
+                }
+            },
+
+            new Radar() {
+                name = "Enforcer's Subspace Scanners",
+                tech = 7,
+                size = 25,
+                multipliers = new() {
+                    rateOfFire = 0.05f,
+                    tracking = 0.15f,
+                }
+            },
+
+            new Radar() {
+                name = "Fine Tuned Zigine Radar",
+                tech = 7,
+                size = 14,
+                multipliers = new() {
+                    energyRegen = 0.07f,
+                    tracking = 0.12f,
+                }
+            },
+
+            new Radar() {
+                name = "Flarite Radar",
+                tech = 7,
+                size = 82,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Gigantic Sebat Radar",
+                tech = 7,
+                size = 52,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Jade Eyes",
+                tech = 7,
+                size = 25,
+                multipliers = new() {
+                    range = 0.05f,
+                    tracking = 0.1f,
+                    hostility = 0.05f,
+                    resistances = 0.03f,
+                }
+            },
+
+            new Radar() {
+                name = "Micro Sebat Radar",
+                tech = 7,
+                size = 13,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Nano Sebat Radar",
+                tech = 7,
+                size = 9,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Oversized Sebat Radar",
+                tech = 7,
+                size = 37,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Sebat Radar",
+                tech = 7,
+                size = 17,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Sebat Radar+",
+                tech = 7,
+                size = 19,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Supresto Radar",
+                tech = 7,
+                size = 25,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Zigine Radar",
+                tech = 7,
+                size = 14,
+                multipliers = new() {
+                    energyRegen = 0.07f,
+                }
+            },
+
+            new Radar() {
+                name = "Buccaneer's Radar",
+                tech = 8,
+                size = 28,
+                multipliers = new() {
+                    speed = 0.05f,
+                }
+            },
+
+            new Radar() {
+                name = "Mzungu Pinger",
+                tech = 8,
+                size = 27,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Sergeant's Radar",
+                tech = 8,
+                size = 15,
+                multipliers = new() {
+                    damage = 0.05f,
+                }
+            },
+
+            new Radar() {
+                name = "Axum Radar",
+                tech = 9,
+                size = 20,
+                multipliers = new() {
+                    energyRegen = 0.1f,
+                }
+            },
+
+            new Radar() {
+                name = "Crystal Ball Radar",
+                tech = 9,
+                size = 18,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Crystal Ball Radar+",
+                tech = 9,
+                size = 20,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Fine Tuned Axum Radar",
+                tech = 9,
+                size = 21,
+                multipliers = new() {
+                    energyRegen = 0.1f,
+                    tracking = 0.14f,
+                }
+            },
+
+            new Radar() {
+                name = "Gigantic Crystal Ball Radar",
+                tech = 9,
+                size = 86,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Micro Crystal Ball Radar",
+                tech = 9,
+                size = 12,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Nano Crystal Ball Radar",
+                tech = 9,
+                size = 11,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Oversized Crystal Ball Radar",
+                tech = 9,
+                size = 39,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Beautiful Eyes",
+                tech = 10,
+                size = 17,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Condemned Radar",
+                tech = 10,
+                size = 32,
+                multipliers = new() {
+                    damage = 0.02f,
+                    rateOfFire = 0.02f,
+                }
+            },
+
+            new Radar() {
+                name = "Constable Radar",
+                tech = 10,
+                size = 30,
+                multipliers = new() {
+                    damage = 0.05f,
+                }
+            },
+
+            new Radar() {
+                name = "Fine Tuned Beautiful Eyes",
+                tech = 10,
+                size = 16,
+                multipliers = new() {
+                    tracking = 0.15f,
+                }
+            },
+
+            new Radar() {
+                name = "Scarecrow Radar",
+                tech = 10,
+                size = 10,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Spyrite Radar",
+                tech = 10,
+                size = 82,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Eyerite Radar",
+                tech = 11,
+                size = 113,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Bear Gaze",
+                tech = 12,
+                size = 55,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Doomed Radar",
+                tech = 12,
+                size = 38,
+                multipliers = new() {
+                    damage = 0.03f,
+                    rateOfFire = 0.03f,
+                }
+            },
+
+            new Radar() {
+                name = "Elephant Ear",
+                tech = 12,
+                size = 63,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Enseek Radar",
+                tech = 12,
+                size = 46,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Enseek Radar+",
+                tech = 12,
+                size = 52,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Fine Tuned Enseek Radar+",
+                tech = 12,
+                size = 57,
+                multipliers = new() {
+                    tracking = 0.17f,
+                }
+            },
+
+            new Radar() {
+                name = "Gigantic Enseek Radar",
+                tech = 12,
+                size = 135,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Leopard Instinct",
+                tech = 12,
+                size = 16,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Micro Enseek Radar",
+                tech = 12,
+                size = 24,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Nano Enseek Radar",
+                tech = 12,
+                size = 18,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Oversized Enseek Radar",
+                tech = 12,
+                size = 68,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Tiger Eye",
+                tech = 12,
+                size = 26,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Watchrite Radar",
+                tech = 12,
+                size = 233,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Fine Tuned Inverto Radar",
+                tech = 14,
+                size = 13,
+                multipliers = new() {
+                    tracking = 0.19f,
+                }
+            },
+
+            new Radar() {
+                name = "Inverto Radar",
+                tech = 14,
+                size = 13,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Primal Bear Gaze",
+                tech = 14,
+                size = 64,
+                multipliers = new() {
+                    shield = 0.03f,
+                    energy = 0.03f,
+                }
+            },
+
+            new Radar() {
+                name = "Primal Elephant Ear",
+                tech = 14,
+                size = 75,
+                multipliers = new() {
+                    range = 0.03f,
+                }
+            },
+
+            new Radar() {
+                name = "Primal Tiger Eye",
+                tech = 14,
+                size = 30,
+                multipliers = new() {
+                    energyUseMultiplier = -0.02f,
+                }
+            },
+
+            new Radar() {
+                name = "Back of the Head",
+                tech = 15,
+                size = 43,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Face Hugger Antenna",
+                tech = 15,
+                size = 15,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Fine Tuned Back of the Head",
+                tech = 15,
+                size = 39,
+                multipliers = new() {
+                    tracking = 0.2f,
+                }
+            },
+
+            new Radar() {
+                name = "Herbal Vision",
+                tech = 15,
+                size = 38,
+                multipliers = new() {
+                    range = 0.1f,
+                }
+            },
+
+            new Radar() {
+                name = "Troll Nose",
+                tech = 15,
+                size = 24,
+                multipliers = new() {
+                    shieldRegen = 0.1f,
+                    tracking = 0.1f,
+                }
+            },
+
+            new Radar() {
+                name = "Bule ESP box",
+                tech = 16,
+                size = 31,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Fine Tuned Madman's Eyes",
+                tech = 17,
+                size = 20,
+                multipliers = new() {
+                    tracking = 0.22f,
+                }
+            },
+
+            new Radar() {
+                name = "Fine Tuned Sonic Radar+",
+                tech = 17,
+                size = 49,
+                multipliers = new() {
+                    tracking = 0.22f,
+                }
+            },
+
+            new Radar() {
+                name = "Gigantic Sonic Radar",
+                tech = 17,
+                size = 216,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Madman's Eyes",
+                tech = 17,
+                size = 22,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Micro Sonic Radar",
+                tech = 17,
+                size = 24,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Nano Sonic Radar",
+                tech = 17,
+                size = 14,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Oversized Sonic Radar",
+                tech = 17,
+                size = 105,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Pumpkin Ears",
+                tech = 17,
+                size = 47,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Red Nose Reindar",
+                tech = 17,
+                size = 32,
+                multipliers = new() {
+                    energyRegen = 0.1f,
+                }
+            },
+
+            new Radar() {
+                name = "Sonic Radar",
+                tech = 17,
+                size = 47,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Sonic Radar+",
+                tech = 17,
+                size = 50,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Fine Tuned Tunnel Vision",
+                tech = 18,
+                size = 39,
+                multipliers = new() {
+                    tracking = 0.23f,
+                }
+            },
+
+            new Radar() {
+                name = "Tunnel Vision",
+                tech = 18,
+                size = 44,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Fine Tuned Venusian Seeker",
+                tech = 19,
+                size = 32,
+                multipliers = new() {
+                    shieldRegen = 0.07f,
+                    tracking = 0.24f,
+                }
+            },
+
+            new Radar() {
+                name = "Oversized Tunnel Vision",
+                tech = 19,
+                size = 96,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Venusian Seeker",
+                tech = 19,
+                size = 33,
+                multipliers = new() {
+                    shieldRegen = 0.05f,
+                }
+            },
+
+            new Radar() {
+                name = "Brackish Poseidon Radar",
+                tech = 20,
+                size = 34,
+                multipliers = new() {
+                    energy = 0.15f,
+                }
+            },
+
+            new Radar() {
+                name = "Broodmother's Eyes",
+                tech = 20,
+                size = 23,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Bunny Ears",
+                tech = 20,
+                size = 53,
+                multipliers = new() {
+                    range = 0.05f,
+                }
+            },
+
+            new Radar() {
+                name = "Fine Tuned Mercurian Pharos",
+                tech = 20,
+                size = 20,
+                multipliers = new() {
+                    shield = 0.15f,
+                    tracking = 0.25f,
+                }
+            },
+
+            new Radar() {
+                name = "Fine Tuned Titan Radar+",
+                tech = 20,
+                size = 97,
+                multipliers = new() {
+                    tracking = 0.25f,
+                }
+            },
+
+            new Radar() {
+                name = "Giant Bulbous Eye",
+                tech = 20,
+                size = 47,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Gigantic Tunnel Vision",
+                tech = 20,
+                size = 211,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Lion Flair",
+                tech = 20,
+                size = 48,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Mercurian Pharos",
+                tech = 20,
+                size = 16,
+                multipliers = new() {
+                    shield = 0.1f,
+                }
+            },
+
+            new Radar() {
+                name = "Primal Lion Flair",
+                tech = 20,
+                size = 46,
+                multipliers = new() {
+                    tracking = 0.06f,
+                }
+            },
+
+            new Radar() {
+                name = "Primal Rhino Radar",
+                tech = 20,
+                size = 92,
+                multipliers = new() {
+                    range = 0.05f,
+                }
+            },
+
+            new Radar() {
+                name = "Primal Zebra Heightened Senses",
+                tech = 20,
+                size = 34,
+                multipliers = new() {
+                    tracking = 0.06f,
+                }
+            },
+
+            new Radar() {
+                name = "Rhino Radar",
+                tech = 20,
+                size = 101,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Shorted Zeus Radar",
+                tech = 20,
+                size = 84,
+                multipliers = new() {
+                    energyRegen = 0.05f,
+                }
+            },
+
+            new Radar() {
+                name = "The Emperor's Eyes",
+                tech = 20,
+                size = 104,
+                multipliers = new() {
+                    range = 0.22f,
+                }
+            },
+
+            new Radar() {
+                name = "Titan Radar",
+                tech = 20,
+                size = 91,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Titan Radar+",
+                tech = 20,
+                size = 98,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Zebra Heightened Senses",
+                tech = 20,
+                size = 35,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Amped Jupiter Olympios Radar",
+                tech = 21,
+                size = 696,
+                multipliers = new() {
+                    energyRegen = 0.1f,
+                }
+            },
+
+            new Radar() {
+                name = "Amped Jupiter Radar",
+                tech = 21,
+                size = 293,
+                multipliers = new() {
+                    energyRegen = 0.05f,
+                }
+            },
+
+            new Radar() {
+                name = "Amped Zeus Olympios Radar",
+                tech = 21,
+                size = 593,
+                multipliers = new() {
+                    energyRegen = 0.1f,
+                }
+            },
+
+            new Radar() {
+                name = "Amped Zeus Radar",
+                tech = 21,
+                size = 250,
+                multipliers = new() {
+                    energyRegen = 0.05f,
+                }
+            },
+
+            new Radar() {
+                name = "Distilled Neptune Radar",
+                tech = 21,
+                size = 20,
+                multipliers = new() {
+                    energy = 0.15f,
+                }
+            },
+
+            new Radar() {
+                name = "Distilled Poseidon Radar",
+                tech = 21,
+                size = 17,
+                multipliers = new() {
+                    energy = 0.15f,
+                }
+            },
+
+            new Radar() {
+                name = "Jupiter Olympios Radar",
+                tech = 21,
+                size = 143,
+                multipliers = new() {
+                    energyRegen = 0.1f,
+                }
+            },
+
+            new Radar() {
+                name = "Neptune Hippios Radar",
+                tech = 21,
+                size = 58,
+                multipliers = new() {
+                    energy = 0.3f,
+                }
+            },
+
+            new Radar() {
+                name = "Poseidon Hippios Radar",
+                tech = 21,
+                size = 50,
+                multipliers = new() {
+                    energy = 0.3f,
+                }
+            },
+
+            new Radar() {
+                name = "Poseidon Radar",
+                tech = 21,
+                size = 44,
+                multipliers = new() {
+                    energy = 0.15f,
+                }
+            },
+
+            new Radar() {
+                name = "Singular Jupiter Radar",
+                tech = 21,
+                size = 51,
+                multipliers = new() {
+                    energyRegen = 0.05f,
+                }
+            },
+
+            new Radar() {
+                name = "Singular Zeus Radar",
+                tech = 21,
+                size = 44,
+                multipliers = new() {
+                    energyRegen = 0.05f,
+                }
+            },
+
+            new Radar() {
+                name = "Solarian Scanner",
+                tech = 21,
+                size = 69,
+                multipliers = new() {
+                    resistances = 0.05f,
+                }
+            },
+
+            new Radar() {
+                name = "Surging Neptune Hippios Radar",
+                tech = 21,
+                size = 245,
+                multipliers = new() {
+                    energy = 0.3f,
+                }
+            },
+
+            new Radar() {
+                name = "Surging Neptune Radar",
+                tech = 21,
+                size = 124,
+                multipliers = new() {
+                    energy = 0.15f,
+                }
+            },
+
+            new Radar() {
+                name = "Surging Poseidon Hippios Radar",
+                tech = 21,
+                size = 210,
+                multipliers = new() {
+                    energy = 0.3f,
+                }
+            },
+
+            new Radar() {
+                name = "Surging Poseidon Radar",
+                tech = 21,
+                size = 106,
+                multipliers = new() {
+                    energy = 0.15f,
+                }
+            },
+
+            new Radar() {
+                name = "Twisted Blaster Eye",
+                tech = 21,
+                size = 34,
+                multipliers = new() {
+                    energyRegen = 0.02f,
+                }
+            },
+
+            new Radar() {
+                name = "Twisted Eyeballs",
+                tech = 21,
+                size = 92,
+                multipliers = new() {
+                    shield = 0.05f,
+                    range = 0.25f,
+                    hostility = 0.1f,
+                }
+            },
+
+            new Radar() {
+                name = "Twisted Obliteration Eye",
+                tech = 21,
+                size = 27,
+                multipliers = new() {
+                    speed = 0.01f,
+                }
+            },
+
+            new Radar() {
+                name = "Zeus Olympios Radar",
+                tech = 21,
+                size = 122,
+                multipliers = new() {
+                    energyRegen = 0.1f,
+                }
+            },
+
+            new Radar() {
+                name = "Zeus Radar",
+                tech = 21,
+                size = 108,
+                multipliers = new() {
+                    energyRegen = 0.05f,
+                }
+            },
+
+            new Radar() {
+                name = "Antu Locana",
+                tech = 22,
+                size = 60,
+                multipliers = new() {
+                    shieldRegen = 0.05f,
+                }
+            },
+
+            new Radar() {
+                name = "Antu Samvitalocana",
+                tech = 22,
+                size = 65,
+                multipliers = new() {
+                    shieldRegen = 0.07f,
+                    energyUseMultiplier = -0.1f,
+                }
+            },
+
+            new Radar() {
+                name = "Ayudhin Drsti",
+                tech = 22,
+                size = 57,
+                multipliers = new() {
+                    shieldRegen = 0.05f,
+                }
+            },
+
+            new Radar() {
+                name = "Ayudhin Kruradrsti",
+                tech = 22,
+                size = 59,
+                multipliers = new() {
+                    shieldRegen = 0.07f,
+                    energyRegen = 0.05f,
+                    damage = 0.02f,
+                }
+            },
+
+            new Radar() {
+                name = "Dhatri Devaniza",
+                tech = 22,
+                size = 60,
+                multipliers = new() {
+                    shieldRegen = 0.07f,
+                }
+            },
+
+            new Radar() {
+                name = "Dhatri Niza",
+                tech = 22,
+                size = 58,
+                multipliers = new() {
+                    shieldRegen = 0.05f,
+                }
+            },
+
+            new Radar() {
+                name = "Fragmented Kalthi Wareyes",
+                tech = 22,
+                size = 96,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Kalthi Wareyes",
+                tech = 22,
+                size = 100,
+                multipliers = new() {
+                    damage = 0.03f,
+                    rateOfFire = 0.03f,
+                }
+            },
+
+            new Radar() {
+                name = "Lightbringer",
+                tech = 22,
+                size = 259,
+                multipliers = new() {
+                    rateOfFire = 0.15f,
+                }
+            },
+
+            new Radar() {
+                name = "Lunarian Detector",
+                tech = 22,
+                size = 45,
+                multipliers = new() {
+                    energy = -0.05f,
+                    energyRegen = 0.05f,
+                }
+            },
+
+            new Radar() {
+                name = "Mythos Scanners",
+                tech = 22,
+                size = 48,
+                multipliers = new() {
+                    energyUseMultiplier = -0.03f,
+                    resistances = 0.03f,
+                }
+            },
+
+            new Radar() {
+                name = "Selenite Detector",
+                tech = 22,
+                size = 48,
+                multipliers = new() {
+                    energy = -0.1f,
+                    energyRegen = 0.1f,
+                }
+            },
+
+            new Radar() {
+                name = "Torchbearer",
+                tech = 22,
+                size = 18,
+                multipliers = new() {
+                    shield = 0.15f,
+                }
+            },
+
+            new Radar() {
+                name = "Twisted Dragon Eyeball",
+                tech = 22,
+                size = 94,
+                multipliers = new() {
+                    shield = 0.1f,
+                    range = 0.28f,
+                    hostility = 0.18f,
+                }
+            },
+
+            new Radar() {
+                name = "Twisted Eradicator Eye",
+                tech = 22,
+                size = 28,
+                multipliers = new() {
+                    speed = 0.02f,
+                }
+            },
+
+            new Radar() {
+                name = "Twisted Mechanical Eye",
+                tech = 22,
+                size = 46,
+                multipliers = new() {
+                    energyRegen = 0.05f,
+                }
+            },
+
+            new Radar() {
+                name = "Unobfuscator",
+                tech = 22,
+                size = 80,
+                multipliers = new() {
+                    range = 0.15f,
+                    tracking = 0.15f,
+                }
+            },
+
+            new Radar() {
+                name = "Vazi Locana",
+                tech = 22,
+                size = 116,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Brazen Gossamer",
+                tech = 23,
+                size = 79,
+                multipliers = new() {
+                    damage = -0.1f,
+                    hostility = 0.2f,
+                    resistances = 0.1f,
+                }
+            },
+
+            new Radar() {
+                name = "Explorer's Vision",
+                tech = 23,
+                size = 50,
+                multipliers = new() {
+                    speed = 0.1f,
+                }
+            },
+
+            new Radar() {
+                name = "Grand Tower",
+                tech = 23,
+                size = 126,
+                multipliers = new() {
+                    range = 0.15f,
+                }
+            },
+
+            new Radar() {
+                name = "Imperiled Lightbringer",
+                tech = 23,
+                size = 257,
+                multipliers = new() {
+                    rateOfFire = 0.15f,
+                }
+            },
+
+            new Radar() {
+                name = "Imperiled Torchbearer",
+                tech = 23,
+                size = 18,
+                multipliers = new() {
+                    shield = 0.15f,
+                }
+            },
+
+            new Radar() {
+                name = "Imperiled Unobfuscator",
+                tech = 23,
+                size = 79,
+                multipliers = new() {
+                    range = 0.15f,
+                    tracking = 0.15f,
+                }
+            },
+
+            new Radar() {
+                name = "Luminous Decanted Visionary Triangulator",
+                tech = 23,
+                size = 162,
+                multipliers = new() {
+                    energyUseMultiplier = -0.1f,
+                    damage = 0.1f,
+                    resistances = 0.1f,
+                }
+            },
+
+            new Radar() {
+                name = "Lustrous Decanted Visionary Protocol",
+                tech = 23,
+                size = 74,
+                multipliers = new() {
+                    energyUseMultiplier = -0.05f,
+                    damage = 0.05f,
+                    resistances = 0.05f,
+                }
+            },
+
+            new Radar() {
+                name = "Ocean Gauge",
+                tech = 23,
+                size = 18,
+                multipliers = new() {
+                    resistances = 0.04f,
+                }
+            },
+
+            new Radar() {
+                name = "Operative's Scanners",
+                tech = 23,
+                size = 83,
+                multipliers = new() {
+                    tracking = 0.1f,
+                    resistances = 0.04f,
+                        }
+
+            },
+                        new Radar() {
+                name = "Hulett Radar",
+                tech = 0,
+                size = 4,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Hulett Radar+",
+                tech = 0,
+                size = 4,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Bule Searcher",
+                tech = 2,
+                size = 9,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Gigantic Hulett Radar II",
+                tech = 2,
+                size = 25,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Hulett Radar II",
+                tech = 2,
+                size = 8,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Micro Hulett Radar II",
+                tech = 2,
+                size = 6,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Nano Hulett Radar II",
+                tech = 2,
+                size = 5,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Oversized Hulett Radar II",
+                tech = 2,
+                size = 14,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Lunar Radar",
+                tech = 3,
+                size = 10,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Amest Radar",
+                tech = 4,
+                size = 13,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Amest Radar+",
+                tech = 4,
+                size = 13,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Faranji Pinger",
+                tech = 4,
+                size = 10,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Gigantic Amest Radar",
+                tech = 4,
+                size = 68,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Micro Amest Radar",
+                tech = 4,
+                size = 8,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Nano Amest Radar",
+                tech = 4,
+                size = 7,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Oversized Amest Radar",
+                tech = 4,
+                size = 29,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Vazaha Searcher",
+                tech = 5,
+                size = 10,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Gigantic Sedest Radar",
+                tech = 6,
+                size = 76,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Micro Sedest Radar",
+                tech = 6,
+                size = 9,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Nano Sedest Radar",
+                tech = 6,
+                size = 7,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Oversized Sedest Radar",
+                tech = 6,
+                size = 32,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Sedest Radar",
+                tech = 6,
+                size = 13,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Sedest Radar+",
+                tech = 6,
+                size = 14,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Suqqa KoQuii Qok",
+                tech = 7,
+                size = 8,
+                multipliers = new() {
+                    speed = 0.02f,
+                }
+            },
+
+            new Radar() {
+                name = "Gigantic Sement Radar",
+                tech = 8,
+                size = 21,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Micro Sement Radar",
+                tech = 8,
+                size = 7,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Nano Sement Radar",
+                tech = 8,
+                size = 6,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Oversized Sement Radar",
+                tech = 8,
+                size = 16,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Sement Radar",
+                tech = 8,
+                size = 8,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Sement Radar+",
+                tech = 8,
+                size = 8,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Onyx Eyes",
+                tech = 9,
+                size = 12,
+                multipliers = new() {
+                    range = 0.05f,
+                    speed = 0.05f,
+                    hostility = -0.1f,
+                }
+            },
+
+            new Radar() {
+                name = "Gigantic Zeteny Radar",
+                tech = 10,
+                size = 89,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Micro Zeteny Radar",
+                tech = 10,
+                size = 17,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Nano Zeteny Radar",
+                tech = 10,
+                size = 10,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Oversized Zeteny Radar",
+                tech = 10,
+                size = 89,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Zeteny Radar",
+                tech = 10,
+                size = 34,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Zeteny Radar+",
+                tech = 10,
+                size = 37,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Efluvian Radar",
+                tech = 11,
+                size = 21,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Efluvian Radar+",
+                tech = 11,
+                size = 23,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Faranji Searcher",
+                tech = 11,
+                size = 13,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Gigantic Efluvian Radar",
+                tech = 11,
+                size = 93,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Micro Efluvian Radar",
+                tech = 11,
+                size = 13,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Nano Efluvian Radar",
+                tech = 11,
+                size = 9,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Oversized Efluvian Radar",
+                tech = 11,
+                size = 39,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Angelic Vision",
+                tech = 13,
+                size = 24,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Fine Tuned Angelic Vision",
+                tech = 13,
+                size = 24,
+                multipliers = new() {
+                    tracking = 0.18f,
+                }
+            },
+
+            new Radar() {
+                name = "Primal Leopard Instinct",
+                tech = 14,
+                size = 11,
+                multipliers = new() {
+                    damage = 0.02f,
+                }
+            },
+
+            new Radar() {
+                name = "Herbal Sensor",
+                tech = 15,
+                size = 25,
+                multipliers = new() {
+                    range = 0.1f,
+                    tracking = 0.1f,
+                }
+            },
+
+            new Radar() {
+                name = "UrQa Ukuk Qok",
+                tech = 15,
+                size = 10,
+                multipliers = new() {
+                    speed = 0.05f,
+                }
+            },
+
+            new Radar() {
+                name = "Fine Tuned Hawkeye Radar+",
+                tech = 19,
+                size = 30,
+                multipliers = new() {
+                    tracking = 0.24f,
+                }
+            },
+
+            new Radar() {
+                name = "Gigantic Hawkeye Radar",
+                tech = 19,
+                size = 117,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Hawkeye Radar",
+                tech = 19,
+                size = 47,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Hawkeye Radar+",
+                tech = 19,
+                size = 52,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Micro Hawkeye Radar",
+                tech = 19,
+                size = 22,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Nano Hawkeye Radar",
+                tech = 19,
+                size = 14,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Oversized Hawkeye Radar",
+                tech = 19,
+                size = 109,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Bent Pretender Ares Radar",
+                tech = 20,
+                size = 9,
+                multipliers = new() {
+                    damage = 0.03f,
+                }
+            },
+
+            new Radar() {
+                name = "Damaged Hermes Radar",
+                tech = 20,
+                size = 9,
+                multipliers = new() {
+                    speed = 0.01f,
+                }
+            },
+
+            new Radar() {
+                name = "Eyes of the Christmas Ghosts",
+                tech = 20,
+                size = 20,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Fine Tuned Iiuqok",
+                tech = 20,
+                size = 23,
+                multipliers = new() {
+                    tracking = 0.25f,
+                    speed = 0.02f,
+                }
+            },
+
+            new Radar() {
+                name = "Iiuqok",
+                tech = 20,
+                size = 23,
+                multipliers = new() {
+                    speed = 0.02f,
+                }
+            },
+
+            new Radar() {
+                name = "Panther Instinct",
+                tech = 20,
+                size = 12,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Primal Panther Instinct",
+                tech = 20,
+                size = 11,
+                multipliers = new() {
+                    damage = 0.05f,
+                }
+            },
+
+            new Radar() {
+                name = "UrQa Quiii Qok",
+                tech = 20,
+                size = 11,
+                multipliers = new() {
+                    speed = 0.05f,
+                }
+            },
+
+            new Radar() {
+                name = "Bloodstained Ares Radar",
+                tech = 21,
+                size = 12,
+                multipliers = new() {
+                    damage = 0.06f,
+                }
+            },
+
+            new Radar() {
+                name = "Bloodstained Mars Radar",
+                tech = 21,
+                size = 13,
+                multipliers = new() {
+                    damage = 0.06f,
+                }
+            },
+
+            new Radar() {
+                name = "Heavy Bloodstained Ares Radar",
+                tech = 21,
+                size = 31,
+                multipliers = new() {
+                    damage = 0.06f,
+                }
+            },
+
+            new Radar() {
+                name = "Heavy Bloodstained Mars Radar",
+                tech = 21,
+                size = 35,
+                multipliers = new() {
+                    damage = 0.06f,
+                }
+            },
+
+            new Radar() {
+                name = "Heavy Pretender Ares Radar",
+                tech = 21,
+                size = 31,
+                multipliers = new() {
+                    damage = 0.03f,
+                }
+            },
+
+            new Radar() {
+                name = "Heavy Pretender Mars Radar",
+                tech = 21,
+                size = 35,
+                multipliers = new() {
+                    damage = 0.03f,
+                }
+            },
+
+            new Radar() {
+                name = "Hermes Quicksilver Radar",
+                tech = 21,
+                size = 12,
+                multipliers = new() {
+                    speed = 0.02f,
+                }
+            },
+
+            new Radar() {
+                name = "Hermes Radar",
+                tech = 21,
+                size = 11,
+                multipliers = new() {
+                    speed = 0.02f,
+                }
+            },
+
+            new Radar() {
+                name = "Hydra Eyes",
+                tech = 21,
+                size = 17,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Mercury Quicksilver Radar",
+                tech = 21,
+                size = 14,
+                multipliers = new() {
+                    speed = 0.02f,
+                }
+            },
+
+            new Radar() {
+                name = "Nanite Pretender Ares Radar",
+                tech = 21,
+                size = 9,
+                multipliers = new() {
+                    damage = 0.03f,
+                }
+            },
+
+            new Radar() {
+                name = "Nanite Pretender Mars Radar",
+                tech = 21,
+                size = 10,
+                multipliers = new() {
+                    damage = 0.03f,
+                }
+            },
+
+            new Radar() {
+                name = "Pretender Ares Radar",
+                tech = 21,
+                size = 11,
+                multipliers = new() {
+                    damage = 0.03f,
+                }
+            },
+
+            new Radar() {
+                name = "Scopic Hermes Quicksilver Radar",
+                tech = 21,
+                size = 18,
+                multipliers = new() {
+                    speed = 0.04f,
+                }
+            },
+
+            new Radar() {
+                name = "Scopic Hermes Radar",
+                tech = 21,
+                size = 15,
+                multipliers = new() {
+                    speed = 0.04f,
+                }
+            },
+
+            new Radar() {
+                name = "Scopic Mercury Quicksilver Radar",
+                tech = 21,
+                size = 20,
+                multipliers = new() {
+                    speed = 0.04f,
+                }
+            },
+
+            new Radar() {
+                name = "Scopic Mercury Radar",
+                tech = 21,
+                size = 16,
+                multipliers = new() {
+                    speed = 0.04f,
+                }
+            },
+
+            new Radar() {
+                name = "Tapered Hermes Radar",
+                tech = 21,
+                size = 10,
+                multipliers = new() {
+                    speed = 0.02f,
+                }
+            },
+
+            new Radar() {
+                name = "Tapered Mercury Radar",
+                tech = 21,
+                size = 11,
+                multipliers = new() {
+                    speed = 0.02f,
+                }
+            },
+
+            new Radar() {
+                name = "Astral Sight",
+                tech = 22,
+                size = 150,
+                multipliers = new() {
+                    hostility = -0.12f,
+                }
+            },
+
+            new Radar() {
+                name = "Cara Aracaksan",
+                tech = 22,
+                size = 17,
+                multipliers = new() {
+                    shieldRegen = 0.07f,
+                    speed = 0.07f,
+                }
+            },
+
+            new Radar() {
+                name = "Cara Caksan",
+                tech = 22,
+                size = 16,
+                multipliers = new() {
+                    shieldRegen = 0.05f,
+                }
+            },
+
+            new Radar() {
+                name = "Hidden Eyes",
+                tech = 22,
+                size = 33,
+                multipliers = new() {
+                    speed = 0.1f,
+                }
+            },
+
+            new Radar() {
+                name = "Lunarian Locator",
+                tech = 22,
+                size = 24,
+                multipliers = new() {
+                    damage = 0.01f,
+                }
+            },
+
+            new Radar() {
+                name = "Sahvitra Caksan",
+                tech = 22,
+                size = 16,
+                multipliers = new() {
+                    // Add appropriate multipliers here
+                }
+            },
+
+            new Radar() {
+                name = "Selenite Locator",
+                tech = 22,
+                size = 25,
+                multipliers = new() {
+                    damage = 0.02f,
+                }
+            },
+
+            new Radar() {
+                name = "Unseen Glare",
+                tech = 22,
+                size = 59,
+                multipliers = new() {
+                    damage = 0.07f,
+                }
+            },
+
+            new Radar() {
+                name = "Imperiled Astral Sight",
+                tech = 23,
+                size = 149,
+                multipliers = new() {
+                    hostility = -0.12f,
+                }
+            },
+
+            new Radar() {
+                name = "Imperiled Hidden Eyes",
+                tech = 23,
+                size = 32,
+                multipliers = new() {
+                    speed = 0.1f,
+                }
+            },
+
+            new Radar() {
+                name = "Imperiled Unseen Glare",
+                tech = 23,
+                size = 57,
+                multipliers = new() {
+                    damage = 0.07f,
+                }
+            },
+        };        
+        public static List<Cloak> cloaks = new() {
+            new Cloak() {
+    name = "Minicoat",
+    tech = 0,
+    size = 3,
+    elec = 8,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Cloak() {
+    name = "Overcoat",
+    tech = 0,
+    size = 8,
+    elec = 11,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Cloak() {
+    name = "Overcoat+",
+    tech = 0,
+    size = 8,
+    elec = 10,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Cloak() {
+    name = "DaggerCloak",
+    tech = 1,
+    size = 14,
+    elec = 14,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Cloak() {
+    name = "DaggerCloak+",
+    tech = 1,
+    size = 14,
+    elec = 12,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Cloak() {
+    name = "Little Cloak",
+    tech = 1,
+    size = 4,
+    elec = 9,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Cloak() {
+    name = "Cloaklet",
+    tech = 2,
+    size = 6,
+    elec = 12,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Cloak() {
+    name = "UnCirculator",
+    tech = 2,
+    size = 25,
+    elec = 25,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Cloak() {
+    name = "UnCirculator+",
+    tech = 2,
+    size = 27,
+    elec = 23,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Cloak() {
+    name = "Shadowmutt",
+    tech = 3,
+    size = 32,
+    elec = 19,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Cloak() {
+    name = "Shadowmutt+",
+    tech = 3,
+    size = 34,
+    elec = 17,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Cloak() {
+    name = "Mythos Cloak",
+    tech = 4,
+    size = 19,
+    elec = 16,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Cloak() {
+    name = "Vazaha Adumbration",
+    tech = 4,
+    size = 22,
+    elec = 35,
+    multipliers = new() {
+        speed = 0.04f,
+    }
+},
+
+new Cloak() {
+    name = "Whisper",
+    tech = 5,
+    size = 56,
+    elec = 25,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Cloak() {
+    name = "Whisper+",
+    tech = 5,
+    size = 58,
+    elec = 22,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Cloak() {
+    name = "Onyx Overcoat",
+    tech = 6,
+    size = 26,
+    elec = 53,
+    multipliers = new() {
+        speed = 0.05f,
+        radar = 0.2f,
+    }
+},
+
+new Cloak() {
+    name = "Vazaha Cover",
+    tech = 6,
+    size = 61,
+    elec = 49,
+    multipliers = new() {
+        speed = 0.06f,
+    }
+},
+
+new Cloak() {
+    name = "Faranji Cloak",
+    tech = 7,
+    size = 72,
+    elec = 36,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Cloak() {
+    name = "Essence",
+    tech = 8,
+    size = 73,
+    elec = 33,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Cloak() {
+    name = "Essence+",
+    tech = 8,
+    size = 76,
+    elec = 30,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Cloak() {
+    name = "KoQuii qii",
+    tech = 8,
+    size = 35,
+    elec = 72,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Cloak() {
+    name = "Opal Overcoat",
+    tech = 8,
+    size = 49,
+    elec = 84,
+    multipliers = new() {
+        speed = 0.07f,
+        radar = 0.25f,
+    }
+},
+
+new Cloak() {
+    name = "Paxian Coat",
+    tech = 8,
+    size = 23,
+    elec = 21,
+    multipliers = new() {
+        radar = 0.3f,
+    }
+},
+
+new Cloak() {
+    name = "Bule Cloak",
+    tech = 9,
+    size = 86,
+    elec = 72,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Cloak() {
+    name = "Cloaking Amplifier",
+    tech = 9,
+    size = 2,
+    elec = 1,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Cloak() {
+    name = "Shrouding Channeler",
+    tech = 9,
+    size = 41,
+    elec = 81,
+    multipliers = new() {
+        shield = 0.05f,
+    }
+},
+
+new Cloak() {
+    name = "Dimension Collapse",
+    tech = 10,
+    size = 95,
+    elec = 98,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Cloak() {
+    name = "Dimension Collapse+",
+    tech = 10,
+    size = 96,
+    elec = 86,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Cloak() {
+    name = "Santa's Elven Cloak",
+    tech = 10,
+    size = 87,
+    elec = 50,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Cloak() {
+    name = "Shade's Cloak",
+    tech = 10,
+    size = 53,
+    elec = 47,
+    multipliers = new() {
+        visibility = -0.05f,
+    }
+},
+
+new Cloak() {
+    name = "Sliver",
+    tech = 10,
+    size = 76,
+    elec = 35,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Cloak() {
+    name = "Sliver+",
+    tech = 10,
+    size = 78,
+    elec = 31,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Cloak() {
+    name = "UrQa KoQuii",
+    tech = 10,
+    size = 39,
+    elec = 82,
+    multipliers = new() {
+        damage = 0.02f,
+    }
+},
+
+new Cloak() {
+    name = "Faranji Dark",
+    tech = 11,
+    size = 73,
+    elec = 63,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Cloak() {
+    name = "Leopard Sheath",
+    tech = 12,
+    size = 34,
+    elec = 53,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Cloak() {
+    name = "Mzungu Cloak",
+    tech = 12,
+    size = 150,
+    elec = 92,
+    multipliers = new() {
+        critChance = 0.1f,
+    }
+},
+
+new Cloak() {
+    name = "Paxian Cloak",
+    tech = 12,
+    size = 29,
+    elec = 29,
+    multipliers = new() {
+        radar = 0.4f,
+    }
+},
+
+new Cloak() {
+    name = "Vazaha Gloom",
+    tech = 13,
+    size = 113,
+    elec = 95,
+    multipliers = new() {
+        speed = 0.08f,
+    }
+},
+
+new Cloak() {
+    name = "Faranji Dimness 1",
+    tech = 14,
+    size = 23,
+    elec = 12,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Cloak() {
+    name = "Ghostback",
+    tech = 15,
+    size = 121,
+    elec = 74,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Cloak() {
+    name = "Ghostback+",
+    tech = 15,
+    size = 119,
+    elec = 63,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Cloak() {
+    name = "Faranji Dimness 2",
+    tech = 16,
+    size = 52,
+    elec = 28,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Cloak() {
+    name = "Paxian Cape",
+    tech = 16,
+    size = 10,
+    elec = 28,
+    multipliers = new() {
+        radar = 0.5f,
+    }
+},
+
+new Cloak() {
+    name = "Serious Shrouding Channeler",
+    tech = 16,
+    size = 67,
+    elec = 130,
+    multipliers = new() {
+        shield = 0.1f,
+    }
+},
+
+new Cloak() {
+    name = "Bule Obscuration 1",
+    tech = 17,
+    size = 203,
+    elec = 176,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Cloak() {
+    name = "Bule Obscuration 2",
+    tech = 18,
+    size = 283,
+    elec = 246,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Cloak() {
+    name = "Bule Abadi Cloak",
+    tech = 19,
+    size = 72,
+    elec = 66,
+    multipliers = new() {
+        visibility = -0.1f,
+    }
+},
+
+new Cloak() {
+    name = "Bule Obscuration 3",
+    tech = 19,
+    size = 369,
+    elec = 322,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Cloak() {
+    name = "KoQuii Qua",
+    tech = 19,
+    size = 59,
+    elec = 193,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Cloak() {
+    name = "Levasseur's Eyepatch",
+    tech = 19,
+    size = 18,
+    elec = 116,
+    multipliers = new() {
+        rateOfFire = 0.03f,
+        speed = 0.05f,
+        radar = -0.33f,
+    }
+},
+
+new Cloak() {
+    name = "Absent",
+    tech = 20,
+    size = 82,
+    elec = 100,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Cloak() {
+    name = "Hermes Tattered Cape",
+    tech = 20,
+    size = 42,
+    elec = 139,
+    multipliers = new() {
+        speed = 0.02f,
+        weight = -0.05f,
+    }
+},
+
+new Cloak() {
+    name = "Panther Darkness",
+    tech = 20,
+    size = 30,
+    elec = 67,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Cloak() {
+    name = "Primal Panther Darkness",
+    tech = 20,
+    size = 32,
+    elec = 77,
+    multipliers = new() {
+        hostility = -0.15f,
+    }
+},
+
+new Cloak() {
+    name = "Regenerative Cloak",
+    tech = 20,
+    size = 168,
+    elec = 171,
+    multipliers = new() {
+        shieldRegen = 0.25f,
+    }
+},
+
+new Cloak() {
+    name = "Titan Cloak",
+    tech = 20,
+    size = 217,
+    elec = 134,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Cloak() {
+    name = "Titan Cloak+",
+    tech = 20,
+    size = 224,
+    elec = 120,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Cloak() {
+    name = "Unholy Darkness",
+    tech = 20,
+    size = 21,
+    elec = 102,
+    multipliers = new() {
+        hostility = -0.2f,
+    }
+},
+
+new Cloak() {
+    name = "UrQa KoQuii Qa",
+    tech = 20,
+    size = 66,
+    elec = 103,
+    multipliers = new() {
+        damage = 0.04f,
+    }
+},
+
+new Cloak() {
+    name = "Dark Phase Shift Cloak",
+    tech = 21,
+    size = 35,
+    elec = 285,
+    multipliers = new() {
+        shieldRegen = -0.1f,
+        speed = 0.02f,
+        resistances = 0.15f,
+    }
+},
+
+new Cloak() {
+    name = "Hermes Black Cape",
+    tech = 21,
+    size = 55,
+    elec = 155,
+    multipliers = new() {
+        speed = 0.04f,
+        weight = -0.1f,
+    }
+},
+
+new Cloak() {
+    name = "Hermes Black Cloak",
+    tech = 21,
+    size = 142,
+    elec = 171,
+    multipliers = new() {
+        speed = 0.04f,
+        weight = -0.2f,
+    }
+},
+
+new Cloak() {
+    name = "Hermes Quicksilver Black Cape",
+    tech = 21,
+    size = 69,
+    elec = 180,
+    multipliers = new() {
+        speed = 0.08f,
+        weight = -0.1f,
+    }
+},
+
+new Cloak() {
+    name = "Hermes Quicksilver Black Cloak",
+    tech = 21,
+    size = 161,
+    elec = 196,
+    multipliers = new() {
+        speed = 0.08f,
+        weight = -0.2f,
+    }
+},
+
+new Cloak() {
+    name = "Hermes Tapered Black Cape",
+    tech = 21,
+    size = 27,
+    elec = 134,
+    multipliers = new() {
+        speed = 0.04f,
+        weight = -0.1f,
+    }
+},
+
+new Cloak() {
+    name = "Mercury Quicksilver Ebony Cape",
+    tech = 21,
+    size = 75,
+    elec = 180,
+    multipliers = new() {
+        speed = 0.08f,
+        weight = -0.1f,
+    }
+},
+
+new Cloak() {
+    name = "Mercury Quicksilver Ebony Cloak",
+    tech = 21,
+    size = 177,
+    elec = 196,
+    multipliers = new() {
+        speed = 0.08f,
+        weight = -0.2f,
+    }
+},
+
+new Cloak() {
+    name = "Mercury Tapered Ebony Cape",
+    tech = 21,
+    size = 30,
+    elec = 134,
+    multipliers = new() {
+        speed = 0.04f,
+        weight = -0.1f,
+    }
+},
+
+new Cloak() {
+    name = "Quantum Identity Refractor",
+    tech = 21,
+    size = 102,
+    elec = 167,
+    multipliers = new() {
+        damage = 0.1f,
+        speed = 0.02f,
+        critChance = 0.02f,
+    }
+},
+
+new Cloak() {
+    name = "Twisted Blaster Cloak",
+    tech = 21,
+    size = 80,
+    elec = 118,
+    multipliers = new() {
+        shieldRegen = 0.1f,
+        energyUseMultiplier = -0.01f,
+    }
+},
+
+new Cloak() {
+    name = "Twisted Obliteration Cloak",
+    tech = 21,
+    size = 40,
+    elec = 132,
+    multipliers = new() {
+        damage = 0.02f,
+        speed = 0.1f,
+    }
+},
+
+new Cloak() {
+    name = "Delquadrikamdon's Disguise",
+    tech = 22,
+    size = 184,
+    elec = 525,
+    multipliers = new() {
+        damage = 0.15f,
+        rateOfFire = -0.05f,
+        range = 0.1f,
+    }
+},
+
+new Cloak() {
+    name = "Paxian Concealer",
+    tech = 22,
+    size = 131,
+    elec = 135,
+    multipliers = new() {
+        // Add appropriate multipliers here
+    }
+},
+
+new Cloak() {
+    name = "Perilous Concealing",
+    tech = 22,
+    size = 66,
+    elec = 176,
+    multipliers = new() {
+        damage = 0.05f,
+        radar = 0.25f,
+    }
+},
+
+new Cloak() {
+    name = "Perilous Shrouding",
+    tech = 22,
+    size = 21,
+    elec = 144,
+    multipliers = new() {
+        damage = 0.05f,
+        rateOfFire = 0.05f,
+        resistances = 0.05f,
+    }
+},
+
+new Cloak() {
+    name = "Rajanicara Misa",
+    tech = 22,
+    size = 94,
+    elec = 156,
+    multipliers = new() {
+        critDamage = 0.1f,
+    }
+},
+
+new Cloak() {
+    name = "Rajanicaragupta Misa",
+    tech = 22,
+    size = 101,
+    elec = 196,
+    multipliers = new() {
+        damage = 0.05f,
+        critDamage = 0.15f,
+    }
+},
+
+new Cloak() {
+    name = "Twisted Eradicator Cloak",
+    tech = 22,
+    size = 48,
+    elec = 153,
+    multipliers = new() {
+        damage = 0.05f,
+        speed = 0.1f,
+    }
+},
+
+new Cloak() {
+    name = "Twisted Mechanical Cloak",
+    tech = 22,
+    size = 97,
+    elec = 136,
+    multipliers = new() {
+        shieldRegen = 0.15f,
+        energyUseMultiplier = -0.01f,
+    }
+},
+
+new Cloak() {
+    name = "UrQa KoQuii Qa'ik",
+    tech = 22,
+    size = 16,
+    elec = 141,
+    multipliers = new() {
+        resistances = 0.05f,
+        critChance = 0.05f,
+    }
+},
+
+new Cloak() {
+    name = "BZP-3000 Cloak",
+    tech = 23,
+    size = 150,
+    elec = 252,
+    multipliers = new() {
+        energyUseMultiplier = 0.05f,
+        critChance = 0.15f,
+    }
+},
+
+new Cloak() {
+    name = "Incorporeal Sheath",
+    tech = 23,
+    size = 340,
+    elec = 414,
+    multipliers = new() {
+        shieldRegen = 0.3f,
+    }
+},
+
+new Cloak() {
+    name = "LMD-800 Cloak",
+    tech = 23,
+    size = 49,
+    elec = 143,
+    multipliers = new() {
+        range = -0.1f,
+        tracking = 0.35f,
+    }
+},
+
+new Cloak() {
+    name = "Masala's Mantle",
+    tech = 23,
+    size = 113,
+    elec = 187,
+    multipliers = new() {
+        speed = 0.08f,
+        critChance = 0.12f,
+    }
+},
+
+new Cloak() {
+    name = "Masala's Robe",
+    tech = 23,
+    size = 113,
+    elec = 191,
+    multipliers = new() {
+        range = 0.25f,
+        critChance = 0.07f,
+    }
+},
+
+new Cloak() {
+    name = "Partisan's Sheath",
+    tech = 23,
+    size = 113,
+    elec = 187,
+    multipliers = new() {
+        shieldRegen = 0.25f,
+        energyUseMultiplier = -0.05f,
+    }
+},
+
+new Cloak() {
+    name = "Partisan's Veil",
+    tech = 23,
+    size = 113,
+    elec = 198,
+    multipliers = new() {
+        resistances = 0.05f,
+        tractorPower = 0.15f,
+    }
+},
+
+new Cloak() {
+    name = "Total Eclipse Obscurer",
+    tech = 23,
+    size = 310,
+    elec = 377,
+    multipliers = new() {
+        tracking = -0.1f,
+        critChance = 0.07f,
+        critDamage = 0.15f,
+    }
+}
+        };
+        public static List<Overloader> overloaders = new() {
+            new Overloader() {
+    name = "Damaged Volcom Mod",
+    tech = 0,
+    size = 6,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.05f,
+        rateOfFire = -0.05f,
+        range = -0.02f,
+    }
+},
+
+new Overloader() {
+    name = "Outlaw's Volcom Mods",
+    tech = 0,
+    size = 6,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.03f,
+    }
+},
+
+new Overloader() {
+    name = "Overloader Basic",
+    tech = 0,
+    size = 6,
+    elec = 25,
+    multipliers = new() {
+        damage = 0.12f,
+    }
+},
+
+new Overloader() {
+    name = "Overloader Stable 1",
+    tech = 0,
+    size = 6,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.04f,
+        rateOfFire = -0.04f,
+    }
+},
+
+new Overloader() {
+    name = "Prismatica's Mod",
+    tech = 0,
+    size = 6,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.1f,
+        rateOfFire = -0.15f,
+    }
+},
+
+new Overloader() {
+    name = "Nexus Scope",
+    tech = 1,
+    size = 8,
+    elec = 0,
+    multipliers = new() {
+        range = 0.08f,
+    }
+},
+
+new Overloader() {
+    name = "Nexus Fast Trigger",
+    tech = 2,
+    size = 10,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.01f,
+        rateOfFire = 0.1f,
+    }
+},
+
+new Overloader() {
+    name = "Overloader Projection",
+    tech = 2,
+    size = 10,
+    elec = 10,
+    multipliers = new() {
+        damage = -0.03f,
+        range = 0.3f,
+    }
+},
+
+new Overloader() {
+    name = "Frost Overloader",
+    tech = 3,
+    size = 12,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.01f,
+        rateOfFire = 0.05f,
+        tracking = 0.15f,
+    }
+},
+
+new Overloader() {
+    name = "Nexus Power Cells",
+    tech = 3,
+    size = 12,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.06f,
+    }
+},
+
+new Overloader() {
+    name = "Nexus Wonder all in One",
+    tech = 3,
+    size = 12,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.03f,
+        rateOfFire = 0.04f,
+        range = 0.04f,
+    }
+},
+
+new Overloader() {
+    name = "Blue Overloader Alpha",
+    tech = 4,
+    size = 14,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.06f,
+    }
+},
+
+new Overloader() {
+    name = "Celestica's Mod",
+    tech = 4,
+    size = 14,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.12f,
+        rateOfFire = -0.1f,
+    }
+},
+
+new Overloader() {
+    name = "Crusher's Special Modifications",
+    tech = 4,
+    size = 14,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.02f,
+        range = 0.1f,
+        critChance = 0.03f,
+    }
+},
+
+new Overloader() {
+    name = "Rime Overloader",
+    tech = 4,
+    size = 14,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.08f,
+    }
+},
+
+new Overloader() {
+    name = "Berserker Way",
+    tech = 5,
+    size = 16,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.23f,
+        range = -0.3f,
+    }
+},
+
+new Overloader() {
+    name = "Crazy Option",
+    tech = 5,
+    size = 16,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.08f,
+        rateOfFire = 0.02f,
+    }
+},
+
+new Overloader() {
+    name = "Neutralizing Focuser",
+    tech = 5,
+    size = 16,
+    elec = 0,
+    multipliers = new() {
+        rateOfFire = 0.23f,
+    }
+},
+
+new Overloader() {
+    name = "Offensive Drone Ops Tinkerer",
+    tech = 5,
+    size = 16,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.08f,
+        range = 0.03f,
+    }
+},
+
+new Overloader() {
+    name = "Overloader Rapid",
+    tech = 5,
+    size = 16,
+    elec = 17,
+    multipliers = new() {
+        damage = -0.02f,
+        rateOfFire = 0.4f,
+    }
+},
+
+new Overloader() {
+    name = "Overloader Stable 2",
+    tech = 5,
+    size = 16,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.08f,
+        rateOfFire = -0.05f,
+        range = 0.08f,
+    }
+},
+
+new Overloader() {
+    name = "Precision Attenuator",
+    tech = 5,
+    size = 16,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.05f,
+        critChance = 0.01f,
+        critDamage = 0.1f,
+    }
+},
+
+new Overloader() {
+    name = "Sniper Stabilitron",
+    tech = 5,
+    size = 16,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.03f,
+        range = 0.15f,
+    }
+},
+
+new Overloader() {
+    name = "Targeting Focuser",
+    tech = 5,
+    size = 16,
+    elec = 0,
+    multipliers = new() {
+        rateOfFire = 0.08f,
+        range = 0.1f,
+        tracking = 0.1f,
+    }
+},
+
+new Overloader() {
+    name = "Transference Economizer",
+    tech = 5,
+    size = 16,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.03f,
+        range = 0.05f,
+        transferenceEfficiency = 0.05f,
+    }
+},
+
+new Overloader() {
+    name = "Transference Targeter",
+    tech = 5,
+    size = 16,
+    elec = 0,
+    multipliers = new() {
+        damage = -0.08f,
+        rateOfFire = 0.02f,
+        range = 0.06f,
+        transferencePower = 0.4f,
+    }
+},
+
+new Overloader() {
+    name = "Cannon Mod",
+    tech = 6,
+    size = 19,
+    elec = 0,
+    multipliers = new() {
+        damage = -0.09f,
+        rateOfFire = 0.25f,
+        range = 0.25f,
+    }
+},
+
+new Overloader() {
+    name = "Heated Overloader",
+    tech = 6,
+    size = 19,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.11f,
+        rateOfFire = -0.1f,
+        range = 0.1f,
+    }
+},
+
+new Overloader() {
+    name = "Engineer Drone Controller",
+    tech = 7,
+    size = 21,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.01f,
+        range = 0.3f,
+    }
+},
+
+new Overloader() {
+    name = "Vulcanite Fire",
+    tech = 7,
+    size = 21,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.25f,
+        range = -0.25f,
+    }
+},
+
+new Overloader() {
+    name = "Banu Urk'qi'qii",
+    tech = 8,
+    size = 24,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.14f,
+    }
+},
+
+new Overloader() {
+    name = "Overloader Smooth",
+    tech = 8,
+    size = 24,
+    elec = 10,
+    multipliers = new() {
+        damage = 0.09f,
+        rateOfFire = 0.07f,
+        range = 0.07f,
+    }
+},
+
+new Overloader() {
+    name = "Berserker Method",
+    tech = 10,
+    size = 30,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.37f,
+        range = -0.4f,
+    }
+},
+
+new Overloader() {
+    name = "Crazy Controls",
+    tech = 10,
+    size = 30,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.13f,
+        rateOfFire = 0.04f,
+    }
+},
+
+new Overloader() {
+    name = "Neutralizing Focusator",
+    tech = 10,
+    size = 30,
+    elec = 0,
+    multipliers = new() {
+        rateOfFire = 0.38f,
+    }
+},
+
+new Overloader() {
+    name = "Offensive Drone Ops Manager",
+    tech = 10,
+    size = 30,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.12f,
+        range = 0.09f,
+    }
+},
+
+new Overloader() {
+    name = "Overloader Stable 3",
+    tech = 10,
+    size = 30,
+    elec = 0,
+    multipliers = new() {
+        damage = -0.03f,
+        rateOfFire = 0.45f,
+    }
+},
+
+new Overloader() {
+    name = "Precision Precizor",
+    tech = 10,
+    size = 30,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.08f,
+        critChance = 0.03f,
+        critDamage = 0.15f,
+    }
+},
+
+new Overloader() {
+    name = "Sniper Stabilizator",
+    tech = 10,
+    size = 30,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.06f,
+        range = 0.25f,
+    }
+},
+
+new Overloader() {
+    name = "Targeting Scanners",
+    tech = 10,
+    size = 30,
+    elec = 0,
+    multipliers = new() {
+        rateOfFire = 0.15f,
+        range = 0.15f,
+        tracking = 0.15f,
+    }
+},
+
+new Overloader() {
+    name = "Transference Concentrator",
+    tech = 10,
+    size = 30,
+    elec = 0,
+    multipliers = new() {
+        damage = -0.07f,
+        rateOfFire = 0.04f,
+        range = 0.1f,
+        transferencePower = 0.5f,
+    }
+},
+
+new Overloader() {
+    name = "Transference Qualitator",
+    tech = 10,
+    size = 30,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.03f,
+        range = 0.1f,
+        transferenceEfficiency = 0.1f,
+    }
+},
+
+new Overloader() {
+    name = "Mythic Celestica's Mod",
+    tech = 11,
+    size = 33,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.21f,
+    }
+},
+
+new Overloader() {
+    name = "Overloader Dastardly",
+    tech = 11,
+    size = 33,
+    elec = 35,
+    multipliers = new() {
+        damage = 0.39f,
+        rateOfFire = -0.05f,
+        range = -0.2f,
+    }
+},
+
+new Overloader() {
+    name = "Elephant Modifications",
+    tech = 13,
+    size = 39,
+    elec = 0,
+    multipliers = new() {
+        damage = -0.03f,
+        range = 0.2f,
+        transferenceEfficiency = 0.2f,
+    }
+},
+
+new Overloader() {
+    name = "Emergency Core Cooling System",
+    tech = 13,
+    size = 39,
+    elec = 35,
+    multipliers = new() {
+        damage = 0.4f,
+        rateOfFire = -0.1f,
+    }
+},
+
+new Overloader() {
+    name = "Overloader Stable 4",
+    tech = 13,
+    size = 39,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.09f,
+        rateOfFire = -0.12f,
+        range = 0.4f,
+    }
+},
+
+new Overloader() {
+    name = "Tiger Modifications",
+    tech = 13,
+    size = 39,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.25f,
+        rateOfFire = -0.1f,
+        range = -0.05f,
+    }
+},
+
+new Overloader() {
+    name = "Overloader Subtle",
+    tech = 14,
+    size = 42,
+    elec = 5,
+    multipliers = new() {
+        damage = 0.1f,
+        rateOfFire = 0.1f,
+        range = 0.1f,
+    }
+},
+
+new Overloader() {
+    name = "Turtle's Shell",
+    tech = 14,
+    size = 42,
+    elec = 0,
+    multipliers = new() {
+        damage = -0.21f,
+        transferencePower = 0.5f,
+        transferenceEfficiency = 0.2f,
+    }
+},
+
+new Overloader() {
+    name = "Crazy Settings",
+    tech = 15,
+    size = 45,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.19f,
+        rateOfFire = 0.05f,
+    }
+},
+
+new Overloader() {
+    name = "Emergency Shield Reconstructor",
+    tech = 15,
+    size = 45,
+    elec = 25,
+    multipliers = new() {
+        damage = -0.33f,
+        rateOfFire = 0.45f,
+        transferencePower = 1.4f,
+    }
+},
+
+new Overloader() {
+    name = "Neutralizing Focalizator",
+    tech = 15,
+    size = 45,
+    elec = 0,
+    multipliers = new() {
+        damage = -0.01f,
+        rateOfFire = 0.53f,
+    }
+},
+
+new Overloader() {
+    name = "Offensive Drone Ops Configurator",
+    tech = 15,
+    size = 45,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.16f,
+        range = 0.13f,
+    }
+},
+
+new Overloader() {
+    name = "Precision Accurator",
+    tech = 15,
+    size = 45,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.11f,
+        critChance = 0.05f,
+        critDamage = 0.2f,
+    }
+},
+
+new Overloader() {
+    name = "Sniper Stabilizer",
+    tech = 15,
+    size = 45,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.08f,
+        range = 0.35f,
+    }
+},
+
+new Overloader() {
+    name = "Targeting Computer",
+    tech = 15,
+    size = 45,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.01f,
+        rateOfFire = 0.22f,
+        range = 0.2f,
+        tracking = 0.2f,
+    }
+},
+
+new Overloader() {
+    name = "Transference Efficienator",
+    tech = 15,
+    size = 45,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.04f,
+        range = 0.15f,
+        transferenceEfficiency = 0.15f,
+    }
+},
+
+new Overloader() {
+    name = "Transference Focusor",
+    tech = 15,
+    size = 45,
+    elec = 0,
+    multipliers = new() {
+        damage = -0.06f,
+        rateOfFire = 0.07f,
+        range = 0.13f,
+        transferencePower = 0.6f,
+    }
+},
+
+new Overloader() {
+    name = "Latis Recta's Modifications",
+    tech = 16,
+    size = 49,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.09f,
+        rateOfFire = 0.25f,
+        range = 0.1f,
+        critChance = 0.05f,
+    }
+},
+
+new Overloader() {
+    name = "Orca's Teeth",
+    tech = 16,
+    size = 49,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.24f,
+        range = 0.15f,
+    }
+},
+
+new Overloader() {
+    name = "Overloader Stable 5",
+    tech = 16,
+    size = 49,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.39f,
+        rateOfFire = -0.25f,
+        range = -0.08f,
+    }
+},
+
+new Overloader() {
+    name = "Reaver's Rage",
+    tech = 16,
+    size = 49,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.3f,
+        rateOfFire = -0.22f,
+        range = 0.12f,
+    }
+},
+
+new Overloader() {
+    name = "Judicators Overloader",
+    tech = 17,
+    size = 52,
+    elec = 25,
+    multipliers = new() {
+        damage = 0.33f,
+        rateOfFire = -0.2f,
+        range = 0.2f,
+        hostility = -0.25f,
+    }
+},
+
+new Overloader() {
+    name = "Overloader King",
+    tech = 17,
+    size = 52,
+    elec = 17,
+    multipliers = new() {
+        damage = 0.19f,
+        range = 0.2f,
+    }
+},
+
+new Overloader() {
+    name = "Levasseur's Overloader",
+    tech = 19,
+    size = 59,
+    elec = 64,
+    multipliers = new() {
+        damage = 0.6f,
+        rateOfFire = 0.6f,
+        range = -0.33f,
+        tracking = -0.33f,
+    }
+},
+
+new Overloader() {
+    name = "Overloader Stable 6",
+    tech = 19,
+    size = 59,
+    elec = 0,
+    multipliers = new() {
+        damage = -0.01f,
+        rateOfFire = 0.5f,
+        range = 0.2f,
+    }
+},
+
+new Overloader() {
+    name = "Particle Acceleration Overloader",
+    tech = 19,
+    size = 59,
+    elec = 25,
+    multipliers = new() {
+        damage = -0.04f,
+        rateOfFire = 0.5f,
+        range = 0.55f,
+    }
+},
+
+new Overloader() {
+    name = "Testudo's Shell",
+    tech = 19,
+    size = 59,
+    elec = 0,
+    multipliers = new() {
+        damage = -0.06f,
+        transferencePower = 0.3f,
+        transferenceEfficiency = 0.2f,
+    }
+},
+
+new Overloader() {
+    name = "Anaconda's Venom Injector",
+    tech = 20,
+    size = 63,
+    elec = 25,
+    multipliers = new() {
+        damage = 0.26f,
+        rateOfFire = 0.1f,
+        critChance = 0.01f,
+        critDamage = 0.2f,
+    }
+},
+
+new Overloader() {
+    name = "Bart's Blasting Agent",
+    tech = 20,
+    size = 63,
+    elec = 55,
+    multipliers = new() {
+        damage = 0.71f,
+        rateOfFire = -0.5f,
+        range = 0.5f,
+    }
+},
+
+new Overloader() {
+    name = "Bedevere's Blessing",
+    tech = 20,
+    size = 63,
+    elec = 42,
+    multipliers = new() {
+        damage = 0.03f,
+        range = 0.3f,
+        tracking = -0.31f,
+        transferencePower = 0.8f,
+        transferenceEfficiency = 0.16f,
+    }
+},
+
+new Overloader() {
+    name = "Brutal Overloader",
+    tech = 20,
+    size = 63,
+    elec = 0,
+    multipliers = new() {
+        rateOfFire = 0.4f,
+        critChance = 0.1f,
+    }
+},
+
+new Overloader() {
+    name = "Death Warmed Overloader",
+    tech = 20,
+    size = 63,
+    elec = 25,
+    multipliers = new() {
+        damage = -0.05f,
+        rateOfFire = 0.6f,
+        range = 0.3f,
+        tracking = 0.2f,
+        hostility = 0.3f,
+    }
+},
+
+new Overloader() {
+    name = "Golagoay Vazaha Monkey Overloader",
+    tech = 20,
+    size = 63,
+    elec = 0,
+    multipliers = new() {
+        rateOfFire = -0.2f,
+        range = 0.27f,
+        transferencePower = 0.9f,
+    }
+},
+
+new Overloader() {
+    name = "Hephaestus Forged Overloader",
+    tech = 20,
+    size = 63,
+    elec = 25,
+    multipliers = new() {
+        damage = 0.87f,
+        rateOfFire = -0.25f,
+    }
+},
+
+new Overloader() {
+    name = "Marco's Cooler",
+    tech = 20,
+    size = 63,
+    elec = 25,
+    multipliers = new() {
+        damage = 0.36f,
+        range = 0.08f,
+        tracking = 0.1f,
+    }
+},
+
+new Overloader() {
+    name = "Mercurian Modifier",
+    tech = 20,
+    size = 63,
+    elec = 30,
+    multipliers = new() {
+        damage = 0.72f,
+        rateOfFire = 0.14f,
+        range = -0.5f,
+    }
+},
+
+new Overloader() {
+    name = "Overloader Titan",
+    tech = 20,
+    size = 63,
+    elec = 25,
+    multipliers = new() {
+        damage = 0.25f,
+        rateOfFire = -0.1f,
+        range = 0.3f,
+    }
+},
+
+new Overloader() {
+    name = "Panther Weapon Overloader",
+    tech = 20,
+    size = 63,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.23f,
+        rateOfFire = 0.2f,
+        range = -0.02f,
+    }
+},
+
+new Overloader() {
+    name = "Rhino Weapon Overloader",
+    tech = 20,
+    size = 63,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.15f,
+        range = 0.15f,
+        transferencePower = 0.3f,
+    }
+},
+
+new Overloader() {
+    name = "Silent Death",
+    tech = 20,
+    size = 63,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.53f,
+        range = -0.35f,
+    }
+},
+
+new Overloader() {
+    name = "Sputty's Eye",
+    tech = 20,
+    size = 63,
+    elec = 25,
+    multipliers = new() {
+        damage = 0.28f,
+        rateOfFire = 0.1f,
+        tracking = 0.3f,
+    }
+},
+
+new Overloader() {
+    name = "Swingarm's Hook",
+    tech = 20,
+    size = 63,
+    elec = 35,
+    multipliers = new() {
+        damage = 0.62f,
+        rateOfFire = -0.25f,
+        range = -0.25f,
+        tracking = 0.25f,
+    }
+},
+
+new Overloader() {
+    name = "Vigilante's Vice",
+    tech = 20,
+    size = 63,
+    elec = 25,
+    multipliers = new() {
+        damage = 0.2f,
+        rateOfFire = 0.1f,
+        range = 0.35f,
+    }
+},
+
+new Overloader() {
+    name = "Zebra Weapon Overloader",
+    tech = 20,
+    size = 63,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.31f,
+        rateOfFire = -0.06f,
+        range = 0.05f,
+    }
+},
+
+new Overloader() {
+    name = "Buzzing Oscillator",
+    tech = 21,
+    size = 67,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.39f,
+        rateOfFire = -0.25f,
+        range = 0.1f,
+    }
+},
+
+new Overloader() {
+    name = "Dark Overloader",
+    tech = 21,
+    size = 67,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.32f,
+        rateOfFire = -0.1f,
+        range = 0.1f,
+    }
+},
+
+new Overloader() {
+    name = "Glass Overloader",
+    tech = 21,
+    size = 67,
+    elec = 35,
+    multipliers = new() {
+        damage = 0.55f,
+        rateOfFire = 0.5f,
+        range = -0.15f,
+        hostility = 0.3f,
+    }
+},
+
+new Overloader() {
+    name = "Green Battleship Overloader",
+    tech = 21,
+    size = 67,
+    elec = 25,
+    multipliers = new() {
+        damage = 0.35f,
+        rateOfFire = -0.25f,
+        range = 0.5f,
+        hostility = 0.1f,
+    }
+},
+
+new Overloader() {
+    name = "Hermes Delirium Tremens",
+    tech = 21,
+    size = 67,
+    elec = 17,
+    multipliers = new() {
+        damage = 0.05f,
+        rateOfFire = 0.65f,
+        range = 0.1f,
+    }
+},
+
+new Overloader() {
+    name = "Hermes Power Punch",
+    tech = 21,
+    size = 67,
+    elec = 30,
+    multipliers = new() {
+        damage = 0.47f,
+        rateOfFire = -0.2f,
+        range = 0.1f,
+    }
+},
+
+new Overloader() {
+    name = "Jury Rigging of Hephaestus",
+    tech = 21,
+    size = 67,
+    elec = 25,
+    multipliers = new() {
+        damage = -0.25f,
+        rateOfFire = 1.0f,
+        range = 1.0f,
+    }
+},
+
+new Overloader() {
+    name = "Kidd's Volatile Wrath",
+    tech = 21,
+    size = 67,
+    elec = 35,
+    multipliers = new() {
+        damage = 0.43f,
+        rateOfFire = -0.15f,
+        range = 0.1f,
+    }
+},
+
+new Overloader() {
+    name = "Kidd's Wrath",
+    tech = 21,
+    size = 67,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.37f,
+        rateOfFire = -0.2f,
+        range = 0.05f,
+    }
+},
+
+new Overloader() {
+    name = "Lady Marvin's Fractured Amplifier",
+    tech = 21,
+    size = 1,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.5f,
+        rateOfFire = 2.25f,
+        range = -0.5f,
+        hostility = -0.42f,
+    }
+},
+
+new Overloader() {
+    name = "Lady Melvin's Shattered Aegis",
+    tech = 21,
+    size = 1,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.85f,
+        rateOfFire = -0.25f,
+        range = 0.5f,
+        hostility = 6.66f,
+    }
+},
+
+new Overloader() {
+    name = "Ocelli Modification",
+    tech = 21,
+    size = 67,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.19f,
+        rateOfFire = -0.15f,
+        range = 0.5f,
+        tracking = 0.15f,
+    }
+},
+
+new Overloader() {
+    name = "Rage of Ares",
+    tech = 21,
+    size = 67,
+    elec = 42,
+    multipliers = new() {
+        damage = 0.31f,
+        rateOfFire = 0.5f,
+        range = 0.5f,
+        tracking = -0.25f,
+    }
+},
+
+new Overloader() {
+    name = "Strength of Poseidon",
+    tech = 21,
+    size = 67,
+    elec = 25,
+    multipliers = new() {
+        damage = 0.62f,
+        critChance = -0.1f,
+    }
+},
+
+new Overloader() {
+    name = "Telendo Overloader",
+    tech = 21,
+    size = 67,
+    elec = 25,
+    multipliers = new() {
+        damage = 0.01f,
+        rateOfFire = 0.6f,
+        range = 0.2f,
+        tracking = 0.3f,
+    }
+},
+
+new Overloader() {
+    name = "Twisted Death Overloader",
+    tech = 21,
+    size = 67,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.31f,
+        range = -0.1f,
+    }
+},
+
+new Overloader() {
+    name = "Undead Narwhal's Pointy Horn",
+    tech = 21,
+    size = 67,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.29f,
+        range = 0.05f,
+    }
+},
+
+new Overloader() {
+    name = "Wrath of Zeus",
+    tech = 21,
+    size = 67,
+    elec = 42,
+    multipliers = new() {
+        damage = 0.43f,
+        range = 0.7f,
+        tracking = -0.25f,
+    }
+},
+
+new Overloader() {
+    name = "Crazy Specifications",
+    tech = 22,
+    size = 71,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.29f,
+        rateOfFire = 0.3f,
+        range = 0.15f,
+    }
+},
+
+new Overloader() {
+    name = "Divine Overloader",
+    tech = 22,
+    size = 71,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.21f,
+        rateOfFire = 0.25f,
+    }
+},
+
+new Overloader() {
+    name = "Frenzied Presence",
+    tech = 22,
+    size = 71,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.71f,
+        range = -0.55f,
+    }
+},
+
+new Overloader() {
+    name = "Isvasa Kostha",
+    tech = 22,
+    size = 71,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.03f,
+        range = 0.25f,
+        critDamage = 0.5f,
+    }
+},
+
+new Overloader() {
+    name = "Lockdown Protocol",
+    tech = 22,
+    size = 71,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.15f,
+        range = 0.2f,
+    }
+},
+
+new Overloader() {
+    name = "Neutralizing Scanner",
+    tech = 22,
+    size = 71,
+    elec = 0,
+    multipliers = new() {
+        damage = -0.03f,
+        rateOfFire = 0.75f,
+        range = -0.03f,
+    }
+},
+
+new Overloader() {
+    name = "Perilous Offensive Modifier",
+    tech = 22,
+    size = 71,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.11f,
+        rateOfFire = 0.35f,
+        range = 0.1f,
+    }
+},
+
+new Overloader() {
+    name = "Perilous Offensive Overloader",
+    tech = 22,
+    size = 71,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.1f,
+        rateOfFire = 0.3f,
+        range = 0.1f,
+    }
+},
+
+new Overloader() {
+    name = "Perilous Quickened Modifier",
+    tech = 22,
+    size = 71,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.02f,
+        rateOfFire = 0.7f,
+        range = 0.2f,
+        critChance = -0.05f,
+    }
+},
+
+new Overloader() {
+    name = "Perilous Quickened Overloader",
+    tech = 22,
+    size = 71,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.06f,
+        rateOfFire = 0.6f,
+        range = 0.1f,
+        critChance = -0.05f,
+    }
+},
+
+new Overloader() {
+    name = "Perilous Rejigging Modifier",
+    tech = 22,
+    size = 71,
+    elec = 0,
+    multipliers = new() {
+        damage = -0.14f,
+        range = 0.1f,
+        transferenceEfficiency = 0.5f,
+    }
+},
+
+new Overloader() {
+    name = "Perilous Rejigging Overloader",
+    tech = 22,
+    size = 71,
+    elec = 0,
+    multipliers = new() {
+        damage = -0.14f,
+        range = 0.1f,
+        transferenceEfficiency = 0.45f,
+    }
+},
+
+new Overloader() {
+    name = "Perilous Supportive Modifier",
+    tech = 22,
+    size = 71,
+    elec = 0,
+    multipliers = new() {
+        damage = -0.1f,
+        rateOfFire = 0.4f,
+        transferencePower = 0.8f,
+    }
+},
+
+new Overloader() {
+    name = "Perilous Supportive Overloader",
+    tech = 22,
+    size = 71,
+    elec = 0,
+    multipliers = new() {
+        damage = -0.1f,
+        rateOfFire = 0.35f,
+        transferencePower = 0.7f,
+    }
+},
+
+new Overloader() {
+    name = "Precision Pinpointer",
+    tech = 22,
+    size = 71,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.27f,
+        rateOfFire = -0.2f,
+        critChance = 0.05f,
+        critDamage = 0.3f,
+    }
+},
+
+new Overloader() {
+    name = "Stabilizing Coil",
+    tech = 22,
+    size = 71,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.32f,
+        rateOfFire = -0.2f,
+        range = 0.4f,
+        tracking = -0.25f,
+    }
+},
+
+new Overloader() {
+    name = "Strontium Overloader",
+    tech = 22,
+    size = 71,
+    elec = 0,
+    multipliers = new() {
+        damage = -0.01f,
+        rateOfFire = 0.5f,
+        range = 0.2f,
+        tracking = 0.25f,
+    }
+},
+
+new Overloader() {
+    name = "Targeting Mainframe",
+    tech = 22,
+    size = 71,
+    elec = 0,
+    multipliers = new() {
+        damage = -0.11f,
+        rateOfFire = 0.42f,
+        range = 0.42f,
+        tracking = 0.42f,
+    }
+},
+
+new Overloader() {
+    name = "Transference Optimizer",
+    tech = 22,
+    size = 71,
+    elec = 0,
+    multipliers = new() {
+        damage = -0.06f,
+        rateOfFire = -0.2f,
+        range = 0.15f,
+        transferenceEfficiency = 0.5f,
+    }
+},
+
+new Overloader() {
+    name = "Unstable Offensive Overloader",
+    tech = 22,
+    size = 71,
+    elec = 55,
+    multipliers = new() {
+        damage = 0.19f,
+        rateOfFire = 0.45f,
+        range = 0.1f,
+    }
+},
+
+new Overloader() {
+    name = "Unstable Quickened Overloader",
+    tech = 22,
+    size = 71,
+    elec = 55,
+    multipliers = new() {
+        damage = -0.09f,
+        rateOfFire = 0.9f,
+        range = 0.3f,
+        critChance = 0.1f,
+    }
+},
+
+new Overloader() {
+    name = "Unstable Supportive Overloader",
+    tech = 22,
+    size = 71,
+    elec = 55,
+    multipliers = new() {
+        rateOfFire = 0.5f,
+        range = 0.1f,
+        transferencePower = 0.6f,
+    }
+},
+
+new Overloader() {
+    name = "UrQa Ukuk'qa",
+    tech = 22,
+    size = 71,
+    elec = 0,
+    multipliers = new() {
+        damage = -0.04f,
+        rateOfFire = 0.33f,
+        range = 0.58f,
+        critChance = 0.03f,
+    }
+},
+
+new Overloader() {
+    name = "Zarkara Kostha",
+    tech = 22,
+    size = 71,
+    elec = 0,
+    multipliers = new() {
+        damage = 0.07f,
+        rateOfFire = 0.4f,
+        range = 0.15f,
+    }
+},
+
+new Overloader() {
+    name = "Aberrant Defocusizing Overloader",
+    tech = 23,
+    size = 75,
+    elec = 0,
+    multipliers = new() {
+        damage = 1.06f,
+        rateOfFire = 0.5f,
+        tracking = -0.67f,
+        critChance = -0.35f,
+        critDamage = -0.35f,
+    }
+},
+
+new Overloader() {
+    name = "Fallen Designator",
+    tech = 23,
+    size = 75,
+    elec = 25,
+    multipliers = new() {
+        damage = 0.3f,
+        rateOfFire = -0.1f,
+        range = 0.2f,
+        critChance = 0.1f,
+    }
+},
+
+new Overloader() {
+    name = "Glamorous Rejuvenating Curative Troche",
+    tech = 23,
+    size = 75,
+    elec = 55,
+    multipliers = new() {
+        damage = 0.08f,
+        range = 0.2f,
+        tracking = 0.35f,
+        transferencePower = 1.0f,
+    }
+},
+
+new Overloader() {
+    name = "Luminous Vexating Potentiation Analyzer",
+    tech = 23,
+    size = 75,
+    elec = 55,
+    multipliers = new() {
+        damage = 0.88f,
+        rateOfFire = 0.7f,
+        range = -0.33f,
+        tracking = -0.33f,
+    }
+},
+
+new Overloader() {
+    name = "Lustrous Corporeal Projection Mechanism",
+    tech = 23,
+    size = 75,
+    elec = 25,
+    multipliers = new() {
+        damage = 0.15f,
+        range = 0.45f,
+        tracking = 0.65f,
+    }
+},
+
+new Overloader() {
+    name = "Redbeard's Tricks",
+    tech = 23,
+    size = 75,
+    elec = 25,
+    multipliers = new() {
+        damage = 0.25f,
+        rateOfFire = 0.25f,
+        hostility = 0.1f,
+        critChance = 0.15f,
+        critDamage = 0.3f,
+    }
+},
+
+new Overloader() {
+    name = "XJQ-5000 Overloader",
+    tech = 23,
+    size = 75,
+    elec = 20,
+    multipliers = new() {
+        rateOfFire = 1.0f,
+    }
+},
+
+new Overloader() {
+    name = "ZYR-200 Overloader",
+    tech = 23,
+    size = 75,
+    elec = 46,
+    multipliers = new() {
+        damage = 0.5f,
+    }
+},
+
+
+
+
+
+        };
         public static List<Augmenter> augmenters = new() {
            new() {
     name = "Junior Operative's Accurized Conduits Augmenter",
