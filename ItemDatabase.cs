@@ -11714,13 +11714,14 @@ new Shield() {
 
 
         };
-        public static List<Energy> energies = new() {
+        public static List<Energy> energies = new()
+        {
             new Energy() {
     name = "Arcadian Energy",
     tech = 0,
     size = 18,
     bank = 780,
-    //regen = 107.5,
+    regen = 107.50f,
     multipliers = new() {
         damage = 0.2f,
     }
@@ -11731,7 +11732,7 @@ new Energy() {
     tech = 0,
     size = 10,
     bank = 1500,
-    //regen = 75.0,
+    regen = 75.00f,
     multipliers = new() {
         shield = 0.1f,
         shieldRegen = 0.1f,
@@ -11743,7 +11744,7 @@ new Energy() {
     tech = 0,
     size = 10,
     bank = 500,
-    //regen = 125.0,
+    regen = 125.00f,
     multipliers = new() {
         energyUseMultiplier = -0.2f,
     }
@@ -11754,7 +11755,7 @@ new Energy() {
     tech = 0,
     size = 9,
     bank = 525,
-    //regen = 130.83,
+    regen = 130.83f,
     multipliers = new() {
         energyUseMultiplier = -0.2f,
     }
@@ -11765,7 +11766,7 @@ new Energy() {
     tech = 0,
     size = 6,
     bank = 610,
-    //regen = 83.33,
+    regen = 83.33f,
     multipliers = new() {
         shield = 0.1f,
         shieldRegen = 0.1f,
@@ -11777,7 +11778,7 @@ new Energy() {
     tech = 0,
     size = 5,
     bank = 640,
-    //regen = 87.5,
+    regen = 87.50f,
     multipliers = new() {
         shield = 0.1f,
         shieldRegen = 0.1f,
@@ -11789,7 +11790,7 @@ new Energy() {
     tech = 0,
     size = 40,
     bank = 625,
-    //regen = 155.83,
+    regen = 155.83f,
     multipliers = new() {
         energyUseMultiplier = -0.2f,
     }
@@ -11800,7 +11801,7 @@ new Energy() {
     tech = 0,
     size = 5,
     bank = 450,
-    //regen = 112.5,
+    regen = 112.50f,
     multipliers = new() {
         energyUseMultiplier = -0.2f,
     }
@@ -11811,7 +11812,7 @@ new Energy() {
     tech = 0,
     size = 3,
     bank = 425,
-    //regen = 105.83,
+    regen = 105.83f,
     multipliers = new() {
         energyUseMultiplier = -0.2f,
     }
@@ -11822,7 +11823,7 @@ new Energy() {
     tech = 0,
     size = 20,
     bank = 575,
-    //regen = 143.33,
+    regen = 143.33f,
     multipliers = new() {
         energyUseMultiplier = -0.2f,
     }
@@ -11833,7 +11834,7 @@ new Energy() {
     tech = 0,
     size = 59,
     bank = 1200,
-    //regen = 192.5,
+    regen = 192.50f,
     multipliers = new() {
         firingCooldownDivider = 0.3f,
     }
@@ -11844,7 +11845,7 @@ new Energy() {
     tech = 0,
     size = 19,
     bank = 1100,
-    //regen = 154.16,
+    regen = 154.16f,
     multipliers = new() {
         firingCooldownDivider = 0.4f,
     }
@@ -11855,7 +11856,7 @@ new Energy() {
     tech = 0,
     size = 10,
     bank = 980,
-    //regen = 134.16,
+    regen = 134.16f,
     multipliers = new() {
         firingCooldownDivider = 0.2f,
     }
@@ -11866,7 +11867,7 @@ new Energy() {
     tech = 1,
     size = 7,
     bank = 630,
-    //regen = 128.33,
+    regen = 128.33f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -11877,7 +11878,7 @@ new Energy() {
     tech = 1,
     size = 6,
     bank = 661,
-    //regen = 134.16,
+    regen = 134.16f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -11888,7 +11889,7 @@ new Energy() {
     tech = 1,
     size = 36,
     bank = 1212,
-    //regen = 138.33,
+    regen = 138.33f,
     multipliers = new() {
         shieldRegen = 0.2f,
         energyUseMultiplier = -0.2f,
@@ -11900,7 +11901,7 @@ new Energy() {
     tech = 1,
     size = 9,
     bank = 970,
-    //regen = 110.83,
+    regen = 110.83f,
     multipliers = new() {
         shieldRegen = 0.2f,
         energyUseMultiplier = -0.2f,
@@ -11912,7 +11913,7 @@ new Energy() {
     tech = 1,
     size = 8,
     bank = 1018,
-    //regen = 115.83,
+    regen = 115.83f,
     multipliers = new() {
         shieldRegen = 0.2f,
         energyUseMultiplier = -0.2f,
@@ -11924,7 +11925,7 @@ new Energy() {
     tech = 1,
     size = 68,
     bank = 2800,
-    //regen = 76.66,
+    regen = 76.66f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -11935,7 +11936,7 @@ new Energy() {
     tech = 1,
     size = 61,
     bank = 2940,
-    //regen = 80.0,
+    regen = 80.00f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -11946,7 +11947,7 @@ new Energy() {
     tech = 1,
     size = 5,
     bank = 873,
-    //regen = 99.16,
+    regen = 99.16f,
     multipliers = new() {
         shieldRegen = 0.2f,
         energyUseMultiplier = -0.2f,
@@ -11958,7 +11959,7 @@ new Energy() {
     tech = 1,
     size = 34,
     bank = 3200,
-    //regen = 159.16,
+    regen = 159.16f,
     multipliers = new() {
         energyUseMultiplier = -0.05f,
         range = 0.1f,
@@ -11970,7 +11971,7 @@ new Energy() {
     tech = 1,
     size = 20,
     bank = 2900,
-    //regen = 142.5,
+    regen = 142.50f,
     multipliers = new() {
         energyUseMultiplier = -0.05f,
         range = 0.2f,
@@ -11982,7 +11983,7 @@ new Energy() {
     tech = 1,
     size = 21,
     bank = 3000,
-    //regen = 145.83,
+    regen = 145.83f,
     multipliers = new() {
         energyUseMultiplier = -0.05f,
         range = 0.1f,
@@ -11994,7 +11995,7 @@ new Energy() {
     tech = 1,
     size = 2,
     bank = 824,
-    //regen = 94.16,
+    regen = 94.16f,
     multipliers = new() {
         shieldRegen = 0.2f,
         energyUseMultiplier = -0.2f,
@@ -12006,7 +12007,7 @@ new Energy() {
     tech = 1,
     size = 18,
     bank = 1115,
-    //regen = 126.66,
+    regen = 126.66f,
     multipliers = new() {
         shieldRegen = 0.2f,
         energyUseMultiplier = -0.2f,
@@ -12018,7 +12019,7 @@ new Energy() {
     tech = 2,
     size = 25,
     bank = 1700,
-    //regen = 168.33,
+    regen = 168.33f,
     multipliers = new() {
         shield = 0.3f,
         firingCooldownDivider = 0.3f,
@@ -12030,7 +12031,7 @@ new Energy() {
     tech = 2,
     size = 23,
     bank = 1700,
-    //regen = 168.33,
+    regen = 168.33f,
     multipliers = new() {
         energyUseMultiplier = -0.1f,
         range = 0.1f,
@@ -12042,7 +12043,7 @@ new Energy() {
     tech = 2,
     size = 10,
     bank = 1200,
-    //regen = 203.33,
+    regen = 203.33f,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -12053,7 +12054,7 @@ new Energy() {
     tech = 2,
     size = 14,
     bank = 1300,
-    //regen = 230.0,
+    regen = 230.00f,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -12064,7 +12065,7 @@ new Energy() {
     tech = 2,
     size = 15,
     bank = 1300,
-    //regen = 256.66,
+    regen = 256.66f,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -12075,7 +12076,7 @@ new Energy() {
     tech = 2,
     size = 19,
     bank = 1400,
-    //regen = 137.5,
+    regen = 137.50f,
     multipliers = new() {
         range = 0.4f,
     }
@@ -12086,7 +12087,7 @@ new Energy() {
     tech = 2,
     size = 17,
     bank = 1470,
-    //regen = 144.16,
+    regen = 144.16f,
     multipliers = new() {
         range = 0.4f,
     }
@@ -12097,7 +12098,7 @@ new Energy() {
     tech = 2,
     size = 76,
     bank = 1750,
-    //regen = 171.66,
+    regen = 171.66f,
     multipliers = new() {
         range = 0.4f,
     }
@@ -12108,7 +12109,7 @@ new Energy() {
     tech = 2,
     size = 23,
     bank = 1400,
-    //regen = 246.66,
+    regen = 246.66f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12119,7 +12120,7 @@ new Energy() {
     tech = 2,
     size = 10,
     bank = 1260,
-    //regen = 123.33,
+    regen = 123.33f,
     multipliers = new() {
         range = 0.4f,
     }
@@ -12130,7 +12131,7 @@ new Energy() {
     tech = 2,
     size = 5,
     bank = 1190,
-    //regen = 116.66,
+    regen = 116.66f,
     multipliers = new() {
         range = 0.4f,
     }
@@ -12141,7 +12142,7 @@ new Energy() {
     tech = 2,
     size = 38,
     bank = 1609,
-    //regen = 157.5,
+    regen = 157.50f,
     multipliers = new() {
         range = 0.4f,
     }
@@ -12152,7 +12153,7 @@ new Energy() {
     tech = 2,
     size = 10,
     bank = 1500,
-    //regen = 144.16,
+    regen = 144.16f,
     multipliers = new() {
         damage = 0.1f,
     }
@@ -12163,7 +12164,7 @@ new Energy() {
     tech = 3,
     size = 6,
     bank = 1300,
-    //regen = 200.0,
+    regen = 200.00f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12174,7 +12175,7 @@ new Energy() {
     tech = 3,
     size = 16,
     bank = 1600,
-    //regen = 241.66,
+    regen = 241.66f,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -12185,7 +12186,7 @@ new Energy() {
     tech = 3,
     size = 17,
     bank = 1700,
-    //regen = 260.0,
+    regen = 260.00f,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -12196,7 +12197,7 @@ new Energy() {
     tech = 3,
     size = 19,
     bank = 1700,
-    //regen = 290.83,
+    regen = 290.83f,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -12207,7 +12208,7 @@ new Energy() {
     tech = 3,
     size = 92,
     bank = 4125,
-    //regen = 151.66,
+    regen = 151.66f,
     multipliers = new() {
         damage = 0.15f,
     }
@@ -12218,7 +12219,7 @@ new Energy() {
     tech = 3,
     size = 30,
     bank = 2300,
-    //regen = 202.5,
+    regen = 202.50f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12229,7 +12230,7 @@ new Energy() {
     tech = 3,
     size = 23,
     bank = 3300,
-    //regen = 121.66,
+    regen = 121.66f,
     multipliers = new() {
         damage = 0.15f,
     }
@@ -12240,7 +12241,7 @@ new Energy() {
     tech = 3,
     size = 21,
     bank = 3465,
-    //regen = 127.5,
+    regen = 127.50f,
     multipliers = new() {
         damage = 0.15f,
     }
@@ -12251,7 +12252,7 @@ new Energy() {
     tech = 3,
     size = 12,
     bank = 2970,
-    //regen = 109.16,
+    regen = 109.16f,
     multipliers = new() {
         damage = 0.15f,
     }
@@ -12262,7 +12263,7 @@ new Energy() {
     tech = 3,
     size = 6,
     bank = 2805,
-    //regen = 103.33,
+    regen = 103.33f,
     multipliers = new() {
         damage = 0.15f,
     }
@@ -12273,7 +12274,7 @@ new Energy() {
     tech = 3,
     size = 58,
     bank = 5600,
-    //regen = 30.83,
+    regen = 30.83f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12284,7 +12285,7 @@ new Energy() {
     tech = 3,
     size = 52,
     bank = 5880,
-    //regen = 31.66,
+    regen = 31.66f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12295,7 +12296,7 @@ new Energy() {
     tech = 3,
     size = 46,
     bank = 3794,
-    //regen = 139.16,
+    regen = 139.16f,
     multipliers = new() {
         damage = 0.15f,
     }
@@ -12306,7 +12307,7 @@ new Energy() {
     tech = 3,
     size = 35,
     bank = 1700,
-    //regen = 260.83,
+    regen = 260.83f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12317,7 +12318,7 @@ new Energy() {
     tech = 3,
     size = 14,
     bank = 1400,
-    //regen = 205.83,
+    regen = 205.83f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12328,7 +12329,7 @@ new Energy() {
     tech = 3,
     size = 23,
     bank = 2600,
-    //regen = 242.5,
+    regen = 242.50f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12339,7 +12340,7 @@ new Energy() {
     tech = 3,
     size = 20,
     bank = 2400,
-    //regen = 210.0,
+    regen = 210.00f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12350,7 +12351,7 @@ new Energy() {
     tech = 3,
     size = 20,
     bank = 2400,
-    //regen = 200.83,
+    regen = 200.83f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12361,7 +12362,7 @@ new Energy() {
     tech = 3,
     size = 8,
     bank = 1100,
-    //regen = 163.33,
+    regen = 163.33f,
     multipliers = new() {
         firingCooldownDivider = 0.05f,
     }
@@ -12372,7 +12373,7 @@ new Energy() {
     tech = 4,
     size = 27,
     bank = 1900,
-    //regen = 255.0,
+    regen = 255.00f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12383,7 +12384,7 @@ new Energy() {
     tech = 4,
     size = 17,
     bank = 2100,
-    //regen = 155.83,
+    regen = 155.83f,
     multipliers = new() {
         shield = 0.25f,
     }
@@ -12394,7 +12395,7 @@ new Energy() {
     tech = 4,
     size = 15,
     bank = 2205,
-    //regen = 163.33,
+    regen = 163.33f,
     multipliers = new() {
         shield = 0.25f,
     }
@@ -12405,7 +12406,7 @@ new Energy() {
     tech = 4,
     size = 68,
     bank = 2625,
-    //regen = 194.16,
+    regen = 194.16f,
     multipliers = new() {
         shield = 0.25f,
     }
@@ -12416,7 +12417,7 @@ new Energy() {
     tech = 4,
     size = 80,
     bank = 3125,
-    //regen = 235.0,
+    regen = 235.00f,
     multipliers = new() {
         energyUseMultiplier = -0.2f,
     }
@@ -12427,7 +12428,7 @@ new Energy() {
     tech = 4,
     size = 34,
     bank = 2415,
-    //regen = 179.16,
+    regen = 179.16f,
     multipliers = new() {
         shield = 0.25f,
     }
@@ -12438,7 +12439,7 @@ new Energy() {
     tech = 4,
     size = 40,
     bank = 2875,
-    //regen = 215.83,
+    regen = 215.83f,
     multipliers = new() {
         energyUseMultiplier = -0.2f,
     }
@@ -12449,7 +12450,7 @@ new Energy() {
     tech = 4,
     size = 20,
     bank = 2500,
-    //regen = 188.33,
+    regen = 188.33f,
     multipliers = new() {
         energyUseMultiplier = -0.2f,
     }
@@ -12460,7 +12461,7 @@ new Energy() {
     tech = 4,
     size = 18,
     bank = 2625,
-    //regen = 197.5,
+    regen = 197.50f,
     multipliers = new() {
         energyUseMultiplier = -0.2f,
     }
@@ -12471,7 +12472,7 @@ new Energy() {
     tech = 4,
     size = 111,
     bank = 3400,
-    //regen = 260.0,
+    regen = 260.00f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12482,7 +12483,7 @@ new Energy() {
     tech = 5,
     size = 18,
     bank = 2100,
-    //regen = 252.5,
+    regen = 252.50f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12493,7 +12494,7 @@ new Energy() {
     tech = 5,
     size = 16,
     bank = 2400,
-    //regen = 282.5,
+    regen = 282.50f,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -12504,7 +12505,7 @@ new Energy() {
     tech = 5,
     size = 17,
     bank = 2400,
-    //regen = 304.16,
+    regen = 304.16f,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -12515,7 +12516,7 @@ new Energy() {
     tech = 5,
     size = 18,
     bank = 2500,
-    //regen = 340.0,
+    regen = 340.00f,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -12526,7 +12527,7 @@ new Energy() {
     tech = 5,
     size = 284,
     bank = 11500,
-    //regen = 50.0,
+    regen = 50.00f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12537,7 +12538,7 @@ new Energy() {
     tech = 5,
     size = 116,
     bank = 2750,
-    //regen = 329.16,
+    regen = 329.16f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12548,7 +12549,7 @@ new Energy() {
     tech = 5,
     size = 11,
     bank = 1700,
-    //regen = 200.83,
+    regen = 200.83f,
     multipliers = new() {
         firingCooldownDivider = 0.06f,
     }
@@ -12559,7 +12560,7 @@ new Energy() {
     tech = 5,
     size = 40,
     bank = 3400,
-    //regen = 226.66,
+    regen = 226.66f,
     multipliers = new() {
         shield = 0.1f,
         shieldRegen = 0.05f,
@@ -12572,7 +12573,7 @@ new Energy() {
     tech = 5,
     size = 36,
     bank = 8280,
-    //regen = 35.83,
+    regen = 35.83f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12583,7 +12584,7 @@ new Energy() {
     tech = 5,
     size = 15,
     bank = 1980,
-    //regen = 236.66,
+    regen = 236.66f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12594,7 +12595,7 @@ new Energy() {
     tech = 5,
     size = 21,
     bank = 3700,
-    //regen = 242.5,
+    regen = 242.50f,
     multipliers = new() {
         energyUseMultiplier = -0.05f,
         range = 0.1f,
@@ -12606,7 +12607,7 @@ new Energy() {
     tech = 5,
     size = 87,
     bank = 9000,
-    //regen = 294.16,
+    regen = 294.16f,
     multipliers = new() {
         energyUseMultiplier = -0.05f,
         range = 0.1f,
@@ -12618,7 +12619,7 @@ new Energy() {
     tech = 5,
     size = 31,
     bank = 4000,
-    //regen = 263.33,
+    regen = 263.33f,
     multipliers = new() {
         energyUseMultiplier = -0.05f,
         range = 0.1f,
@@ -12630,7 +12631,7 @@ new Energy() {
     tech = 5,
     size = 18,
     bank = 7820,
-    //regen = 33.33,
+    regen = 33.33f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12641,7 +12642,7 @@ new Energy() {
     tech = 5,
     size = 7,
     bank = 1870,
-    //regen = 223.33,
+    regen = 223.33f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12652,7 +12653,7 @@ new Energy() {
     tech = 5,
     size = 142,
     bank = 10580,
-    //regen = 45.83,
+    regen = 45.83f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12663,7 +12664,7 @@ new Energy() {
     tech = 5,
     size = 58,
     bank = 2530,
-    //regen = 302.5,
+    regen = 302.50f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12674,7 +12675,7 @@ new Energy() {
     tech = 5,
     size = 27,
     bank = 3400,
-    //regen = 225.0,
+    regen = 225.00f,
     multipliers = new() {
         damage = 0.1f,
     }
@@ -12685,7 +12686,7 @@ new Energy() {
     tech = 5,
     size = 13,
     bank = 2000,
-    //regen = 236.66,
+    regen = 236.66f,
     multipliers = new() {
         energyUseMultiplier = -0.05f,
     }
@@ -12696,7 +12697,7 @@ new Energy() {
     tech = 5,
     size = 71,
     bank = 9200,
-    //regen = 40.0,
+    regen = 40.00f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12707,7 +12708,7 @@ new Energy() {
     tech = 5,
     size = 64,
     bank = 9660,
-    //regen = 41.66,
+    regen = 41.66f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12718,7 +12719,7 @@ new Energy() {
     tech = 5,
     size = 29,
     bank = 2200,
-    //regen = 263.33,
+    regen = 263.33f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12729,7 +12730,7 @@ new Energy() {
     tech = 5,
     size = 26,
     bank = 2310,
-    //regen = 275.83,
+    regen = 275.83f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12740,7 +12741,7 @@ new Energy() {
     tech = 6,
     size = 28,
     bank = 3300,
-    //regen = 200.0,
+    regen = 200.00f,
     multipliers = new() {
         shield = 0.2f,
         damage = 0.2f,
@@ -12753,7 +12754,7 @@ new Energy() {
     tech = 6,
     size = 25,
     bank = 3465,
-    //regen = 210.0,
+    regen = 210.00f,
     multipliers = new() {
         shield = 0.2f,
         damage = 0.2f,
@@ -12766,7 +12767,7 @@ new Energy() {
     tech = 6,
     size = 10,
     bank = 2500,
-    //regen = 268.33,
+    regen = 268.33f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12777,7 +12778,7 @@ new Energy() {
     tech = 6,
     size = 16,
     bank = 1900,
-    //regen = 207.5,
+    regen = 207.50f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12788,7 +12789,7 @@ new Energy() {
     tech = 6,
     size = 64,
     bank = 2375,
-    //regen = 250.0,
+    regen = 250.00f,
     multipliers = new() {
         energyUseMultiplier = -0.25f,
     }
@@ -12799,7 +12800,7 @@ new Energy() {
     tech = 6,
     size = 16,
     bank = 1900,
-    //regen = 200.0,
+    regen = 200.00f,
     multipliers = new() {
         energyUseMultiplier = -0.25f,
     }
@@ -12810,7 +12811,7 @@ new Energy() {
     tech = 6,
     size = 14,
     bank = 1995,
-    //regen = 210.0,
+    regen = 210.00f,
     multipliers = new() {
         energyUseMultiplier = -0.25f,
     }
@@ -12821,7 +12822,7 @@ new Energy() {
     tech = 6,
     size = 8,
     bank = 1710,
-    //regen = 180.0,
+    regen = 180.00f,
     multipliers = new() {
         energyUseMultiplier = -0.25f,
     }
@@ -12832,7 +12833,7 @@ new Energy() {
     tech = 6,
     size = 4,
     bank = 1615,
-    //regen = 170.0,
+    regen = 170.00f,
     multipliers = new() {
         energyUseMultiplier = -0.25f,
     }
@@ -12843,7 +12844,7 @@ new Energy() {
     tech = 6,
     size = 32,
     bank = 2185,
-    //regen = 230.0,
+    regen = 230.00f,
     multipliers = new() {
         energyUseMultiplier = -0.25f,
     }
@@ -12854,7 +12855,7 @@ new Energy() {
     tech = 6,
     size = 27,
     bank = 2800,
-    //regen = 318.33,
+    regen = 318.33f,
     multipliers = new() {
         damage = 0.05f,
         firingCooldownDivider = 0.05f,
@@ -12866,7 +12867,7 @@ new Energy() {
     tech = 6,
     size = 28,
     bank = 3100,
-    //regen = 377.5,
+    regen = 377.50f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12877,7 +12878,7 @@ new Energy() {
     tech = 6,
     size = 26,
     bank = 3100,
-    //regen = 334.16,
+    regen = 334.16f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12888,7 +12889,7 @@ new Energy() {
     tech = 6,
     size = 25,
     bank = 2900,
-    //regen = 317.5,
+    regen = 317.50f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12899,7 +12900,7 @@ new Energy() {
     tech = 7,
     size = 12,
     bank = 1600,
-    //regen = 240.83,
+    regen = 240.83f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12910,7 +12911,7 @@ new Energy() {
     tech = 7,
     size = 38,
     bank = 4900,
-    //regen = 266.66,
+    regen = 266.66f,
     multipliers = new() {
         damage = 0.15f,
     }
@@ -12921,7 +12922,7 @@ new Energy() {
     tech = 7,
     size = 34,
     bank = 4600,
-    //regen = 254.16,
+    regen = 254.16f,
     multipliers = new() {
         shield = 0.1f,
         shieldRegen = 0.08f,
@@ -12934,7 +12935,7 @@ new Energy() {
     tech = 7,
     size = 26,
     bank = 3200,
-    //regen = 314.16,
+    regen = 314.16f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12945,7 +12946,7 @@ new Energy() {
     tech = 7,
     size = 18,
     bank = 2400,
-    //regen = 355.83,
+    regen = 355.83f,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -12956,7 +12957,7 @@ new Energy() {
     tech = 7,
     size = 19,
     bank = 2500,
-    //regen = 383.33,
+    regen = 383.33f,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -12967,7 +12968,7 @@ new Energy() {
     tech = 7,
     size = 30,
     bank = 2700,
-    //regen = 450.83,
+    regen = 450.83f,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -12978,7 +12979,7 @@ new Energy() {
     tech = 7,
     size = 112,
     bank = 4625,
-    //regen = 254.16,
+    regen = 254.16f,
     multipliers = new() {
         energyUseMultiplier = -0.1f,
         damage = 0.1f,
@@ -12990,7 +12991,7 @@ new Energy() {
     tech = 7,
     size = 24,
     bank = 3000,
-    //regen = 298.33,
+    regen = 298.33f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13001,7 +13002,7 @@ new Energy() {
     tech = 7,
     size = 14,
     bank = 3330,
-    //regen = 182.5,
+    regen = 182.50f,
     multipliers = new() {
         energyUseMultiplier = -0.1f,
         damage = 0.1f,
@@ -13013,7 +13014,7 @@ new Energy() {
     tech = 7,
     size = 28,
     bank = 3700,
-    //regen = 203.33,
+    regen = 203.33f,
     multipliers = new() {
         energyUseMultiplier = -0.1f,
         damage = 0.1f,
@@ -13025,7 +13026,7 @@ new Energy() {
     tech = 7,
     size = 25,
     bank = 3885,
-    //regen = 213.33,
+    regen = 213.33f,
     multipliers = new() {
         energyUseMultiplier = -0.1f,
         damage = 0.1f,
@@ -13037,7 +13038,7 @@ new Energy() {
     tech = 7,
     size = 13,
     bank = 1700,
-    //regen = 254.16,
+    regen = 254.16f,
     multipliers = new() {
         firingCooldownDivider = 0.07f,
     }
@@ -13048,7 +13049,7 @@ new Energy() {
     tech = 7,
     size = 7,
     bank = 3145,
-    //regen = 172.5,
+    regen = 172.50f,
     multipliers = new() {
         energyUseMultiplier = -0.1f,
         damage = 0.1f,
@@ -13060,7 +13061,7 @@ new Energy() {
     tech = 7,
     size = 24,
     bank = 2900,
-    //regen = 285.83,
+    regen = 285.83f,
     multipliers = new() {
         energyUseMultiplier = -0.2f,
     }
@@ -13071,7 +13072,7 @@ new Energy() {
     tech = 7,
     size = 22,
     bank = 3045,
-    //regen = 300.0,
+    regen = 300.00f,
     multipliers = new() {
         energyUseMultiplier = -0.2f,
     }
@@ -13082,7 +13083,7 @@ new Energy() {
     tech = 7,
     size = 56,
     bank = 4255,
-    //regen = 233.33,
+    regen = 233.33f,
     multipliers = new() {
         energyUseMultiplier = -0.1f,
         damage = 0.1f,
@@ -13094,7 +13095,7 @@ new Energy() {
     tech = 7,
     size = 17,
     bank = 2900,
-    //regen = 280.0,
+    regen = 280.00f,
     multipliers = new() {
         energyUseMultiplier = -0.1f,
     }
@@ -13105,7 +13106,7 @@ new Energy() {
     tech = 7,
     size = 21,
     bank = 3900,
-    //regen = 215.83,
+    regen = 215.83f,
     multipliers = new() {
         energyUseMultiplier = -0.1f,
     }
@@ -13116,7 +13117,7 @@ new Energy() {
     tech = 7,
     size = 22,
     bank = 2800,
-    //regen = 275.0,
+    regen = 275.00f,
     multipliers = new() {
         shield = 0.03f,
         shieldRegen = -0.02f,
@@ -13128,7 +13129,7 @@ new Energy() {
     tech = 8,
     size = 52,
     bank = 6400,
-    //regen = 334.16,
+    regen = 334.16f,
     multipliers = new() {
         damage = 0.1f,
         firingCooldownDivider = 0.1f,
@@ -13140,7 +13141,7 @@ new Energy() {
     tech = 8,
     size = 25,
     bank = 2800,
-    //regen = 257.5,
+    regen = 257.50f,
     multipliers = new() {
         damage = 0.2f,
         firingCooldownDivider = 0.2f,
@@ -13152,7 +13153,7 @@ new Energy() {
     tech = 8,
     size = 20,
     bank = 2800,
-    //regen = 383.33,
+    regen = 383.33f,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -13163,7 +13164,7 @@ new Energy() {
     tech = 8,
     size = 22,
     bank = 2900,
-    //regen = 412.5,
+    regen = 412.50f,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -13174,7 +13175,7 @@ new Energy() {
     tech = 8,
     size = 32,
     bank = 3100,
-    //regen = 470.0,
+    regen = 470.00f,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -13185,7 +13186,7 @@ new Energy() {
     tech = 8,
     size = 100,
     bank = 3500,
-    //regen = 321.66,
+    regen = 321.66f,
     multipliers = new() {
         damage = 0.2f,
         firingCooldownDivider = 0.2f,
@@ -13197,7 +13198,7 @@ new Energy() {
     tech = 8,
     size = 140,
     bank = 5625,
-    //regen = 281.66,
+    regen = 281.66f,
     multipliers = new() {
         damage = 0.2f,
         range = 0.25f,
@@ -13209,7 +13210,7 @@ new Energy() {
     tech = 8,
     size = 111,
     bank = 7700,
-    //regen = 402.5,
+    regen = 402.50f,
     multipliers = new() {
         shield = 0.03f,
     }
@@ -13220,7 +13221,7 @@ new Energy() {
     tech = 8,
     size = 175,
     bank = 14700,
-    //regen = 298.33,
+    regen = 298.33f,
     multipliers = new() {
         energyUseMultiplier = -0.2f,
     }
@@ -13231,7 +13232,7 @@ new Energy() {
     tech = 8,
     size = 28,
     bank = 3500,
-    //regen = 316.66,
+    regen = 316.66f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13242,7 +13243,7 @@ new Energy() {
     tech = 8,
     size = 13,
     bank = 2520,
-    //regen = 231.66,
+    regen = 231.66f,
     multipliers = new() {
         damage = 0.2f,
         firingCooldownDivider = 0.2f,
@@ -13254,7 +13255,7 @@ new Energy() {
     tech = 8,
     size = 18,
     bank = 4050,
-    //regen = 202.5,
+    regen = 202.50f,
     multipliers = new() {
         damage = 0.2f,
         range = 0.25f,
@@ -13266,7 +13267,7 @@ new Energy() {
     tech = 8,
     size = 6,
     bank = 2380,
-    //regen = 218.33,
+    regen = 218.33f,
     multipliers = new() {
         damage = 0.2f,
         firingCooldownDivider = 0.2f,
@@ -13278,7 +13279,7 @@ new Energy() {
     tech = 8,
     size = 9,
     bank = 3825,
-    //regen = 191.66,
+    regen = 191.66f,
     multipliers = new() {
         damage = 0.2f,
         range = 0.25f,
@@ -13290,7 +13291,7 @@ new Energy() {
     tech = 8,
     size = 50,
     bank = 3219,
-    //regen = 295.83,
+    regen = 295.83f,
     multipliers = new() {
         damage = 0.2f,
         firingCooldownDivider = 0.2f,
@@ -13302,7 +13303,7 @@ new Energy() {
     tech = 8,
     size = 70,
     bank = 5175,
-    //regen = 259.16,
+    regen = 259.16f,
     multipliers = new() {
         damage = 0.2f,
         range = 0.25f,
@@ -13314,7 +13315,7 @@ new Energy() {
     tech = 8,
     size = 34,
     bank = 4300,
-    //regen = 389.16,
+    regen = 389.16f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13325,7 +13326,7 @@ new Energy() {
     tech = 8,
     size = 15,
     bank = 2200,
-    //regen = 296.66,
+    regen = 296.66f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13336,7 +13337,7 @@ new Energy() {
     tech = 8,
     size = 35,
     bank = 4500,
-    //regen = 225.83,
+    regen = 225.83f,
     multipliers = new() {
         damage = 0.2f,
         range = 0.25f,
@@ -13348,7 +13349,7 @@ new Energy() {
     tech = 8,
     size = 32,
     bank = 4725,
-    //regen = 236.66,
+    regen = 236.66f,
     multipliers = new() {
         damage = 0.2f,
         range = 0.25f,
@@ -13360,7 +13361,7 @@ new Energy() {
     tech = 9,
     size = 13,
     bank = 2900,
-    //regen = 357.5,
+    regen = 357.50f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13371,7 +13372,7 @@ new Energy() {
     tech = 9,
     size = 24,
     bank = 2500,
-    //regen = 309.16,
+    regen = 309.16f,
     multipliers = new() {
         shieldRegen = 0.3f,
         damage = 0.1f,
@@ -13383,7 +13384,7 @@ new Energy() {
     tech = 9,
     size = 22,
     bank = 2625,
-    //regen = 324.16,
+    regen = 324.16f,
     multipliers = new() {
         shieldRegen = 0.3f,
         damage = 0.1f,
@@ -13395,7 +13396,7 @@ new Energy() {
     tech = 9,
     size = 40,
     bank = 5500,
-    //regen = 255.83,
+    regen = 255.83f,
     multipliers = new() {
         shield = 0.3f,
         shieldRegen = 0.3f,
@@ -13407,7 +13408,7 @@ new Energy() {
     tech = 9,
     size = 53,
     bank = 7200,
-    //regen = 336.66,
+    regen = 336.66f,
     multipliers = new() {
         energyUseMultiplier = -0.05f,
         damage = 0.1f,
@@ -13420,7 +13421,7 @@ new Energy() {
     tech = 9,
     size = 84,
     bank = 8000,
-    //regen = 374.16,
+    regen = 374.16f,
     multipliers = new() {
         energyUseMultiplier = -0.05f,
         range = 0.1f,
@@ -13432,7 +13433,7 @@ new Energy() {
     tech = 9,
     size = 94,
     bank = 8600,
-    //regen = 450.83,
+    regen = 450.83f,
     multipliers = new() {
         energyUseMultiplier = -0.05f,
         range = 0.1f,
@@ -13444,7 +13445,7 @@ new Energy() {
     tech = 9,
     size = 30,
     bank = 3900,
-    //regen = 323.33,
+    regen = 323.33f,
     multipliers = new() {
         energyUseMultiplier = -0.25f,
     }
@@ -13455,7 +13456,7 @@ new Energy() {
     tech = 9,
     size = 25,
     bank = 3400,
-    //regen = 479.16,
+    regen = 479.16f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13466,7 +13467,7 @@ new Energy() {
     tech = 9,
     size = 22,
     bank = 3300,
-    //regen = 410.83,
+    regen = 410.83f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13477,7 +13478,7 @@ new Energy() {
     tech = 9,
     size = 22,
     bank = 3200,
-    //regen = 402.5,
+    regen = 402.50f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13488,7 +13489,7 @@ new Energy() {
     tech = 9,
     size = 18,
     bank = 2700,
-    //regen = 335.0,
+    regen = 335.00f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13499,7 +13500,7 @@ new Energy() {
     tech = 10,
     size = 56,
     bank = 7600,
-    //regen = 327.5,
+    regen = 327.50f,
     multipliers = new() {
         damage = 0.2f,
     }
@@ -13510,7 +13511,7 @@ new Energy() {
     tech = 10,
     size = 24,
     bank = 4400,
-    //regen = 344.16,
+    regen = 344.16f,
     multipliers = new() {
         energyUseMultiplier = -0.15f,
     }
@@ -13521,7 +13522,7 @@ new Energy() {
     tech = 10,
     size = 30,
     bank = 4100,
-    //regen = 320.83,
+    regen = 320.83f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13532,7 +13533,7 @@ new Energy() {
     tech = 10,
     size = 23,
     bank = 3400,
-    //regen = 399.16,
+    regen = 399.16f,
     multipliers = new() {
         firingCooldownDivider = 0.2f,
     }
@@ -13543,7 +13544,7 @@ new Energy() {
     tech = 10,
     size = 37,
     bank = 5000,
-    //regen = 385.83,
+    regen = 385.83f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13554,7 +13555,7 @@ new Energy() {
     tech = 10,
     size = 69,
     bank = 6600,
-    //regen = 285.83,
+    regen = 285.83f,
     multipliers = new() {
         energyUseMultiplier = -0.25f,
     }
@@ -13565,7 +13566,7 @@ new Energy() {
     tech = 10,
     size = 62,
     bank = 6930,
-    //regen = 300.0,
+    regen = 300.00f,
     multipliers = new() {
         energyUseMultiplier = -0.25f,
     }
@@ -13576,7 +13577,7 @@ new Energy() {
     tech = 10,
     size = 276,
     bank = 8250,
-    //regen = 356.66,
+    regen = 356.66f,
     multipliers = new() {
         energyUseMultiplier = -0.25f,
     }
@@ -13587,7 +13588,7 @@ new Energy() {
     tech = 10,
     size = 6,
     bank = 2600,
-    //regen = 296.66,
+    regen = 296.66f,
     multipliers = new() {
         damage = 0.2f,
         firingCooldownDivider = 0.2f,
@@ -13600,7 +13601,7 @@ new Energy() {
     tech = 10,
     size = 35,
     bank = 5940,
-    //regen = 256.66,
+    regen = 256.66f,
     multipliers = new() {
         energyUseMultiplier = -0.25f,
     }
@@ -13611,7 +13612,7 @@ new Energy() {
     tech = 10,
     size = 85,
     bank = 5700,
-    //regen = 443.33,
+    regen = 443.33f,
     multipliers = new() {
         energyUseMultiplier = -0.05f,
     }
@@ -13622,7 +13623,7 @@ new Energy() {
     tech = 10,
     size = 21,
     bank = 3200,
-    //regen = 368.33,
+    regen = 368.33f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13633,7 +13634,7 @@ new Energy() {
     tech = 10,
     size = 17,
     bank = 5610,
-    //regen = 242.5,
+    regen = 242.50f,
     multipliers = new() {
         energyUseMultiplier = -0.25f,
     }
@@ -13644,7 +13645,7 @@ new Energy() {
     tech = 10,
     size = 138,
     bank = 7589,
-    //regen = 328.33,
+    regen = 328.33f,
     multipliers = new() {
         energyUseMultiplier = -0.25f,
     }
@@ -13655,7 +13656,7 @@ new Energy() {
     tech = 10,
     size = 31,
     bank = 3600,
-    //regen = 411.66,
+    regen = 411.66f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13666,7 +13667,7 @@ new Energy() {
     tech = 11,
     size = 25,
     bank = 4600,
-    //regen = 351.66,
+    regen = 351.66f,
     multipliers = new() {
         shieldRegen = 0.05f,
     }
@@ -13677,7 +13678,7 @@ new Energy() {
     tech = 11,
     size = 18,
     bank = 2900,
-    //regen = 314.16,
+    regen = 314.16f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13688,7 +13689,7 @@ new Energy() {
     tech = 11,
     size = 46,
     bank = 6300,
-    //regen = 456.66,
+    regen = 456.66f,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -13699,7 +13700,7 @@ new Energy() {
     tech = 11,
     size = 49,
     bank = 6500,
-    //regen = 491.66,
+    regen = 491.66f,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -13710,7 +13711,7 @@ new Energy() {
     tech = 11,
     size = 52,
     bank = 6700,
-    //regen = 550.0,
+    regen = 550.00f,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -13721,7 +13722,7 @@ new Energy() {
     tech = 11,
     size = 96,
     bank = 6800,
-    //regen = 555.0,
+    regen = 555.00f,
     multipliers = new() {
         damage = 0.5f,
     }
@@ -13732,7 +13733,7 @@ new Energy() {
     tech = 11,
     size = 39,
     bank = 5400,
-    //regen = 406.66,
+    regen = 406.66f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13743,7 +13744,7 @@ new Energy() {
     tech = 11,
     size = 38,
     bank = 4200,
-    //regen = 470.83,
+    regen = 470.83f,
     multipliers = new() {
         shield = 0.5f,
     }
@@ -13754,7 +13755,7 @@ new Energy() {
     tech = 12,
     size = 137,
     bank = 10400,
-    //regen = 394.16,
+    regen = 394.16f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13765,7 +13766,7 @@ new Energy() {
     tech = 12,
     size = 14,
     bank = 2900,
-    //regen = 445.0,
+    regen = 445.00f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13776,7 +13777,7 @@ new Energy() {
     tech = 12,
     size = 51,
     bank = 6700,
-    //regen = 454.16,
+    regen = 454.16f,
     multipliers = new() {
         damage = 0.1f,
         firingCooldownDivider = 0.2f,
@@ -13788,7 +13789,7 @@ new Energy() {
     tech = 12,
     size = 90,
     bank = 6400,
-    //regen = 435.83,
+    regen = 435.83f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13799,7 +13800,7 @@ new Energy() {
     tech = 12,
     size = 31,
     bank = 3800,
-    //regen = 384.16,
+    regen = 384.16f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13810,7 +13811,7 @@ new Energy() {
     tech = 12,
     size = 33,
     bank = 4000,
-    //regen = 404.16,
+    regen = 404.16f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13821,7 +13822,7 @@ new Energy() {
     tech = 12,
     size = 58,
     bank = 4700,
-    //regen = 472.5,
+    regen = 472.50f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13832,7 +13833,7 @@ new Energy() {
     tech = 12,
     size = 23,
     bank = 3700,
-    //regen = 380.0,
+    regen = 380.00f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13843,7 +13844,7 @@ new Energy() {
     tech = 12,
     size = 80,
     bank = 4700,
-    //regen = 495.0,
+    regen = 495.00f,
     multipliers = new() {
         shieldRegen = 0.1f,
     }
@@ -13854,7 +13855,7 @@ new Energy() {
     tech = 12,
     size = 83,
     bank = 5000,
-    //regen = 505.0,
+    regen = 505.00f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13865,7 +13866,7 @@ new Energy() {
     tech = 12,
     size = 77,
     bank = 5800,
-    //regen = 668.33,
+    regen = 668.33f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13876,7 +13877,7 @@ new Energy() {
     tech = 12,
     size = 42,
     bank = 5100,
-    //regen = 515.83,
+    regen = 515.83f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13887,7 +13888,7 @@ new Energy() {
     tech = 12,
     size = 16,
     bank = 3300,
-    //regen = 499.16,
+    regen = 499.16f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13898,7 +13899,7 @@ new Energy() {
     tech = 13,
     size = 33,
     bank = 5400,
-    //regen = 517.5,
+    regen = 517.50f,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -13909,7 +13910,7 @@ new Energy() {
     tech = 13,
     size = 35,
     bank = 5600,
-    //regen = 556.66,
+    regen = 556.66f,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -13920,7 +13921,7 @@ new Energy() {
     tech = 13,
     size = 38,
     bank = 5800,
-    //regen = 623.33,
+    regen = 623.33f,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -13931,7 +13932,7 @@ new Energy() {
     tech = 13,
     size = 672,
     bank = 25125,
-    //regen = 320.83,
+    regen = 320.83f,
     multipliers = new() {
         energyUseMultiplier = -0.1f,
     }
@@ -13942,7 +13943,7 @@ new Energy() {
     tech = 13,
     size = 168,
     bank = 20100,
-    //regen = 256.66,
+    regen = 256.66f,
     multipliers = new() {
         energyUseMultiplier = -0.1f,
     }
@@ -13953,7 +13954,7 @@ new Energy() {
     tech = 13,
     size = 151,
     bank = 21105,
-    //regen = 269.16,
+    regen = 269.16f,
     multipliers = new() {
         energyUseMultiplier = -0.1f,
     }
@@ -13964,7 +13965,7 @@ new Energy() {
     tech = 13,
     size = 84,
     bank = 18090,
-    //regen = 230.83,
+    regen = 230.83f,
     multipliers = new() {
         energyUseMultiplier = -0.1f,
     }
@@ -13975,7 +13976,7 @@ new Energy() {
     tech = 13,
     size = 42,
     bank = 17085,
-    //regen = 217.5,
+    regen = 217.50f,
     multipliers = new() {
         energyUseMultiplier = -0.1f,
     }
@@ -13986,7 +13987,7 @@ new Energy() {
     tech = 13,
     size = 336,
     bank = 23115,
-    //regen = 295.0,
+    regen = 295.00f,
     multipliers = new() {
         energyUseMultiplier = -0.1f,
     }
@@ -13997,7 +13998,7 @@ new Energy() {
     tech = 13,
     size = 36,
     bank = 4500,
-    //regen = 425.83,
+    regen = 425.83f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14008,7 +14009,7 @@ new Energy() {
     tech = 14,
     size = 99,
     bank = 9100,
-    //regen = 575.0,
+    regen = 575.00f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14019,7 +14020,7 @@ new Energy() {
     tech = 14,
     size = 26,
     bank = 4500,
-    //regen = 402.5,
+    regen = 402.50f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14030,7 +14031,7 @@ new Energy() {
     tech = 14,
     size = 215,
     bank = 16600,
-    //regen = 558.33,
+    regen = 558.33f,
     multipliers = new() {
         energyUseMultiplier = -0.05f,
         range = 0.1f,
@@ -14042,7 +14043,7 @@ new Energy() {
     tech = 14,
     size = 153,
     bank = 15700,
-    //regen = 528.33,
+    regen = 528.33f,
     multipliers = new() {
         energyUseMultiplier = -0.05f,
         range = 0.1f,
@@ -14054,7 +14055,7 @@ new Energy() {
     tech = 14,
     size = 157,
     bank = 15700,
-    //regen = 596.66,
+    regen = 596.66f,
     multipliers = new() {
         energyUseMultiplier = -0.05f,
         range = 0.1f,
@@ -14066,7 +14067,7 @@ new Energy() {
     tech = 14,
     size = 51,
     bank = 6300,
-    //regen = 620.83,
+    regen = 620.83f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14077,7 +14078,7 @@ new Energy() {
     tech = 14,
     size = 181,
     bank = 14100,
-    //regen = 475.0,
+    regen = 475.00f,
     multipliers = new() {
         range = 0.04f,
     }
@@ -14088,7 +14089,7 @@ new Energy() {
     tech = 14,
     size = 118,
     bank = 8700,
-    //regen = 525.0,
+    regen = 525.00f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14099,7 +14100,7 @@ new Energy() {
     tech = 14,
     size = 42,
     bank = 5400,
-    //regen = 486.66,
+    regen = 486.66f,
     multipliers = new() {
         shieldRegen = 0.03f,
     }
@@ -14110,7 +14111,7 @@ new Energy() {
     tech = 14,
     size = 75,
     bank = 6300,
-    //regen = 569.16,
+    regen = 569.16f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14121,7 +14122,7 @@ new Energy() {
     tech = 14,
     size = 106,
     bank = 6700,
-    //regen = 608.33,
+    regen = 608.33f,
     multipliers = new() {
         shield = 0.05f,
     }
@@ -14132,7 +14133,7 @@ new Energy() {
     tech = 15,
     size = 26,
     bank = 4500,
-    //regen = 385.83,
+    regen = 385.83f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14143,7 +14144,7 @@ new Energy() {
     tech = 15,
     size = 34,
     bank = 4800,
-    //regen = 607.5,
+    regen = 607.50f,
     multipliers = new() {
         range = 0.2f,
     }
@@ -14154,7 +14155,7 @@ new Energy() {
     tech = 15,
     size = 22,
     bank = 5800,
-    //regen = 495.83,
+    regen = 495.83f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14165,7 +14166,7 @@ new Energy() {
     tech = 15,
     size = 154,
     bank = 18500,
-    //regen = 256.66,
+    regen = 256.66f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14176,7 +14177,7 @@ new Energy() {
     tech = 15,
     size = 139,
     bank = 19425,
-    //regen = 269.16,
+    regen = 269.16f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14187,7 +14188,7 @@ new Energy() {
     tech = 15,
     size = 54,
     bank = 16100,
-    //regen = 512.5,
+    regen = 512.50f,
     multipliers = new() {
         energyUseMultiplier = -0.25f,
         damage = 0.1f,
@@ -14199,7 +14200,7 @@ new Energy() {
     tech = 15,
     size = 616,
     bank = 23125,
-    //regen = 320.83,
+    regen = 320.83f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14210,7 +14211,7 @@ new Energy() {
     tech = 15,
     size = 148,
     bank = 6125,
-    //regen = 520.83,
+    regen = 520.83f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14221,7 +14222,7 @@ new Energy() {
     tech = 15,
     size = 37,
     bank = 4900,
-    //regen = 416.66,
+    regen = 416.66f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14232,7 +14233,7 @@ new Energy() {
     tech = 15,
     size = 77,
     bank = 16650,
-    //regen = 230.83,
+    regen = 230.83f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14243,7 +14244,7 @@ new Energy() {
     tech = 15,
     size = 19,
     bank = 4410,
-    //regen = 375.0,
+    regen = 375.00f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14254,7 +14255,7 @@ new Energy() {
     tech = 15,
     size = 39,
     bank = 15725,
-    //regen = 217.5,
+    regen = 217.50f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14265,7 +14266,7 @@ new Energy() {
     tech = 15,
     size = 9,
     bank = 4165,
-    //regen = 354.16,
+    regen = 354.16f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14276,7 +14277,7 @@ new Energy() {
     tech = 15,
     size = 308,
     bank = 21275,
-    //regen = 295.0,
+    regen = 295.00f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14287,7 +14288,7 @@ new Energy() {
     tech = 15,
     size = 74,
     bank = 5635,
-    //regen = 479.16,
+    regen = 479.16f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14298,7 +14299,7 @@ new Energy() {
     tech = 15,
     size = 70,
     bank = 10100,
-    //regen = 654.16,
+    regen = 654.16f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14309,7 +14310,7 @@ new Energy() {
     tech = 15,
     size = 46,
     bank = 9300,
-    //regen = 534.16,
+    regen = 534.16f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14320,7 +14321,7 @@ new Energy() {
     tech = 15,
     size = 29,
     bank = 8900,
-    //regen = 511.66,
+    regen = 511.66f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14331,7 +14332,7 @@ new Energy() {
     tech = 16,
     size = 23,
     bank = 5000,
-    //regen = 606.66,
+    regen = 606.66f,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -14342,7 +14343,7 @@ new Energy() {
     tech = 16,
     size = 208,
     bank = 13375,
-    //regen = 405.0,
+    regen = 405.00f,
     multipliers = new() {
         damage = 0.1f,
     }
@@ -14353,7 +14354,7 @@ new Energy() {
     tech = 16,
     size = 52,
     bank = 10700,
-    //regen = 324.16,
+    regen = 324.16f,
     multipliers = new() {
         damage = 0.1f,
     }
@@ -14364,7 +14365,7 @@ new Energy() {
     tech = 16,
     size = 47,
     bank = 11235,
-    //regen = 340.0,
+    regen = 340.00f,
     multipliers = new() {
         damage = 0.1f,
     }
@@ -14375,7 +14376,7 @@ new Energy() {
     tech = 16,
     size = 26,
     bank = 9630,
-    //regen = 291.66,
+    regen = 291.66f,
     multipliers = new() {
         damage = 0.1f,
     }
@@ -14386,7 +14387,7 @@ new Energy() {
     tech = 16,
     size = 72,
     bank = 11000,
-    //regen = 600.0,
+    regen = 600.00f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14397,7 +14398,7 @@ new Energy() {
     tech = 16,
     size = 13,
     bank = 9095,
-    //regen = 275.0,
+    regen = 275.00f,
     multipliers = new() {
         damage = 0.1f,
     }
@@ -14408,7 +14409,7 @@ new Energy() {
     tech = 16,
     size = 104,
     bank = 12304,
-    //regen = 372.5,
+    regen = 372.50f,
     multipliers = new() {
         damage = 0.1f,
     }
@@ -14419,7 +14420,7 @@ new Energy() {
     tech = 16,
     size = 32,
     bank = 5700,
-    //regen = 461.66,
+    regen = 461.66f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14430,7 +14431,7 @@ new Energy() {
     tech = 16,
     size = 115,
     bank = 7300,
-    //regen = 620.0,
+    regen = 620.00f,
     multipliers = new() {
         shieldRegen = 0.2f,
     }
@@ -14441,7 +14442,7 @@ new Energy() {
     tech = 17,
     size = 26,
     bank = 5700,
-    //regen = 681.66,
+    regen = 681.66f,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -14452,7 +14453,7 @@ new Energy() {
     tech = 17,
     size = 43,
     bank = 6000,
-    //regen = 780.83,
+    regen = 780.83f,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -14463,7 +14464,7 @@ new Energy() {
     tech = 17,
     size = 108,
     bank = 9125,
-    //regen = 704.16,
+    regen = 704.16f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14474,7 +14475,7 @@ new Energy() {
     tech = 17,
     size = 216,
     bank = 9125,
-    //regen = 710.0,
+    regen = 710.00f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14485,7 +14486,7 @@ new Energy() {
     tech = 17,
     size = 27,
     bank = 7300,
-    //regen = 563.33,
+    regen = 563.33f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14496,7 +14497,7 @@ new Energy() {
     tech = 17,
     size = 54,
     bank = 8395,
-    //regen = 647.5,
+    regen = 647.50f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14507,7 +14508,7 @@ new Energy() {
     tech = 17,
     size = 108,
     bank = 8395,
-    //regen = 653.33,
+    regen = 653.33f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14518,7 +14519,7 @@ new Energy() {
     tech = 17,
     size = 12,
     bank = 6500,
-    //regen = 505.83,
+    regen = 505.83f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14529,7 +14530,7 @@ new Energy() {
     tech = 17,
     size = 54,
     bank = 7300,
-    //regen = 568.33,
+    regen = 568.33f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14540,7 +14541,7 @@ new Energy() {
     tech = 18,
     size = 27,
     bank = 7600,
-    //regen = 564.16,
+    regen = 564.16f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14551,7 +14552,7 @@ new Energy() {
     tech = 18,
     size = 69,
     bank = 10800,
-    //regen = 535.83,
+    regen = 535.83f,
     multipliers = new() {
         energyUseMultiplier = -0.05f,
         range = 0.1f,
@@ -14563,7 +14564,7 @@ new Energy() {
     tech = 18,
     size = 201,
     bank = 21000,
-    //regen = 655.0,
+    regen = 655.00f,
     multipliers = new() {
         energyUseMultiplier = -0.05f,
         range = 0.1f,
@@ -14575,7 +14576,7 @@ new Energy() {
     tech = 18,
     size = 85,
     bank = 13300,
-    //regen = 658.33,
+    regen = 658.33f,
     multipliers = new() {
         energyUseMultiplier = -0.05f,
         range = 0.1f,
@@ -14587,7 +14588,7 @@ new Energy() {
     tech = 18,
     size = 59,
     bank = 12300,
-    //regen = 607.5,
+    regen = 607.50f,
     multipliers = new() {
         energyUseMultiplier = -0.05f,
         range = 0.1f,
@@ -14599,7 +14600,7 @@ new Energy() {
     tech = 18,
     size = 307,
     bank = 10200,
-    //regen = 785.0,
+    regen = 785.00f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14610,7 +14611,7 @@ new Energy() {
     tech = 18,
     size = 273,
     bank = 32900,
-    //regen = 411.66,
+    regen = 411.66f,
     multipliers = new() {
         energyUseMultiplier = -0.03f,
     }
@@ -14621,7 +14622,7 @@ new Energy() {
     tech = 18,
     size = 70,
     bank = 11000,
-    //regen = 544.16,
+    regen = 544.16f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14632,7 +14633,7 @@ new Energy() {
     tech = 18,
     size = 167,
     bank = 10900,
-    //regen = 913.33,
+    regen = 913.33f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14643,7 +14644,7 @@ new Energy() {
     tech = 18,
     size = 67,
     bank = 9200,
-    //regen = 680.83,
+    regen = 680.83f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14654,7 +14655,7 @@ new Energy() {
     tech = 18,
     size = 47,
     bank = 8600,
-    //regen = 635.83,
+    regen = 635.83f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14665,7 +14666,7 @@ new Energy() {
     tech = 18,
     size = 103,
     bank = 37500,
-    //regen = 449.16,
+    regen = 449.16f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14676,7 +14677,7 @@ new Energy() {
     tech = 19,
     size = 34,
     bank = 6500,
-    //regen = 456.66,
+    regen = 456.66f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14687,7 +14688,7 @@ new Energy() {
     tech = 19,
     size = 66,
     bank = 9200,
-    //regen = 651.66,
+    regen = 651.66f,
     multipliers = new() {
         shield = 0.05f,
         shieldRegen = -0.03f,
@@ -14699,7 +14700,7 @@ new Energy() {
     tech = 19,
     size = 51,
     bank = 9400,
-    //regen = 663.33,
+    regen = 663.33f,
     multipliers = new() {
         shield = 0.05f,
         shieldRegen = 0.05f,
@@ -14711,7 +14712,7 @@ new Energy() {
     tech = 19,
     size = 28,
     bank = 6500,
-    //regen = 685.83,
+    regen = 685.83f,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -14722,7 +14723,7 @@ new Energy() {
     tech = 19,
     size = 46,
     bank = 8300,
-    //regen = 637.5,
+    regen = 637.50f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14733,7 +14734,7 @@ new Energy() {
     tech = 19,
     size = 173,
     bank = 11500,
-    //regen = 920.83,
+    regen = 920.83f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14744,7 +14745,7 @@ new Energy() {
     tech = 19,
     size = 68,
     bank = 9300,
-    //regen = 712.5,
+    regen = 712.50f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14755,7 +14756,7 @@ new Energy() {
     tech = 19,
     size = 64,
     bank = 8700,
-    //regen = 669.16,
+    regen = 669.16f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14766,7 +14767,7 @@ new Energy() {
     tech = 19,
     size = 102,
     bank = 15800,
-    //regen = 814.16,
+    regen = 814.16f,
     multipliers = new() {
         energyUseMultiplier = -0.1f,
     }
@@ -14777,7 +14778,7 @@ new Energy() {
     tech = 19,
     size = 62,
     bank = 8700,
-    //regen = 615.83,
+    regen = 615.83f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14788,7 +14789,7 @@ new Energy() {
     tech = 20,
     size = 82,
     bank = 11700,
-    //regen = 790.0,
+    regen = 790.00f,
     multipliers = new() {
         energyUseMultiplier = -0.07f,
     }
@@ -14799,7 +14800,7 @@ new Energy() {
     tech = 20,
     size = 110,
     bank = 26600,
-    //regen = 291.66,
+    regen = 291.66f,
     multipliers = new() {
         shieldRegen = 0.15f,
     }
@@ -14810,7 +14811,7 @@ new Energy() {
     tech = 20,
     size = 150,
     bank = 54600,
-    //regen = 493.33,
+    regen = 493.33f,
     multipliers = new() {
         energyUseMultiplier = -0.1f,
         firingCooldownDivider = 0.05f,
@@ -14822,7 +14823,7 @@ new Energy() {
     tech = 20,
     size = 74,
     bank = 10400,
-    //regen = 703.33,
+    regen = 703.33f,
     multipliers = new() {
         shield = 0.05f,
         shieldRegen = 0.05f,
@@ -14834,7 +14835,7 @@ new Energy() {
     tech = 20,
     size = 114,
     bank = 42400,
-    //regen = 383.33,
+    regen = 383.33f,
     multipliers = new() {
         energyUseMultiplier = -0.05f,
     }
@@ -14845,7 +14846,7 @@ new Energy() {
     tech = 20,
     size = 46,
     bank = 9900,
-    //regen = 447.5,
+    regen = 447.50f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14856,7 +14857,7 @@ new Energy() {
     tech = 20,
     size = 35,
     bank = 6700,
-    //regen = 451.66,
+    regen = 451.66f,
     multipliers = new() {
         damage = 0.03f,
     }
@@ -14867,7 +14868,7 @@ new Energy() {
     tech = 20,
     size = 130,
     bank = 12100,
-    //regen = 852.5,
+    regen = 852.50f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14878,7 +14879,7 @@ new Energy() {
     tech = 20,
     size = 31,
     bank = 7300,
-    //regen = 766.66,
+    regen = 766.66f,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -14889,7 +14890,7 @@ new Energy() {
     tech = 20,
     size = 73,
     bank = 8100,
-    //regen = 922.5,
+    regen = 922.50f,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -14900,7 +14901,7 @@ new Energy() {
     tech = 20,
     size = 78,
     bank = 25800,
-    //regen = 649.16,
+    regen = 649.16f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14911,7 +14912,7 @@ new Energy() {
     tech = 20,
     size = 232,
     bank = 18100,
-    //regen = 817.5,
+    regen = 817.50f,
     multipliers = new() {
         shield = 0.15f,
         shieldRegen = 0.15f,
@@ -14924,7 +14925,7 @@ new Energy() {
     tech = 20,
     size = 169,
     bank = 18000,
-    //regen = 815.83,
+    regen = 815.83f,
     multipliers = new() {
         energyUseMultiplier = -0.05f,
         range = 0.1f,
@@ -14936,7 +14937,7 @@ new Energy() {
     tech = 20,
     size = 100,
     bank = 9500,
-    //regen = 640.0,
+    regen = 640.00f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14947,7 +14948,7 @@ new Energy() {
     tech = 20,
     size = 69,
     bank = 9800,
-    //regen = 659.16,
+    regen = 659.16f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14958,7 +14959,7 @@ new Energy() {
     tech = 20,
     size = 135,
     bank = 49000,
-    //regen = 536.66,
+    regen = 536.66f,
     multipliers = new() {
         energyUseMultiplier = -0.15f,
     }
@@ -14969,7 +14970,7 @@ new Energy() {
     tech = 20,
     size = 30,
     bank = 8800,
-    //regen = 592.5,
+    regen = 592.50f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14980,7 +14981,7 @@ new Energy() {
     tech = 20,
     size = 173,
     bank = 11800,
-    //regen = 870.0,
+    regen = 870.00f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14991,7 +14992,7 @@ new Energy() {
     tech = 20,
     size = 35,
     bank = 10100,
-    //regen = 680.0,
+    regen = 680.00f,
     multipliers = new() {
         shield = 0.06f,
     }
@@ -15002,7 +15003,7 @@ new Energy() {
     tech = 20,
     size = 134,
     bank = 22200,
-    //regen = 558.33,
+    regen = 558.33f,
     multipliers = new() {
         energyUseMultiplier = -0.05f,
     }
@@ -15013,7 +15014,7 @@ new Energy() {
     tech = 20,
     size = 76,
     bank = 10800,
-    //regen = 730.83,
+    regen = 730.83f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15024,7 +15025,7 @@ new Energy() {
     tech = 20,
     size = 375,
     bank = 12600,
-    //regen = 891.66,
+    regen = 891.66f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15035,7 +15036,7 @@ new Energy() {
     tech = 20,
     size = 235,
     bank = 42800,
-    //regen = 489.16,
+    regen = 489.16f,
     multipliers = new() {
         energyUseMultiplier = -0.07f,
     }
@@ -15046,7 +15047,7 @@ new Energy() {
     tech = 20,
     size = 71,
     bank = 9800,
-    //regen = 716.66,
+    regen = 716.66f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15057,7 +15058,7 @@ new Energy() {
     tech = 20,
     size = 42,
     bank = 8000,
-    //regen = 542.5,
+    regen = 542.50f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15068,7 +15069,7 @@ new Energy() {
     tech = 20,
     size = 123,
     bank = 20400,
-    //regen = 514.16,
+    regen = 514.16f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15079,7 +15080,7 @@ new Energy() {
     tech = 20,
     size = 118,
     bank = 8100,
-    //regen = 593.33,
+    regen = 593.33f,
     multipliers = new() {
         energyUseMultiplier = -0.06f,
     }
@@ -15090,7 +15091,7 @@ new Energy() {
     tech = 20,
     size = 130,
     bank = 20400,
-    //regen = 515.0,
+    regen = 515.00f,
     multipliers = new() {
         firingCooldownDivider = 0.2f,
         range = 0.2f,
@@ -15102,7 +15103,7 @@ new Energy() {
     tech = 20,
     size = 77,
     bank = 10600,
-    //regen = 715.0,
+    regen = 715.00f,
     multipliers = new() {
         damage = 0.08f,
     }
@@ -15113,7 +15114,7 @@ new Energy() {
     tech = 20,
     size = 85,
     bank = 8100,
-    //regen = 545.0,
+    regen = 545.00f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15124,7 +15125,7 @@ new Energy() {
     tech = 20,
     size = 77,
     bank = 8505,
-    //regen = 571.66,
+    regen = 571.66f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15135,7 +15136,7 @@ new Energy() {
     tech = 20,
     size = 49,
     bank = 7700,
-    //regen = 776.66,
+    regen = 776.66f,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -15146,7 +15147,7 @@ new Energy() {
     tech = 20,
     size = 87,
     bank = 13700,
-    //regen = 671.66,
+    regen = 671.66f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15157,7 +15158,7 @@ new Energy() {
     tech = 20,
     size = 66,
     bank = 9400,
-    //regen = 636.66,
+    regen = 636.66f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15168,7 +15169,7 @@ new Energy() {
     tech = 21,
     size = 49,
     bank = 15300,
-    //regen = 722.5,
+    regen = 722.50f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15179,7 +15180,7 @@ new Energy() {
     tech = 21,
     size = 238,
     bank = 18900,
-    //regen = 857.5,
+    regen = 857.50f,
     multipliers = new() {
         range = -0.05f,
     }
@@ -15190,7 +15191,7 @@ new Energy() {
     tech = 21,
     size = 441,
     bank = 15300,
-    //regen = 1080.83,
+    regen = 1080.83f,
     multipliers = new() {
         energyUseMultiplier = -0.08f,
     }
@@ -15201,7 +15202,7 @@ new Energy() {
     tech = 21,
     size = 374,
     bank = 13000,
-    //regen = 915.0,
+    regen = 915.00f,
     multipliers = new() {
         energyUseMultiplier = -0.06f,
     }
@@ -15212,7 +15213,7 @@ new Energy() {
     tech = 21,
     size = 60,
     bank = 11200,
-    //regen = 725.83,
+    regen = 725.83f,
     multipliers = new() {
         damage = 0.06f,
     }
@@ -15223,7 +15224,7 @@ new Energy() {
     tech = 21,
     size = 71,
     bank = 13200,
-    //regen = 858.33,
+    regen = 858.33f,
     multipliers = new() {
         damage = 0.09f,
     }
@@ -15234,7 +15235,7 @@ new Energy() {
     tech = 21,
     size = 157,
     bank = 9700,
-    //regen = 934.16,
+    regen = 934.16f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15245,7 +15246,7 @@ new Energy() {
     tech = 21,
     size = 148,
     bank = 24600,
-    //regen = 595.83,
+    regen = 595.83f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15256,7 +15257,7 @@ new Energy() {
     tech = 21,
     size = 68,
     bank = 48700,
-    //regen = 511.66,
+    regen = 511.66f,
     multipliers = new() {
         shieldRegen = 0.25f,
     }
@@ -15267,7 +15268,7 @@ new Energy() {
     tech = 21,
     size = 57,
     bank = 41200,
-    //regen = 433.33,
+    regen = 433.33f,
     multipliers = new() {
         shieldRegen = 0.15f,
     }
@@ -15278,7 +15279,7 @@ new Energy() {
     tech = 21,
     size = 82,
     bank = 11100,
-    //regen = 847.5,
+    regen = 847.50f,
     multipliers = new() {
         energyUseMultiplier = -0.1f,
     }
@@ -15289,7 +15290,7 @@ new Energy() {
     tech = 21,
     size = 69,
     bank = 15200,
-    //regen = 659.16,
+    regen = 659.16f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15300,7 +15301,7 @@ new Energy() {
     tech = 21,
     size = 44,
     bank = 13700,
-    //regen = 648.33,
+    regen = 648.33f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15311,7 +15312,7 @@ new Energy() {
     tech = 21,
     size = 220,
     bank = 17500,
-    //regen = 794.16,
+    regen = 794.16f,
     multipliers = new() {
         range = -0.05f,
     }
@@ -15322,7 +15323,7 @@ new Energy() {
     tech = 21,
     size = 62,
     bank = 7500,
-    //regen = 756.66,
+    regen = 756.66f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15333,7 +15334,7 @@ new Energy() {
     tech = 21,
     size = 85,
     bank = 12000,
-    //regen = 779.16,
+    regen = 779.16f,
     multipliers = new() {
         damage = 0.06f,
     }
@@ -15344,7 +15345,7 @@ new Energy() {
     tech = 21,
     size = 103,
     bank = 14200,
-    //regen = 920.83,
+    regen = 920.83f,
     multipliers = new() {
         damage = 0.09f,
     }
@@ -15355,7 +15356,7 @@ new Energy() {
     tech = 21,
     size = 83,
     bank = 11800,
-    //regen = 762.5,
+    regen = 762.50f,
     multipliers = new() {
         damage = 0.03f,
     }
@@ -15366,7 +15367,7 @@ new Energy() {
     tech = 21,
     size = 99,
     bank = 13900,
-    //regen = 900.83,
+    regen = 900.83f,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -15377,7 +15378,7 @@ new Energy() {
     tech = 21,
     size = 65,
     bank = 14100,
-    //regen = 610.0,
+    regen = 610.00f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15388,7 +15389,7 @@ new Energy() {
     tech = 21,
     size = 74,
     bank = 16000,
-    //regen = 695.83,
+    regen = 695.83f,
     multipliers = new() {
         energyUseMultiplier = -0.03f,
     }
@@ -15399,7 +15400,7 @@ new Energy() {
     tech = 21,
     size = 126,
     bank = 21000,
-    //regen = 507.5,
+    regen = 507.50f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15410,7 +15411,7 @@ new Energy() {
     tech = 21,
     size = 69,
     bank = 10000,
-    //regen = 649.16,
+    regen = 649.16f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15421,7 +15422,7 @@ new Energy() {
     tech = 21,
     size = 213,
     bank = 14700,
-    //regen = 1035.83,
+    regen = 1035.83f,
     multipliers = new() {
         energyUseMultiplier = -0.14f,
     }
@@ -15432,7 +15433,7 @@ new Energy() {
     tech = 21,
     size = 69,
     bank = 52500,
-    //regen = 307.5,
+    regen = 307.50f,
     multipliers = new() {
         energyUseMultiplier = -0.17f,
     }
@@ -15443,7 +15444,7 @@ new Energy() {
     tech = 21,
     size = 88,
     bank = 18900,
-    //regen = 822.5,
+    regen = 822.50f,
     multipliers = new() {
         energyUseMultiplier = -0.03f,
     }
@@ -15454,7 +15455,7 @@ new Energy() {
     tech = 21,
     size = 126,
     bank = 11400,
-    //regen = 768.33,
+    regen = 768.33f,
     multipliers = new() {
         damage = 0.1f,
     }
@@ -15465,7 +15466,7 @@ new Energy() {
     tech = 21,
     size = 18,
     bank = 10700,
-    //regen = 693.33,
+    regen = 693.33f,
     multipliers = new() {
         damage = 0.03f,
     }
@@ -15476,7 +15477,7 @@ new Energy() {
     tech = 21,
     size = 22,
     bank = 12600,
-    //regen = 819.16,
+    regen = 819.16f,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -15487,7 +15488,7 @@ new Energy() {
     tech = 21,
     size = 230,
     bank = 53700,
-    //regen = 565.0,
+    regen = 565.00f,
     multipliers = new() {
         shieldRegen = 0.4f,
     }
@@ -15498,7 +15499,7 @@ new Energy() {
     tech = 21,
     size = 252,
     bank = 27400,
-    //regen = 661.66,
+    regen = 661.66f,
     multipliers = new() {
         energyUseMultiplier = -0.15f,
         firingCooldownDivider = 0.05f,
@@ -15510,7 +15511,7 @@ new Energy() {
     tech = 21,
     size = 246,
     bank = 59800,
-    //regen = 518.33,
+    regen = 518.33f,
     multipliers = new() {
         shield = 0.05f,
         energyUseMultiplier = -0.12f,
@@ -15523,7 +15524,7 @@ new Energy() {
     tech = 21,
     size = 166,
     bank = 40000,
-    //regen = 420.0,
+    regen = 420.00f,
     multipliers = new() {
         shieldRegen = 0.15f,
     }
@@ -15534,7 +15535,7 @@ new Energy() {
     tech = 21,
     size = 192,
     bank = 45500,
-    //regen = 477.5,
+    regen = 477.50f,
     multipliers = new() {
         shieldRegen = 0.3f,
     }
@@ -15545,7 +15546,7 @@ new Energy() {
     tech = 21,
     size = 35,
     bank = 10100,
-    //regen = 656.66,
+    regen = 656.66f,
     multipliers = new() {
         damage = 0.03f,
     }
@@ -15556,7 +15557,7 @@ new Energy() {
     tech = 21,
     size = 233,
     bank = 18400,
-    //regen = 903.33,
+    regen = 903.33f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15567,7 +15568,7 @@ new Energy() {
     tech = 21,
     size = 98,
     bank = 15900,
-    //regen = 692.5,
+    regen = 692.50f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15578,7 +15579,7 @@ new Energy() {
     tech = 21,
     size = 174,
     bank = 18700,
-    //regen = 811.66,
+    regen = 811.66f,
     multipliers = new() {
         energyUseMultiplier = -0.03f,
     }
@@ -15589,7 +15590,7 @@ new Energy() {
     tech = 21,
     size = 117,
     bank = 18800,
-    //regen = 818.33,
+    regen = 818.33f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15600,7 +15601,7 @@ new Energy() {
     tech = 21,
     size = 207,
     bank = 22100,
-    //regen = 959.16,
+    regen = 959.16f,
     multipliers = new() {
         energyUseMultiplier = -0.03f,
     }
@@ -15611,7 +15612,7 @@ new Energy() {
     tech = 21,
     size = 65,
     bank = 12200,
-    //regen = 858.33,
+    regen = 858.33f,
     multipliers = new() {
         energyUseMultiplier = -0.08f,
     }
@@ -15622,7 +15623,7 @@ new Energy() {
     tech = 21,
     size = 55,
     bank = 10300,
-    //regen = 725.83,
+    regen = 725.83f,
     multipliers = new() {
         energyUseMultiplier = -0.06f,
     }
@@ -15633,7 +15634,7 @@ new Energy() {
     tech = 21,
     size = 77,
     bank = 11100,
-    //regen = 721.66,
+    regen = 721.66f,
     multipliers = new() {
         energyUseMultiplier = -0.1f,
     }
@@ -15644,7 +15645,7 @@ new Energy() {
     tech = 21,
     size = 691,
     bank = 61600,
-    //regen = 647.5,
+    regen = 647.50f,
     multipliers = new() {
         shieldRegen = 0.25f,
     }
@@ -15655,7 +15656,7 @@ new Energy() {
     tech = 21,
     size = 740,
     bank = 64800,
-    //regen = 681.66,
+    regen = 681.66f,
     multipliers = new() {
         shieldRegen = 0.4f,
     }
@@ -15666,7 +15667,7 @@ new Energy() {
     tech = 21,
     size = 577,
     bank = 52100,
-    //regen = 548.33,
+    regen = 548.33f,
     multipliers = new() {
         shieldRegen = 0.15f,
     }
@@ -15677,7 +15678,7 @@ new Energy() {
     tech = 21,
     size = 619,
     bank = 54900,
-    //regen = 576.66,
+    regen = 576.66f,
     multipliers = new() {
         shieldRegen = 0.3f,
     }
@@ -15688,7 +15689,7 @@ new Energy() {
     tech = 21,
     size = 42,
     bank = 13700,
-    //regen = 595.83,
+    regen = 595.83f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15699,7 +15700,7 @@ new Energy() {
     tech = 21,
     size = 54,
     bank = 17500,
-    //regen = 760.83,
+    regen = 760.83f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15710,7 +15711,7 @@ new Energy() {
     tech = 21,
     size = 178,
     bank = 12700,
-    //regen = 823.33,
+    regen = 823.33f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15721,7 +15722,7 @@ new Energy() {
     tech = 21,
     size = 165,
     bank = 11500,
-    //regen = 811.66,
+    regen = 811.66f,
     multipliers = new() {
         energyUseMultiplier = -0.06f,
     }
@@ -15732,7 +15733,7 @@ new Energy() {
     tech = 21,
     size = 189,
     bank = 13100,
-    //regen = 923.33,
+    regen = 923.33f,
     multipliers = new() {
         energyUseMultiplier = -0.12f,
     }
@@ -15743,7 +15744,7 @@ new Energy() {
     tech = 22,
     size = 81,
     bank = 11700,
-    //regen = 762.5,
+    regen = 762.50f,
     multipliers = new() {
         shieldRegen = 0.05f,
     }
@@ -15754,7 +15755,7 @@ new Energy() {
     tech = 22,
     size = 91,
     bank = 12900,
-    //regen = 842.5,
+    regen = 842.50f,
     multipliers = new() {
         shieldRegen = 0.07f,
         energyUseMultiplier = -0.06f,
@@ -15766,7 +15767,7 @@ new Energy() {
     tech = 22,
     size = 62,
     bank = 7600,
-    //regen = 730.83,
+    regen = 730.83f,
     multipliers = new() {
         shieldRegen = 0.05f,
     }
@@ -15777,7 +15778,7 @@ new Energy() {
     tech = 22,
     size = 124,
     bank = 9900,
-    //regen = 953.33,
+    regen = 953.33f,
     multipliers = new() {
         shieldRegen = 0.07f,
         damage = 0.04f,
@@ -15789,7 +15790,7 @@ new Energy() {
     tech = 22,
     size = 735,
     bank = 70000,
-    //regen = 428.33,
+    regen = 428.33f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15800,7 +15801,7 @@ new Energy() {
     tech = 22,
     size = 54,
     bank = 8600,
-    //regen = 835.83,
+    regen = 835.83f,
     multipliers = new() {
         shieldRegen = 0.07f,
         firingCooldownDivider = 0.1f,
@@ -15812,7 +15813,7 @@ new Energy() {
     tech = 22,
     size = 40,
     bank = 6500,
-    //regen = 632.5,
+    regen = 632.50f,
     multipliers = new() {
         shieldRegen = 0.05f,
     }
@@ -15823,7 +15824,7 @@ new Energy() {
     tech = 22,
     size = 42,
     bank = 10900,
-    //regen = 768.33,
+    regen = 768.33f,
     multipliers = new() {
         energyUseMultiplier = -0.1f,
         damage = 0.1f,
@@ -15836,7 +15837,7 @@ new Energy() {
     tech = 22,
     size = 17,
     bank = 8200,
-    //regen = 761.66,
+    regen = 761.66f,
     multipliers = new() {
         damage = 0.08f,
         range = 0.18f,
@@ -15848,7 +15849,7 @@ new Energy() {
     tech = 22,
     size = 128,
     bank = 12200,
-    //regen = 795.83,
+    regen = 795.83f,
     multipliers = new() {
         shieldRegen = 0.05f,
     }
@@ -15859,7 +15860,7 @@ new Energy() {
     tech = 22,
     size = 153,
     bank = 14400,
-    //regen = 935.83,
+    regen = 935.83f,
     multipliers = new() {
         shieldRegen = 0.07f,
     }
@@ -15870,7 +15871,7 @@ new Energy() {
     tech = 22,
     size = 234,
     bank = 18900,
-    //regen = 856.66,
+    regen = 856.66f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15881,7 +15882,7 @@ new Energy() {
     tech = 22,
     size = 263,
     bank = 20800,
-    //regen = 980.0,
+    regen = 980.00f,
     multipliers = new() {
         energyUseMultiplier = -0.1f,
     }
@@ -15892,7 +15893,7 @@ new Energy() {
     tech = 22,
     size = 52,
     bank = 16300,
-    //regen = 738.33,
+    regen = 738.33f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15903,7 +15904,7 @@ new Energy() {
     tech = 22,
     size = 271,
     bank = 20800,
-    //regen = 905.0,
+    regen = 905.00f,
     multipliers = new() {
         firingCooldownDivider = 0.25f,
         range = -0.05f,
@@ -15915,7 +15916,7 @@ new Energy() {
     tech = 22,
     size = 801,
     bank = 10000,
-    //regen = 930.83,
+    regen = 930.83f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15926,7 +15927,7 @@ new Energy() {
     tech = 22,
     size = 989,
     bank = 14000,
-    //regen = 950.0,
+    regen = 950.00f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15937,7 +15938,7 @@ new Energy() {
     tech = 22,
     size = 804,
     bank = 9500,
-    //regen = 996.66,
+    regen = 996.66f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15948,7 +15949,7 @@ new Energy() {
     tech = 22,
     size = 204,
     bank = 14900,
-    //regen = 928.33,
+    regen = 928.33f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15959,7 +15960,7 @@ new Energy() {
     tech = 22,
     size = 130,
     bank = 12600,
-    //regen = 786.66,
+    regen = 786.66f,
     multipliers = new() {
         range = 0.1f,
     }
@@ -15970,7 +15971,7 @@ new Energy() {
     tech = 22,
     size = 165,
     bank = 13600,
-    //regen = 567.5,
+    regen = 567.50f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15981,7 +15982,7 @@ new Energy() {
     tech = 22,
     size = 75,
     bank = 10800,
-    //regen = 701.66,
+    regen = 701.66f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15992,7 +15993,7 @@ new Energy() {
     tech = 22,
     size = 32,
     bank = 7900,
-    //regen = 731.66,
+    regen = 731.66f,
     multipliers = new() {
         shield = 0.15f,
         shieldRegen = 0.2f,
@@ -16004,7 +16005,7 @@ new Energy() {
     tech = 22,
     size = 50,
     bank = 8100,
-    //regen = 749.16,
+    regen = 749.16f,
     multipliers = new() {
         firingCooldownDivider = 0.15f,
     }
@@ -16015,7 +16016,7 @@ new Energy() {
     tech = 22,
     size = 236,
     bank = 59200,
-    //regen = 471.66,
+    regen = 471.66f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16026,7 +16027,7 @@ new Energy() {
     tech = 22,
     size = 87,
     bank = 14200,
-    //regen = 617.5,
+    regen = 617.50f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16037,7 +16038,7 @@ new Energy() {
     tech = 22,
     size = 150,
     bank = 14400,
-    //regen = 896.66,
+    regen = 896.66f,
     multipliers = new() {
         range = 0.15f,
     }
@@ -16048,7 +16049,7 @@ new Energy() {
     tech = 22,
     size = 132,
     bank = 12200,
-    //regen = 795.83,
+    regen = 795.83f,
     multipliers = new() {
         range = 0.4f,
     }
@@ -16059,7 +16060,7 @@ new Energy() {
     tech = 23,
     size = 170,
     bank = 18400,
-    //regen = 739.16,
+    regen = 739.16f,
     multipliers = new() {
         shieldRegen = 0.2f,
     }
@@ -16070,7 +16071,7 @@ new Energy() {
     tech = 23,
     size = 186,
     bank = 19900,
-    //regen = 798.33,
+    regen = 798.33f,
     multipliers = new() {
         shieldRegen = 0.3f,
     }
@@ -16081,7 +16082,7 @@ new Energy() {
     tech = 23,
     size = 494,
     bank = 37500,
-    //regen = 875.83,
+    regen = 875.83f,
     multipliers = new() {
         shield = 0.25f,
         damage = 0.15f,
@@ -16094,7 +16095,7 @@ new Energy() {
     tech = 23,
     size = 137,
     bank = 10800,
-    //regen = 1091.66,
+    regen = 1091.66f,
     multipliers = new() {
         energyUseMultiplier = -0.2f,
     }
@@ -16105,7 +16106,7 @@ new Energy() {
     tech = 23,
     size = 248,
     bank = 20200,
-    //regen = 810.0,
+    regen = 810.00f,
     multipliers = new() {
         shield = 0.2f,
         range = 0.1f,
@@ -16117,7 +16118,7 @@ new Energy() {
     tech = 23,
     size = 932,
     bank = 83000,
-    //regen = 489.16,
+    regen = 489.16f,
     multipliers = new() {
         firingCooldownDivider = 0.35f,
     }
@@ -16128,7 +16129,7 @@ new Energy() {
     tech = 23,
     size = 171,
     bank = 18400,
-    //regen = 803.33,
+    regen = 803.33f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16139,7 +16140,7 @@ new Energy() {
     tech = 23,
     size = 51,
     bank = 14800,
-    //regen = 595.0,
+    regen = 595.00f,
     multipliers = new() {
         damage = 0.2f,
         firingCooldownDivider = 0.2f,
@@ -16151,7 +16152,7 @@ new Energy() {
     tech = 23,
     size = 192,
     bank = 19900,
-    //regen = 902.5,
+    regen = 902.50f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16162,7 +16163,7 @@ new Energy() {
     tech = 23,
     size = 489,
     bank = 16700,
-    //regen = 1088.33,
+    regen = 1088.33f,
     multipliers = new() {
         resistances = 0.13f,
     }
@@ -16173,7 +16174,7 @@ new Energy() {
     tech = 23,
     size = 71,
     bank = 12000,
-    //regen = 782.5,
+    regen = 782.50f,
     multipliers = new() {
         shield = 0.2f,
         damage = 0.2f,
@@ -16186,7 +16187,7 @@ new Energy() {
     tech = 23,
     size = 18,
     bank = 9000,
-    //regen = 805.0,
+    regen = 805.00f,
     multipliers = new() {
         damage = 0.08f,
         range = 0.18f,
@@ -16198,7 +16199,7 @@ new Energy() {
     tech = 23,
     size = 285,
     bank = 22800,
-    //regen = 1035.83,
+    regen = 1035.83f,
     multipliers = new() {
         energyUseMultiplier = -0.1f,
     }
@@ -16209,7 +16210,7 @@ new Energy() {
     tech = 23,
     size = 57,
     bank = 18100,
-    //regen = 788.33,
+    regen = 788.33f,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16220,7 +16221,7 @@ new Energy() {
     tech = 23,
     size = 295,
     bank = 22800,
-    //regen = 955.83,
+    regen = 955.83f,
     multipliers = new() {
         firingCooldownDivider = 0.25f,
         range = -0.05f,
@@ -16232,7 +16233,7 @@ new Energy() {
     tech = 23,
     size = 35,
     bank = 8700,
-    //regen = 780.0,
+    regen = 780.00f,
     multipliers = new() {
         shield = 0.15f,
         shieldRegen = 0.2f,
@@ -16244,7 +16245,7 @@ new Energy() {
     tech = 23,
     size = 54,
     bank = 9000,
-    //regen = 799.16,
+    regen = 799.16f,
     multipliers = new() {
         firingCooldownDivider = 0.15f,
     }
@@ -16255,7 +16256,7 @@ new Energy() {
     tech = 23,
     size = 819,
     bank = 31700,
-    //regen = 770.0,
+    regen = 770.00f,
     multipliers = new() {
         firingCooldownDivider = 0.25f,
         range = -0.2f,
@@ -16267,7 +16268,7 @@ new Energy() {
     tech = 23,
     size = 150,
     bank = 12200,
-    //regen = 1085.0,
+    regen = 1085.00f,
     multipliers = new() {
         range = 0.5f,
     }
@@ -16278,7 +16279,7 @@ new Energy() {
     tech = 23,
     size = 410,
     bank = 31800,
-    //regen = 710.0,
+    regen = 710.00f,
     multipliers = new() {
         firingCooldownDivider = 0.25f,
         resistances = 0.1f,
@@ -16290,7 +16291,7 @@ new Energy() {
     tech = 23,
     size = 309,
     bank = 57000,
-    //regen = 457.5,
+    regen = 457.50f,
     multipliers = new() {
         energyUseMultiplier = -0.2f,
     }
@@ -16301,7 +16302,7 @@ new Energy() {
     tech = 23,
     size = 315,
     bank = 23500,
-    //regen = 945.0,
+    regen = 945.00f,
     multipliers = new() {
         shield = -0.05f,
         damage = 0.15f,
@@ -16315,7 +16316,7 @@ new Energy() {
     tech = 23,
     size = 263,
     bank = 20600,
-    //regen = 825.83,
+    regen = 825.83f,
     multipliers = new() {
         shieldRegen = 0.3f,
     }
@@ -16326,7 +16327,7 @@ new Energy() {
     tech = 23,
     size = 251,
     bank = 19700,
-    //regen = 789.16,
+    regen = 789.16f,
     multipliers = new() {
         firingCooldownDivider = 0.2f,
     }
@@ -16337,12 +16338,13 @@ new Energy() {
     tech = 23,
     size = 260,
     bank = 27600,
-    //regen = 615.83,
+    regen = 615.83f,
     multipliers = new() {
         shield = 0.3f,
         shieldRegen = 0.3f,
     }
 },
+
         };
         public static List<Engine> engines = new() {
             new Engine() {
@@ -24499,7 +24501,7 @@ new Cloak() {
     elec = 139,
     multipliers = new() {
         //speed = 0.02f,
-        //weight = -0.05f,
+        ////weight = -0.05f,
     }
 },
 
@@ -24592,7 +24594,7 @@ new Cloak() {
     elec = 155,
     multipliers = new() {
         //speed = 0.04f,
-        //weight = -0.1f,
+        ////weight = -0.1f,
     }
 },
 
@@ -24603,7 +24605,7 @@ new Cloak() {
     elec = 171,
     multipliers = new() {
         //speed = 0.04f,
-        //weight = -0.2f,
+        ////weight = -0.2f,
     }
 },
 
@@ -24614,7 +24616,7 @@ new Cloak() {
     elec = 180,
     multipliers = new() {
         //speed = 0.08f,
-        //weight = -0.1f,
+        ////weight = -0.1f,
     }
 },
 
@@ -24625,7 +24627,7 @@ new Cloak() {
     elec = 196,
     multipliers = new() {
         //speed = 0.08f,
-        //weight = -0.2f,
+        ////weight = -0.2f,
     }
 },
 
@@ -24636,7 +24638,7 @@ new Cloak() {
     elec = 134,
     multipliers = new() {
         //speed = 0.04f,
-        //weight = -0.1f,
+        ////weight = -0.1f,
     }
 },
 
@@ -24647,7 +24649,7 @@ new Cloak() {
     elec = 180,
     multipliers = new() {
         //speed = 0.08f,
-        //weight = -0.1f,
+        ////weight = -0.1f,
     }
 },
 
@@ -24658,7 +24660,7 @@ new Cloak() {
     elec = 196,
     multipliers = new() {
         //speed = 0.08f,
-        //weight = -0.2f,
+        ////weight = -0.2f,
     }
 },
 
@@ -24669,7 +24671,7 @@ new Cloak() {
     elec = 134,
     multipliers = new() {
         //speed = 0.04f,
-        //weight = -0.1f,
+        ////weight = -0.1f,
     }
 },
 
@@ -26506,662 +26508,6926 @@ new Cloak() {
                 }
             },
         };
-        public static List<Augmenter> augmenters = new() {
-           new() {
-    name = "Junior Operative's Accurized Conduits Augmenter",
-    tech = 20,
+        public static List<Augmenter> augmenters = new()
+        {
+            new() {
+    name = "Adv. Minor Defensive Augmenter",
+    tech = 1,
     multipliers = new() {
-        shield = 1.5f,
-        energyUseMultiplier = -0.24f,
-        damage = 0.59f,
-        firingCooldownDivider = 0.2f,
+        shield = 0.45f,
+        shieldRegen = 0.38f,
     }
 },
 
 new() {
-    name = "Junior Operative's Cosmic Symmetry Augmenter",
-    tech = 20,
+    name = "Adv. Minor Invigorating Augmenter",
+    tech = 1,
     multipliers = new() {
-        damage = 0.33f,
-        firingCooldownDivider = 0.66f,
-        critChance = 0.02f,
-        critDamage = 0.66f,
+        energy = 1.2f,
+        energyRegen = 0.27f,
     }
 },
 
 new() {
-    name = "Junior Operative's Guided Harmonizer Augmenter",
-    tech = 20,
+    name = "Adv. Minor Marksman Augmenter",
+    tech = 1,
     multipliers = new() {
-        energyRegen = 0.45f,
-        damage = 0.68f,
-        firingCooldownDivider = 0.3f,
-        range = 0.53f,
+        range = 0.52f,
+        //tracking = 0.65f,
     }
 },
 
 new() {
-    name = "Junior Operative's Stalking Tracker Augmenter",
-    tech = 20,
+    name = "Adv. Minor Monkey Augmenter",
+    tech = 1,
     multipliers = new() {
-        damage = 0.76f,
+        //thrust = 6.2f,
+        //turning = 0.8f,
+    }
+},
+
+new() {
+    name = "Adv. Minor Patrol Augmenter",
+    tech = 1,
+    multipliers = new() {
+        //radar = 2.1f,
+        //visibility = -0.63f,
+    }
+},
+
+new() {
+    name = "Adv. Minor Racer Augmenter",
+    tech = 1,
+    multipliers = new() {
+        //speed = 0.2f,
+        //docking//speed = 4.0f,
+        //thrust = 0.9f,
+        //turning = 0.28f,
+    }
+},
+
+new() {
+    name = "Adv. Minor Rage Augmenter",
+    tech = 1,
+    multipliers = new() {
+        damage = 0.18f,
+        firingCooldownDivider = 0.36f,
+    }
+},
+
+new() {
+    name = "Adv. Minor Sardine Augmenter",
+    tech = 1,
+    multipliers = new() {
+        //weight = -0.18f,
+        //capacity = 0.4f,
+    }
+},
+
+new() {
+    name = "Minor Artillery Augmenter",
+    tech = 1,
+    multipliers = new() {
+        damage = 0.3f,
         firingCooldownDivider = -0.35f,
-        range = 0.4f,
-        critChance = 0.15f,
+        range = 0.29f,
+        //tracking = 0.2f,
     }
 },
 
 new() {
-    name = "Operative's Accurized Conduits Augmenter",
-    tech = 23,
+    name = "Minor Assassin Augmenter",
+    tech = 1,
     multipliers = new() {
-        shield = 1.5f,
-        energyUseMultiplier = -0.3f,
-        damage = 0.59f,
-        firingCooldownDivider = 0.2f,
+        damage = 0.12f,
+        //speed = 0.06f,
+        //radar = 0.5f,
+        //visibility = -0.33f,
+        critDamage = 0.25f,
     }
 },
 
 new() {
-    name = "Operative's Cosmic Symmetry Augmenter",
-    tech = 23,
+    name = "Minor Barrage Augmenter",
+    tech = 1,
+    multipliers = new() {
+        energy = 1.3f,
+        firingCooldownDivider = 0.3f,
+        range = 0.3f,
+        //tracking = -0.2f,
+    }
+},
+
+new() {
+    name = "Minor Defender Augmenter",
+    tech = 1,
+    multipliers = new() {
+        shield = 0.4f,
+        energyRegen = 0.1f,
+        firingCooldownDivider = 0.05f,
+        //turning = 0.1f,
+        hostility = 0.2f,
+        resistances = 0.06f,
+    }
+},
+
+new() {
+    name = "Minor Defensive Augmenter",
+    tech = 1,
+    multipliers = new() {
+        shield = 0.43f,
+        shieldRegen = 0.34f,
+    }
+},
+
+new() {
+    name = "Minor Frenzy Augmenter",
+    tech = 1,
+    multipliers = new() {
+        shield = -0.18f,
+        shieldRegen = -0.18f,
+        energy = 0.6f,
+        damage = 0.25f,
+        firingCooldownDivider = 0.15f,
+        range = -0.1f,
+        //speed = 0.1f,
+    }
+},
+
+new() {
+    name = "Minor Harrier Augmenter",
+    tech = 1,
+    multipliers = new() {
+        damage = 0.13f,
+        firingCooldownDivider = 0.2f,
+        range = 0.2f,
+        //speed = 0.12f,
+        //thrust = 1.6f,
+        //turning = -0.33f,
+        //visibility = 1.0f,
+    }
+},
+
+new() {
+    name = "Minor Hauling Augmenter",
+    tech = 1,
+    multipliers = new() {
+        energy = 1.0f,
+        //thrust = 2.0f,
+        //turning = 0.6f,
+        //capacity = 0.3f,
+        //intertialDampening = 1.0f,
+        //tractorPower = 0.22f,
+    }
+},
+
+new() {
+    name = "Minor Holding Augmenter",
+    tech = 1,
+    multipliers = new() {
+        energyRegen = 0.1f,
+        //weight = -0.1f,
+        //capacity = 0.34f,
+    }
+},
+
+new() {
+    name = "Minor Insanity Augmenter",
+    tech = 1,
+    multipliers = new() {
+        shield = -0.18f,
+        energyRegen = 0.2f,
+        damage = 0.1f,
+        firingCooldownDivider = 0.28f,
+        //weight = -0.1f,
+    }
+},
+
+new() {
+    name = "Minor Interceptor Augmenter",
+    tech = 1,
+    multipliers = new() {
+        energy = 0.3f,
+        damage = 0.1f,
+        //tracking = 0.3f,
+        //speed = 0.08f,
+        //thrust = 1.0f,
+        //turning = 0.4f,
+    }
+},
+
+new() {
+    name = "Minor Invigorating Augmenter",
+    tech = 1,
+    multipliers = new() {
+        energy = 1.0f,
+        energyRegen = 0.27f,
+    }
+},
+
+new() {
+    name = "Minor Madness Augmenter",
+    tech = 1,
+    multipliers = new() {
+        shield = -0.1f,
+        energyUseMultiplier = -0.1f,
+        firingCooldownDivider = 0.6f,
+        //speed = 0.06f,
+        //thrust = 0.6f,
+        //turning = 0.6f,
+        //visibility = 2.0f,
+    }
+},
+
+new() {
+    name = "Minor Marauder Augmenter",
+    tech = 1,
+    multipliers = new() {
+        damage = 0.25f,
+        //speed = 0.1f,
+        //thrust = 0.6f,
+        //turning = 0.5f,
+        //capacity = 0.05f,
+        //visibility = -0.33f,
+        resistances = -0.18f,
+    }
+},
+
+new() {
+    name = "Minor Marksman Augmenter",
+    tech = 1,
+    multipliers = new() {
+        range = 0.48f,
+        //tracking = 0.6f,
+    }
+},
+
+new() {
+    name = "Minor Messenger Augmenter",
+    tech = 1,
+    multipliers = new() {
+        shield = 0.2f,
+        energy = 0.15f,
+        //speed = 0.3f,
+        //docking//speed = 0.5f,
+        //thrust = 0.2f,
+        //turning = 0.1f,
+        //weight = -0.07f,
+    }
+},
+
+new() {
+    name = "Minor Monkey Augmenter",
+    tech = 1,
+    multipliers = new() {
+        //thrust = 5.9f,
+        //turning = 0.7f,
+    }
+},
+
+new() {
+    name = "Minor Obliteration Augmenter",
+    tech = 1,
+    multipliers = new() {
+        damage = 0.1f,
+        firingCooldownDivider = 0.1f,
+        range = 0.25f,
+        critDamage = 0.3f,
+    }
+},
+
+new() {
+    name = "Minor Patrol Augmenter",
+    tech = 1,
+    multipliers = new() {
+        //radar = 2.1f,
+        //visibility = -0.59f,
+    }
+},
+
+new() {
+    name = "Minor Racer Augmenter",
+    tech = 1,
+    multipliers = new() {
+        //speed = 0.19f,
+        //docking//speed = 4.0f,
+        //thrust = 0.8f,
+        //turning = 0.18f,
+    }
+},
+
+new() {
+    name = "Minor Rage Augmenter",
+    tech = 1,
+    multipliers = new() {
+        damage = 0.17f,
+        firingCooldownDivider = 0.34f,
+    }
+},
+
+new() {
+    name = "Minor Rejuvenating Augmenter",
+    tech = 1,
+    multipliers = new() {
+        shield = 0.2f,
+        shieldRegen = 0.15f,
+        energyRegen = 0.15f,
+        resistances = 0.02f,
+        transferencePower = 0.19f,
+    }
+},
+
+new() {
+    name = "Minor Reviving Augmenter",
+    tech = 1,
+    multipliers = new() {
+        shield = 0.25f,
+        shieldRegen = 0.2f,
+        firingCooldownDivider = 0.25f,
+        transferencePower = 0.2f,
+    }
+},
+
+new() {
+    name = "Minor Sardine Augmenter",
+    tech = 1,
+    multipliers = new() {
+        //weight = -0.15f,
+        //capacity = 0.38f,
+    }
+},
+
+new() {
+    name = "Minor Scoundrel Augmenter",
+    tech = 1,
+    multipliers = new() {
+        shield = 0.2f,
+        damage = 0.2f,
+        firingCooldownDivider = 0.2f,
+        range = -0.25f,
+        //visibility = -0.12f,
+        resistances = 0.02f,
+        critChance = 0.03f,
+    }
+},
+
+new() {
+    name = "Minor Smuggling Augmenter",
+    tech = 1,
+    multipliers = new() {
+        shield = 0.4f,
+        //thrust = 0.5f,
+        //turning = 0.4f,
+        //capacity = 0.19f,
+    }
+},
+
+new() {
+    name = "Minor Stimulating Augmenter",
+    tech = 1,
+    multipliers = new() {
+        shield = 0.1f,
+        shieldRegen = 0.1f,
+        energy = 0.2f,
+        energyRegen = 0.1f,
+        damage = 0.03f,
+        range = 0.1f,
+        //tracking = 0.2f,
+        //capacity = 0.04f,
+        transferencePower = 0.08f,
+    }
+},
+
+new() {
+    name = "Minor Vanguard Augmenter",
+    tech = 1,
+    multipliers = new() {
+        shield = 0.2f,
+        energyRegen = 0.1f,
+        damage = 0.07f,
+        //speed = 0.05f,
+        //thrust = 0.2f,
+        hostility = 0.3f,
+        resistances = 0.04f,
+    }
+},
+
+new() {
+    name = "Minor Warrior Augmenter",
+    tech = 1,
+    multipliers = new() {
+        shield = 0.2f,
+        energyUseMultiplier = -0.08f,
+        damage = 0.16f,
+        hostility = 0.2f,
+        resistances = 0.03f,
+    }
+},
+
+new() {
+    name = "Adv. Basic Defensive Augmenter",
+    tech = 6,
+    multipliers = new() {
+        shield = 1.1f,
+        shieldRegen = 0.53f,
+    }
+},
+
+new() {
+    name = "Adv. Basic Invigorating Augmenter",
+    tech = 6,
+    multipliers = new() {
+        energy = 1.95f,
+        energyRegen = 0.53f,
+    }
+},
+
+new() {
+    name = "Adv. Basic Marksman Augmenter",
+    tech = 6,
+    multipliers = new() {
+        range = 1.15f,
+        //tracking = 0.8f,
+    }
+},
+
+new() {
+    name = "Adv. Basic Monkey Augmenter",
+    tech = 6,
+    multipliers = new() {
+        //thrust = 9.4f,
+        //turning = 1.9f,
+    }
+},
+
+new() {
+    name = "Adv. Basic Patrol Augmenter",
+    tech = 6,
+    multipliers = new() {
+        //radar = 3.7f,
+        //visibility = -0.76f,
+    }
+},
+
+new() {
+    name = "Adv. Basic Racer Augmenter",
+    tech = 6,
+    multipliers = new() {
+        //speed = 0.51f,
+        //docking//speed = 5.0f,
+        //thrust = 1.1f,
+        //turning = 0.32f,
+    }
+},
+
+new() {
+    name = "Adv. Basic Rage Augmenter",
+    tech = 6,
     multipliers = new() {
         damage = 0.33f,
         firingCooldownDivider = 0.66f,
-        critChance = 0.11f,
-        critDamage = 0.66f,
     }
 },
 
 new() {
-    name = "Operative's Guided Harmonizer Augmenter",
-    tech = 23,
+    name = "Adv. Basic Sardine Augmenter",
+    tech = 6,
     multipliers = new() {
-        energyRegen = 0.45f,
-        damage = 0.68f,
-        firingCooldownDivider = 0.3f,
-        range = 0.7f,
+        //weight = -0.26f,
+        //capacity = 0.74f,
     }
 },
 
 new() {
-    name = "Operative's Stalking Tracker Augmenter",
-    tech = 23,
+    name = "Basic Artillery Augmenter",
+    tech = 6,
     multipliers = new() {
-        damage = 0.76f,
-        firingCooldownDivider = -0.17f,
+        damage = 0.5f,
+        firingCooldownDivider = -0.32f,
+        range = 0.35f,
+        //tracking = 0.4f,
+        critChance = 0.01f,
+    }
+},
+
+new() {
+    name = "Basic Assassin Augmenter",
+    tech = 6,
+    multipliers = new() {
+        damage = 0.18f,
+        //speed = 0.2f,
+        //radar = 1.0f,
+        //visibility = -0.33f,
+        critDamage = 0.5f,
+    }
+},
+
+new() {
+    name = "Basic Barrage Augmenter",
+    tech = 6,
+    multipliers = new() {
+        energy = 1.5f,
+        damage = 0.1f,
+        firingCooldownDivider = 0.6f,
         range = 0.4f,
-        critChance = 0.15f,
+        //tracking = -0.2f,
     }
 },
 
 new() {
-    name = "Gilded Necropolis Augmenter",
-    tech = 23,
+    name = "Basic Defender Augmenter",
+    tech = 6,
     multipliers = new() {
-        shield = 0.55f,
-        shieldRegen = 0.5f,
-        energyUseMultiplier = 0.15f,
-        transferencePower = 0.45f,
+        shield = 0.5f,
+        energyRegen = 0.2f,
+        firingCooldownDivider = 0.13f,
+        //turning = 0.2f,
+        hostility = 0.3f,
+        resistances = 0.14f,
     }
 },
 
 new() {
-    name = "Phased Fortification Augmenter",
-    tech = 23,
+    name = "Basic Defensive Augmenter",
+    tech = 6,
     multipliers = new() {
-        shield = -0.33f,
-        energyRegen = 0.8f,
-        energyUseMultiplier = -0.33f,
-        critChance = 0.17f,
+        shield = 1.05f,
+        shieldRegen = 0.47f,
     }
 },
 
 new() {
-    name = "Redbeard's Modifications",
-    tech = 23,
+    name = "Basic Frenzy Augmenter",
+    tech = 6,
+    multipliers = new() {
+        shield = -0.18f,
+        shieldRegen = -0.18f,
+        energy = 0.6f,
+        damage = 0.4f,
+        firingCooldownDivider = 0.25f,
+        range = -0.18f,
+        //speed = 0.26f,
+    }
+},
+
+new() {
+    name = "Basic Harrier Augmenter",
+    tech = 6,
+    multipliers = new() {
+        damage = 0.2f,
+        firingCooldownDivider = 0.3f,
+        range = 0.5f,
+        //speed = 0.2f,
+        //thrust = 1.6f,
+        //turning = -0.33f,
+        //visibility = 1.0f,
+    }
+},
+
+new() {
+    name = "Basic Hauling Augmenter",
+    tech = 6,
+    multipliers = new() {
+        energy = 1.0f,
+        //thrust = 2.0f,
+        //turning = 0.6f,
+        //capacity = 0.4f,
+        //intertialDampening = 0.4f,
+        //tractorPower = 0.35f,
+    }
+},
+
+new() {
+    name = "Basic Holding Augmenter",
+    tech = 6,
+    multipliers = new() {
+        energyRegen = 0.3f,
+        //weight = -0.18f,
+        //capacity = 0.5f,
+    }
+},
+
+new() {
+    name = "Basic Insanity Augmenter",
+    tech = 6,
+    multipliers = new() {
+        shield = -0.18f,
+        energyRegen = 0.2f,
+        damage = 0.2f,
+        firingCooldownDivider = 0.7f,
+        //weight = -0.18f,
+    }
+},
+
+new() {
+    name = "Basic Interceptor Augmenter",
+    tech = 6,
+    multipliers = new() {
+        energy = 0.6f,
+        damage = 0.25f,
+        //tracking = 0.4f,
+        //speed = 0.1f,
+        //thrust = 2.0f,
+        //turning = 0.6f,
+    }
+},
+
+new() {
+    name = "Basic Invigorating Augmenter",
+    tech = 6,
+    multipliers = new() {
+        energy = 1.5f,
+        energyRegen = 0.53f,
+    }
+},
+
+new() {
+    name = "Basic Madness Augmenter",
+    tech = 6,
+    multipliers = new() {
+        shield = -0.1f,
+        energyUseMultiplier = -0.13f,
+        firingCooldownDivider = 1.15f,
+        //speed = 0.1f,
+        //thrust = 0.6f,
+        //turning = 0.6f,
+        //visibility = 2.0f,
+    }
+},
+
+new() {
+    name = "Basic Marauder Augmenter",
+    tech = 6,
+    multipliers = new() {
+        damage = 0.41f,
+        //speed = 0.16f,
+        //thrust = 0.75f,
+        //turning = 0.75f,
+        //capacity = 0.1f,
+        //visibility = -0.33f,
+        resistances = -0.18f,
+    }
+},
+
+new() {
+    name = "Basic Marksman Augmenter",
+    tech = 6,
+    multipliers = new() {
+        range = 1.06f,
+        //tracking = 0.75f,
+    }
+},
+
+new() {
+    name = "Basic Messenger Augmenter",
+    tech = 6,
+    multipliers = new() {
+        shield = 0.4f,
+        energy = 0.4f,
+        //speed = 0.36f,
+        //docking//speed = 2.0f,
+        //thrust = 1.0f,
+        //turning = 0.6f,
+        //weight = -0.18f,
+    }
+},
+
+new() {
+    name = "Basic Monkey Augmenter",
+    tech = 6,
+    multipliers = new() {
+        //thrust = 8.5f,
+        //turning = 1.8f,
+    }
+},
+
+new() {
+    name = "Basic Obliteration Augmenter",
+    tech = 6,
+    multipliers = new() {
+        damage = 0.2f,
+        firingCooldownDivider = 0.2f,
+        range = 0.45f,
+        critDamage = 0.5f,
+    }
+},
+
+new() {
+    name = "Basic Patrol Augmenter",
+    tech = 6,
+    multipliers = new() {
+        //radar = 3.7f,
+        //visibility = -0.73f,
+    }
+},
+
+new() {
+    name = "Basic Racer Augmenter",
+    tech = 6,
+    multipliers = new() {
+        //speed = 0.48f,
+        //docking//speed = 5.0f,
+        //thrust = 1.0f,
+        //turning = 0.2f,
+    }
+},
+
+new() {
+    name = "Basic Rage Augmenter",
+    tech = 6,
+    multipliers = new() {
+        damage = 0.31f,
+        firingCooldownDivider = 0.62f,
+    }
+},
+
+new() {
+    name = "Basic Rejuvenating Augmenter",
+    tech = 6,
+    multipliers = new() {
+        shield = 0.3f,
+        shieldRegen = 0.3f,
+        energyRegen = 0.3f,
+        resistances = 0.03f,
+        transferencePower = 0.35f,
+    }
+},
+
+new() {
+    name = "Basic Reviving Augmenter",
+    tech = 6,
+    multipliers = new() {
+        shield = 0.25f,
+        shieldRegen = 0.45f,
+        firingCooldownDivider = 0.5f,
+        //speed = 0.05f,
+        hostility = -0.18f,
+        transferencePower = 0.2f,
+    }
+},
+
+new() {
+    name = "Basic Sardine Augmenter",
+    tech = 6,
+    multipliers = new() {
+        //weight = -0.23f,
+        //capacity = 0.69f,
+    }
+},
+
+new() {
+    name = "Basic Scoundrel Augmenter",
+    tech = 6,
+    multipliers = new() {
+        shield = 0.25f,
+        damage = 0.32f,
+        firingCooldownDivider = 0.32f,
+        range = -0.25f,
+        //visibility = -0.25f,
+        resistances = 0.07f,
+        critChance = 0.04f,
+    }
+},
+
+new() {
+    name = "Basic Smuggling Augmenter",
+    tech = 6,
+    multipliers = new() {
+        shield = 0.4f,
+        //speed = 0.17f,
+        //thrust = 1.0f,
+        //turning = 0.8f,
+        //capacity = 0.3f,
+    }
+},
+
+new() {
+    name = "Basic Stimulating Augmenter",
+    tech = 6,
+    multipliers = new() {
+        shield = 0.2f,
+        shieldRegen = 0.3f,
+        energy = 0.4f,
+        energyRegen = 0.2f,
+        damage = 0.04f,
+        range = 0.2f,
+        //tracking = 0.2f,
+        //capacity = 0.05f,
+        transferencePower = 0.09f,
+    }
+},
+
+new() {
+    name = "Basic Vanguard Augmenter",
+    tech = 6,
+    multipliers = new() {
+        shield = 0.3f,
+        energyRegen = 0.2f,
+        damage = 0.16f,
+        //speed = 0.05f,
+        //thrust = 0.2f,
+        hostility = 0.3f,
+        resistances = 0.1f,
+    }
+},
+
+new() {
+    name = "Basic Warrior Augmenter",
+    tech = 6,
+    multipliers = new() {
+        shield = 0.3f,
+        energyUseMultiplier = -0.1f,
+        damage = 0.37f,
+        hostility = 0.2f,
+        resistances = 0.05f,
+    }
+},
+
+new() {
+    name = "Adv. Std. Defensive Augmenter",
+    tech = 11,
+    multipliers = new() {
+        shield = 1.78f,
+        shieldRegen = 0.66f,
+    }
+},
+
+new() {
+    name = "Adv. Std. Invigorating Augmenter",
+    tech = 11,
+    multipliers = new() {
+        energy = 3.2f,
+        energyRegen = 0.73f,
+    }
+},
+
+new() {
+    name = "Adv. Std. Marksman Augmenter",
+    tech = 11,
+    multipliers = new() {
+        range = 1.8f,
+        //tracking = 0.95f,
+    }
+},
+
+new() {
+    name = "Adv. Std. Monkey Augmenter",
+    tech = 11,
+    multipliers = new() {
+        //thrust = 14.5f,
+        //turning = 2.55f,
+    }
+},
+
+new() {
+    name = "Adv. Std. Patrol Augmenter",
+    tech = 11,
+    multipliers = new() {
+        //radar = 5.8f,
+        //visibility = -0.81f,
+    }
+},
+
+new() {
+    name = "Adv. Std. Racer Augmenter",
+    tech = 11,
+    multipliers = new() {
+        //speed = 0.83f,
+        //docking//speed = 6.0f,
+        //thrust = 1.3f,
+        //turning = 0.34f,
+    }
+},
+
+new() {
+    name = "Adv. Std. Rage Augmenter",
+    tech = 11,
+    multipliers = new() {
+        damage = 0.48f,
+        firingCooldownDivider = 0.96f,
+    }
+},
+
+new() {
+    name = "Adv. Std. Sardine Augmenter",
+    tech = 11,
+    multipliers = new() {
+        //weight = -0.33f,
+        //capacity = 1.1f,
+    }
+},
+
+new() {
+    name = "Std. Artillery Augmenter",
+    tech = 11,
+    multipliers = new() {
+        damage = 0.6f,
+        firingCooldownDivider = -0.31f,
+        range = 0.7f,
+        //tracking = 0.6f,
+        critChance = 0.03f,
+    }
+},
+
+new() {
+    name = "Std. Assassin Augmenter",
+    tech = 11,
+    multipliers = new() {
+        damage = 0.23f,
+        //speed = 0.25f,
+        //radar = 1.0f,
+        //visibility = -0.4f,
+        critDamage = 1.0f,
+    }
+},
+
+new() {
+    name = "Std. Barrage Augmenter",
+    tech = 11,
+    multipliers = new() {
+        energy = 1.8f,
+        damage = 0.2f,
+        firingCooldownDivider = 0.8f,
+        range = 0.65f,
+        //tracking = -0.2f,
+    }
+},
+
+new() {
+    name = "Std. Defender Augmenter",
+    tech = 11,
+    multipliers = new() {
+        shield = 0.8f,
+        energyRegen = 0.3f,
+        firingCooldownDivider = 0.22f,
+        //turning = 0.3f,
+        hostility = 0.4f,
+        resistances = 0.18f,
+    }
+},
+
+new() {
+    name = "Std. Defensive Augmenter",
+    tech = 11,
+    multipliers = new() {
+        shield = 1.73f,
+        shieldRegen = 0.57f,
+    }
+},
+
+new() {
+    name = "Std. Frenzy Augmenter",
+    tech = 11,
+    multipliers = new() {
+        shield = -0.18f,
+        shieldRegen = -0.18f,
+        energy = 0.6f,
+        damage = 0.55f,
+        firingCooldownDivider = 0.55f,
+        range = -0.26f,
+        //speed = 0.3f,
+    }
+},
+
+new() {
+    name = "Std. Harrier Augmenter",
+    tech = 11,
+    multipliers = new() {
+        damage = 0.39f,
+        firingCooldownDivider = 0.35f,
+        range = 0.5f,
+        //speed = 0.3f,
+        //thrust = 1.6f,
+        //turning = -0.33f,
+        //visibility = 1.0f,
+    }
+},
+
+new() {
+    name = "Std. Hauling Augmenter",
+    tech = 11,
+    multipliers = new() {
+        energy = 1.0f,
+        //thrust = 2.0f,
+        //turning = 0.6f,
+        //capacity = 0.6f,
+        //intertialDampening = 0.4f,
+        //tractorPower = 0.6f,
+    }
+},
+
+new() {
+    name = "Std. Holding Augmenter",
+    tech = 11,
+    multipliers = new() {
+        energyRegen = 0.55f,
+        //weight = -0.33f,
+        //capacity = 0.6f,
+    }
+},
+
+new() {
+    name = "Std. Insanity Augmenter",
+    tech = 11,
+    multipliers = new() {
+        shield = -0.18f,
+        energyRegen = 0.4f,
+        damage = 0.2f,
+        firingCooldownDivider = 1.05f,
+        //weight = -0.18f,
+    }
+},
+
+new() {
+    name = "Std. Interceptor Augmenter",
+    tech = 11,
+    multipliers = new() {
+        energy = 0.6f,
+        damage = 0.34f,
+        //tracking = 0.5f,
+        //speed = 0.3f,
+        //thrust = 2.0f,
+        //turning = 0.6f,
+        critChance = 0.05f,
+    }
+},
+
+new() {
+    name = "Std. Invigorating Augmenter",
+    tech = 11,
+    multipliers = new() {
+        energy = 2.5f,
+        energyRegen = 0.73f,
+    }
+},
+
+new() {
+    name = "Std. Madness Augmenter",
+    tech = 11,
+    multipliers = new() {
+        shield = -0.1f,
+        energyUseMultiplier = -0.17f,
+        damage = 0.05f,
+        firingCooldownDivider = 1.4f,
+        //speed = 0.24f,
+        //thrust = 0.6f,
+        //turning = 0.6f,
+        //visibility = 2.0f,
+    }
+},
+
+new() {
+    name = "Std. Marauder Augmenter",
+    tech = 11,
+    multipliers = new() {
+        damage = 0.57f,
+        //speed = 0.22f,
+        //thrust = 1.0f,
+        //turning = 1.0f,
+        //capacity = 0.14f,
+        //visibility = -0.33f,
+        resistances = -0.18f,
+    }
+},
+
+new() {
+    name = "Std. Marksman Augmenter",
+    tech = 11,
+    multipliers = new() {
+        range = 1.66f,
+        //tracking = 0.9f,
+    }
+},
+
+new() {
+    name = "Std. Messenger Augmenter",
+    tech = 11,
     multipliers = new() {
         shield = 0.6f,
-        energyRegen = 0.45f,
-        energyUseMultiplier = -0.45f,
-        damage = 0.7f,
+        energy = 0.6f,
+        //speed = 0.6f,
+        //docking//speed = 2.6f,
+        //thrust = 1.0f,
+        //turning = 0.6f,
+        //weight = -0.26f,
     }
 },
 
 new() {
-    name = "Two Tongued Augmenter",
-    tech = 23,
+    name = "Std. Monkey Augmenter",
+    tech = 11,
     multipliers = new() {
-        energyUseMultiplier = -0.25f,
-        damage = -0.1f,
-        firingCooldownDivider = 0.5f,
-        critDamage = -0.25f,
+        //thrust = 13.0f,
+        //turning = 2.45f,
     }
 },
 
 new() {
-    name = "Aberrant Ordnance Augmenter",
-    tech = 23,
+    name = "Std. Obliteration Augmenter",
+    tech = 11,
     multipliers = new() {
-        damage = 0.9f,
-        range = 0.6f,
-        critChance = 0.2f,
+        damage = 0.35f,
+        firingCooldownDivider = 0.35f,
+        range = 0.55f,
+        critDamage = 0.6f,
     }
 },
 
 new() {
-    name = "Aberrant Spearhead Augmenter",
-    tech = 23,
+    name = "Std. Patrol Augmenter",
+    tech = 11,
     multipliers = new() {
-        shield = 0.9f,
-        energyRegen = 0.5f,
-        firingCooldownDivider = 0.5f,
+        //radar = 5.8f,
+        //visibility = -0.79f,
     }
 },
 
 new() {
-    name = "Fallen Outrider Augmenter",
-    tech = 23,
+    name = "Std. Racer Augmenter",
+    tech = 11,
     multipliers = new() {
-        shieldRegen = 0.5f,
+        //speed = 0.77f,
+        //docking//speed = 6.0f,
+        //thrust = 1.2f,
+        //turning = 0.22f,
+    }
+},
+
+new() {
+    name = "Std. Rage Augmenter",
+    tech = 11,
+    multipliers = new() {
+        damage = 0.45f,
+        firingCooldownDivider = 0.89f,
+    }
+},
+
+new() {
+    name = "Std. Rejuvenating Augmenter",
+    tech = 11,
+    multipliers = new() {
+        shield = 0.4f,
+        shieldRegen = 0.4f,
         energyRegen = 0.4f,
+        resistances = 0.06f,
+        transferencePower = 0.6f,
     }
 },
 
 new() {
-    name = "Luminous Brace Levee Augmenter",
-    tech = 23,
+    name = "Std. Reviving Augmenter",
+    tech = 11,
     multipliers = new() {
-        energyUseMultiplier = -0.33f,
-        damage = 0.38f,
-        range = 0.4f,
-        critChance = 0.14f,
+        shield = 0.3f,
+        shieldRegen = 0.7f,
+        firingCooldownDivider = 0.6f,
+        //speed = 0.1f,
+        hostility = -0.33f,
+        transferencePower = 0.3f,
+    }
+},
+
+new() {
+    name = "Std. Sardine Augmenter",
+    tech = 11,
+    multipliers = new() {
+        //weight = -0.31f,
+        //capacity = 1.0f,
+    }
+},
+
+new() {
+    name = "Std. Scoundrel Augmenter",
+    tech = 11,
+    multipliers = new() {
+        shield = 0.25f,
+        damage = 0.44f,
+        firingCooldownDivider = 0.44f,
+        range = -0.25f,
+        //visibility = -0.26f,
+        resistances = 0.14f,
+        critChance = 0.06f,
+    }
+},
+
+new() {
+    name = "Std. Smuggling Augmenter",
+    tech = 11,
+    multipliers = new() {
+        shield = 0.4f,
+        //speed = 0.44f,
+        //thrust = 1.0f,
+        //turning = 0.8f,
+        //capacity = 0.4f,
+    }
+},
+
+new() {
+    name = "Std. Stimulating Augmenter",
+    tech = 11,
+    multipliers = new() {
+        shield = 0.3f,
+        shieldRegen = 0.4f,
+        energy = 0.6f,
+        energyRegen = 0.3f,
+        damage = 0.1f,
+        range = 0.2f,
+        //tracking = 0.2f,
+        //capacity = 0.09f,
+        transferencePower = 0.15f,
+    }
+},
+
+new() {
+    name = "Std. Vanguard Augmenter",
+    tech = 11,
+    multipliers = new() {
+        shield = 0.3f,
+        energyRegen = 0.3f,
+        damage = 0.24f,
+        //speed = 0.1f,
+        //thrust = 0.2f,
+        hostility = 0.3f,
+        resistances = 0.16f,
+    }
+},
+
+new() {
+    name = "Std. Warrior Augmenter",
+    tech = 11,
+    multipliers = new() {
+        shield = 0.45f,
+        energyUseMultiplier = -0.12f,
+        damage = 0.57f,
+        hostility = 0.2f,
+        resistances = 0.07f,
+    }
+},
+
+new() {
+    name = "Adv. Good Defensive Augmenter",
+    tech = 14,
+    multipliers = new() {
+        shield = 2.2f,
+        shieldRegen = 0.73f,
+    }
+},
+
+new() {
+    name = "Adv. Good Invigorating Augmenter",
+    tech = 14,
+    multipliers = new() {
+        energy = 4.4f,
+        energyRegen = 0.78f,
+    }
+},
+
+new() {
+    name = "Adv. Good Marksman Augmenter",
+    tech = 14,
+    multipliers = new() {
+        range = 2.18f,
+        //tracking = 1.05f,
+    }
+},
+
+new() {
+    name = "Adv. Good Monkey Augmenter",
+    tech = 14,
+    multipliers = new() {
+        //thrust = 18.0f,
+        //turning = 2.9f,
+    }
+},
+
+new() {
+    name = "Adv. Good Patrol Augmenter",
+    tech = 14,
+    multipliers = new() {
+        //radar = 6.9f,
+        //visibility = -0.84f,
+    }
+},
+
+new() {
+    name = "Adv. Good Racer Augmenter",
+    tech = 14,
+    multipliers = new() {
+        //speed = 0.99f,
+        //docking//speed = 7.0f,
+        //thrust = 1.5f,
+        //turning = 0.36f,
+    }
+},
+
+new() {
+    name = "Adv. Good Rage Augmenter",
+    tech = 14,
+    multipliers = new() {
+        damage = 0.57f,
+        firingCooldownDivider = 1.14f,
+    }
+},
+
+new() {
+    name = "Adv. Good Sardine Augmenter",
+    tech = 14,
+    multipliers = new() {
+        //weight = -0.4f,
+        //capacity = 1.28f,
+    }
+},
+
+new() {
+    name = "Good Artillery Augmenter",
+    tech = 14,
+    multipliers = new() {
+        damage = 0.7f,
+        firingCooldownDivider = -0.3f,
+        range = 0.8f,
+        //tracking = 0.6f,
+        critChance = 0.07f,
+    }
+},
+
+new() {
+    name = "Good Assassin Augmenter",
+    tech = 14,
+    multipliers = new() {
+        damage = 0.3f,
+        //speed = 0.28f,
+        //radar = 2.0f,
+        //visibility = -0.4f,
+        critDamage = 1.0f,
+    }
+},
+
+new() {
+    name = "Good Barrage Augmenter",
+    tech = 14,
+    multipliers = new() {
+        energy = 2.0f,
+        damage = 0.3f,
+        firingCooldownDivider = 0.95f,
+        range = 0.65f,
+        //tracking = -0.33f,
+    }
+},
+
+new() {
+    name = "Good Defender Augmenter",
+    tech = 14,
+    multipliers = new() {
+        shield = 0.8f,
+        energyRegen = 0.3f,
+        firingCooldownDivider = 0.35f,
+        //turning = 0.4f,
+        hostility = 0.8f,
+        resistances = 0.22f,
+    }
+},
+
+new() {
+    name = "Good Defensive Augmenter",
+    tech = 14,
+    multipliers = new() {
+        shield = 2.13f,
+        shieldRegen = 0.63f,
+    }
+},
+
+new() {
+    name = "Good Frenzy Augmenter",
+    tech = 14,
+    multipliers = new() {
+        shield = -0.18f,
+        shieldRegen = -0.18f,
+        energy = 0.6f,
+        damage = 0.65f,
+        firingCooldownDivider = 0.7f,
+        range = -0.26f,
+        //speed = 0.32f,
+    }
+},
+
+new() {
+    name = "Good Harrier Augmenter",
+    tech = 14,
+    multipliers = new() {
+        damage = 0.46f,
+        firingCooldownDivider = 0.4f,
+        range = 0.5f,
+        //speed = 0.4f,
+        //thrust = 1.6f,
+        //turning = -0.33f,
+        //visibility = 1.0f,
+    }
+},
+
+new() {
+    name = "Good Hauling Augmenter",
+    tech = 14,
+    multipliers = new() {
+        energy = 1.0f,
+        //thrust = 2.0f,
+        //turning = 0.6f,
+        //capacity = 0.7f,
+        //intertialDampening = 0.4f,
+        //tractorPower = 0.8f,
+    }
+},
+
+new() {
+    name = "Good Holding Augmenter",
+    tech = 14,
+    multipliers = new() {
+        energyRegen = 0.57f,
+        //weight = -0.33f,
+        //capacity = 0.8f,
+    }
+},
+
+new() {
+    name = "Good Insanity Augmenter",
+    tech = 14,
+    multipliers = new() {
+        shield = -0.18f,
+        energyRegen = 0.45f,
+        damage = 0.25f,
+        firingCooldownDivider = 1.25f,
+        //weight = -0.18f,
+    }
+},
+
+new() {
+    name = "Good Interceptor Augmenter",
+    tech = 14,
+    multipliers = new() {
+        energy = 0.6f,
+        damage = 0.4f,
+        //tracking = 0.6f,
+        //speed = 0.38f,
+        //thrust = 2.0f,
+        //turning = 0.6f,
+        critChance = 0.08f,
+    }
+},
+
+new() {
+    name = "Good Invigorating Augmenter",
+    tech = 14,
+    multipliers = new() {
+        energy = 3.65f,
+        energyRegen = 0.78f,
+    }
+},
+
+new() {
+    name = "Good Madness Augmenter",
+    tech = 14,
+    multipliers = new() {
+        shield = -0.1f,
+        energyUseMultiplier = -0.2f,
+        damage = 0.05f,
+        firingCooldownDivider = 1.7f,
+        //speed = 0.28f,
+        //thrust = 0.6f,
+        //turning = 0.6f,
+        //visibility = 2.0f,
+    }
+},
+
+new() {
+    name = "Good Marauder Augmenter",
+    tech = 14,
+    multipliers = new() {
+        damage = 0.7f,
+        //speed = 0.26f,
+        //thrust = 1.0f,
+        //turning = 1.0f,
+        //capacity = 0.16f,
+        //visibility = -0.33f,
+        resistances = -0.18f,
+    }
+},
+
+new() {
+    name = "Good Marksman Augmenter",
+    tech = 14,
+    multipliers = new() {
+        range = 2.0f,
+        //tracking = 1.0f,
+    }
+},
+
+new() {
+    name = "Good Messenger Augmenter",
+    tech = 14,
+    multipliers = new() {
+        shield = 0.6f,
+        energy = 0.6f,
+        //speed = 0.8f,
+        //docking//speed = 3.0f,
+        //thrust = 1.0f,
+        //turning = 0.6f,
+        //weight = -0.26f,
+    }
+},
+
+new() {
+    name = "Good Monkey Augmenter",
+    tech = 14,
+    multipliers = new() {
+        //thrust = 16.0f,
+        //turning = 2.8f,
+    }
+},
+
+new() {
+    name = "Good Obliteration Augmenter",
+    tech = 14,
+    multipliers = new() {
+        damage = 0.4f,
+        firingCooldownDivider = 0.4f,
+        range = 0.72f,
         critDamage = 0.7f,
     }
 },
 
 new() {
-    name = "Luminous Intersticial Desistance Augmenter",
-    tech = 23,
+    name = "Good Patrol Augmenter",
+    tech = 14,
+    multipliers = new() {
+        //radar = 6.9f,
+        //visibility = -0.81f,
+    }
+},
+
+new() {
+    name = "Good Racer Augmenter",
+    tech = 14,
+    multipliers = new() {
+        //speed = 0.92f,
+        //docking//speed = 7.0f,
+        //thrust = 1.4f,
+        //turning = 0.24f,
+    }
+},
+
+new() {
+    name = "Good Rage Augmenter",
+    tech = 14,
+    multipliers = new() {
+        damage = 0.53f,
+        firingCooldownDivider = 1.06f,
+    }
+},
+
+new() {
+    name = "Good Rejuvenating Augmenter",
+    tech = 14,
+    multipliers = new() {
+        shield = 0.5f,
+        shieldRegen = 0.6f,
+        energyRegen = 0.4f,
+        resistances = 0.07f,
+        transferencePower = 0.68f,
+    }
+},
+
+new() {
+    name = "Good Reviving Augmenter",
+    tech = 14,
+    multipliers = new() {
+        shield = 0.3f,
+        shieldRegen = 0.85f,
+        firingCooldownDivider = 0.7f,
+        //speed = 0.13f,
+        hostility = -0.33f,
+        transferencePower = 0.4f,
+    }
+},
+
+new() {
+    name = "Good Sardine Augmenter",
+    tech = 14,
+    multipliers = new() {
+        //weight = -0.37f,
+        //capacity = 1.2f,
+    }
+},
+
+new() {
+    name = "Good Scoundrel Augmenter",
+    tech = 14,
+    multipliers = new() {
+        shield = 0.25f,
+        damage = 0.54f,
+        firingCooldownDivider = 0.54f,
+        range = -0.25f,
+        //visibility = -0.29f,
+        resistances = 0.15f,
+        critChance = 0.08f,
+    }
+},
+
+new() {
+    name = "Good Smuggling Augmenter",
+    tech = 14,
+    multipliers = new() {
+        shield = 0.4f,
+        //speed = 0.57f,
+        //thrust = 1.0f,
+        //turning = 0.8f,
+        //capacity = 0.5f,
+    }
+},
+
+new() {
+    name = "Good Stimulating Augmenter",
+    tech = 14,
+    multipliers = new() {
+        shield = 0.3f,
+        shieldRegen = 0.6f,
+        energy = 0.6f,
+        energyRegen = 0.3f,
+        damage = 0.15f,
+        range = 0.2f,
+        //tracking = 0.2f,
+        //capacity = 0.11f,
+        transferencePower = 0.18f,
+    }
+},
+
+new() {
+    name = "Good Vanguard Augmenter",
+    tech = 14,
+    multipliers = new() {
+        shield = 0.4f,
+        energyRegen = 0.3f,
+        damage = 0.34f,
+        //speed = 0.14f,
+        //thrust = 0.4f,
+        hostility = 0.3f,
+        resistances = 0.16f,
+    }
+},
+
+new() {
+    name = "Good Warrior Augmenter",
+    tech = 14,
+    multipliers = new() {
+        shield = 0.55f,
+        energyUseMultiplier = -0.14f,
+        damage = 0.62f,
+        hostility = 0.4f,
+        resistances = 0.1f,
+    }
+},
+
+new() {
+    name = "Adv. Exc. Defensive Augmenter",
+    tech = 17,
+    multipliers = new() {
+        shield = 2.6f,
+        shieldRegen = 0.82f,
+    }
+},
+
+new() {
+    name = "Adv. Exc. Invigorating Augmenter",
+    tech = 17,
+    multipliers = new() {
+        energy = 5.6f,
+        energyRegen = 0.83f,
+    }
+},
+
+new() {
+    name = "Adv. Exc. Marksman Augmenter",
+    tech = 17,
+    multipliers = new() {
+        range = 2.54f,
+        //tracking = 1.2f,
+    }
+},
+
+new() {
+    name = "Adv. Exc. Monkey Augmenter",
+    tech = 17,
+    multipliers = new() {
+        //thrust = 21.0f,
+        //turning = 3.3f,
+    }
+},
+
+new() {
+    name = "Adv. Exc. Patrol Augmenter",
+    tech = 17,
+    multipliers = new() {
+        //radar = 8.0f,
+        //visibility = -0.86f,
+    }
+},
+
+new() {
+    name = "Adv. Exc. Racer Augmenter",
+    tech = 17,
+    multipliers = new() {
+        //speed = 1.1f,
+        //docking//speed = 10.0f,
+        //thrust = 1.7f,
+        //turning = 0.38f,
+    }
+},
+
+new() {
+    name = "Adv. Exc. Rage Augmenter",
+    tech = 17,
+    multipliers = new() {
+        damage = 0.66f,
+        firingCooldownDivider = 1.32f,
+    }
+},
+
+new() {
+    name = "Adv. Exc. Sardine Augmenter",
+    tech = 17,
+    multipliers = new() {
+        //weight = -0.46f,
+        //capacity = 1.47f,
+    }
+},
+
+new() {
+    name = "Exc. Artillery Augmenter",
+    tech = 17,
+    multipliers = new() {
+        damage = 0.75f,
+        firingCooldownDivider = -0.29f,
+        range = 0.95f,
+        //tracking = 0.8f,
+        critChance = 0.1f,
+    }
+},
+
+new() {
+    name = "Exc. Assassin Augmenter",
+    tech = 17,
+    multipliers = new() {
+        damage = 0.4f,
+        //speed = 0.29f,
+        //radar = 2.0f,
+        //visibility = -0.57f,
+        critDamage = 1.0f,
+    }
+},
+
+new() {
+    name = "Exc. Barrage Augmenter",
+    tech = 17,
+    multipliers = new() {
+        energy = 2.2f,
+        damage = 0.4f,
+        firingCooldownDivider = 1.1f,
+        range = 0.65f,
+        //tracking = -0.33f,
+    }
+},
+
+new() {
+    name = "Exc. Defender Augmenter",
+    tech = 17,
+    multipliers = new() {
+        shield = 1.0f,
+        energyRegen = 0.3f,
+        firingCooldownDivider = 0.47f,
+        //turning = 0.4f,
+        hostility = 0.8f,
+        resistances = 0.26f,
+    }
+},
+
+new() {
+    name = "Exc. Defensive Augmenter",
+    tech = 17,
+    multipliers = new() {
+        shield = 2.5f,
+        shieldRegen = 0.7f,
+    }
+},
+
+new() {
+    name = "Exc. Frenzy Augmenter",
+    tech = 17,
+    multipliers = new() {
+        shield = -0.18f,
+        shieldRegen = -0.18f,
+        energy = 0.6f,
+        damage = 0.75f,
+        firingCooldownDivider = 0.85f,
+        range = -0.33f,
+        //speed = 0.36f,
+    }
+},
+
+new() {
+    name = "Exc. Harrier Augmenter",
+    tech = 17,
+    multipliers = new() {
+        damage = 0.6f,
+        firingCooldownDivider = 0.5f,
+        range = 0.5f,
+        //speed = 0.4f,
+        //thrust = 1.6f,
+        //turning = -0.33f,
+        //visibility = 1.0f,
+    }
+},
+
+new() {
+    name = "Exc. Hauling Augmenter",
+    tech = 17,
+    multipliers = new() {
+        energy = 1.0f,
+        //thrust = 2.0f,
+        //turning = 0.6f,
+        //capacity = 0.8f,
+        //intertialDampening = 0.4f,
+        //tractorPower = 1.0f,
+    }
+},
+
+new() {
+    name = "Exc. Holding Augmenter",
+    tech = 17,
+    multipliers = new() {
+        energyRegen = 0.63f,
+        //weight = -0.4f,
+        //capacity = 0.9f,
+        //intertialDampening = -0.18f,
+    }
+},
+
+new() {
+    name = "Exc. Insanity Augmenter",
+    tech = 17,
+    multipliers = new() {
+        shield = -0.18f,
+        energyRegen = 0.5f,
+        damage = 0.3f,
+        firingCooldownDivider = 1.45f,
+        //weight = -0.18f,
+    }
+},
+
+new() {
+    name = "Exc. Interceptor Augmenter",
+    tech = 17,
+    multipliers = new() {
+        energy = 0.6f,
+        damage = 0.4f,
+        //tracking = 0.7f,
+        //speed = 0.6f,
+        //thrust = 2.0f,
+        //turning = 0.6f,
+        critChance = 0.1f,
+    }
+},
+
+new() {
+    name = "Exc. Invigorating Augmenter",
+    tech = 17,
+    multipliers = new() {
+        energy = 4.8f,
+        energyRegen = 0.83f,
+    }
+},
+
+new() {
+    name = "Exc. Madness Augmenter",
+    tech = 17,
+    multipliers = new() {
+        shield = -0.15f,
+        energyUseMultiplier = -0.23f,
+        damage = 0.1f,
+        firingCooldownDivider = 1.85f,
+        //speed = 0.32f,
+        //thrust = 0.6f,
+        //turning = 0.6f,
+        //visibility = 2.0f,
+    }
+},
+
+new() {
+    name = "Exc. Marauder Augmenter",
+    tech = 17,
+    multipliers = new() {
+        damage = 0.8f,
+        //speed = 0.3f,
+        //thrust = 1.0f,
+        //turning = 1.0f,
+        //capacity = 0.2f,
+        //visibility = -0.33f,
+        resistances = -0.18f,
+    }
+},
+
+new() {
+    name = "Exc. Marksman Augmenter",
+    tech = 17,
+    multipliers = new() {
+        range = 2.33f,
+        //tracking = 1.15f,
+    }
+},
+
+new() {
+    name = "Exc. Messenger Augmenter",
+    tech = 17,
+    multipliers = new() {
+        shield = 0.8f,
+        energy = 0.6f,
+        //speed = 0.9f,
+        //docking//speed = 3.6f,
+        //thrust = 1.0f,
+        //turning = 0.6f,
+        //weight = -0.33f,
+    }
+},
+
+new() {
+    name = "Exc. Monkey Augmenter",
+    tech = 17,
+    multipliers = new() {
+        //thrust = 18.8f,
+        //turning = 3.2f,
+    }
+},
+
+new() {
+    name = "Exc. Obliteration Augmenter",
+    tech = 17,
+    multipliers = new() {
+        damage = 0.45f,
+        firingCooldownDivider = 0.45f,
+        range = 0.9f,
+        critDamage = 0.8f,
+    }
+},
+
+new() {
+    name = "Exc. Patrol Augmenter",
+    tech = 17,
+    multipliers = new() {
+        //radar = 8.0f,
+        //visibility = -0.83f,
+    }
+},
+
+new() {
+    name = "Exc. Racer Augmenter",
+    tech = 17,
+    multipliers = new() {
+        //speed = 1.01f,
+        //docking//speed = 10.0f,
+        //thrust = 1.6f,
+        //turning = 0.26f,
+    }
+},
+
+new() {
+    name = "Exc. Rage Augmenter",
+    tech = 17,
+    multipliers = new() {
+        damage = 0.61f,
+        firingCooldownDivider = 1.22f,
+    }
+},
+
+new() {
+    name = "Exc. Rejuvenating Augmenter",
+    tech = 17,
+    multipliers = new() {
+        shield = 0.6f,
+        shieldRegen = 0.6f,
+        energyRegen = 0.5f,
+        resistances = 0.09f,
+        transferencePower = 0.79f,
+    }
+},
+
+new() {
+    name = "Exc. Reviving Augmenter",
+    tech = 17,
+    multipliers = new() {
+        shield = 0.3f,
+        shieldRegen = 0.9f,
+        firingCooldownDivider = 0.8f,
+        //speed = 0.18f,
+        hostility = -0.33f,
+        transferencePower = 0.6f,
+    }
+},
+
+new() {
+    name = "Exc. Sardine Augmenter",
+    tech = 17,
+    multipliers = new() {
+        //weight = -0.44f,
+        //capacity = 1.36f,
+    }
+},
+
+new() {
+    name = "Exc. Scoundrel Augmenter",
+    tech = 17,
+    multipliers = new() {
+        shield = 0.25f,
+        damage = 0.62f,
+        firingCooldownDivider = 0.62f,
+        range = -0.25f,
+        //visibility = -0.32f,
+        resistances = 0.17f,
+        critChance = 0.1f,
+    }
+},
+
+new() {
+    name = "Exc. Smuggling Augmenter",
+    tech = 17,
+    multipliers = new() {
+        shield = 0.4f,
+        //speed = 0.6f,
+        //thrust = 1.0f,
+        //turning = 0.8f,
+        //capacity = 0.5f,
+        resistances = 0.1f,
+    }
+},
+
+new() {
+    name = "Exc. Stimulating Augmenter",
+    tech = 17,
+    multipliers = new() {
+        shield = 0.4f,
+        shieldRegen = 0.6f,
+        energy = 0.6f,
+        energyRegen = 0.4f,
+        damage = 0.17f,
+        range = 0.2f,
+        //tracking = 0.2f,
+        //capacity = 0.15f,
+        transferencePower = 0.2f,
+    }
+},
+
+new() {
+    name = "Exc. Vanguard Augmenter",
+    tech = 17,
+    multipliers = new() {
+        shield = 0.45f,
+        energyRegen = 0.3f,
+        damage = 0.38f,
+        //speed = 0.2f,
+        //thrust = 0.5f,
+        hostility = 0.4f,
+        resistances = 0.2f,
+    }
+},
+
+new() {
+    name = "Exc. Warrior Augmenter",
+    tech = 17,
+    multipliers = new() {
+        shield = 0.6f,
+        energyUseMultiplier = -0.16f,
+        damage = 0.71f,
+        hostility = 0.6f,
+        resistances = 0.12f,
+    }
+},
+
+new() {
+    name = "Adamanturized Defensive Augmenter",
+    tech = 20,
+    multipliers = new() {
+        shield = 2.9f,
+        shieldRegen = 0.8f,
+        resistances = 0.05f,
+        transferencePower = 0.3f,
+    }
+},
+
+new() {
+    name = "Adamanturized Invigorating Augmenter",
+    tech = 20,
+    multipliers = new() {
+        energy = 5.9f,
+        energyRegen = 0.88f,
+        energyUseMultiplier = -0.05f,
+        transferencePower = 0.5f,
+    }
+},
+
+new() {
+    name = "Adamanturized Marksman Augmenter",
+    tech = 20,
+    multipliers = new() {
+        damage = 0.46f,
+        range = 2.0f,
+        //tracking = 1.0f,
+        //radar = 0.5f,
+    }
+},
+
+new() {
+    name = "Adamanturized Monkey Augmenter",
+    tech = 20,
+    multipliers = new() {
+        //speed = 0.4f,
+        //docking//speed = 4.0f,
+        //thrust = 18.0f,
+        //turning = 2.9f,
+    }
+},
+
+new() {
+    name = "Adamanturized Patrol Augmenter",
+    tech = 20,
+    multipliers = new() {
+        //radar = 4.0f,
+        //visibility = -0.87f,
+        //tractorPower = 0.95f,
+    }
+},
+
+new() {
+    name = "Adamanturized Racer Augmenter",
+    tech = 20,
+    multipliers = new() {
+        //speed = 1.42f,
+        //docking//speed = 11.0f,
+        //thrust = 1.9f,
+        //turning = 0.3f,
+    }
+},
+
+new() {
+    name = "Adamanturized Rage Augmenter",
+    tech = 20,
+    multipliers = new() {
+        energyUseMultiplier = -0.15f,
+        damage = 0.75f,
+        firingCooldownDivider = 1.5f,
+    }
+},
+
+new() {
+    name = "Adamanturized Sardine Augmenter",
+    tech = 20,
+    multipliers = new() {
+        //weight = -0.55f,
+        //capacity = 1.78f,
+    }
+},
+
+new() {
+    name = "Adv. Sup. Defensive Augmenter",
+    tech = 20,
+    multipliers = new() {
+        shield = 3.0f,
+        shieldRegen = 0.9f,
+    }
+},
+
+new() {
+    name = "Adv. Sup. Invigorating Augmenter",
+    tech = 20,
+    multipliers = new() {
+        energy = 6.9f,
+        energyRegen = 0.88f,
+    }
+},
+
+new() {
+    name = "Adv. Sup. Marksman Augmenter",
+    tech = 20,
+    multipliers = new() {
+        range = 2.89f,
+        //tracking = 1.35f,
+    }
+},
+
+new() {
+    name = "Adv. Sup. Monkey Augmenter",
+    tech = 20,
+    multipliers = new() {
+        //thrust = 24.5f,
+        //turning = 3.6f,
+    }
+},
+
+new() {
+    name = "Adv. Sup. Patrol Augmenter",
+    tech = 20,
+    multipliers = new() {
+        //radar = 9.0f,
+        //visibility = -0.87f,
+    }
+},
+
+new() {
+    name = "Adv. Sup. Racer Augmenter",
+    tech = 20,
+    multipliers = new() {
+        //speed = 1.27f,
+        //docking//speed = 11.0f,
+        //thrust = 1.9f,
+        //turning = 0.4f,
+    }
+},
+
+new() {
+    name = "Adv. Sup. Rage Augmenter",
+    tech = 20,
+    multipliers = new() {
+        damage = 0.75f,
+        firingCooldownDivider = 1.5f,
+    }
+},
+
+new() {
+    name = "Adv. Sup. Sardine Augmenter",
+    tech = 20,
+    multipliers = new() {
+        //weight = -0.52f,
+        //capacity = 1.65f,
+    }
+},
+
+new() {
+    name = "Demented Defensive Augmenter",
+    tech = 20,
+    multipliers = new() {
+        shield = 2.85f,
+        shieldRegen = 0.78f,
+        transferencePower = 0.3f,
+    }
+},
+
+new() {
+    name = "Demented Invigorating Augmenter",
+    tech = 20,
+    multipliers = new() {
+        energy = 5.9f,
+        energyRegen = 0.88f,
+        transferencePower = 0.32f,
+    }
+},
+
+new() {
+    name = "Demented Marksman Augmenter",
+    tech = 20,
+    multipliers = new() {
+        damage = 0.36f,
+        range = 2.0f,
+        //tracking = 1.0f,
+        //radar = 0.5f,
+    }
+},
+
+new() {
+    name = "Demented Monkey Augmenter",
+    tech = 20,
+    multipliers = new() {
+        //speed = 0.3f,
+        //docking//speed = 3.0f,
+        //thrust = 18.0f,
+        //turning = 2.9f,
+    }
+},
+
+new() {
+    name = "Demented Patrol Augmenter",
+    tech = 20,
+    multipliers = new() {
+        //radar = 4.0f,
+        //visibility = -0.87f,
+        //tractorPower = 0.75f,
+    }
+},
+
+new() {
+    name = "Demented Racer Augmenter",
+    tech = 20,
+    multipliers = new() {
+        //speed = 1.29f,
+        //docking//speed = 11.0f,
+        //thrust = 1.9f,
+        //turning = 0.3f,
+    }
+},
+
+new() {
+    name = "Demented Rage Augmenter",
+    tech = 20,
+    multipliers = new() {
+        energyUseMultiplier = -0.15f,
+        damage = 0.69f,
+        firingCooldownDivider = 1.38f,
+    }
+},
+
+new() {
+    name = "Demented Sardine Augmenter",
+    tech = 20,
+    multipliers = new() {
+        //weight = -0.55f,
+        //capacity = 1.65f,
+    }
+},
+
+new() {
+    name = "Sup. Artillery Augmenter",
+    tech = 20,
+    multipliers = new() {
+        damage = 0.8f,
+        firingCooldownDivider = -0.25f,
+        range = 1.1f,
+        //tracking = 1.0f,
+        critChance = 0.13f,
+    }
+},
+
+new() {
+    name = "Sup. Assassin Augmenter",
+    tech = 20,
+    multipliers = new() {
+        damage = 0.45f,
+        //speed = 0.3f,
+        //radar = 2.0f,
+        //visibility = -0.71f,
+        critDamage = 1.0f,
+    }
+},
+
+new() {
+    name = "Sup. Barrage Augmenter",
+    tech = 20,
+    multipliers = new() {
+        energy = 2.5f,
+        damage = 0.5f,
+        firingCooldownDivider = 1.2f,
+        range = 0.65f,
+        //tracking = -0.33f,
+    }
+},
+
+new() {
+    name = "Sup. Defender Augmenter",
+    tech = 20,
+    multipliers = new() {
+        shield = 1.0f,
+        energyRegen = 0.36f,
+        firingCooldownDivider = 0.6f,
+        //turning = 0.4f,
+        hostility = 1.0f,
+        resistances = 0.3f,
+    }
+},
+
+new() {
+    name = "Sup. Defensive Augmenter",
+    tech = 20,
+    multipliers = new() {
+        shield = 2.85f,
+        shieldRegen = 0.78f,
+    }
+},
+
+new() {
+    name = "Sup. Frenzy Augmenter",
+    tech = 20,
+    multipliers = new() {
+        shield = -0.18f,
+        shieldRegen = -0.18f,
+        energy = 1.0f,
+        damage = 0.85f,
+        firingCooldownDivider = 0.9f,
+        range = -0.33f,
+        //speed = 0.38f,
+    }
+},
+
+new() {
+    name = "Sup. Harrier Augmenter",
+    tech = 20,
+    multipliers = new() {
+        damage = 0.67f,
+        firingCooldownDivider = 0.55f,
+        range = 0.5f,
+        //speed = 0.5f,
+        //thrust = 1.6f,
+        //turning = -0.33f,
+        //visibility = 1.0f,
+    }
+},
+
+new() {
+    name = "Sup. Hauling Augmenter",
+    tech = 20,
+    multipliers = new() {
+        energy = 1.0f,
+        //thrust = 2.0f,
+        //turning = 0.6f,
+        //capacity = 0.9f,
+        //intertialDampening = 0.4f,
+        //tractorPower = 1.15f,
+    }
+},
+
+new() {
+    name = "Sup. Holding Augmenter",
+    tech = 20,
+    multipliers = new() {
+        energyRegen = 0.65f,
+        //weight = -0.46f,
+        //capacity = 1.1f,
+        //intertialDampening = -0.18f,
+    }
+},
+
+new() {
+    name = "Sup. Insanity Augmenter",
+    tech = 20,
+    multipliers = new() {
+        shield = -0.26f,
+        energyRegen = 0.55f,
+        damage = 0.35f,
+        firingCooldownDivider = 1.7f,
+        //weight = -0.18f,
+    }
+},
+
+new() {
+    name = "Sup. Interceptor Augmenter",
+    tech = 20,
+    multipliers = new() {
+        energy = 0.6f,
+        damage = 0.4f,
+        //tracking = 0.8f,
+        //speed = 0.7f,
+        //thrust = 2.0f,
+        //turning = 0.6f,
+        critChance = 0.2f,
+    }
+},
+
+new() {
+    name = "Sup. Invigorating Augmenter",
+    tech = 20,
+    multipliers = new() {
+        energy = 5.9f,
+        energyRegen = 0.88f,
+    }
+},
+
+new() {
+    name = "Sup. Madness Augmenter",
+    tech = 20,
+    multipliers = new() {
+        shield = -0.2f,
+        energyUseMultiplier = -0.26f,
+        damage = 0.15f,
+        firingCooldownDivider = 2.0f,
+        //speed = 0.36f,
+        //thrust = 0.6f,
+        //turning = 0.6f,
+        //visibility = 2.0f,
+    }
+},
+
+new() {
+    name = "Sup. Marauder Augmenter",
+    tech = 20,
+    multipliers = new() {
+        damage = 0.9f,
+        //speed = 0.4f,
+        //thrust = 1.0f,
+        //turning = 1.0f,
+        //capacity = 0.2f,
+        //visibility = -0.33f,
+        resistances = -0.18f,
+    }
+},
+
+new() {
+    name = "Sup. Marksman Augmenter",
+    tech = 20,
+    multipliers = new() {
+        range = 2.65f,
+        //tracking = 1.3f,
+    }
+},
+
+new() {
+    name = "Sup. Messenger Augmenter",
+    tech = 20,
+    multipliers = new() {
+        shield = 0.8f,
+        energy = 0.6f,
+        //speed = 1.1f,
+        //docking//speed = 4.0f,
+        //thrust = 1.0f,
+        //turning = 0.6f,
+        //weight = -0.33f,
+    }
+},
+
+new() {
+    name = "Sup. Monkey Augmenter",
+    tech = 20,
+    multipliers = new() {
+        //thrust = 22.0f,
+        //turning = 3.5f,
+    }
+},
+
+new() {
+    name = "Sup. Obliteration Augmenter",
+    tech = 20,
+    multipliers = new() {
+        damage = 0.5f,
+        firingCooldownDivider = 0.5f,
+        range = 1.07f,
+        critDamage = 0.9f,
+    }
+},
+
+new() {
+    name = "Sup. Patrol Augmenter",
+    tech = 20,
+    multipliers = new() {
+        //radar = 9.0f,
+        //visibility = -0.85f,
+    }
+},
+
+new() {
+    name = "Sup. Racer Augmenter",
+    tech = 20,
+    multipliers = new() {
+        //speed = 1.17f,
+        //docking//speed = 11.0f,
+        //thrust = 1.8f,
+        //turning = 0.28f,
+    }
+},
+
+new() {
+    name = "Sup. Rage Augmenter",
+    tech = 20,
+    multipliers = new() {
+        damage = 0.7f,
+        firingCooldownDivider = 1.39f,
+    }
+},
+
+new() {
+    name = "Sup. Rejuvenating Augmenter",
+    tech = 20,
+    multipliers = new() {
+        shield = 0.7f,
+        shieldRegen = 0.7f,
+        energyRegen = 0.5f,
+        resistances = 0.13f,
+        transferencePower = 0.88f,
+    }
+},
+
+new() {
+    name = "Sup. Reviving Augmenter",
+    tech = 20,
+    multipliers = new() {
+        shield = 0.35f,
+        shieldRegen = 0.9f,
+        firingCooldownDivider = 0.9f,
+        //speed = 0.2f,
+        hostility = -0.33f,
+        transferencePower = 0.9f,
+    }
+},
+
+new() {
+    name = "Sup. Sardine Augmenter",
+    tech = 20,
+    multipliers = new() {
+        //weight = -0.5f,
+        //capacity = 1.54f,
+    }
+},
+
+new() {
+    name = "Sup. Scoundrel Augmenter",
+    tech = 20,
+    multipliers = new() {
+        shield = 0.25f,
+        damage = 0.7f,
+        firingCooldownDivider = 0.7f,
+        range = -0.25f,
+        //visibility = -0.35f,
+        resistances = 0.21f,
+        critChance = 0.1f,
+    }
+},
+
+new() {
+    name = "Sup. Smuggling Augmenter",
+    tech = 20,
+    multipliers = new() {
+        shield = 0.4f,
+        //speed = 0.78f,
+        //thrust = 1.0f,
+        //turning = 0.8f,
+        //capacity = 0.55f,
+        resistances = 0.1f,
+    }
+},
+
+new() {
+    name = "Sup. Stimulating Augmenter",
+    tech = 20,
+    multipliers = new() {
+        shield = 0.5f,
+        shieldRegen = 0.6f,
+        energy = 0.6f,
+        energyRegen = 0.5f,
+        damage = 0.18f,
+        range = 0.3f,
+        //tracking = 0.3f,
+        //capacity = 0.15f,
+        transferencePower = 0.2f,
+    }
+},
+
+new() {
+    name = "Sup. Vanguard Augmenter",
+    tech = 20,
+    multipliers = new() {
+        shield = 0.5f,
+        energyRegen = 0.36f,
+        damage = 0.48f,
+        //speed = 0.2f,
+        //thrust = 0.6f,
+        hostility = 0.5f,
+        resistances = 0.2f,
+    }
+},
+
+new() {
+    name = "Sup. Warrior Augmenter",
+    tech = 20,
+    multipliers = new() {
+        shield = 0.7f,
+        energyUseMultiplier = -0.18f,
+        damage = 0.8f,
+        hostility = 0.7f,
+        resistances = 0.14f,
+    }
+},
+
+new() {
+    name = "Ult. Artillery Augmenter",
+    tech = 22,
+    multipliers = new() {
+        damage = 0.9f,
+        firingCooldownDivider = -0.25f,
+        range = 1.1f,
+        //tracking = 1.0f,
+        critChance = 0.15f,
+    }
+},
+
+new() {
+    name = "Ult. Assassin Augmenter",
+    tech = 22,
+    multipliers = new() {
+        damage = 0.5f,
+        //speed = 0.31f,
+        //radar = 2.0f,
+        //visibility = -0.75f,
+        critDamage = 1.0f,
+    }
+},
+
+new() {
+    name = "Ult. Barrage Augmenter",
+    tech = 22,
+    multipliers = new() {
+        energy = 2.5f,
+        damage = 0.6f,
+        firingCooldownDivider = 1.2f,
+        range = 0.65f,
+        //tracking = -0.25f,
+    }
+},
+
+new() {
+    name = "Ult. Defender Augmenter",
+    tech = 22,
+    multipliers = new() {
+        shield = 1.0f,
+        energyRegen = 0.4f,
+        firingCooldownDivider = 0.6f,
+        //turning = 0.4f,
+        hostility = 1.2f,
+        resistances = 0.34f,
+    }
+},
+
+new() {
+    name = "Ult. Frenzy Augmenter",
+    tech = 22,
+    multipliers = new() {
+        shield = -0.26f,
+        shieldRegen = -0.26f,
+        energy = 1.0f,
+        damage = 1.0f,
+        firingCooldownDivider = 1.0f,
+        range = -0.4f,
+        //speed = 0.4f,
+    }
+},
+
+new() {
+    name = "Ult. Harrier Augmenter",
+    tech = 22,
+    multipliers = new() {
+        damage = 0.69f,
+        firingCooldownDivider = 0.6f,
+        range = 0.5f,
+        //speed = 0.6f,
+        //thrust = 1.6f,
+        //turning = -0.33f,
+        //visibility = 1.0f,
+    }
+},
+
+new() {
+    name = "Ult. Hauling Augmenter",
+    tech = 22,
+    multipliers = new() {
+        energy = 1.0f,
+        //thrust = 2.0f,
+        //turning = 0.6f,
+        //capacity = 1.0f,
+        //intertialDampening = 0.4f,
+        //tractorPower = 1.25f,
+    }
+},
+
+new() {
+    name = "Ult. Holding Augmenter",
+    tech = 22,
+    multipliers = new() {
+        energyRegen = 0.65f,
+        //weight = -0.46f,
+        //capacity = 1.2f,
+        //intertialDampening = -0.33f,
+    }
+},
+
+new() {
+    name = "Ult. Insanity Augmenter",
+    tech = 22,
+    multipliers = new() {
+        shield = -0.33f,
+        energyRegen = 0.6f,
+        damage = 0.5f,
+        firingCooldownDivider = 1.7f,
+        //weight = -0.18f,
+        resistances = -0.05f,
+    }
+},
+
+new() {
+    name = "Ult. Interceptor Augmenter",
+    tech = 22,
+    multipliers = new() {
+        energy = 1.0f,
+        damage = 0.45f,
+        //tracking = 1.0f,
+        //speed = 0.7f,
+        //thrust = 2.0f,
+        //turning = 0.6f,
+        critChance = 0.2f,
+    }
+},
+
+new() {
+    name = "Ult. Madness Augmenter",
+    tech = 22,
+    multipliers = new() {
+        shield = -0.33f,
+        energyUseMultiplier = -0.33f,
+        damage = 0.2f,
+        firingCooldownDivider = 2.0f,
+        //speed = 0.4f,
+        //thrust = 0.6f,
+        //turning = 0.6f,
+        //visibility = 2.0f,
+    }
+},
+
+new() {
+    name = "Ult. Marauder Augmenter",
+    tech = 22,
+    multipliers = new() {
+        damage = 1.0f,
+        //speed = 0.42f,
+        //thrust = 1.0f,
+        //turning = 1.0f,
+        //capacity = 0.2f,
+        //visibility = -0.33f,
+        resistances = -0.18f,
+    }
+},
+
+new() {
+    name = "Ult. Messenger Augmenter",
+    tech = 22,
+    multipliers = new() {
+        shield = 0.8f,
+        energy = 0.8f,
+        //speed = 1.15f,
+        //docking//speed = 6.0f,
+        //thrust = 1.0f,
+        //turning = 0.6f,
+        //weight = -0.46f,
+    }
+},
+
+new() {
+    name = "Ult. Obliteration Augmenter",
+    tech = 22,
+    multipliers = new() {
+        damage = 0.55f,
+        firingCooldownDivider = 0.55f,
+        range = 1.1f,
+        critDamage = 1.0f,
+    }
+},
+
+new() {
+    name = "Ult. Rejuvenating Augmenter",
+    tech = 22,
+    multipliers = new() {
+        shield = 0.8f,
+        shieldRegen = 0.8f,
+        energyRegen = 0.5f,
+        resistances = 0.15f,
+        transferencePower = 0.89f,
+    }
+},
+
+new() {
+    name = "Ult. Reviving Augmenter",
+    tech = 22,
+    multipliers = new() {
+        shield = 0.35f,
+        shieldRegen = 1.0f,
+        firingCooldownDivider = 1.0f,
+        //speed = 0.2f,
+        hostility = -0.33f,
+        transferencePower = 1.0f,
+    }
+},
+
+new() {
+    name = "Ult. Scoundrel Augmenter",
+    tech = 22,
+    multipliers = new() {
+        shield = 0.25f,
+        damage = 0.74f,
+        firingCooldownDivider = 0.74f,
+        range = -0.25f,
+        //visibility = -0.4f,
+        resistances = 0.24f,
+        critChance = 0.1f,
+    }
+},
+
+new() {
+    name = "Ult. Smuggling Augmenter",
+    tech = 22,
+    multipliers = new() {
+        shield = 0.4f,
+        //speed = 0.87f,
+        //thrust = 1.0f,
+        //turning = 0.8f,
+        //capacity = 0.6f,
+        resistances = 0.1f,
+    }
+},
+
+new() {
+    name = "Ult. Stimulating Augmenter",
+    tech = 22,
+    multipliers = new() {
+        shield = 0.6f,
+        shieldRegen = 0.6f,
+        energy = 0.6f,
+        energyRegen = 0.6f,
+        damage = 0.18f,
+        range = 0.3f,
+        //tracking = 0.3f,
+        //capacity = 0.15f,
+        transferencePower = 0.25f,
+    }
+},
+
+new() {
+    name = "Ult. Vanguard Augmenter",
+    tech = 22,
+    multipliers = new() {
+        shield = 0.6f,
+        energyRegen = 0.4f,
+        damage = 0.49f,
+        //speed = 0.2f,
+        //thrust = 0.6f,
+        hostility = 0.6f,
+        resistances = 0.22f,
+    }
+},
+
+new() {
+    name = "Ult. Warrior Augmenter",
+    tech = 22,
+    multipliers = new() {
+        shield = 0.8f,
+        energyUseMultiplier = -0.2f,
+        damage = 0.82f,
+        hostility = 0.8f,
+        resistances = 0.16f,
+    }
+},
+
+new() {
+    name = "Augmenter Plug",
+    tech = 0,
+    multipliers = new() {
+        energy = 0.6f,
+    }
+},
+
+new() {
+    name = "Blue Interceptor Augmenter",
+    tech = 0,
+    multipliers = new() {
+        damage = 0.2f,
+        //thrust = 0.4f,
+        //turning = 0.15f,
+    }
+},
+
+new() {
+    name = "Enforcer Scout Augmenter",
+    tech = 0,
+    multipliers = new() {
+        shieldRegen = 0.17f,
+        energyRegen = 0.17f,
+        //thrust = 0.2f,
+        //turning = 0.2f,
+    }
+},
+
+new() {
+    name = "Flylet Broodship Augmenter",
+    tech = 0,
+    multipliers = new() {
+        shield = 0.2f,
+        energy = 0.28f,
+        firingCooldownDivider = 0.15f,
+        range = 0.15f,
+        //speed = 0.1f,
+        //visibility = 1.0f,
+    }
+},
+
+new() {
+    name = "Oilheart's Augmenter",
+    tech = 0,
+    multipliers = new() {
+        shield = 0.38f,
+        energyRegen = 0.18f,
+    }
+},
+
+new() {
+    name = "Volcom Modifications",
+    tech = 0,
+    multipliers = new() {
+        energy = 0.5f,
+        firingCooldownDivider = 0.18f,
+        //speed = 0.09f,
+        critChance = 0.1f,
+    }
+},
+
+new() {
+    name = "Flyboy Augmenter",
+    tech = 1,
+    multipliers = new() {
+        shieldRegen = 0.1f,
+        energy = 0.1f,
+        damage = 0.24f,
+    }
+},
+
+new() {
+    name = "Nexus Augmenter",
+    tech = 1,
+    multipliers = new() {
+        //docking//speed = 1.0f,
+        //capacity = 0.37f,
+    }
+},
+
+new() {
+    name = "Rattie Moe Augmenter",
+    tech = 1,
+    multipliers = new() {
+        firingCooldownDivider = 0.3f,
+        range = 0.26f,
+        //speed = 0.04f,
+        //capacity = 0.1f,
+    }
+},
+
+new() {
+    name = "The Maggot Augmenter",
+    tech = 1,
+    multipliers = new() {
+        shield = 0.33f,
+        damage = 0.2f,
+    }
+},
+
+new() {
+    name = "Cadet Sniper Badge",
+    tech = 2,
+    multipliers = new() {
+        damage = 0.12f,
+        firingCooldownDivider = -0.17f,
+        range = 0.4f,
+        //tracking = 0.6f,
+    }
+},
+
+new() {
+    name = "Creaky's Oil Can",
+    tech = 2,
+    multipliers = new() {
+        damage = 0.15f,
+        firingCooldownDivider = 0.15f,
+        //speed = 0.15f,
+        //turning = 0.15f,
+        //radar = 0.15f,
+    }
+},
+
+new() {
+    name = "Cadet Augmenter",
+    tech = 3,
+    multipliers = new() {
+        shieldRegen = 0.2f,
+        energyRegen = 0.2f,
+        firingCooldownDivider = 0.16f,
+        resistances = 0.03f,
+        //weaponHold = 0.4f,
+    }
+},
+
+new() {
+    name = "Frost Augmenter",
+    tech = 3,
+    multipliers = new() {
+        energy = 0.55f,
+        energyRegen = 0.35f,
+        //visibility = 0.3f,
+        //weaponHold = 1.0f,
+    }
+},
+
+new() {
+    name = "Jujo'qii Augmenter",
+    tech = 3,
+    multipliers = new() {
+        shield = 0.2f,
+        energy = 0.4f,
+        damage = 0.17f,
+        firingCooldownDivider = 0.15f,
+        //capacity = 0.05f,
+        hostility = 0.2f,
+        resistances = 0.03f,
+    }
+},
+
+new() {
+    name = "Lyceum Initiate Augmenter",
+    tech = 3,
+    multipliers = new() {
+        shieldRegen = 0.2f,
+        energyRegen = 0.2f,
+        damage = 0.04f,
+        firingCooldownDivider = 0.2f,
+        //turning = 0.2f,
+    }
+},
+
+new() {
+    name = "Nexus Scion Augmenter",
+    tech = 3,
+    multipliers = new() {
+        shieldRegen = 0.65f,
+        //speed = 0.1f,
+    }
+},
+
+new() {
+    name = "Piman's Augmenter",
+    tech = 3,
+    multipliers = new() {
+        //capacity = 0.53f,
+    }
+},
+
+new() {
+    name = "Pyrite Augmenter",
+    tech = 3,
+    multipliers = new() {
+        energyUseMultiplier = -0.41f,
+        //visibility = 2.0f,
+        critChance = 0.1f,
+    }
+},
+
+new() {
+    name = "Slimebottle's Augmenter",
+    tech = 3,
+    multipliers = new() {
+        shield = 0.16f,
+        energyRegen = 0.4f,
+        //turning = 0.35f,
+    }
+},
+
+new() {
+    name = "Solo's Special Modifications",
+    tech = 3,
+    multipliers = new() {
+        shield = 0.3f,
+        //speed = 0.1f,
+        //thrust = 0.4f,
+        //capacity = 0.3f,
+    }
+},
+
+new() {
+    name = "Unger's Energy Augmenter",
+    tech = 3,
+    multipliers = new() {
+        energy = 1.5f,
+        energyRegen = 0.2f,
+        energyUseMultiplier = -0.03f,
+        //speed = 0.11f,
+    }
+},
+
+new() {
+    name = "Zobitan Augmenter",
+    tech = 3,
+    multipliers = new() {
+        shield = 0.7f,
+        shieldRegen = 0.38f,
+    }
+},
+
+new() {
+    name = "Rime Augmenter",
+    tech = 4,
+    multipliers = new() {
+        shield = 0.2f,
+        damage = 0.1f,
+        //capacity = 0.2f,
+        critChance = 0.07f,
+        transferencePower = 0.3f,
+    }
+},
+
+new() {
+    name = "Tear Augmenter",
+    tech = 4,
+    multipliers = new() {
+        energy = 1.4f,
+        damage = 0.35f,
+        firingCooldownDivider = -0.27f,
+    }
+},
+
+new() {
+    name = "Barbe Bleu's Mods Augmenter",
+    tech = 5,
+    multipliers = new() {
+        shield = 0.45f,
+        energyRegen = 0.3f,
+        firingCooldownDivider = 0.35f,
+    }
+},
+
+new() {
+    name = "Glacial Augmenter",
+    tech = 5,
+    multipliers = new() {
+        energyUseMultiplier = -0.26f,
+        firingCooldownDivider = 0.2f,
+        //visibility = 0.3f,
+        resistances = 0.15f,
+    }
+},
+
+new() {
+    name = "Inferno Augmenter",
+    tech = 5,
+    multipliers = new() {
+        shield = -0.33f,
+        shieldRegen = -0.18f,
+        damage = 0.4f,
+        range = 0.33f,
+        //tracking = 0.33f,
+    }
+},
+
+new() {
+    name = "Magmarar Augmenter",
+    tech = 5,
+    multipliers = new() {
+        energy = 1.1f,
+        firingCooldownDivider = 0.4f,
+        //tracking = 0.6f,
+        //speed = 0.15f,
+    }
+},
+
+new() {
+    name = "Prefect Augmenter",
+    tech = 5,
+    multipliers = new() {
+        shieldRegen = 0.15f,
+        energyRegen = 0.15f,
+        firingCooldownDivider = 0.25f,
+        range = 0.2f,
+        //tracking = 0.2f,
+        //speed = 0.05f,
+        hostility = -0.1f,
+        resistances = 0.05f,
+    }
+},
+
+new() {
+    name = "Tinted Augmenter",
+    tech = 5,
+    multipliers = new() {
+        damage = 0.22f,
+        //radar = -0.67f,
+        //visibility = -0.76f,
+    }
+},
+
+new() {
+    name = "Golden Augmenter",
+    tech = 6,
+    multipliers = new() {
+        shield = 0.4f,
+        energyUseMultiplier = -0.39f,
+        //radar = 0.4f,
+        //visibility = 3.0f,
+        critChance = 0.2f,
+    }
+},
+
+new() {
+    name = "Ismail Augmenter",
+    tech = 6,
+    multipliers = new() {
+        //docking//speed = 4.38f,
+        //thrust = 0.6f,
+        //turning = 0.4f,
+        //capacity = 0.48f,
+    }
+},
+
+new() {
+    name = "Lavrite Augmenter",
+    tech = 6,
+    multipliers = new() {
+        energy = 0.6f,
+        energyRegen = 0.26f,
+        energyUseMultiplier = -0.1f,
+        firingCooldownDivider = 0.2f,
+        //tracking = 0.13f,
+        //thrust = 0.28f,
+        //capacity = 0.15f,
+    }
+},
+
+new() {
+    name = "Opaque Augmenter",
+    tech = 6,
+    multipliers = new() {
+        damage = 0.31f,
+        //radar = -0.67f,
+        //visibility = -0.76f,
+    }
+},
+
+new() {
+    name = "Vulcanox Augmenter",
+    tech = 6,
+    multipliers = new() {
+        energy = 0.7f,
+        //capacity = 0.28f,
+        //visibility = 0.1f,
+        resistances = 0.19f,
+    }
+},
+
+new() {
+    name = "Calcite Augmenter",
+    tech = 7,
+    multipliers = new() {
+        shield = 0.4f,
+        energy = 0.4f,
+        //capacity = 0.4f,
+        //visibility = 1.0f,
+        resistances = 0.13f,
+    }
+},
+
+new() {
+    name = "Hue Augmenter",
+    tech = 7,
+    multipliers = new() {
+        energy = 0.4f,
+        energyRegen = 0.35f,
+        //visibility = 1.0f,
+        resistances = 0.2f,
+    }
+},
+
+new() {
+    name = "Infernal Augmenter",
+    tech = 7,
+    multipliers = new() {
+        shield = -0.43f,
+        shieldRegen = -0.33f,
+        damage = 0.55f,
+        range = 0.5f,
+        //tracking = 0.5f,
+    }
+},
+
+new() {
+    name = "Infernus Augmenter",
+    tech = 7,
+    multipliers = new() {
+        energyRegen = 0.4f,
+        firingCooldownDivider = 0.5f,
+        range = 0.3f,
+    }
+},
+
+new() {
+    name = "Sapphire Augmenter",
+    tech = 7,
+    multipliers = new() {
+        shield = 1.1f,
+        energyUseMultiplier = -0.25f,
+        //thrust = 0.6f,
+    }
+},
+
+new() {
+    name = "Suqqa KoQuii Akk'oj",
+    tech = 7,
+    multipliers = new() {
+        damage = 0.15f,
+        //speed = 0.06f,
+        //visibility = -0.67f,
+        critChance = 0.05f,
+        critDamage = 0.4f,
+    }
+},
+
+new() {
+    name = "ZetaAug",
+    tech = 7,
+    multipliers = new() {
+        //speed = 0.3f,
+        //docking//speed = 2.0f,
+        //capacity = 0.3f,
+        //radar = 1.3f,
+    }
+},
+
+new() {
+    name = "Zombie Rat Queen's Augmenter",
+    tech = 7,
+    multipliers = new() {
+        energy = 1.0f,
+        energyRegen = 0.6f,
+        range = 0.3f,
+        //visibility = 0.3f,
+    }
+},
+
+new() {
+    name = "Banu Qo Akk'oj",
+    tech = 8,
+    multipliers = new() {
+        shield = 0.38f,
+        energy = 1.0f,
+        energyRegen = 0.1f,
+        damage = 0.16f,
+        firingCooldownDivider = 0.28f,
+        range = 0.37f,
+    }
+},
+
+new() {
+    name = "Goblin Augmenter",
+    tech = 8,
+    multipliers = new() {
+        damage = 0.4f,
+        firingCooldownDivider = -0.19f,
+        range = 0.65f,
+        //turning = -0.2f,
+        hostility = 0.2f,
+    }
+},
+
+new() {
+    name = "Sergeant's Enforcer Augmenter",
+    tech = 8,
+    multipliers = new() {
+        shield = 0.2f,
+        shieldRegen = 0.45f,
+        energyRegen = 0.45f,
+        hostility = 0.3f,
+    }
+},
+
+new() {
+    name = "KoQuii Ukuk Akk'oj",
+    tech = 9,
+    multipliers = new() {
+        energyUseMultiplier = -0.09f,
+        damage = 0.25f,
+        range = 0.4f,
+        //visibility = -0.67f,
+    }
+},
+
+new() {
+    name = "Rock Augmenter",
+    tech = 9,
+    multipliers = new() {
+        shield = 0.4f,
+        damage = 0.37f,
+        range = 0.4f,
+        //tracking = 0.25f,
+        //weight = 0.2f,
+    }
+},
+
+new() {
+    name = "Ruby Augmenter",
+    tech = 9,
+    multipliers = new() {
+        shieldRegen = 0.8f,
+        energy = 1.0f,
+        //radar = 1.9f,
+    }
+},
+
+new() {
+    name = "Volt Augmenter",
+    tech = 9,
+    multipliers = new() {
+        energy = 1.95f,
+        energyRegen = 0.6f,
+    }
+},
+
+new() {
+    name = "Blue Beta Augmenter",
+    tech = 10,
+    multipliers = new() {
+        energy = 2.0f,
+        damage = 0.25f,
+        //radar = 0.6f,
+        //visibility = -0.66f,
+    }
+},
+
+new() {
+    name = "Dark Augmenter",
+    tech = 10,
+    multipliers = new() {
+        shieldRegen = 0.1f,
+        energy = 0.25f,
+        //turning = 0.3f,
+        //capacity = 0.1f,
+        //visibility = -0.75f,
+        resistances = 0.05f,
+        critChance = 0.2f,
+    }
+},
+
+new() {
+    name = "Solid Rock Augmenter",
+    tech = 10,
+    multipliers = new() {
+        shield = 0.4f,
+        damage = 0.43f,
+        range = 0.45f,
+        //tracking = 0.3f,
+        //weight = 0.3f,
+        resistances = 0.02f,
+    }
+},
+
+new() {
+    name = "Angel Augmenter",
+    tech = 11,
+    multipliers = new() {
+        shieldRegen = 0.5f,
+        energyRegen = 0.2f,
+        hostility = -0.7f,
+        transferencePower = 0.3f,
+    }
+},
+
+new() {
+    name = "Emerald Augmenter",
+    tech = 11,
+    multipliers = new() {
+        damage = 0.43f,
+        //turning = 1.05f,
+        //capacity = 0.2f,
+    }
+},
+
+new() {
+    name = "Pirate's Mark",
+    tech = 11,
+    multipliers = new() {
+        shield = 0.6f,
+        damage = 0.25f,
+        firingCooldownDivider = 0.25f,
+        //capacity = 0.2f,
+        //visibility = -0.36f,
+        hostility = 0.7f,
+        critChance = 0.05f,
+    }
+},
+
+new() {
+    name = "Gonzales Augmenter",
+    tech = 12,
+    multipliers = new() {
+        range = 0.44f,
+        //tracking = 0.6f,
+        //speed = 0.83f,
+        //docking//speed = 4.0f,
+        //thrust = -0.5f,
+        //turning = -0.5f,
+    }
+},
+
+new() {
+    name = "Serenity Augmenter",
+    tech = 12,
+    multipliers = new() {
+        shield = 1.15f,
+        shieldRegen = 0.5f,
+        //speed = -0.23f,
+        resistances = 0.2f,
+    }
+},
+
+new() {
+    name = "Aku KoQuii Augmenter",
+    tech = 13,
+    multipliers = new() {
+        shield = 0.25f,
+        energyRegen = 0.6f,
+        //capacity = 0.06f,
+        //visibility = -0.67f,
+        resistances = 0.05f,
+    }
+},
+
+new() {
+    name = "Bellarmine Augmenter",
+    tech = 13,
+    multipliers = new() {
+        energy = 2.2f,
+        energyRegen = 0.7f,
+        range = 0.24f,
+        //thrust = 2.0f,
+    }
+},
+
+new() {
+    name = "Diamond Augmenter",
+    tech = 13,
+    multipliers = new() {
+        range = 0.7f,
+        resistances = 0.32f,
+        //intertialDampening = -0.4f,
+    }
+},
+
+new() {
+    name = "KoQuii' Vazuk Augmenter",
+    tech = 13,
+    multipliers = new() {
+        shield = 0.4f,
+        shieldRegen = 0.25f,
+        firingCooldownDivider = 0.85f,
+        //visibility = -0.67f,
+        critChance = 0.1f,
+    }
+},
+
+new() {
+    name = "Parsley Augmenter",
+    tech = 13,
+    multipliers = new() {
+        energyRegen = 0.5f,
+        //speed = 0.16f,
+        critChance = 0.2f,
+        critDamage = 0.6f,
+    }
+},
+
+new() {
+    name = "Thorn Augmenter",
+    tech = 14,
+    multipliers = new() {
+        energyRegen = 0.45f,
+        damage = 0.2f,
+        //thrust = 0.4f,
+        //turning = 0.8f,
+        //tractorPower = 0.4f,
+    }
+},
+
+new() {
+    name = "Blue Gamma Augmenter",
+    tech = 15,
+    multipliers = new() {
+        shield = 0.6f,
+        energy = 1.0f,
+        damage = 0.6f,
+        firingCooldownDivider = -0.6f,
+        //thrust = 0.4f,
+        //turning = 0.4f,
+        //radar = 1.0f,
+        //visibility = -0.66f,
+    }
+},
+
+new() {
+    name = "Bouquet Augmenter",
+    tech = 15,
+    multipliers = new() {
+        energy = 1.5f,
+        energyRegen = 0.8f,
+        damage = -0.32f,
+        //speed = 0.35f,
+        //docking//speed = 1.5f,
+        //thrust = 0.8f,
+        hostility = -0.45f,
+    }
+},
+
+new() {
+    name = "Grinch's Special Augmenter",
+    tech = 16,
+    multipliers = new() {
+        shield = 1.1f,
+        energy = 1.2f,
+        damage = 0.5f,
+        hostility = 1.0f,
+    }
+},
+
+new() {
+    name = "Ishi Augmenter",
+    tech = 16,
+    multipliers = new() {
+        shield = 0.2f,
+        shieldRegen = 0.45f,
+        //tracking = 0.45f,
+        //speed = 0.3f,
+        //thrust = 0.9f,
+        //turning = 0.9f,
+        //visibility = -0.67f,
+    }
+},
+
+new() {
+    name = "Qokuji Augmenter",
+    tech = 16,
+    multipliers = new() {
+        shield = 0.75f,
+        energy = 0.4f,
+        damage = 0.35f,
+        range = 0.25f,
+        //speed = 0.07f,
+        //visibility = -0.67f,
+    }
+},
+
+new() {
+    name = "Slumber Augmenter",
+    tech = 16,
+    multipliers = new() {
+        shield = 0.9f,
+        energy = 1.4f,
+        //thrust = -0.1f,
+        //turning = -0.33f,
+        //capacity = 0.4f,
+        critChance = 0.15f,
+        critDamage = 0.6f,
+    }
+},
+
+new() {
+    name = "Wyrm Augmenter",
+    tech = 16,
+    multipliers = new() {
+        shieldRegen = 0.7f,
+        energy = 1.0f,
+        energyRegen = 0.3f,
+        damage = 0.14f,
+        firingCooldownDivider = 0.4f,
+        //tracking = 0.4f,
+    }
+},
+
+new() {
+    name = "Hibernation Augmenter",
+    tech = 17,
+    multipliers = new() {
+        shield = 0.9f,
+        energy = 1.4f,
+        //thrust = -0.3f,
+        //turning = -0.46f,
+        //capacity = 0.5f,
+        critChance = 0.2f,
+        critDamage = 0.75f,
+    }
+},
+
+new() {
+    name = "Arson Augmenter",
+    tech = 18,
+    multipliers = new() {
+        energyRegen = 0.6f,
+        energyUseMultiplier = -0.19f,
+        firingCooldownDivider = 0.3f,
+        range = 0.35f,
+        //tracking = 0.95f,
+        //speed = 0.18f,
+        hostility = 0.2f,
+        critChance = 0.2f,
+    }
+},
+
+new() {
+    name = "Bunny Augmenter",
+    tech = 18,
+    multipliers = new() {
+        shieldRegen = 0.34f,
+        energyRegen = 0.34f,
+        damage = 0.34f,
+        //thrust = 0.34f,
+        //turning = 0.34f,
+        resistances = 0.34f,
+    }
+},
+
+new() {
+    name = "Metis Augmenter",
+    tech = 18,
+    multipliers = new() {
+        shield = 1.0f,
+        damage = 0.7f,
+        firingCooldownDivider = 0.25f,
+        //turning = 0.1f,
+        //capacity = -0.1f,
+        //radar = 3.0f,
+    }
+},
+
+new() {
+    name = "One Dozen Roses Augmenter",
+    tech = 18,
+    multipliers = new() {
+        shield = -0.33f,
+        energyUseMultiplier = -0.16f,
+        damage = 0.9f,
+        //tracking = -0.26f,
+        //speed = 0.03f,
+        //docking//speed = -0.67f,
+        hostility = 1.0f,
+        resistances = 0.1f,
+    }
+},
+
+new() {
+    name = "Rose Augmenter",
+    tech = 18,
+    multipliers = new() {
+        shield = -0.33f,
+        energyUseMultiplier = -0.1f,
+        damage = 0.9f,
+        //tracking = -0.26f,
+        //speed = 0.03f,
+        //docking//speed = -0.67f,
+        hostility = 1.0f,
+        resistances = 0.07f,
+    }
+},
+
+new() {
+    name = "Subnavigator's Augmenter",
+    tech = 18,
+    multipliers = new() {
+        shield = 0.4f,
+        shieldRegen = 0.4f,
+        damage = 0.35f,
+        firingCooldownDivider = 0.25f,
+        resistances = 0.25f,
+    }
+},
+
+new() {
+    name = "Two Dozen Roses Augmenter",
+    tech = 18,
+    multipliers = new() {
+        shield = -0.33f,
+        energyUseMultiplier = -0.22f,
+        damage = 0.9f,
+        //tracking = -0.26f,
+        //speed = 0.03f,
+        //docking//speed = -0.67f,
+        hostility = 1.0f,
+        resistances = 0.12f,
+    }
+},
+
+new() {
+    name = "Vesta Augmenter",
+    tech = 18,
+    multipliers = new() {
+        shield = 0.6f,
+        shieldRegen = 0.8f,
+        energy = 1.0f,
+        damage = 0.4f,
+        range = 0.4f,
+        resistances = 0.05f,
+    }
+},
+
+new() {
+    name = "Calypso Augmenter",
+    tech = 19,
+    multipliers = new() {
+        //docking//speed = 9.5f,
+        //thrust = 0.6f,
+        //turning = 0.34f,
+        //weight = -0.46f,
+        //capacity = 1.08f,
+    }
+},
+
+new() {
+    name = "Calypso+ Augmenter",
+    tech = 19,
+    multipliers = new() {
+        //docking//speed = 10.0f,
+        //thrust = 0.66f,
+        //turning = 0.34f,
+        //weight = -0.54f,
+        //capacity = 1.14f,
+    }
+},
+
+new() {
+    name = "Green Augmenter",
+    tech = 19,
+    multipliers = new() {
+        energy = 2.4f,
+        damage = 0.27f,
+        firingCooldownDivider = 0.8f,
+        range = 0.5f,
+        //radar = 1.1f,
+    }
+},
+
+new() {
+    name = "La Buse Augmenter",
+    tech = 19,
+    multipliers = new() {
+        firingCooldownDivider = 1.25f,
+        //speed = 0.35f,
+        //capacity = 0.2f,
+        hostility = 1.2f,
+        critDamage = 0.6f,
+        //weaponsSlots = 3.0f,
+    }
+},
+
+new() {
+    name = "Reaver Augmenter",
+    tech = 19,
+    multipliers = new() {
+        damage = 0.6f,
+        range = 0.3f,
+        //speed = 0.3f,
+        //thrust = 0.55f,
+        //capacity = 0.19f,
+        hostility = 0.8f,
+        resistances = -0.1f,
+        critChance = 0.2f,
+        critDamage = 0.4f,
+    }
+},
+
+new() {
+    name = "Sup. Augmenter Plug",
+    tech = 19,
+    multipliers = new() {
+        energy = 2.84f,
+    }
+},
+
+new() {
+    name = "Wattage Augmenter",
+    tech = 19,
+    multipliers = new() {
+        shield = 0.4f,
+        energy = 0.2f,
+        energyRegen = 0.2f,
+        energyUseMultiplier = -0.38f,
+        damage = 0.4f,
+        range = 0.5f,
+        //visibility = 1.0f,
+    }
+},
+
+new() {
+    name = "Albatross Augmenter",
+    tech = 20,
+    multipliers = new() {
+        shield = 0.9f,
+        energyRegen = 0.8f,
+        firingCooldownDivider = 0.8f,
+        range = 0.4f,
+        //tracking = 0.6f,
+        //visibility = 0.8f,
+    }
+},
+
+new() {
+    name = "Arsonist's Augmenter",
+    tech = 20,
+    multipliers = new() {
+        energyRegen = 0.6f,
+        energyUseMultiplier = -0.33f,
+        //tracking = 0.6f,
+        //speed = 0.2f,
+        hostility = 0.4f,
+        critChance = 0.15f,
+        critDamage = 0.3f,
+    }
+},
+
+new() {
+    name = "Astralogica Augmenter",
+    tech = 20,
+    multipliers = new() {
+        //speed = 0.58f,
+        //capacity = 0.6f,
+        //visibility = 2.0f,
+        hostility = -0.4f,
+        resistances = 0.2f,
+    }
+},
+
+new() {
+    name = "Astranomologica Augmenter",
+    tech = 20,
+    multipliers = new() {
+        //speed = 0.44f,
+        //capacity = 0.66f,
+        //visibility = 2.4f,
+        hostility = -0.52f,
+        resistances = 0.3f,
+    }
+},
+
+new() {
+    name = "Conclusion Augmenter",
+    tech = 20,
+    multipliers = new() {
+        shield = 1.7f,
+        energyUseMultiplier = -0.3f,
+        //tracking = 1.0f,
+        critChance = 0.22f,
+        critDamage = 0.44f,
+    }
+},
+
+new() {
+    name = "Dark Gyre Augmenter",
+    tech = 20,
+    multipliers = new() {
+        shield = 0.6f,
+        energy = 0.8f,
+        damage = 0.8f,
+        range = 0.1f,
+        //turning = 0.4f,
+        //capacity = 0.2f,
+        hostility = 0.4f,
+    }
+},
+
+new() {
+    name = "Dark Inferno Augmenter",
+    tech = 20,
+    multipliers = new() {
+        damage = 0.7f,
+        range = 0.55f,
+        //tracking = 0.6f,
+        //speed = 0.15f,
+        //radar = 1.2f,
+        resistances = 0.08f,
+    }
+},
+
+new() {
+    name = "El Draque Augmenter",
+    tech = 20,
+    multipliers = new() {
+        energyRegen = 0.67f,
+        firingCooldownDivider = 1.0f,
+        //thrust = 2.0f,
+        //visibility = 1.0f,
+        critDamage = 0.95f,
+        //weaponsSlots = 4.0f,
+    }
+},
+
+new() {
+    name = "Equalaugmenter",
+    tech = 20,
+    multipliers = new() {
+        shield = 0.22f,
+        shieldRegen = 0.22f,
+        energy = 0.22f,
+        energyRegen = 0.22f,
+        energyUseMultiplier = -0.2f,
+        range = 0.22f,
+        //speed = 0.22f,
+        //thrust = 0.22f,
+        //turning = 0.22f,
+        //visibility = -0.2f,
+        resistances = 0.22f,
+    }
+},
+
+new() {
+    name = "Forgone Augmenter",
+    tech = 20,
+    multipliers = new() {
+        shield = 1.55f,
+        energyUseMultiplier = -0.3f,
+        //tracking = 0.85f,
+        critChance = 0.2f,
+        critDamage = 0.4f,
+    }
+},
+
+new() {
+    name = "Greener Augmenter",
+    tech = 20,
+    multipliers = new() {
+        energy = 2.5f,
+        damage = 0.32f,
+        firingCooldownDivider = 0.88f,
+        range = 0.55f,
+        //radar = 1.6f,
+    }
+},
+
+new() {
+    name = "Mad Scientist Augmenter",
+    tech = 20,
+    multipliers = new() {
+        energy = 0.7f,
+        energyRegen = 0.7f,
+        firingCooldownDivider = 0.85f,
+        //speed = 0.4f,
+        //docking//speed = 1.5f,
+        //capacity = 0.1f,
+    }
+},
+
+new() {
+    name = "Mattock Augmenter",
+    tech = 20,
+    multipliers = new() {
+        damage = 0.44f,
+        firingCooldownDivider = 0.66f,
+        //tracking = -0.25f,
+        //thrust = 1.1f,
+        //turning = 0.66f,
+        resistances = 0.3f,
+    }
+},
+
+new() {
+    name = "Navigator's Augmenter",
+    tech = 20,
+    multipliers = new() {
+        shield = 0.45f,
+        shieldRegen = 0.45f,
+        damage = 0.4f,
+        firingCooldownDivider = 0.3f,
+        resistances = 0.25f,
+    }
+},
+
+new() {
+    name = "Pick Augmenter",
+    tech = 20,
+    multipliers = new() {
+        damage = 0.45f,
+        firingCooldownDivider = 0.6f,
+        //tracking = -0.2f,
+        //thrust = 1.0f,
+        //turning = 0.6f,
+        resistances = 0.24f,
+    }
+},
+
+new() {
+    name = "Poseidon, the Earthshaker",
+    tech = 20,
+    multipliers = new() {
+        shield = 1.35f,
+        shieldRegen = 0.6f,
+        energyRegen = 0.6f,
+        damage = 0.2f,
+    }
+},
+
+new() {
+    name = "Qa Augmenter",
+    tech = 20,
+    multipliers = new() {
+        shield = 0.7f,
+        energyRegen = 0.45f,
+        damage = 0.45f,
+        //visibility = -0.67f,
+        resistances = 0.1f,
+    }
+},
+
+new() {
+    name = "Qokujiii Qa'ik Akk'oj",
+    tech = 20,
+    multipliers = new() {
+        shield = 0.5f,
+        energy = 2.0f,
+        energyRegen = 0.5f,
+        damage = 0.49f,
+        firingCooldownDivider = 0.5f,
+    }
+},
+
+new() {
+    name = "Sivar's Augmenter",
+    tech = 20,
+    multipliers = new() {
+        energy = 2.0f,
+        energyUseMultiplier = -0.25f,
+        damage = 0.4f,
+        firingCooldownDivider = 0.8f,
+        //speed = 0.2f,
+        //thrust = 1.0f,
+        //turning = 0.5f,
+        critChance = -0.1f,
+    }
+},
+
+new() {
+    name = "Vulture Augmenter",
+    tech = 20,
+    multipliers = new() {
+        shield = 0.5f,
+        energy = 0.8f,
+        damage = 0.5f,
+        firingCooldownDivider = 0.65f,
+        range = -0.2f,
+        //speed = 0.35f,
+        //visibility = 1.0f,
+        hostility = 0.4f,
+        resistances = 0.1f,
+    }
+},
+
+new() {
+    name = "Zombie Rat Broodmother's Augmenter",
+    tech = 20,
+    multipliers = new() {
+        energy = 1.0f,
+        energyRegen = 0.75f,
+        damage = 0.3f,
+        range = 0.4f,
+        //tracking = 0.4f,
+        //visibility = 1.0f,
+        resistances = 0.14f,
+    }
+},
+
+new() {
+    name = "Artemis Patrol Augmenter",
+    tech = 21,
+    multipliers = new() {
+        range = 0.6f,
+        //tracking = 0.9f,
+        //radar = 8.0f,
+        //visibility = -0.75f,
+    }
+},
+
+new() {
+    name = "Capital Defensive Augmenter",
+    tech = 21,
+    multipliers = new() {
+        shield = 0.7f,
+        shieldRegen = 0.35f,
+        //speed = 0.11f,
+        //capacity = 0.45f,
+        //radar = 1.5f,
+        resistances = 0.37f,
+    }
+},
+
+new() {
+    name = "Capital Offensive Augmenter",
+    tech = 21,
+    multipliers = new() {
+        energyRegen = 0.6f,
+        energyUseMultiplier = -0.2f,
+        damage = 0.48f,
+        firingCooldownDivider = 0.7f,
+        range = 0.3f,
+    }
+},
+
+new() {
+    name = "Cerberus Augmenter",
+    tech = 21,
+    multipliers = new() {
+        range = -0.4f,
+        //tracking = 1.0f,
+        //speed = -0.1f,
+        //radar = 4.0f,
+        //visibility = 1.0f,
+        hostility = 0.4f,
+        critChance = -0.18f,
+        //weaponHold = 0.5f,
+        //multifiring = 200.0f,
+    }
+},
+
+new() {
+    name = "Dark Thorn Augmenter",
+    tech = 21,
+    multipliers = new() {
+        energyRegen = 0.8f,
+        damage = 0.35f,
+        //thrust = 0.6f,
+        //turning = 0.7f,
+        //tractorPower = 0.65f,
+    }
+},
+
+new() {
+    name = "Divine Wattage Augmenter",
+    tech = 21,
+    multipliers = new() {
+        shield = 0.4f,
+        energy = 0.2f,
+        energyRegen = 0.3f,
+        energyUseMultiplier = -0.43f,
+        damage = 0.55f,
+        range = 0.5f,
+        //visibility = 3.0f,
+    }
+},
+
+new() {
+    name = "Hawk Augmenter",
+    tech = 21,
+    multipliers = new() {
+        shield = 0.7f,
+        energyUseMultiplier = -0.12f,
+        damage = 0.8f,
+        //tracking = 0.3f,
+        //speed = 0.14f,
+        //thrust = 0.6f,
+        //turning = 0.3f,
+        //radar = 1.0f,
+        //visibility = 1.0f,
+        critChance = 0.1f,
+    }
+},
+
+new() {
+    name = "Hermes Patrol Augmenter",
+    tech = 21,
+    multipliers = new() {
+        shieldRegen = 0.3f,
+        //speed = 0.4f,
+        //docking//speed = 2.4f,
+        //thrust = 1.1f,
+        //radar = 8.0f,
+        //visibility = -0.61f,
+    }
+},
+
+new() {
+    name = "Invigorating Aphrodite Augmenter",
+    tech = 21,
+    multipliers = new() {
+        energy = 1.9f,
+        energyRegen = 0.7f,
+        damage = 0.4f,
+        //docking//speed = 3.0f,
+        //thrust = 0.6f,
+        //turning = 0.6f,
+    }
+},
+
+new() {
+    name = "Invigorating Dionysis Augmenter",
+    tech = 21,
+    multipliers = new() {
+        shield = 1.0f,
+        energy = 2.0f,
+        energyRegen = 0.7f,
+        damage = 0.24f,
+        //docking//speed = 2.0f,
+        //thrust = -0.26f,
+        //turning = -0.1f,
+    }
+},
+
+new() {
+    name = "Kidd's Modification",
+    tech = 21,
+    multipliers = new() {
+        shield = 0.3f,
+        shieldRegen = 0.5f,
+        firingCooldownDivider = 0.8f,
+        range = 0.4f,
+        //turning = 0.4f,
+        resistances = 0.36f,
+    }
+},
+
+new() {
+    name = "Markswoman Artemis Augmenter",
+    tech = 21,
+    multipliers = new() {
+        damage = 0.2f,
+        firingCooldownDivider = 0.2f,
+        range = 1.5f,
+        //tracking = 2.0f,
+        //visibility = -0.34f,
+    }
+},
+
+new() {
+    name = "Nightfury's Anger",
+    tech = 21,
+    multipliers = new() {
+        shield = 1.4f,
+        energy = 1.0f,
+        energyUseMultiplier = 0.24f,
+        damage = 0.7f,
+        firingCooldownDivider = 0.9f,
+        range = 0.5f,
+        //speed = 0.15f,
+        //thrust = -0.18f,
+        //turning = -0.33f,
+        //capacity = -0.1f,
+        //radar = -0.26f,
+        //visibility = 2.0f,
+    }
+},
+
+new() {
+    name = "Nightfury's Patience",
+    tech = 21,
+    multipliers = new() {
+        shieldRegen = 1.0f,
+        energyUseMultiplier = 0.24f,
+        damage = 0.4f,
+        firingCooldownDivider = 0.8f,
+        range = 0.3f,
+        //tracking = 0.4f,
+        //thrust = -0.18f,
+        //turning = -0.33f,
+        //capacity = -0.1f,
+        //visibility = 2.0f,
+        resistances = 0.3f,
+    }
+},
+
+new() {
+    name = "Racing Hermes Augmenter",
+    tech = 21,
+    multipliers = new() {
+        shieldRegen = 0.5f,
+        //speed = 0.6f,
+        //docking//speed = 12.0f,
+        //thrust = 2.6f,
+        //turning = 0.38f,
+        //visibility = -0.61f,
+    }
+},
+
+new() {
+    name = "Raging Aphrodite Augmenter",
+    tech = 21,
+    multipliers = new() {
+        damage = 0.8f,
+        firingCooldownDivider = 0.8f,
+        //docking//speed = 3.0f,
+        //thrust = 0.6f,
+        //turning = 0.6f,
+    }
+},
+
+new() {
+    name = "Raging Dionysis Augmenter",
+    tech = 21,
+    multipliers = new() {
+        shield = 1.0f,
+        damage = 0.65f,
+        firingCooldownDivider = 0.8f,
+        //docking//speed = 2.0f,
+        //thrust = -0.26f,
+        //turning = -0.1f,
+    }
+},
+
+new() {
+    name = "Tarkin's Augmenter",
+    tech = 21,
+    multipliers = new() {
+        shield = 1.0f,
+        energy = 0.4f,
+        energyRegen = 0.4f,
+        energyUseMultiplier = -0.18f,
+        damage = -0.18f,
+        firingCooldownDivider = 0.2f,
+        range = 0.4f,
+        //thrust = 0.4f,
+        //turning = 0.4f,
+        //visibility = 1.0f,
+        hostility = 1.6f,
+        resistances = 0.2f,
+        critChance = 0.05f,
+    }
+},
+
+new() {
+    name = "Zebucaugmenter",
+    tech = 21,
+    multipliers = new() {
+        energyUseMultiplier = 0.3f,
+        damage = 1.35f,
+        firingCooldownDivider = -0.25f,
+        //tracking = 0.95f,
+        //docking//speed = 0.6f,
+        //turning = 0.4f,
+        //weaponsSlots = 1.0f,
+    }
+},
+
+new() {
+    name = "Chronos Augmenter",
+    tech = 22,
+    multipliers = new() {
+        energy = 0.58f,
+        damage = 0.58f,
+        //capacity = 0.58f,
+        //tractorPower = 0.58f,
+    }
+},
+
+new() {
+    name = "Chronos+ Augmenter",
+    tech = 22,
+    multipliers = new() {
+        energy = 0.62f,
+        damage = 0.62f,
+        //capacity = 0.62f,
+        //tractorPower = 0.62f,
+    }
+},
+
+new() {
+    name = "Cygnus Augmenter",
+    tech = 22,
+    multipliers = new() {
+        shield = 1.0f,
+        shieldRegen = 0.3f,
+        energyRegen = 0.4f,
+        damage = 0.6f,
+        firingCooldownDivider = 0.1f,
+        //docking//speed = 1.0f,
+        //thrust = -0.18f,
+        //turning = 0.4f,
+    }
+},
+
+new() {
+    name = "Delquadrikamdon Augmenter",
+    tech = 22,
+    multipliers = new() {
+        shield = 0.5f,
+        energyRegen = 0.3f,
+        damage = 0.65f,
+        range = 0.25f,
+        resistances = 0.3f,
+    }
+},
+
+new() {
+    name = "Divine Augmenter",
+    tech = 22,
+    multipliers = new() {
+        //docking//speed = 12.5f,
+        //thrust = 0.72f,
+        //turning = 0.4f,
+        //weight = -0.61f,
+        //capacity = 1.2f,
+    }
+},
+
+new() {
+    name = "Adamantiumized Delquadrikamdon Augmenter",
+    tech = 22,
+    multipliers = new() {
+        shield = 0.7f,
+        energyRegen = 0.5f,
+        damage = 0.7f,
+        range = 0.5f,
+        //projectileVelocity = 0.5f,
+    }
+},
+
+new() {
+    name = "Faded Delquadrikamdon Augmenter",
+    tech = 22,
+    multipliers = new() {
+        shield = 0.45f,
+        energyRegen = 0.5f,
+        damage = 0.95f,
+        range = 0.3f,
+        //visibility = -0.5f,
+    }
+},
+
+new() {
+    name = "Grand Moff Augmenter",
+    tech = 22,
     multipliers = new() {
         shield = 1.75f,
+        energy = 0.4f,
+        damage = -0.08f,
+        range = 0.5f,
+        //thrust = 1.5f,
+        hostility = 2.0f,
+        resistances = 0.4f,
+    }
+},
+
+new() {
+    name = "Grand Navigator's Augmenter",
+    tech = 22,
+    multipliers = new() {
+        shield = 0.45f,
+        shieldRegen = 0.45f,
+        damage = 0.45f,
+        firingCooldownDivider = 0.4f,
+        resistances = 0.25f,
+    }
+},
+
+new() {
+    name = "Grand Navigator's Defensive Augmenter",
+    tech = 22,
+    multipliers = new() {
+        shield = 0.7f,
+        shieldRegen = 0.4f,
+        energyRegen = 0.45f,
+        //capacity = 0.4f,
+        resistances = 0.32f,
+    }
+},
+
+new() {
+    name = "Grand Navigator's Offensive Augmenter",
+    tech = 22,
+    multipliers = new() {
+        shield = 0.65f,
+        energy = 1.0f,
+        energyUseMultiplier = -0.16f,
+        damage = 0.58f,
+        firingCooldownDivider = 0.7f,
+        range = 0.3f,
+        resistances = 0.1f,
+    }
+},
+
+new() {
+    name = "Lunarian Augmenter",
+    tech = 22,
+    multipliers = new() {
+        shield = 0.65f,
+        energyRegen = 0.5f,
+        energyUseMultiplier = -0.12f,
+        damage = 0.6f,
+        firingCooldownDivider = 0.8f,
+    }
+},
+
+new() {
+    name = "Ohm Augmenter",
+    tech = 22,
+    multipliers = new() {
+        energy = 0.6f,
+        energyRegen = 0.6f,
+        energyUseMultiplier = -0.4f,
+        range = -0.2f,
+        //visibility = 4.0f,
+        resistances = 0.4f,
+        //intertialDampening = -0.53f,
+        //weaponHold = 0.5f,
+    }
+},
+
+new() {
+    name = "Perilous Augmenter",
+    tech = 22,
+    multipliers = new() {
+        shield = 1.3f,
+        energyRegen = 0.45f,
+        firingCooldownDivider = 0.7f,
+        range = 0.4f,
+        resistances = 0.27f,
+    }
+},
+
+new() {
+    name = "Qa'ik Banu Akk'oj",
+    tech = 22,
+    multipliers = new() {
+        shield = 0.6f,
+        shieldRegen = 0.6f,
+        energyRegen = 0.3f,
+        damage = 0.35f,
+        firingCooldownDivider = 0.35f,
+        range = 1.0f,
+        //capacity = 0.09f,
+        transferencePower = 0.1f,
+    }
+},
+
+new() {
+    name = "Qa'ik Urk'qii Akk'oj",
+    tech = 22,
+    multipliers = new() {
+        shieldRegen = 0.55f,
+        damage = 0.55f,
+        resistances = 0.35f,
+        critChance = 0.2f,
+        critDamage = 0.6f,
+    }
+},
+
+new() {
+    name = "Qa'ik Vazuk Akk'oj",
+    tech = 22,
+    multipliers = new() {
+        shield = 1.5f,
+        energyUseMultiplier = 0.2f,
+        damage = 0.7f,
+        firingCooldownDivider = 1.3f,
+        //intertialDampening = -0.33f,
+    }
+},
+
+new() {
+    name = "Rhea Augmenter",
+    tech = 22,
+    multipliers = new() {
+        shield = 0.64f,
+        energyUseMultiplier = -0.48f,
+        //speed = 0.64f,
+        //turning = 0.64f,
+        //radar = 0.64f,
+    }
+},
+
+new() {
+    name = "Rhea+ Augmenter",
+    tech = 22,
+    multipliers = new() {
+        shield = 0.74f,
+        energyUseMultiplier = -0.48f,
+        //speed = 0.74f,
+        //turning = 0.74f,
+        //radar = 0.74f,
+    }
+},
+
+new() {
+    name = "Selenite Augmenter",
+    tech = 22,
+    multipliers = new() {
+        shield = 1.0f,
+        energyUseMultiplier = -0.38f,
+        firingCooldownDivider = 1.3f,
+        range = 0.7f,
+        //tracking = 0.6f,
+    }
+},
+
+new() {
+    name = "Badger Charisma Augmenter",
+    tech = 23,
+    multipliers = new() {
+        shield = 0.69f,
+        shieldRegen = 0.69f,
+        energyUseMultiplier = 0.69f,
+        //thrust = 0.69f,
+        //weight = -0.69f,
+        //capacity = 0.69f,
+        //visibility = 0.69f,
+        hostility = 0.69f,
+        resistances = 0.28f,
+        //weaponsSlots = -1.0f,
+    }
+},
+
+new() {
+    name = "Apollo Augmenter",
+    tech = 0,
+    multipliers = new() {
+        shieldRegen = 0.15f,
+        energyRegen = 0.15f,
+        //turning = 0.4f,
+    }
+},
+
+new() {
+    name = "Apollo+ Augmenter",
+    tech = 0,
+    multipliers = new() {
+        shieldRegen = 0.17f,
+        energyRegen = 0.17f,
+        //turning = 0.4f,
+    }
+},
+
+new() {
+    name = "Hestia Augmenter",
+    tech = 0,
+    multipliers = new() {
+        shield = 0.7f,
+        energy = 0.9f,
+        //visibility = 1.0f,
+    }
+},
+
+new() {
+    name = "Hestia+ Augmenter",
+    tech = 0,
+    multipliers = new() {
+        shield = 0.75f,
+        energy = 1.0f,
+        //visibility = 1.1f,
+    }
+},
+
+new() {
+    name = "Aphrodite Augmenter",
+    tech = 5,
+    multipliers = new() {
+        damage = 0.36f,
+        //docking//speed = 2.0f,
+        //thrust = 0.5f,
+        //turning = 0.5f,
+    }
+},
+
+new() {
+    name = "Aphrodite+ Augmenter",
+    tech = 5,
+    multipliers = new() {
+        damage = 0.4f,
+        //docking//speed = 2.0f,
+        //thrust = 0.5f,
+        //turning = 0.5f,
+    }
+},
+
+new() {
+    name = "Artemis Augmenter",
+    tech = 5,
+    multipliers = new() {
+        range = 0.79f,
+        //tracking = 0.77f,
+        //visibility = -0.33f,
+    }
+},
+
+new() {
+    name = "Artemis+ Augmenter",
+    tech = 5,
+    multipliers = new() {
+        range = 0.88f,
+        //tracking = 0.8f,
+        //visibility = -0.33f,
+    }
+},
+
+new() {
+    name = "Dionysis Augmenter",
+    tech = 10,
+    multipliers = new() {
+        shield = 1.0f,
+        damage = 0.42f,
+        //docking//speed = 2.0f,
+        //thrust = -0.26f,
+        //turning = -0.1f,
+    }
+},
+
+new() {
+    name = "Dionysis+ Augmenter",
+    tech = 10,
+    multipliers = new() {
+        shield = 1.0f,
+        damage = 0.48f,
+        //docking//speed = 2.0f,
+        //thrust = -0.26f,
+        //turning = -0.1f,
+    }
+},
+
+new() {
+    name = "Hermes Augmenter",
+    tech = 10,
+    multipliers = new() {
+        shieldRegen = 0.4f,
+        //speed = 0.36f,
+        //docking//speed = 2.0f,
+        //thrust = 1.0f,
+        //visibility = -0.67f,
+    }
+},
+
+new() {
+    name = "Hermes+ Augmenter",
+    tech = 10,
+    multipliers = new() {
+        shieldRegen = 0.4f,
+        //speed = 0.39f,
+        //docking//speed = 2.0f,
+        //thrust = 1.0f,
+        //visibility = -0.7f,
+    }
+},
+
+new() {
+    name = "Hephaestus Augmenter",
+    tech = 13,
+    multipliers = new() {
+        energy = 1.6f,
+        damage = 0.2f,
+        firingCooldownDivider = -0.33f,
+        //tracking = 0.6f,
+        //speed = -0.26f,
+        //capacity = 0.87f,
+    }
+},
+
+new() {
+    name = "Hephaestus+ Augmenter",
+    tech = 13,
+    multipliers = new() {
+        energy = 1.6f,
+        damage = 0.22f,
+        firingCooldownDivider = -0.33f,
+        //tracking = 0.65f,
+        //speed = -0.26f,
+        //capacity = 0.92f,
+    }
+},
+
+new() {
+    name = "Poseidon Augmenter",
+    tech = 13,
+    multipliers = new() {
+        shield = 1.0f,
+        shieldRegen = 0.7f,
+        damage = 0.28f,
+        range = -0.15f,
+    }
+},
+
+new() {
+    name = "Poseidon+ Augmenter",
+    tech = 13,
+    multipliers = new() {
+        shield = 1.0f,
+        shieldRegen = 0.8f,
+        damage = 0.3f,
+        range = -0.11f,
+    }
+},
+
+new() {
+    name = "Ares Augmenter",
+    tech = 16,
+    multipliers = new() {
+        shieldRegen = 0.5f,
+        energyRegen = 0.5f,
+        firingCooldownDivider = 0.9f,
+        //turning = 0.4f,
+    }
+},
+
+new() {
+    name = "Ares+ Augmenter",
+    tech = 16,
+    multipliers = new() {
+        shieldRegen = 0.5f,
+        energyRegen = 0.5f,
+        firingCooldownDivider = 1.1f,
+        //turning = 0.45f,
+    }
+},
+
+new() {
+    name = "Athena Augmenter",
+    tech = 16,
+    multipliers = new() {
+        shield = 1.0f,
+        damage = 0.45f,
+        //radar = 4.0f,
+    }
+},
+
+new() {
+    name = "Athena+ Augmenter",
+    tech = 16,
+    multipliers = new() {
+        shield = 1.0f,
+        damage = 0.53f,
+        //radar = 4.0f,
+    }
+},
+
+new() {
+    name = "Zeus- Augmenter",
+    tech = 18,
+    multipliers = new() {
+        energyRegen = 0.67f,
+        energyUseMultiplier = -0.1f,
+        damage = 0.6f,
+        range = 0.1f,
+    }
+},
+
+new() {
+    name = "Hera Augmenter",
+    tech = 19,
+    multipliers = new() {
+        energy = 1.0f,
+        //tracking = 0.9f,
+        //speed = 0.8f,
+        //thrust = 1.0f,
+        //turning = 0.6f,
+        //capacity = 0.3f,
+        //radar = -0.4f,
+    }
+},
+
+new() {
+    name = "Hera+ Augmenter",
+    tech = 19,
+    multipliers = new() {
+        energy = 1.2f,
+        //tracking = 1.0f,
+        //speed = 0.8f,
+        //thrust = 1.0f,
+        //turning = 0.7f,
+        //capacity = 0.35f,
+        //radar = -0.35f,
+    }
+},
+
+new() {
+    name = "Zeus Augmenter",
+    tech = 19,
+    multipliers = new() {
+        energyRegen = 0.75f,
+        damage = 0.6f,
+        range = 0.1f,
+    }
+},
+
+new() {
+    name = "Zeus+ Augmenter",
+    tech = 19,
+    multipliers = new() {
+        energyRegen = 0.75f,
+        damage = 0.6f,
+        range = 0.35f,
+    }
+},
+
+new() {
+    name = "Demeter Augmenter",
+    tech = 0,
+    multipliers = new() {
+        shieldRegen = 0.25f,
+        damage = 0.09f,
+        range = 0.15f,
+    }
+},
+
+new() {
+    name = "Persephone Augmenter",
+    tech = 5,
+    multipliers = new() {
+        energy = 0.5f,
+        firingCooldownDivider = 0.22f,
+        //speed = 0.1f,
+        //thrust = 1.0f,
+        //turning = 0.5f,
+        //capacity = 0.1f,
+        //radar = 0.5f,
+        critChance = 0.18f,
+    }
+},
+
+new() {
+    name = "Hebe Augmenter",
+    tech = 10,
+    multipliers = new() {
+        shieldRegen = 0.24f,
+        energy = 2.0f,
+        firingCooldownDivider = 0.7f,
+        //speed = 0.24f,
+        //thrust = 0.2f,
+        //turning = 0.2f,
+    }
+},
+
+new() {
+    name = "Helios Augmenter",
+    tech = 13,
+    multipliers = new() {
+        energyRegen = 0.7f,
+        damage = 0.41f,
+        //weaponHold = 0.4f,
+    }
+},
+
+new() {
+    name = "Heracles Augmenter",
+    tech = 16,
+    multipliers = new() {
+        energyUseMultiplier = -0.14f,
+        damage = 0.6f,
+        firingCooldownDivider = 0.5f,
+        range = 0.46f,
+        hostility = 0.66f,
+    }
+},
+
+new() {
+    name = "Hades Augmenter",
+    tech = 19,
+    multipliers = new() {
+        shield = -0.1f,
+        shieldRegen = 0.6f,
+        damage = 0.48f,
+        //visibility = -0.4f,
+        critChance = 0.1f,
+        critDamage = 0.9f,
+    }
+},
+
+new() {
+    name = "Minor Combined Augmenter",
+    tech = 0,
+    multipliers = new() {
+        shield = 0.3f,
+        energy = 0.4f,
+        firingCooldownDivider = 0.15f,
+        //thrust = 0.35f,
+        //capacity = 0.05f,
+        //visibility = -0.1f,
+    }
+},
+
+new() {
+    name = "Spacy Minor Combined Augmenter",
+    tech = 1,
+    multipliers = new() {
+        shield = 0.3f,
+        energy = 0.4f,
+        firingCooldownDivider = 0.15f,
+        //thrust = 0.35f,
+        //capacity = 0.1f,
+        //visibility = -0.1f,
+    }
+},
+
+new() {
+    name = "//speedy Minor Combined Augmenter",
+    tech = 1,
+    multipliers = new() {
+        shield = 0.3f,
+        energy = 0.4f,
+        firingCooldownDivider = 0.15f,
+        //speed = 0.05f,
+        //thrust = 0.35f,
+        //capacity = 0.05f,
+        //visibility = -0.1f,
+    }
+},
+
+new() {
+    name = "Basic Combined Augmenter",
+    tech = 5,
+    multipliers = new() {
+        shield = 0.2f,
+        energy = 0.3f,
+        damage = 0.1f,
+        firingCooldownDivider = 0.15f,
+        range = 0.3f,
+        //tracking = 0.3f,
+        //docking//speed = 1.0f,
+        //thrust = 0.5f,
+        //turning = 0.25f,
+    }
+},
+
+new() {
+    name = "Spacy Basic Combined Augmenter",
+    tech = 6,
+    multipliers = new() {
+        shield = 0.2f,
+        energy = 0.3f,
+        damage = 0.1f,
+        firingCooldownDivider = 0.15f,
+        range = 0.3f,
+        //tracking = 0.3f,
+        //docking//speed = 1.0f,
+        //thrust = 0.5f,
+        //turning = 0.25f,
+        //capacity = 0.1f,
+    }
+},
+
+new() {
+    name = "//speedy Basic Combined Augmenter",
+    tech = 6,
+    multipliers = new() {
+        shield = 0.2f,
+        energy = 0.3f,
+        damage = 0.1f,
+        firingCooldownDivider = 0.15f,
+        range = 0.3f,
+        //tracking = 0.3f,
+        //speed = 0.1f,
+        //docking//speed = 1.0f,
+        //thrust = 0.5f,
+        //turning = 0.25f,
+    }
+},
+
+new() {
+    name = "Std. Combined Augmenter",
+    tech = 10,
+    multipliers = new() {
+        shield = 0.64f,
+        energy = 0.6f,
+        damage = 0.2f,
+        firingCooldownDivider = 0.25f,
+        //speed = 0.15f,
+        //docking//speed = 1.0f,
+        //thrust = 0.4f,
+        //visibility = -0.33f,
+    }
+},
+
+new() {
+    name = "Spacy Std. Combined Augmenter",
+    tech = 11,
+    multipliers = new() {
+        shield = 0.64f,
+        energy = 0.6f,
+        damage = 0.2f,
+        firingCooldownDivider = 0.25f,
+        //speed = 0.15f,
+        //docking//speed = 1.0f,
+        //thrust = 0.4f,
+        //capacity = 0.15f,
+        //visibility = -0.33f,
+    }
+},
+
+new() {
+    name = "//speedy Std. Combined Augmenter",
+    tech = 11,
+    multipliers = new() {
+        shield = 0.64f,
+        energy = 0.6f,
+        damage = 0.2f,
+        firingCooldownDivider = 0.25f,
+        //speed = 0.3f,
+        //docking//speed = 1.0f,
+        //thrust = 0.4f,
+        //visibility = -0.33f,
+    }
+},
+
+new() {
+    name = "Good Combined Augmenter",
+    tech = 13,
+    multipliers = new() {
+        shield = 0.8f,
+        shieldRegen = 0.4f,
+        energy = 0.55f,
+        damage = 0.3f,
+        firingCooldownDivider = 0.25f,
+        range = -0.25f,
+        //speed = -0.1f,
+        //capacity = 0.15f,
+    }
+},
+
+new() {
+    name = "Spacy Good Combined Augmenter",
+    tech = 14,
+    multipliers = new() {
+        shield = 0.8f,
+        shieldRegen = 0.4f,
+        energy = 0.55f,
+        damage = 0.3f,
+        firingCooldownDivider = 0.25f,
+        range = -0.25f,
+        //speed = -0.1f,
+        //capacity = 0.33f,
+    }
+},
+
+new() {
+    name = "//speedy Good Combined Augmenter",
+    tech = 14,
+    multipliers = new() {
+        shield = 0.8f,
+        shieldRegen = 0.4f,
+        energy = 0.55f,
+        damage = 0.3f,
+        firingCooldownDivider = 0.25f,
+        range = -0.25f,
+        //speed = 0.08f,
+        //capacity = 0.15f,
+    }
+},
+
+new() {
+    name = "Exc. Combined Augmenter",
+    tech = 16,
+    multipliers = new() {
+        shield = 0.5f,
+        shieldRegen = 0.3f,
+        energy = 0.3f,
+        energyRegen = 0.4f,
+        damage = 0.1f,
+        firingCooldownDivider = 0.55f,
+        //docking//speed = 0.5f,
+        //turning = 0.3f,
+        //radar = 0.5f,
+    }
+},
+
+new() {
+    name = "Spacy Exc. Combined Augmenter",
+    tech = 17,
+    multipliers = new() {
+        shield = 0.5f,
+        shieldRegen = 0.3f,
+        energy = 0.3f,
+        energyRegen = 0.4f,
+        damage = 0.1f,
+        firingCooldownDivider = 0.55f,
+        //docking//speed = 0.5f,
+        //turning = 0.3f,
+        //capacity = 0.21f,
+        //radar = 0.5f,
+    }
+},
+
+new() {
+    name = "//speedy Exc. Combined Augmenter",
+    tech = 17,
+    multipliers = new() {
+        shield = 0.5f,
+        shieldRegen = 0.3f,
+        energy = 0.3f,
+        energyRegen = 0.4f,
+        damage = 0.1f,
+        firingCooldownDivider = 0.55f,
+        //speed = 0.21f,
+        //docking//speed = 0.5f,
+        //turning = 0.3f,
+        //radar = 0.5f,
+    }
+},
+
+new() {
+    name = "Sup. Combined Augmenter",
+    tech = 19,
+    multipliers = new() {
+        shield = 0.4f,
+        energy = 0.35f,
+        energyRegen = 0.3f,
+        damage = 0.5f,
+        //tracking = 0.25f,
+        //speed = 0.16f,
+        //thrust = 0.2f,
+        //turning = 0.2f,
+        //capacity = 0.2f,
+        //radar = -0.5f,
+    }
+},
+
+new() {
+    name = "Spacy Sup. Combined Augmenter",
+    tech = 20,
+    multipliers = new() {
+        shield = 0.4f,
+        energy = 0.35f,
+        energyRegen = 0.3f,
+        damage = 0.5f,
+        //tracking = 0.25f,
+        //speed = 0.16f,
+        //thrust = 0.2f,
+        //turning = 0.2f,
+        //capacity = 0.44f,
+        //radar = -0.5f,
+    }
+},
+
+new() {
+    name = "//speedy Sup. Combined Augmenter",
+    tech = 20,
+    multipliers = new() {
+        shield = 0.4f,
+        energy = 0.35f,
+        energyRegen = 0.3f,
+        damage = 0.5f,
+        //tracking = 0.25f,
+        //speed = 0.4f,
+        //thrust = 0.2f,
+        //turning = 0.2f,
+        //capacity = 0.2f,
+        //radar = -0.5f,
+    }
+},
+
+new() {
+    name = "Ult. Combined Augmenter",
+    tech = 22,
+    multipliers = new() {
+        shield = 0.4f,
+        energy = 0.4f,
+        energyUseMultiplier = -0.05f,
+        damage = 0.4f,
+        //speed = 0.4f,
+        //turning = 0.4f,
+        //capacity = 0.4f,
+        //radar = 0.4f,
+        //tractorPower = 0.4f,
+    }
+},
+
+new() {
+    name = "Berserker Proficiency Augmenter",
+    tech = 5,
+    multipliers = new() {
+        shield = 0.3f,
+        energy = 0.4f,
+        energyUseMultiplier = -0.1f,
+        damage = 0.19f,
+        //thrust = 0.2f,
+        hostility = 0.25f,
+        resistances = 0.04f,
+        //weaponHold = 0.5f,
+    }
+},
+
+new() {
+    name = "Defensive Ops Proficiency Augmenter",
+    tech = 5,
+    multipliers = new() {
+        shield = 0.42f,
+        shieldRegen = 0.45f,
+        //radar = 0.2f,
+        resistances = 0.05f,
+        transferencePower = 0.25f,
+    }
+},
+
+new() {
+    name = "Engineer Proficiency Augmenter",
+    tech = 5,
+    multipliers = new() {
+        shield = 0.1f,
+        shieldRegen = 0.2f,
+        energy = 0.2f,
+        energyRegen = 0.15f,
+        damage = 0.15f,
+        range = 0.2f,
+        //capacity = 0.05f,
+    }
+},
+
+new() {
+    name = "Everlasting Ops Proficiency Augmenter",
+    tech = 5,
+    multipliers = new() {
+        energy = 0.95f,
+        energyRegen = 0.3f,
+        energyUseMultiplier = -0.03f,
+        range = 0.5f,
+    }
+},
+
+new() {
+    name = "Fleet Commander Proficiency Augmenter",
+    tech = 5,
+    multipliers = new() {
+        shield = 0.4f,
+        shieldRegen = 0.1f,
+        energy = 0.6f,
+        energyRegen = 0.2f,
+        //speed = 0.04f,
+        //capacity = 0.1f,
+        //visibility = 0.4f,
+        resistances = 0.04f,
+    }
+},
+
+new() {
+    name = "General Ops Proficiency Augmenter",
+    tech = 5,
+    multipliers = new() {
+        shield = 0.7f,
+        shieldRegen = 0.12f,
+        energy = 0.6f,
+        energyRegen = 0.1f,
+        //speed = 0.11f,
+        //capacity = 0.05f,
+    }
+},
+
+new() {
+    name = "Gunner Proficiency Augmenter",
+    tech = 5,
+    multipliers = new() {
+        energyRegen = 0.1f,
+        energyUseMultiplier = -0.05f,
+        damage = 0.2f,
+        range = 0.2f,
+        //capacity = 0.1f,
+        hostility = 0.2f,
+        //weaponHold = 0.5f,
+    }
+},
+
+new() {
+    name = "Offensive Ops Proficiency Augmenter",
+    tech = 5,
+    multipliers = new() {
+        energy = 1.0f,
+        damage = 0.19f,
+        firingCooldownDivider = 0.33f,
+        //tracking = 0.1f,
+        //speed = 0.09f,
+        //turning = 0.1f,
+    }
+},
+
+new() {
+    name = "Seer Proficiency Augmenter",
+    tech = 5,
+    multipliers = new() {
+        damage = 0.2f,
+        range = 0.1f,
+        //radar = 0.8f,
+        //visibility = -0.46f,
+        critChance = 0.06f,
+        critDamage = 0.3f,
+    }
+},
+
+new() {
+    name = "Shield Monkey Proficiency Augmenter",
+    tech = 5,
+    multipliers = new() {
+        shield = 0.2f,
+        shieldRegen = 0.3f,
+        energyRegen = 0.1f,
+        damage = 0.16f,
+        hostility = -0.1f,
+        transferencePower = 0.2f,
+    }
+},
+
+new() {
+    name = "Sniper Proficiency Augmenter",
+    tech = 5,
+    multipliers = new() {
+        energyRegen = 0.1f,
+        damage = 0.31f,
+        range = 0.2f,
+        //radar = 0.2f,
+        //visibility = -0.33f,
+    }
+},
+
+new() {
+    name = "//speed Demon Proficiency Augmenter",
+    tech = 5,
+    multipliers = new() {
+        shield = 0.2f,
+        energy = 0.4f,
+        energyRegen = 0.1f,
+        energyUseMultiplier = -0.06f,
+        damage = 0.16f,
+        firingCooldownDivider = 0.15f,
+        //tracking = 0.15f,
+        //speed = 0.08f,
+    }
+},
+
+new() {
+    name = "Berserker Aptitude Augmenter",
+    tech = 10,
+    multipliers = new() {
+        shield = 0.55f,
+        energy = 0.6f,
+        energyUseMultiplier = -0.18f,
+        damage = 0.24f,
+        //thrust = 0.3f,
+        hostility = 0.4f,
+        resistances = 0.06f,
+        //weaponHold = 0.5f,
+    }
+},
+
+new() {
+    name = "Defensive Ops Aptitude Augmenter",
+    tech = 10,
+    multipliers = new() {
+        shield = 0.7f,
+        shieldRegen = 0.65f,
+        //radar = 0.4f,
+        resistances = 0.08f,
+        transferencePower = 0.3f,
+    }
+},
+
+new() {
+    name = "Engineer Aptitude Augmenter",
+    tech = 10,
+    multipliers = new() {
+        shield = 0.15f,
+        shieldRegen = 0.3f,
+        energy = 0.5f,
+        energyRegen = 0.25f,
+        damage = 0.2f,
+        range = 0.25f,
+        //capacity = 0.08f,
+    }
+},
+
+new() {
+    name = "Everlasting Ops Aptitude Augmenter",
+    tech = 10,
+    multipliers = new() {
+        energy = 1.0f,
+        energyRegen = 0.45f,
+        energyUseMultiplier = -0.08f,
+        range = 0.8f,
+    }
+},
+
+new() {
+    name = "Fleet Commander Aptitude Augmenter",
+    tech = 10,
+    multipliers = new() {
+        shield = 0.6f,
+        shieldRegen = 0.2f,
+        energy = 0.6f,
+        energyRegen = 0.2f,
+        //speed = 0.1f,
+        //capacity = 0.2f,
+        //visibility = 0.4f,
+        resistances = 0.06f,
+    }
+},
+
+new() {
+    name = "General Ops Aptitude Augmenter",
+    tech = 10,
+    multipliers = new() {
+        shield = 0.9f,
+        shieldRegen = 0.24f,
+        energy = 0.75f,
+        energyRegen = 0.2f,
+        //speed = 0.13f,
+        //capacity = 0.1f,
+    }
+},
+
+new() {
+    name = "Gunner Aptitude Augmenter",
+    tech = 10,
+    multipliers = new() {
+        energyRegen = 0.16f,
+        energyUseMultiplier = -0.13f,
+        damage = 0.3f,
+        range = 0.2f,
+        //speed = 0.02f,
+        //capacity = 0.16f,
+        hostility = 0.2f,
+        //weaponHold = 0.5f,
+    }
+},
+
+new() {
+    name = "Offensive Ops Aptitude Augmenter",
+    tech = 10,
+    multipliers = new() {
+        energy = 1.3f,
+        damage = 0.26f,
+        firingCooldownDivider = 0.52f,
+        //tracking = 0.12f,
+        //speed = 0.2f,
+        //turning = 0.12f,
+    }
+},
+
+new() {
+    name = "Seer Aptitude Augmenter",
+    tech = 10,
+    multipliers = new() {
+        damage = 0.34f,
+        range = 0.1f,
+        //radar = 1.0f,
+        //visibility = -0.57f,
+        critChance = 0.1f,
+        critDamage = 0.4f,
+    }
+},
+
+new() {
+    name = "Shield Monkey Aptitude Augmenter",
+    tech = 10,
+    multipliers = new() {
+        shield = 0.6f,
+        shieldRegen = 0.3f,
+        energyRegen = 0.1f,
+        damage = 0.21f,
+        //capacity = 0.1f,
+        hostility = -0.1f,
+        transferencePower = 0.25f,
+    }
+},
+
+new() {
+    name = "Sniper Aptitude Augmenter",
+    tech = 10,
+    multipliers = new() {
+        energyRegen = 0.2f,
+        damage = 0.41f,
+        range = 0.3f,
+        //radar = 0.4f,
+        //visibility = -0.46f,
+    }
+},
+
+new() {
+    name = "//speed Demon Aptitude Augmenter",
+    tech = 10,
+    multipliers = new() {
+        shield = 0.2f,
+        energy = 0.5f,
+        energyRegen = 0.2f,
+        energyUseMultiplier = -0.1f,
+        damage = 0.2f,
+        firingCooldownDivider = 0.3f,
+        //tracking = 0.2f,
+        //speed = 0.14f,
+    }
+},
+
+new() {
+    name = "Berserker Prowess Augmenter",
+    tech = 15,
+    multipliers = new() {
+        shield = 0.75f,
+        energy = 0.8f,
         energyUseMultiplier = -0.25f,
+        damage = 0.3f,
+        //thrust = 0.4f,
+        hostility = 0.5f,
+        resistances = 0.08f,
+        //weaponHold = 0.6f,
+    }
+},
+
+new() {
+    name = "Defensive Ops Prowess Augmenter",
+    tech = 15,
+    multipliers = new() {
+        shield = 0.8f,
+        shieldRegen = 0.9f,
+        //radar = 0.6f,
+        resistances = 0.12f,
+        transferencePower = 0.39f,
+    }
+},
+
+new() {
+    name = "Engineer Prowess Augmenter",
+    tech = 15,
+    multipliers = new() {
+        shield = 0.2f,
+        shieldRegen = 0.3f,
+        energy = 0.5f,
+        energyRegen = 0.4f,
         damage = 0.25f,
+        range = 0.25f,
+        //speed = 0.05f,
+        //capacity = 0.15f,
+    }
+},
+
+new() {
+    name = "Everlasting Ops Prowess Augmenter",
+    tech = 15,
+    multipliers = new() {
+        energy = 1.3f,
+        energyRegen = 0.55f,
+        energyUseMultiplier = -0.14f,
+        range = 1.1f,
+    }
+},
+
+new() {
+    name = "Fleet Commander Prowess Augmenter",
+    tech = 15,
+    multipliers = new() {
+        shield = 0.75f,
+        shieldRegen = 0.3f,
+        energy = 0.7f,
+        energyRegen = 0.4f,
+        //capacity = 0.2f,
+        //visibility = 0.4f,
+        resistances = 0.12f,
+    }
+},
+
+new() {
+    name = "General Ops Prowess Augmenter",
+    tech = 15,
+    multipliers = new() {
+        shield = 1.0f,
+        shieldRegen = 0.3f,
+        energy = 0.8f,
+        energyRegen = 0.3f,
+        damage = 0.05f,
+        firingCooldownDivider = 0.05f,
+        //speed = 0.15f,
+        //capacity = 0.15f,
+    }
+},
+
+new() {
+    name = "Gunner Prowess Augmenter",
+    tech = 15,
+    multipliers = new() {
+        energyRegen = 0.2f,
+        energyUseMultiplier = -0.18f,
+        damage = 0.4f,
+        range = 0.3f,
+        //speed = 0.05f,
+        //capacity = 0.18f,
+        hostility = 0.3f,
+        //weaponHold = 0.5f,
+    }
+},
+
+new() {
+    name = "Offensive Ops Prowess Augmenter",
+    tech = 15,
+    multipliers = new() {
+        energy = 1.5f,
+        damage = 0.39f,
+        firingCooldownDivider = 0.66f,
+        //tracking = 0.15f,
+        //speed = 0.25f,
+        //turning = 0.17f,
+    }
+},
+
+new() {
+    name = "Seer Prowess Augmenter",
+    tech = 15,
+    multipliers = new() {
+        damage = 0.45f,
+        range = 0.2f,
+        //radar = 1.2f,
+        //visibility = -0.67f,
+        critChance = 0.1f,
+        critDamage = 0.5f,
+    }
+},
+
+new() {
+    name = "Shield Monkey Prowess Augmenter",
+    tech = 15,
+    multipliers = new() {
+        shield = 1.0f,
+        shieldRegen = 0.3f,
+        energyRegen = 0.15f,
+        damage = 0.23f,
+        //capacity = 0.15f,
+        hostility = -0.1f,
+        transferencePower = 0.4f,
+    }
+},
+
+new() {
+    name = "Sniper Prowess Augmenter",
+    tech = 15,
+    multipliers = new() {
+        energyRegen = 0.3f,
+        damage = 0.54f,
+        range = 0.4f,
+        //radar = 0.4f,
+        //visibility = -0.52f,
+    }
+},
+
+new() {
+    name = "//speed Demon Prowess Augmenter",
+    tech = 15,
+    multipliers = new() {
+        shield = 0.3f,
+        energy = 0.7f,
+        energyRegen = 0.2f,
+        energyUseMultiplier = -0.13f,
+        damage = 0.3f,
+        firingCooldownDivider = 0.4f,
+        //tracking = 0.2f,
+        //speed = 0.2f,
+    }
+},
+
+new() {
+    name = "Berserker Mastery Augmenter",
+    tech = 20,
+    multipliers = new() {
+        shield = 0.95f,
+        energy = 1.0f,
+        energyUseMultiplier = -0.33f,
+        damage = 0.35f,
+        //thrust = 0.5f,
+        hostility = 0.6f,
+        resistances = 0.1f,
+        //weaponHold = 0.6f,
+    }
+},
+
+new() {
+    name = "Defensive Ops Mastery Augmenter",
+    tech = 20,
+    multipliers = new() {
+        shield = 1.0f,
+        shieldRegen = 1.2f,
+        //radar = 0.7f,
+        resistances = 0.15f,
+        transferencePower = 0.42f,
+    }
+},
+
+new() {
+    name = "Engineer Mastery Augmenter",
+    tech = 20,
+    multipliers = new() {
+        shield = 0.25f,
+        shieldRegen = 0.4f,
+        energy = 0.5f,
+        energyRegen = 0.5f,
+        damage = 0.3f,
+        range = 0.25f,
+        //speed = 0.1f,
+        //capacity = 0.2f,
+    }
+},
+
+new() {
+    name = "Everlasting Ops Mastery Augmenter",
+    tech = 20,
+    multipliers = new() {
+        energy = 1.6f,
+        energyRegen = 0.66f,
+        energyUseMultiplier = -0.18f,
+        range = 1.4f,
+    }
+},
+
+new() {
+    name = "Fleet Commander Mastery Augmenter",
+    tech = 20,
+    multipliers = new() {
+        shield = 0.85f,
+        shieldRegen = 0.4f,
+        energy = 0.8f,
+        energyRegen = 0.5f,
+        //capacity = 0.2f,
+        //visibility = 0.4f,
+        resistances = 0.18f,
+    }
+},
+
+new() {
+    name = "General Ops Mastery Augmenter",
+    tech = 20,
+    multipliers = new() {
+        shield = 1.0f,
+        shieldRegen = 0.4f,
+        energy = 0.9f,
+        energyRegen = 0.4f,
+        damage = 0.1f,
+        firingCooldownDivider = 0.1f,
+        //speed = 0.2f,
+        //capacity = 0.17f,
+    }
+},
+
+new() {
+    name = "Gunner Mastery Augmenter",
+    tech = 20,
+    multipliers = new() {
+        energyRegen = 0.2f,
+        energyUseMultiplier = -0.23f,
+        damage = 0.5f,
+        range = 0.4f,
+        //speed = 0.08f,
+        //capacity = 0.22f,
+        hostility = 0.4f,
+        //weaponHold = 0.66f,
+    }
+},
+
+new() {
+    name = "Offensive Ops Mastery Augmenter",
+    tech = 20,
+    multipliers = new() {
+        energy = 2.0f,
+        damage = 0.5f,
+        firingCooldownDivider = 0.8f,
+        //tracking = 0.2f,
+        //speed = 0.3f,
+        //turning = 0.2f,
+    }
+},
+
+new() {
+    name = "Seer Mastery Augmenter",
+    tech = 20,
+    multipliers = new() {
+        damage = 0.51f,
+        range = 0.3f,
+        //radar = 1.3f,
+        //visibility = -0.75f,
+        critChance = 0.14f,
+        critDamage = 0.6f,
+    }
+},
+
+new() {
+    name = "Shield Monkey Mastery Augmenter",
+    tech = 20,
+    multipliers = new() {
+        shield = 1.4f,
+        shieldRegen = 0.3f,
+        energyRegen = 0.2f,
+        damage = 0.26f,
+        //capacity = 0.18f,
+        hostility = -0.1f,
+        transferencePower = 0.55f,
+    }
+},
+
+new() {
+    name = "Sniper Mastery Augmenter",
+    tech = 20,
+    multipliers = new() {
+        energyRegen = 0.4f,
+        damage = 0.7f,
+        range = 0.4f,
+        //radar = 0.4f,
+        //visibility = -0.57f,
+    }
+},
+
+new() {
+    name = "//speed Demon Mastery Augmenter",
+    tech = 20,
+    multipliers = new() {
+        shield = 0.4f,
+        energy = 1.0f,
+        energyRegen = 0.3f,
+        energyUseMultiplier = -0.17f,
+        damage = 0.3f,
+        firingCooldownDivider = 0.4f,
+        //tracking = 0.3f,
+        //speed = 0.3f,
+    }
+},
+
+new() {
+    name = "The Art of Commanding Augmenter",
+    tech = 20,
+    multipliers = new() {
+        shield = 0.9f,
+        energy = 1.0f,
+        energyRegen = 0.6f,
+        //thrust = 0.4f,
+        //capacity = 0.3f,
+        //radar = 0.6f,
+        resistances = 0.21f,
+    }
+},
+
+new() {
+    name = "The Art of Destruction Augmenter",
+    tech = 20,
+    multipliers = new() {
+        shield = 0.9f,
+        energy = 0.8f,
+        energyUseMultiplier = -0.35f,
+        damage = 0.3f,
+        firingCooldownDivider = 0.2f,
+        hostility = 1.0f,
+        resistances = 0.14f,
+        //weaponHold = 0.6f,
+    }
+},
+
+new() {
+    name = "The Art of Engineering Augmenter",
+    tech = 20,
+    multipliers = new() {
+        shieldRegen = 0.4f,
+        energy = 0.5f,
+        energyRegen = 0.5f,
+        energyUseMultiplier = -0.05f,
+        damage = 0.3f,
+        firingCooldownDivider = 0.05f,
+        range = 0.25f,
+        //speed = 0.1f,
+        //capacity = 0.1f,
+        resistances = 0.1f,
+        //tractorRange = 0.1f,
+    }
+},
+
+new() {
+    name = "The Art of Fast Killing Augmenter",
+    tech = 20,
+    multipliers = new() {
+        energyRegen = 0.5f,
+        energyUseMultiplier = -0.11f,
+        damage = 0.4f,
+        firingCooldownDivider = 0.4f,
+        //speed = 0.4f,
+        critChance = 0.06f,
+        critDamage = 0.2f,
+    }
+},
+
+new() {
+    name = "The Art of Gunnery Augmenter",
+    tech = 20,
+    multipliers = new() {
+        energyRegen = 0.3f,
+        energyUseMultiplier = -0.2f,
+        damage = 0.75f,
+        range = 0.6f,
+        //capacity = 0.09f,
+    }
+},
+
+new() {
+    name = "The Art of Healing Augmenter",
+    tech = 20,
+    multipliers = new() {
+        shield = 0.7f,
+        shieldRegen = 0.75f,
+        energyRegen = 0.4f,
+        firingCooldownDivider = 0.4f,
+        range = 0.15f,
+        resistances = 0.1f,
+        transferencePower = 0.5f,
+    }
+},
+
+new() {
+    name = "The Art of Sharpshooting Augmenter",
+    tech = 20,
+    multipliers = new() {
+        damage = 0.8f,
+        firingCooldownDivider = 0.2f,
+        range = 0.8f,
+        //tracking = 0.5f,
+        //radar = 0.8f,
+        //visibility = -0.33f,
+        hostility = -0.05f,
+        critChance = 0.05f,
+    }
+},
+
+new() {
+    name = "The Art of Stealth Augmenter",
+    tech = 20,
+    multipliers = new() {
+        energyUseMultiplier = -0.05f,
+        damage = 0.75f,
+        //speed = 0.05f,
+        //radar = 1.0f,
+        //visibility = -0.62f,
+        critChance = 0.14f,
+        critDamage = 0.8f,
+    }
+},
+
+new() {
+    name = "Ultimate Art of Commanding Augmenter",
+    tech = 22,
+    multipliers = new() {
+        shield = 1.0f,
+        energy = 1.2f,
+        energyRegen = 0.7f,
+        //thrust = 0.6f,
+        //capacity = 0.4f,
+        //radar = 0.8f,
+        resistances = 0.21f,
+    }
+},
+
+new() {
+    name = "Ultimate Art of Destruction Augmenter",
+    tech = 22,
+    multipliers = new() {
+        shield = 0.9f,
+        energy = 0.8f,
+        energyUseMultiplier = -0.35f,
+        damage = 0.45f,
+        firingCooldownDivider = 0.3f,
+        hostility = 1.1f,
+        resistances = 0.16f,
+        //weaponHold = 0.5f,
+    }
+},
+
+new() {
+    name = "Ultimate Art of Engineering Augmenter",
+    tech = 22,
+    multipliers = new() {
+        shieldRegen = 0.5f,
+        energy = 0.7f,
+        energyRegen = 0.5f,
+        energyUseMultiplier = -0.05f,
+        damage = 0.35f,
+        firingCooldownDivider = 0.1f,
+        range = 0.35f,
+        //speed = 0.1f,
+        //capacity = 0.1f,
+        resistances = 0.1f,
+        //tractorRange = 0.2f,
+    }
+},
+
+new() {
+    name = "Ultimate Art of Fast Killing Augmenter",
+    tech = 22,
+    multipliers = new() {
+        energyRegen = 0.5f,
+        energyUseMultiplier = -0.15f,
+        damage = 0.5f,
+        firingCooldownDivider = 0.4f,
+        //speed = 0.4f,
+        critChance = 0.1f,
+        critDamage = 0.4f,
+    }
+},
+
+new() {
+    name = "Ultimate Art of Gunnery Augmenter",
+    tech = 22,
+    multipliers = new() {
+        energyRegen = 0.3f,
+        energyUseMultiplier = -0.24f,
+        damage = 0.9f,
+        range = 0.7f,
+        //capacity = 0.1f,
+    }
+},
+
+new() {
+    name = "Ultimate Art of Healing Augmenter",
+    tech = 22,
+    multipliers = new() {
+        shield = 0.7f,
+        shieldRegen = 0.9f,
+        energyRegen = 0.4f,
+        firingCooldownDivider = 0.4f,
+        range = 0.25f,
+        resistances = 0.15f,
+        transferencePower = 0.6f,
+    }
+},
+
+new() {
+    name = "Ultimate Art of Sharpshooting Augmenter",
+    tech = 22,
+    multipliers = new() {
+        damage = 0.9f,
+        firingCooldownDivider = 0.2f,
+        range = 0.9f,
+        //tracking = 0.5f,
+        //radar = 0.8f,
+        //visibility = -0.5f,
+        hostility = -0.1f,
+        critChance = 0.1f,
+    }
+},
+
+new() {
+    name = "Ultimate Art of Stealth Augmenter",
+    tech = 22,
+    multipliers = new() {
+        energyUseMultiplier = -0.05f,
+        damage = 0.8f,
+        //speed = 0.09f,
+        //radar = 1.0f,
+        //visibility = -0.67f,
         critChance = 0.2f,
         critDamage = 1.0f,
     }
 },
 
 new() {
-    name = "Luminous Munitions Amplifier Augmenter",
-    tech = 23,
+    name = "Aspect of the Bear",
+    tech = 12,
     multipliers = new() {
         shield = 0.44f,
-        shieldRegen = 0.73f,
-        energyUseMultiplier = -0.31f,
-        damage = 0.61f,
-        firingCooldownDivider = 0.73f,
+        energyRegen = 0.33f,
+        damage = 0.2f,
+        resistances = 0.21f,
     }
 },
 
 new() {
-    name = "Luminous Resplendent Fluxion Augmenter",
-    tech = 23,
+    name = "Aspect of the Elephant",
+    tech = 12,
     multipliers = new() {
-        energyUseMultiplier = -0.15f,
-        damage = 0.65f,
-        firingCooldownDivider = 0.65f,
-        range = 0.4f,
-        critChance = 0.12f,
-    }
-},
-
-new() {
-    name = "Luminous Obliterative Integrity Augmenter",
-    tech = 23,
-    multipliers = new() {
-        damage = 0.89f,
-        firingCooldownDivider = 0.72f,
-        critChance = 0.07f,
-        critDamage = 0.7f,
-    }
-},
-
-new() {
-    name = "Luminous Ossified Buttress Augmenter",
-    tech = 23,
-    multipliers = new() {
-        shield = 1.2f,
-        shieldRegen = 1.0f,
+        shield = 0.4f,
         energyRegen = 0.3f,
-        damage = 0.46f,
+        damage = 0.2f,
+        firingCooldownDivider = 0.7f,
         transferencePower = 0.2f,
     }
 },
 
 new() {
-    name = "Luminous Ostentatious Prestige Augmenter",
-    tech = 23,
+    name = "Aspect of the Leopard",
+    tech = 12,
     multipliers = new() {
-        shield = 0.9f,
-        energyUseMultiplier = -0.1f,
-        damage = 0.9f,
-        range = 0.35f,
+        shield = 0.4f,
+        energyRegen = 0.3f,
+        damage = 0.18f,
+        firingCooldownDivider = 0.6f,
+        //speed = 0.1f,
+        hostility = -0.33f,
     }
 },
 
 new() {
-    name = "Luminous Vitreous Stimulative Augmenter",
-    tech = 23,
+    name = "Aspect of the Monkey",
+    tech = 12,
     multipliers = new() {
-        shield = 0.7f,
-        shieldRegen = 0.6f,
-        damage = 0.67f,
-        transferencePower = 0.53f,
-    }
-},
-
-new() {
-    name = "Lustrous Commination Ambit Augmenter",
-    tech = 23,
-    multipliers = new() {
-        energyUseMultiplier = 0.3f,
-        damage = 0.86f,
-        firingCooldownDivider = 0.75f,
-        range = 0.5f,
-        critDamage = 1.1f,
-    }
-},
-
-new() {
-    name = "Lustrous Mass Despoliation Augmenter",
-    tech = 23,
-    multipliers = new() {
-        damage = 0.8f,
-        firingCooldownDivider = 1.55f,
-    }
-},
-
-new() {
-    name = "Lustrous Preposterous Fusillade Augmenter",
-    tech = 23,
-    multipliers = new() {
-        energyRegen = 0.7f,
-        energyUseMultiplier = -0.35f,
-        damage = 0.2f,
-        critChance = 0.18f,
-        critDamage = 0.5f,
-    }
-},
-
-new() {
-    name = "Lustrous Unalloyed Promontory Augmenter",
-    tech = 23,
-    multipliers = new() {
-        damage = 1.0f,
-        range = 0.65f,
-        critChance = 0.18f,
-    }
-},
-
-new() {
-    name = "Glamorous Crepuscularized Potentiality Augmenter",
-    tech = 23,
-    multipliers = new() {
-        shieldRegen = 0.4f,
+        shield = 0.4f,
+        energyRegen = 0.3f,
         energyUseMultiplier = -0.1f,
         damage = 0.4f,
-        firingCooldownDivider = 0.5f,
-        range = 0.46f,
+        firingCooldownDivider = 0.2f,
     }
 },
 
 new() {
-    name = "Glamorous Verdured Potentiality Augmenter",
-    tech = 23,
+    name = "Aspect of the Tiger",
+    tech = 12,
     multipliers = new() {
         shield = 0.4f,
-        energyRegen = 0.4f,
-        energyUseMultiplier = -0.14f,
-        damage = 0.6f,
-        firingCooldownDivider = 0.5f,
-        range = 0.47f,
+        energyRegen = 0.3f,
+        energyUseMultiplier = -0.05f,
+        damage = 0.4f,
+        firingCooldownDivider = 0.1f,
+        resistances = 0.05f,
     }
 },
 
 new() {
-    name = "Wondrous Postulant Approbation Augmenter",
-    tech = 23,
-    multipliers = new() {
-        shieldRegen = 0.48f,
-        energyRegen = 0.54f,
-        damage = 0.3f,
-        firingCooldownDivider = 0.38f,
-    }
-},
-
-new() {
-    name = "Celeste Mark Augmenter",
-    tech = 23,
-    multipliers = new() {
-        shield = 1.0f,
-        damage = 0.65f,
-        firingCooldownDivider = 0.65f,
-        range = 0.5f,
-        critDamage = 0.3f,
-    }
-},
-
-new() {
-    name = "Celestial Angel Augmenter",
-    tech = 23,
-    multipliers = new() {
-        shieldRegen = 1.0f,
-        energyRegen = 0.4f,
-        transferencePower = 0.6f,
-    }
-},
-
-new() {
-    name = "Celestial Bolt Augmenter",
-    tech = 23,
-    multipliers = new() {
-        energyRegen = 0.6f,
-        firingCooldownDivider = 0.5f,
-        range = 0.3f,
-        critChance = 0.14f,
-    }
-},
-
-new() {
-    name = "Celestial Burst Augmenter",
-    tech = 23,
+    name = "Aspect of the Jungle",
+    tech = 14,
     multipliers = new() {
         shield = 0.5f,
-        energyUseMultiplier = 0.2f,
-        damage = 0.82f,
-        firingCooldownDivider = 1.0f,
+        shieldRegen = 0.4f,
+        energyRegen = 0.2f,
+        //capacity = 0.3f,
+        resistances = 0.2f,
     }
 },
 
 new() {
-    name = "Celestial Command Augmenter",
-    tech = 23,
+    name = "Aspect of the Lion",
+    tech = 20,
     multipliers = new() {
-        shield = -0.2f,
-        energyRegen = 0.5f,
+        damage = 1.0f,
     }
 },
 
 new() {
-    name = "Celestial Enduring Augmenter",
-    tech = 23,
+    name = "Aspect of the Mastodon",
+    tech = 20,
     multipliers = new() {
-        shield = 0.3f,
-        shieldRegen = 1.0f,
-        firingCooldownDivider = 0.75f,
+        energy = 7.0f,
+        //capacity = 0.5f,
+    }
+},
+
+new() {
+    name = "Aspect of the Panther",
+    tech = 20,
+    multipliers = new() {
+        firingCooldownDivider = 2.5f,
+    }
+},
+
+new() {
+    name = "Aspect of the Rhino",
+    tech = 20,
+    multipliers = new() {
+        shield = 3.0f,
+        transferencePower = 1.25f,
+    }
+},
+
+new() {
+    name = "Aspect of the Zebra",
+    tech = 20,
+    multipliers = new() {
+        energyRegen = 1.4f,
+    }
+},
+
+new() {
+    name = "Combined Aspect of the Lion",
+    tech = 20,
+    multipliers = new() {
+        shield = 0.88f,
+        energyRegen = 0.44f,
+        energyUseMultiplier = -0.05f,
+        damage = 0.41f,
+        firingCooldownDivider = 0.66f,
+        resistances = 0.08f,
+    }
+},
+
+new() {
+    name = "Combined Aspect of the Mastodon",
+    tech = 20,
+    multipliers = new() {
+        shield = 0.88f,
+        energy = 1.06f,
+        energyRegen = 0.44f,
+        damage = 0.31f,
+        firingCooldownDivider = 0.66f,
+        range = 0.4f,
+    }
+},
+
+new() {
+    name = "Combined Aspect of the Panther",
+    tech = 20,
+    multipliers = new() {
+        shield = 0.88f,
+        energyRegen = 0.44f,
+        damage = 0.31f,
+        firingCooldownDivider = 0.95f,
+        //speed = 0.12f,
+        hostility = -0.33f,
+    }
+},
+
+new() {
+    name = "Combined Aspect of the Rhino",
+    tech = 20,
+    multipliers = new() {
+        shield = 0.93f,
+        energyRegen = 0.44f,
+        damage = 0.46f,
+        firingCooldownDivider = 0.66f,
+        transferencePower = 0.25f,
+    }
+},
+
+new() {
+    name = "Combined Aspect of the Zebra",
+    tech = 20,
+    multipliers = new() {
+        shield = 0.88f,
+        energyRegen = 0.64f,
+        energyUseMultiplier = -0.1f,
+        damage = 0.31f,
+        firingCooldownDivider = 0.66f,
+        hostility = 0.4f,
+    }
+},
+
+new() {
+    name = "The Emperor's Augmenter",
+    tech = 20,
+    multipliers = new() {
+        shield = 0.5f,
+        energy = 0.45f,
+        energyRegen = 0.25f,
+        energyUseMultiplier = -0.26f,
+        damage = 0.3f,
+        firingCooldownDivider = 0.6f,
         range = 0.5f,
+        resistances = 0.05f,
+        critChance = 0.1f,
     }
 },
 
 new() {
-    name = "Celestial Focus Augmenter",
-    tech = 23,
+    name = "Ares Offensive Mode Augmenter",
+    tech = 21,
+    multipliers = new() {
+        energy = 2.0f,
+        damage = 0.51f,
+        firingCooldownDivider = 0.87f,
+        //tracking = 0.24f,
+        //speed = 0.35f,
+        //turning = 0.22f,
+        critChance = 0.08f,
+        critDamage = 0.4f,
+    }
+},
+
+new() {
+    name = "Ares' Rage Augmenter",
+    tech = 21,
+    multipliers = new() {
+        damage = 1.2f,
+    }
+},
+
+new() {
+    name = "Cunning of Hermes Augmenter",
+    tech = 21,
+    multipliers = new() {
+        damage = 0.4f,
+        //speed = 0.2f,
+        //radar = 2.0f,
+        //visibility = -0.56f,
+        critChance = -0.16f,
+        critDamage = 1.5f,
+    }
+},
+
+new() {
+    name = "Cunning of Hermes+ Augmenter",
+    tech = 21,
+    multipliers = new() {
+        damage = 0.45f,
+        //speed = 0.2f,
+        //radar = 2.0f,
+        //visibility = -0.56f,
+        critChance = -0.11f,
+        critDamage = 1.6f,
+    }
+},
+
+new() {
+    name = "Cyclops Augmenter",
+    tech = 21,
+    multipliers = new() {
+        energy = 0.5f,
+        damage = 0.44f,
+        //tracking = -0.3f,
+        //capacity = 0.5f,
+        resistances = 0.32f,
+    }
+},
+
+new() {
+    name = "Deimos Augmenter",
+    tech = 21,
     multipliers = new() {
         shield = 1.0f,
-        energyRegen = 0.7f,
-        energyUseMultiplier = -0.1f,
-        damage = -0.09f,
-        firingCooldownDivider = 1.2f,
+        firingCooldownDivider = 1.3f,
+        range = 0.6f,
+        //visibility = -0.72f,
     }
 },
 
 new() {
-    name = "Celestial Forge Augmenter",
-    tech = 23,
+    name = "Hephaestus General Mode Augmenter",
+    tech = 21,
     multipliers = new() {
-        shield = 2.65f,
-        energyUseMultiplier = 0.58f,
-    }
-},
-
-new() {
-    name = "Celestial Nebulae Augmenter",
-    tech = 23,
-    multipliers = new() {
-        shield = 0.6f,
-        damage = 0.5f,
-        firingCooldownDivider = 0.5f,
-        critChance = 0.2f,
-    }
-},
-
-new() {
-    name = "Celestial Rage Augmenter",
-    tech = 23,
-    multipliers = new() {
-        firingCooldownDivider = 0.75f,
-        range = -0.25f,
-        critChance = 0.2f,
-        critDamage = 0.8f,
-    }
-},
-
-new() {
-    name = "Celestial Reach Augmenter",
-    tech = 23,
-    multipliers = new() {
-        energyRegen = 0.75f,
-        energyUseMultiplier = -0.1f,
-        damage = 0.75f,
-        range = 0.35f,
-    }
-},
-
-new() {
-    name = "Celestial Restoration Augmenter",
-    tech = 23,
-    multipliers = new() {
-        energyRegen = 0.6f,
+        shield = 1.0f,
+        shieldRegen = 0.4f,
+        energy = 1.0f,
+        energyRegen = 0.4f,
+        damage = 0.14f,
+        firingCooldownDivider = 0.15f,
         range = 0.5f,
-        transferencePower = 0.38f,
+        //speed = 0.2f,
+        //capacity = 0.2f,
     }
 },
 
 new() {
-    name = "Celestial Warden Augmenter",
-    tech = 23,
+    name = "Hephaestus' Skin Augmenter",
+    tech = 21,
     multipliers = new() {
-        shield = 0.4f,
-        energyRegen = 0.6f,
-        energyUseMultiplier = -0.34f,
-        damage = -0.1f,
+        //capacity = 0.2f,
+        resistances = 0.7f,
     }
 },
 
 new() {
-    name = "Crescent Augmenter",
-    tech = 23,
+    name = "Hermes Swiftness Augmenter",
+    tech = 21,
     multipliers = new() {
-        energyRegen = 0.22f,
-        damage = 0.95f,
-        range = 0.22f,
-        critDamage = 0.99f,
+        //speed = 1.5f,
+        //visibility = -0.4f,
     }
 },
 
 new() {
-    name = "Eclipse Augmenter",
-    tech = 23,
+    name = "Jovian Augmenter",
+    tech = 21,
     multipliers = new() {
-        shield = -0.15f,
-        energyUseMultiplier = -0.3f,
-        damage = 1.12f,
-    }
-},
-
-new() {
-    name = "Empyreal Analemma Augmenter",
-    tech = 23,
-    multipliers = new() {
-        energyRegen = 0.34f,
-    }
-},
-
-new() {
-    name = "Empyreal Ascension Augmenter",
-    tech = 23,
-    multipliers = new() {
+        shield = 0.5f,
         shieldRegen = 0.5f,
-        energyRegen = 0.46f,
-        range = 0.85f,
-        transferencePower = 0.3f,
+        energy = 0.5f,
+        //visibility = -0.79f,
+        resistances = 0.32f,
     }
 },
 
 new() {
-    name = "Empyreal Discord Augmenter",
-    tech = 23,
+    name = "Molten Fires of Hephaestus Augmenter",
+    tech = 21,
+    multipliers = new() {
+        shield = 1.1f,
+        energy = 2.0f,
+        firingCooldownDivider = 0.25f,
+        //speed = -0.2f,
+        //capacity = 0.4f,
+        hostility = 1.0f,
+        resistances = 0.24f,
+    }
+},
+
+new() {
+    name = "Molten Fires of Hephaestus+ Augmenter",
+    tech = 21,
+    multipliers = new() {
+        shield = 1.1f,
+        energy = 2.0f,
+        firingCooldownDivider = 0.45f,
+        //speed = -0.22f,
+        //capacity = 0.45f,
+        hostility = 1.0f,
+        resistances = 0.24f,
+    }
+},
+
+new() {
+    name = "Phobos Augmenter",
+    tech = 21,
+    multipliers = new() {
+        shield = 1.0f,
+        energyUseMultiplier = -0.2f,
+        damage = 0.6f,
+        //visibility = -0.72f,
+    }
+},
+
+new() {
+    name = "Poseidon's Defensive Mode Augmenter",
+    tech = 21,
     multipliers = new() {
         shield = 1.3f,
-        energyRegen = 0.25f,
-        damage = 0.15f,
-        firingCooldownDivider = 0.35f,
-        range = 0.2f,
+        shieldRegen = 1.2f,
+        //radar = 0.7f,
+        resistances = 0.18f,
+        transferencePower = 0.8f,
     }
 },
 
 new() {
-    name = "Empyreal Equinox Augmenter",
-    tech = 23,
-    multipliers = new() {
-        shield = 0.6f,
-        shieldRegen = 1.0f,
-        range = -0.1f,
-    }
-},
-
-new() {
-    name = "Empyreal Estelle Augmenter",
-    tech = 23,
+    name = "Poseidon's Reserve Augmenter",
+    tech = 21,
     multipliers = new() {
         shield = 2.0f,
-        shieldRegen = 0.15f,
-        range = 0.46f,
+        energy = 6.0f,
     }
 },
 
 new() {
-    name = "Empyreal Inharmony Augmenter",
-    tech = 23,
+    name = "Poseidon's Tsunami Augmenter",
+    tech = 21,
     multipliers = new() {
-        shield = 1.2f,
-        damage = 0.22f,
-        firingCooldownDivider = 0.3f,
-        range = 0.3f,
-    }
-},
-
-new() {
-    name = "Empyreal Rage Augmenter",
-    tech = 23,
-    multipliers = new() {
-        energyUseMultiplier = -0.15f,
-        damage = 0.6f,
-        firingCooldownDivider = 1.85f,
-    }
-},
-
-new() {
-    name = "Empyreal Rift Augmenter",
-    tech = 23,
-    multipliers = new() {
-        shieldRegen = 0.59f,
+        shield = 0.7f,
+        energy = 1.0f,
+        energyRegen = -0.2f,
         energyUseMultiplier = -0.2f,
-        range = 0.6f,
+        damage = 0.72f,
+        //thrust = 0.4f,
+        //tractorPower = 0.4f,
     }
 },
 
 new() {
-    name = "Empyreal Schism Augmenter",
-    tech = 23,
+    name = "Poseidon's Tsunami+ Augmenter",
+    tech = 21,
     multipliers = new() {
-        shield = 0.75f,
-        shieldRegen = 0.5f,
-        energyRegen = 0.25f,
-        damage = 0.3f,
-        firingCooldownDivider = 0.3f,
-        critChance = 0.13f,
-    }
-},
-
-new() {
-    name = "Equinox Shielding Augmenter",
-    tech = 23,
-    multipliers = new() {
-        shield = 0.5f,
-        shieldRegen = 0.75f,
-        energyUseMultiplier = 0.2f,
-        damage = 0.5f,
-        firingCooldownDivider = 0.25f,
-    }
-},
-
-new() {
-    name = "Heavenly Foresight Augmenter",
-    tech = 23,
-    multipliers = new() {
-        shield = 1.0f,
-        shieldRegen = -0.25f,
+        shield = 0.7f,
+        energy = 1.0f,
         energyRegen = -0.25f,
-        damage = 0.7f,
-        critDamage = 0.7f,
+        energyUseMultiplier = -0.25f,
+        damage = 0.8f,
+        //thrust = 0.4f,
+        //tractorPower = 0.4f,
     }
 },
 
 new() {
-    name = "Total Eclipse Illunis Augmenter",
-    tech = 23,
+    name = "War Chant of Ares Augmenter",
+    tech = 21,
+    multipliers = new() {
+        energyRegen = 0.45f,
+        damage = 0.9f,
+        range = 0.2f,
+        //speed = 0.2f,
+        resistances = -0.25f,
+        critChance = 0.15f,
+    }
+},
+
+new() {
+    name = "War Chant of Ares+ Augmenter",
+    tech = 21,
+    multipliers = new() {
+        energyRegen = 0.45f,
+        damage = 0.9f,
+        range = 0.2f,
+        //speed = 0.33f,
+        resistances = -0.25f,
+        critChance = 0.15f,
+    }
+},
+
+new() {
+    name = "Zeus Everlasting Mode Augmenter",
+    tech = 21,
+    multipliers = new() {
+        energy = 1.9f,
+        energyRegen = 0.77f,
+        energyUseMultiplier = -0.23f,
+        range = 1.7f,
+    }
+},
+
+new() {
+    name = "Zeus' Lightning Source Augmenter",
+    tech = 21,
+    multipliers = new() {
+        energyRegen = 1.6f,
+    }
+},
+
+new() {
+    name = "Zeus' Planar Field Augmenter",
+    tech = 21,
+    multipliers = new() {
+        shieldRegen = 0.5f,
+        energyRegen = 0.2f,
+        energyUseMultiplier = 0.3f,
+        damage = 0.4f,
+        range = 0.2f,
+        //capacity = 0.3f,
+        resistances = 0.19f,
+    }
+},
+
+new() {
+    name = "Zeus' Planar Field+ Augmenter",
+    tech = 21,
+    multipliers = new() {
+        shieldRegen = 0.5f,
+        energyRegen = 0.2f,
+        energyUseMultiplier = 0.3f,
+        damage = 0.4f,
+        range = 0.5f,
+        //capacity = 0.3f,
+        resistances = 0.19f,
+    }
+},
+
+new() {
+    name = "Baby Troll Augmenter",
+    tech = 10,
     multipliers = new() {
         shield = 0.5f,
-        shieldRegen = 0.25f,
-        energyUseMultiplier = -0.3f,
-        damage = 0.85f,
-        critChance = 0.1f,
-        critDamage = 1.35f,
+        shieldRegen = 0.3f,
+        energy = 0.5f,
+        energyRegen = 0.2f,
+        resistances = 0.17f,
     }
 },
 
 new() {
-    name = "Mechanical Hound Augmenter",
-    tech = 22,
+    name = "Troll Augmenter",
+    tech = 12,
     multipliers = new() {
-        shieldRegen = 0.9f,
-        damage = 0.8f,
-        transferencePower = 0.75f,
+        shield = 0.6f,
+        shieldRegen = 0.4f,
+        energy = 0.5f,
+        energyRegen = 0.2f,
+        resistances = 0.18f,
     }
 },
 
 new() {
-    name = "Twisted Death Augmenter",
-    tech = 22,
+    name = "Gnarly Troll Augmenter",
+    tech = 14,
     multipliers = new() {
-        damage = 0.15f,
-        range = 0.4f,
-        critChance = 0.2f,
-        critDamage = 0.9f,
+        shield = 0.7f,
+        shieldRegen = 0.5f,
+        energy = 0.5f,
+        energyRegen = 0.2f,
+        resistances = 0.2f,
     }
 },
 
 new() {
-    name = "Twisted Tesla Augmenter",
-    tech = 22,
+    name = "Rock Troll Augmenter",
+    tech = 16,
     multipliers = new() {
-        energyRegen = 0.6f,
-        energyUseMultiplier = -0.1f,
-        damage = 0.9f,
-        firingCooldownDivider = 0.3f,
-        critChance = 0.1f,
+        shield = 0.8f,
+        energy = 0.5f,
+        energyRegen = 0.2f,
+        resistances = 0.41f,
+    }
+},
+
+new() {
+    name = "Trick Troll Augmenter",
+    tech = 16,
+    multipliers = new() {
+        shield = 0.8f,
+        shieldRegen = 0.6f,
+        energy = 0.5f,
+        energyRegen = 0.2f,
+        resistances = 0.21f,
+    }
+},
+
+new() {
+    name = "Vampyre Augmenter",
+    tech = 18,
+    multipliers = new() {
+        shieldRegen = 0.44f,
+        energyRegen = 0.3f,
+        damage = 0.38f,
+        //speed = 0.44f,
+    }
+},
+
+new() {
+    name = "Undead Narwhal Augmenter",
+    tech = 21,
+    multipliers = new() {
+        shield = 0.3f,
+        shieldRegen = 0.15f,
+        energyRegen = 0.2f,
+        energyUseMultiplier = -0.12f,
+        damage = 0.4f,
+        firingCooldownDivider = 0.2f,
+        range = 0.25f,
+        //speed = 0.3f,
+        resistances = 0.07f,
+    }
+},
+
+new() {
+    name = "Bunny Augmenter",
+    tech = 18,
+    multipliers = new() {
+        shieldRegen = 0.34f,
+        energyRegen = 0.34f,
+        damage = 0.34f,
+        //thrust = 0.34f,
+        //turning = 0.34f,
+        resistances = 0.34f,
+    }
+},
+
+new() {
+    name = "Zombie Bunny Augmenter",
+    tech = 21,
+    multipliers = new() {
+        shieldRegen = 0.44f,
+        damage = 0.44f,
+        //thrust = 0.44f,
+        //turning = 0.44f,
+        resistances = 0.44f,
     }
 },
 
@@ -27172,6 +33438,7 @@ new() {
         shieldRegen = 0.2f,
         energyRegen = 0.2f,
         energyUseMultiplier = -0.22f,
+        resistances = 0.1f,
     }
 },
 
@@ -27182,6 +33449,7 @@ new() {
         shieldRegen = 0.2f,
         energyRegen = 0.2f,
         damage = 0.2f,
+        //speed = 0.14f,
     }
 },
 
@@ -27214,6 +33482,7 @@ new() {
         shieldRegen = 0.4f,
         energyRegen = 0.3f,
         energyUseMultiplier = -0.22f,
+        resistances = 0.1f,
     }
 },
 
@@ -27224,6 +33493,7 @@ new() {
         shieldRegen = 0.4f,
         energyRegen = 0.3f,
         damage = 0.2f,
+        //speed = 0.14f,
     }
 },
 
@@ -27256,6 +33526,7 @@ new() {
         shieldRegen = 0.5f,
         energyRegen = 0.4f,
         energyUseMultiplier = -0.28f,
+        resistances = 0.1f,
     }
 },
 
@@ -27266,6 +33537,7 @@ new() {
         shieldRegen = 0.5f,
         energyRegen = 0.4f,
         damage = 0.3f,
+        //speed = 0.14f,
     }
 },
 
@@ -27298,6 +33570,7 @@ new() {
         shieldRegen = 0.6f,
         energyRegen = 0.5f,
         energyUseMultiplier = -0.32f,
+        resistances = 0.1f,
     }
 },
 
@@ -27308,6 +33581,7 @@ new() {
         shieldRegen = 0.6f,
         energyRegen = 0.5f,
         damage = 0.3f,
+        //speed = 0.18f,
     }
 },
 
@@ -27340,6 +33614,7 @@ new() {
         shieldRegen = 0.6f,
         energyRegen = 0.6f,
         energyUseMultiplier = -0.32f,
+        resistances = 0.1f,
     }
 },
 
@@ -27350,6 +33625,7 @@ new() {
         shieldRegen = 0.6f,
         energyRegen = 0.6f,
         damage = 0.3f,
+        //speed = 0.18f,
     }
 },
 
@@ -27382,6 +33658,7 @@ new() {
         shieldRegen = 0.8f,
         energyRegen = 0.8f,
         energyUseMultiplier = -0.36f,
+        resistances = 0.1f,
     }
 },
 
@@ -27392,6 +33669,7 @@ new() {
         shieldRegen = 0.8f,
         energyRegen = 0.8f,
         damage = 0.3f,
+        //speed = 0.18f,
     }
 },
 
@@ -27403,6 +33681,8 @@ new() {
         shieldRegen = 0.75f,
         energyRegen = 0.75f,
         range = 0.25f,
+        //speed = 0.25f,
+        hostility = -0.1f,
         transferencePower = 0.2f,
     }
 },
@@ -27435,8 +33715,14 @@ new() {
     multipliers = new() {
         shield = -0.3f,
         range = 0.35f,
+        //tracking = 1.0f,
+        //speed = 0.25f,
+        //thrust = 1.5f,
+        //turning = 1.0f,
+        //visibility = -0.75f,
         critChance = 0.15f,
         critDamage = 1.2f,
+        //weaponHold = 1.0f,
     }
 },
 
@@ -27447,6 +33733,10 @@ new() {
         shieldRegen = 0.8f,
         energyRegen = 0.8f,
         energyUseMultiplier = -0.1f,
+        //tracking = -0.6f,
+        //radar = 2.0f,
+        //visibility = 2.0f,
+        //multifiring = 100.0f,
     }
 },
 
@@ -27457,6 +33747,8 @@ new() {
         shieldRegen = 0.8f,
         energyRegen = 0.8f,
         range = 0.8f,
+        //speed = 0.08f,
+        resistances = 0.08f,
     }
 },
 
@@ -27468,6 +33760,8 @@ new() {
         energyRegen = 0.8f,
         damage = 0.2f,
         range = 0.4f,
+        //speed = 0.08f,
+        //visibility = -0.34f,
     }
 },
 
@@ -27478,6 +33772,8 @@ new() {
         shield = 2.0f,
         damage = 1.0f,
         firingCooldownDivider = -0.4f,
+        //speed = -0.1f,
+        resistances = 0.1f,
     }
 },
 
@@ -27488,6 +33784,10 @@ new() {
         shieldRegen = 0.8f,
         energyRegen = 0.8f,
         damage = -0.11f,
+        //speed = 0.1f,
+        //thrust = 0.7f,
+        resistances = 0.15f,
+        //tractorPower = 0.4f,
     }
 },
 
@@ -27498,6 +33798,8 @@ new() {
         shieldRegen = 0.8f,
         energyRegen = 0.8f,
         damage = 0.25f,
+        //speed = 0.12f,
+        //visibility = -0.56f,
     }
 },
 
@@ -27508,6 +33810,9 @@ new() {
         shieldRegen = 0.6f,
         energyRegen = 0.6f,
         range = 0.6f,
+        //speed = 0.06f,
+        //capacity = 0.06f,
+        resistances = 0.2f,
         critChance = 0.16f,
     }
 },
@@ -27519,6 +33824,9 @@ new() {
         shieldRegen = 0.8f,
         energyRegen = 0.8f,
         damage = 0.3f,
+        //speed = 0.1f,
+        hostility = 0.2f,
+        resistances = 0.05f,
     }
 },
 
@@ -27544,6 +33852,7 @@ new() {
         energyUseMultiplier = -0.15f,
         damage = 0.35f,
         firingCooldownDivider = 0.1f,
+        resistances = 0.1f,
         critDamage = 0.3f,
         transferencePower = 0.5f,
     }
@@ -27555,6 +33864,8 @@ new() {
     multipliers = new() {
         shieldRegen = 0.8f,
         energyRegen = 0.8f,
+        //capacity = 0.43f,
+        resistances = 0.1f,
     }
 },
 
@@ -27564,886 +33875,875 @@ new() {
     multipliers = new() {
         damage = 0.7f,
         firingCooldownDivider = 0.8f,
+        //thrust = 1.0f,
+        //turning = 0.4f,
+        hostility = 0.8f,
+        resistances = 0.25f,
     }
 },
 
 new() {
-    name = "Combined Aspect of the Lion",
-    tech = 20,
+    name = "Mechanical Hound Augmenter",
+    tech = 22,
     multipliers = new() {
-        shield = 0.88f,
-        energyRegen = 0.44f,
-        energyUseMultiplier = -0.05f,
-        damage = 0.41f,
-        firingCooldownDivider = 0.66f,
+        shieldRegen = 0.9f,
+        damage = 0.8f,
+        //speed = 0.1f,
+        //thrust = 0.5f,
+        //turning = 0.5f,
+        transferencePower = 0.75f,
     }
 },
 
 new() {
-    name = "Combined Aspect of the Mastodon",
-    tech = 20,
+    name = "Twisted Death Augmenter",
+    tech = 22,
     multipliers = new() {
-        shield = 0.88f,
-        energyRegen = 0.44f,
-        damage = 0.31f,
-        firingCooldownDivider = 0.66f,
+        damage = 0.15f,
         range = 0.4f,
+        //speed = 0.3f,
+        //weight = -0.4f,
+        //capacity = 0.08f,
+        //radar = 0.8f,
+        //visibility = -0.85f,
+        resistances = -0.1f,
+        critChance = 0.2f,
+        critDamage = 0.9f,
+        //weaponHold = 0.5f,
     }
 },
 
 new() {
-    name = "Combined Aspect of the Panther",
-    tech = 20,
+    name = "Twisted Tesla Augmenter",
+    tech = 22,
     multipliers = new() {
-        shield = 0.88f,
-        energyRegen = 0.44f,
-        damage = 0.31f,
-        firingCooldownDivider = 0.95f,
-    }
-},
-
-new() {
-    name = "Combined Aspect of the Rhino",
-    tech = 20,
-    multipliers = new() {
-        shield = 0.93f,
-        energyRegen = 0.44f,
-        damage = 0.46f,
-        firingCooldownDivider = 0.66f,
-        transferencePower = 0.25f,
-    }
-},
-
-new() {
-    name = "Combined Aspect of the Zebra",
-    tech = 20,
-    multipliers = new() {
-        shield = 0.88f,
-        energyRegen = 0.64f,
+        energy = 0.75f,
+        energyRegen = 0.6f,
         energyUseMultiplier = -0.1f,
-        damage = 0.31f,
-        firingCooldownDivider = 0.66f,
-    }
-},
-
-new() {
-    name = "The Emperor's Augmenter",
-    tech = 20,
-    multipliers = new() {
-        shield = 0.5f,
-        energyRegen = 0.25f,
-        energyUseMultiplier = -0.26f,
-        damage = 0.3f,
-        firingCooldownDivider = 0.6f,
-        range = 0.5f,
+        damage = 0.9f,
+        firingCooldownDivider = 0.3f,
         critChance = 0.1f,
     }
 },
 
 new() {
-    name = "Ultimate Art of Commanding Augmenter",
-    tech = 22,
+    name = "Celeste Mark Augmenter",
+    tech = 23,
     multipliers = new() {
         shield = 1.0f,
-        energyRegen = 0.7f,
-    }
-},
-
-new() {
-    name = "Ultimate Art of Destruction Augmenter",
-    tech = 22,
-    multipliers = new() {
-        shield = 0.9f,
-        energyUseMultiplier = -0.35f,
-        damage = 0.45f,
-        firingCooldownDivider = 0.3f,
-    }
-},
-
-new() {
-    name = "Ultimate Art of Engineering Augmenter",
-    tech = 22,
-    multipliers = new() {
-        shieldRegen = 0.5f,
-        energyRegen = 0.5f,
-        energyUseMultiplier = -0.05f,
-        damage = 0.35f,
-        firingCooldownDivider = 0.1f,
-        range = 0.35f,
-    }
-},
-
-new() {
-    name = "Ultimate Art of Fast Killing Augmenter",
-    tech = 22,
-    multipliers = new() {
-        energyRegen = 0.5f,
-        energyUseMultiplier = -0.15f,
-        damage = 0.5f,
-        firingCooldownDivider = 0.4f,
-        critChance = 0.1f,
-        critDamage = 0.4f,
-    }
-},
-
-new() {
-    name = "Ultimate Art of Gunnery Augmenter",
-    tech = 22,
-    multipliers = new() {
-        energyRegen = 0.3f,
-        energyUseMultiplier = -0.24f,
-        damage = 0.9f,
-        range = 0.7f,
-    }
-},
-
-new() {
-    name = "Ultimate Art of Healing Augmenter",
-    tech = 22,
-    multipliers = new() {
-        shield = 0.7f,
-        shieldRegen = 0.9f,
-        energyRegen = 0.4f,
-        firingCooldownDivider = 0.4f,
-        range = 0.25f,
-        transferencePower = 0.6f,
-    }
-},
-
-new() {
-    name = "Ultimate Art of Sharpshooting Augmenter",
-    tech = 22,
-    multipliers = new() {
-        damage = 0.9f,
-        firingCooldownDivider = 0.2f,
-        range = 0.9f,
-        critChance = 0.1f,
-    }
-},
-
-new() {
-    name = "Ultimate Art of Stealth Augmenter",
-    tech = 22,
-    multipliers = new() {
-        energyUseMultiplier = -0.05f,
-        damage = 0.8f,
-        critChance = 0.2f,
-        critDamage = 1.0f,
-    }
-},
-
-new() {
-    name = "Two Dozen Roses Augmenter",
-    tech = 18,
-    multipliers = new() {
-        shield = -0.33f,
-        energyUseMultiplier = -0.22f,
-        damage = 0.9f,
-    }
-},
-
-new() {
-    name = "Vesta Augmenter",
-    tech = 18,
-    multipliers = new() {
-        shield = 0.6f,
-        shieldRegen = 0.8f,
-        damage = 0.4f,
-        range = 0.4f,
-    }
-},
-
-new() {
-    name = "Calypso Augmenter",
-    tech = 19,
-    multipliers = new() {
-        // Add appropriate multipliers here
-    }
-},
-
-new() {
-    name = "Calypso+ Augmenter",
-    tech = 19,
-    multipliers = new() {
-        // Add appropriate multipliers here
-    }
-},
-
-new() {
-    name = "Green Augmenter",
-    tech = 19,
-    multipliers = new() {
-        damage = 0.27f,
-        firingCooldownDivider = 0.8f,
+        damage = 0.65f,
+        firingCooldownDivider = 0.65f,
         range = 0.5f,
-    }
-},
-
-new() {
-    name = "La Buse Augmenter",
-    tech = 19,
-    multipliers = new() {
-        firingCooldownDivider = 1.25f,
-        critDamage = 0.6f,
-    }
-},
-
-new() {
-    name = "Reaver Augmenter",
-    tech = 19,
-    multipliers = new() {
-        damage = 0.6f,
-        range = 0.3f,
-        critChance = 0.2f,
-        critDamage = 0.4f,
-    }
-},
-
-new() {
-    name = "Sup. Augmenter Plug",
-    tech = 19,
-    multipliers = new() {
-        // Add appropriate multipliers here
-    }
-},
-
-new() {
-    name = "Wattage Augmenter",
-    tech = 19,
-    multipliers = new() {
-        shield = 0.4f,
-        energyRegen = 0.2f,
-        energyUseMultiplier = -0.38f,
-        damage = 0.4f,
-        range = 0.5f,
-    }
-},
-
-new() {
-    name = "Albatross Augmenter",
-    tech = 20,
-    multipliers = new() {
-        shield = 0.9f,
-        energyRegen = 0.8f,
-        firingCooldownDivider = 0.8f,
-        range = 0.4f,
-    }
-},
-
-new() {
-    name = "Arsonist's Augmenter",
-    tech = 20,
-    multipliers = new() {
-        energyRegen = 0.6f,
-        energyUseMultiplier = -0.33f,
-        critChance = 0.15f,
+        //thrust = 0.5f,
         critDamage = 0.3f,
     }
 },
 
 new() {
-    name = "Astralogica Augmenter",
-    tech = 20,
-    multipliers = new() {
-        // Add appropriate multipliers here
-    }
-},
-
-new() {
-    name = "Astranomologica Augmenter",
-    tech = 20,
-    multipliers = new() {
-        // Add appropriate multipliers here
-    }
-},
-
-new() {
-    name = "Conclusion Augmenter",
-    tech = 20,
-    multipliers = new() {
-        shield = 1.7f,
-        energyUseMultiplier = -0.3f,
-        critChance = 0.22f,
-        critDamage = 0.44f,
-    }
-},
-
-new() {
-    name = "Dark Gyre Augmenter",
-    tech = 20,
-    multipliers = new() {
-        shield = 0.6f,
-        damage = 0.8f,
-        range = 0.1f,
-    }
-},
-
-new() {
-    name = "Dark Inferno Augmenter",
-    tech = 20,
-    multipliers = new() {
-        damage = 0.7f,
-        range = 0.55f,
-    }
-},
-
-new() {
-    name = "El Draque Augmenter",
-    tech = 20,
-    multipliers = new() {
-        energyRegen = 0.67f,
-        firingCooldownDivider = 1.0f,
-        critDamage = 0.95f,
-    }
-},
-
-new() {
-    name = "Equalaugmenter",
-    tech = 20,
-    multipliers = new() {
-        shield = 0.22f,
-        shieldRegen = 0.22f,
-        energyRegen = 0.22f,
-        energyUseMultiplier = -0.2f,
-        range = 0.22f,
-    }
-},
-
-new() {
-    name = "Forgone Augmenter",
-    tech = 20,
-    multipliers = new() {
-        shield = 1.55f,
-        energyUseMultiplier = -0.3f,
-        critChance = 0.2f,
-        critDamage = 0.4f,
-    }
-},
-
-new() {
-    name = "Greener Augmenter",
-    tech = 20,
-    multipliers = new() {
-        damage = 0.32f,
-        firingCooldownDivider = 0.88f,
-        range = 0.55f,
-    }
-},
-
-new() {
-    name = "Mad Scientist Augmenter",
-    tech = 20,
-    multipliers = new() {
-        energyRegen = 0.7f,
-        firingCooldownDivider = 0.85f,
-    }
-},
-
-new() {
-    name = "Mattock Augmenter",
-    tech = 20,
-    multipliers = new() {
-        damage = 0.44f,
-        firingCooldownDivider = 0.66f,
-    }
-},
-
-new() {
-    name = "Navigator's Augmenter",
-    tech = 20,
-    multipliers = new() {
-        shield = 0.45f,
-        shieldRegen = 0.45f,
-        damage = 0.4f,
-        firingCooldownDivider = 0.3f,
-    }
-},
-
-new() {
-    name = "Pick Augmenter",
-    tech = 20,
-    multipliers = new() {
-        damage = 0.45f,
-        firingCooldownDivider = 0.6f,
-    }
-},
-
-new() {
-    name = "Poseidon, the Earthshaker",
-    tech = 20,
-    multipliers = new() {
-        shield = 1.35f,
-        shieldRegen = 0.6f,
-        energyRegen = 0.6f,
-        damage = 0.2f,
-    }
-},
-
-new() {
-    name = "Qa Augmenter",
-    tech = 20,
-    multipliers = new() {
-        shield = 0.7f,
-        energyRegen = 0.45f,
-        damage = 0.45f,
-    }
-},
-
-new() {
-    name = "Qokujiii Qa'ik Akk'oj",
-    tech = 20,
-    multipliers = new() {
-        shield = 0.5f,
-        energyRegen = 0.5f,
-        damage = 0.49f,
-        firingCooldownDivider = 0.5f,
-    }
-},
-
-new() {
-    name = "Sivar's Augmenter",
-    tech = 20,
-    multipliers = new() {
-        energyUseMultiplier = -0.25f,
-        damage = 0.4f,
-        firingCooldownDivider = 0.8f,
-        critChance = -0.1f,
-    }
-},
-
-new() {
-    name = "Vulture Augmenter",
-    tech = 20,
-    multipliers = new() {
-        shield = 0.5f,
-        damage = 0.5f,
-        firingCooldownDivider = 0.65f,
-        range = -0.2f,
-    }
-},
-
-new() {
-    name = "Zombie Rat Broodmother's Augmenter",
-    tech = 20,
-    multipliers = new() {
-        energyRegen = 0.75f,
-        damage = 0.3f,
-        range = 0.4f,
-    }
-},
-
-new() {
-    name = "Artemis Patrol Augmenter",
-    tech = 21,
-    multipliers = new() {
-        range = 0.6f,
-    }
-},
-
-new() {
-    name = "Capital Defensive Augmenter",
-    tech = 21,
-    multipliers = new() {
-        shield = 0.7f,
-        shieldRegen = 0.35f,
-    }
-},
-
-new() {
-    name = "Capital Offensive Augmenter",
-    tech = 21,
-    multipliers = new() {
-        energyRegen = 0.6f,
-        energyUseMultiplier = -0.2f,
-        damage = 0.48f,
-        firingCooldownDivider = 0.7f,
-        range = 0.3f,
-    }
-},
-
-new() {
-    name = "Cerberus Augmenter",
-    tech = 21,
-    multipliers = new() {
-        range = -0.4f,
-        critChance = -0.18f,
-    }
-},
-
-new() {
-    name = "Dark Thorn Augmenter",
-    tech = 21,
-    multipliers = new() {
-        energyRegen = 0.8f,
-        damage = 0.35f,
-    }
-},
-
-new() {
-    name = "Divine Wattage Augmenter",
-    tech = 21,
-    multipliers = new() {
-        shield = 0.4f,
-        energyRegen = 0.3f,
-        energyUseMultiplier = -0.43f,
-        damage = 0.55f,
-        range = 0.5f,
-    }
-},
-
-new() {
-    name = "Hawk Augmenter",
-    tech = 21,
-    multipliers = new() {
-        shield = 0.7f,
-        energyUseMultiplier = -0.12f,
-        damage = 0.8f,
-        critChance = 0.1f,
-    }
-},
-
-new() {
-    name = "Hermes Patrol Augmenter",
-    tech = 21,
-    multipliers = new() {
-        shieldRegen = 0.3f,
-    }
-},
-
-new() {
-    name = "Invigorating Aphrodite Augmenter",
-    tech = 21,
-    multipliers = new() {
-        energyRegen = 0.7f,
-        damage = 0.4f,
-    }
-},
-
-new() {
-    name = "Invigorating Dionysis Augmenter",
-    tech = 21,
-    multipliers = new() {
-        shield = 1.0f,
-        energyRegen = 0.7f,
-        damage = 0.24f,
-    }
-},
-
-new() {
-    name = "Kidd's Modification",
-    tech = 21,
-    multipliers = new() {
-        shield = 0.3f,
-        shieldRegen = 0.5f,
-        firingCooldownDivider = 0.8f,
-        range = 0.4f,
-    }
-},
-
-new() {
-    name = "Markswoman Artemis Augmenter",
-    tech = 21,
-    multipliers = new() {
-        damage = 0.2f,
-        firingCooldownDivider = 0.2f,
-        range = 1.5f,
-    }
-},
-
-new() {
-    name = "Nightfury's Anger",
-    tech = 21,
-    multipliers = new() {
-        shield = 1.4f,
-        energyUseMultiplier = 0.24f,
-        damage = 0.7f,
-        firingCooldownDivider = 0.9f,
-        range = 0.5f,
-    }
-},
-
-new() {
-    name = "Nightfury's Patience",
-    tech = 21,
-    multipliers = new() {
-        shieldRegen = 1.0f,
-        energyUseMultiplier = 0.24f,
-        damage = 0.4f,
-        firingCooldownDivider = 0.8f,
-        range = 0.3f,
-    }
-},
-
-new() {
-    name = "Racing Hermes Augmenter",
-    tech = 21,
-    multipliers = new() {
-        shieldRegen = 0.5f,
-    }
-},
-
-new() {
-    name = "Raging Aphrodite Augmenter",
-    tech = 21,
-    multipliers = new() {
-        damage = 0.8f,
-        firingCooldownDivider = 0.8f,
-    }
-},
-
-new() {
-    name = "Raging Dionysis Augmenter",
-    tech = 21,
-    multipliers = new() {
-        shield = 1.0f,
-        damage = 0.65f,
-        firingCooldownDivider = 0.8f,
-    }
-},
-
-new() {
-    name = "Tarkin's Augmenter",
-    tech = 21,
-    multipliers = new() {
-        shield = 1.0f,
-        energyRegen = 0.4f,
-        energyUseMultiplier = -0.18f,
-        damage = -0.18f,
-        firingCooldownDivider = 0.2f,
-        range = 0.4f,
-        critChance = 0.05f,
-    }
-},
-
-new() {
-    name = "Zebucaugmenter",
-    tech = 21,
-    multipliers = new() {
-        energyUseMultiplier = 0.3f,
-        damage = 1.35f,
-        firingCooldownDivider = -0.25f,
-    }
-},
-
-new() {
-    name = "Chronos Augmenter",
-    tech = 22,
-    multipliers = new() {
-        damage = 0.58f,
-    }
-},
-
-new() {
-    name = "Chronos+ Augmenter",
-    tech = 22,
-    multipliers = new() {
-        damage = 0.62f,
-    }
-},
-
-new() {
-    name = "Cygnus Augmenter",
-    tech = 22,
-    multipliers = new() {
-        shield = 1.0f,
-        shieldRegen = 0.3f,
-        energyRegen = 0.4f,
-        damage = 0.6f,
-        firingCooldownDivider = 0.1f,
-    }
-},
-
-new() {
-    name = "Delquadrikamdon Augmenter",
-    tech = 22,
-    multipliers = new() {
-        shield = 0.5f,
-        energyRegen = 0.3f,
-        damage = 0.65f,
-        range = 0.25f,
-    }
-},
-
-new() {
-    name = "Divine Augmenter",
-    tech = 22,
-    multipliers = new() {
-        // Add appropriate multipliers here
-    }
-},
-
-new() {
-    name = "Adamantiumized Delquadrikamdon Augmenter",
-    tech = 22,
-    multipliers = new() {
-        shield = 0.7f,
-        energyRegen = 0.5f,
-        damage = 0.7f,
-        range = 0.5f,
-    }
-},
-
-new() {
-    name = "Faded Delquadrikamdon Augmenter",
-    tech = 22,
-    multipliers = new() {
-        shield = 0.45f,
-        energyRegen = 0.5f,
-        damage = 0.95f,
-        range = 0.3f,
-    }
-},
-
-new() {
-    name = "Grand Moff Augmenter",
-    tech = 22,
-    multipliers = new() {
-        shield = 1.75f,
-        damage = -0.08f,
-        range = 0.5f,
-    }
-},
-
-new() {
-    name = "Grand Navigator's Augmenter",
-    tech = 22,
-    multipliers = new() {
-        shield = 0.45f,
-        shieldRegen = 0.45f,
-        damage = 0.45f,
-        firingCooldownDivider = 0.4f,
-    }
-},
-
-new() {
-    name = "Grand Navigator's Defensive Augmenter",
-    tech = 22,
-    multipliers = new() {
-        shield = 0.7f,
-        shieldRegen = 0.4f,
-        energyRegen = 0.45f,
-    }
-},
-
-new() {
-    name = "Grand Navigator's Offensive Augmenter",
-    tech = 22,
-    multipliers = new() {
-        shield = 0.65f,
-        energyUseMultiplier = -0.16f,
-        damage = 0.58f,
-        firingCooldownDivider = 0.7f,
-        range = 0.3f,
-    }
-},
-
-new() {
-    name = "Lunarian Augmenter",
-    tech = 22,
-    multipliers = new() {
-        shield = 0.65f,
-        energyRegen = 0.5f,
-        energyUseMultiplier = -0.12f,
-        damage = 0.6f,
-        firingCooldownDivider = 0.8f,
-    }
-},
-
-new() {
-    name = "Ohm Augmenter",
-    tech = 22,
-    multipliers = new() {
-        energyRegen = 0.6f,
-        energyUseMultiplier = -0.4f,
-        range = -0.2f,
-    }
-},
-
-new() {
-    name = "Perilous Augmenter",
-    tech = 22,
-    multipliers = new() {
-        shield = 1.3f,
-        energyRegen = 0.45f,
-        firingCooldownDivider = 0.7f,
-        range = 0.4f,
-    }
-},
-
-new() {
-    name = "Qa'ik Banu Akk'oj",
-    tech = 22,
-    multipliers = new() {
-        shield = 0.6f,
-        shieldRegen = 0.6f,
-        energyRegen = 0.3f,
-        damage = 0.35f,
-        firingCooldownDivider = 0.35f,
-        range = 1.0f,
-        transferencePower = 0.1f,
-    }
-},
-
-new() {
-    name = "Qa'ik Urk'qii Akk'oj",
-    tech = 22,
-    multipliers = new() {
-        shieldRegen = 0.55f,
-        damage = 0.55f,
-        critChance = 0.2f,
-        critDamage = 0.6f,
-    }
-},
-
-new() {
-    name = "Qa'ik Vazuk Akk'oj",
-    tech = 22,
-    multipliers = new() {
-        shield = 1.5f,
-        energyUseMultiplier = 0.2f,
-        damage = 0.7f,
-        firingCooldownDivider = 1.3f,
-    }
-},
-
-new() {
-    name = "Rhea Augmenter",
-    tech = 22,
-    multipliers = new() {
-        shield = 0.64f,
-        energyUseMultiplier = -0.48f,
-    }
-},
-
-new() {
-    name = "Rhea+ Augmenter",
-    tech = 22,
-    multipliers = new() {
-        shield = 0.74f,
-        energyUseMultiplier = -0.48f,
-    }
-},
-
-new() {
-    name = "Selenite Augmenter",
-    tech = 22,
-    multipliers = new() {
-        shield = 1.0f,
-        energyUseMultiplier = -0.38f,
-        firingCooldownDivider = 1.3f,
-        range = 0.7f,
-    }
-},
-
-new() {
-    name = "Badger Charisma Augmenter",
+    name = "Celestial Angel Augmenter",
     tech = 23,
     multipliers = new() {
-        shield = 0.69f,
-        shieldRegen = 0.69f,
-        energyUseMultiplier = 0.69f,
+        shieldRegen = 1.0f,
+        energyRegen = 0.4f,
+        hostility = -0.8f,
+        resistances = 0.07f,
+        transferencePower = 0.6f,
     }
 },
+
+new() {
+    name = "Celestial Bolt Augmenter",
+    tech = 23,
+    multipliers = new() {
+        energyRegen = 0.6f,
+        firingCooldownDivider = 0.5f,
+        range = 0.3f,
+        //tracking = 0.3f,
+        //speed = 0.7f,
+        //thrust = 1.0f,
+        //turning = 0.3f,
+        critChance = 0.14f,
+    }
+},
+
+new() {
+    name = "Celestial Burst Augmenter",
+    tech = 23,
+    multipliers = new() {
+        shield = 0.5f,
+        energyUseMultiplier = 0.2f,
+        damage = 0.82f,
+        firingCooldownDivider = 1.0f,
+        //speed = 0.25f,
+        //thrust = 0.5f,
+    }
+},
+
+new() {
+    name = "Celestial Command Augmenter",
+    tech = 23,
+    multipliers = new() {
+        shield = -0.2f,
+        energyRegen = 0.5f,
+        //speed = 0.5f,
+        //thrust = 1.5f,
+        resistances = 0.5f,
+    }
+},
+
+new() {
+    name = "Celestial Enduring Augmenter",
+    tech = 23,
+    multipliers = new() {
+        shield = 0.3f,
+        shieldRegen = 1.0f,
+        energy = 1.0f,
+        firingCooldownDivider = 0.75f,
+        range = 0.5f,
+        //speed = 0.38f,
+        //thrust = 0.2f,
+        //radar = 0.5f,
+    }
+},
+
+new() {
+    name = "Celestial Focus Augmenter",
+    tech = 23,
+    multipliers = new() {
+        shield = 1.0f,
+        energyRegen = 0.7f,
+        energyUseMultiplier = -0.1f,
+        damage = -0.09f,
+        firingCooldownDivider = 1.2f,
+        //tracking = 0.4f,
+        //speed = 0.05f,
+        //capacity = 0.1f,
+    }
+},
+
+new() {
+    name = "Celestial Forge Augmenter",
+    tech = 23,
+    multipliers = new() {
+        shield = 2.65f,
+        energy = -0.45f,
+        energyUseMultiplier = 0.58f,
+        //speed = 0.13f,
+        //docking//speed = 1.0f,
+        //thrust = 0.5f,
+        //turning = 0.2f,
+        resistances = 0.51f,
+    }
+},
+
+new() {
+    name = "Celestial Nebulae Augmenter",
+    tech = 23,
+    multipliers = new() {
+        shield = 0.6f,
+        damage = 0.5f,
+        firingCooldownDivider = 0.5f,
+        //visibility = -0.37f,
+        resistances = 0.3f,
+        critChance = 0.2f,
+    }
+},
+
+new() {
+    name = "Celestial Rage Augmenter",
+    tech = 23,
+    multipliers = new() {
+        firingCooldownDivider = 0.75f,
+        range = -0.25f,
+        //speed = 0.36f,
+        resistances = 0.4f,
+        critChance = 0.2f,
+        critDamage = 0.8f,
+    }
+},
+
+new() {
+    name = "Celestial Reach Augmenter",
+    tech = 23,
+    multipliers = new() {
+        energyRegen = 0.75f,
+        energyUseMultiplier = -0.1f,
+        damage = 0.75f,
+        range = 0.35f,
+        //capacity = 0.06f,
+        //weaponsSlots = -1.0f,
+    }
+},
+
+new() {
+    name = "Celestial Restoration Augmenter",
+    tech = 23,
+    multipliers = new() {
+        energy = 1.0f,
+        energyRegen = 0.6f,
+        range = 0.5f,
+        //turning = 0.3f,
+        resistances = 0.3f,
+        transferencePower = 0.38f,
+        //tractorRange = 0.3f,
+    }
+},
+
+new() {
+    name = "Celestial Warden Augmenter",
+    tech = 23,
+    multipliers = new() {
+        shield = 0.4f,
+        energyRegen = 0.6f,
+        energyUseMultiplier = -0.34f,
+        damage = -0.1f,
+        //tracking = 0.2f,
+        //radar = 2.0f,
+        resistances = 0.33f,
+    }
+},
+
+new() {
+    name = "Crescent Augmenter",
+    tech = 23,
+    multipliers = new() {
+        energyRegen = 0.22f,
+        damage = 0.95f,
+        range = 0.22f,
+        //tracking = -0.18f,
+        //turning = 0.22f,
+        //capacity = 0.22f,
+        //visibility = 1.22f,
+        hostility = 1.0f,
+        resistances = -0.15f,
+        critDamage = 0.99f,
+    }
+},
+
+new() {
+    name = "Eclipse Augmenter",
+    tech = 23,
+    multipliers = new() {
+        shield = -0.15f,
+        energyUseMultiplier = -0.3f,
+        damage = 1.12f,
+        //capacity = -0.05f,
+        hostility = 0.5f,
+        resistances = 0.2f,
+        //weaponsSlots = -1.0f,
+    }
+},
+
+new() {
+    name = "Empyreal Analemma Augmenter",
+    tech = 23,
+    multipliers = new() {
+        energy = -0.25f,
+        energyRegen = 0.34f,
+        //speed = 0.28f,
+        //thrust = 4.0f,
+        //turning = 0.75f,
+        resistances = 0.47f,
+    }
+},
+
+new() {
+    name = "Empyreal Ascension Augmenter",
+    tech = 23,
+    multipliers = new() {
+        shieldRegen = 0.5f,
+        energy = 2.0f,
+        energyRegen = 0.46f,
+        range = 0.85f,
+        //tracking = 0.5f,
+        //thrust = -0.16f,
+        //turning = -0.3f,
+        //capacity = -0.25f,
+        //visibility = -0.3f,
+        transferencePower = 0.3f,
+        //tractorPower = 0.3f,
+        //weaponsSlots = 1.0f,
+    }
+},
+
+new() {
+    name = "Empyreal Discord Augmenter",
+    tech = 23,
+    multipliers = new() {
+        shield = 1.3f,
+        energyRegen = 0.25f,
+        damage = 0.15f,
+        firingCooldownDivider = 0.35f,
+        range = 0.2f,
+        //tracking = 0.33f,
+        //speed = 0.3f,
+        //radar = 0.5f,
+        //projectileVelocity = 0.33f,
+    }
+},
+
+new() {
+    name = "Empyreal Equinox Augmenter",
+    tech = 23,
+    multipliers = new() {
+        shield = 0.6f,
+        shieldRegen = 1.0f,
+        energy = 0.5f,
+        range = -0.1f,
+        //speed = 0.7f,
+        //thrust = 0.75f,
+        //capacity = 0.19f,
+        //radar = 0.5f,
+        //visibility = 0.75f,
+    }
+},
+
+new() {
+    name = "Empyreal Estelle Augmenter",
+    tech = 23,
+    multipliers = new() {
+        shield = 2.0f,
+        shieldRegen = 0.15f,
+        range = 0.46f,
+        //thrust = 2.0f,
+        //turning = -0.1f,
+        //weight = -0.5f,
+        resistances = 0.21f,
+        //projectileVelocity = 0.2f,
+    }
+},
+
+new() {
+    name = "Empyreal Inharmony Augmenter",
+    tech = 23,
+    multipliers = new() {
+        shield = 1.2f,
+        energy = 1.2f,
+        damage = 0.22f,
+        firingCooldownDivider = 0.3f,
+        range = 0.3f,
+        //speed = 0.18f,
+        //thrust = 0.55f,
+        resistances = 0.21f,
+    }
+},
+
+new() {
+    name = "Empyreal Rage Augmenter",
+    tech = 23,
+    multipliers = new() {
+        energyUseMultiplier = -0.15f,
+        damage = 0.6f,
+        firingCooldownDivider = 1.85f,
+        //speed = 0.13f,
+        hostility = 0.25f,
+        //weaponsSlots = -1.0f,
+    }
+},
+
+new() {
+    name = "Empyreal Rift Augmenter",
+    tech = 23,
+    multipliers = new() {
+        shieldRegen = 0.59f,
+        energy = 1.85f,
+        energyUseMultiplier = -0.2f,
+        range = 0.6f,
+        //tracking = 0.6f,
+        //docking//speed = 1.0f,
+        //capacity = 0.13f,
+        //intertialDampening = -0.3f,
+        //weaponsSlots = 5.0f,
+    }
+},
+
+new() {
+    name = "Empyreal Schism Augmenter",
+    tech = 23,
+    multipliers = new() {
+        shield = 0.75f,
+        shieldRegen = 0.5f,
+        energy = 1.0f,
+        energyRegen = 0.25f,
+        damage = 0.3f,
+        firingCooldownDivider = 0.3f,
+        //tracking = 0.5f,
+        critChance = 0.13f,
+    }
+},
+
+new() {
+    name = "Equinox Shielding Augmenter",
+    tech = 23,
+    multipliers = new() {
+        shield = 0.5f,
+        shieldRegen = 0.75f,
+        energyUseMultiplier = 0.2f,
+        damage = 0.5f,
+        firingCooldownDivider = 0.25f,
+        resistances = 0.3f,
+    }
+},
+
+new() {
+    name = "Heavenly Foresight Augmenter",
+    tech = 23,
+    multipliers = new() {
+        shield = 1.0f,
+        shieldRegen = -0.25f,
+        energyRegen = -0.25f,
+        damage = 0.7f,
+        //radar = 5.0f,
+        resistances = 0.14f,
+        critDamage = 0.7f,
+    }
+},
+
+new() {
+    name = "Total Eclipse Illunis Augmenter",
+    tech = 23,
+    multipliers = new() {
+        shield = 0.5f,
+        shieldRegen = 0.25f,
+        energy = 1.0f,
+        energyUseMultiplier = -0.3f,
+        damage = 0.85f,
+        resistances = -0.14f,
+        critChance = 0.1f,
+        critDamage = 1.35f,
+        //weaponsSlots = -3.0f,
+    }
+},
+
+new() {
+    name = "Luminous Brace Levee Augmenter",
+    tech = 23,
+    multipliers = new() {
+        energy = 3.0f,
+        energyUseMultiplier = -0.33f,
+        damage = 0.38f,
+        range = 0.4f,
+        resistances = 0.19f,
+        critChance = 0.14f,
+        critDamage = 0.7f,
+    }
+},
+
+new() {
+    name = "Luminous Intersticial Desistance Augmenter",
+    tech = 23,
+    multipliers = new() {
+        shield = 1.75f,
+        energy = 0.8f,
+        energyUseMultiplier = -0.25f,
+        damage = 0.25f,
+        //tracking = 0.75f,
+        //capacity = 0.15f,
+        critChance = 0.2f,
+        critDamage = 1.0f,
+        //weaponsSlots = -1.0f,
+    }
+},
+
+new() {
+    name = "Luminous Munitions Amplifier Augmenter",
+    tech = 23,
+    multipliers = new() {
+        shield = 0.44f,
+        shieldRegen = 0.73f,
+        energyUseMultiplier = -0.31f,
+        damage = 0.61f,
+        firingCooldownDivider = 0.73f,
+        //capacity = 0.1f,
+    }
+},
+
+new() {
+    name = "Luminous Resplendent Fluxion Augmenter",
+    tech = 23,
+    multipliers = new() {
+        energy = 0.65f,
+        energyUseMultiplier = -0.15f,
+        damage = 0.65f,
+        firingCooldownDivider = 0.65f,
+        range = 0.4f,
+        //capacity = 0.13f,
+        resistances = 0.16f,
+        critChance = 0.12f,
+        //weaponsSlots = 2.0f,
+    }
+},
+
+new() {
+    name = "Luminous Obliterative Integrity Augmenter",
+    tech = 23,
+    multipliers = new() {
+        damage = 0.89f,
+        firingCooldownDivider = 0.72f,
+        resistances = 0.15f,
+        critChance = 0.07f,
+        critDamage = 0.7f,
+        //weaponsSlots = 1.0f,
+    }
+},
+
+new() {
+    name = "Luminous Ossified Buttress Augmenter",
+    tech = 23,
+    multipliers = new() {
+        shield = 1.2f,
+        shieldRegen = 1.0f,
+        energy = 1.2f,
+        energyRegen = 0.3f,
+        damage = 0.46f,
+        //thrust = 0.3f,
+        //turning = 0.3f,
+        transferencePower = 0.2f,
+        //weaponsSlots = -1.0f,
+    }
+},
+
+new() {
+    name = "Luminous Ostentatious Prestige Augmenter",
+    tech = 23,
+    multipliers = new() {
+        shield = 0.9f,
+        energyUseMultiplier = -0.1f,
+        damage = 0.9f,
+        range = 0.35f,
+        hostility = 1.0f,
+        resistances = 0.18f,
+    }
+},
+
+new() {
+    name = "Luminous Vitreous Stimulative Augmenter",
+    tech = 23,
+    multipliers = new() {
+        shield = 0.7f,
+        shieldRegen = 0.6f,
+        damage = 0.67f,
+        //tracking = 0.5f,
+        resistances = 0.19f,
+        transferencePower = 0.53f,
+    }
+},
+
+new() {
+    name = "Lustrous Commination Ambit Augmenter",
+    tech = 23,
+    multipliers = new() {
+        energy = 1.8f,
+        energyUseMultiplier = 0.3f,
+        damage = 0.86f,
+        firingCooldownDivider = 0.75f,
+        range = 0.5f,
+        //radar = 0.4f,
+        critDamage = 1.1f,
+        //speed = -30.0f,
+    }
+},
+
+new() {
+    name = "Lustrous Mass Despoliation Augmenter",
+    tech = 23,
+    multipliers = new() {
+        damage = 0.8f,
+        firingCooldownDivider = 1.55f,
+        //tracking = 0.35f,
+        //speed = 0.1f,
+        //thrust = 0.2f,
+        //turning = 0.4f,
+    }
+},
+
+new() {
+    name = "Lustrous Preposterous Fusillade Augmenter",
+    tech = 23,
+    multipliers = new() {
+        energyRegen = 0.7f,
+        energyUseMultiplier = -0.35f,
+        damage = 0.2f,
+        //speed = 0.3f,
+        //radar = 0.6f,
+        hostility = 0.3f,
+        critChance = 0.18f,
+        critDamage = 0.5f,
+    }
+},
+
+new() {
+    name = "Lustrous Unalloyed Promontory Augmenter",
+    tech = 23,
+    multipliers = new() {
+        damage = 1.0f,
+        range = 0.65f,
+        //tracking = 0.57f,
+        //weight = 2.0f,
+        resistances = 0.37f,
+        critChance = 0.18f,
+    }
+},
+
+new() {
+    name = "Glamorous Crepuscularized Potentiality Augmenter",
+    tech = 23,
+    multipliers = new() {
+        shieldRegen = 0.4f,
+        energy = 0.6f,
+        energyUseMultiplier = -0.1f,
+        damage = 0.4f,
+        firingCooldownDivider = 0.5f,
+        range = 0.46f,
+        resistances = 0.28f,
+    }
+},
+
+new() {
+    name = "Glamorous Verdured Potentiality Augmenter",
+    tech = 23,
+    multipliers = new() {
+        shield = 0.4f,
+        energyRegen = 0.4f,
+        energyUseMultiplier = -0.14f,
+        damage = 0.6f,
+        firingCooldownDivider = 0.5f,
+        range = 0.47f,
+        //radar = 0.3f,
+    }
+},
+
+new() {
+    name = "Wondrous Postulant Approbation Augmenter",
+    tech = 23,
+    multipliers = new() {
+        shieldRegen = 0.48f,
+        energyRegen = 0.54f,
+        damage = 0.3f,
+        firingCooldownDivider = 0.38f,
+        //capacity = 0.13f,
+        resistances = 0.14f,
+    }
+},
+
+new() {
+    name = "Aberrant Ordnance Augmenter",
+    tech = 23,
+    multipliers = new() {
+        damage = 0.9f,
+        range = 0.6f,
+        //tracking = 1.2f,
+        critChance = 0.2f,
+        //projectileVelocity = 0.25f,
+    }
+},
+
+new() {
+    name = "Aberrant Spearhead Augmenter",
+    tech = 23,
+    multipliers = new() {
+        shield = 0.9f,
+        energyRegen = 0.5f,
+        firingCooldownDivider = 0.5f,
+        //speed = 0.3f,
+        hostility = 1.2f,
+        resistances = 0.21f,
+    }
+},
+
+new() {
+    name = "Fallen Outrider Augmenter",
+    tech = 23,
+    multipliers = new() {
+        shieldRegen = 0.5f,
+        energyRegen = 0.4f,
+        //speed = 0.5f,
+        //radar = 1.0f,
+        resistances = 0.34f,
+    }
+},
+
+new() {
+    name = "Junior Operative's Accurized Conduits Augmenter",
+    tech = 20,
+    multipliers = new() {
+        shield = 1.5f,
+        energy = 1.5f,
+        energyUseMultiplier = -0.24f,
+        damage = 0.59f,
+        firingCooldownDivider = 0.2f,
+        //thrust = 0.33f,
+        //visibility = 0.5f,
+    }
+},
+
+new() {
+    name = "Junior Operative's Cosmic Symmetry Augmenter",
+    tech = 20,
+    multipliers = new() {
+        energy = 3.0f,
+        damage = 0.33f,
+        firingCooldownDivider = 0.66f,
+        //speed = 0.33f,
+        //thrust = 0.6f,
+        //turning = 0.33f,
+        critChance = 0.02f,
+        critDamage = 0.66f,
+    }
+},
+
+new() {
+    name = "Junior Operative's Guided Harmonizer Augmenter",
+    tech = 20,
+    multipliers = new() {
+        energy = 0.8f,
+        energyRegen = 0.45f,
+        damage = 0.68f,
+        firingCooldownDivider = 0.3f,
+        range = 0.53f,
+        //capacity = 0.05f,
+    }
+},
+
+new() {
+    name = "Junior Operative's Stalking Tracker Augmenter",
+    tech = 20,
+    multipliers = new() {
+        damage = 0.76f,
+        firingCooldownDivider = -0.35f,
+        range = 0.4f,
+        //tracking = 1.2f,
+        //capacity = 0.21f,
+        //radar = 0.5f,
+        //visibility = -0.55f,
+        critChance = 0.15f,
+        //projectileVelocity = -0.2f,
+        //weaponsSlots = 1.0f,
+    }
+},
+
+new() {
+    name = "Operative's Accurized Conduits Augmenter",
+    tech = 23,
+    multipliers = new() {
+        shield = 1.5f,
+        energy = 1.5f,
+        energyUseMultiplier = -0.3f,
+        damage = 0.59f,
+        firingCooldownDivider = 0.2f,
+        //thrust = 0.33f,
+        //visibility = 0.5f,
+    }
+},
+
+new() {
+    name = "Operative's Cosmic Symmetry Augmenter",
+    tech = 23,
+    multipliers = new() {
+        energy = 3.0f,
+        damage = 0.33f,
+        firingCooldownDivider = 0.66f,
+        //speed = 0.33f,
+        //thrust = 0.6f,
+        //turning = 0.33f,
+        critChance = 0.11f,
+        critDamage = 0.66f,
+    }
+},
+
+new() {
+    name = "Operative's Guided Harmonizer Augmenter",
+    tech = 23,
+    multipliers = new() {
+        energy = 0.8f,
+        energyRegen = 0.45f,
+        damage = 0.68f,
+        firingCooldownDivider = 0.3f,
+        range = 0.7f,
+        //capacity = 0.05f,
+    }
+},
+
+new() {
+    name = "Operative's Stalking Tracker Augmenter",
+    tech = 23,
+    multipliers = new() {
+        damage = 0.76f,
+        firingCooldownDivider = -0.17f,
+        range = 0.4f,
+        //tracking = 1.2f,
+        //capacity = 0.21f,
+        //radar = 0.5f,
+        //visibility = -0.55f,
+        critChance = 0.15f,
+        //projectileVelocity = -0.2f,
+        //weaponsSlots = 1.0f,
+    }
+},
+
+new() {
+    name = "Gilded Necropolis Augmenter",
+    tech = 23,
+    multipliers = new() {
+        shield = 0.55f,
+        shieldRegen = 0.5f,
+        energy = 1.0f,
+        energyUseMultiplier = 0.15f,
+        //speed = 0.13f,
+        //turning = -0.33f,
+        //capacity = 0.1f,
+        resistances = 0.55f,
+        transferencePower = 0.45f,
+        //weaponsSlots = -2.0f,
+    }
+},
+
+new() {
+    name = "Phased Fortification Augmenter",
+    tech = 23,
+    multipliers = new() {
+        shield = -0.33f,
+        energyRegen = 0.8f,
+        energyUseMultiplier = -0.33f,
+        //speed = -0.33f,
+        //thrust = 0.6f,
+        //turning = 0.2f,
+        hostility = 0.5f,
+        resistances = 0.45f,
+        critChance = 0.17f,
+    }
+},
+
+new() {
+    name = "Redbeard's Modifications",
+    tech = 23,
+    multipliers = new() {
+        shield = 0.6f,
+        energyRegen = 0.45f,
+        energyUseMultiplier = -0.45f,
+        damage = 0.7f,
+        //tracking = 0.38f,
+        //weight = 1.0f,
+        hostility = 0.4f,
+    }
+},
+
+new() {
+    name = "Two Tongued Augmenter",
+    tech = 23,
+    multipliers = new() {
+        energyUseMultiplier = -0.25f,
+        damage = -0.1f,
+        firingCooldownDivider = 0.5f,
+        //tracking = 0.75f,
+        //capacity = 0.27f,
+        //radar = 1.0f,
+        critDamage = -0.25f,
+        //projectileVelocity = 0.75f,
+        //multifiring = 100.0f,
+    }
+},
+
         };
     }
 }

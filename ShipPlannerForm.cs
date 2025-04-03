@@ -31,6 +31,11 @@ namespace ssbot_6_cs
         private NumericUpDown nudAdditionalElec;
         private NumericUpDown nudAdditionalDPSStat;
 
+        ComboBox cbShipSelect, cbWeaponSelect, cbShieldSelect, cbEnergySelect, cbEngineSelect;
+        ComboBox cbCapacitorSelect, cbChargerSelect, cbRadarSelect, cbCloakSelect;
+        ComboBox cbAug1Select, cbAug2Select, cbAug3Select, cbAug4Select;
+        Button btnBuildShip;
+
         private Button generateButton;
         private TextBox outputBox;
         private Label progressLabel;
@@ -55,7 +60,7 @@ namespace ssbot_6_cs
             this.Font = new Font("Segoe UI", 10);
             this.FormBorderStyle = FormBorderStyle.FixedDialog;
             this.MaximizeBox = false;
-            this.Size = new Size(800, 1200);
+            this.Size = new Size(1200, 1200);
 
             // Define margins and column positions.
             int leftMargin = 20;      // left column margin for tech range stuff
@@ -291,7 +296,216 @@ namespace ssbot_6_cs
                 ForeColor = Color.Lime
             };
             this.Controls.Add(outputBox);
+
+
+            // ----------------------------
+            // RIGHT OF CONSOLE: Manual Item Selection
+            // ----------------------------
+            int selectionX = outputBox.Right + 40;  // Gap between console and this panel
+            int selectionY = 20;
+            int dropdownWidth = 180;
+            int labelWidth = 100;
+            int controlHeight = 25;
+
+            void CreateSearchableCombo(string label, ref int y, out ComboBox comboBox, string[] items)
+            {
+                Label lbl = new Label
+                {
+                    Text = label,
+                    Location = new Point(selectionX, y),
+                    ForeColor = Color.Cyan,
+                    AutoSize = true
+                };
+                comboBox = new ComboBox
+                {
+                    Location = new Point(selectionX + labelWidth, y - 2),
+                    Width = dropdownWidth,
+                    DropDownStyle = ComboBoxStyle.DropDown,
+                    AutoCompleteMode = AutoCompleteMode.SuggestAppend,
+                    AutoCompleteSource = AutoCompleteSource.ListItems,
+                    BackColor = Color.FromArgb(40, 40, 40),
+                    ForeColor = Color.White
+                };
+                comboBox.Items.AddRange(items);
+                this.Controls.Add(lbl);
+                this.Controls.Add(comboBox);
+                y += controlHeight + 10;
+            }
+
+            // Dropdowns for each item type
+            CreateSearchableCombo("Ship:", ref selectionY, out cbShipSelect, ItemDatabase.ships.Select(s => s.name).ToArray());
+            CreateSearchableCombo("Weapon:", ref selectionY, out cbWeaponSelect, ItemDatabase.weapons.Select(w => w.name).ToArray());
+            CreateSearchableCombo("Shield:", ref selectionY, out cbShieldSelect, ItemDatabase.shields.Select(s => s.name).ToArray());
+            CreateSearchableCombo("Energy:", ref selectionY, out cbEnergySelect, ItemDatabase.energies.Select(e => e.name).ToArray());
+            CreateSearchableCombo("Engine:", ref selectionY, out cbEngineSelect, ItemDatabase.engines.Select(e => e.name).ToArray());
+            CreateSearchableCombo("Capacitor:", ref selectionY, out cbCapacitorSelect, ItemDatabase.capacitors.Select(c => c.name).ToArray());
+            CreateSearchableCombo("Charger:", ref selectionY, out cbChargerSelect, ItemDatabase.shieldchargers.Select(c => c.name).ToArray());
+            CreateSearchableCombo("Radar:", ref selectionY, out cbRadarSelect, ItemDatabase.radars.Select(r => r.name).ToArray());
+            CreateSearchableCombo("Cloak:", ref selectionY, out cbCloakSelect, ItemDatabase.cloaks.Select(c => c.name).ToArray());
+            CreateSearchableCombo("Augmenter 1:", ref selectionY, out cbAug1Select, ItemDatabase.augmenters.Select(a => a.name).ToArray());
+            CreateSearchableCombo("Augmenter 2:", ref selectionY, out cbAug2Select, ItemDatabase.augmenters.Select(a => a.name).ToArray());
+            CreateSearchableCombo("Augmenter 3:", ref selectionY, out cbAug3Select, ItemDatabase.augmenters.Select(a => a.name).ToArray());
+            CreateSearchableCombo("Augmenter 4:", ref selectionY, out cbAug4Select, ItemDatabase.augmenters.Select(a => a.name).ToArray());
+
+            // Disable 2–4 until we know how many aug slots exist
+            cbAug2Select.Enabled = false;
+            cbAug3Select.Enabled = false;
+            cbAug4Select.Enabled = false;
+
+            // Update enabled state based on ship
+            cbShipSelect.SelectedIndexChanged += (s, e) =>
+            {
+                var shipName = cbShipSelect.SelectedItem?.ToString();
+                var ship = ItemDatabase.ships.FirstOrDefault(sh => sh.name == shipName);
+                if (ship != null)
+                {
+                    int slots = ship.augSlots; // <- adjust if your property is named differently
+
+                    cbAug1Select.Enabled = slots >= 1;
+                    cbAug2Select.Enabled = slots >= 2;
+                    cbAug3Select.Enabled = slots >= 3;
+                    cbAug4Select.Enabled = slots >= 4;
+                }
+                else
+                {
+                    cbAug1Select.Enabled = cbAug2Select.Enabled = cbAug3Select.Enabled = cbAug4Select.Enabled = false;
+                }
+            };
+
+            // Build button
+            btnBuildShip = new Button()
+            {
+                Text = "Build Ship",
+                Location = new Point(selectionX + 20, selectionY + 10),
+                Width = 120,
+                Height = 35,
+                BackColor = Color.FromArgb(50, 50, 50),
+                ForeColor = Color.Lime,
+                FlatStyle = FlatStyle.Flat
+            };
+            btnBuildShip.FlatAppearance.BorderColor = Color.Lime;
+            btnBuildShip.FlatAppearance.BorderSize = 1;
+
+            btnBuildShip.Click += (sender, e) =>
+            {
+                string shipName = cbShipSelect.SelectedItem?.ToString();
+                string weaponName = cbWeaponSelect.SelectedItem?.ToString();
+                string shieldName = cbShieldSelect.SelectedItem?.ToString();
+                string energyName = cbEnergySelect.SelectedItem?.ToString();
+                string engineName = cbEngineSelect.SelectedItem?.ToString();
+                string capacitorName = cbCapacitorSelect.SelectedItem?.ToString();
+                string chargerName = cbChargerSelect.SelectedItem?.ToString();
+                string radarName = cbRadarSelect.SelectedItem?.ToString();
+                string cloakName = cbCloakSelect.SelectedItem?.ToString();
+                string aug1 = cbAug1Select.SelectedItem?.ToString();
+                string aug2 = cbAug2Select.SelectedItem?.ToString();
+                string aug3 = cbAug3Select.SelectedItem?.ToString();
+                string aug4 = cbAug4Select.SelectedItem?.ToString();
+
+                // Lookup items
+                var ship = ItemDatabase.ships.FirstOrDefault(x => x.name == shipName);
+                var weapon = ItemDatabase.weapons.FirstOrDefault(x => x.name == weaponName);
+                var shield = ItemDatabase.shields.FirstOrDefault(x => x.name == shieldName);
+                var energy = ItemDatabase.energies.FirstOrDefault(x => x.name == energyName);
+                var engine = ItemDatabase.engines.FirstOrDefault(x => x.name == engineName);
+                var capacitor = ItemDatabase.capacitors.FirstOrDefault(x => x.name == capacitorName);
+                var charger = ItemDatabase.shieldchargers.FirstOrDefault(x => x.name == chargerName);
+                var radar = ItemDatabase.radars.FirstOrDefault(x => x.name == radarName);
+                var cloak = ItemDatabase.cloaks.FirstOrDefault(x => x.name == cloakName);
+                var aug1Item = ItemDatabase.augmenters.FirstOrDefault(x => x.name == aug1);
+                var aug2Item = ItemDatabase.augmenters.FirstOrDefault(x => x.name == aug2);
+                var aug3Item = ItemDatabase.augmenters.FirstOrDefault(x => x.name == aug3);
+                var aug4Item = ItemDatabase.augmenters.FirstOrDefault(x => x.name == aug4);
+
+                if (ship == null)
+                {
+                    MessageBox.Show("Please select a valid ship.");
+                    return;
+                }
+
+                // Build the planner and input weapon
+                ShipPlanner planner = new ShipPlanner();
+                if (weapon != null)
+                    planner.inputWeapons.Add(weapon);
+
+                planner.additionalDPSStat = (float)nudAdditionalDPSStat.Value;
+                planner.additionalElec = (float)nudAdditionalElec.Value;
+                planner.minElecRegen = (float)nudMinElecRegen.Value;
+                planner.minWeaponSustainability = (float)nudMinWeaponSustainability.Value;
+                planner.scoreValue_shield = (float)nudScoreShield.Value;
+                planner.scoreValue_shieldRegen = (float)nudScoreShieldRegen.Value;
+                planner.scoreValue_dps = (float)nudScoreDPS.Value;
+                planner.scoreValue_sustainableDps = (float)nudScoreSustainableDPS.Value;
+                planner.scoreValue_resist = (float)nudScoreResist.Value;
+                planner.scoreValue_elec = (float)nudScoreElec.Value;
+                planner.scoreValue_hostility = (float)nudScoreHostility.Value;
+                planner.scoreValue_energy = (float)nudScoreEnergy.Value;
+                planner.scoreValue_range = (float)nudScoreRange.Value;
+                planner.scoreValue_critChance = (float)nudScoreCritChance.Value;
+                planner.scoreValue_critDamage = (float)nudScoreCritDamage.Value;
+
+                // Create and fill the build
+                var build = new ShipPlanner.Build
+                {
+                    ship = ship,
+                    shield = shield,
+                    energy = energy,
+                    engine = engine,
+                    capacitor = capacitor,
+                    charger = charger,
+                    radar = radar,
+                    cloak = cloak,
+                    augmenter1 = aug1Item,
+                    augmenter2 = aug2Item,
+                    augmenter3 = aug3Item,
+                    augmenter4 = aug4Item
+                };
+
+                build.SumMultipliers();
+                build.CalculateStats(planner);
+                build.score = build.GetBuildScore(planner);
+
+                // Output results
+                outputBox.AppendText("=== Manual Build ===\r\n");
+                outputBox.AppendText($"Ship: {shipName ?? "None"}\r\n");
+                outputBox.AppendText($"Weapon: {weaponName ?? "None"}\r\n");
+                outputBox.AppendText($"Shield: {shieldName ?? "None"}\r\n");
+                outputBox.AppendText($"Energy: {energyName ?? "None"}\r\n");
+                outputBox.AppendText($"Engine: {engineName ?? "None"}\r\n");
+                outputBox.AppendText($"Capacitor: {capacitorName ?? "None"}\r\n");
+                outputBox.AppendText($"Charger: {chargerName ?? "None"}\r\n");
+                outputBox.AppendText($"Radar: {radarName ?? "None"}\r\n");
+                outputBox.AppendText($"Cloak: {cloakName ?? "None"}\r\n");
+                outputBox.AppendText($"Augmenter 1: {aug1 ?? "None"}\r\n");
+                outputBox.AppendText($"Augmenter 2: {aug2 ?? "None"}\r\n");
+                outputBox.AppendText($"Augmenter 3: {aug3 ?? "None"}\r\n");
+                outputBox.AppendText($"Augmenter 4: {aug4 ?? "None"}\r\n");
+
+                outputBox.AppendText($"\r\n== Calculated Stats ==\r\n");
+                outputBox.AppendText($"Shield: {build.stats.shield:F2}\r\n");
+                outputBox.AppendText($"Shield Regen: {build.stats.shieldRegen:F2}\r\n");
+                outputBox.AppendText($"Energy: {build.stats.energy:F2}\r\n");
+                outputBox.AppendText($"Energy Regen: {build.stats.energyRegen:F2}\r\n");
+                outputBox.AppendText($"Passive Drain: {build.stats.passiveEnergyDrain:F2}\r\n");
+                outputBox.AppendText($"DPS: {build.stats.dps:F2}\r\n");
+                outputBox.AppendText($"Sust. DPS: {build.stats.sustainableDps:F5}\r\n");
+                outputBox.AppendText($"Crit Chance: {build.stats.critChance:P2}\r\n");
+                outputBox.AppendText($"Crit Damage: {build.stats.critDamage:F2}\r\n");
+                outputBox.AppendText($"Hostility: {build.stats.hostility:F2}\r\n");
+                outputBox.AppendText($"Resistances: {build.stats.resistances:F2}\r\n");
+                outputBox.AppendText($"Score: {build.score:F2}\r\n\r\n");
+            };
+
+            this.Controls.Add(btnBuildShip);
+
+
         }
+
+
+
+
+
+
 
         // Updated CreateTechRangeRow helper that accepts a left margin to position controls in the left column.
         private void CreateTechRangeRow(string itemLabel, ref int rowY, out NumericUpDown minControl, out NumericUpDown maxControl, int leftMargin)
@@ -360,6 +574,7 @@ namespace ssbot_6_cs
 
             outputBox.Text = "Generating builds... please wait...";
             progressLabel.Text = "Progress: Starting build generation...";
+
 
             // Create and initialize the planner using UI values.
             // (Note: these fields come from the ShipPlanner SETUP region.)

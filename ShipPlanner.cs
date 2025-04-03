@@ -253,6 +253,10 @@ namespace ssbot_6_cs {
                 total += stats.sustainableDps * plannerSettings.scoreValue_sustainableDps;
                 total += stats.resistances * plannerSettings.scoreValue_resist;
                 total += stats.energyRegen * plannerSettings.scoreValue_elec;
+                total += stats.critChance * plannerSettings.scoreValue_critChance;
+                total += stats.critDamage * plannerSettings.scoreValue_critDamage;
+                total += stats.hostility * plannerSettings.scoreValue_hostility;
+                total += stats.energy * plannerSettings.scoreValue_energy;
                 return total;
             }
             public bool IsAcceptableBuild(ShipPlanner plannerSettings) {
