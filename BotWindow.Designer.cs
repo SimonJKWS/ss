@@ -37,6 +37,7 @@ namespace ssbot_6_cs
         private Button OpenAltsButton;
         private Button SetAIAllButton;
         private Button UseSuperitemButton;
+        private Button OpenShipPlannerButton;
         private Button QuickSetCombatAIButton;
         private Button QuickSetAssistButton;
         private Button AllowLootingButton;
@@ -180,6 +181,7 @@ namespace ssbot_6_cs
             ConsoleLabel = new Label();
             botStatusPanel = new Panel();
             MainTabPanel = new Panel();
+            OpenShipPlannerButton = new Button();
             RenderModeLabel = new Label();
             TasksTabPanel = new Panel();
             tabControlUI = new TabControl();
@@ -967,6 +969,7 @@ namespace ssbot_6_cs
             // MainTabPanel
             // 
             MainTabPanel.BackColor = Color.FromArgb(50, 50, 50);
+            MainTabPanel.Controls.Add(OpenShipPlannerButton);
             MainTabPanel.Controls.Add(RenderModeLabel);
             MainTabPanel.Controls.Add(AddBotInstanceButton);
             MainTabPanel.Controls.Add(renderModeComboBox);
@@ -989,6 +992,19 @@ namespace ssbot_6_cs
             MainTabPanel.Name = "MainTabPanel";
             MainTabPanel.Size = new Size(370, 496);
             MainTabPanel.TabIndex = 0;
+            // 
+            // OpenShipPlannerButton
+            // 
+            OpenShipPlannerButton.BackColor = Color.FromArgb(70, 70, 70);
+            OpenShipPlannerButton.FlatStyle = FlatStyle.Flat;
+            OpenShipPlannerButton.ForeColor = Color.White;
+            OpenShipPlannerButton.Location = new Point(10, 336);
+            OpenShipPlannerButton.Name = "OpenShipPlannerButton";
+            OpenShipPlannerButton.Size = new Size(150, 25);
+            OpenShipPlannerButton.TabIndex = 99;
+            OpenShipPlannerButton.Text = "Ship Planner";
+            OpenShipPlannerButton.UseVisualStyleBackColor = false;
+            OpenShipPlannerButton.Click += OpenShipPlannerButton_Click;
             // 
             // RenderModeLabel
             // 

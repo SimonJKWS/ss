@@ -271,7 +271,8 @@ namespace ssbot_6_cs {
 
             public Weapon(string name, int tech, int size,  float damage, float rateOfFire, float range, float electricity) {
                 this.name = name;
-
+                this.tech = tech;
+                this.size = size;
                 this.damage = damage;
                 this.firingCooldown = rateOfFire;
                 this.range = range;
@@ -11276,7 +11277,7 @@ new Shield() {
     tech = 0,
     size = 18,
     bank = 780,
-    regen = 107.5,
+    //regen = 107.5,
     multipliers = new() {
         damage = 0.2f,
     }
@@ -11287,7 +11288,7 @@ new Energy() {
     tech = 0,
     size = 10,
     bank = 1500,
-    regen = 75.0,
+    //regen = 75.0,
     multipliers = new() {
         shield = 0.1f,
         shieldRegen = 0.1f,
@@ -11299,7 +11300,7 @@ new Energy() {
     tech = 0,
     size = 10,
     bank = 500,
-    regen = 125.0,
+    //regen = 125.0,
     multipliers = new() {
         energyUseMultiplier = -0.2f,
     }
@@ -11310,7 +11311,7 @@ new Energy() {
     tech = 0,
     size = 9,
     bank = 525,
-    regen = 130.83,
+    //regen = 130.83,
     multipliers = new() {
         energyUseMultiplier = -0.2f,
     }
@@ -11321,7 +11322,7 @@ new Energy() {
     tech = 0,
     size = 6,
     bank = 610,
-    regen = 83.33,
+    //regen = 83.33,
     multipliers = new() {
         shield = 0.1f,
         shieldRegen = 0.1f,
@@ -11333,7 +11334,7 @@ new Energy() {
     tech = 0,
     size = 5,
     bank = 640,
-    regen = 87.5,
+    //regen = 87.5,
     multipliers = new() {
         shield = 0.1f,
         shieldRegen = 0.1f,
@@ -11345,7 +11346,7 @@ new Energy() {
     tech = 0,
     size = 40,
     bank = 625,
-    regen = 155.83,
+    //regen = 155.83,
     multipliers = new() {
         energyUseMultiplier = -0.2f,
     }
@@ -11356,7 +11357,7 @@ new Energy() {
     tech = 0,
     size = 5,
     bank = 450,
-    regen = 112.5,
+    //regen = 112.5,
     multipliers = new() {
         energyUseMultiplier = -0.2f,
     }
@@ -11367,7 +11368,7 @@ new Energy() {
     tech = 0,
     size = 3,
     bank = 425,
-    regen = 105.83,
+    //regen = 105.83,
     multipliers = new() {
         energyUseMultiplier = -0.2f,
     }
@@ -11378,7 +11379,7 @@ new Energy() {
     tech = 0,
     size = 20,
     bank = 575,
-    regen = 143.33,
+    //regen = 143.33,
     multipliers = new() {
         energyUseMultiplier = -0.2f,
     }
@@ -11389,7 +11390,7 @@ new Energy() {
     tech = 0,
     size = 59,
     bank = 1200,
-    regen = 192.5,
+    //regen = 192.5,
     multipliers = new() {
         firingCooldownDivider = 0.3f,
     }
@@ -11400,7 +11401,7 @@ new Energy() {
     tech = 0,
     size = 19,
     bank = 1100,
-    regen = 154.16,
+    //regen = 154.16,
     multipliers = new() {
         firingCooldownDivider = 0.4f,
     }
@@ -11411,7 +11412,7 @@ new Energy() {
     tech = 0,
     size = 10,
     bank = 980,
-    regen = 134.16,
+    //regen = 134.16,
     multipliers = new() {
         firingCooldownDivider = 0.2f,
     }
@@ -11422,7 +11423,7 @@ new Energy() {
     tech = 1,
     size = 7,
     bank = 630,
-    regen = 128.33,
+    //regen = 128.33,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -11433,7 +11434,7 @@ new Energy() {
     tech = 1,
     size = 6,
     bank = 661,
-    regen = 134.16,
+    //regen = 134.16,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -11444,7 +11445,7 @@ new Energy() {
     tech = 1,
     size = 36,
     bank = 1212,
-    regen = 138.33,
+    //regen = 138.33,
     multipliers = new() {
         shieldRegen = 0.2f,
         energyUseMultiplier = -0.2f,
@@ -11456,7 +11457,7 @@ new Energy() {
     tech = 1,
     size = 9,
     bank = 970,
-    regen = 110.83,
+    //regen = 110.83,
     multipliers = new() {
         shieldRegen = 0.2f,
         energyUseMultiplier = -0.2f,
@@ -11468,7 +11469,7 @@ new Energy() {
     tech = 1,
     size = 8,
     bank = 1018,
-    regen = 115.83,
+    //regen = 115.83,
     multipliers = new() {
         shieldRegen = 0.2f,
         energyUseMultiplier = -0.2f,
@@ -11480,7 +11481,7 @@ new Energy() {
     tech = 1,
     size = 68,
     bank = 2800,
-    regen = 76.66,
+    //regen = 76.66,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -11491,7 +11492,7 @@ new Energy() {
     tech = 1,
     size = 61,
     bank = 2940,
-    regen = 80.0,
+    //regen = 80.0,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -11502,7 +11503,7 @@ new Energy() {
     tech = 1,
     size = 5,
     bank = 873,
-    regen = 99.16,
+    //regen = 99.16,
     multipliers = new() {
         shieldRegen = 0.2f,
         energyUseMultiplier = -0.2f,
@@ -11514,7 +11515,7 @@ new Energy() {
     tech = 1,
     size = 34,
     bank = 3200,
-    regen = 159.16,
+    //regen = 159.16,
     multipliers = new() {
         energyUseMultiplier = -0.05f,
         range = 0.1f,
@@ -11526,7 +11527,7 @@ new Energy() {
     tech = 1,
     size = 20,
     bank = 2900,
-    regen = 142.5,
+    //regen = 142.5,
     multipliers = new() {
         energyUseMultiplier = -0.05f,
         range = 0.2f,
@@ -11538,7 +11539,7 @@ new Energy() {
     tech = 1,
     size = 21,
     bank = 3000,
-    regen = 145.83,
+    //regen = 145.83,
     multipliers = new() {
         energyUseMultiplier = -0.05f,
         range = 0.1f,
@@ -11550,7 +11551,7 @@ new Energy() {
     tech = 1,
     size = 2,
     bank = 824,
-    regen = 94.16,
+    //regen = 94.16,
     multipliers = new() {
         shieldRegen = 0.2f,
         energyUseMultiplier = -0.2f,
@@ -11562,7 +11563,7 @@ new Energy() {
     tech = 1,
     size = 18,
     bank = 1115,
-    regen = 126.66,
+    //regen = 126.66,
     multipliers = new() {
         shieldRegen = 0.2f,
         energyUseMultiplier = -0.2f,
@@ -11574,7 +11575,7 @@ new Energy() {
     tech = 2,
     size = 25,
     bank = 1700,
-    regen = 168.33,
+    //regen = 168.33,
     multipliers = new() {
         shield = 0.3f,
         firingCooldownDivider = 0.3f,
@@ -11586,7 +11587,7 @@ new Energy() {
     tech = 2,
     size = 23,
     bank = 1700,
-    regen = 168.33,
+    //regen = 168.33,
     multipliers = new() {
         energyUseMultiplier = -0.1f,
         range = 0.1f,
@@ -11598,7 +11599,7 @@ new Energy() {
     tech = 2,
     size = 10,
     bank = 1200,
-    regen = 203.33,
+    //regen = 203.33,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -11609,7 +11610,7 @@ new Energy() {
     tech = 2,
     size = 14,
     bank = 1300,
-    regen = 230.0,
+    //regen = 230.0,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -11620,7 +11621,7 @@ new Energy() {
     tech = 2,
     size = 15,
     bank = 1300,
-    regen = 256.66,
+    //regen = 256.66,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -11631,7 +11632,7 @@ new Energy() {
     tech = 2,
     size = 19,
     bank = 1400,
-    regen = 137.5,
+    //regen = 137.5,
     multipliers = new() {
         range = 0.4f,
     }
@@ -11642,7 +11643,7 @@ new Energy() {
     tech = 2,
     size = 17,
     bank = 1470,
-    regen = 144.16,
+    //regen = 144.16,
     multipliers = new() {
         range = 0.4f,
     }
@@ -11653,7 +11654,7 @@ new Energy() {
     tech = 2,
     size = 76,
     bank = 1750,
-    regen = 171.66,
+    //regen = 171.66,
     multipliers = new() {
         range = 0.4f,
     }
@@ -11664,7 +11665,7 @@ new Energy() {
     tech = 2,
     size = 23,
     bank = 1400,
-    regen = 246.66,
+    //regen = 246.66,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -11675,7 +11676,7 @@ new Energy() {
     tech = 2,
     size = 10,
     bank = 1260,
-    regen = 123.33,
+    //regen = 123.33,
     multipliers = new() {
         range = 0.4f,
     }
@@ -11686,7 +11687,7 @@ new Energy() {
     tech = 2,
     size = 5,
     bank = 1190,
-    regen = 116.66,
+    //regen = 116.66,
     multipliers = new() {
         range = 0.4f,
     }
@@ -11697,7 +11698,7 @@ new Energy() {
     tech = 2,
     size = 38,
     bank = 1609,
-    regen = 157.5,
+    //regen = 157.5,
     multipliers = new() {
         range = 0.4f,
     }
@@ -11708,7 +11709,7 @@ new Energy() {
     tech = 2,
     size = 10,
     bank = 1500,
-    regen = 144.16,
+    //regen = 144.16,
     multipliers = new() {
         damage = 0.1f,
     }
@@ -11719,7 +11720,7 @@ new Energy() {
     tech = 3,
     size = 6,
     bank = 1300,
-    regen = 200.0,
+    //regen = 200.0,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -11730,7 +11731,7 @@ new Energy() {
     tech = 3,
     size = 16,
     bank = 1600,
-    regen = 241.66,
+    //regen = 241.66,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -11741,7 +11742,7 @@ new Energy() {
     tech = 3,
     size = 17,
     bank = 1700,
-    regen = 260.0,
+    //regen = 260.0,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -11752,7 +11753,7 @@ new Energy() {
     tech = 3,
     size = 19,
     bank = 1700,
-    regen = 290.83,
+    //regen = 290.83,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -11763,7 +11764,7 @@ new Energy() {
     tech = 3,
     size = 92,
     bank = 4125,
-    regen = 151.66,
+    //regen = 151.66,
     multipliers = new() {
         damage = 0.15f,
     }
@@ -11774,7 +11775,7 @@ new Energy() {
     tech = 3,
     size = 30,
     bank = 2300,
-    regen = 202.5,
+    //regen = 202.5,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -11785,7 +11786,7 @@ new Energy() {
     tech = 3,
     size = 23,
     bank = 3300,
-    regen = 121.66,
+    //regen = 121.66,
     multipliers = new() {
         damage = 0.15f,
     }
@@ -11796,7 +11797,7 @@ new Energy() {
     tech = 3,
     size = 21,
     bank = 3465,
-    regen = 127.5,
+    //regen = 127.5,
     multipliers = new() {
         damage = 0.15f,
     }
@@ -11807,7 +11808,7 @@ new Energy() {
     tech = 3,
     size = 12,
     bank = 2970,
-    regen = 109.16,
+    //regen = 109.16,
     multipliers = new() {
         damage = 0.15f,
     }
@@ -11818,7 +11819,7 @@ new Energy() {
     tech = 3,
     size = 6,
     bank = 2805,
-    regen = 103.33,
+    //regen = 103.33,
     multipliers = new() {
         damage = 0.15f,
     }
@@ -11829,7 +11830,7 @@ new Energy() {
     tech = 3,
     size = 58,
     bank = 5600,
-    regen = 30.83,
+    //regen = 30.83,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -11840,7 +11841,7 @@ new Energy() {
     tech = 3,
     size = 52,
     bank = 5880,
-    regen = 31.66,
+    //regen = 31.66,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -11851,7 +11852,7 @@ new Energy() {
     tech = 3,
     size = 46,
     bank = 3794,
-    regen = 139.16,
+    //regen = 139.16,
     multipliers = new() {
         damage = 0.15f,
     }
@@ -11862,7 +11863,7 @@ new Energy() {
     tech = 3,
     size = 35,
     bank = 1700,
-    regen = 260.83,
+    //regen = 260.83,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -11873,7 +11874,7 @@ new Energy() {
     tech = 3,
     size = 14,
     bank = 1400,
-    regen = 205.83,
+    //regen = 205.83,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -11884,7 +11885,7 @@ new Energy() {
     tech = 3,
     size = 23,
     bank = 2600,
-    regen = 242.5,
+    //regen = 242.5,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -11895,7 +11896,7 @@ new Energy() {
     tech = 3,
     size = 20,
     bank = 2400,
-    regen = 210.0,
+    //regen = 210.0,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -11906,7 +11907,7 @@ new Energy() {
     tech = 3,
     size = 20,
     bank = 2400,
-    regen = 200.83,
+    //regen = 200.83,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -11917,7 +11918,7 @@ new Energy() {
     tech = 3,
     size = 8,
     bank = 1100,
-    regen = 163.33,
+    //regen = 163.33,
     multipliers = new() {
         firingCooldownDivider = 0.05f,
     }
@@ -11928,7 +11929,7 @@ new Energy() {
     tech = 4,
     size = 27,
     bank = 1900,
-    regen = 255.0,
+    //regen = 255.0,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -11939,7 +11940,7 @@ new Energy() {
     tech = 4,
     size = 17,
     bank = 2100,
-    regen = 155.83,
+    //regen = 155.83,
     multipliers = new() {
         shield = 0.25f,
     }
@@ -11950,7 +11951,7 @@ new Energy() {
     tech = 4,
     size = 15,
     bank = 2205,
-    regen = 163.33,
+    //regen = 163.33,
     multipliers = new() {
         shield = 0.25f,
     }
@@ -11961,7 +11962,7 @@ new Energy() {
     tech = 4,
     size = 68,
     bank = 2625,
-    regen = 194.16,
+    //regen = 194.16,
     multipliers = new() {
         shield = 0.25f,
     }
@@ -11972,7 +11973,7 @@ new Energy() {
     tech = 4,
     size = 80,
     bank = 3125,
-    regen = 235.0,
+    //regen = 235.0,
     multipliers = new() {
         energyUseMultiplier = -0.2f,
     }
@@ -11983,7 +11984,7 @@ new Energy() {
     tech = 4,
     size = 34,
     bank = 2415,
-    regen = 179.16,
+    //regen = 179.16,
     multipliers = new() {
         shield = 0.25f,
     }
@@ -11994,7 +11995,7 @@ new Energy() {
     tech = 4,
     size = 40,
     bank = 2875,
-    regen = 215.83,
+    //regen = 215.83,
     multipliers = new() {
         energyUseMultiplier = -0.2f,
     }
@@ -12005,7 +12006,7 @@ new Energy() {
     tech = 4,
     size = 20,
     bank = 2500,
-    regen = 188.33,
+    //regen = 188.33,
     multipliers = new() {
         energyUseMultiplier = -0.2f,
     }
@@ -12016,7 +12017,7 @@ new Energy() {
     tech = 4,
     size = 18,
     bank = 2625,
-    regen = 197.5,
+    //regen = 197.5,
     multipliers = new() {
         energyUseMultiplier = -0.2f,
     }
@@ -12027,7 +12028,7 @@ new Energy() {
     tech = 4,
     size = 111,
     bank = 3400,
-    regen = 260.0,
+    //regen = 260.0,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12038,7 +12039,7 @@ new Energy() {
     tech = 5,
     size = 18,
     bank = 2100,
-    regen = 252.5,
+    //regen = 252.5,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12049,7 +12050,7 @@ new Energy() {
     tech = 5,
     size = 16,
     bank = 2400,
-    regen = 282.5,
+    //regen = 282.5,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -12060,7 +12061,7 @@ new Energy() {
     tech = 5,
     size = 17,
     bank = 2400,
-    regen = 304.16,
+    //regen = 304.16,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -12071,7 +12072,7 @@ new Energy() {
     tech = 5,
     size = 18,
     bank = 2500,
-    regen = 340.0,
+    //regen = 340.0,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -12082,7 +12083,7 @@ new Energy() {
     tech = 5,
     size = 284,
     bank = 11500,
-    regen = 50.0,
+    //regen = 50.0,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12093,7 +12094,7 @@ new Energy() {
     tech = 5,
     size = 116,
     bank = 2750,
-    regen = 329.16,
+    //regen = 329.16,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12104,7 +12105,7 @@ new Energy() {
     tech = 5,
     size = 11,
     bank = 1700,
-    regen = 200.83,
+    //regen = 200.83,
     multipliers = new() {
         firingCooldownDivider = 0.06f,
     }
@@ -12115,7 +12116,7 @@ new Energy() {
     tech = 5,
     size = 40,
     bank = 3400,
-    regen = 226.66,
+    //regen = 226.66,
     multipliers = new() {
         shield = 0.1f,
         shieldRegen = 0.05f,
@@ -12128,7 +12129,7 @@ new Energy() {
     tech = 5,
     size = 36,
     bank = 8280,
-    regen = 35.83,
+    //regen = 35.83,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12139,7 +12140,7 @@ new Energy() {
     tech = 5,
     size = 15,
     bank = 1980,
-    regen = 236.66,
+    //regen = 236.66,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12150,7 +12151,7 @@ new Energy() {
     tech = 5,
     size = 21,
     bank = 3700,
-    regen = 242.5,
+    //regen = 242.5,
     multipliers = new() {
         energyUseMultiplier = -0.05f,
         range = 0.1f,
@@ -12162,7 +12163,7 @@ new Energy() {
     tech = 5,
     size = 87,
     bank = 9000,
-    regen = 294.16,
+    //regen = 294.16,
     multipliers = new() {
         energyUseMultiplier = -0.05f,
         range = 0.1f,
@@ -12174,7 +12175,7 @@ new Energy() {
     tech = 5,
     size = 31,
     bank = 4000,
-    regen = 263.33,
+    //regen = 263.33,
     multipliers = new() {
         energyUseMultiplier = -0.05f,
         range = 0.1f,
@@ -12186,7 +12187,7 @@ new Energy() {
     tech = 5,
     size = 18,
     bank = 7820,
-    regen = 33.33,
+    //regen = 33.33,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12197,7 +12198,7 @@ new Energy() {
     tech = 5,
     size = 7,
     bank = 1870,
-    regen = 223.33,
+    //regen = 223.33,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12208,7 +12209,7 @@ new Energy() {
     tech = 5,
     size = 142,
     bank = 10580,
-    regen = 45.83,
+    //regen = 45.83,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12219,7 +12220,7 @@ new Energy() {
     tech = 5,
     size = 58,
     bank = 2530,
-    regen = 302.5,
+    //regen = 302.5,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12230,7 +12231,7 @@ new Energy() {
     tech = 5,
     size = 27,
     bank = 3400,
-    regen = 225.0,
+    //regen = 225.0,
     multipliers = new() {
         damage = 0.1f,
     }
@@ -12241,7 +12242,7 @@ new Energy() {
     tech = 5,
     size = 13,
     bank = 2000,
-    regen = 236.66,
+    //regen = 236.66,
     multipliers = new() {
         energyUseMultiplier = -0.05f,
     }
@@ -12252,7 +12253,7 @@ new Energy() {
     tech = 5,
     size = 71,
     bank = 9200,
-    regen = 40.0,
+    //regen = 40.0,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12263,7 +12264,7 @@ new Energy() {
     tech = 5,
     size = 64,
     bank = 9660,
-    regen = 41.66,
+    //regen = 41.66,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12274,7 +12275,7 @@ new Energy() {
     tech = 5,
     size = 29,
     bank = 2200,
-    regen = 263.33,
+    //regen = 263.33,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12285,7 +12286,7 @@ new Energy() {
     tech = 5,
     size = 26,
     bank = 2310,
-    regen = 275.83,
+    //regen = 275.83,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12296,7 +12297,7 @@ new Energy() {
     tech = 6,
     size = 28,
     bank = 3300,
-    regen = 200.0,
+    //regen = 200.0,
     multipliers = new() {
         shield = 0.2f,
         damage = 0.2f,
@@ -12309,7 +12310,7 @@ new Energy() {
     tech = 6,
     size = 25,
     bank = 3465,
-    regen = 210.0,
+    //regen = 210.0,
     multipliers = new() {
         shield = 0.2f,
         damage = 0.2f,
@@ -12322,7 +12323,7 @@ new Energy() {
     tech = 6,
     size = 10,
     bank = 2500,
-    regen = 268.33,
+    //regen = 268.33,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12333,7 +12334,7 @@ new Energy() {
     tech = 6,
     size = 16,
     bank = 1900,
-    regen = 207.5,
+    //regen = 207.5,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12344,7 +12345,7 @@ new Energy() {
     tech = 6,
     size = 64,
     bank = 2375,
-    regen = 250.0,
+    //regen = 250.0,
     multipliers = new() {
         energyUseMultiplier = -0.25f,
     }
@@ -12355,7 +12356,7 @@ new Energy() {
     tech = 6,
     size = 16,
     bank = 1900,
-    regen = 200.0,
+    //regen = 200.0,
     multipliers = new() {
         energyUseMultiplier = -0.25f,
     }
@@ -12366,7 +12367,7 @@ new Energy() {
     tech = 6,
     size = 14,
     bank = 1995,
-    regen = 210.0,
+    //regen = 210.0,
     multipliers = new() {
         energyUseMultiplier = -0.25f,
     }
@@ -12377,7 +12378,7 @@ new Energy() {
     tech = 6,
     size = 8,
     bank = 1710,
-    regen = 180.0,
+    //regen = 180.0,
     multipliers = new() {
         energyUseMultiplier = -0.25f,
     }
@@ -12388,7 +12389,7 @@ new Energy() {
     tech = 6,
     size = 4,
     bank = 1615,
-    regen = 170.0,
+    //regen = 170.0,
     multipliers = new() {
         energyUseMultiplier = -0.25f,
     }
@@ -12399,7 +12400,7 @@ new Energy() {
     tech = 6,
     size = 32,
     bank = 2185,
-    regen = 230.0,
+    //regen = 230.0,
     multipliers = new() {
         energyUseMultiplier = -0.25f,
     }
@@ -12410,7 +12411,7 @@ new Energy() {
     tech = 6,
     size = 27,
     bank = 2800,
-    regen = 318.33,
+    //regen = 318.33,
     multipliers = new() {
         damage = 0.05f,
         firingCooldownDivider = 0.05f,
@@ -12422,7 +12423,7 @@ new Energy() {
     tech = 6,
     size = 28,
     bank = 3100,
-    regen = 377.5,
+    //regen = 377.5,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12433,7 +12434,7 @@ new Energy() {
     tech = 6,
     size = 26,
     bank = 3100,
-    regen = 334.16,
+    //regen = 334.16,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12444,7 +12445,7 @@ new Energy() {
     tech = 6,
     size = 25,
     bank = 2900,
-    regen = 317.5,
+    //regen = 317.5,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12455,7 +12456,7 @@ new Energy() {
     tech = 7,
     size = 12,
     bank = 1600,
-    regen = 240.83,
+    //regen = 240.83,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12466,7 +12467,7 @@ new Energy() {
     tech = 7,
     size = 38,
     bank = 4900,
-    regen = 266.66,
+    //regen = 266.66,
     multipliers = new() {
         damage = 0.15f,
     }
@@ -12477,7 +12478,7 @@ new Energy() {
     tech = 7,
     size = 34,
     bank = 4600,
-    regen = 254.16,
+    //regen = 254.16,
     multipliers = new() {
         shield = 0.1f,
         shieldRegen = 0.08f,
@@ -12490,7 +12491,7 @@ new Energy() {
     tech = 7,
     size = 26,
     bank = 3200,
-    regen = 314.16,
+    //regen = 314.16,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12501,7 +12502,7 @@ new Energy() {
     tech = 7,
     size = 18,
     bank = 2400,
-    regen = 355.83,
+    //regen = 355.83,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -12512,7 +12513,7 @@ new Energy() {
     tech = 7,
     size = 19,
     bank = 2500,
-    regen = 383.33,
+    //regen = 383.33,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -12523,7 +12524,7 @@ new Energy() {
     tech = 7,
     size = 30,
     bank = 2700,
-    regen = 450.83,
+    //regen = 450.83,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -12534,7 +12535,7 @@ new Energy() {
     tech = 7,
     size = 112,
     bank = 4625,
-    regen = 254.16,
+    //regen = 254.16,
     multipliers = new() {
         energyUseMultiplier = -0.1f,
         damage = 0.1f,
@@ -12546,7 +12547,7 @@ new Energy() {
     tech = 7,
     size = 24,
     bank = 3000,
-    regen = 298.33,
+    //regen = 298.33,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12557,7 +12558,7 @@ new Energy() {
     tech = 7,
     size = 14,
     bank = 3330,
-    regen = 182.5,
+    //regen = 182.5,
     multipliers = new() {
         energyUseMultiplier = -0.1f,
         damage = 0.1f,
@@ -12569,7 +12570,7 @@ new Energy() {
     tech = 7,
     size = 28,
     bank = 3700,
-    regen = 203.33,
+    //regen = 203.33,
     multipliers = new() {
         energyUseMultiplier = -0.1f,
         damage = 0.1f,
@@ -12581,7 +12582,7 @@ new Energy() {
     tech = 7,
     size = 25,
     bank = 3885,
-    regen = 213.33,
+    //regen = 213.33,
     multipliers = new() {
         energyUseMultiplier = -0.1f,
         damage = 0.1f,
@@ -12593,7 +12594,7 @@ new Energy() {
     tech = 7,
     size = 13,
     bank = 1700,
-    regen = 254.16,
+    //regen = 254.16,
     multipliers = new() {
         firingCooldownDivider = 0.07f,
     }
@@ -12604,7 +12605,7 @@ new Energy() {
     tech = 7,
     size = 7,
     bank = 3145,
-    regen = 172.5,
+    //regen = 172.5,
     multipliers = new() {
         energyUseMultiplier = -0.1f,
         damage = 0.1f,
@@ -12616,7 +12617,7 @@ new Energy() {
     tech = 7,
     size = 24,
     bank = 2900,
-    regen = 285.83,
+    //regen = 285.83,
     multipliers = new() {
         energyUseMultiplier = -0.2f,
     }
@@ -12627,7 +12628,7 @@ new Energy() {
     tech = 7,
     size = 22,
     bank = 3045,
-    regen = 300.0,
+    //regen = 300.0,
     multipliers = new() {
         energyUseMultiplier = -0.2f,
     }
@@ -12638,7 +12639,7 @@ new Energy() {
     tech = 7,
     size = 56,
     bank = 4255,
-    regen = 233.33,
+    //regen = 233.33,
     multipliers = new() {
         energyUseMultiplier = -0.1f,
         damage = 0.1f,
@@ -12650,7 +12651,7 @@ new Energy() {
     tech = 7,
     size = 17,
     bank = 2900,
-    regen = 280.0,
+    //regen = 280.0,
     multipliers = new() {
         energyUseMultiplier = -0.1f,
     }
@@ -12661,7 +12662,7 @@ new Energy() {
     tech = 7,
     size = 21,
     bank = 3900,
-    regen = 215.83,
+    //regen = 215.83,
     multipliers = new() {
         energyUseMultiplier = -0.1f,
     }
@@ -12672,7 +12673,7 @@ new Energy() {
     tech = 7,
     size = 22,
     bank = 2800,
-    regen = 275.0,
+    //regen = 275.0,
     multipliers = new() {
         shield = 0.03f,
         shieldRegen = -0.02f,
@@ -12684,7 +12685,7 @@ new Energy() {
     tech = 8,
     size = 52,
     bank = 6400,
-    regen = 334.16,
+    //regen = 334.16,
     multipliers = new() {
         damage = 0.1f,
         firingCooldownDivider = 0.1f,
@@ -12696,7 +12697,7 @@ new Energy() {
     tech = 8,
     size = 25,
     bank = 2800,
-    regen = 257.5,
+    //regen = 257.5,
     multipliers = new() {
         damage = 0.2f,
         firingCooldownDivider = 0.2f,
@@ -12708,7 +12709,7 @@ new Energy() {
     tech = 8,
     size = 20,
     bank = 2800,
-    regen = 383.33,
+    //regen = 383.33,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -12719,7 +12720,7 @@ new Energy() {
     tech = 8,
     size = 22,
     bank = 2900,
-    regen = 412.5,
+    //regen = 412.5,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -12730,7 +12731,7 @@ new Energy() {
     tech = 8,
     size = 32,
     bank = 3100,
-    regen = 470.0,
+    //regen = 470.0,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -12741,7 +12742,7 @@ new Energy() {
     tech = 8,
     size = 100,
     bank = 3500,
-    regen = 321.66,
+    //regen = 321.66,
     multipliers = new() {
         damage = 0.2f,
         firingCooldownDivider = 0.2f,
@@ -12753,7 +12754,7 @@ new Energy() {
     tech = 8,
     size = 140,
     bank = 5625,
-    regen = 281.66,
+    //regen = 281.66,
     multipliers = new() {
         damage = 0.2f,
         range = 0.25f,
@@ -12765,7 +12766,7 @@ new Energy() {
     tech = 8,
     size = 111,
     bank = 7700,
-    regen = 402.5,
+    //regen = 402.5,
     multipliers = new() {
         shield = 0.03f,
     }
@@ -12776,7 +12777,7 @@ new Energy() {
     tech = 8,
     size = 175,
     bank = 14700,
-    regen = 298.33,
+    //regen = 298.33,
     multipliers = new() {
         energyUseMultiplier = -0.2f,
     }
@@ -12787,7 +12788,7 @@ new Energy() {
     tech = 8,
     size = 28,
     bank = 3500,
-    regen = 316.66,
+    //regen = 316.66,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12798,7 +12799,7 @@ new Energy() {
     tech = 8,
     size = 13,
     bank = 2520,
-    regen = 231.66,
+    //regen = 231.66,
     multipliers = new() {
         damage = 0.2f,
         firingCooldownDivider = 0.2f,
@@ -12810,7 +12811,7 @@ new Energy() {
     tech = 8,
     size = 18,
     bank = 4050,
-    regen = 202.5,
+    //regen = 202.5,
     multipliers = new() {
         damage = 0.2f,
         range = 0.25f,
@@ -12822,7 +12823,7 @@ new Energy() {
     tech = 8,
     size = 6,
     bank = 2380,
-    regen = 218.33,
+    //regen = 218.33,
     multipliers = new() {
         damage = 0.2f,
         firingCooldownDivider = 0.2f,
@@ -12834,7 +12835,7 @@ new Energy() {
     tech = 8,
     size = 9,
     bank = 3825,
-    regen = 191.66,
+    //regen = 191.66,
     multipliers = new() {
         damage = 0.2f,
         range = 0.25f,
@@ -12846,7 +12847,7 @@ new Energy() {
     tech = 8,
     size = 50,
     bank = 3219,
-    regen = 295.83,
+    //regen = 295.83,
     multipliers = new() {
         damage = 0.2f,
         firingCooldownDivider = 0.2f,
@@ -12858,7 +12859,7 @@ new Energy() {
     tech = 8,
     size = 70,
     bank = 5175,
-    regen = 259.16,
+    //regen = 259.16,
     multipliers = new() {
         damage = 0.2f,
         range = 0.25f,
@@ -12870,7 +12871,7 @@ new Energy() {
     tech = 8,
     size = 34,
     bank = 4300,
-    regen = 389.16,
+    //regen = 389.16,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12881,7 +12882,7 @@ new Energy() {
     tech = 8,
     size = 15,
     bank = 2200,
-    regen = 296.66,
+    //regen = 296.66,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12892,7 +12893,7 @@ new Energy() {
     tech = 8,
     size = 35,
     bank = 4500,
-    regen = 225.83,
+    //regen = 225.83,
     multipliers = new() {
         damage = 0.2f,
         range = 0.25f,
@@ -12904,7 +12905,7 @@ new Energy() {
     tech = 8,
     size = 32,
     bank = 4725,
-    regen = 236.66,
+    //regen = 236.66,
     multipliers = new() {
         damage = 0.2f,
         range = 0.25f,
@@ -12916,7 +12917,7 @@ new Energy() {
     tech = 9,
     size = 13,
     bank = 2900,
-    regen = 357.5,
+    //regen = 357.5,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -12927,7 +12928,7 @@ new Energy() {
     tech = 9,
     size = 24,
     bank = 2500,
-    regen = 309.16,
+    //regen = 309.16,
     multipliers = new() {
         shieldRegen = 0.3f,
         damage = 0.1f,
@@ -12939,7 +12940,7 @@ new Energy() {
     tech = 9,
     size = 22,
     bank = 2625,
-    regen = 324.16,
+    //regen = 324.16,
     multipliers = new() {
         shieldRegen = 0.3f,
         damage = 0.1f,
@@ -12951,7 +12952,7 @@ new Energy() {
     tech = 9,
     size = 40,
     bank = 5500,
-    regen = 255.83,
+    //regen = 255.83,
     multipliers = new() {
         shield = 0.3f,
         shieldRegen = 0.3f,
@@ -12963,7 +12964,7 @@ new Energy() {
     tech = 9,
     size = 53,
     bank = 7200,
-    regen = 336.66,
+    //regen = 336.66,
     multipliers = new() {
         energyUseMultiplier = -0.05f,
         damage = 0.1f,
@@ -12976,7 +12977,7 @@ new Energy() {
     tech = 9,
     size = 84,
     bank = 8000,
-    regen = 374.16,
+    //regen = 374.16,
     multipliers = new() {
         energyUseMultiplier = -0.05f,
         range = 0.1f,
@@ -12988,7 +12989,7 @@ new Energy() {
     tech = 9,
     size = 94,
     bank = 8600,
-    regen = 450.83,
+    //regen = 450.83,
     multipliers = new() {
         energyUseMultiplier = -0.05f,
         range = 0.1f,
@@ -13000,7 +13001,7 @@ new Energy() {
     tech = 9,
     size = 30,
     bank = 3900,
-    regen = 323.33,
+    //regen = 323.33,
     multipliers = new() {
         energyUseMultiplier = -0.25f,
     }
@@ -13011,7 +13012,7 @@ new Energy() {
     tech = 9,
     size = 25,
     bank = 3400,
-    regen = 479.16,
+    //regen = 479.16,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13022,7 +13023,7 @@ new Energy() {
     tech = 9,
     size = 22,
     bank = 3300,
-    regen = 410.83,
+    //regen = 410.83,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13033,7 +13034,7 @@ new Energy() {
     tech = 9,
     size = 22,
     bank = 3200,
-    regen = 402.5,
+    //regen = 402.5,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13044,7 +13045,7 @@ new Energy() {
     tech = 9,
     size = 18,
     bank = 2700,
-    regen = 335.0,
+    //regen = 335.0,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13055,7 +13056,7 @@ new Energy() {
     tech = 10,
     size = 56,
     bank = 7600,
-    regen = 327.5,
+    //regen = 327.5,
     multipliers = new() {
         damage = 0.2f,
     }
@@ -13066,7 +13067,7 @@ new Energy() {
     tech = 10,
     size = 24,
     bank = 4400,
-    regen = 344.16,
+    //regen = 344.16,
     multipliers = new() {
         energyUseMultiplier = -0.15f,
     }
@@ -13077,7 +13078,7 @@ new Energy() {
     tech = 10,
     size = 30,
     bank = 4100,
-    regen = 320.83,
+    //regen = 320.83,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13088,7 +13089,7 @@ new Energy() {
     tech = 10,
     size = 23,
     bank = 3400,
-    regen = 399.16,
+    //regen = 399.16,
     multipliers = new() {
         firingCooldownDivider = 0.2f,
     }
@@ -13099,7 +13100,7 @@ new Energy() {
     tech = 10,
     size = 37,
     bank = 5000,
-    regen = 385.83,
+    //regen = 385.83,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13110,7 +13111,7 @@ new Energy() {
     tech = 10,
     size = 69,
     bank = 6600,
-    regen = 285.83,
+    //regen = 285.83,
     multipliers = new() {
         energyUseMultiplier = -0.25f,
     }
@@ -13121,7 +13122,7 @@ new Energy() {
     tech = 10,
     size = 62,
     bank = 6930,
-    regen = 300.0,
+    //regen = 300.0,
     multipliers = new() {
         energyUseMultiplier = -0.25f,
     }
@@ -13132,7 +13133,7 @@ new Energy() {
     tech = 10,
     size = 276,
     bank = 8250,
-    regen = 356.66,
+    //regen = 356.66,
     multipliers = new() {
         energyUseMultiplier = -0.25f,
     }
@@ -13143,7 +13144,7 @@ new Energy() {
     tech = 10,
     size = 6,
     bank = 2600,
-    regen = 296.66,
+    //regen = 296.66,
     multipliers = new() {
         damage = 0.2f,
         firingCooldownDivider = 0.2f,
@@ -13156,7 +13157,7 @@ new Energy() {
     tech = 10,
     size = 35,
     bank = 5940,
-    regen = 256.66,
+    //regen = 256.66,
     multipliers = new() {
         energyUseMultiplier = -0.25f,
     }
@@ -13167,7 +13168,7 @@ new Energy() {
     tech = 10,
     size = 85,
     bank = 5700,
-    regen = 443.33,
+    //regen = 443.33,
     multipliers = new() {
         energyUseMultiplier = -0.05f,
     }
@@ -13178,7 +13179,7 @@ new Energy() {
     tech = 10,
     size = 21,
     bank = 3200,
-    regen = 368.33,
+    //regen = 368.33,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13189,7 +13190,7 @@ new Energy() {
     tech = 10,
     size = 17,
     bank = 5610,
-    regen = 242.5,
+    //regen = 242.5,
     multipliers = new() {
         energyUseMultiplier = -0.25f,
     }
@@ -13200,7 +13201,7 @@ new Energy() {
     tech = 10,
     size = 138,
     bank = 7589,
-    regen = 328.33,
+    //regen = 328.33,
     multipliers = new() {
         energyUseMultiplier = -0.25f,
     }
@@ -13211,7 +13212,7 @@ new Energy() {
     tech = 10,
     size = 31,
     bank = 3600,
-    regen = 411.66,
+    //regen = 411.66,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13222,7 +13223,7 @@ new Energy() {
     tech = 11,
     size = 25,
     bank = 4600,
-    regen = 351.66,
+    //regen = 351.66,
     multipliers = new() {
         shieldRegen = 0.05f,
     }
@@ -13233,7 +13234,7 @@ new Energy() {
     tech = 11,
     size = 18,
     bank = 2900,
-    regen = 314.16,
+    //regen = 314.16,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13244,7 +13245,7 @@ new Energy() {
     tech = 11,
     size = 46,
     bank = 6300,
-    regen = 456.66,
+    //regen = 456.66,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -13255,7 +13256,7 @@ new Energy() {
     tech = 11,
     size = 49,
     bank = 6500,
-    regen = 491.66,
+    //regen = 491.66,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -13266,7 +13267,7 @@ new Energy() {
     tech = 11,
     size = 52,
     bank = 6700,
-    regen = 550.0,
+    //regen = 550.0,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -13277,7 +13278,7 @@ new Energy() {
     tech = 11,
     size = 96,
     bank = 6800,
-    regen = 555.0,
+    //regen = 555.0,
     multipliers = new() {
         damage = 0.5f,
     }
@@ -13288,7 +13289,7 @@ new Energy() {
     tech = 11,
     size = 39,
     bank = 5400,
-    regen = 406.66,
+    //regen = 406.66,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13299,7 +13300,7 @@ new Energy() {
     tech = 11,
     size = 38,
     bank = 4200,
-    regen = 470.83,
+    //regen = 470.83,
     multipliers = new() {
         shield = 0.5f,
     }
@@ -13310,7 +13311,7 @@ new Energy() {
     tech = 12,
     size = 137,
     bank = 10400,
-    regen = 394.16,
+    //regen = 394.16,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13321,7 +13322,7 @@ new Energy() {
     tech = 12,
     size = 14,
     bank = 2900,
-    regen = 445.0,
+    //regen = 445.0,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13332,7 +13333,7 @@ new Energy() {
     tech = 12,
     size = 51,
     bank = 6700,
-    regen = 454.16,
+    //regen = 454.16,
     multipliers = new() {
         damage = 0.1f,
         firingCooldownDivider = 0.2f,
@@ -13344,7 +13345,7 @@ new Energy() {
     tech = 12,
     size = 90,
     bank = 6400,
-    regen = 435.83,
+    //regen = 435.83,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13355,7 +13356,7 @@ new Energy() {
     tech = 12,
     size = 31,
     bank = 3800,
-    regen = 384.16,
+    //regen = 384.16,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13366,7 +13367,7 @@ new Energy() {
     tech = 12,
     size = 33,
     bank = 4000,
-    regen = 404.16,
+    //regen = 404.16,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13377,7 +13378,7 @@ new Energy() {
     tech = 12,
     size = 58,
     bank = 4700,
-    regen = 472.5,
+    //regen = 472.5,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13388,7 +13389,7 @@ new Energy() {
     tech = 12,
     size = 23,
     bank = 3700,
-    regen = 380.0,
+    //regen = 380.0,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13399,7 +13400,7 @@ new Energy() {
     tech = 12,
     size = 80,
     bank = 4700,
-    regen = 495.0,
+    //regen = 495.0,
     multipliers = new() {
         shieldRegen = 0.1f,
     }
@@ -13410,7 +13411,7 @@ new Energy() {
     tech = 12,
     size = 83,
     bank = 5000,
-    regen = 505.0,
+    //regen = 505.0,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13421,7 +13422,7 @@ new Energy() {
     tech = 12,
     size = 77,
     bank = 5800,
-    regen = 668.33,
+    //regen = 668.33,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13432,7 +13433,7 @@ new Energy() {
     tech = 12,
     size = 42,
     bank = 5100,
-    regen = 515.83,
+    //regen = 515.83,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13443,7 +13444,7 @@ new Energy() {
     tech = 12,
     size = 16,
     bank = 3300,
-    regen = 499.16,
+    //regen = 499.16,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13454,7 +13455,7 @@ new Energy() {
     tech = 13,
     size = 33,
     bank = 5400,
-    regen = 517.5,
+    //regen = 517.5,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -13465,7 +13466,7 @@ new Energy() {
     tech = 13,
     size = 35,
     bank = 5600,
-    regen = 556.66,
+    //regen = 556.66,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -13476,7 +13477,7 @@ new Energy() {
     tech = 13,
     size = 38,
     bank = 5800,
-    regen = 623.33,
+    //regen = 623.33,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -13487,7 +13488,7 @@ new Energy() {
     tech = 13,
     size = 672,
     bank = 25125,
-    regen = 320.83,
+    //regen = 320.83,
     multipliers = new() {
         energyUseMultiplier = -0.1f,
     }
@@ -13498,7 +13499,7 @@ new Energy() {
     tech = 13,
     size = 168,
     bank = 20100,
-    regen = 256.66,
+    //regen = 256.66,
     multipliers = new() {
         energyUseMultiplier = -0.1f,
     }
@@ -13509,7 +13510,7 @@ new Energy() {
     tech = 13,
     size = 151,
     bank = 21105,
-    regen = 269.16,
+    //regen = 269.16,
     multipliers = new() {
         energyUseMultiplier = -0.1f,
     }
@@ -13520,7 +13521,7 @@ new Energy() {
     tech = 13,
     size = 84,
     bank = 18090,
-    regen = 230.83,
+    //regen = 230.83,
     multipliers = new() {
         energyUseMultiplier = -0.1f,
     }
@@ -13531,7 +13532,7 @@ new Energy() {
     tech = 13,
     size = 42,
     bank = 17085,
-    regen = 217.5,
+    //regen = 217.5,
     multipliers = new() {
         energyUseMultiplier = -0.1f,
     }
@@ -13542,7 +13543,7 @@ new Energy() {
     tech = 13,
     size = 336,
     bank = 23115,
-    regen = 295.0,
+    //regen = 295.0,
     multipliers = new() {
         energyUseMultiplier = -0.1f,
     }
@@ -13553,7 +13554,7 @@ new Energy() {
     tech = 13,
     size = 36,
     bank = 4500,
-    regen = 425.83,
+    //regen = 425.83,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13564,7 +13565,7 @@ new Energy() {
     tech = 14,
     size = 99,
     bank = 9100,
-    regen = 575.0,
+    //regen = 575.0,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13575,7 +13576,7 @@ new Energy() {
     tech = 14,
     size = 26,
     bank = 4500,
-    regen = 402.5,
+    //regen = 402.5,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13586,7 +13587,7 @@ new Energy() {
     tech = 14,
     size = 215,
     bank = 16600,
-    regen = 558.33,
+    //regen = 558.33,
     multipliers = new() {
         energyUseMultiplier = -0.05f,
         range = 0.1f,
@@ -13598,7 +13599,7 @@ new Energy() {
     tech = 14,
     size = 153,
     bank = 15700,
-    regen = 528.33,
+    //regen = 528.33,
     multipliers = new() {
         energyUseMultiplier = -0.05f,
         range = 0.1f,
@@ -13610,7 +13611,7 @@ new Energy() {
     tech = 14,
     size = 157,
     bank = 15700,
-    regen = 596.66,
+    //regen = 596.66,
     multipliers = new() {
         energyUseMultiplier = -0.05f,
         range = 0.1f,
@@ -13622,7 +13623,7 @@ new Energy() {
     tech = 14,
     size = 51,
     bank = 6300,
-    regen = 620.83,
+    //regen = 620.83,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13633,7 +13634,7 @@ new Energy() {
     tech = 14,
     size = 181,
     bank = 14100,
-    regen = 475.0,
+    //regen = 475.0,
     multipliers = new() {
         range = 0.04f,
     }
@@ -13644,7 +13645,7 @@ new Energy() {
     tech = 14,
     size = 118,
     bank = 8700,
-    regen = 525.0,
+    //regen = 525.0,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13655,7 +13656,7 @@ new Energy() {
     tech = 14,
     size = 42,
     bank = 5400,
-    regen = 486.66,
+    //regen = 486.66,
     multipliers = new() {
         shieldRegen = 0.03f,
     }
@@ -13666,7 +13667,7 @@ new Energy() {
     tech = 14,
     size = 75,
     bank = 6300,
-    regen = 569.16,
+    //regen = 569.16,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13677,7 +13678,7 @@ new Energy() {
     tech = 14,
     size = 106,
     bank = 6700,
-    regen = 608.33,
+    //regen = 608.33,
     multipliers = new() {
         shield = 0.05f,
     }
@@ -13688,7 +13689,7 @@ new Energy() {
     tech = 15,
     size = 26,
     bank = 4500,
-    regen = 385.83,
+    //regen = 385.83,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13699,7 +13700,7 @@ new Energy() {
     tech = 15,
     size = 34,
     bank = 4800,
-    regen = 607.5,
+    //regen = 607.5,
     multipliers = new() {
         range = 0.2f,
     }
@@ -13710,7 +13711,7 @@ new Energy() {
     tech = 15,
     size = 22,
     bank = 5800,
-    regen = 495.83,
+    //regen = 495.83,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13721,7 +13722,7 @@ new Energy() {
     tech = 15,
     size = 154,
     bank = 18500,
-    regen = 256.66,
+    //regen = 256.66,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13732,7 +13733,7 @@ new Energy() {
     tech = 15,
     size = 139,
     bank = 19425,
-    regen = 269.16,
+    //regen = 269.16,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13743,7 +13744,7 @@ new Energy() {
     tech = 15,
     size = 54,
     bank = 16100,
-    regen = 512.5,
+    //regen = 512.5,
     multipliers = new() {
         energyUseMultiplier = -0.25f,
         damage = 0.1f,
@@ -13755,7 +13756,7 @@ new Energy() {
     tech = 15,
     size = 616,
     bank = 23125,
-    regen = 320.83,
+    //regen = 320.83,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13766,7 +13767,7 @@ new Energy() {
     tech = 15,
     size = 148,
     bank = 6125,
-    regen = 520.83,
+    //regen = 520.83,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13777,7 +13778,7 @@ new Energy() {
     tech = 15,
     size = 37,
     bank = 4900,
-    regen = 416.66,
+    //regen = 416.66,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13788,7 +13789,7 @@ new Energy() {
     tech = 15,
     size = 77,
     bank = 16650,
-    regen = 230.83,
+    //regen = 230.83,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13799,7 +13800,7 @@ new Energy() {
     tech = 15,
     size = 19,
     bank = 4410,
-    regen = 375.0,
+    //regen = 375.0,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13810,7 +13811,7 @@ new Energy() {
     tech = 15,
     size = 39,
     bank = 15725,
-    regen = 217.5,
+    //regen = 217.5,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13821,7 +13822,7 @@ new Energy() {
     tech = 15,
     size = 9,
     bank = 4165,
-    regen = 354.16,
+    //regen = 354.16,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13832,7 +13833,7 @@ new Energy() {
     tech = 15,
     size = 308,
     bank = 21275,
-    regen = 295.0,
+    //regen = 295.0,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13843,7 +13844,7 @@ new Energy() {
     tech = 15,
     size = 74,
     bank = 5635,
-    regen = 479.16,
+    //regen = 479.16,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13854,7 +13855,7 @@ new Energy() {
     tech = 15,
     size = 70,
     bank = 10100,
-    regen = 654.16,
+    //regen = 654.16,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13865,7 +13866,7 @@ new Energy() {
     tech = 15,
     size = 46,
     bank = 9300,
-    regen = 534.16,
+    //regen = 534.16,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13876,7 +13877,7 @@ new Energy() {
     tech = 15,
     size = 29,
     bank = 8900,
-    regen = 511.66,
+    //regen = 511.66,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13887,7 +13888,7 @@ new Energy() {
     tech = 16,
     size = 23,
     bank = 5000,
-    regen = 606.66,
+    //regen = 606.66,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -13898,7 +13899,7 @@ new Energy() {
     tech = 16,
     size = 208,
     bank = 13375,
-    regen = 405.0,
+    //regen = 405.0,
     multipliers = new() {
         damage = 0.1f,
     }
@@ -13909,7 +13910,7 @@ new Energy() {
     tech = 16,
     size = 52,
     bank = 10700,
-    regen = 324.16,
+    //regen = 324.16,
     multipliers = new() {
         damage = 0.1f,
     }
@@ -13920,7 +13921,7 @@ new Energy() {
     tech = 16,
     size = 47,
     bank = 11235,
-    regen = 340.0,
+    //regen = 340.0,
     multipliers = new() {
         damage = 0.1f,
     }
@@ -13931,7 +13932,7 @@ new Energy() {
     tech = 16,
     size = 26,
     bank = 9630,
-    regen = 291.66,
+    //regen = 291.66,
     multipliers = new() {
         damage = 0.1f,
     }
@@ -13942,7 +13943,7 @@ new Energy() {
     tech = 16,
     size = 72,
     bank = 11000,
-    regen = 600.0,
+    //regen = 600.0,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13953,7 +13954,7 @@ new Energy() {
     tech = 16,
     size = 13,
     bank = 9095,
-    regen = 275.0,
+    //regen = 275.0,
     multipliers = new() {
         damage = 0.1f,
     }
@@ -13964,7 +13965,7 @@ new Energy() {
     tech = 16,
     size = 104,
     bank = 12304,
-    regen = 372.5,
+    //regen = 372.5,
     multipliers = new() {
         damage = 0.1f,
     }
@@ -13975,7 +13976,7 @@ new Energy() {
     tech = 16,
     size = 32,
     bank = 5700,
-    regen = 461.66,
+    //regen = 461.66,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -13986,7 +13987,7 @@ new Energy() {
     tech = 16,
     size = 115,
     bank = 7300,
-    regen = 620.0,
+    //regen = 620.0,
     multipliers = new() {
         shieldRegen = 0.2f,
     }
@@ -13997,7 +13998,7 @@ new Energy() {
     tech = 17,
     size = 26,
     bank = 5700,
-    regen = 681.66,
+    //regen = 681.66,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -14008,7 +14009,7 @@ new Energy() {
     tech = 17,
     size = 43,
     bank = 6000,
-    regen = 780.83,
+    //regen = 780.83,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -14019,7 +14020,7 @@ new Energy() {
     tech = 17,
     size = 108,
     bank = 9125,
-    regen = 704.16,
+    //regen = 704.16,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14030,7 +14031,7 @@ new Energy() {
     tech = 17,
     size = 216,
     bank = 9125,
-    regen = 710.0,
+    //regen = 710.0,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14041,7 +14042,7 @@ new Energy() {
     tech = 17,
     size = 27,
     bank = 7300,
-    regen = 563.33,
+    //regen = 563.33,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14052,7 +14053,7 @@ new Energy() {
     tech = 17,
     size = 54,
     bank = 8395,
-    regen = 647.5,
+    //regen = 647.5,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14063,7 +14064,7 @@ new Energy() {
     tech = 17,
     size = 108,
     bank = 8395,
-    regen = 653.33,
+    //regen = 653.33,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14074,7 +14075,7 @@ new Energy() {
     tech = 17,
     size = 12,
     bank = 6500,
-    regen = 505.83,
+    //regen = 505.83,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14085,7 +14086,7 @@ new Energy() {
     tech = 17,
     size = 54,
     bank = 7300,
-    regen = 568.33,
+    //regen = 568.33,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14096,7 +14097,7 @@ new Energy() {
     tech = 18,
     size = 27,
     bank = 7600,
-    regen = 564.16,
+    //regen = 564.16,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14107,7 +14108,7 @@ new Energy() {
     tech = 18,
     size = 69,
     bank = 10800,
-    regen = 535.83,
+    //regen = 535.83,
     multipliers = new() {
         energyUseMultiplier = -0.05f,
         range = 0.1f,
@@ -14119,7 +14120,7 @@ new Energy() {
     tech = 18,
     size = 201,
     bank = 21000,
-    regen = 655.0,
+    //regen = 655.0,
     multipliers = new() {
         energyUseMultiplier = -0.05f,
         range = 0.1f,
@@ -14131,7 +14132,7 @@ new Energy() {
     tech = 18,
     size = 85,
     bank = 13300,
-    regen = 658.33,
+    //regen = 658.33,
     multipliers = new() {
         energyUseMultiplier = -0.05f,
         range = 0.1f,
@@ -14143,7 +14144,7 @@ new Energy() {
     tech = 18,
     size = 59,
     bank = 12300,
-    regen = 607.5,
+    //regen = 607.5,
     multipliers = new() {
         energyUseMultiplier = -0.05f,
         range = 0.1f,
@@ -14155,7 +14156,7 @@ new Energy() {
     tech = 18,
     size = 307,
     bank = 10200,
-    regen = 785.0,
+    //regen = 785.0,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14166,7 +14167,7 @@ new Energy() {
     tech = 18,
     size = 273,
     bank = 32900,
-    regen = 411.66,
+    //regen = 411.66,
     multipliers = new() {
         energyUseMultiplier = -0.03f,
     }
@@ -14177,7 +14178,7 @@ new Energy() {
     tech = 18,
     size = 70,
     bank = 11000,
-    regen = 544.16,
+    //regen = 544.16,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14188,7 +14189,7 @@ new Energy() {
     tech = 18,
     size = 167,
     bank = 10900,
-    regen = 913.33,
+    //regen = 913.33,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14199,7 +14200,7 @@ new Energy() {
     tech = 18,
     size = 67,
     bank = 9200,
-    regen = 680.83,
+    //regen = 680.83,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14210,7 +14211,7 @@ new Energy() {
     tech = 18,
     size = 47,
     bank = 8600,
-    regen = 635.83,
+    //regen = 635.83,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14221,7 +14222,7 @@ new Energy() {
     tech = 18,
     size = 103,
     bank = 37500,
-    regen = 449.16,
+    //regen = 449.16,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14232,7 +14233,7 @@ new Energy() {
     tech = 19,
     size = 34,
     bank = 6500,
-    regen = 456.66,
+    //regen = 456.66,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14243,7 +14244,7 @@ new Energy() {
     tech = 19,
     size = 66,
     bank = 9200,
-    regen = 651.66,
+    //regen = 651.66,
     multipliers = new() {
         shield = 0.05f,
         shieldRegen = -0.03f,
@@ -14255,7 +14256,7 @@ new Energy() {
     tech = 19,
     size = 51,
     bank = 9400,
-    regen = 663.33,
+    //regen = 663.33,
     multipliers = new() {
         shield = 0.05f,
         shieldRegen = 0.05f,
@@ -14267,7 +14268,7 @@ new Energy() {
     tech = 19,
     size = 28,
     bank = 6500,
-    regen = 685.83,
+    //regen = 685.83,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -14278,7 +14279,7 @@ new Energy() {
     tech = 19,
     size = 46,
     bank = 8300,
-    regen = 637.5,
+    //regen = 637.5,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14289,7 +14290,7 @@ new Energy() {
     tech = 19,
     size = 173,
     bank = 11500,
-    regen = 920.83,
+    //regen = 920.83,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14300,7 +14301,7 @@ new Energy() {
     tech = 19,
     size = 68,
     bank = 9300,
-    regen = 712.5,
+    //regen = 712.5,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14311,7 +14312,7 @@ new Energy() {
     tech = 19,
     size = 64,
     bank = 8700,
-    regen = 669.16,
+    //regen = 669.16,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14322,7 +14323,7 @@ new Energy() {
     tech = 19,
     size = 102,
     bank = 15800,
-    regen = 814.16,
+    //regen = 814.16,
     multipliers = new() {
         energyUseMultiplier = -0.1f,
     }
@@ -14333,7 +14334,7 @@ new Energy() {
     tech = 19,
     size = 62,
     bank = 8700,
-    regen = 615.83,
+    //regen = 615.83,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14344,7 +14345,7 @@ new Energy() {
     tech = 20,
     size = 82,
     bank = 11700,
-    regen = 790.0,
+    //regen = 790.0,
     multipliers = new() {
         energyUseMultiplier = -0.07f,
     }
@@ -14355,7 +14356,7 @@ new Energy() {
     tech = 20,
     size = 110,
     bank = 26600,
-    regen = 291.66,
+    //regen = 291.66,
     multipliers = new() {
         shieldRegen = 0.15f,
     }
@@ -14366,7 +14367,7 @@ new Energy() {
     tech = 20,
     size = 150,
     bank = 54600,
-    regen = 493.33,
+    //regen = 493.33,
     multipliers = new() {
         energyUseMultiplier = -0.1f,
         firingCooldownDivider = 0.05f,
@@ -14378,7 +14379,7 @@ new Energy() {
     tech = 20,
     size = 74,
     bank = 10400,
-    regen = 703.33,
+    //regen = 703.33,
     multipliers = new() {
         shield = 0.05f,
         shieldRegen = 0.05f,
@@ -14390,7 +14391,7 @@ new Energy() {
     tech = 20,
     size = 114,
     bank = 42400,
-    regen = 383.33,
+    //regen = 383.33,
     multipliers = new() {
         energyUseMultiplier = -0.05f,
     }
@@ -14401,7 +14402,7 @@ new Energy() {
     tech = 20,
     size = 46,
     bank = 9900,
-    regen = 447.5,
+    //regen = 447.5,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14412,7 +14413,7 @@ new Energy() {
     tech = 20,
     size = 35,
     bank = 6700,
-    regen = 451.66,
+    //regen = 451.66,
     multipliers = new() {
         damage = 0.03f,
     }
@@ -14423,7 +14424,7 @@ new Energy() {
     tech = 20,
     size = 130,
     bank = 12100,
-    regen = 852.5,
+    //regen = 852.5,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14434,7 +14435,7 @@ new Energy() {
     tech = 20,
     size = 31,
     bank = 7300,
-    regen = 766.66,
+    //regen = 766.66,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -14445,7 +14446,7 @@ new Energy() {
     tech = 20,
     size = 73,
     bank = 8100,
-    regen = 922.5,
+    //regen = 922.5,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -14456,7 +14457,7 @@ new Energy() {
     tech = 20,
     size = 78,
     bank = 25800,
-    regen = 649.16,
+    //regen = 649.16,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14467,7 +14468,7 @@ new Energy() {
     tech = 20,
     size = 232,
     bank = 18100,
-    regen = 817.5,
+    //regen = 817.5,
     multipliers = new() {
         shield = 0.15f,
         shieldRegen = 0.15f,
@@ -14480,7 +14481,7 @@ new Energy() {
     tech = 20,
     size = 169,
     bank = 18000,
-    regen = 815.83,
+    //regen = 815.83,
     multipliers = new() {
         energyUseMultiplier = -0.05f,
         range = 0.1f,
@@ -14492,7 +14493,7 @@ new Energy() {
     tech = 20,
     size = 100,
     bank = 9500,
-    regen = 640.0,
+    //regen = 640.0,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14503,7 +14504,7 @@ new Energy() {
     tech = 20,
     size = 69,
     bank = 9800,
-    regen = 659.16,
+    //regen = 659.16,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14514,7 +14515,7 @@ new Energy() {
     tech = 20,
     size = 135,
     bank = 49000,
-    regen = 536.66,
+    //regen = 536.66,
     multipliers = new() {
         energyUseMultiplier = -0.15f,
     }
@@ -14525,7 +14526,7 @@ new Energy() {
     tech = 20,
     size = 30,
     bank = 8800,
-    regen = 592.5,
+    //regen = 592.5,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14536,7 +14537,7 @@ new Energy() {
     tech = 20,
     size = 173,
     bank = 11800,
-    regen = 870.0,
+    //regen = 870.0,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14547,7 +14548,7 @@ new Energy() {
     tech = 20,
     size = 35,
     bank = 10100,
-    regen = 680.0,
+    //regen = 680.0,
     multipliers = new() {
         shield = 0.06f,
     }
@@ -14558,7 +14559,7 @@ new Energy() {
     tech = 20,
     size = 134,
     bank = 22200,
-    regen = 558.33,
+    //regen = 558.33,
     multipliers = new() {
         energyUseMultiplier = -0.05f,
     }
@@ -14569,7 +14570,7 @@ new Energy() {
     tech = 20,
     size = 76,
     bank = 10800,
-    regen = 730.83,
+    //regen = 730.83,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14580,7 +14581,7 @@ new Energy() {
     tech = 20,
     size = 375,
     bank = 12600,
-    regen = 891.66,
+    //regen = 891.66,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14591,7 +14592,7 @@ new Energy() {
     tech = 20,
     size = 235,
     bank = 42800,
-    regen = 489.16,
+    //regen = 489.16,
     multipliers = new() {
         energyUseMultiplier = -0.07f,
     }
@@ -14602,7 +14603,7 @@ new Energy() {
     tech = 20,
     size = 71,
     bank = 9800,
-    regen = 716.66,
+    //regen = 716.66,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14613,7 +14614,7 @@ new Energy() {
     tech = 20,
     size = 42,
     bank = 8000,
-    regen = 542.5,
+    //regen = 542.5,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14624,7 +14625,7 @@ new Energy() {
     tech = 20,
     size = 123,
     bank = 20400,
-    regen = 514.16,
+    //regen = 514.16,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14635,7 +14636,7 @@ new Energy() {
     tech = 20,
     size = 118,
     bank = 8100,
-    regen = 593.33,
+    //regen = 593.33,
     multipliers = new() {
         energyUseMultiplier = -0.06f,
     }
@@ -14646,7 +14647,7 @@ new Energy() {
     tech = 20,
     size = 130,
     bank = 20400,
-    regen = 515.0,
+    //regen = 515.0,
     multipliers = new() {
         firingCooldownDivider = 0.2f,
         range = 0.2f,
@@ -14658,7 +14659,7 @@ new Energy() {
     tech = 20,
     size = 77,
     bank = 10600,
-    regen = 715.0,
+    //regen = 715.0,
     multipliers = new() {
         damage = 0.08f,
     }
@@ -14669,7 +14670,7 @@ new Energy() {
     tech = 20,
     size = 85,
     bank = 8100,
-    regen = 545.0,
+    //regen = 545.0,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14680,7 +14681,7 @@ new Energy() {
     tech = 20,
     size = 77,
     bank = 8505,
-    regen = 571.66,
+    //regen = 571.66,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14691,7 +14692,7 @@ new Energy() {
     tech = 20,
     size = 49,
     bank = 7700,
-    regen = 776.66,
+    //regen = 776.66,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -14702,7 +14703,7 @@ new Energy() {
     tech = 20,
     size = 87,
     bank = 13700,
-    regen = 671.66,
+    //regen = 671.66,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14713,7 +14714,7 @@ new Energy() {
     tech = 20,
     size = 66,
     bank = 9400,
-    regen = 636.66,
+    //regen = 636.66,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14724,7 +14725,7 @@ new Energy() {
     tech = 21,
     size = 49,
     bank = 15300,
-    regen = 722.5,
+    //regen = 722.5,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14735,7 +14736,7 @@ new Energy() {
     tech = 21,
     size = 238,
     bank = 18900,
-    regen = 857.5,
+    //regen = 857.5,
     multipliers = new() {
         range = -0.05f,
     }
@@ -14746,7 +14747,7 @@ new Energy() {
     tech = 21,
     size = 441,
     bank = 15300,
-    regen = 1080.83,
+    //regen = 1080.83,
     multipliers = new() {
         energyUseMultiplier = -0.08f,
     }
@@ -14757,7 +14758,7 @@ new Energy() {
     tech = 21,
     size = 374,
     bank = 13000,
-    regen = 915.0,
+    //regen = 915.0,
     multipliers = new() {
         energyUseMultiplier = -0.06f,
     }
@@ -14768,7 +14769,7 @@ new Energy() {
     tech = 21,
     size = 60,
     bank = 11200,
-    regen = 725.83,
+    //regen = 725.83,
     multipliers = new() {
         damage = 0.06f,
     }
@@ -14779,7 +14780,7 @@ new Energy() {
     tech = 21,
     size = 71,
     bank = 13200,
-    regen = 858.33,
+    //regen = 858.33,
     multipliers = new() {
         damage = 0.09f,
     }
@@ -14790,7 +14791,7 @@ new Energy() {
     tech = 21,
     size = 157,
     bank = 9700,
-    regen = 934.16,
+    //regen = 934.16,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14801,7 +14802,7 @@ new Energy() {
     tech = 21,
     size = 148,
     bank = 24600,
-    regen = 595.83,
+    //regen = 595.83,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14812,7 +14813,7 @@ new Energy() {
     tech = 21,
     size = 68,
     bank = 48700,
-    regen = 511.66,
+    //regen = 511.66,
     multipliers = new() {
         shieldRegen = 0.25f,
     }
@@ -14823,7 +14824,7 @@ new Energy() {
     tech = 21,
     size = 57,
     bank = 41200,
-    regen = 433.33,
+    //regen = 433.33,
     multipliers = new() {
         shieldRegen = 0.15f,
     }
@@ -14834,7 +14835,7 @@ new Energy() {
     tech = 21,
     size = 82,
     bank = 11100,
-    regen = 847.5,
+    //regen = 847.5,
     multipliers = new() {
         energyUseMultiplier = -0.1f,
     }
@@ -14845,7 +14846,7 @@ new Energy() {
     tech = 21,
     size = 69,
     bank = 15200,
-    regen = 659.16,
+    //regen = 659.16,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14856,7 +14857,7 @@ new Energy() {
     tech = 21,
     size = 44,
     bank = 13700,
-    regen = 648.33,
+    //regen = 648.33,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14867,7 +14868,7 @@ new Energy() {
     tech = 21,
     size = 220,
     bank = 17500,
-    regen = 794.16,
+    //regen = 794.16,
     multipliers = new() {
         range = -0.05f,
     }
@@ -14878,7 +14879,7 @@ new Energy() {
     tech = 21,
     size = 62,
     bank = 7500,
-    regen = 756.66,
+    //regen = 756.66,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14889,7 +14890,7 @@ new Energy() {
     tech = 21,
     size = 85,
     bank = 12000,
-    regen = 779.16,
+    //regen = 779.16,
     multipliers = new() {
         damage = 0.06f,
     }
@@ -14900,7 +14901,7 @@ new Energy() {
     tech = 21,
     size = 103,
     bank = 14200,
-    regen = 920.83,
+    //regen = 920.83,
     multipliers = new() {
         damage = 0.09f,
     }
@@ -14911,7 +14912,7 @@ new Energy() {
     tech = 21,
     size = 83,
     bank = 11800,
-    regen = 762.5,
+    //regen = 762.5,
     multipliers = new() {
         damage = 0.03f,
     }
@@ -14922,7 +14923,7 @@ new Energy() {
     tech = 21,
     size = 99,
     bank = 13900,
-    regen = 900.83,
+    //regen = 900.83,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -14933,7 +14934,7 @@ new Energy() {
     tech = 21,
     size = 65,
     bank = 14100,
-    regen = 610.0,
+    //regen = 610.0,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14944,7 +14945,7 @@ new Energy() {
     tech = 21,
     size = 74,
     bank = 16000,
-    regen = 695.83,
+    //regen = 695.83,
     multipliers = new() {
         energyUseMultiplier = -0.03f,
     }
@@ -14955,7 +14956,7 @@ new Energy() {
     tech = 21,
     size = 126,
     bank = 21000,
-    regen = 507.5,
+    //regen = 507.5,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14966,7 +14967,7 @@ new Energy() {
     tech = 21,
     size = 69,
     bank = 10000,
-    regen = 649.16,
+    //regen = 649.16,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -14977,7 +14978,7 @@ new Energy() {
     tech = 21,
     size = 213,
     bank = 14700,
-    regen = 1035.83,
+    //regen = 1035.83,
     multipliers = new() {
         energyUseMultiplier = -0.14f,
     }
@@ -14988,7 +14989,7 @@ new Energy() {
     tech = 21,
     size = 69,
     bank = 52500,
-    regen = 307.5,
+    //regen = 307.5,
     multipliers = new() {
         energyUseMultiplier = -0.17f,
     }
@@ -14999,7 +15000,7 @@ new Energy() {
     tech = 21,
     size = 88,
     bank = 18900,
-    regen = 822.5,
+    //regen = 822.5,
     multipliers = new() {
         energyUseMultiplier = -0.03f,
     }
@@ -15010,7 +15011,7 @@ new Energy() {
     tech = 21,
     size = 126,
     bank = 11400,
-    regen = 768.33,
+    //regen = 768.33,
     multipliers = new() {
         damage = 0.1f,
     }
@@ -15021,7 +15022,7 @@ new Energy() {
     tech = 21,
     size = 18,
     bank = 10700,
-    regen = 693.33,
+    //regen = 693.33,
     multipliers = new() {
         damage = 0.03f,
     }
@@ -15032,7 +15033,7 @@ new Energy() {
     tech = 21,
     size = 22,
     bank = 12600,
-    regen = 819.16,
+    //regen = 819.16,
     multipliers = new() {
         damage = 0.05f,
     }
@@ -15043,7 +15044,7 @@ new Energy() {
     tech = 21,
     size = 230,
     bank = 53700,
-    regen = 565.0,
+    //regen = 565.0,
     multipliers = new() {
         shieldRegen = 0.4f,
     }
@@ -15054,7 +15055,7 @@ new Energy() {
     tech = 21,
     size = 252,
     bank = 27400,
-    regen = 661.66,
+    //regen = 661.66,
     multipliers = new() {
         energyUseMultiplier = -0.15f,
         firingCooldownDivider = 0.05f,
@@ -15066,7 +15067,7 @@ new Energy() {
     tech = 21,
     size = 246,
     bank = 59800,
-    regen = 518.33,
+    //regen = 518.33,
     multipliers = new() {
         shield = 0.05f,
         energyUseMultiplier = -0.12f,
@@ -15079,7 +15080,7 @@ new Energy() {
     tech = 21,
     size = 166,
     bank = 40000,
-    regen = 420.0,
+    //regen = 420.0,
     multipliers = new() {
         shieldRegen = 0.15f,
     }
@@ -15090,7 +15091,7 @@ new Energy() {
     tech = 21,
     size = 192,
     bank = 45500,
-    regen = 477.5,
+    //regen = 477.5,
     multipliers = new() {
         shieldRegen = 0.3f,
     }
@@ -15101,7 +15102,7 @@ new Energy() {
     tech = 21,
     size = 35,
     bank = 10100,
-    regen = 656.66,
+    //regen = 656.66,
     multipliers = new() {
         damage = 0.03f,
     }
@@ -15112,7 +15113,7 @@ new Energy() {
     tech = 21,
     size = 233,
     bank = 18400,
-    regen = 903.33,
+    //regen = 903.33,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15123,7 +15124,7 @@ new Energy() {
     tech = 21,
     size = 98,
     bank = 15900,
-    regen = 692.5,
+    //regen = 692.5,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15134,7 +15135,7 @@ new Energy() {
     tech = 21,
     size = 174,
     bank = 18700,
-    regen = 811.66,
+    //regen = 811.66,
     multipliers = new() {
         energyUseMultiplier = -0.03f,
     }
@@ -15145,7 +15146,7 @@ new Energy() {
     tech = 21,
     size = 117,
     bank = 18800,
-    regen = 818.33,
+    //regen = 818.33,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15156,7 +15157,7 @@ new Energy() {
     tech = 21,
     size = 207,
     bank = 22100,
-    regen = 959.16,
+    //regen = 959.16,
     multipliers = new() {
         energyUseMultiplier = -0.03f,
     }
@@ -15167,7 +15168,7 @@ new Energy() {
     tech = 21,
     size = 65,
     bank = 12200,
-    regen = 858.33,
+    //regen = 858.33,
     multipliers = new() {
         energyUseMultiplier = -0.08f,
     }
@@ -15178,7 +15179,7 @@ new Energy() {
     tech = 21,
     size = 55,
     bank = 10300,
-    regen = 725.83,
+    //regen = 725.83,
     multipliers = new() {
         energyUseMultiplier = -0.06f,
     }
@@ -15189,7 +15190,7 @@ new Energy() {
     tech = 21,
     size = 77,
     bank = 11100,
-    regen = 721.66,
+    //regen = 721.66,
     multipliers = new() {
         energyUseMultiplier = -0.1f,
     }
@@ -15200,7 +15201,7 @@ new Energy() {
     tech = 21,
     size = 691,
     bank = 61600,
-    regen = 647.5,
+    //regen = 647.5,
     multipliers = new() {
         shieldRegen = 0.25f,
     }
@@ -15211,7 +15212,7 @@ new Energy() {
     tech = 21,
     size = 740,
     bank = 64800,
-    regen = 681.66,
+    //regen = 681.66,
     multipliers = new() {
         shieldRegen = 0.4f,
     }
@@ -15222,7 +15223,7 @@ new Energy() {
     tech = 21,
     size = 577,
     bank = 52100,
-    regen = 548.33,
+    //regen = 548.33,
     multipliers = new() {
         shieldRegen = 0.15f,
     }
@@ -15233,7 +15234,7 @@ new Energy() {
     tech = 21,
     size = 619,
     bank = 54900,
-    regen = 576.66,
+    //regen = 576.66,
     multipliers = new() {
         shieldRegen = 0.3f,
     }
@@ -15244,7 +15245,7 @@ new Energy() {
     tech = 21,
     size = 42,
     bank = 13700,
-    regen = 595.83,
+    //regen = 595.83,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15255,7 +15256,7 @@ new Energy() {
     tech = 21,
     size = 54,
     bank = 17500,
-    regen = 760.83,
+    //regen = 760.83,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15266,7 +15267,7 @@ new Energy() {
     tech = 21,
     size = 178,
     bank = 12700,
-    regen = 823.33,
+    //regen = 823.33,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15277,7 +15278,7 @@ new Energy() {
     tech = 21,
     size = 165,
     bank = 11500,
-    regen = 811.66,
+    //regen = 811.66,
     multipliers = new() {
         energyUseMultiplier = -0.06f,
     }
@@ -15288,7 +15289,7 @@ new Energy() {
     tech = 21,
     size = 189,
     bank = 13100,
-    regen = 923.33,
+    //regen = 923.33,
     multipliers = new() {
         energyUseMultiplier = -0.12f,
     }
@@ -15299,7 +15300,7 @@ new Energy() {
     tech = 22,
     size = 81,
     bank = 11700,
-    regen = 762.5,
+    //regen = 762.5,
     multipliers = new() {
         shieldRegen = 0.05f,
     }
@@ -15310,7 +15311,7 @@ new Energy() {
     tech = 22,
     size = 91,
     bank = 12900,
-    regen = 842.5,
+    //regen = 842.5,
     multipliers = new() {
         shieldRegen = 0.07f,
         energyUseMultiplier = -0.06f,
@@ -15322,7 +15323,7 @@ new Energy() {
     tech = 22,
     size = 62,
     bank = 7600,
-    regen = 730.83,
+    //regen = 730.83,
     multipliers = new() {
         shieldRegen = 0.05f,
     }
@@ -15333,7 +15334,7 @@ new Energy() {
     tech = 22,
     size = 124,
     bank = 9900,
-    regen = 953.33,
+    //regen = 953.33,
     multipliers = new() {
         shieldRegen = 0.07f,
         damage = 0.04f,
@@ -15345,7 +15346,7 @@ new Energy() {
     tech = 22,
     size = 735,
     bank = 70000,
-    regen = 428.33,
+    //regen = 428.33,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15356,7 +15357,7 @@ new Energy() {
     tech = 22,
     size = 54,
     bank = 8600,
-    regen = 835.83,
+    //regen = 835.83,
     multipliers = new() {
         shieldRegen = 0.07f,
         firingCooldownDivider = 0.1f,
@@ -15368,7 +15369,7 @@ new Energy() {
     tech = 22,
     size = 40,
     bank = 6500,
-    regen = 632.5,
+    //regen = 632.5,
     multipliers = new() {
         shieldRegen = 0.05f,
     }
@@ -15379,7 +15380,7 @@ new Energy() {
     tech = 22,
     size = 42,
     bank = 10900,
-    regen = 768.33,
+    //regen = 768.33,
     multipliers = new() {
         energyUseMultiplier = -0.1f,
         damage = 0.1f,
@@ -15392,7 +15393,7 @@ new Energy() {
     tech = 22,
     size = 17,
     bank = 8200,
-    regen = 761.66,
+    //regen = 761.66,
     multipliers = new() {
         damage = 0.08f,
         range = 0.18f,
@@ -15404,7 +15405,7 @@ new Energy() {
     tech = 22,
     size = 128,
     bank = 12200,
-    regen = 795.83,
+    //regen = 795.83,
     multipliers = new() {
         shieldRegen = 0.05f,
     }
@@ -15415,7 +15416,7 @@ new Energy() {
     tech = 22,
     size = 153,
     bank = 14400,
-    regen = 935.83,
+    //regen = 935.83,
     multipliers = new() {
         shieldRegen = 0.07f,
     }
@@ -15426,7 +15427,7 @@ new Energy() {
     tech = 22,
     size = 234,
     bank = 18900,
-    regen = 856.66,
+    //regen = 856.66,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15437,7 +15438,7 @@ new Energy() {
     tech = 22,
     size = 263,
     bank = 20800,
-    regen = 980.0,
+    //regen = 980.0,
     multipliers = new() {
         energyUseMultiplier = -0.1f,
     }
@@ -15448,7 +15449,7 @@ new Energy() {
     tech = 22,
     size = 52,
     bank = 16300,
-    regen = 738.33,
+    //regen = 738.33,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15459,7 +15460,7 @@ new Energy() {
     tech = 22,
     size = 271,
     bank = 20800,
-    regen = 905.0,
+    //regen = 905.0,
     multipliers = new() {
         firingCooldownDivider = 0.25f,
         range = -0.05f,
@@ -15471,7 +15472,7 @@ new Energy() {
     tech = 22,
     size = 801,
     bank = 10000,
-    regen = 930.83,
+    //regen = 930.83,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15482,7 +15483,7 @@ new Energy() {
     tech = 22,
     size = 989,
     bank = 14000,
-    regen = 950.0,
+    //regen = 950.0,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15493,7 +15494,7 @@ new Energy() {
     tech = 22,
     size = 804,
     bank = 9500,
-    regen = 996.66,
+    //regen = 996.66,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15504,7 +15505,7 @@ new Energy() {
     tech = 22,
     size = 204,
     bank = 14900,
-    regen = 928.33,
+    //regen = 928.33,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15515,7 +15516,7 @@ new Energy() {
     tech = 22,
     size = 130,
     bank = 12600,
-    regen = 786.66,
+    //regen = 786.66,
     multipliers = new() {
         range = 0.1f,
     }
@@ -15526,7 +15527,7 @@ new Energy() {
     tech = 22,
     size = 165,
     bank = 13600,
-    regen = 567.5,
+    //regen = 567.5,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15537,7 +15538,7 @@ new Energy() {
     tech = 22,
     size = 75,
     bank = 10800,
-    regen = 701.66,
+    //regen = 701.66,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15548,7 +15549,7 @@ new Energy() {
     tech = 22,
     size = 32,
     bank = 7900,
-    regen = 731.66,
+    //regen = 731.66,
     multipliers = new() {
         shield = 0.15f,
         shieldRegen = 0.2f,
@@ -15560,7 +15561,7 @@ new Energy() {
     tech = 22,
     size = 50,
     bank = 8100,
-    regen = 749.16,
+    //regen = 749.16,
     multipliers = new() {
         firingCooldownDivider = 0.15f,
     }
@@ -15571,7 +15572,7 @@ new Energy() {
     tech = 22,
     size = 236,
     bank = 59200,
-    regen = 471.66,
+    //regen = 471.66,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15582,7 +15583,7 @@ new Energy() {
     tech = 22,
     size = 87,
     bank = 14200,
-    regen = 617.5,
+    //regen = 617.5,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15593,7 +15594,7 @@ new Energy() {
     tech = 22,
     size = 150,
     bank = 14400,
-    regen = 896.66,
+    //regen = 896.66,
     multipliers = new() {
         range = 0.15f,
     }
@@ -15604,7 +15605,7 @@ new Energy() {
     tech = 22,
     size = 132,
     bank = 12200,
-    regen = 795.83,
+    //regen = 795.83,
     multipliers = new() {
         range = 0.4f,
     }
@@ -15615,7 +15616,7 @@ new Energy() {
     tech = 23,
     size = 170,
     bank = 18400,
-    regen = 739.16,
+    //regen = 739.16,
     multipliers = new() {
         shieldRegen = 0.2f,
     }
@@ -15626,7 +15627,7 @@ new Energy() {
     tech = 23,
     size = 186,
     bank = 19900,
-    regen = 798.33,
+    //regen = 798.33,
     multipliers = new() {
         shieldRegen = 0.3f,
     }
@@ -15637,7 +15638,7 @@ new Energy() {
     tech = 23,
     size = 494,
     bank = 37500,
-    regen = 875.83,
+    //regen = 875.83,
     multipliers = new() {
         shield = 0.25f,
         damage = 0.15f,
@@ -15650,7 +15651,7 @@ new Energy() {
     tech = 23,
     size = 137,
     bank = 10800,
-    regen = 1091.66,
+    //regen = 1091.66,
     multipliers = new() {
         energyUseMultiplier = -0.2f,
     }
@@ -15661,7 +15662,7 @@ new Energy() {
     tech = 23,
     size = 248,
     bank = 20200,
-    regen = 810.0,
+    //regen = 810.0,
     multipliers = new() {
         shield = 0.2f,
         range = 0.1f,
@@ -15673,7 +15674,7 @@ new Energy() {
     tech = 23,
     size = 932,
     bank = 83000,
-    regen = 489.16,
+    //regen = 489.16,
     multipliers = new() {
         firingCooldownDivider = 0.35f,
     }
@@ -15684,7 +15685,7 @@ new Energy() {
     tech = 23,
     size = 171,
     bank = 18400,
-    regen = 803.33,
+    //regen = 803.33,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15695,7 +15696,7 @@ new Energy() {
     tech = 23,
     size = 51,
     bank = 14800,
-    regen = 595.0,
+    //regen = 595.0,
     multipliers = new() {
         damage = 0.2f,
         firingCooldownDivider = 0.2f,
@@ -15707,7 +15708,7 @@ new Energy() {
     tech = 23,
     size = 192,
     bank = 19900,
-    regen = 902.5,
+    //regen = 902.5,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15718,7 +15719,7 @@ new Energy() {
     tech = 23,
     size = 489,
     bank = 16700,
-    regen = 1088.33,
+    //regen = 1088.33,
     multipliers = new() {
         resistances = 0.13f,
     }
@@ -15729,7 +15730,7 @@ new Energy() {
     tech = 23,
     size = 71,
     bank = 12000,
-    regen = 782.5,
+    //regen = 782.5,
     multipliers = new() {
         shield = 0.2f,
         damage = 0.2f,
@@ -15742,7 +15743,7 @@ new Energy() {
     tech = 23,
     size = 18,
     bank = 9000,
-    regen = 805.0,
+    //regen = 805.0,
     multipliers = new() {
         damage = 0.08f,
         range = 0.18f,
@@ -15754,7 +15755,7 @@ new Energy() {
     tech = 23,
     size = 285,
     bank = 22800,
-    regen = 1035.83,
+    //regen = 1035.83,
     multipliers = new() {
         energyUseMultiplier = -0.1f,
     }
@@ -15765,7 +15766,7 @@ new Energy() {
     tech = 23,
     size = 57,
     bank = 18100,
-    regen = 788.33,
+    //regen = 788.33,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15776,7 +15777,7 @@ new Energy() {
     tech = 23,
     size = 295,
     bank = 22800,
-    regen = 955.83,
+    //regen = 955.83,
     multipliers = new() {
         firingCooldownDivider = 0.25f,
         range = -0.05f,
@@ -15788,7 +15789,7 @@ new Energy() {
     tech = 23,
     size = 35,
     bank = 8700,
-    regen = 780.0,
+    //regen = 780.0,
     multipliers = new() {
         shield = 0.15f,
         shieldRegen = 0.2f,
@@ -15800,7 +15801,7 @@ new Energy() {
     tech = 23,
     size = 54,
     bank = 9000,
-    regen = 799.16,
+    //regen = 799.16,
     multipliers = new() {
         firingCooldownDivider = 0.15f,
     }
@@ -15811,7 +15812,7 @@ new Energy() {
     tech = 23,
     size = 819,
     bank = 31700,
-    regen = 770.0,
+    //regen = 770.0,
     multipliers = new() {
         firingCooldownDivider = 0.25f,
         range = -0.2f,
@@ -15823,7 +15824,7 @@ new Energy() {
     tech = 23,
     size = 150,
     bank = 12200,
-    regen = 1085.0,
+    //regen = 1085.0,
     multipliers = new() {
         range = 0.5f,
     }
@@ -15834,7 +15835,7 @@ new Energy() {
     tech = 23,
     size = 410,
     bank = 31800,
-    regen = 710.0,
+    //regen = 710.0,
     multipliers = new() {
         firingCooldownDivider = 0.25f,
         resistances = 0.1f,
@@ -15846,7 +15847,7 @@ new Energy() {
     tech = 23,
     size = 309,
     bank = 57000,
-    regen = 457.5,
+    //regen = 457.5,
     multipliers = new() {
         energyUseMultiplier = -0.2f,
     }
@@ -15857,7 +15858,7 @@ new Energy() {
     tech = 23,
     size = 315,
     bank = 23500,
-    regen = 945.0,
+    //regen = 945.0,
     multipliers = new() {
         shield = -0.05f,
         damage = 0.15f,
@@ -15871,7 +15872,7 @@ new Energy() {
     tech = 23,
     size = 263,
     bank = 20600,
-    regen = 825.83,
+    //regen = 825.83,
     multipliers = new() {
         shieldRegen = 0.3f,
     }
@@ -15882,7 +15883,7 @@ new Energy() {
     tech = 23,
     size = 251,
     bank = 19700,
-    regen = 789.16,
+    //regen = 789.16,
     multipliers = new() {
         firingCooldownDivider = 0.2f,
     }
@@ -15893,7 +15894,7 @@ new Energy() {
     tech = 23,
     size = 260,
     bank = 27600,
-    regen = 615.83,
+    //regen = 615.83,
     multipliers = new() {
         shield = 0.3f,
         shieldRegen = 0.3f,
@@ -19686,8 +19687,8 @@ new Engine() {
     name = "Luxurious Liberty Shield Capacitor",
     tech = 1,
     size = 14,
-    shieldBonus = 8200,
-    energyBonus = 0,
+    //shieldBonus = 8200,
+    //energyBonus = 0,
     multipliers = new() {
         resistances = 0.02f,
     }
@@ -19697,8 +19698,8 @@ new Capacitor() {
     name = "Luxurious Liberty Shield Capacitor II",
     tech = 4,
     size = 26,
-    shieldBonus = 13000,
-    energyBonus = 0,
+    //shieldBonus = 13000,
+    //energyBonus = 0,
     multipliers = new() {
         resistances = 0.02f,
     }
@@ -19708,8 +19709,8 @@ new Capacitor() {
     name = "Infernus Plating",
     tech = 7,
     size = 45,
-    shieldBonus = 24400,
-    energyBonus = 0,
+    //shieldBonus = 24400,
+    //energyBonus = 0,
     multipliers = new() {
         shield = 0.03f,
     }
@@ -19719,8 +19720,8 @@ new Capacitor() {
     name = "Juj'uka Qo",
     tech = 8,
     size = 45,
-    shieldBonus = 26600,
-    energyBonus = 0,
+    //shieldBonus = 26600,
+    //energyBonus = 0,
     multipliers = new() {
         damage = 0.03f,
     }
@@ -19730,8 +19731,8 @@ new Capacitor() {
     name = "Luxurious Liberty Shield Capacitor III",
     tech = 8,
     size = 42,
-    shieldBonus = 24400,
-    energyBonus = 0,
+    //shieldBonus = 24400,
+    //energyBonus = 0,
     multipliers = new() {
         resistances = 0.02f,
     }
@@ -19741,8 +19742,8 @@ new Capacitor() {
     name = "Oscillating Planck Skein Attractor",
     tech = 11,
     size = 90,
-    shieldBonus = 39400,
-    energyBonus = 0,
+    //shieldBonus = 39400,
+    //energyBonus = 0,
     multipliers = new() {
         //speed = -0.01f,
         //intertialDampening = -0.15f,
@@ -19753,8 +19754,8 @@ new Capacitor() {
     name = "Luxurious Liberty Shield Capacitor IV",
     tech = 12,
     size = 58,
-    shieldBonus = 43200,
-    energyBonus = 0,
+    //shieldBonus = 43200,
+    //energyBonus = 0,
     multipliers = new() {
         resistances = 0.02f,
     }
@@ -19764,8 +19765,8 @@ new Capacitor() {
     name = "Point Planck Skein Attractor",
     tech = 14,
     size = 110,
-    shieldBonus = 54400,
-    energyBonus = 0,
+    //shieldBonus = 54400,
+    //energyBonus = 0,
     multipliers = new() {
         //speed = -0.02f,
         //intertialDampening = -0.2f,
@@ -19776,8 +19777,8 @@ new Capacitor() {
     name = "Luxurious Liberty Shield Capacitor V",
     tech = 16,
     size = 74,
-    shieldBonus = 70200,
-    energyBonus = 0,
+    //shieldBonus = 70200,
+    //energyBonus = 0,
     multipliers = new() {
         resistances = 0.02f,
     }
@@ -19787,8 +19788,8 @@ new Capacitor() {
     name = "Luxurious Oversized Liberty Shield Capacitor",
     tech = 17,
     size = 312,
-    shieldBonus = 158000,
-    energyBonus = 0,
+    //shieldBonus = 158000,
+    //energyBonus = 0,
     multipliers = new() {
         resistances = 0.03f,
     }
@@ -19798,8 +19799,8 @@ new Capacitor() {
     name = "Periodic Planck Skein Attractor",
     tech = 18,
     size = 130,
-    shieldBonus = 78000,
-    energyBonus = 0,
+    //shieldBonus = 78000,
+    //energyBonus = 0,
     multipliers = new() {
         //speed = -0.03f,
         //intertialDampening = -0.25f,
@@ -19810,8 +19811,8 @@ new Capacitor() {
     name = "Luxurious Liberty Shield Capacitor VI",
     tech = 20,
     size = 90,
-    shieldBonus = 106600,
-    energyBonus = 0,
+    //shieldBonus = 106600,
+    //energyBonus = 0,
     multipliers = new() {
         resistances = 0.02f,
     }
@@ -19821,8 +19822,8 @@ new Capacitor() {
     name = "Strange Planck Skein Attractor",
     tech = 20,
     size = 150,
-    shieldBonus = 91400,
-    energyBonus = 0,
+    //shieldBonus = 91400,
+    //energyBonus = 0,
     multipliers = new() {
         //speed = -0.04f,
         //intertialDampening = -0.3f,
@@ -19833,8 +19834,8 @@ new Capacitor() {
     name = "Twisted Planck Skein Attractor",
     tech = 21,
     size = 75,
-    shieldBonus = 67000,
-    energyBonus = 0,
+    //shieldBonus = 67000,
+    //energyBonus = 0,
     multipliers = new() {
         //speed = -0.05f,
         //intertialDampening = -0.35f,
@@ -19845,8 +19846,8 @@ new Capacitor() {
     name = "Antu Kostha",
     tech = 22,
     size = 85,
-    shieldBonus = 135200,
-    energyBonus = 0,
+    //shieldBonus = 135200,
+    //energyBonus = 0,
     multipliers = new() {
         hostility = 0.05f,
     }
@@ -19856,8 +19857,8 @@ new Capacitor() {
     name = "ZYR-200 Capacitor",
     tech = 23,
     size = 443,
-    shieldBonus = 263000,
-    energyBonus = 0,
+    //shieldBonus = 263000,
+    //energyBonus = 0,
     multipliers = new() {
         energyRegen = 0.1f,
     }
@@ -19866,8 +19867,8 @@ new Capacitor() {
     name = "Luxurious Ono Energy Capacitor",
     tech = 2,
     size = 18,
-    shieldBonus = 0,
-    energyBonus = 1400,
+    //shieldBonus = 0,
+    //energyBonus = 1400,
     multipliers = new() {
         resistances = 0.02f,
     }
@@ -19877,8 +19878,8 @@ new Capacitor() {
     name = "Luxurious Ono Energy Capacitor II",
     tech = 6,
     size = 34,
-    shieldBonus = 0,
-    energyBonus = 2800,
+    //shieldBonus = 0,
+    //energyBonus = 2800,
     multipliers = new() {
         resistances = 0.02f,
     }
@@ -19888,8 +19889,8 @@ new Capacitor() {
     name = "Vulcanox Plating",
     tech = 7,
     size = 35,
-    shieldBonus = 0,
-    energyBonus = 3600,
+    //shieldBonus = 0,
+    //energyBonus = 3600,
     multipliers = new() {
         energy = 0.03f,
     }
@@ -19899,8 +19900,8 @@ new Capacitor() {
     name = "Luxurious Ono Energy Capacitor III",
     tech = 10,
     size = 50,
-    shieldBonus = 0,
-    energyBonus = 5400,
+    //shieldBonus = 0,
+    //energyBonus = 5400,
     multipliers = new() {
         resistances = 0.02f,
     }
@@ -19910,8 +19911,8 @@ new Capacitor() {
     name = "Oscillating Planck Gravity Transmuter",
     tech = 11,
     size = 90,
-    shieldBonus = 0,
-    energyBonus = 6400,
+    //shieldBonus = 0,
+    //energyBonus = 6400,
     multipliers = new() {
         //speed = -0.01f,
         //intertialDampening = -0.15f,
@@ -19922,8 +19923,8 @@ new Capacitor() {
     name = "Monkey Capacitor",
     tech = 12,
     size = 15,
-    shieldBonus = 0,
-    energyBonus = 4400,
+    //shieldBonus = 0,
+    //energyBonus = 4400,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -19933,8 +19934,8 @@ new Capacitor() {
     name = "Luxurious Ono Energy Capacitor IV",
     tech = 14,
     size = 66,
-    shieldBonus = 0,
-    energyBonus = 9200,
+    //shieldBonus = 0,
+    //energyBonus = 9200,
     multipliers = new() {
         resistances = 0.02f,
     }
@@ -19944,8 +19945,8 @@ new Capacitor() {
     name = "Point Planck Gravity Transmuter",
     tech = 14,
     size = 110,
-    shieldBonus = 0,
-    energyBonus = 9000,
+    //shieldBonus = 0,
+    //energyBonus = 9000,
     multipliers = new() {
         //speed = -0.02f,
         //intertialDampening = -0.2f,
@@ -19956,8 +19957,8 @@ new Capacitor() {
     name = "Luxurious Oversized Ono Energy Capacitor",
     tech = 15,
     size = 280,
-    shieldBonus = 0,
-    energyBonus = 20800,
+    //shieldBonus = 0,
+    //energyBonus = 20800,
     multipliers = new() {
         resistances = 0.03f,
     }
@@ -19967,8 +19968,8 @@ new Capacitor() {
     name = "Luxurious Ono Energy Capacitor V",
     tech = 18,
     size = 82,
-    shieldBonus = 0,
-    energyBonus = 14400,
+    //shieldBonus = 0,
+    //energyBonus = 14400,
     multipliers = new() {
         resistances = 0.02f,
     }
@@ -19978,8 +19979,8 @@ new Capacitor() {
     name = "Periodic Planck Gravity Transmuter",
     tech = 18,
     size = 130,
-    shieldBonus = 0,
-    energyBonus = 13000,
+    //shieldBonus = 0,
+    //energyBonus = 13000,
     multipliers = new() {
         //speed = -0.03f,
         //intertialDampening = -0.25f,
@@ -19990,8 +19991,8 @@ new Capacitor() {
     name = "Strange Planck Gravity Transmuter",
     tech = 20,
     size = 150,
-    shieldBonus = 0,
-    energyBonus = 15200,
+    //shieldBonus = 0,
+    //energyBonus = 15200,
     multipliers = new() {
         //speed = -0.04f,
         //intertialDampening = -0.3f,
@@ -20002,8 +20003,8 @@ new Capacitor() {
     name = "Dark Kobaldstein's Circuit",
     tech = 21,
     size = 150,
-    shieldBonus = 0,
-    energyBonus = 28600,
+    //shieldBonus = 0,
+    //energyBonus = 28600,
     multipliers = new() {
         energy = 0.2f,
     }
@@ -20013,8 +20014,8 @@ new Capacitor() {
     name = "Twisted Planck Gravity Transmuter",
     tech = 21,
     size = 75,
-    shieldBonus = 0,
-    energyBonus = 11000,
+    //shieldBonus = 0,
+    //energyBonus = 11000,
     multipliers = new() {
         //speed = -0.05f,
         //intertialDampening = -0.35f,
@@ -20025,8 +20026,8 @@ new Capacitor() {
     name = "Watt Capacitor",
     tech = 21,
     size = 25,
-    shieldBonus = 0,
-    energyBonus = 18800,
+    //shieldBonus = 0,
+    //energyBonus = 18800,
     multipliers = new() {
         energy = 0.1f,
     }
@@ -20036,8 +20037,8 @@ new Capacitor() {
     name = "Zebucapacitor",
     tech = 21,
     size = 200,
-    shieldBonus = 0,
-    energyBonus = 29400,
+    //shieldBonus = 0,
+    //energyBonus = 29400,
     multipliers = new() {
         energy = 0.1f,
     }
@@ -20047,8 +20048,8 @@ new Capacitor() {
     name = "Aku Qui'Oj",
     tech = 22,
     size = 105,
-    shieldBonus = 0,
-    energyBonus = 25800,
+    //shieldBonus = 0,
+    //energyBonus = 25800,
     multipliers = new() {
         energyRegen = 0.05f,
         energyUseMultiplier = -0.05f,
@@ -20059,8 +20060,8 @@ new Capacitor() {
     name = "Janayitri Kostha",
     tech = 22,
     size = 85,
-    shieldBonus = 0,
-    energyBonus = 21800,
+    //shieldBonus = 0,
+    //energyBonus = 21800,
     multipliers = new() {
         firingCooldownDivider = 0.05f,
     }
@@ -20070,8 +20071,8 @@ new Capacitor() {
     name = "Empyreal Reserve Capacitor",
     tech = 23,
     size = 470,
-    shieldBonus = 0,
-    energyBonus = 50000,
+    //shieldBonus = 0,
+    //energyBonus = 50000,
     multipliers = new() {
         damage = 0.1f,
     }
@@ -20081,8 +20082,8 @@ new Capacitor() {
     name = "XJQ-5000 Capacitor",
     tech = 23,
     size = 353,
-    shieldBonus = 0,
-    energyBonus = 39200,
+    //shieldBonus = 0,
+    //energyBonus = 39200,
     multipliers = new() {
         shieldRegen = 0.15f,
     }
@@ -20091,10 +20092,10 @@ new Capacitor() {
     name = "Magmarar Plating",
     tech = 4,
     size = 25,
-    shieldBonus = 8600,
-    energyBonus = 1250,
+    //shieldBonus = 8600,
+    //energyBonus = 1250,
     multipliers = new() {
-        tracking = 0.1f,
+        //tracking = 0.1f,
     }
 },
 
@@ -20102,8 +20103,8 @@ new Capacitor() {
     name = "Luxurious Combined Capacitor I",
     tech = 5,
     size = 30,
-    shieldBonus = 10000,
-    energyBonus = 1650,
+    //shieldBonus = 10000,
+    //energyBonus = 1650,
     multipliers = new() {
         resistances = 0.02f,
     }
@@ -20113,8 +20114,8 @@ new Capacitor() {
     name = "Luxurious Oversized Combined Capacitor I",
     tech = 6,
     size = 136,
-    shieldBonus = 20600,
-    energyBonus = 3250,
+    //shieldBonus = 20600,
+    //energyBonus = 3250,
     multipliers = new() {
         resistances = 0.03f,
     }
@@ -20124,8 +20125,8 @@ new Capacitor() {
     name = "Luxurious Combined Capacitor II",
     tech = 7,
     size = 38,
-    shieldBonus = 14000,
-    energyBonus = 2250,
+    //shieldBonus = 14000,
+    //energyBonus = 2250,
     multipliers = new() {
         resistances = 0.02f,
     }
@@ -20135,8 +20136,8 @@ new Capacitor() {
     name = "Luxurious Oversized Combined Capacitor II",
     tech = 8,
     size = 168,
-    shieldBonus = 29800,
-    energyBonus = 4850,
+    //shieldBonus = 29800,
+    //energyBonus = 4850,
     multipliers = new() {
         resistances = 0.03f,
     }
@@ -20146,8 +20147,8 @@ new Capacitor() {
     name = "Luxurious Combined Capacitor III",
     tech = 9,
     size = 46,
-    shieldBonus = 19000,
-    energyBonus = 3050,
+    //shieldBonus = 19000,
+    //energyBonus = 3050,
     multipliers = new() {
         resistances = 0.02f,
     }
@@ -20157,8 +20158,8 @@ new Capacitor() {
     name = "Luxurious Oversized Combined Capacitor III",
     tech = 10,
     size = 200,
-    shieldBonus = 41600,
-    energyBonus = 6650,
+    //shieldBonus = 41600,
+    //energyBonus = 6650,
     multipliers = new() {
         resistances = 0.03f,
     }
@@ -20168,8 +20169,8 @@ new Capacitor() {
     name = "Luxurious Combined Capacitor IV",
     tech = 11,
     size = 54,
-    shieldBonus = 25200,
-    energyBonus = 4050,
+    //shieldBonus = 25200,
+    //energyBonus = 4050,
     multipliers = new() {
         resistances = 0.02f,
     }
@@ -20179,8 +20180,8 @@ new Capacitor() {
     name = "Luxurious Oversized Combined Capacitor IV",
     tech = 12,
     size = 232,
-    shieldBonus = 56200,
-    energyBonus = 9050,
+    //shieldBonus = 56200,
+    //energyBonus = 9050,
     multipliers = new() {
         resistances = 0.03f,
     }
@@ -20190,8 +20191,8 @@ new Capacitor() {
     name = "Luxurious Combined Capacitor V",
     tech = 13,
     size = 62,
-    shieldBonus = 32800,
-    energyBonus = 5250,
+    //shieldBonus = 32800,
+    //energyBonus = 5250,
     multipliers = new() {
         resistances = 0.02f,
     }
@@ -20201,8 +20202,8 @@ new Capacitor() {
     name = "Luxurious Oversized Combined Capacitor V",
     tech = 14,
     size = 264,
-    shieldBonus = 73600,
-    energyBonus = 11850,
+    //shieldBonus = 73600,
+    //energyBonus = 11850,
     multipliers = new() {
         resistances = 0.03f,
     }
@@ -20212,8 +20213,8 @@ new Capacitor() {
     name = "Luxurious Combined Capacitor VI",
     tech = 15,
     size = 70,
-    shieldBonus = 41800,
-    energyBonus = 6650,
+    //shieldBonus = 41800,
+    //energyBonus = 6650,
     multipliers = new() {
         resistances = 0.02f,
     }
@@ -20223,8 +20224,8 @@ new Capacitor() {
     name = "Luxurious Oversized Combined Capacitor VI",
     tech = 16,
     size = 296,
-    shieldBonus = 94000,
-    energyBonus = 15250,
+    //shieldBonus = 94000,
+    //energyBonus = 15250,
     multipliers = new() {
         resistances = 0.03f,
     }
@@ -20234,8 +20235,8 @@ new Capacitor() {
     name = "Luxurious Combined Capacitor VII",
     tech = 17,
     size = 78,
-    shieldBonus = 52200,
-    energyBonus = 8450,
+    //shieldBonus = 52200,
+    //energyBonus = 8450,
     multipliers = new() {
         resistances = 0.02f,
     }
@@ -20245,8 +20246,8 @@ new Capacitor() {
     name = "Luxurious Oversized Combined Capacitor VII",
     tech = 18,
     size = 328,
-    shieldBonus = 117600,
-    energyBonus = 19050,
+    //shieldBonus = 117600,
+    //energyBonus = 19050,
     multipliers = new() {
         resistances = 0.03f,
     }
@@ -20256,8 +20257,8 @@ new Capacitor() {
     name = "Luxurious Combined Capacitor VIII",
     tech = 19,
     size = 86,
-    shieldBonus = 64400,
-    energyBonus = 10450,
+    //shieldBonus = 64400,
+    //energyBonus = 10450,
     multipliers = new() {
         resistances = 0.02f,
     }
@@ -20267,8 +20268,8 @@ new Capacitor() {
     name = "Luxurious Oversized Combined Capacitor VIII",
     tech = 20,
     size = 360,
-    shieldBonus = 144600,
-    energyBonus = 23450,
+    //shieldBonus = 144600,
+    //energyBonus = 23450,
     multipliers = new() {
         resistances = 0.03f,
     }
@@ -20278,8 +20279,8 @@ new Capacitor() {
     name = "Hydra Awesomeness",
     tech = 21,
     size = 15,
-    shieldBonus = 34400,
-    energyBonus = 5450,
+    //shieldBonus = 34400,
+    //energyBonus = 5450,
     multipliers = new() {
         firingCooldownDivider = 0.04f,
     }
@@ -20289,8 +20290,8 @@ new Capacitor() {
     name = "CXY-4000 Capacitor",
     tech = 23,
     size = 75,
-    shieldBonus = 86500,
-    energyBonus = 8650,
+    //shieldBonus = 86500,
+    //energyBonus = 8650,
     multipliers = new() {
         range = 0.15f,
     }
@@ -20300,8 +20301,8 @@ new Capacitor() {
     name = "VZN-1000 Capacitor",
     tech = 23,
     size = 200,
-    shieldBonus = 127000,
-    energyBonus = 20450,
+    //shieldBonus = 127000,
+    //energyBonus = 20450,
     multipliers = new() {
         firingCooldownDivider = 0.1f,
     }

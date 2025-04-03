@@ -1,4 +1,4 @@
-using System.Diagnostics;
+﻿using System.Diagnostics;
 using static ssbot_6_cs.AI_Assist;
 using Timer = System.Windows.Forms.Timer;
 
@@ -690,6 +690,21 @@ namespace ssbot_6_cs {
                 }
             }
             Program.Log("Set all bots to AI_DG with CombatAI_FC");
+        }
+
+        private ShipPlannerForm? plannerForm;
+
+        private void OpenShipPlannerButton_Click(object sender, EventArgs e)
+        {
+            if (plannerForm == null || plannerForm.IsDisposed)
+            {
+                plannerForm = new ShipPlannerForm();
+                plannerForm.Show();
+            }
+            else
+            {
+                plannerForm.Focus();
+            }
         }
 
         private void button11_Click(object sender, EventArgs e) {

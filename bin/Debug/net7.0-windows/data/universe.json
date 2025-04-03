@@ -4862,7 +4862,7 @@
     "id": 53286,
     "name": "Arena Lobby",
     "layer": "EarthForce Space",
-    "ownedBy": "The Lobbyists",
+    "ownedBy": null,
     "dangerFactor": 0.1,
     "isInstance": false,
     "isDungeon": false,
