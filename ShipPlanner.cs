@@ -412,34 +412,31 @@ namespace ssbot_6_cs {
                 ret = ret.GetRange(0, limit);
             return ret;
         }
-        public async Task<List<Build>> GetBestBuildsGenetic(int limit, CancellationToken cancellationToken, IProgress<int> progress)
+        public async Task<List<Build>> GetBestBuildsGenetic(ShipPlanner plannerSettings, int limit)
         {
-            return await Task.Run(async () =>
-            {
-                runningMode = 1;
-                startTimestamp = DateTimeOffset.Now.ToUnixTimeMilliseconds();
-                object[][] arrays = new object[12][];
-                arrays[0] = ships.ToArray();
-                arrays[1] = shields.ToArray();
-                arrays[2] = energies.ToArray();
-                arrays[3] = engines.ToArray();
-                arrays[4] = capacitors.ToArray();
-                arrays[5] = chargers.ToArray();
-                arrays[6] = radars.ToArray();
-                arrays[7] = cloaks.ToArray();
-                arrays[8] = augmenters.ToArray();
-                arrays[9] = augmenters.ToArray();
-                arrays[10] = augmenters.ToArray();
-                arrays[11] = augmenters.ToArray();
-                ga = new BuildGeneticAlgorithm(arrays, this);
-                ga.PopulationSize = 1000;
-                ga.Generations = 1000;
-                ga.CrossoverRate = 0.7f;
-                ga.MutationRate = 0.1f;
-                List<Build> ret = await ga.Run(limit, cancellationToken, progress);
-                Program.Log($"GetBestBuildGenetic() finished, total evaluated: {ga.currentGeneration} generations");
-                return ret;
-            }, cancellationToken);
+            runningMode = 1;
+            startTimestamp = DateTimeOffset.Now.ToUnixTimeMilliseconds();
+            object[][] arrays = new object[12][];
+            arrays[0] = ships.ToArray();
+            arrays[1] = shields.ToArray();
+            arrays[2] = energies.ToArray();
+            arrays[3] = engines.ToArray();
+            arrays[4] = capacitors.ToArray();
+            arrays[5] = chargers.ToArray();
+            arrays[6] = radars.ToArray();
+            arrays[7] = cloaks.ToArray();
+            arrays[8] = augmenters.ToArray();
+            arrays[9] = augmenters.ToArray();
+            arrays[10] = augmenters.ToArray();
+            arrays[11] = augmenters.ToArray();
+            ga = new BuildGeneticAlgorithm(arrays, this);
+            ga.PopulationSize = 1000;
+            ga.Generations = 1000;
+            ga.CrossoverRate = 0.7f;
+            ga.MutationRate = 0.1f;
+            List<Build> ret = await ga.Run(limit);
+            Program.Log($"GetBestBuildGenetic() finished, total evaluated: {ga.currentGeneration} generations");
+            return ret;
         }
 
         private static IEnumerable<object[]> CartesianProduct(object[][] arrays) {

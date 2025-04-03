@@ -437,7 +437,7 @@ Augmenters:  {planner.augmenters.Count}
             });
 
             // ✅ This is the missing line: Start the task!
-            var task = planner.GetBestBuildsGenetic(5, cts.Token, progressIndicator);
+            var task = planner.GetBestBuildsGenetic(planner, 5);
 
             try
             {
