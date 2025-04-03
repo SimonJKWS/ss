@@ -20276,6 +20276,17 @@ new Capacitor() {
 },
 
 new Capacitor() {
+    name = "Gigantic Shield Capacitor",
+    tech = 21,
+    size = 500,
+    //shieldBonus = 299800,
+    //energyBonus = 0,
+    multipliers = new() {
+    }
+},
+
+
+new Capacitor() {
     name = "Twisted Planck Skein Attractor",
     tech = 21,
     size = 75,
