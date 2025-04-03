@@ -6417,9 +6417,11 @@ new Ship() {
             new Weapon("Imperiled Shield Revitalizer", 23, 884, 915, 360, 1/2f, 769),
             new Weapon("Luminous Transmographic Nullification Lineament", 23, 413, 951, 470, 1/1.9f, 699),
         };
-        public static List<Shield> shields = new() {
+        public static List<Shield> shields = new()
+        {
             new Shield() {
     name = "Arcadian Shield",
+    tech = 0,
     bank = 1700,
     regen = 26,
     size = 11,
@@ -6431,6 +6433,7 @@ new Ship() {
 
 new Shield() {
     name = "Cadet's FirstLine",
+    tech = 0,
     bank = 910,
     regen = 21,
     size = 3,
@@ -6442,6 +6445,7 @@ new Shield() {
 
 new Shield() {
     name = "Defective FirstLine",
+    tech = 0,
     bank = 82,
     regen = 0,
     size = 2,
@@ -6453,6 +6457,7 @@ new Shield() {
 
 new Shield() {
     name = "Faranji Supreme Defence",
+    tech = 0,
     bank = 1900,
     regen = 4,
     size = 2,
@@ -6464,6 +6469,7 @@ new Shield() {
 
 new Shield() {
     name = "FeatherWall",
+    tech = 0,
     bank = 1100,
     regen = 25,
     size = 3,
@@ -6475,6 +6481,7 @@ new Shield() {
 
 new Shield() {
     name = "FeatherWall+",
+    tech = 0,
     bank = 1200,
     regen = 28,
     size = 3,
@@ -6486,6 +6493,7 @@ new Shield() {
 
 new Shield() {
     name = "FirstLine",
+    tech = 0,
     bank = 1000,
     regen = 29,
     size = 3,
@@ -6497,6 +6505,7 @@ new Shield() {
 
 new Shield() {
     name = "FirstLine+",
+    tech = 0,
     bank = 1100,
     regen = 32,
     size = 3,
@@ -6508,6 +6517,7 @@ new Shield() {
 
 new Shield() {
     name = "Flyswatter Carapace",
+    tech = 0,
     bank = 600,
     regen = 9,
     size = 2,
@@ -6519,6 +6529,7 @@ new Shield() {
 
 new Shield() {
     name = "Foundry",
+    tech = 0,
     bank = 1300,
     regen = 30,
     size = 4,
@@ -6530,6 +6541,7 @@ new Shield() {
 
 new Shield() {
     name = "Foundry+",
+    tech = 0,
     bank = 1400,
     regen = 33,
     size = 3,
@@ -6541,6 +6553,7 @@ new Shield() {
 
 new Shield() {
     name = "Fractured Flyswatter Carapace",
+    tech = 0,
     bank = 350,
     regen = 8,
     size = 2,
@@ -6552,6 +6565,7 @@ new Shield() {
 
 new Shield() {
     name = "Gigantic Foundry",
+    tech = 0,
     bank = 1500,
     regen = 36,
     size = 11,
@@ -6563,6 +6577,7 @@ new Shield() {
 
 new Shield() {
     name = "Micro Foundry",
+    tech = 0,
     bank = 1100,
     regen = 26,
     size = 2,
@@ -6574,6 +6589,7 @@ new Shield() {
 
 new Shield() {
     name = "Nano Foundry",
+    tech = 0,
     bank = 1000,
     regen = 24,
     size = 2,
@@ -6585,6 +6601,7 @@ new Shield() {
 
 new Shield() {
     name = "Nonregen Missile Shielding",
+    tech = 0,
     bank = 2200,
     regen = 5,
     size = 4,
@@ -6596,6 +6613,7 @@ new Shield() {
 
 new Shield() {
     name = "Oversized Foundry",
+    tech = 0,
     bank = 1500,
     regen = 34,
     size = 6,
@@ -6607,6 +6625,7 @@ new Shield() {
 
 new Shield() {
     name = "FeatherWall De-lux",
+    tech = 1,
     bank = 1700,
     regen = 39,
     size = 4,
@@ -6618,6 +6637,7 @@ new Shield() {
 
 new Shield() {
     name = "Gigantic Guardian",
+    tech = 1,
     bank = 2500,
     regen = 37,
     size = 16,
@@ -6629,6 +6649,7 @@ new Shield() {
 
 new Shield() {
     name = "Guardian",
+    tech = 1,
     bank = 2200,
     regen = 34,
     size = 5,
@@ -6640,6 +6661,7 @@ new Shield() {
 
 new Shield() {
     name = "Guardian+",
+    tech = 1,
     bank = 2500,
     regen = 37,
     size = 5,
@@ -6651,6 +6673,7 @@ new Shield() {
 
 new Shield() {
     name = "Micro Guardian",
+    tech = 1,
     bank = 2000,
     regen = 30,
     size = 3,
@@ -6662,6 +6685,7 @@ new Shield() {
 
 new Shield() {
     name = "Nano Guardian",
+    tech = 1,
     bank = 1700,
     regen = 25,
     size = 2,
@@ -6673,6 +6697,7 @@ new Shield() {
 
 new Shield() {
     name = "Old Man Block",
+    tech = 1,
     bank = 2500,
     regen = 26,
     size = 4,
@@ -6684,6 +6709,7 @@ new Shield() {
 
 new Shield() {
     name = "Oversized Guardian",
+    tech = 1,
     bank = 2600,
     regen = 39,
     size = 9,
@@ -6695,6 +6721,7 @@ new Shield() {
 
 new Shield() {
     name = "Toughened Flyswatter Carapace",
+    tech = 1,
     bank = 1100,
     regen = 9,
     size = 3,
@@ -6706,6 +6733,7 @@ new Shield() {
 
 new Shield() {
     name = "Vazaha Haven 1",
+    tech = 1,
     bank = 3300,
     regen = 50,
     size = 6,
@@ -6717,6 +6745,7 @@ new Shield() {
 
 new Shield() {
     name = "Vazaha Protector 1",
+    tech = 1,
     bank = 2500,
     regen = 57,
     size = 3,
@@ -6728,6 +6757,7 @@ new Shield() {
 
 new Shield() {
     name = "Vazaha Sanctuary 1",
+    tech = 1,
     bank = 3800,
     regen = 39,
     size = 6,
@@ -6739,6 +6769,7 @@ new Shield() {
 
 new Shield() {
     name = "Cadet Blockade",
+    tech = 2,
     bank = 3500,
     regen = 50,
     size = 4,
@@ -6750,6 +6781,7 @@ new Shield() {
 
 new Shield() {
     name = "Ganglinite Alphawall",
+    tech = 2,
     bank = 3500,
     regen = 51,
     size = 6,
@@ -6761,6 +6793,7 @@ new Shield() {
 
 new Shield() {
     name = "Hardened Flyswatter Carapace",
+    tech = 2,
     bank = 1600,
     regen = 4,
     size = 7,
@@ -6772,6 +6805,7 @@ new Shield() {
 
 new Shield() {
     name = "Ice Shield",
+    tech = 2,
     bank = 2600,
     regen = 37,
     size = 4,
@@ -6783,6 +6817,7 @@ new Shield() {
 
 new Shield() {
     name = "Jelly's Carapace",
+    tech = 2,
     bank = 2400,
     regen = 66,
     size = 3,
@@ -6794,6 +6829,7 @@ new Shield() {
 
 new Shield() {
     name = "Jetstream",
+    tech = 2,
     bank = 2200,
     regen = 41,
     size = 5,
@@ -6805,6 +6841,7 @@ new Shield() {
 
 new Shield() {
     name = "Mythstream",
+    tech = 2,
     bank = 2000,
     regen = 38,
     size = 5,
@@ -6816,6 +6853,7 @@ new Shield() {
 
 new Shield() {
     name = "Photon Barricade",
+    tech = 2,
     bank = 3600,
     regen = 35,
     size = 6,
@@ -6827,6 +6865,7 @@ new Shield() {
 
 new Shield() {
     name = "Slipstream",
+    tech = 2,
     bank = 2100,
     regen = 40,
     size = 5,
@@ -6838,6 +6877,7 @@ new Shield() {
 
 new Shield() {
     name = "Slipstream+",
+    tech = 2,
     bank = 2300,
     regen = 44,
     size = 5,
@@ -6849,6 +6889,7 @@ new Shield() {
 
 new Shield() {
     name = "Vazaha Haven 2",
+    tech = 2,
     bank = 4600,
     regen = 66,
     size = 6,
@@ -6860,6 +6901,7 @@ new Shield() {
 
 new Shield() {
     name = "Vazaha Protector 2",
+    tech = 2,
     bank = 3700,
     regen = 80,
     size = 4,
@@ -6871,6 +6913,7 @@ new Shield() {
 
 new Shield() {
     name = "Vazaha Sanctuary 2",
+    tech = 2,
     bank = 5600,
     regen = 55,
     size = 9,
@@ -6882,6 +6925,7 @@ new Shield() {
 
 new Shield() {
     name = "Volcom Armor",
+    tech = 2,
     bank = 3200,
     regen = 31,
     size = 5,
@@ -6893,6 +6937,7 @@ new Shield() {
 
 new Shield() {
     name = "Bionic Rat Shield",
+    tech = 3,
     bank = 1300,
     regen = 33,
     size = 9,
@@ -6904,6 +6949,7 @@ new Shield() {
 
 new Shield() {
     name = "Biowall",
+    tech = 3,
     bank = 2900,
     regen = 108,
     size = 9,
@@ -6915,6 +6961,7 @@ new Shield() {
 
 new Shield() {
     name = "Frost Shield",
+    tech = 3,
     bank = 3700,
     regen = 52,
     size = 6,
@@ -6926,6 +6973,7 @@ new Shield() {
 
 new Shield() {
     name = "Gigantic Ion Wall",
+    tech = 3,
     bank = 5900,
     regen = 57,
     size = 33,
@@ -6937,6 +6985,7 @@ new Shield() {
 
 new Shield() {
     name = "Ion Wall",
+    tech = 3,
     bank = 5000,
     regen = 48,
     size = 8,
@@ -6948,6 +6997,7 @@ new Shield() {
 
 new Shield() {
     name = "Ion Wall+",
+    tech = 3,
     bank = 5500,
     regen = 53,
     size = 8,
@@ -6959,6 +7009,7 @@ new Shield() {
 
 new Shield() {
     name = "Micro Ion Wall",
+    tech = 3,
     bank = 4400,
     regen = 43,
     size = 4,
@@ -6970,6 +7021,7 @@ new Shield() {
 
 new Shield() {
     name = "Nano Ion Wall",
+    tech = 3,
     bank = 4000,
     regen = 39,
     size = 3,
@@ -6981,6 +7033,7 @@ new Shield() {
 
 new Shield() {
     name = "Oversized Ion Wall",
+    tech = 3,
     bank = 5600,
     regen = 54,
     size = 16,
@@ -6992,6 +7045,7 @@ new Shield() {
 
 new Shield() {
     name = "Vazaha Haven 3",
+    tech = 3,
     bank = 6300,
     regen = 88,
     size = 8,
@@ -7003,6 +7057,7 @@ new Shield() {
 
 new Shield() {
     name = "Vazaha Protector 3",
+    tech = 3,
     bank = 5100,
     regen = 107,
     size = 5,
@@ -7014,6 +7069,7 @@ new Shield() {
 
 new Shield() {
     name = "Vazaha Sanctuary 3",
+    tech = 3,
     bank = 7600,
     regen = 74,
     size = 11,
@@ -7025,6 +7081,7 @@ new Shield() {
 
 new Shield() {
     name = "Bule Angelic Paintjob",
+    tech = 4,
     bank = 6900,
     regen = 95,
     size = 6,
@@ -7036,6 +7093,7 @@ new Shield() {
 
 new Shield() {
     name = "Gigantic Pink Envelope",
+    tech = 4,
     bank = 5500,
     regen = 142,
     size = 37,
@@ -7047,6 +7105,7 @@ new Shield() {
 
 new Shield() {
     name = "Micro Pink Envelope",
+    tech = 4,
     bank = 4100,
     regen = 105,
     size = 5,
@@ -7058,6 +7117,7 @@ new Shield() {
 
 new Shield() {
     name = "Nano Pink Envelope",
+    tech = 4,
     bank = 3700,
     regen = 96,
     size = 3,
@@ -7069,6 +7129,7 @@ new Shield() {
 
 new Shield() {
     name = "Oversized Pink Envelope",
+    tech = 4,
     bank = 5300,
     regen = 136,
     size = 18,
@@ -7080,6 +7141,7 @@ new Shield() {
 
 new Shield() {
     name = "Pink Envelope",
+    tech = 4,
     bank = 4600,
     regen = 119,
     size = 9,
@@ -7091,6 +7153,7 @@ new Shield() {
 
 new Shield() {
     name = "Pink Envelope+",
+    tech = 4,
     bank = 5100,
     regen = 130,
     size = 9,
@@ -7102,6 +7165,7 @@ new Shield() {
 
 new Shield() {
     name = "Rime Shield",
+    tech = 4,
     bank = 4900,
     regen = 67,
     size = 7,
@@ -7113,6 +7177,7 @@ new Shield() {
 
 new Shield() {
     name = "Topaz Traveler",
+    tech = 4,
     bank = 4700,
     regen = 96,
     size = 7,
@@ -7124,6 +7189,7 @@ new Shield() {
 
 new Shield() {
     name = "Blue Shield",
+    tech = 5,
     bank = 7100,
     regen = 142,
     size = 12,
@@ -7135,6 +7201,7 @@ new Shield() {
 
 new Shield() {
     name = "Faranji Traveller",
+    tech = 5,
     bank = 4300,
     regen = 152,
     size = 4,
@@ -7146,6 +7213,7 @@ new Shield() {
 
 new Shield() {
     name = "Flux Encasement",
+    tech = 5,
     bank = 8500,
     regen = 78,
     size = 13,
@@ -7157,6 +7225,7 @@ new Shield() {
 
 new Shield() {
     name = "Flux Encasement+",
+    tech = 5,
     bank = 9400,
     regen = 86,
     size = 13,
@@ -7168,6 +7237,7 @@ new Shield() {
 
 new Shield() {
     name = "Ghoststream",
+    tech = 5,
     bank = 4900,
     regen = 86,
     size = 10,
@@ -7179,6 +7249,7 @@ new Shield() {
 
 new Shield() {
     name = "Gigantic Flux Encasement",
+    tech = 5,
     bank = 10000,
     regen = 92,
     size = 54,
@@ -7190,6 +7261,7 @@ new Shield() {
 
 new Shield() {
     name = "Glacial Shield",
+    tech = 5,
     bank = 6300,
     regen = 84,
     size = 8,
@@ -7201,6 +7273,7 @@ new Shield() {
 
 new Shield() {
     name = "Micro Flux Encasement",
+    tech = 5,
     bank = 7600,
     regen = 69,
     size = 7,
@@ -7212,6 +7285,7 @@ new Shield() {
 
 new Shield() {
     name = "Mythos Web",
+    tech = 5,
     bank = 9300,
     regen = 20,
     size = 13,
@@ -7223,6 +7297,7 @@ new Shield() {
 
 new Shield() {
     name = "Nano Flux Encasement",
+    tech = 5,
     bank = 6900,
     regen = 63,
     size = 4,
@@ -7234,6 +7309,7 @@ new Shield() {
 
 new Shield() {
     name = "Oversized Flux Encasement",
+    tech = 5,
     bank = 9600,
     regen = 88,
     size = 27,
@@ -7245,6 +7321,7 @@ new Shield() {
 
 new Shield() {
     name = "Santa's Sleighstream",
+    tech = 5,
     bank = 6100,
     regen = 107,
     size = 12,
@@ -7256,6 +7333,7 @@ new Shield() {
 
 new Shield() {
     name = "Vazaha Haven 4",
+    tech = 5,
     bank = 10700,
     regen = 143,
     size = 12,
@@ -7267,6 +7345,7 @@ new Shield() {
 
 new Shield() {
     name = "Vazaha Protector 4",
+    tech = 5,
     bank = 8700,
     regen = 174,
     size = 8,
@@ -7278,6 +7357,7 @@ new Shield() {
 
 new Shield() {
     name = "Vazaha Sanctuary 4",
+    tech = 5,
     bank = 13100,
     regen = 120,
     size = 18,
@@ -7289,6 +7369,7 @@ new Shield() {
 
 new Shield() {
     name = "Ares Shield",
+    tech = 6,
     bank = 10300,
     regen = 203,
     size = 63,
@@ -7300,6 +7381,7 @@ new Shield() {
 
 new Shield() {
     name = "Ares Shield+",
+    tech = 6,
     bank = 11300,
     regen = 223,
     size = 62,
@@ -7311,6 +7393,7 @@ new Shield() {
 
 new Shield() {
     name = "Entomber",
+    tech = 6,
     bank = 12000,
     regen = 157,
     size = 6,
@@ -7322,6 +7405,7 @@ new Shield() {
 
 new Shield() {
     name = "Gigantic Rush Paste",
+    tech = 6,
     bank = 4400,
     regen = 341,
     size = 45,
@@ -7333,6 +7417,7 @@ new Shield() {
 
 new Shield() {
     name = "Helium Wall",
+    tech = 6,
     bank = 13200,
     regen = 28,
     size = 64,
@@ -7344,6 +7429,7 @@ new Shield() {
 
 new Shield() {
     name = "Jetflow",
+    tech = 6,
     bank = 6400,
     regen = 111,
     size = 10,
@@ -7355,6 +7441,7 @@ new Shield() {
 
 new Shield() {
     name = "Micro Rush Paste",
+    tech = 6,
     bank = 3400,
     regen = 264,
     size = 6,
@@ -7366,6 +7453,7 @@ new Shield() {
 
 new Shield() {
     name = "Nano Rush Paste",
+    tech = 6,
     bank = 3000,
     regen = 235,
     size = 3,
@@ -7377,6 +7465,7 @@ new Shield() {
 
 new Shield() {
     name = "Oversized Rush Paste",
+    tech = 6,
     bank = 4200,
     regen = 327,
     size = 22,
@@ -7388,6 +7477,7 @@ new Shield() {
 
 new Shield() {
     name = "Rush Paste",
+    tech = 6,
     bank = 3700,
     regen = 290,
     size = 11,
@@ -7399,6 +7489,7 @@ new Shield() {
 
 new Shield() {
     name = "Rush Paste+",
+    tech = 6,
     bank = 4100,
     regen = 319,
     size = 11,
@@ -7410,6 +7501,7 @@ new Shield() {
 
 new Shield() {
     name = "Swabbies Mop",
+    tech = 6,
     bank = 12200,
     regen = 159,
     size = 18,
@@ -7421,6 +7513,7 @@ new Shield() {
 
 new Shield() {
     name = "Vazaha Defense Unit",
+    tech = 6,
     bank = 11700,
     regen = 153,
     size = 14,
@@ -7432,6 +7525,7 @@ new Shield() {
 
 new Shield() {
     name = "Aratta Krmikosalaghu",
+    tech = 7,
     bank = 10700,
     regen = 94,
     size = 12,
@@ -7443,6 +7537,7 @@ new Shield() {
 
 new Shield() {
     name = "Bule Bionic Wall",
+    tech = 7,
     bank = 12300,
     regen = 206,
     size = 25,
@@ -7454,6 +7549,7 @@ new Shield() {
 
 new Shield() {
     name = "Enforcer's Blockade",
+    tech = 7,
     bank = 13600,
     regen = 174,
     size = 20,
@@ -7465,6 +7561,7 @@ new Shield() {
 
 new Shield() {
     name = "Ensoothe Shield",
+    tech = 7,
     bank = 11100,
     regen = 214,
     size = 18,
@@ -7476,6 +7573,7 @@ new Shield() {
 
 new Shield() {
     name = "Ensoothe Shield+",
+    tech = 7,
     bank = 12300,
     regen = 236,
     size = 18,
@@ -7487,6 +7585,7 @@ new Shield() {
 
 new Shield() {
     name = "Expeditionary Blockade",
+    tech = 7,
     bank = 11200,
     regen = 143,
     size = 13,
@@ -7498,6 +7597,7 @@ new Shield() {
 
 new Shield() {
     name = "Gigantic White Prism",
+    tech = 7,
     bank = 14800,
     regen = 190,
     size = 83,
@@ -7509,6 +7609,7 @@ new Shield() {
 
 new Shield() {
     name = "Micro White Prism",
+    tech = 7,
     bank = 10700,
     regen = 137,
     size = 9,
@@ -7520,6 +7621,7 @@ new Shield() {
 
 new Shield() {
     name = "Nano White Prism",
+    tech = 7,
     bank = 10000,
     regen = 128,
     size = 5,
@@ -7531,6 +7633,7 @@ new Shield() {
 
 new Shield() {
     name = "Oversized White Prism",
+    tech = 7,
     bank = 13900,
     regen = 178,
     size = 40,
@@ -7542,6 +7645,7 @@ new Shield() {
 
 new Shield() {
     name = "Tourmaline Traveler",
+    tech = 7,
     bank = 11300,
     regen = 145,
     size = 19,
@@ -7553,6 +7657,7 @@ new Shield() {
 
 new Shield() {
     name = "Vazaha Haven 5",
+    tech = 7,
     bank = 16600,
     regen = 213,
     size = 18,
@@ -7564,6 +7669,7 @@ new Shield() {
 
 new Shield() {
     name = "Vazaha Protector 5",
+    tech = 7,
     bank = 13400,
     regen = 258,
     size = 11,
@@ -7575,6 +7681,7 @@ new Shield() {
 
 new Shield() {
     name = "Vazaha Sanctuary 5",
+    tech = 7,
     bank = 20200,
     regen = 178,
     size = 26,
@@ -7586,6 +7693,7 @@ new Shield() {
 
 new Shield() {
     name = "White Prism",
+    tech = 7,
     bank = 12700,
     regen = 163,
     size = 19,
@@ -7597,6 +7705,7 @@ new Shield() {
 
 new Shield() {
     name = "White Prism+",
+    tech = 7,
     bank = 14000,
     regen = 179,
     size = 19,
@@ -7608,6 +7717,7 @@ new Shield() {
 
 new Shield() {
     name = "Argon Wall",
+    tech = 8,
     bank = 18600,
     regen = 38,
     size = 46,
@@ -7619,6 +7729,7 @@ new Shield() {
 
 new Shield() {
     name = "Buccaneer's Buckler",
+    tech = 8,
     bank = 20200,
     regen = 254,
     size = 45,
@@ -7630,6 +7741,7 @@ new Shield() {
 
 new Shield() {
     name = "Deadstop",
+    tech = 8,
     bank = 17800,
     regen = 36,
     size = 23,
@@ -7641,6 +7753,7 @@ new Shield() {
 
 new Shield() {
     name = "Fire Shield",
+    tech = 8,
     bank = 12100,
     regen = 229,
     size = 16,
@@ -7652,6 +7765,7 @@ new Shield() {
 
 new Shield() {
     name = "Firestream",
+    tech = 8,
     bank = 8600,
     regen = 203,
     size = 18,
@@ -7663,6 +7777,7 @@ new Shield() {
 
 new Shield() {
     name = "Gigantic Quark Web",
+    tech = 8,
     bank = 17000,
     regen = 147,
     size = 222,
@@ -7674,6 +7789,7 @@ new Shield() {
 
 new Shield() {
     name = "Micro Quark Web",
+    tech = 8,
     bank = 14600,
     regen = 126,
     size = 40,
@@ -7685,6 +7801,7 @@ new Shield() {
 
 new Shield() {
     name = "Mythic Web",
+    tech = 8,
     bank = 17400,
     regen = 219,
     size = 38,
@@ -7696,6 +7813,7 @@ new Shield() {
 
 new Shield() {
     name = "Nano Quark Web",
+    tech = 8,
     bank = 11300,
     regen = 98,
     size = 13,
@@ -7707,6 +7825,7 @@ new Shield() {
 
 new Shield() {
     name = "Oversized Quark Web",
+    tech = 8,
     bank = 17000,
     regen = 147,
     size = 222,
@@ -7718,6 +7837,7 @@ new Shield() {
 
 new Shield() {
     name = "Paxian Constitutional Explorer",
+    tech = 8,
     bank = 11900,
     regen = 197,
     size = 22,
@@ -7729,6 +7849,7 @@ new Shield() {
 
 new Shield() {
     name = "Paxian Excelsior Explorer",
+    tech = 8,
     bank = 10800,
     regen = 178,
     size = 11,
@@ -7740,6 +7861,7 @@ new Shield() {
 
 new Shield() {
     name = "Quark Web",
+    tech = 8,
     bank = 16000,
     regen = 138,
     size = 85,
@@ -7751,6 +7873,7 @@ new Shield() {
 
 new Shield() {
     name = "Quark Web+",
+    tech = 8,
     bank = 17600,
     regen = 152,
     size = 84,
@@ -7762,6 +7885,7 @@ new Shield() {
 
 new Shield() {
     name = "Stiffened Alien Cocoon",
+    tech = 8,
     bank = 6800,
     regen = 224,
     size = 10,
@@ -7773,6 +7897,7 @@ new Shield() {
 
 new Shield() {
     name = "Strontium Starter Shield",
+    tech = 8,
     bank = 18900,
     regen = 237,
     size = 59,
@@ -7785,6 +7910,7 @@ new Shield() {
 
 new Shield() {
     name = "Suqq'uka'urqa",
+    tech = 8,
     bank = 14900,
     regen = 246,
     size = 35,
@@ -7796,6 +7922,7 @@ new Shield() {
 
 new Shield() {
     name = "Defunctstop",
+    tech = 9,
     bank = 21500,
     regen = 43,
     size = 40,
@@ -7807,6 +7934,7 @@ new Shield() {
 
 new Shield() {
     name = "Deimos Blockade",
+    tech = 9,
     bank = 16800,
     regen = 273,
     size = 26,
@@ -7818,6 +7946,7 @@ new Shield() {
 
 new Shield() {
     name = "Epsilon Ice",
+    tech = 9,
     bank = 16100,
     regen = 299,
     size = 25,
@@ -7829,6 +7958,7 @@ new Shield() {
 
 new Shield() {
     name = "Epsilon Ice+",
+    tech = 9,
     bank = 17700,
     regen = 329,
     size = 25,
@@ -7840,6 +7970,7 @@ new Shield() {
 
 new Shield() {
     name = "Gigantic Epsilon Ice",
+    tech = 9,
     bank = 18000,
     regen = 335,
     size = 107,
@@ -7851,6 +7982,7 @@ new Shield() {
 
 new Shield() {
     name = "Hidden Castle",
+    tech = 9,
     bank = 14900,
     regen = 242,
     size = 23,
@@ -7862,6 +7994,7 @@ new Shield() {
 
 new Shield() {
     name = "Johannson's Blockade",
+    tech = 9,
     bank = 15500,
     regen = 252,
     size = 24,
@@ -7873,6 +8006,7 @@ new Shield() {
 
 new Shield() {
     name = "Micro Epsilon Ice",
+    tech = 9,
     bank = 14000,
     regen = 260,
     size = 12,
@@ -7884,6 +8018,7 @@ new Shield() {
 
 new Shield() {
     name = "Mzungu Armorite",
+    tech = 9,
     bank = 29600,
     regen = 252,
     size = 19,
@@ -7895,6 +8030,7 @@ new Shield() {
 
 new Shield() {
     name = "Nano Epsilon Ice",
+    tech = 9,
     bank = 13100,
     regen = 243,
     size = 7,
@@ -7906,6 +8042,7 @@ new Shield() {
 
 new Shield() {
     name = "Oversized Epsilon Ice",
+    tech = 9,
     bank = 20200,
     regen = 249,
     size = 56,
@@ -7917,6 +8054,7 @@ new Shield() {
 
 new Shield() {
     name = "Vazaha Haven 6",
+    tech = 9,
     bank = 24100,
     regen = 297,
     size = 25,
@@ -7928,6 +8066,7 @@ new Shield() {
 
 new Shield() {
     name = "Vazaha Protector 6",
+    tech = 9,
     bank = 19400,
     regen = 360,
     size = 15,
@@ -7939,6 +8078,7 @@ new Shield() {
 
 new Shield() {
     name = "Vazaha Sanctuary 6",
+    tech = 9,
     bank = 29300,
     regen = 249,
     size = 38,
@@ -7950,6 +8090,7 @@ new Shield() {
 
 new Shield() {
     name = "Airstream",
+    tech = 10,
     bank = 12900,
     regen = 236,
     size = 18,
@@ -7961,6 +8102,7 @@ new Shield() {
 
 new Shield() {
     name = "Condemned Shielding",
+    tech = 10,
     bank = 18700,
     regen = 342,
     size = 31,
@@ -7972,6 +8114,7 @@ new Shield() {
 
 new Shield() {
     name = "Constable's Blockade",
+    tech = 10,
     bank = 23300,
     regen = 425,
     size = 34,
@@ -7983,6 +8126,7 @@ new Shield() {
 
 new Shield() {
     name = "Faranji Hiker",
+    tech = 10,
     bank = 12300,
     regen = 394,
     size = 13,
@@ -7994,6 +8138,7 @@ new Shield() {
 
 new Shield() {
     name = "Gamma Field",
+    tech = 10,
     bank = 18300,
     regen = 292,
     size = 28,
@@ -8005,6 +8150,7 @@ new Shield() {
 
 new Shield() {
     name = "Gamma Field+",
+    tech = 10,
     bank = 20100,
     regen = 321,
     size = 27,
@@ -8016,6 +8162,7 @@ new Shield() {
 
 new Shield() {
     name = "Gigantic Gamma Field",
+    tech = 10,
     bank = 21900,
     regen = 351,
     size = 126,
@@ -8027,6 +8174,7 @@ new Shield() {
 
 new Shield() {
     name = "Jetflood",
+    tech = 10,
     bank = 15300,
     regen = 244,
     size = 27,
@@ -8038,6 +8186,7 @@ new Shield() {
 
 new Shield() {
     name = "LifelessStop",
+    tech = 10,
     bank = 26300,
     regen = 52,
     size = 64,
@@ -8049,6 +8198,7 @@ new Shield() {
 
 new Shield() {
     name = "Micro Gamma Field",
+    tech = 10,
     bank = 14400,
     regen = 229,
     size = 12,
@@ -8060,6 +8210,7 @@ new Shield() {
 
 new Shield() {
     name = "Nano Gamma Field",
+    tech = 10,
     bank = 13400,
     regen = 214,
     size = 7,
@@ -8071,6 +8222,7 @@ new Shield() {
 
 new Shield() {
     name = "Oversized Gamma Field",
+    tech = 10,
     bank = 21400,
     regen = 343,
     size = 62,
@@ -8082,6 +8234,7 @@ new Shield() {
 
 new Shield() {
     name = "Sleighstream",
+    tech = 10,
     bank = 14200,
     regen = 227,
     size = 26,
@@ -8093,6 +8246,7 @@ new Shield() {
 
 new Shield() {
     name = "Spiritstream",
+    tech = 10,
     bank = 12000,
     regen = 191,
     size = 17,
@@ -8104,6 +8258,7 @@ new Shield() {
 
 new Shield() {
     name = "Suqq'uka'qo",
+    tech = 10,
     bank = 20900,
     regen = 335,
     size = 48,
@@ -8115,6 +8270,7 @@ new Shield() {
 
 new Shield() {
     name = "Vanity Mirror",
+    tech = 10,
     bank = 22100,
     regen = 268,
     size = 24,
@@ -8126,6 +8282,7 @@ new Shield() {
 
 new Shield() {
     name = "Aratta Krmikos'aguru",
+    tech = 11,
     bank = 21200,
     regen = 175,
     size = 22,
@@ -8137,6 +8294,7 @@ new Shield() {
 
 new Shield() {
     name = "Gigantic Strep Paste",
+    tech = 11,
     bank = 10400,
     regen = 734,
     size = 51,
@@ -8148,6 +8306,7 @@ new Shield() {
 
 new Shield() {
     name = "Lyceum Stealth Matrix",
+    tech = 11,
     bank = 19100,
     regen = 300,
     size = 29,
@@ -8159,6 +8318,7 @@ new Shield() {
 
 new Shield() {
     name = "Micro Strep Paste",
+    tech = 11,
     bank = 8000,
     regen = 566,
     size = 11,
@@ -8170,6 +8330,7 @@ new Shield() {
 
 new Shield() {
     name = "Nano Strep Paste",
+    tech = 11,
     bank = 7400,
     regen = 528,
     size = 6,
@@ -8181,6 +8342,7 @@ new Shield() {
 
 new Shield() {
     name = "Oversized Strep Paste",
+    tech = 11,
     bank = 9000,
     regen = 639,
     size = 23,
@@ -8192,6 +8354,7 @@ new Shield() {
 
 new Shield() {
     name = "Rubber Ducky",
+    tech = 11,
     bank = 9100,
     regen = 646,
     size = 16,
@@ -8203,6 +8366,7 @@ new Shield() {
 
 new Shield() {
     name = "Storm Gate",
+    tech = 11,
     bank = 9000,
     regen = 639,
     size = 23,
@@ -8214,6 +8378,7 @@ new Shield() {
 
 new Shield() {
     name = "Strep Paste",
+    tech = 11,
     bank = 8600,
     regen = 608,
     size = 17,
@@ -8225,6 +8390,7 @@ new Shield() {
 
 new Shield() {
     name = "Strep Paste+",
+    tech = 11,
     bank = 9400,
     regen = 669,
     size = 17,
@@ -8236,6 +8402,7 @@ new Shield() {
 
 new Shield() {
     name = "Vazaha Haven 7",
+    tech = 11,
     bank = 33200,
     regen = 396,
     size = 34,
@@ -8247,6 +8414,7 @@ new Shield() {
 
 new Shield() {
     name = "Vazaha Protector 7",
+    tech = 11,
     bank = 26700,
     regen = 481,
     size = 20,
@@ -8258,6 +8426,7 @@ new Shield() {
 
 new Shield() {
     name = "Vazaha Sanctuary 7",
+    tech = 11,
     bank = 40400,
     regen = 332,
     size = 51,
@@ -8269,6 +8438,7 @@ new Shield() {
 
 new Shield() {
     name = "Bear Pelt",
+    tech = 12,
     bank = 36100,
     regen = 293,
     size = 71,
@@ -8280,6 +8450,7 @@ new Shield() {
 
 new Shield() {
     name = "Doomed Shielding",
+    tech = 12,
     bank = 28900,
     regen = 341,
     size = 51,
@@ -8292,6 +8463,7 @@ new Shield() {
 
 new Shield() {
     name = "Elephant Hide",
+    tech = 12,
     bank = 33100,
     regen = 390,
     size = 91,
@@ -8303,6 +8475,7 @@ new Shield() {
 
 new Shield() {
     name = "Gigantic Protein Strand Armor",
+    tech = 12,
     bank = 35900,
     regen = 291,
     size = 187,
@@ -8314,6 +8487,7 @@ new Shield() {
 
 new Shield() {
     name = "Juju'qo",
+    tech = 12,
     bank = 25100,
     regen = 390,
     size = 55,
@@ -8325,6 +8499,7 @@ new Shield() {
 
 new Shield() {
     name = "Leopard Fur",
+    tech = 12,
     bank = 17200,
     regen = 266,
     size = 20,
@@ -8336,6 +8511,7 @@ new Shield() {
 
 new Shield() {
     name = "Lunar Blockade",
+    tech = 12,
     bank = 26400,
     regen = 409,
     size = 30,
@@ -8347,6 +8523,7 @@ new Shield() {
 
 new Shield() {
     name = "Micro Protein Strand Armor",
+    tech = 12,
     bank = 26500,
     regen = 215,
     size = 19,
@@ -8358,6 +8535,7 @@ new Shield() {
 
 new Shield() {
     name = "Monkey Skin",
+    tech = 12,
     bank = 23900,
     regen = 424,
     size = 36,
@@ -8369,6 +8547,7 @@ new Shield() {
 
 new Shield() {
     name = "Nano Protein Strand Armor",
+    tech = 12,
     bank = 24700,
     regen = 200,
     size = 10,
@@ -8380,6 +8559,7 @@ new Shield() {
 
 new Shield() {
     name = "Oversized Protein Strand Armor",
+    tech = 12,
     bank = 34400,
     regen = 279,
     size = 90,
@@ -8391,6 +8571,7 @@ new Shield() {
 
 new Shield() {
     name = "Paxian Ambassador's Explorer",
+    tech = 12,
     bank = 21300,
     regen = 330,
     size = 39,
@@ -8402,6 +8583,7 @@ new Shield() {
 
 new Shield() {
     name = "Paxian Galactic Explorer",
+    tech = 12,
     bank = 20200,
     regen = 314,
     size = 37,
@@ -8413,6 +8595,7 @@ new Shield() {
 
 new Shield() {
     name = "Protein Strand Armor",
+    tech = 12,
     bank = 29900,
     regen = 242,
     size = 40,
@@ -8424,6 +8607,7 @@ new Shield() {
 
 new Shield() {
     name = "Protein Strand Armor+",
+    tech = 12,
     bank = 32900,
     regen = 267,
     size = 40,
@@ -8435,6 +8619,7 @@ new Shield() {
 
 new Shield() {
     name = "Simple Space Troll Shield",
+    tech = 12,
     bank = 12800,
     regen = 897,
     size = 47,
@@ -8446,6 +8631,7 @@ new Shield() {
 
 new Shield() {
     name = "Strengthened Alien Cocoon",
+    tech = 12,
     bank = 12900,
     regen = 400,
     size = 18,
@@ -8457,6 +8643,7 @@ new Shield() {
 
 new Shield() {
     name = "Thunder Gate",
+    tech = 12,
     bank = 10400,
     regen = 728,
     size = 26,
@@ -8468,6 +8655,7 @@ new Shield() {
 
 new Shield() {
     name = "Tiger Armor",
+    tech = 12,
     bank = 32000,
     regen = 377,
     size = 66,
@@ -8479,6 +8667,7 @@ new Shield() {
 
 new Shield() {
     name = "Hail Gate",
+    tech = 13,
     bank = 11900,
     regen = 824,
     size = 29,
@@ -8490,6 +8679,7 @@ new Shield() {
 
 new Shield() {
     name = "Pearly Gate",
+    tech = 13,
     bank = 23500,
     regen = 360,
     size = 27,
@@ -8501,6 +8691,7 @@ new Shield() {
 
 new Shield() {
     name = "Undeadstop",
+    tech = 13,
     bank = 37800,
     regen = 72,
     size = 35,
@@ -8512,6 +8703,7 @@ new Shield() {
 
 new Shield() {
     name = "Vazaha Haven 8",
+    tech = 13,
     bank = 44000,
     regen = 511,
     size = 44,
@@ -8523,6 +8715,7 @@ new Shield() {
 
 new Shield() {
     name = "Vazaha Protector 8",
+    tech = 13,
     bank = 35500,
     regen = 621,
     size = 26,
@@ -8534,6 +8727,7 @@ new Shield() {
 
 new Shield() {
     name = "Vazaha Sanctuary 8",
+    tech = 13,
     bank = 53600,
     regen = 429,
     size = 67,
@@ -8545,6 +8739,7 @@ new Shield() {
 
 new Shield() {
     name = "Basil Sheath",
+    tech = 14,
     bank = 39800,
     regen = 687,
     size = 111,
@@ -8556,6 +8751,7 @@ new Shield() {
 
 new Shield() {
     name = "Blizzard Gate",
+    tech = 14,
     bank = 13600,
     regen = 926,
     size = 33,
@@ -8567,6 +8763,7 @@ new Shield() {
 
 new Shield() {
     name = "Diamond Sheath",
+    tech = 14,
     bank = 32400,
     regen = 489,
     size = 70,
@@ -8578,6 +8775,7 @@ new Shield() {
 
 new Shield() {
     name = "Diamond Sheath+",
+    tech = 14,
     bank = 35700,
     regen = 538,
     size = 69,
@@ -8589,6 +8787,7 @@ new Shield() {
 
 new Shield() {
     name = "Gigantic Diamond Sheath",
+    tech = 14,
     bank = 32600,
     regen = 492,
     size = 185,
@@ -8600,6 +8799,7 @@ new Shield() {
 
 new Shield() {
     name = "Micro Diamond Sheath",
+    tech = 14,
     bank = 25200,
     regen = 379,
     size = 29,
@@ -8611,6 +8811,7 @@ new Shield() {
 
 new Shield() {
     name = "Nano Diamond Sheath",
+    tech = 14,
     bank = 22500,
     regen = 339,
     size = 10,
@@ -8622,6 +8823,7 @@ new Shield() {
 
 new Shield() {
     name = "Oversized Diamond Sheath",
+    tech = 14,
     bank = 31300,
     regen = 472,
     size = 90,
@@ -8633,6 +8835,7 @@ new Shield() {
 
 new Shield() {
     name = "Primal Bear Pelt",
+    tech = 14,
     bank = 51200,
     regen = 405,
     size = 102,
@@ -8644,6 +8847,7 @@ new Shield() {
 
 new Shield() {
     name = "Primal Elephant Hide",
+    tech = 14,
     bank = 47100,
     regen = 540,
     size = 131,
@@ -8655,6 +8859,7 @@ new Shield() {
 
 new Shield() {
     name = "Primal Leopard Fur",
+    tech = 14,
     bank = 24400,
     regen = 368,
     size = 28,
@@ -8666,6 +8871,7 @@ new Shield() {
 
 new Shield() {
     name = "Primal Monkey Skin",
+    tech = 14,
     bank = 34000,
     regen = 587,
     size = 52,
@@ -8677,6 +8883,7 @@ new Shield() {
 
 new Shield() {
     name = "Primal Tiger Armor",
+    tech = 14,
     bank = 45500,
     regen = 522,
     size = 95,
@@ -8688,6 +8895,7 @@ new Shield() {
 
 new Shield() {
     name = "Slimeberg Debouncer",
+    tech = 14,
     bank = 19700,
     regen = 447,
     size = 47,
@@ -8699,6 +8907,7 @@ new Shield() {
 
 new Shield() {
     name = "ZombieStop",
+    tech = 14,
     bank = 44300,
     regen = 83,
     size = 54,
@@ -8710,6 +8919,7 @@ new Shield() {
 
 new Shield() {
     name = "Aratta Krmikosaguruka",
+    tech = 15,
     bank = 36300,
     regen = 283,
     size = 36,
@@ -8721,6 +8931,7 @@ new Shield() {
 
 new Shield() {
     name = "Basil Mega Sheath",
+    tech = 15,
     bank = 48600,
     regen = 828,
     size = 143,
@@ -8732,6 +8943,7 @@ new Shield() {
 
 new Shield() {
     name = "Face Hugger's Husk",
+    tech = 15,
     bank = 38300,
     regen = 85,
     size = 13,
@@ -8743,6 +8955,7 @@ new Shield() {
 
 new Shield() {
     name = "Faranji Expeditor",
+    tech = 15,
     bank = 36500,
     regen = 622,
     size = 30,
@@ -8754,6 +8967,7 @@ new Shield() {
 
 new Shield() {
     name = "Flood Gate",
+    tech = 15,
     bank = 15400,
     regen = 1035,
     size = 37,
@@ -8765,6 +8979,7 @@ new Shield() {
 
 new Shield() {
     name = "GhoulStop",
+    tech = 15,
     bank = 55700,
     regen = 104,
     size = 100,
@@ -8776,6 +8991,7 @@ new Shield() {
 
 new Shield() {
     name = "Gigantic Radiated Shell",
+    tech = 15,
     bank = 48500,
     regen = 550,
     size = 262,
@@ -8787,6 +9003,7 @@ new Shield() {
 
 new Shield() {
     name = "Heavenly Gate",
+    tech = 15,
     bank = 38900,
     regen = 580,
     size = 55,
@@ -8798,6 +9015,7 @@ new Shield() {
 
 new Shield() {
     name = "Lil' Thang",
+    tech = 15,
     bank = 33000,
     regen = 704,
     size = 14,
@@ -8809,6 +9027,7 @@ new Shield() {
 
 new Shield() {
     name = "Mercedian Durasteel Plating",
+    tech = 15,
     bank = 28700,
     regen = 429,
     size = 14,
@@ -8820,6 +9039,7 @@ new Shield() {
 
 new Shield() {
     name = "Micro Radiated Shell",
+    tech = 15,
     bank = 30700,
     regen = 458,
     size = 24,
@@ -8831,6 +9051,7 @@ new Shield() {
 
 new Shield() {
     name = "Nano Radiated Shell",
+    tech = 15,
     bank = 25400,
     regen = 379,
     size = 11,
@@ -8842,6 +9063,7 @@ new Shield() {
 
 new Shield() {
     name = "Oversized Radiated Shell",
+    tech = 15,
     bank = 46500,
     regen = 527,
     size = 127,
@@ -8853,6 +9075,7 @@ new Shield() {
 
 new Shield() {
     name = "Phantomstream",
+    tech = 15,
     bank = 22600,
     regen = 336,
     size = 21,
@@ -8864,6 +9087,7 @@ new Shield() {
 
 new Shield() {
     name = "Phobos Blockade",
+    tech = 15,
     bank = 35900,
     regen = 537,
     size = 40,
@@ -8875,6 +9099,7 @@ new Shield() {
 
 new Shield() {
     name = "Radiated Shell",
+    tech = 15,
     bank = 40400,
     regen = 458,
     size = 56,
@@ -8886,6 +9111,7 @@ new Shield() {
 
 new Shield() {
     name = "Radiated Shell+",
+    tech = 15,
     bank = 44500,
     regen = 504,
     size = 55,
@@ -8897,6 +9123,7 @@ new Shield() {
 
 new Shield() {
     name = "Strontium Shield",
+    tech = 15,
     bank = 53100,
     regen = 602,
     size = 185,
@@ -8910,6 +9137,7 @@ new Shield() {
 
 new Shield() {
     name = "Vazaha Haven 9",
+    tech = 15,
     bank = 56600,
     regen = 642,
     size = 57,
@@ -8921,6 +9149,7 @@ new Shield() {
 
 new Shield() {
     name = "Vazaha Protector 9",
+    tech = 15,
     bank = 45700,
     regen = 780,
     size = 33,
@@ -8932,6 +9161,7 @@ new Shield() {
 
 new Shield() {
     name = "Vazaha Sanctuary 9",
+    tech = 15,
     bank = 69000,
     regen = 539,
     size = 86,
@@ -8943,6 +9173,7 @@ new Shield() {
 
 new Shield() {
     name = "Demented Lil' Thang",
+    tech = 16,
     bank = 32800,
     regen = 651,
     size = 15,
@@ -8954,6 +9185,7 @@ new Shield() {
 
 new Shield() {
     name = "Hell's Gate",
+    tech = 16,
     bank = 44500,
     regen = 657,
     size = 63,
@@ -8965,6 +9197,7 @@ new Shield() {
 
 new Shield() {
     name = "Lil' O Wisp",
+    tech = 16,
     bank = 36200,
     regen = 719,
     size = 16,
@@ -8976,6 +9209,7 @@ new Shield() {
 
 new Shield() {
     name = "Monsoon Gate",
+    tech = 16,
     bank = 17300,
     regen = 1150,
     size = 41,
@@ -8987,6 +9221,7 @@ new Shield() {
 
 new Shield() {
     name = "Paxian Sovereign Explorer",
+    tech = 16,
     bank = 34000,
     regen = 503,
     size = 61,
@@ -8998,6 +9233,7 @@ new Shield() {
 
 new Shield() {
     name = "Reinforced Alien Cocoon",
+    tech = 16,
     bank = 26300,
     regen = 579,
     size = 32,
@@ -9009,6 +9245,7 @@ new Shield() {
 
 new Shield() {
     name = "Space Troll Shield",
+    tech = 16,
     bank = 30500,
     regen = 1513,
     size = 124,
@@ -9020,6 +9257,7 @@ new Shield() {
 
 new Shield() {
     name = "Tornado Gate",
+    tech = 17,
     bank = 19300,
     regen = 1271,
     size = 45,
@@ -9031,6 +9269,7 @@ new Shield() {
 
 new Shield() {
     name = "Undershirt",
+    tech = 17,
     bank = 58600,
     regen = 447,
     size = 58,
@@ -9042,6 +9281,7 @@ new Shield() {
 
 new Shield() {
     name = "Vazaha Haven X",
+    tech = 17,
     bank = 60500,
     regen = 671,
     size = 66,
@@ -9053,6 +9293,7 @@ new Shield() {
 
 new Shield() {
     name = "Vazaha Protector X",
+    tech = 17,
     bank = 51700,
     regen = 862,
     size = 37,
@@ -9064,6 +9305,7 @@ new Shield() {
 
 new Shield() {
     name = "Vazaha Sanctuary X",
+    tech = 17,
     bank = 69300,
     regen = 529,
     size = 95,
@@ -9075,6 +9317,7 @@ new Shield() {
 
 new Shield() {
     name = "Demented Undershirt",
+    tech = 18,
     bank = 54300,
     regen = 410,
     size = 59,
@@ -9086,6 +9329,7 @@ new Shield() {
 
 new Shield() {
     name = "Hurricane Gate",
+    tech = 18,
     bank = 21500,
     regen = 1400,
     size = 50,
@@ -9097,6 +9341,7 @@ new Shield() {
 
 new Shield() {
     name = "Jelly Skin",
+    tech = 18,
     bank = 52000,
     regen = 1011,
     size = 79,
@@ -9108,6 +9353,7 @@ new Shield() {
 
 new Shield() {
     name = "Juju Embada",
+    tech = 18,
     bank = 52200,
     regen = 1014,
     size = 79,
@@ -9119,6 +9365,7 @@ new Shield() {
 
 new Shield() {
     name = "Juju Hugga",
+    tech = 18,
     bank = 58200,
     regen = 1131,
     size = 88,
@@ -9130,6 +9377,7 @@ new Shield() {
 
 new Shield() {
     name = "Mako Skin",
+    tech = 18,
     bank = 38000,
     regen = 819,
     size = 68,
@@ -9141,6 +9389,7 @@ new Shield() {
 
 new Shield() {
     name = "Misdirection",
+    tech = 18,
     bank = 51100,
     regen = 1102,
     size = 79,
@@ -9152,6 +9401,7 @@ new Shield() {
 
 new Shield() {
     name = "Morgan's Fortifications",
+    tech = 18,
     bank = 78600,
     regen = 862,
     size = 267,
@@ -9163,6 +9413,7 @@ new Shield() {
 
 new Shield() {
     name = "Pumpkin Skin",
+    tech = 18,
     bank = 63600,
     regen = 698,
     size = 67,
@@ -9174,6 +9425,7 @@ new Shield() {
 
 new Shield() {
     name = "Stingray Skin",
+    tech = 18,
     bank = 40300,
     regen = 664,
     size = 30,
@@ -9185,6 +9437,7 @@ new Shield() {
 
 new Shield() {
     name = "Swordfish Skin",
+    tech = 18,
     bank = 56500,
     regen = 932,
     size = 100,
@@ -9196,6 +9449,7 @@ new Shield() {
 
 new Shield() {
     name = "Twilight Blockade",
+    tech = 18,
     bank = 48300,
     regen = 699,
     size = 37,
@@ -9207,6 +9461,7 @@ new Shield() {
 
 new Shield() {
     name = "Vampyre Skin",
+    tech = 18,
     bank = 48700,
     regen = 704,
     size = 114,
@@ -9218,6 +9473,7 @@ new Shield() {
 
 new Shield() {
     name = "Aratta Krmikos'alasa",
+    tech = 19,
     bank = 59200,
     regen = 442,
     size = 58,
@@ -9229,6 +9485,7 @@ new Shield() {
 
 new Shield() {
     name = "Demented Misdirection",
+    tech = 19,
     bank = 50900,
     regen = 1088,
     size = 86,
@@ -9240,6 +9497,7 @@ new Shield() {
 
 new Shield() {
     name = "Give and Take",
+    tech = 19,
     bank = 64700,
     regen = 1057,
     size = 94,
@@ -9251,6 +9509,7 @@ new Shield() {
 
 new Shield() {
     name = "Jumbawa Jugga",
+    tech = 19,
     bank = 69900,
     regen = 1142,
     size = 101,
@@ -9262,6 +9521,7 @@ new Shield() {
 
 new Shield() {
     name = "Levasseur's Bulkhead",
+    tech = 19,
     bank = 48500,
     regen = 694,
     size = 68,
@@ -9273,6 +9533,7 @@ new Shield() {
 
 new Shield() {
     name = "Oversized Misdirection",
+    tech = 19,
     bank = 65000,
     regen = 1390,
     size = 199,
@@ -9284,6 +9545,7 @@ new Shield() {
 
 new Shield() {
     name = "Venusian Safeguard",
+    tech = 19,
     bank = 59700,
     regen = 1148,
     size = 90,
@@ -9295,6 +9557,7 @@ new Shield() {
 
 new Shield() {
     name = "Anaconda Protoarmor",
+    tech = 20,
     bank = 61200,
     regen = 1166,
     size = 47,
@@ -9306,6 +9569,7 @@ new Shield() {
 
 new Shield() {
     name = "Armored Alien Cocoon",
+    tech = 20,
     bank = 43500,
     regen = 921,
     size = 52,
@@ -9317,6 +9581,7 @@ new Shield() {
 
 new Shield() {
     name = "Brackish Poseidon Shield",
+    tech = 20,
     bank = 54100,
     regen = 581,
     size = 75,
@@ -9328,6 +9593,7 @@ new Shield() {
 
 new Shield() {
     name = "Bunny Fur",
+    tech = 20,
     bank = 59600,
     regen = 641,
     size = 83,
@@ -9339,6 +9605,7 @@ new Shield() {
 
 new Shield() {
     name = "Crystalline Shield",
+    tech = 20,
     bank = 64200,
     regen = 1358,
     size = 80,
@@ -9350,6 +9617,7 @@ new Shield() {
 
 new Shield() {
     name = "Dark Curse Armor",
+    tech = 20,
     bank = 91000,
     regen = 674,
     size = 60,
@@ -9361,6 +9629,7 @@ new Shield() {
 
 new Shield() {
     name = "Dark Shielding",
+    tech = 20,
     bank = 81200,
     regen = 1150,
     size = 172,
@@ -9372,6 +9641,7 @@ new Shield() {
 
 new Shield() {
     name = "Defective LastLine",
+    tech = 20,
     bank = 38300,
     regen = 1822,
     size = 83,
@@ -9383,6 +9653,7 @@ new Shield() {
 
 new Shield() {
     name = "Demented Give and Take",
+    tech = 20,
     bank = 64200,
     regen = 1039,
     size = 102,
@@ -9394,6 +9665,7 @@ new Shield() {
 
 new Shield() {
     name = "Demented Jumbawa Jugga",
+    tech = 20,
     bank = 59500,
     regen = 962,
     size = 95,
@@ -9405,6 +9677,7 @@ new Shield() {
 
 new Shield() {
     name = "Demented Titan Shield+",
+    tech = 20,
     bank = 80800,
     regen = 869,
     size = 108,
@@ -9416,6 +9689,7 @@ new Shield() {
 
 new Shield() {
     name = "Dented Ares Shield",
+    tech = 20,
     bank = 35900,
     regen = 508,
     size = 32,
@@ -9427,6 +9701,7 @@ new Shield() {
 
 new Shield() {
     name = "Dented Hephaestus Shield",
+    tech = 20,
     bank = 55300,
     regen = 895,
     size = 131,
@@ -9438,6 +9713,7 @@ new Shield() {
 
 new Shield() {
     name = "Dented Hermes Shield",
+    tech = 20,
     bank = 39900,
     regen = 564,
     size = 58,
@@ -9449,6 +9725,7 @@ new Shield() {
 
 new Shield() {
     name = "Dissipated Zeus Shield",
+    tech = 20,
     bank = 45600,
     regen = 868,
     size = 147,
@@ -9460,6 +9737,7 @@ new Shield() {
 
 new Shield() {
     name = "Drake's Bastion",
+    tech = 20,
     bank = 87800,
     regen = 650,
     size = 236,
@@ -9471,6 +9749,7 @@ new Shield() {
 
 new Shield() {
     name = "Drake's Fortified Bastion",
+    tech = 20,
     bank = 96700,
     regen = 716,
     size = 282,
@@ -9482,6 +9761,7 @@ new Shield() {
 
 new Shield() {
     name = "Drake's Ruined Bastion",
+    tech = 20,
     bank = 82800,
     regen = 613,
     size = 199,
@@ -9493,6 +9773,7 @@ new Shield() {
 
 new Shield() {
     name = "Eclipse Blockade",
+    tech = 20,
     bank = 55200,
     regen = 782,
     size = 22,
@@ -9504,6 +9785,7 @@ new Shield() {
 
 new Shield() {
     name = "Giant Space Alien's Husk",
+    tech = 20,
     bank = 81000,
     regen = 1147,
     size = 114,
@@ -9515,6 +9797,7 @@ new Shield() {
 
 new Shield() {
     name = "Gigantic Give and Take",
+    tech = 20,
     bank = 85700,
     regen = 1386,
     size = 491,
@@ -9526,6 +9809,7 @@ new Shield() {
 
 new Shield() {
     name = "Gigantic Misdirection",
+    tech = 20,
     bank = 74900,
     regen = 1584,
     size = 455,
@@ -9537,6 +9821,7 @@ new Shield() {
 
 new Shield() {
     name = "Golagoay Vazaha Defense Unit",
+    tech = 20,
     bank = 79500,
     regen = 1286,
     size = 83,
@@ -9548,6 +9833,7 @@ new Shield() {
 
 new Shield() {
     name = "Lion Armor",
+    tech = 20,
     bank = 65700,
     regen = 1062,
     size = 93,
@@ -9559,6 +9845,7 @@ new Shield() {
 
 new Shield() {
     name = "Malfunctionning Qi'Uka",
+    tech = 20,
     bank = 64600,
     regen = 1231,
     size = 102,
@@ -9570,6 +9857,7 @@ new Shield() {
 
 new Shield() {
     name = "Mercurian Bulwark",
+    tech = 20,
     bank = 71100,
     regen = 1354,
     size = 106,
@@ -9581,6 +9869,7 @@ new Shield() {
 
 new Shield() {
     name = "Oversized Give and Take",
+    tech = 20,
     bank = 82100,
     regen = 1328,
     size = 236,
@@ -9592,6 +9881,7 @@ new Shield() {
 
 new Shield() {
     name = "Panther Skin",
+    tech = 20,
     bank = 52900,
     regen = 1007,
     size = 42,
@@ -9603,6 +9893,7 @@ new Shield() {
 
 new Shield() {
     name = "Primal Lion Armor",
+    tech = 20,
     bank = 71400,
     regen = 1155,
     size = 106,
@@ -9614,6 +9905,7 @@ new Shield() {
 
 new Shield() {
     name = "Primal Panther Skin",
+    tech = 20,
     bank = 57500,
     regen = 1095,
     size = 45,
@@ -9625,6 +9917,7 @@ new Shield() {
 
 new Shield() {
     name = "Primal Rhino Hide",
+    tech = 20,
     bank = 86200,
     regen = 1395,
     size = 256,
@@ -9636,6 +9929,7 @@ new Shield() {
 
 new Shield() {
     name = "Primal Zebra Hide",
+    tech = 20,
     bank = 67500,
     regen = 1092,
     size = 50,
@@ -9647,6 +9941,7 @@ new Shield() {
 
 new Shield() {
     name = "Protection of Tobal",
+    tech = 20,
     bank = 69900,
     regen = 1131,
     size = 78,
@@ -9658,6 +9953,7 @@ new Shield() {
 
 new Shield() {
     name = "Reaver Shield",
+    tech = 20,
     bank = 52000,
     regen = 737,
     size = 80,
@@ -9669,6 +9965,7 @@ new Shield() {
 
 new Shield() {
     name = "Rhino Hide",
+    tech = 20,
     bank = 79300,
     regen = 1283,
     size = 228,
@@ -9680,6 +9977,7 @@ new Shield() {
 
 new Shield() {
     name = "The Emperor's Protector",
+    tech = 20,
     bank = 79200,
     regen = 1123,
     size = 112,
@@ -9691,6 +9989,7 @@ new Shield() {
 
 new Shield() {
     name = "Titan Shield",
+    tech = 20,
     bank = 75100,
     regen = 807,
     size = 102,
@@ -9702,6 +10001,7 @@ new Shield() {
 
 new Shield() {
     name = "Titan Shield+",
+    tech = 20,
     bank = 82600,
     regen = 888,
     size = 101,
@@ -9713,6 +10013,7 @@ new Shield() {
 
 new Shield() {
     name = "Unt Faranji Trekker",
+    tech = 20,
     bank = 41100,
     regen = 870,
     size = 42,
@@ -9724,6 +10025,7 @@ new Shield() {
 
 new Shield() {
     name = "Vazaha Haven XX",
+    tech = 20,
     bank = 82300,
     regen = 884,
     size = 88,
@@ -9735,6 +10037,7 @@ new Shield() {
 
 new Shield() {
     name = "Vazaha Protector XX",
+    tech = 20,
     bank = 70300,
     regen = 1137,
     size = 50,
@@ -9746,6 +10049,7 @@ new Shield() {
 
 new Shield() {
     name = "Vazaha Sanctuary XX",
+    tech = 20,
     bank = 94200,
     regen = 698,
     size = 129,
@@ -9757,6 +10061,7 @@ new Shield() {
 
 new Shield() {
     name = "Zebra Hide",
+    tech = 20,
     bank = 62100,
     regen = 1005,
     size = 46,
@@ -9768,6 +10073,7 @@ new Shield() {
 
 new Shield() {
     name = "Ambivalence",
+    tech = 21,
     bank = 99900,
     regen = 1064,
     size = 285,
@@ -9780,6 +10086,7 @@ new Shield() {
 
 new Shield() {
     name = "Bloodstained Ares Shield",
+    tech = 21,
     bank = 70900,
     regen = 996,
     size = 64,
@@ -9791,6 +10098,7 @@ new Shield() {
 
 new Shield() {
     name = "Bloodstained Mars Shield",
+    tech = 21,
     bank = 77700,
     regen = 1091,
     size = 74,
@@ -9802,6 +10110,7 @@ new Shield() {
 
 new Shield() {
     name = "Bole Shield",
+    tech = 21,
     bank = 42300,
     regen = 592,
     size = 38,
@@ -9813,6 +10122,7 @@ new Shield() {
 
 new Shield() {
     name = "Concentrated Jupiter Shield",
+    tech = 21,
     bank = 72800,
     regen = 1019,
     size = 119,
@@ -9824,6 +10134,7 @@ new Shield() {
 
 new Shield() {
     name = "Concentrated Zeus Shield",
+    tech = 21,
     bank = 67800,
     regen = 949,
     size = 103,
@@ -9835,6 +10146,7 @@ new Shield() {
 
 new Shield() {
     name = "Dark Doom Shield",
+    tech = 21,
     bank = 89500,
     regen = 1256,
     size = 254,
@@ -9846,6 +10158,7 @@ new Shield() {
 
 new Shield() {
     name = "Darkstream",
+    tech = 21,
     bank = 34500,
     regen = 484,
     size = 17,
@@ -9857,6 +10170,7 @@ new Shield() {
 
 new Shield() {
     name = "Distilled Neptune Shield",
+    tech = 21,
     bank = 89000,
     regen = 948,
     size = 62,
@@ -9868,6 +10182,7 @@ new Shield() {
 
 new Shield() {
     name = "Distilled Poseidon Shield",
+    tech = 21,
     bank = 82900,
     regen = 883,
     size = 58,
@@ -9879,6 +10194,7 @@ new Shield() {
 
 new Shield() {
     name = "Equivocation",
+    tech = 21,
     bank = 79800,
     regen = 1507,
     size = 502,
@@ -9891,6 +10207,7 @@ new Shield() {
 
 new Shield() {
     name = "Flaming Snow Guard",
+    tech = 21,
     bank = 65600,
     regen = 1238,
     size = 82,
@@ -9902,6 +10219,7 @@ new Shield() {
 
 new Shield() {
     name = "Heavy Ares Shield",
+    tech = 21,
     bank = 72400,
     regen = 1016,
     size = 64,
@@ -9914,6 +10232,7 @@ new Shield() {
 
 new Shield() {
     name = "Heavy Bloodstained Ares Shield",
+    tech = 21,
     bank = 80200,
     regen = 1127,
     size = 145,
@@ -9926,6 +10245,7 @@ new Shield() {
 
 new Shield() {
     name = "Heavy Bloodstained Mars Shield",
+    tech = 21,
     bank = 89000,
     regen = 1250,
     size = 173,
@@ -9938,6 +10258,7 @@ new Shield() {
 
 new Shield() {
     name = "Heavy Hephaestus Coppersmith Shield",
+    tech = 21,
     bank = 111000,
     regen = 1187,
     size = 356,
@@ -9949,6 +10270,7 @@ new Shield() {
 
 new Shield() {
     name = "Heavy Hephaestus Shield",
+    tech = 21,
     bank = 97400,
     regen = 1561,
     size = 305,
@@ -9960,6 +10282,7 @@ new Shield() {
 
 new Shield() {
     name = "Heavy Mars Shield",
+    tech = 21,
     bank = 84800,
     regen = 1190,
     size = 113,
@@ -9972,6 +10295,7 @@ new Shield() {
 
 new Shield() {
     name = "Heavy Vulcan Coppersmith Shield",
+    tech = 21,
     bank = 120000,
     regen = 1274,
     size = 407,
@@ -9983,6 +10307,7 @@ new Shield() {
 
 new Shield() {
     name = "Heavy Vulcan Shield",
+    tech = 21,
     bank = 105000,
     regen = 1677,
     size = 339,
@@ -9994,6 +10319,7 @@ new Shield() {
 
 new Shield() {
     name = "Hephaestus Buckler",
+    tech = 21,
     bank = 78100,
     regen = 1252,
     size = 93,
@@ -10005,6 +10331,7 @@ new Shield() {
 
 new Shield() {
     name = "Hephaestus Coppersmith Shield",
+    tech = 21,
     bank = 104000,
     regen = 1110,
     size = 250,
@@ -10016,6 +10343,7 @@ new Shield() {
 
 new Shield() {
     name = "Hephaestus Shield",
+    tech = 21,
     bank = 84400,
     regen = 1353,
     size = 199,
@@ -10027,6 +10355,7 @@ new Shield() {
 
 new Shield() {
     name = "Hermes Quicksilver Shield",
+    tech = 21,
     bank = 62200,
     regen = 872,
     size = 139,
@@ -10038,6 +10367,7 @@ new Shield() {
 
 new Shield() {
     name = "Hermes Shield",
+    tech = 21,
     bank = 59800,
     regen = 837,
     size = 88,
@@ -10049,6 +10379,7 @@ new Shield() {
 
 new Shield() {
     name = "Hydra Hide",
+    tech = 21,
     bank = 40900,
     regen = 1927,
     size = 70,
@@ -10060,6 +10391,7 @@ new Shield() {
 
 new Shield() {
     name = "Indecision",
+    tech = 21,
     bank = 108000,
     regen = 1149,
     size = 332,
@@ -10073,6 +10405,7 @@ new Shield() {
 
 new Shield() {
     name = "Jupiter Olympios Shield",
+    tech = 21,
     bank = 88700,
     regen = 1675,
     size = 328,
@@ -10084,6 +10417,7 @@ new Shield() {
 
 new Shield() {
     name = "Kidd's Regenerative Shielding",
+    tech = 21,
     bank = 89800,
     regen = 1695,
     size = 287,
@@ -10095,6 +10429,7 @@ new Shield() {
 
 new Shield() {
     name = "Kidd's Resilient Shielding",
+    tech = 21,
     bank = 117000,
     regen = 862,
     size = 286,
@@ -10106,6 +10441,7 @@ new Shield() {
 
 new Shield() {
     name = "Lagrangian",
+    tech = 21,
     bank = 95700,
     regen = 1534,
     size = 205,
@@ -10117,6 +10453,7 @@ new Shield() {
 
 new Shield() {
     name = "LastLine",
+    tech = 21,
     bank = 46300,
     regen = 2185,
     size = 107,
@@ -10128,6 +10465,7 @@ new Shield() {
 
 new Shield() {
     name = "LastLine+",
+    tech = 21,
     bank = 53000,
     regen = 2500,
     size = 132,
@@ -10140,6 +10478,7 @@ new Shield() {
 
 new Shield() {
     name = "Mercury Quicksilver Shield",
+    tech = 21,
     bank = 70300,
     regen = 985,
     size = 161,
@@ -10151,6 +10490,7 @@ new Shield() {
 
 new Shield() {
     name = "Nanite Ares Shield",
+    tech = 21,
     bank = 51300,
     regen = 719,
     size = 23,
@@ -10162,6 +10502,7 @@ new Shield() {
 
 new Shield() {
     name = "Nanite Mars Shield",
+    tech = 21,
     bank = 60200,
     regen = 842,
     size = 27,
@@ -10173,6 +10514,7 @@ new Shield() {
 
 new Shield() {
     name = "Neptune Hippios Shield",
+    tech = 21,
     bank = 95700,
     regen = 1019,
     size = 135,
@@ -10184,6 +10526,7 @@ new Shield() {
 
 new Shield() {
     name = "Neptune, The Earthshaker Shield",
+    tech = 21,
     bank = 100000,
     regen = 1070,
     size = 141,
@@ -10195,6 +10538,7 @@ new Shield() {
 
 new Shield() {
     name = "Overshirt",
+    tech = 21,
     bank = 84200,
     regen = 897,
     size = 116,
@@ -10206,6 +10550,7 @@ new Shield() {
 
 new Shield() {
     name = "Poseidon Hippios Shield",
+    tech = 21,
     bank = 89100,
     regen = 949,
     size = 124,
@@ -10217,6 +10562,7 @@ new Shield() {
 
 new Shield() {
     name = "Poseidon Shield",
+    tech = 21,
     bank = 82500,
     regen = 879,
     size = 113,
@@ -10228,6 +10574,7 @@ new Shield() {
 
 new Shield() {
     name = "Poseidon, The Earthshaker Shield",
+    tech = 21,
     bank = 93600,
     regen = 997,
     size = 130,
@@ -10239,6 +10586,7 @@ new Shield() {
 
 new Shield() {
     name = "Pretender Ares Shield",
+    tech = 21,
     bank = 59700,
     regen = 838,
     size = 52,
@@ -10250,6 +10598,7 @@ new Shield() {
 
 new Shield() {
     name = "Prevarication",
+    tech = 21,
     bank = 81700,
     regen = 1713,
     size = 527,
@@ -10262,6 +10611,7 @@ new Shield() {
 
 new Shield() {
     name = "Qo'kushi's Koqui'uka",
+    tech = 21,
     bank = 74700,
     regen = 1050,
     size = 106,
@@ -10273,6 +10623,7 @@ new Shield() {
 
 new Shield() {
     name = "Scopic Hermes Quicksilver Shield",
+    tech = 21,
     bank = 70800,
     regen = 992,
     size = 213,
@@ -10284,6 +10635,7 @@ new Shield() {
 
 new Shield() {
     name = "Scopic Hermes Shield",
+    tech = 21,
     bank = 72800,
     regen = 1020,
     size = 216,
@@ -10295,6 +10647,7 @@ new Shield() {
 
 new Shield() {
     name = "Scopic Mercury Quicksilver Shield",
+    tech = 21,
     bank = 72800,
     regen = 1019,
     size = 224,
@@ -10306,6 +10659,7 @@ new Shield() {
 
 new Shield() {
     name = "Scopic Mercury Shield",
+    tech = 21,
     bank = 77500,
     regen = 1086,
     size = 231,
@@ -10317,6 +10671,7 @@ new Shield() {
 
 new Shield() {
     name = "Sedition",
+    tech = 21,
     bank = 77800,
     regen = 1092,
     size = 109,
@@ -10328,6 +10683,7 @@ new Shield() {
 
 new Shield() {
     name = "Solarian Rampart",
+    tech = 21,
     bank = 72300,
     regen = 1365,
     size = 108,
@@ -10339,6 +10695,7 @@ new Shield() {
 
 new Shield() {
     name = "Subversion",
+    tech = 21,
     bank = 72000,
     regen = 1011,
     size = 101,
@@ -10350,6 +10707,7 @@ new Shield() {
 
 new Shield() {
     name = "Surging Neptune Shield",
+    tech = 21,
     bank = 110000,
     regen = 1172,
     size = 302,
@@ -10361,6 +10719,7 @@ new Shield() {
 
 new Shield() {
     name = "Surging Poseidon Shield",
+    tech = 21,
     bank = 102000,
     regen = 1092,
     size = 278,
@@ -10372,6 +10731,7 @@ new Shield() {
 
 new Shield() {
     name = "Tapered Hermes Shield",
+    tech = 21,
     bank = 61500,
     regen = 861,
     size = 68,
@@ -10383,6 +10743,7 @@ new Shield() {
 
 new Shield() {
     name = "Tapered Mercury Shield",
+    tech = 21,
     bank = 64200,
     regen = 899,
     size = 72,
@@ -10394,6 +10755,7 @@ new Shield() {
 
 new Shield() {
     name = "Umber Shield",
+    tech = 21,
     bank = 73600,
     regen = 1180,
     size = 113,
@@ -10405,6 +10767,7 @@ new Shield() {
 
 new Shield() {
     name = "Voluminous Jupiter Olympios Shield",
+    tech = 21,
     bank = 102000,
     regen = 1932,
     size = 1882,
@@ -10416,6 +10779,7 @@ new Shield() {
 
 new Shield() {
     name = "Voluminous Jupiter Shield",
+    tech = 21,
     bank = 94500,
     regen = 1784,
     size = 648,
@@ -10427,6 +10791,7 @@ new Shield() {
 
 new Shield() {
     name = "Voluminous Zeus Olympios Shield",
+    tech = 21,
     bank = 93400,
     regen = 1763,
     size = 1600,
@@ -10438,6 +10803,7 @@ new Shield() {
 
 new Shield() {
     name = "Voluminous Zeus Shield",
+    tech = 21,
     bank = 86200,
     regen = 1627,
     size = 549,
@@ -10449,6 +10815,7 @@ new Shield() {
 
 new Shield() {
     name = "Vulcan Buckler",
+    tech = 21,
     bank = 83900,
     regen = 1345,
     size = 103,
@@ -10460,6 +10827,7 @@ new Shield() {
 
 new Shield() {
     name = "Vulcan Coppersmith Shield",
+    tech = 21,
     bank = 112000,
     regen = 1192,
     size = 286,
@@ -10471,6 +10839,7 @@ new Shield() {
 
 new Shield() {
     name = "Wenge Shield",
+    tech = 21,
     bank = 81800,
     regen = 1311,
     size = 183,
@@ -10482,6 +10851,7 @@ new Shield() {
 
 new Shield() {
     name = "Zeus Olympios Shield",
+    tech = 21,
     bank = 82600,
     regen = 1560,
     size = 284,
@@ -10493,6 +10863,7 @@ new Shield() {
 
 new Shield() {
     name = "Zeus Shield",
+    tech = 21,
     bank = 76500,
     regen = 1444,
     size = 245,
@@ -10504,6 +10875,7 @@ new Shield() {
 
 new Shield() {
     name = "Zombie Bunny Stop",
+    tech = 21,
     bank = 117000,
     regen = 862,
     size = 303,
@@ -10515,6 +10887,7 @@ new Shield() {
 
 new Shield() {
     name = "Antu Varman",
+    tech = 22,
     bank = 109000,
     regen = 1154,
     size = 317,
@@ -10527,6 +10900,7 @@ new Shield() {
 
 new Shield() {
     name = "Antu Varmansamvita",
+    tech = 22,
     bank = 118000,
     regen = 1247,
     size = 357,
@@ -10539,6 +10913,7 @@ new Shield() {
 
 new Shield() {
     name = "Ayudhin Kavaca",
+    tech = 22,
     bank = 76300,
     regen = 1060,
     size = 169,
@@ -10550,6 +10925,7 @@ new Shield() {
 
 new Shield() {
     name = "Ayudhin Kavacakrura",
+    tech = 22,
     bank = 82400,
     regen = 1144,
     size = 188,
@@ -10562,6 +10938,7 @@ new Shield() {
 
 new Shield() {
     name = "Bhisaj Kavaca",
+    tech = 22,
     bank = 95800,
     regen = 1793,
     size = 1267,
@@ -10575,6 +10952,7 @@ new Shield() {
 
 new Shield() {
     name = "Cara Krmikos'ara",
+    tech = 22,
     bank = 82300,
     regen = 1145,
     size = 102,
@@ -10587,6 +10965,7 @@ new Shield() {
 
 new Shield() {
     name = "Cara Krmikosa",
+    tech = 22,
     bank = 76200,
     regen = 1060,
     size = 86,
@@ -10598,6 +10977,7 @@ new Shield() {
 
 new Shield() {
     name = "Corrupted Ducky",
+    tech = 22,
     bank = 41800,
     regen = 1956,
     size = 32,
@@ -10609,6 +10989,7 @@ new Shield() {
 
 new Shield() {
     name = "Desolator's Matrix",
+    tech = 22,
     bank = 57400,
     regen = 797,
     size = 76,
@@ -10621,6 +11002,7 @@ new Shield() {
 
 new Shield() {
     name = "Dhatri Sicaya",
+    tech = 22,
     bank = 95100,
     regen = 1004,
     size = 136,
@@ -10632,6 +11014,7 @@ new Shield() {
 
 new Shield() {
     name = "Dhatri Sicayadeva",
+    tech = 22,
     bank = 103000,
     regen = 1087,
     size = 154,
@@ -10643,6 +11026,7 @@ new Shield() {
 
 new Shield() {
     name = "Enduring Bulwark",
+    tech = 22,
     bank = 113000,
     regen = 1192,
     size = 357,
@@ -10655,6 +11039,7 @@ new Shield() {
 
 new Shield() {
     name = "Gargantuan Give and Take",
+    tech = 22,
     bank = 112000,
     regen = 1773,
     size = 1593,
@@ -10666,6 +11051,7 @@ new Shield() {
 
 new Shield() {
     name = "Gargantuan Misdirection",
+    tech = 22,
     bank = 97600,
     regen = 2027,
     size = 1471,
@@ -10677,6 +11063,7 @@ new Shield() {
 
 new Shield() {
     name = "Hyperbole Stream",
+    tech = 22,
     bank = 43000,
     regen = 597,
     size = 44,
@@ -10688,6 +11075,7 @@ new Shield() {
 
 new Shield() {
     name = "Lunarian Destructor Shield",
+    tech = 22,
     bank = 95100,
     regen = 1004,
     size = 156,
@@ -10699,6 +11087,7 @@ new Shield() {
 
 new Shield() {
     name = "Lunarian Energized Shield",
+    tech = 22,
     bank = 104000,
     regen = 755,
     size = 155,
@@ -10710,6 +11099,7 @@ new Shield() {
 
 new Shield() {
     name = "Lunarian Modulating Shield",
+    tech = 22,
     bank = 104000,
     regen = 755,
     size = 139,
@@ -10721,6 +11111,7 @@ new Shield() {
 
 new Shield() {
     name = "Lunarstream",
+    tech = 22,
     bank = 36300,
     regen = 504,
     size = 34,
@@ -10732,6 +11123,7 @@ new Shield() {
 
 new Shield() {
     name = "Lurker's Blind",
+    tech = 22,
     bank = 87600,
     regen = 1219,
     size = 185,
@@ -10743,6 +11135,7 @@ new Shield() {
 
 new Shield() {
     name = "Mini Moe Mail",
+    tech = 22,
     bank = 77600,
     regen = 1232,
     size = 147,
@@ -10755,6 +11148,7 @@ new Shield() {
 
 new Shield() {
     name = "Moe Minion Mane",
+    tech = 22,
     bank = 118000,
     regen = 205,
     size = 250,
@@ -10766,6 +11160,7 @@ new Shield() {
 
 new Shield() {
     name = "Mythical Safeguard",
+    tech = 22,
     bank = 95000,
     regen = 1777,
     size = 806,
@@ -10778,6 +11173,7 @@ new Shield() {
 
 new Shield() {
     name = "Mythos Bulwark",
+    tech = 22,
     bank = 90600,
     regen = 956,
     size = 96,
@@ -10789,6 +11185,7 @@ new Shield() {
 
 new Shield() {
     name = "Sahvitra Krmikosa",
+    tech = 22,
     bank = 61900,
     regen = 654,
     size = 63,
@@ -10800,6 +11197,7 @@ new Shield() {
 
 new Shield() {
     name = "Selenestream",
+    tech = 22,
     bank = 35900,
     regen = 497,
     size = 35,
@@ -10811,6 +11209,7 @@ new Shield() {
 
 new Shield() {
     name = "Selenite Destructor Shield",
+    tech = 22,
     bank = 129000,
     regen = 935,
     size = 319,
@@ -10823,6 +11222,7 @@ new Shield() {
 
 new Shield() {
     name = "Selenite Energized Shield",
+    tech = 22,
     bank = 134000,
     regen = 233,
     size = 298,
@@ -10834,6 +11234,7 @@ new Shield() {
 
 new Shield() {
     name = "Selenite Modulating Shield",
+    tech = 22,
     bank = 134000,
     regen = 233,
     size = 255,
@@ -10846,6 +11247,7 @@ new Shield() {
 
 new Shield() {
     name = "Surgeon's Lattice",
+    tech = 22,
     bank = 89600,
     regen = 1423,
     size = 228,
@@ -10857,6 +11259,7 @@ new Shield() {
 
 new Shield() {
     name = "UrQa Qa'Uka Juju",
+    tech = 22,
     bank = 118000,
     regen = 1244,
     size = 306,
@@ -10868,6 +11271,7 @@ new Shield() {
 
 new Shield() {
     name = "Vaidaya Krmikosa",
+    tech = 22,
     bank = 130000,
     regen = 226,
     size = 267,
@@ -10879,6 +11283,7 @@ new Shield() {
 
 new Shield() {
     name = "Wanderer's Web",
+    tech = 22,
     bank = 92700,
     regen = 1473,
     size = 295,
@@ -10890,6 +11295,7 @@ new Shield() {
 
 new Shield() {
     name = "Aberrant Flow",
+    tech = 23,
     bank = 114000,
     regen = 196,
     size = 815,
@@ -10901,6 +11307,7 @@ new Shield() {
 
 new Shield() {
     name = "Aberrant Stream",
+    tech = 23,
     bank = 109000,
     regen = 188,
     size = 730,
@@ -10912,6 +11319,7 @@ new Shield() {
 
 new Shield() {
     name = "Celestial Equator Shield",
+    tech = 23,
     bank = 92500,
     regen = 1904,
     size = 1082,
@@ -10924,6 +11332,7 @@ new Shield() {
 
 new Shield() {
     name = "Celestial Haven",
+    tech = 23,
     bank = 146000,
     regen = 1052,
     size = 455,
@@ -10936,6 +11345,7 @@ new Shield() {
 
 new Shield() {
     name = "Celestial Heavy Firestream",
+    tech = 23,
     bank = 62900,
     regen = 1167,
     size = 251,
@@ -10947,6 +11357,7 @@ new Shield() {
 
 new Shield() {
     name = "Celestial Matrix Shield",
+    tech = 23,
     bank = 127000,
     regen = 2006,
     size = 2492,
@@ -10959,6 +11370,7 @@ new Shield() {
 
 new Shield() {
     name = "Celestial Nebula Protector",
+    tech = 23,
     bank = 91100,
     regen = 1257,
     size = 147,
@@ -10970,6 +11382,7 @@ new Shield() {
 
 new Shield() {
     name = "Celestial Sanctuary",
+    tech = 23,
     bank = 136000,
     regen = 980,
     size = 292,
@@ -10981,6 +11394,7 @@ new Shield() {
 
 new Shield() {
     name = "Empyreal Bastion",
+    tech = 23,
     bank = 106000,
     regen = 1662,
     size = 227,
@@ -10992,6 +11406,7 @@ new Shield() {
 
 new Shield() {
     name = "Empyreal Buckler",
+    tech = 23,
     bank = 112000,
     regen = 1170,
     size = 228,
@@ -11003,6 +11418,7 @@ new Shield() {
 
 new Shield() {
     name = "Empyreal Bulwark",
+    tech = 23,
     bank = 116000,
     regen = 838,
     size = 150,
@@ -11014,6 +11430,7 @@ new Shield() {
 
 new Shield() {
     name = "Empyreal Heater",
+    tech = 23,
     bank = 121000,
     regen = 1263,
     size = 265,
@@ -11025,6 +11442,7 @@ new Shield() {
 
 new Shield() {
     name = "Empyreal Pavise",
+    tech = 23,
     bank = 121000,
     regen = 1263,
     size = 279,
@@ -11037,6 +11455,7 @@ new Shield() {
 
 new Shield() {
     name = "Haraka Aegis",
+    tech = 23,
     bank = 118000,
     regen = 1630,
     size = 446,
@@ -11048,6 +11467,7 @@ new Shield() {
 
 new Shield() {
     name = "Imperiled Desolator's Matrix",
+    tech = 23,
     bank = 67600,
     regen = 931,
     size = 89,
@@ -11060,6 +11480,7 @@ new Shield() {
 
 new Shield() {
     name = "Imperiled Enduring Bulwark",
+    tech = 23,
     bank = 133000,
     regen = 1393,
     size = 420,
@@ -11072,6 +11493,7 @@ new Shield() {
 
 new Shield() {
     name = "Imperiled Lurker's Blind",
+    tech = 23,
     bank = 103000,
     regen = 1425,
     size = 217,
@@ -11083,6 +11505,7 @@ new Shield() {
 
 new Shield() {
     name = "Imperiled Mythical Safeguard",
+    tech = 23,
     bank = 112000,
     regen = 2076,
     size = 948,
@@ -11095,6 +11518,7 @@ new Shield() {
 
 new Shield() {
     name = "Imperiled Surgeon's Lattice",
+    tech = 23,
     bank = 106000,
     regen = 1662,
     size = 269,
@@ -11106,6 +11530,7 @@ new Shield() {
 
 new Shield() {
     name = "Imperiled Wanderer's Web",
+    tech = 23,
     bank = 109000,
     regen = 1720,
     size = 347,
@@ -11117,6 +11542,7 @@ new Shield() {
 
 new Shield() {
     name = "Luminous Abated Impedance Shell",
+    tech = 23,
     bank = 174000,
     regen = 1255,
     size = 1062,
@@ -11128,6 +11554,7 @@ new Shield() {
 
 new Shield() {
     name = "Luminous Consecrated Crystalline Form",
+    tech = 23,
     bank = 90000,
     regen = 4169,
     size = 2305,
@@ -11140,6 +11567,7 @@ new Shield() {
 
 new Shield() {
     name = "Lustrous Ensorcelled Amplified Abutment",
+    tech = 23,
     bank = 130000,
     regen = 225,
     size = 208,
@@ -11151,6 +11579,7 @@ new Shield() {
 
 new Shield() {
     name = "M51 Benefactor",
+    tech = 23,
     bank = 104000,
     regen = 2141,
     size = 422,
@@ -11162,6 +11591,7 @@ new Shield() {
 
 new Shield() {
     name = "Operative's Web",
+    tech = 23,
     bank = 93100,
     regen = 1466,
     size = 272,
@@ -11174,6 +11604,7 @@ new Shield() {
 
 new Shield() {
     name = "Paradox Shield",
+    tech = 23,
     bank = 135000,
     regen = 232,
     size = 165,
@@ -11185,6 +11616,7 @@ new Shield() {
 
 new Shield() {
     name = "Psionic Aegis",
+    tech = 23,
     bank = 104000,
     regen = 1927,
     size = 449,
@@ -11198,6 +11630,7 @@ new Shield() {
 
 new Shield() {
     name = "Psionic Ward",
+    tech = 23,
     bank = 96200,
     regen = 1784,
     size = 376,
@@ -11211,6 +11644,7 @@ new Shield() {
 
 new Shield() {
     name = "Reconstructive Citadel",
+    tech = 23,
     bank = 70400,
     regen = 3261,
     size = 268,
@@ -11223,6 +11657,7 @@ new Shield() {
 
 new Shield() {
     name = "Redbeard's Bulwark",
+    tech = 23,
     bank = 125000,
     regen = 1308,
     size = 570,
@@ -11236,6 +11671,7 @@ new Shield() {
 
 new Shield() {
     name = "Refuge in Defiance",
+    tech = 23,
     bank = 100000,
     regen = 1581,
     size = 314,
@@ -11248,6 +11684,7 @@ new Shield() {
 
 new Shield() {
     name = "The Wall",
+    tech = 23,
     bank = 147000,
     regen = 253,
     size = 827,
@@ -11260,6 +11697,7 @@ new Shield() {
 
 new Shield() {
     name = "Wondrous Fortified Discrete Matrix",
+    tech = 23,
     bank = 101000,
     regen = 1593,
     size = 266,
@@ -11270,6 +11708,11 @@ new Shield() {
         firingCooldownDivider = 0.25f,
     }
 },
+
+
+
+
+
         };
         public static List<Energy> energies = new() {
             new Energy() {

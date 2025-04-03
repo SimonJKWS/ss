@@ -1,4 +1,5 @@
 ﻿using System.Diagnostics;
+using System.Numerics;
 using static ssbot_6_cs.AI_Assist;
 using Timer = System.Windows.Forms.Timer;
 
@@ -11,6 +12,7 @@ namespace ssbot_6_cs {
         private AddBotInstance? addBotInstance;
         private SetAiForm? setAiForm;
         private SingleDropdownForm? setCombatAiForm;
+        private CancellationTokenSource cts;
 
 
 
@@ -448,52 +450,74 @@ namespace ssbot_6_cs {
             }
         }
 
-        private async void button_test_Click(object sender, EventArgs e) {
-            //try
-            //{
-            ShipPlanner shipPlanner = new();
-            shipPlanner.maxShipTech = 23;
-            shipPlanner.minShipTech = 22;
-            shipPlanner.scoreValue_dps = .5f;
-            shipPlanner.scoreValue_sustainableDps = 1.25f;
-            shipPlanner.minWeaponSustainability = 30;
+        private async void button_test_Click(object sender, EventArgs e)
+        {
+            // Create a new CancellationTokenSource.
+            CancellationTokenSource cts = new CancellationTokenSource();
 
-            shipPlanner.inputWeapons = new List<ItemDatabase.Weapon>
+            try
             {
-                    new(ItemDatabase.weapons[0])
-                };
+                ShipPlanner shipPlanner = new ShipPlanner();
+                shipPlanner.maxShipTech = 23;
+                shipPlanner.minShipTech = 22;
+                shipPlanner.scoreValue_dps = 0.5f;
+                shipPlanner.scoreValue_sustainableDps = 1.25f;
+                shipPlanner.minWeaponSustainability = 30;
 
-            shipPlanner.UpdateViableItems();
-            long possibleBuilds = shipPlanner.GetPossibleCombinations();
-            Program.Log("Builds to iterate: " + possibleBuilds);
-            if (possibleBuilds == 0) {
-                Program.LogError("No possible builds, aborting");
-                return;
-            }
+                // Create an input weapon using the first weapon from the database.
+                shipPlanner.inputWeapons = new List<ItemDatabase.Weapon>
+        {
+            new ItemDatabase.Weapon(ItemDatabase.weapons[0])
+        };
 
-            var task = shipPlanner.GetBestBuildsGenetic(shipPlanner, 5);
-            while (task.IsCompleted == false) {
-                await Task.Delay(1000);
-                Program.Log($"Calculating... {shipPlanner.GetProgressString()}");
-            }
+                shipPlanner.UpdateViableItems();
+                long possibleBuilds = shipPlanner.GetPossibleCombinations();
+                Program.Log("Builds to iterate: " + possibleBuilds);
+                if (possibleBuilds == 0)
+                {
+                    Program.LogError("No possible builds, aborting");
+                    return;
+                }
 
-            if (task.IsFaulted) {
-                var ex = task.Exception.InnerException;
-                Program.LogError("Task faulted: " + ex.Message);
-                System.Runtime.ExceptionServices.ExceptionDispatchInfo.Capture(ex).Throw();
-                return;
-            }
+                // Create a progress indicator that logs progress.
+                var progressIndicator = new Progress<int>(gen =>
+                {
+                    // Generations are set to 1000 in our genetic algorithm.
+                    Program.Log($"Progress reported: {gen}/1000 ({(gen / 1000f) * 100:F1}%)");
+                });
 
-            var bestBuilds = task.Result;
-            Program.Log($"Finished, {bestBuilds.Count} saved to files");
-            for (int i = 0; i < bestBuilds.Count; i++) {
-                bestBuilds[i].SaveToFile(shipPlanner, "Build " + i);
+                // Call the instance method on the shipPlanner object, passing in the progress indicator.
+                var task = shipPlanner.GetBestBuildsGenetic(5, cts.Token, progressIndicator);
+
+                while (!task.IsCompleted)
+                {
+                    await Task.Delay(1000, cts.Token);
+                    Program.Log($"Calculating... {shipPlanner.GetProgressString()}");
+                }
+
+                if (task.IsFaulted)
+                {
+                    var ex = task.Exception.InnerException;
+                    Program.LogError("Task faulted: " + ex.Message);
+                    System.Runtime.ExceptionServices.ExceptionDispatchInfo.Capture(ex).Throw();
+                    return;
+                }
+
+                var bestBuilds = await task;
+                Program.Log($"Finished, {bestBuilds.Count} builds saved to files");
+                for (int i = 0; i < bestBuilds.Count; i++)
+                {
+                    bestBuilds[i].SaveToFile(shipPlanner, "Build " + i);
+                }
             }
-            //}
-            //catch (Exception ex)
-            //{
-            //    Program.LogException(ex);
-            //}
+            catch (OperationCanceledException)
+            {
+                Program.Log("Build generation was canceled.");
+            }
+            catch (Exception ex)
+            {
+                Program.LogError("Exception in build generation: " + ex.Message);
+            }
         }
 
         private void BotWindow_FormClosing(object sender, FormClosingEventArgs e) {

@@ -399,30 +399,34 @@ namespace ssbot_6_cs {
                 ret = ret.GetRange(0, limit);
             return ret;
         }
-        public async Task<List<Build>> GetBestBuildsGenetic(ShipPlanner plannerSettings, int limit) {
-            runningMode = 1;
-            startTimestamp = DateTimeOffset.Now.ToUnixTimeMilliseconds();
-            object[][] arrays = new object[12][];
-            arrays[0] = ships.ToArray();
-            arrays[1] = shields.ToArray();
-            arrays[2] = energies.ToArray();
-            arrays[3] = engines.ToArray();
-            arrays[4] = capacitors.ToArray();
-            arrays[5] = chargers.ToArray();
-            arrays[6] = radars.ToArray();
-            arrays[7] = cloaks.ToArray();
-            arrays[8] = augmenters.ToArray();
-            arrays[9] = augmenters.ToArray();
-            arrays[10] = augmenters.ToArray();
-            arrays[11] = augmenters.ToArray();
-            ga = new BuildGeneticAlgorithm(arrays, this);
-            ga.PopulationSize = 1000;
-            ga.Generations = 1000;
-            ga.CrossoverRate = 0.7f;
-            ga.MutationRate = 0.1f;
-            List<Build> ret = await ga.Run(limit);
-            Program.Log($"GetBestBuildGenetic() finished, total evaluated: {ga.currentGeneration} generations");
-            return ret;
+        public async Task<List<Build>> GetBestBuildsGenetic(int limit, CancellationToken cancellationToken, IProgress<int> progress)
+        {
+            return await Task.Run(async () =>
+            {
+                runningMode = 1;
+                startTimestamp = DateTimeOffset.Now.ToUnixTimeMilliseconds();
+                object[][] arrays = new object[12][];
+                arrays[0] = ships.ToArray();
+                arrays[1] = shields.ToArray();
+                arrays[2] = energies.ToArray();
+                arrays[3] = engines.ToArray();
+                arrays[4] = capacitors.ToArray();
+                arrays[5] = chargers.ToArray();
+                arrays[6] = radars.ToArray();
+                arrays[7] = cloaks.ToArray();
+                arrays[8] = augmenters.ToArray();
+                arrays[9] = augmenters.ToArray();
+                arrays[10] = augmenters.ToArray();
+                arrays[11] = augmenters.ToArray();
+                ga = new BuildGeneticAlgorithm(arrays, this);
+                ga.PopulationSize = 1000;
+                ga.Generations = 1000;
+                ga.CrossoverRate = 0.7f;
+                ga.MutationRate = 0.1f;
+                List<Build> ret = await ga.Run(limit, cancellationToken, progress);
+                Program.Log($"GetBestBuildGenetic() finished, total evaluated: {ga.currentGeneration} generations");
+                return ret;
+            }, cancellationToken);
         }
 
         private static IEnumerable<object[]> CartesianProduct(object[][] arrays) {
@@ -659,21 +663,27 @@ namespace ssbot_6_cs {
                 return build.score;
             }
 
-            public async Task<List<Build>> Run(int builds) {
+            public async Task<List<Build>> Run(int builds, CancellationToken cancellationToken, IProgress<int> progress)
+            {
                 List<Candidate> population = InitializePopulation();
                 Candidate bestCandidate = population.OrderByDescending(c => c.Fitness).First();
 
-                for (currentGeneration = 0; currentGeneration < Generations; currentGeneration++) {
-                    var newPopulation = new List<Candidate>();
+                for (currentGeneration = 0; currentGeneration < Generations; currentGeneration++)
+                {
+                    cancellationToken.ThrowIfCancellationRequested();
 
-                    while (newPopulation.Count < PopulationSize) {
+                    var newPopulation = new List<Candidate>();
+                    while (newPopulation.Count < PopulationSize)
+                    {
+                        cancellationToken.ThrowIfCancellationRequested();
                         Candidate parent1 = TournamentSelection(population);
                         Candidate parent2 = TournamentSelection(population);
 
                         Candidate child1, child2;
-                        if (_random.NextDouble() < CrossoverRate) {
+                        if (_random.NextDouble() < CrossoverRate)
                             (child1, child2) = Crossover(parent1, parent2);
-                        } else {
+                        else
+                        {
                             child1 = new Candidate(_geneCount) { Genes = (int[])parent1.Genes.Clone() };
                             child2 = new Candidate(_geneCount) { Genes = (int[])parent2.Genes.Clone() };
                         }
@@ -687,14 +697,20 @@ namespace ssbot_6_cs {
 
                     population = newPopulation;
                     Candidate genBest = population.OrderByDescending(c => c.Fitness).First();
-                    if (genBest.Fitness > bestCandidate.Fitness) {
+                    if (genBest.Fitness > bestCandidate.Fitness)
+                    {
                         bestCandidate = genBest;
                     }
 
-                    await Task.Delay(10);
+                    // Report progress after each generation.
+                    progress?.Report(currentGeneration);
+
+                    await Task.Delay(10, cancellationToken);
                 }
 
-                void AddCandidate(ref List<Build> list, Candidate candidate) {
+                // Helper local function to create a Build from a Candidate.
+                void AddCandidate(ref List<Build> list, Candidate candidate)
+                {
                     Build build = new Build();
                     build.ship = (ItemDatabase.Ship)_arrays[0][candidate.Genes[0]];
                     build.shield = (ItemDatabase.Shield)_arrays[1][candidate.Genes[1]];
@@ -710,7 +726,8 @@ namespace ssbot_6_cs {
                     build.augmenter4 = (ItemDatabase.Augmenter)_arrays[11][candidate.Genes[11]];
                     int shipTech = build.ship.tech;
                     if (shipTech < build.augmenter1.tech || shipTech < build.augmenter2.tech ||
-                        shipTech < build.augmenter3.tech || shipTech < build.augmenter4.tech) {
+                        shipTech < build.augmenter3.tech || shipTech < build.augmenter4.tech)
+                    {
                         return;
                     }
                     build.SumMultipliers();
@@ -723,9 +740,12 @@ namespace ssbot_6_cs {
 
                 List<Build> ret = new List<Build>();
                 AddCandidate(ref ret, bestCandidate);
-                foreach (var candidate in population) {
+                foreach (var candidate in population)
+                {
+                    cancellationToken.ThrowIfCancellationRequested();
                     AddCandidate(ref ret, candidate);
-                    if (ret.Count >= builds) break;
+                    if (ret.Count >= builds)
+                        break;
                 }
 
                 return ret;
