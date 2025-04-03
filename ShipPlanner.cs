@@ -53,7 +53,7 @@ namespace ssbot_6_cs {
         public List<ItemDatabase.Energy> energies = new();
         public List<ItemDatabase.Engine> engines = new();
         public List<ItemDatabase.Capacitor> capacitors = new();
-        public List<ItemDatabase.Charger> chargers = new();
+        public List<ItemDatabase.ShieldCharger> chargers = new();
         public List<ItemDatabase.Radar> radars = new();
         public List<ItemDatabase.Cloak> cloaks = new();
         public List<ItemDatabase.Augmenter> augmenters = new();
@@ -71,7 +71,7 @@ namespace ssbot_6_cs {
             energies = ItemDatabase.energies.Where(s => s.tech >= minItemTech).ToList();
             engines = ItemDatabase.engines.Where(s => s.tech >= minItemTech).ToList();
             capacitors = ItemDatabase.capacitors.Where(s => s.tech >= minItemTech).ToList();
-            chargers = ItemDatabase.chargers.Where(s => s.tech >= minItemTech).ToList();
+            chargers = ItemDatabase.shieldchargers.Where(s => s.tech >= minItemTech).ToList();
             radars = ItemDatabase.radars.Where(s => s.tech >= minItemTech).ToList();
             cloaks = ItemDatabase.cloaks.Where(s => s.tech >= minItemTech).ToList();
             augmenters = ItemDatabase.augmenters.Where(s => s.tech >= minAugTech && s.tech <= maxShipTech).ToList();
@@ -157,7 +157,7 @@ namespace ssbot_6_cs {
             public ItemDatabase.Energy? energy;
             public ItemDatabase.Engine? engine;
             public ItemDatabase.Capacitor? capacitor;
-            public ItemDatabase.Charger? charger;
+            public ItemDatabase.ShieldCharger? charger;
             public ItemDatabase.Radar? radar;
             public ItemDatabase.Cloak? cloak;
             public ItemDatabase.Augmenter? augmenter1;
@@ -361,7 +361,7 @@ namespace ssbot_6_cs {
                 var energy = (ItemDatabase.Energy)combination[2];
                 var engine = (ItemDatabase.Engine)combination[3];
                 var capacitor = (ItemDatabase.Capacitor)combination[4];
-                var charger = (ItemDatabase.Charger)combination[5];
+                var charger = (ItemDatabase.ShieldCharger)combination[5];
                 var radar = (ItemDatabase.Radar)combination[6];
                 var cloak = (ItemDatabase.Cloak)combination[7];
 
@@ -635,7 +635,7 @@ namespace ssbot_6_cs {
                 build.energy = (ItemDatabase.Energy)_arrays[2][candidate.Genes[2]];
                 build.engine = (ItemDatabase.Engine)_arrays[3][candidate.Genes[3]];
                 build.capacitor = (ItemDatabase.Capacitor)_arrays[4][candidate.Genes[4]];
-                build.charger = (ItemDatabase.Charger)_arrays[5][candidate.Genes[5]];
+                build.charger = (ItemDatabase.ShieldCharger)_arrays[5][candidate.Genes[5]];
                 build.radar = (ItemDatabase.Radar)_arrays[6][candidate.Genes[6]];
                 build.cloak = (ItemDatabase.Cloak)_arrays[7][candidate.Genes[7]];
                 build.augmenter1 = (ItemDatabase.Augmenter)_arrays[8][candidate.Genes[8]];
@@ -701,7 +701,7 @@ namespace ssbot_6_cs {
                     build.energy = (ItemDatabase.Energy)_arrays[2][candidate.Genes[2]];
                     build.engine = (ItemDatabase.Engine)_arrays[3][candidate.Genes[3]];
                     build.capacitor = (ItemDatabase.Capacitor)_arrays[4][candidate.Genes[4]];
-                    build.charger = (ItemDatabase.Charger)_arrays[5][candidate.Genes[5]];
+                    build.charger = (ItemDatabase.ShieldCharger)_arrays[5][candidate.Genes[5]];
                     build.radar = (ItemDatabase.Radar)_arrays[6][candidate.Genes[6]];
                     build.cloak = (ItemDatabase.Cloak)_arrays[7][candidate.Genes[7]];
                     build.augmenter1 = (ItemDatabase.Augmenter)_arrays[8][candidate.Genes[8]];

@@ -1,4 +1,5 @@
-﻿using static ssbot_6_cs.ShipPlanner;
+﻿using System.Security.Cryptography.X509Certificates;
+using static ssbot_6_cs.ShipPlanner;
 
 namespace ssbot_6_cs {
     internal class ItemDatabase {
@@ -235,10 +236,11 @@ namespace ssbot_6_cs {
             allItems.AddRange(energies);
             allItems.AddRange(engines);
             allItems.AddRange(capacitors);
-            allItems.AddRange(chargers);
+            allItems.AddRange(shieldchargers);
             allItems.AddRange(radars);
             allItems.AddRange(cloaks);
             allItems.AddRange(augmenters);
+            allItems.AddRange(overloaders);
 
             foreach (var item in allItems) {
                 item.CheckIfHasMultipliers();
@@ -267,7 +269,7 @@ namespace ssbot_6_cs {
             public float critHps;
             public float sustainableHps;
 
-            public Weapon(string name, float damage, float rateOfFire, float range, float electricity) {
+            public Weapon(string name, int tech, int size,  float damage, float rateOfFire, float range, float electricity) {
                 this.name = name;
 
                 this.damage = damage;
@@ -339,12 +341,10 @@ namespace ssbot_6_cs {
             public float regen;
             public float elec;
         }
-
         public class Energy: ItemData {
             public float bank;
             public float regen;
         }
-
         public class Engine: ItemData {
 
         }
@@ -362,8 +362,8 @@ namespace ssbot_6_cs {
         public class Cloak: ItemData {
             public float elec;
         }
-        public class Overloader: ItemData { 
-        
+        public class Overloader: ItemData {
+            public float elec;
         }
         public class Augmenter: ItemData {
             public int tech;
@@ -11391,7 +11391,7 @@ new Energy() {
     bank = 1200,
     regen = 192.5,
     multipliers = new() {
-        rateOfFire = 0.3f,
+        firingCooldownDivider = 0.3f,
     }
 },
 
@@ -11402,7 +11402,7 @@ new Energy() {
     bank = 1100,
     regen = 154.16,
     multipliers = new() {
-        rateOfFire = 0.4f,
+        firingCooldownDivider = 0.4f,
     }
 },
 
@@ -11413,7 +11413,7 @@ new Energy() {
     bank = 980,
     regen = 134.16,
     multipliers = new() {
-        rateOfFire = 0.2f,
+        firingCooldownDivider = 0.2f,
     }
 },
 
@@ -11577,7 +11577,7 @@ new Energy() {
     regen = 168.33,
     multipliers = new() {
         shield = 0.3f,
-        rateOfFire = 0.3f,
+        firingCooldownDivider = 0.3f,
     }
 },
 
@@ -11919,7 +11919,7 @@ new Energy() {
     bank = 1100,
     regen = 163.33,
     multipliers = new() {
-        rateOfFire = 0.05f,
+        firingCooldownDivider = 0.05f,
     }
 },
 
@@ -12106,7 +12106,7 @@ new Energy() {
     bank = 1700,
     regen = 200.83,
     multipliers = new() {
-        rateOfFire = 0.06f,
+        firingCooldownDivider = 0.06f,
     }
 },
 
@@ -12413,7 +12413,7 @@ new Energy() {
     regen = 318.33,
     multipliers = new() {
         damage = 0.05f,
-        rateOfFire = 0.05f,
+        firingCooldownDivider = 0.05f,
     }
 },
 
@@ -12595,7 +12595,7 @@ new Energy() {
     bank = 1700,
     regen = 254.16,
     multipliers = new() {
-        rateOfFire = 0.07f,
+        firingCooldownDivider = 0.07f,
     }
 },
 
@@ -12687,7 +12687,7 @@ new Energy() {
     regen = 334.16,
     multipliers = new() {
         damage = 0.1f,
-        rateOfFire = 0.1f,
+        firingCooldownDivider = 0.1f,
     }
 },
 
@@ -12699,7 +12699,7 @@ new Energy() {
     regen = 257.5,
     multipliers = new() {
         damage = 0.2f,
-        rateOfFire = 0.2f,
+        firingCooldownDivider = 0.2f,
     }
 },
 
@@ -12744,7 +12744,7 @@ new Energy() {
     regen = 321.66,
     multipliers = new() {
         damage = 0.2f,
-        rateOfFire = 0.2f,
+        firingCooldownDivider = 0.2f,
     }
 },
 
@@ -12801,7 +12801,7 @@ new Energy() {
     regen = 231.66,
     multipliers = new() {
         damage = 0.2f,
-        rateOfFire = 0.2f,
+        firingCooldownDivider = 0.2f,
     }
 },
 
@@ -12825,7 +12825,7 @@ new Energy() {
     regen = 218.33,
     multipliers = new() {
         damage = 0.2f,
-        rateOfFire = 0.2f,
+        firingCooldownDivider = 0.2f,
     }
 },
 
@@ -12849,7 +12849,7 @@ new Energy() {
     regen = 295.83,
     multipliers = new() {
         damage = 0.2f,
-        rateOfFire = 0.2f,
+        firingCooldownDivider = 0.2f,
     }
 },
 
@@ -13090,7 +13090,7 @@ new Energy() {
     bank = 3400,
     regen = 399.16,
     multipliers = new() {
-        rateOfFire = 0.2f,
+        firingCooldownDivider = 0.2f,
     }
 },
 
@@ -13146,7 +13146,7 @@ new Energy() {
     regen = 296.66,
     multipliers = new() {
         damage = 0.2f,
-        rateOfFire = 0.2f,
+        firingCooldownDivider = 0.2f,
         range = 0.25f,
     }
 },
@@ -13335,7 +13335,7 @@ new Energy() {
     regen = 454.16,
     multipliers = new() {
         damage = 0.1f,
-        rateOfFire = 0.2f,
+        firingCooldownDivider = 0.2f,
     }
 },
 
@@ -14369,7 +14369,7 @@ new Energy() {
     regen = 493.33,
     multipliers = new() {
         energyUseMultiplier = -0.1f,
-        rateOfFire = 0.05f,
+        firingCooldownDivider = 0.05f,
     }
 },
 
@@ -14648,7 +14648,7 @@ new Energy() {
     bank = 20400,
     regen = 515.0,
     multipliers = new() {
-        rateOfFire = 0.2f,
+        firingCooldownDivider = 0.2f,
         range = 0.2f,
     }
 },
@@ -15057,7 +15057,7 @@ new Energy() {
     regen = 661.66,
     multipliers = new() {
         energyUseMultiplier = -0.15f,
-        rateOfFire = 0.05f,
+        firingCooldownDivider = 0.05f,
     }
 },
 
@@ -15070,7 +15070,7 @@ new Energy() {
     multipliers = new() {
         shield = 0.05f,
         energyUseMultiplier = -0.12f,
-        rateOfFire = 0.05f,
+        firingCooldownDivider = 0.05f,
     }
 },
 
@@ -15359,7 +15359,7 @@ new Energy() {
     regen = 835.83,
     multipliers = new() {
         shieldRegen = 0.07f,
-        rateOfFire = 0.1f,
+        firingCooldownDivider = 0.1f,
     }
 },
 
@@ -15383,7 +15383,7 @@ new Energy() {
     multipliers = new() {
         energyUseMultiplier = -0.1f,
         damage = 0.1f,
-        rateOfFire = 0.1f,
+        firingCooldownDivider = 0.1f,
     }
 },
 
@@ -15461,7 +15461,7 @@ new Energy() {
     bank = 20800,
     regen = 905.0,
     multipliers = new() {
-        rateOfFire = 0.25f,
+        firingCooldownDivider = 0.25f,
         range = -0.05f,
     }
 },
@@ -15562,7 +15562,7 @@ new Energy() {
     bank = 8100,
     regen = 749.16,
     multipliers = new() {
-        rateOfFire = 0.15f,
+        firingCooldownDivider = 0.15f,
     }
 },
 
@@ -15675,7 +15675,7 @@ new Energy() {
     bank = 83000,
     regen = 489.16,
     multipliers = new() {
-        rateOfFire = 0.35f,
+        firingCooldownDivider = 0.35f,
     }
 },
 
@@ -15698,7 +15698,7 @@ new Energy() {
     regen = 595.0,
     multipliers = new() {
         damage = 0.2f,
-        rateOfFire = 0.2f,
+        firingCooldownDivider = 0.2f,
     }
 },
 
@@ -15778,7 +15778,7 @@ new Energy() {
     bank = 22800,
     regen = 955.83,
     multipliers = new() {
-        rateOfFire = 0.25f,
+        firingCooldownDivider = 0.25f,
         range = -0.05f,
     }
 },
@@ -15802,7 +15802,7 @@ new Energy() {
     bank = 9000,
     regen = 799.16,
     multipliers = new() {
-        rateOfFire = 0.15f,
+        firingCooldownDivider = 0.15f,
     }
 },
 
@@ -15813,7 +15813,7 @@ new Energy() {
     bank = 31700,
     regen = 770.0,
     multipliers = new() {
-        rateOfFire = 0.25f,
+        firingCooldownDivider = 0.25f,
         range = -0.2f,
     }
 },
@@ -15836,7 +15836,7 @@ new Energy() {
     bank = 31800,
     regen = 710.0,
     multipliers = new() {
-        rateOfFire = 0.25f,
+        firingCooldownDivider = 0.25f,
         resistances = 0.1f,
     }
 },
@@ -15861,7 +15861,7 @@ new Energy() {
     multipliers = new() {
         shield = -0.05f,
         damage = 0.15f,
-        rateOfFire = 0.2f,
+        firingCooldownDivider = 0.2f,
         hostility = 0.2f,
     }
 },
@@ -15884,7 +15884,7 @@ new Energy() {
     bank = 19700,
     regen = 789.16,
     multipliers = new() {
-        rateOfFire = 0.2f,
+        firingCooldownDivider = 0.2f,
     }
 },
 
@@ -15905,8 +15905,8 @@ new Energy() {
     name = "Coalfurnace",
     tech = 0,
     size = 2,
-    thrust = 2600,
-    turn = 450,
+    //thrust = 2600,
+    //turn = 450,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15916,8 +15916,8 @@ new Engine() {
     name = "Coalfurnace+",
     tech = 0,
     size = 2,
-    thrust = 2730,
-    turn = 472,
+    //thrust = 2730,
+    //turn = 472,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15927,8 +15927,8 @@ new Engine() {
     name = "Eddison Furnace",
     tech = 0,
     size = 4,
-    thrust = 2300,
-    turn = 470,
+    //thrust = 2300,
+    //turn = 470,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15938,8 +15938,8 @@ new Engine() {
     name = "Eddison Furnace+",
     tech = 0,
     size = 4,
-    thrust = 2415,
-    turn = 493,
+    //thrust = 2415,
+    //turn = 493,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15949,8 +15949,8 @@ new Engine() {
     name = "Gigantic Eddison Furnace",
     tech = 0,
     size = 16,
-    thrust = 2875,
-    turn = 587,
+    //thrust = 2875,
+    //turn = 587,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15960,8 +15960,8 @@ new Engine() {
     name = "Micro Eddison Furnace",
     tech = 0,
     size = 2,
-    thrust = 2070,
-    turn = 423,
+    //thrust = 2070,
+    //turn = 423,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15971,8 +15971,8 @@ new Engine() {
     name = "Oversized Eddison Furnace",
     tech = 0,
     size = 8,
-    thrust = 2645,
-    turn = 540,
+    //thrust = 2645,
+    //turn = 540,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15982,8 +15982,8 @@ new Engine() {
     name = "Benz",
     tech = 1,
     size = 12,
-    thrust = 5200,
-    turn = 750,
+    //thrust = 5200,
+    //turn = 750,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -15993,8 +15993,8 @@ new Engine() {
     name = "Benz+",
     tech = 1,
     size = 11,
-    thrust = 5460,
-    turn = 787,
+    //thrust = 5460,
+    //turn = 787,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16004,8 +16004,8 @@ new Engine() {
     name = "Bule Pusher",
     tech = 1,
     size = 7,
-    thrust = 4900,
-    turn = 1440,
+    //thrust = 4900,
+    //turn = 1440,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16015,8 +16015,8 @@ new Engine() {
     name = "Gigantic Benz",
     tech = 1,
     size = 48,
-    thrust = 6500,
-    turn = 937,
+    //thrust = 6500,
+    //turn = 937,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16026,8 +16026,8 @@ new Engine() {
     name = "Micro Benz",
     tech = 1,
     size = 6,
-    thrust = 4680,
-    turn = 675,
+    //thrust = 4680,
+    //turn = 675,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16037,8 +16037,8 @@ new Engine() {
     name = "Old Lady Furnace",
     tech = 1,
     size = 7,
-    thrust = 3800,
-    turn = 850,
+    //thrust = 3800,
+    //turn = 850,
     multipliers = new() {
         energyRegen = 0.05f,
     }
@@ -16048,8 +16048,8 @@ new Engine() {
     name = "Oversized Benz",
     tech = 1,
     size = 24,
-    thrust = 5980,
-    turn = 862,
+    //thrust = 5980,
+    //turn = 862,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16059,8 +16059,8 @@ new Engine() {
     name = "StarFeather",
     tech = 1,
     size = 2,
-    thrust = 2200,
-    turn = 470,
+    //thrust = 2200,
+    //turn = 470,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16070,8 +16070,8 @@ new Engine() {
     name = "StarFeather+",
     tech = 1,
     size = 2,
-    thrust = 2310,
-    turn = 493,
+    //thrust = 2310,
+    //turn = 493,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16081,8 +16081,8 @@ new Engine() {
     name = "Bule Propeller",
     tech = 2,
     size = 17,
-    thrust = 4900,
-    turn = 1100,
+    //thrust = 4900,
+    //turn = 1100,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16092,30 +16092,30 @@ new Engine() {
     name = "Cadet Zoomer",
     tech = 2,
     size = 11,
-    thrust = 4800,
-    turn = 1260,
+    //thrust = 4800,
+    //turn = 1260,
     multipliers = new() {
         // Add appropriate multipliers here
     }
 },
 
 new Engine() {
-    name = "Enzyme Thrust",
+    name = "Enzyme //thrust",
     tech = 2,
     size = 13,
-    thrust = 5500,
-    turn = 1210,
+    //thrust = 5500,
+    //turn = 1210,
     multipliers = new() {
         // Add appropriate multipliers here
     }
 },
 
 new Engine() {
-    name = "Enzyme Thrust+",
+    name = "Enzyme //thrust+",
     tech = 2,
     size = 12,
-    thrust = 5775,
-    turn = 1270,
+    //thrust = 5775,
+    //turn = 1270,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16125,19 +16125,19 @@ new Engine() {
     name = "Ganglinite Push Alpha",
     tech = 2,
     size = 6,
-    thrust = 5100,
-    turn = 1100,
+    //thrust = 5100,
+    //turn = 1100,
     multipliers = new() {
         // Add appropriate multipliers here
     }
 },
 
 new Engine() {
-    name = "Gigantic Enzyme Thrust",
+    name = "Gigantic Enzyme //thrust",
     tech = 2,
     size = 52,
-    thrust = 6875,
-    turn = 1512,
+    //thrust = 6875,
+    //turn = 1512,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16147,19 +16147,19 @@ new Engine() {
     name = "Jelly's Tentacle",
     tech = 2,
     size = 13,
-    thrust = 5600,
-    turn = 1160,
+    //thrust = 5600,
+    //turn = 1160,
     multipliers = new() {
         // Add appropriate multipliers here
     }
 },
 
 new Engine() {
-    name = "Micro Enzyme Thrust",
+    name = "Micro Enzyme //thrust",
     tech = 2,
     size = 7,
-    thrust = 4950,
-    turn = 1089,
+    //thrust = 4950,
+    //turn = 1089,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16169,19 +16169,19 @@ new Engine() {
     name = "Mzungu Pusher",
     tech = 2,
     size = 17,
-    thrust = 7600,
-    turn = 840,
+    //thrust = 7600,
+    //turn = 840,
     multipliers = new() {
         // Add appropriate multipliers here
     }
 },
 
 new Engine() {
-    name = "Oversized Enzyme Thrust",
+    name = "Oversized Enzyme //thrust",
     tech = 2,
     size = 26,
-    thrust = 6324,
-    turn = 1391,
+    //thrust = 6324,
+    //turn = 1391,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16191,8 +16191,8 @@ new Engine() {
     name = "Slimebottle's Pusher",
     tech = 2,
     size = 6,
-    thrust = 5100,
-    turn = 1100,
+    //thrust = 5100,
+    //turn = 1100,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16202,8 +16202,8 @@ new Engine() {
     name = "Bule Rusher",
     tech = 3,
     size = 25,
-    thrust = 5600,
-    turn = 1560,
+    //thrust = 5600,
+    //turn = 1560,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16213,8 +16213,8 @@ new Engine() {
     name = "Crippled Glissom",
     tech = 3,
     size = 6,
-    thrust = 3400,
-    turn = 920,
+    //thrust = 3400,
+    //turn = 920,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16224,8 +16224,8 @@ new Engine() {
     name = "Gigantic Glissom",
     tech = 3,
     size = 32,
-    thrust = 5750,
-    turn = 1537,
+    //thrust = 5750,
+    //turn = 1537,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16235,8 +16235,8 @@ new Engine() {
     name = "Glissom",
     tech = 3,
     size = 8,
-    thrust = 4600,
-    turn = 1230,
+    //thrust = 4600,
+    //turn = 1230,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16246,8 +16246,8 @@ new Engine() {
     name = "Glissom+",
     tech = 3,
     size = 7,
-    thrust = 4830,
-    turn = 1291,
+    //thrust = 4830,
+    //turn = 1291,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16257,19 +16257,19 @@ new Engine() {
     name = "Hermit Power",
     tech = 3,
     size = 16,
-    thrust = 7000,
-    turn = 1420,
+    //thrust = 7000,
+    //turn = 1420,
     multipliers = new() {
         // Add appropriate multipliers here
     }
 },
 
 new Engine() {
-    name = "Icy Thrust",
+    name = "Icy //thrust",
     tech = 3,
     size = 17,
-    thrust = 7300,
-    turn = 740,
+    //thrust = 7300,
+    //turn = 740,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16279,8 +16279,8 @@ new Engine() {
     name = "Micro Glissom",
     tech = 3,
     size = 4,
-    thrust = 4140,
-    turn = 1107,
+    //thrust = 4140,
+    //turn = 1107,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16290,19 +16290,19 @@ new Engine() {
     name = "Mythos Power",
     tech = 3,
     size = 28,
-    thrust = 8200,
-    turn = 1570,
+    //thrust = 8200,
+    //turn = 1570,
     multipliers = new() {
         // Add appropriate multipliers here
     }
 },
 
 new Engine() {
-    name = "Nuclear Thruster",
+    name = "Nuclear //thruster",
     tech = 3,
     size = 217,
-    thrust = 30900,
-    turn = 3620,
+    //thrust = 30900,
+    //turn = 3620,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16312,8 +16312,8 @@ new Engine() {
     name = "Oversized Glissom",
     tech = 3,
     size = 16,
-    thrust = 5290,
-    turn = 1414,
+    //thrust = 5290,
+    //turn = 1414,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16323,8 +16323,8 @@ new Engine() {
     name = "Paired Drive",
     tech = 3,
     size = 109,
-    thrust = 15400,
-    turn = 7240,
+    //thrust = 15400,
+    //turn = 7240,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16334,8 +16334,8 @@ new Engine() {
     name = "Starburst Engine",
     tech = 3,
     size = 24,
-    thrust = 7100,
-    turn = 990,
+    //thrust = 7100,
+    //turn = 990,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16345,8 +16345,8 @@ new Engine() {
     name = "Vazaha Blastoff",
     tech = 3,
     size = 7,
-    thrust = 12000,
-    turn = 580,
+    //thrust = 12000,
+    //turn = 580,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16356,8 +16356,8 @@ new Engine() {
     name = "Aqua Advance",
     tech = 4,
     size = 38,
-    thrust = 8000,
-    turn = 1010,
+    //thrust = 8000,
+    //turn = 1010,
     multipliers = new() {
         shield = 0.05f,
         energy = 0.05f,
@@ -16368,8 +16368,8 @@ new Engine() {
     name = "Arrow Zest",
     tech = 4,
     size = 19,
-    thrust = 8200,
-    turn = 830,
+    //thrust = 8200,
+    //turn = 830,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16379,8 +16379,8 @@ new Engine() {
     name = "Arrow Zest+",
     tech = 4,
     size = 17,
-    thrust = 8610,
-    turn = 871,
+    //thrust = 8610,
+    //turn = 871,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16390,8 +16390,8 @@ new Engine() {
     name = "Gigantic Arrow Zest",
     tech = 4,
     size = 76,
-    thrust = 10250,
-    turn = 1037,
+    //thrust = 10250,
+    //turn = 1037,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16401,8 +16401,8 @@ new Engine() {
     name = "Lunar Propeller",
     tech = 4,
     size = 21,
-    thrust = 9400,
-    turn = 850,
+    //thrust = 9400,
+    //turn = 850,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16412,8 +16412,8 @@ new Engine() {
     name = "Micro Arrow Zest",
     tech = 4,
     size = 10,
-    thrust = 7380,
-    turn = 747,
+    //thrust = 7380,
+    //turn = 747,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16423,8 +16423,8 @@ new Engine() {
     name = "Oversized Arrow Zest",
     tech = 4,
     size = 38,
-    thrust = 9430,
-    turn = 954,
+    //thrust = 9430,
+    //turn = 954,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16434,8 +16434,8 @@ new Engine() {
     name = "Stealth Mobilizer",
     tech = 4,
     size = 7,
-    thrust = 3100,
-    turn = 530,
+    //thrust = 3100,
+    //turn = 530,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16445,19 +16445,19 @@ new Engine() {
     name = "Stealth Mobilizer+",
     tech = 4,
     size = 6,
-    thrust = 3255,
-    turn = 556,
+    //thrust = 3255,
+    //turn = 556,
     multipliers = new() {
         // Add appropriate multipliers here
     }
 },
 
 new Engine() {
-    name = "Straight Thrust",
+    name = "Straight //thrust",
     tech = 4,
     size = 12,
-    thrust = 20100,
-    turn = 480,
+    //thrust = 20100,
+    //turn = 480,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16467,8 +16467,8 @@ new Engine() {
     name = "Vazaha Slipstream",
     tech = 4,
     size = 5,
-    thrust = 8300,
-    turn = 880,
+    //thrust = 8300,
+    //turn = 880,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16478,8 +16478,8 @@ new Engine() {
     name = "Blue Engine",
     tech = 5,
     size = 13,
-    thrust = 5800,
-    turn = 2250,
+    //thrust = 5800,
+    //turn = 2250,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16489,8 +16489,8 @@ new Engine() {
     name = "Bule Puller",
     tech = 5,
     size = 39,
-    thrust = 4400,
-    turn = 850,
+    //thrust = 4400,
+    //turn = 850,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16500,8 +16500,8 @@ new Engine() {
     name = "Bule Shover",
     tech = 5,
     size = 21,
-    thrust = 9200,
-    turn = 2220,
+    //thrust = 9200,
+    //turn = 2220,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16511,8 +16511,8 @@ new Engine() {
     name = "Combat Engine I",
     tech = 5,
     size = 21,
-    thrust = 6200,
-    turn = 2440,
+    //thrust = 6200,
+    //turn = 2440,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16522,8 +16522,8 @@ new Engine() {
     name = "Combat Engine I+",
     tech = 5,
     size = 19,
-    thrust = 6510,
-    turn = 2562,
+    //thrust = 6510,
+    //turn = 2562,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16533,8 +16533,8 @@ new Engine() {
     name = "Fine Tuned Blue Engine",
     tech = 5,
     size = 57,
-    thrust = 6300,
-    turn = 2460,
+    //thrust = 6300,
+    //turn = 2460,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16544,19 +16544,19 @@ new Engine() {
     name = "Gigantic Combat Engine I",
     tech = 5,
     size = 84,
-    thrust = 7750,
-    turn = 3050,
+    //thrust = 7750,
+    //turn = 3050,
     multipliers = new() {
         // Add appropriate multipliers here
     }
 },
 
 new Engine() {
-    name = "Glacial Thrust",
+    name = "Glacial //thrust",
     tech = 5,
     size = 88,
-    thrust = 9900,
-    turn = 1250,
+    //thrust = 9900,
+    //turn = 1250,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16566,8 +16566,8 @@ new Engine() {
     name = "Micro Combat Engine I",
     tech = 5,
     size = 11,
-    thrust = 5580,
-    turn = 2196,
+    //thrust = 5580,
+    //turn = 2196,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16577,8 +16577,8 @@ new Engine() {
     name = "Oversized Combat Engine I",
     tech = 5,
     size = 42,
-    thrust = 7130,
-    turn = 2806,
+    //thrust = 7130,
+    //turn = 2806,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16588,8 +16588,8 @@ new Engine() {
     name = "String Displacer",
     tech = 5,
     size = 18,
-    thrust = 8000,
-    turn = 1640,
+    //thrust = 8000,
+    //turn = 1640,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16599,8 +16599,8 @@ new Engine() {
     name = "String Displacer+",
     tech = 5,
     size = 16,
-    thrust = 8400,
-    turn = 1722,
+    //thrust = 8400,
+    //turn = 1722,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16610,8 +16610,8 @@ new Engine() {
     name = "Trader's Propulsion",
     tech = 5,
     size = 58,
-    thrust = 13000,
-    turn = 4960,
+    //thrust = 13000,
+    //turn = 4960,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16621,8 +16621,8 @@ new Engine() {
     name = "Bule Impulsor",
     tech = 6,
     size = 41,
-    thrust = 9100,
-    turn = 1990,
+    //thrust = 9100,
+    //turn = 1990,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16632,8 +16632,8 @@ new Engine() {
     name = "Combat Engine II",
     tech = 6,
     size = 23,
-    thrust = 6900,
-    turn = 2660,
+    //thrust = 6900,
+    //turn = 2660,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16643,19 +16643,19 @@ new Engine() {
     name = "Combat Engine II+",
     tech = 6,
     size = 21,
-    thrust = 7245,
-    turn = 2793,
+    //thrust = 7245,
+    //turn = 2793,
     multipliers = new() {
         // Add appropriate multipliers here
     }
 },
 
 new Engine() {
-    name = "Fine Tuned Voltage Thruster",
+    name = "Fine Tuned Voltage //thruster",
     tech = 6,
     size = 48,
-    thrust = 8300,
-    turn = 1630,
+    //thrust = 8300,
+    //turn = 1630,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16665,8 +16665,8 @@ new Engine() {
     name = "Gigantic Combat Engine II",
     tech = 6,
     size = 92,
-    thrust = 8625,
-    turn = 3325,
+    //thrust = 8625,
+    //turn = 3325,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16676,8 +16676,8 @@ new Engine() {
     name = "Micro Combat Engine II",
     tech = 6,
     size = 12,
-    thrust = 6210,
-    turn = 2394,
+    //thrust = 6210,
+    //turn = 2394,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16687,8 +16687,8 @@ new Engine() {
     name = "Oversized Combat Engine II",
     tech = 6,
     size = 46,
-    thrust = 7934,
-    turn = 3058,
+    //thrust = 7934,
+    //turn = 3058,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16698,19 +16698,19 @@ new Engine() {
     name = "Swabbies Oar",
     tech = 6,
     size = 58,
-    thrust = 8900,
-    turn = 2320,
+    //thrust = 8900,
+    //turn = 2320,
     multipliers = new() {
         energyRegen = 0.05f,
     }
 },
 
 new Engine() {
-    name = "Voltage Thruster",
+    name = "Voltage //thruster",
     tech = 6,
     size = 4,
-    thrust = 6900,
-    turn = 1340,
+    //thrust = 6900,
+    //turn = 1340,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16720,8 +16720,8 @@ new Engine() {
     name = "Bule Impetuor",
     tech = 7,
     size = 46,
-    thrust = 10400,
-    turn = 2580,
+    //thrust = 10400,
+    //turn = 2580,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16731,8 +16731,8 @@ new Engine() {
     name = "Gigantic Particle Churn",
     tech = 7,
     size = 112,
-    thrust = 10500,
-    turn = 2212,
+    //thrust = 10500,
+    //turn = 2212,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16742,8 +16742,8 @@ new Engine() {
     name = "Micro Particle Churn",
     tech = 7,
     size = 14,
-    thrust = 7560,
-    turn = 1593,
+    //thrust = 7560,
+    //turn = 1593,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16753,8 +16753,8 @@ new Engine() {
     name = "Mzungu Mobilizer",
     tech = 7,
     size = 48,
-    thrust = 8100,
-    turn = 1500,
+    //thrust = 8100,
+    //turn = 1500,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16764,8 +16764,8 @@ new Engine() {
     name = "Oversized Particle Churn",
     tech = 7,
     size = 56,
-    thrust = 9660,
-    turn = 2035,
+    //thrust = 9660,
+    //turn = 2035,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16775,8 +16775,8 @@ new Engine() {
     name = "Particle Churn",
     tech = 7,
     size = 28,
-    thrust = 8400,
-    turn = 1770,
+    //thrust = 8400,
+    //turn = 1770,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16786,8 +16786,8 @@ new Engine() {
     name = "Particle Churn+",
     tech = 7,
     size = 25,
-    thrust = 8820,
-    turn = 1858,
+    //thrust = 8820,
+    //turn = 1858,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16797,19 +16797,19 @@ new Engine() {
     name = "Plasma Pusher",
     tech = 7,
     size = 325,
-    thrust = 46300,
-    turn = 5430,
+    //thrust = 46300,
+    //turn = 5430,
     multipliers = new() {
         // Add appropriate multipliers here
     }
 },
 
 new Engine() {
-    name = "Subspace Manuvering Thrusters",
+    name = "Subspace Manuvering //thrusters",
     tech = 7,
     size = 15,
-    thrust = 11100,
-    turn = 1740,
+    //thrust = 11100,
+    //turn = 1740,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16819,8 +16819,8 @@ new Engine() {
     name = "Buccaneer's Topsail",
     tech = 8,
     size = 152,
-    thrust = 13700,
-    turn = 2740,
+    //thrust = 13700,
+    //turn = 2740,
     multipliers = new() {
         energyRegen = 0.1f,
         energyUseMultiplier = -0.05f,
@@ -16828,11 +16828,11 @@ new Engine() {
 },
 
 new Engine() {
-    name = "Fine Tuned Infernal Thruster",
+    name = "Fine Tuned Infernal //thruster",
     tech = 8,
     size = 195,
-    thrust = 16400,
-    turn = 1690,
+    //thrust = 16400,
+    //turn = 1690,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16842,19 +16842,19 @@ new Engine() {
     name = "Gigantic Winsblatt",
     tech = 8,
     size = 132,
-    thrust = 12500,
-    turn = 2200,
+    //thrust = 12500,
+    //turn = 2200,
     multipliers = new() {
         // Add appropriate multipliers here
     }
 },
 
 new Engine() {
-    name = "Infernal Thruster",
+    name = "Infernal //thruster",
     tech = 8,
     size = 149,
-    thrust = 14300,
-    turn = 1470,
+    //thrust = 14300,
+    //turn = 1470,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16864,8 +16864,8 @@ new Engine() {
     name = "Micro Winsblatt",
     tech = 8,
     size = 17,
-    thrust = 9000,
-    turn = 1584,
+    //thrust = 9000,
+    //turn = 1584,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16875,8 +16875,8 @@ new Engine() {
     name = "Mythic Power",
     tech = 8,
     size = 41,
-    thrust = 12300,
-    turn = 2360,
+    //thrust = 12300,
+    //turn = 2360,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16886,8 +16886,8 @@ new Engine() {
     name = "Oversized Winsblatt",
     tech = 8,
     size = 66,
-    thrust = 11499,
-    turn = 2023,
+    //thrust = 11499,
+    //turn = 2023,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16897,8 +16897,8 @@ new Engine() {
     name = "Strontium Starter Engine",
     tech = 8,
     size = 150,
-    thrust = 10200,
-    turn = 1600,
+    //thrust = 10200,
+    //turn = 1600,
     multipliers = new() {
         energyUseMultiplier = -0.1f,
     }
@@ -16908,8 +16908,8 @@ new Engine() {
     name = "Twin Drive",
     tech = 8,
     size = 176,
-    thrust = 25100,
-    turn = 11770,
+    //thrust = 25100,
+    //turn = 11770,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16919,8 +16919,8 @@ new Engine() {
     name = "Winsblatt",
     tech = 8,
     size = 33,
-    thrust = 10000,
-    turn = 1760,
+    //thrust = 10000,
+    //turn = 1760,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16930,8 +16930,8 @@ new Engine() {
     name = "Winsblatt+",
     tech = 8,
     size = 30,
-    thrust = 10500,
-    turn = 1848,
+    //thrust = 10500,
+    //turn = 1848,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16941,8 +16941,8 @@ new Engine() {
     name = "Bile Displacer",
     tech = 9,
     size = 34,
-    thrust = 10100,
-    turn = 1990,
+    //thrust = 10100,
+    //turn = 1990,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16952,8 +16952,8 @@ new Engine() {
     name = "Bule Real Keeper",
     tech = 9,
     size = 34,
-    thrust = 15400,
-    turn = 2610,
+    //thrust = 15400,
+    //turn = 2610,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16963,8 +16963,8 @@ new Engine() {
     name = "Fine Tuned Bile Displacer",
     tech = 9,
     size = 81,
-    thrust = 11600,
-    turn = 2290,
+    //thrust = 11600,
+    //turn = 2290,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16974,10 +16974,10 @@ new Engine() {
     name = "Bule Blitzer",
     tech = 10,
     size = 143,
-    thrust = 14200,
-    turn = 2400,
+    //thrust = 14200,
+    //turn = 2400,
     multipliers = new() {
-        rateOfFire = 0.2f,
+        firingCooldownDivider = 0.2f,
     }
 },
 
@@ -16985,8 +16985,8 @@ new Engine() {
     name = "Cloud Flow",
     tech = 10,
     size = 81,
-    thrust = 24400,
-    turn = 3810,
+    //thrust = 24400,
+    //turn = 3810,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -16996,19 +16996,19 @@ new Engine() {
     name = "Cloud Flow+",
     tech = 10,
     size = 73,
-    thrust = 25620,
-    turn = 4000,
+    //thrust = 25620,
+    //turn = 4000,
     multipliers = new() {
         // Add appropriate multipliers here
     }
 },
 
 new Engine() {
-    name = "Condemned Thruster",
+    name = "Condemned //thruster",
     tech = 10,
     size = 103,
-    thrust = 24200,
-    turn = 2500,
+    //thrust = 24200,
+    //turn = 2500,
     multipliers = new() {
         shield = 0.2f,
     }
@@ -17018,8 +17018,8 @@ new Engine() {
     name = "Constable Mount",
     tech = 10,
     size = 47,
-    thrust = 14100,
-    turn = 2180,
+    //thrust = 14100,
+    //turn = 2180,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17029,8 +17029,8 @@ new Engine() {
     name = "Cute Drive",
     tech = 10,
     size = 12,
-    thrust = 10500,
-    turn = 2610,
+    //thrust = 10500,
+    //turn = 2610,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17040,8 +17040,8 @@ new Engine() {
     name = "Fine Tuned Cute Drive",
     tech = 10,
     size = 71,
-    thrust = 11400,
-    turn = 2850,
+    //thrust = 11400,
+    //turn = 2850,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17051,8 +17051,8 @@ new Engine() {
     name = "Gigantic Cloud Flow",
     tech = 10,
     size = 324,
-    thrust = 30500,
-    turn = 4762,
+    //thrust = 30500,
+    //turn = 4762,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17062,8 +17062,8 @@ new Engine() {
     name = "Micro Cloud Flow",
     tech = 10,
     size = 41,
-    thrust = 21960,
-    turn = 3429,
+    //thrust = 21960,
+    //turn = 3429,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17073,8 +17073,8 @@ new Engine() {
     name = "Nikqo Qa",
     tech = 10,
     size = 131,
-    thrust = 18700,
-    turn = 2340,
+    //thrust = 18700,
+    //turn = 2340,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17084,30 +17084,30 @@ new Engine() {
     name = "Oversized Cloud Flow",
     tech = 10,
     size = 162,
-    thrust = 28059,
-    turn = 4381,
+    //thrust = 28059,
+    //turn = 4381,
     multipliers = new() {
         // Add appropriate multipliers here
     }
 },
 
 new Engine() {
-    name = "Plasma Thruster",
+    name = "Plasma //thruster",
     tech = 10,
     size = 406,
-    thrust = 57900,
-    turn = 6790,
+    //thrust = 57900,
+    //turn = 6790,
     multipliers = new() {
         // Add appropriate multipliers here
     }
 },
 
 new Engine() {
-    name = "Acolyte's Thruster",
+    name = "Acolyte's //thruster",
     tech = 11,
     size = 20,
-    thrust = 14800,
-    turn = 2320,
+    //thrust = 14800,
+    //turn = 2320,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17117,8 +17117,8 @@ new Engine() {
     name = "Bule Momentumer",
     tech = 11,
     size = 142,
-    thrust = 53900,
-    turn = 12060,
+    //thrust = 53900,
+    //turn = 12060,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17128,8 +17128,8 @@ new Engine() {
     name = "Nikqo Vazuk",
     tech = 11,
     size = 14,
-    thrust = 15400,
-    turn = 2510,
+    //thrust = 15400,
+    //turn = 2510,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17139,8 +17139,8 @@ new Engine() {
     name = "Vazaha Space Blue",
     tech = 11,
     size = 55,
-    thrust = 30900,
-    turn = 6840,
+    //thrust = 30900,
+    //turn = 6840,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17150,8 +17150,8 @@ new Engine() {
     name = "Bear Force",
     tech = 12,
     size = 118,
-    thrust = 33600,
-    turn = 6300,
+    //thrust = 33600,
+    //turn = 6300,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17161,8 +17161,8 @@ new Engine() {
     name = "Doomed Engine",
     tech = 12,
     size = 228,
-    thrust = 31300,
-    turn = 2890,
+    //thrust = 31300,
+    //turn = 2890,
     multipliers = new() {
         shield = 0.2f,
         energyRegen = 0.15f,
@@ -17173,8 +17173,8 @@ new Engine() {
     name = "Elephant Charge",
     tech = 12,
     size = 66,
-    thrust = 18700,
-    turn = 3650,
+    //thrust = 18700,
+    //turn = 3650,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17184,8 +17184,8 @@ new Engine() {
     name = "Fine Tuned Striped Emphasis+",
     tech = 12,
     size = 114,
-    thrust = 21200,
-    turn = 4280,
+    //thrust = 21200,
+    //turn = 4280,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17195,8 +17195,8 @@ new Engine() {
     name = "Gigantic Striped Emphasis",
     tech = 12,
     size = 200,
-    thrust = 35250,
-    turn = 7037,
+    //thrust = 35250,
+    //turn = 7037,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17206,8 +17206,8 @@ new Engine() {
     name = "Leopard Prowl",
     tech = 12,
     size = 21,
-    thrust = 7100,
-    turn = 1740,
+    //thrust = 7100,
+    //turn = 1740,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17217,8 +17217,8 @@ new Engine() {
     name = "Micro Striped Emphasis",
     tech = 12,
     size = 25,
-    thrust = 25380,
-    turn = 5067,
+    //thrust = 25380,
+    //turn = 5067,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17228,8 +17228,8 @@ new Engine() {
     name = "Monkey Twirl",
     tech = 12,
     size = 33,
-    thrust = 9800,
-    turn = 2760,
+    //thrust = 9800,
+    //turn = 2760,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17239,8 +17239,8 @@ new Engine() {
     name = "Oversized Striped Emphasis",
     tech = 12,
     size = 100,
-    thrust = 32429,
-    turn = 6474,
+    //thrust = 32429,
+    //turn = 6474,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17250,8 +17250,8 @@ new Engine() {
     name = "Striped Emphasis",
     tech = 12,
     size = 50,
-    thrust = 28200,
-    turn = 5630,
+    //thrust = 28200,
+    //turn = 5630,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17261,19 +17261,19 @@ new Engine() {
     name = "Striped Emphasis+",
     tech = 12,
     size = 45,
-    thrust = 29610,
-    turn = 5911,
+    //thrust = 29610,
+    //turn = 5911,
     multipliers = new() {
         // Add appropriate multipliers here
     }
 },
 
 new Engine() {
-    name = "Tiger Thruster",
+    name = "Tiger //thruster",
     tech = 12,
     size = 65,
-    thrust = 19600,
-    turn = 2150,
+    //thrust = 19600,
+    //turn = 2150,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17283,8 +17283,8 @@ new Engine() {
     name = "Archaic Knight Engine",
     tech = 13,
     size = 17,
-    thrust = 36700,
-    turn = 6900,
+    //thrust = 36700,
+    //turn = 6900,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17294,52 +17294,52 @@ new Engine() {
     name = "Bule Stroller",
     tech = 13,
     size = 46,
-    thrust = 25900,
-    turn = 4030,
+    //thrust = 25900,
+    //turn = 4030,
     multipliers = new() {
         // Add appropriate multipliers here
     }
 },
 
 new Engine() {
-    name = "Doomed Thruster",
+    name = "Doomed //thruster",
     tech = 13,
     size = 46,
-    thrust = 25900,
-    turn = 2840,
+    //thrust = 25900,
+    //turn = 2840,
     multipliers = new() {
         // Add appropriate multipliers here
     }
 },
 
 new Engine() {
-    name = "Fine Tuned Doomed Thruster",
+    name = "Fine Tuned Doomed //thruster",
     tech = 13,
     size = 107,
-    thrust = 28200,
-    turn = 3090,
+    //thrust = 28200,
+    //turn = 3090,
     multipliers = new() {
         // Add appropriate multipliers here
     }
 },
 
 new Engine() {
-    name = "Fine Tuned Quiet Thrust",
+    name = "Fine Tuned Quiet //thrust",
     tech = 13,
     size = 87,
-    thrust = 6600,
-    turn = 1220,
+    //thrust = 6600,
+    //turn = 1220,
     multipliers = new() {
         // Add appropriate multipliers here
     }
 },
 
 new Engine() {
-    name = "Quiet Thrust",
+    name = "Quiet //thrust",
     tech = 13,
     size = 28,
-    thrust = 6200,
-    turn = 1140,
+    //thrust = 6200,
+    //turn = 1140,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17349,8 +17349,8 @@ new Engine() {
     name = "Bule Booster",
     tech = 14,
     size = 68,
-    thrust = 25600,
-    turn = 3980,
+    //thrust = 25600,
+    //turn = 3980,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17360,8 +17360,8 @@ new Engine() {
     name = "Dime Motion",
     tech = 14,
     size = 27,
-    thrust = 10200,
-    turn = 6390,
+    //thrust = 10200,
+    //turn = 6390,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17371,8 +17371,8 @@ new Engine() {
     name = "Dime Motion+",
     tech = 14,
     size = 24,
-    thrust = 10710,
-    turn = 6709,
+    //thrust = 10710,
+    //turn = 6709,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17382,8 +17382,8 @@ new Engine() {
     name = "Gigantic Dime Motion",
     tech = 14,
     size = 108,
-    thrust = 12750,
-    turn = 7987,
+    //thrust = 12750,
+    //turn = 7987,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17393,8 +17393,8 @@ new Engine() {
     name = "Micro Dime Motion",
     tech = 14,
     size = 14,
-    thrust = 9180,
-    turn = 5751,
+    //thrust = 9180,
+    //turn = 5751,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17404,8 +17404,8 @@ new Engine() {
     name = "Oversized Dime Motion",
     tech = 14,
     size = 54,
-    thrust = 11730,
-    turn = 7348,
+    //thrust = 11730,
+    //turn = 7348,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17415,8 +17415,8 @@ new Engine() {
     name = "Primal Bear Force",
     tech = 14,
     size = 145,
-    thrust = 36700,
-    turn = 7190,
+    //thrust = 36700,
+    //turn = 7190,
     multipliers = new() {
         shield = 0.04f,
         energy = 0.04f,
@@ -17427,8 +17427,8 @@ new Engine() {
     name = "Primal Elephant Charge",
     tech = 14,
     size = 94,
-    thrust = 20900,
-    turn = 4080,
+    //thrust = 20900,
+    //turn = 4080,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17438,8 +17438,8 @@ new Engine() {
     name = "Primal Leopard Prowl",
     tech = 14,
     size = 44,
-    thrust = 8000,
-    turn = 1940,
+    //thrust = 8000,
+    //turn = 1940,
     multipliers = new() {
         shieldRegen = 0.04f,
     }
@@ -17449,19 +17449,19 @@ new Engine() {
     name = "Primal Monkey Twirl",
     tech = 14,
     size = 41,
-    thrust = 10900,
-    turn = 3090,
+    //thrust = 10900,
+    //turn = 3090,
     multipliers = new() {
         // Add appropriate multipliers here
     }
 },
 
 new Engine() {
-    name = "Primal Tiger Thruster",
+    name = "Primal Tiger //thruster",
     tech = 14,
     size = 85,
-    thrust = 21900,
-    turn = 2410,
+    //thrust = 21900,
+    //turn = 2410,
     multipliers = new() {
         energyUseMultiplier = -0.02f,
     }
@@ -17471,8 +17471,8 @@ new Engine() {
     name = "Slimeberg Slimer",
     tech = 14,
     size = 95,
-    thrust = 36000,
-    turn = 5630,
+    //thrust = 36000,
+    //turn = 5630,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17482,8 +17482,8 @@ new Engine() {
     name = "Zombie Rat Tail",
     tech = 14,
     size = 27,
-    thrust = 20300,
-    turn = 4700,
+    //thrust = 20300,
+    //turn = 4700,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17493,8 +17493,8 @@ new Engine() {
     name = "Bule Upshoter",
     tech = 15,
     size = 151,
-    thrust = 42800,
-    turn = 8830,
+    //thrust = 42800,
+    //turn = 8830,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17504,8 +17504,8 @@ new Engine() {
     name = "Chemical Reactant",
     tech = 15,
     size = 245,
-    thrust = 45400,
-    turn = 7110,
+    //thrust = 45400,
+    //turn = 7110,
     multipliers = new() {
         shieldRegen = 0.1f,
         energyRegen = 0.1f,
@@ -17516,19 +17516,19 @@ new Engine() {
     name = "Face Hugger Legs",
     tech = 15,
     size = 47,
-    thrust = 26800,
-    turn = 4770,
+    //thrust = 26800,
+    //turn = 4770,
     multipliers = new() {
         // Add appropriate multipliers here
     }
 },
 
 new Engine() {
-    name = "Fine Tuned Purgatory Thrust",
+    name = "Fine Tuned Purgatory //thrust",
     tech = 15,
     size = 134,
-    thrust = 9300,
-    turn = 1850,
+    //thrust = 9300,
+    //turn = 1850,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17538,8 +17538,8 @@ new Engine() {
     name = "Photon Radiation Emitter",
     tech = 15,
     size = 44,
-    thrust = 24900,
-    turn = 2920,
+    //thrust = 24900,
+    //turn = 2920,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17549,19 +17549,19 @@ new Engine() {
     name = "Prime Force Drive",
     tech = 15,
     size = 605,
-    thrust = 86300,
-    turn = 8100,
+    //thrust = 86300,
+    //turn = 8100,
     multipliers = new() {
         // Add appropriate multipliers here
     }
 },
 
 new Engine() {
-    name = "Purgatory Thrust",
+    name = "Purgatory //thrust",
     tech = 15,
     size = 57,
-    thrust = 8600,
-    turn = 1700,
+    //thrust = 8600,
+    //turn = 1700,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17571,8 +17571,8 @@ new Engine() {
     name = "Rear-Mounted Dihydrogenic Monoxide Stream",
     tech = 15,
     size = 426,
-    thrust = 60800,
-    turn = 5700,
+    //thrust = 60800,
+    //turn = 5700,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17582,8 +17582,8 @@ new Engine() {
     name = "Strontium Engine",
     tech = 15,
     size = 183,
-    thrust = 15700,
-    turn = 2470,
+    //thrust = 15700,
+    //turn = 2470,
     multipliers = new() {
         transferencePower = 0.1f,
         transferenceEfficiency = 0.1f,
@@ -17594,8 +17594,8 @@ new Engine() {
     name = "UrQa KoQuii Vazuk",
     tech = 15,
     size = 10,
-    thrust = 9000,
-    turn = 1640,
+    //thrust = 9000,
+    //turn = 1640,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17605,8 +17605,8 @@ new Engine() {
     name = "Wave Particle Emitter",
     tech = 15,
     size = 128,
-    thrust = 36300,
-    turn = 2840,
+    //thrust = 36300,
+    //turn = 2840,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17616,8 +17616,8 @@ new Engine() {
     name = "Archaic Knight Engine II",
     tech = 16,
     size = 19,
-    thrust = 42900,
-    turn = 8050,
+    //thrust = 42900,
+    //turn = 8050,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17627,41 +17627,41 @@ new Engine() {
     name = "Mzungu Flying Contrast",
     tech = 16,
     size = 61,
-    thrust = 34600,
-    turn = 4110,
+    //thrust = 34600,
+    //turn = 4110,
     multipliers = new() {
         // Add appropriate multipliers here
     }
 },
 
 new Engine() {
-    name = "Atomic Thrust",
+    name = "Atomic //thrust",
     tech = 17,
     size = 40,
-    thrust = 22600,
-    turn = 3540,
+    //thrust = 22600,
+    //turn = 3540,
     multipliers = new() {
         // Add appropriate multipliers here
     }
 },
 
 new Engine() {
-    name = "Bule Magnetoplasmadynamic Thruster",
+    name = "Bule Magnetoplasmadynamic //thruster",
     tech = 17,
     size = 57,
-    thrust = 32200,
-    turn = 4840,
+    //thrust = 32200,
+    //turn = 4840,
     multipliers = new() {
         // Add appropriate multipliers here
     }
 },
 
 new Engine() {
-    name = "Fine Tuned Fission Thrust",
+    name = "Fine Tuned Fission //thrust",
     tech = 17,
     size = 136,
-    thrust = 35900,
-    turn = 3280,
+    //thrust = 35900,
+    //turn = 3280,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17671,19 +17671,19 @@ new Engine() {
     name = "Fine Tuned Moral Emphasis",
     tech = 17,
     size = 130,
-    thrust = 13100,
-    turn = 2300,
+    //thrust = 13100,
+    //turn = 2300,
     multipliers = new() {
         // Add appropriate multipliers here
     }
 },
 
 new Engine() {
-    name = "Fission Thrust",
+    name = "Fission //thrust",
     tech = 17,
     size = 58,
-    thrust = 33100,
-    turn = 3020,
+    //thrust = 33100,
+    //turn = 3020,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17693,19 +17693,19 @@ new Engine() {
     name = "Flower Power",
     tech = 17,
     size = 59,
-    thrust = 22200,
-    turn = 2900,
+    //thrust = 22200,
+    //turn = 2900,
     multipliers = new() {
         // Add appropriate multipliers here
     }
 },
 
 new Engine() {
-    name = "Fusion Thrust",
+    name = "Fusion //thrust",
     tech = 17,
     size = 42,
-    thrust = 23700,
-    turn = 14850,
+    //thrust = 23700,
+    //turn = 14850,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17715,19 +17715,19 @@ new Engine() {
     name = "Moral Emphasis",
     tech = 17,
     size = 53,
-    thrust = 12000,
-    turn = 2120,
+    //thrust = 12000,
+    //turn = 2120,
     multipliers = new() {
         // Add appropriate multipliers here
     }
 },
 
 new Engine() {
-    name = "Nuclear Thrust",
+    name = "Nuclear //thrust",
     tech = 17,
     size = 605,
-    thrust = 86400,
-    turn = 13500,
+    //thrust = 86400,
+    //turn = 13500,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17737,8 +17737,8 @@ new Engine() {
     name = "Universal Expansion Engine",
     tech = 17,
     size = 727,
-    thrust = 52800,
-    turn = 8250,
+    //thrust = 52800,
+    //turn = 8250,
     multipliers = new() {
         energyUseMultiplier = 0.2f,
         damage = 0.2f,
@@ -17749,8 +17749,8 @@ new Engine() {
     name = "Vampyre Engine",
     tech = 17,
     size = 76,
-    thrust = 12100,
-    turn = 1900,
+    //thrust = 12100,
+    //turn = 1900,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17760,8 +17760,8 @@ new Engine() {
     name = "Archaic Knight Engine III",
     tech = 18,
     size = 21,
-    thrust = 47000,
-    turn = 8820,
+    //thrust = 47000,
+    //turn = 8820,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17771,8 +17771,8 @@ new Engine() {
     name = "Bule Blackness",
     tech = 18,
     size = 56,
-    thrust = 19100,
-    turn = 3200,
+    //thrust = 19100,
+    //turn = 3200,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17782,19 +17782,19 @@ new Engine() {
     name = "Bule Magnetoplasmadynamic Propulsion",
     tech = 18,
     size = 60,
-    thrust = 33700,
-    turn = 5060,
+    //thrust = 33700,
+    //turn = 5060,
     multipliers = new() {
         // Add appropriate multipliers here
     }
 },
 
 new Engine() {
-    name = "Damned Thruster",
+    name = "Damned //thruster",
     tech = 18,
     size = 114,
-    thrust = 32300,
-    turn = 4270,
+    //thrust = 32300,
+    //turn = 4270,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17804,8 +17804,8 @@ new Engine() {
     name = "Fine Tuned Infinite Improbability Drive",
     tech = 18,
     size = 369,
-    thrust = 42200,
-    turn = 4250,
+    //thrust = 42200,
+    //turn = 4250,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17815,8 +17815,8 @@ new Engine() {
     name = "Fishy Engine",
     tech = 18,
     size = 66,
-    thrust = 22300,
-    turn = 6740,
+    //thrust = 22300,
+    //turn = 6740,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17826,8 +17826,8 @@ new Engine() {
     name = "Foresail",
     tech = 18,
     size = 98,
-    thrust = 34200,
-    turn = 2670,
+    //thrust = 34200,
+    //turn = 2670,
     multipliers = new() {
         range = 0.02f,
     }
@@ -17837,8 +17837,8 @@ new Engine() {
     name = "Herbal Power",
     tech = 18,
     size = 95,
-    thrust = 26900,
-    turn = 3670,
+    //thrust = 26900,
+    //turn = 3670,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17848,8 +17848,8 @@ new Engine() {
     name = "Infinite Improbability Drive",
     tech = 18,
     size = 274,
-    thrust = 39000,
-    turn = 3930,
+    //thrust = 39000,
+    //turn = 3930,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17859,19 +17859,19 @@ new Engine() {
     name = "Mizzensail",
     tech = 18,
     size = 132,
-    thrust = 17700,
-    turn = 5540,
+    //thrust = 17700,
+    //turn = 5540,
     multipliers = new() {
         range = 0.02f,
     }
 },
 
 new Engine() {
-    name = "Oversized Fission Thrust",
+    name = "Oversized Fission //thrust",
     tech = 18,
     size = 96,
-    thrust = 36400,
-    turn = 3320,
+    //thrust = 36400,
+    //turn = 3320,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17881,8 +17881,8 @@ new Engine() {
     name = "Oversized Moral Emphasis",
     tech = 18,
     size = 74,
-    thrust = 16700,
-    turn = 3060,
+    //thrust = 16700,
+    //turn = 3060,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17892,8 +17892,8 @@ new Engine() {
     name = "Terror",
     tech = 18,
     size = 38,
-    thrust = 17200,
-    turn = 2300,
+    //thrust = 17200,
+    //turn = 2300,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17903,8 +17903,8 @@ new Engine() {
     name = "Bule Abadi Darkness",
     tech = 19,
     size = 73,
-    thrust = 12600,
-    turn = 2360,
+    //thrust = 12600,
+    //turn = 2360,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17914,8 +17914,8 @@ new Engine() {
     name = "Bule Magnetoplasmadynamic Force",
     tech = 19,
     size = 153,
-    thrust = 48800,
-    turn = 9750,
+    //thrust = 48800,
+    //turn = 9750,
     multipliers = new() {
         energyUseMultiplier = -0.1f,
     }
@@ -17925,8 +17925,8 @@ new Engine() {
     name = "Fine Tuned Grape Influence",
     tech = 19,
     size = 95,
-    thrust = 25100,
-    turn = 4110,
+    //thrust = 25100,
+    //turn = 4110,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17936,8 +17936,8 @@ new Engine() {
     name = "Fine Tuned Venusian Motor",
     tech = 19,
     size = 120,
-    thrust = 21200,
-    turn = 4230,
+    //thrust = 21200,
+    //turn = 4230,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17947,8 +17947,8 @@ new Engine() {
     name = "Flaming Snowplow",
     tech = 19,
     size = 57,
-    thrust = 32500,
-    turn = 4320,
+    //thrust = 32500,
+    //turn = 4320,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17958,19 +17958,19 @@ new Engine() {
     name = "Fore Topsail",
     tech = 19,
     size = 132,
-    thrust = 44300,
-    turn = 2770,
+    //thrust = 44300,
+    //turn = 2770,
     multipliers = new() {
         range = 0.04f,
     }
 },
 
 new Engine() {
-    name = "Gigantic Fission Thrust",
+    name = "Gigantic Fission //thrust",
     tech = 19,
     size = 239,
-    thrust = 68100,
-    turn = 5120,
+    //thrust = 68100,
+    //turn = 5120,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17980,8 +17980,8 @@ new Engine() {
     name = "Gigantic Moral Emphasis",
     tech = 19,
     size = 179,
-    thrust = 20300,
-    turn = 4450,
+    //thrust = 20300,
+    //turn = 4450,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -17991,19 +17991,19 @@ new Engine() {
     name = "Grape Influence",
     tech = 19,
     size = 21,
-    thrust = 23100,
-    turn = 3780,
+    //thrust = 23100,
+    //turn = 3780,
     multipliers = new() {
         // Add appropriate multipliers here
     }
 },
 
 new Engine() {
-    name = "Gyroscopic Thrusters",
+    name = "Gyroscopic //thrusters",
     tech = 19,
     size = 353,
-    thrust = 28800,
-    turn = 18000,
+    //thrust = 28800,
+    //turn = 18000,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -18013,8 +18013,8 @@ new Engine() {
     name = "Main Topsail",
     tech = 19,
     size = 115,
-    thrust = 28500,
-    turn = 4460,
+    //thrust = 28500,
+    //turn = 4460,
     multipliers = new() {
         range = 0.04f,
     }
@@ -18024,8 +18024,8 @@ new Engine() {
     name = "Particle Stream",
     tech = 19,
     size = 578,
-    thrust = 77100,
-    turn = 6030,
+    //thrust = 77100,
+    //turn = 6030,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -18035,8 +18035,8 @@ new Engine() {
     name = "Plant Power",
     tech = 19,
     size = 251,
-    thrust = 35700,
-    turn = 3960,
+    //thrust = 35700,
+    //turn = 3960,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -18046,19 +18046,19 @@ new Engine() {
     name = "Quantum Field Theory",
     tech = 19,
     size = 396,
-    thrust = 56500,
-    turn = 8840,
+    //thrust = 56500,
+    //turn = 8840,
     multipliers = new() {
         // Add appropriate multipliers here
     }
 },
 
 new Engine() {
-    name = "Vacuum Thruster",
+    name = "Vacuum //thruster",
     tech = 19,
     size = 353,
-    thrust = 28800,
-    turn = 4500,
+    //thrust = 28800,
+    //turn = 4500,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -18068,8 +18068,8 @@ new Engine() {
     name = "Venusian Motor",
     tech = 19,
     size = 42,
-    thrust = 18900,
-    turn = 3760,
+    //thrust = 18900,
+    //turn = 3760,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -18079,8 +18079,8 @@ new Engine() {
     name = "Blue Photon Capital Engine",
     tech = 20,
     size = 303,
-    thrust = 69100,
-    turn = 16210,
+    //thrust = 69100,
+    //turn = 16210,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -18090,8 +18090,8 @@ new Engine() {
     name = "Brackish Poseidon Engine",
     tech = 20,
     size = 38,
-    thrust = 12700,
-    turn = 3980,
+    //thrust = 12700,
+    //turn = 3980,
     multipliers = new() {
         energy = 0.15f,
     }
@@ -18101,8 +18101,8 @@ new Engine() {
     name = "Bunny Legs",
     tech = 20,
     size = 44,
-    thrust = 20000,
-    turn = 3130,
+    //thrust = 20000,
+    //turn = 3130,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -18112,19 +18112,19 @@ new Engine() {
     name = "Capital Engine",
     tech = 20,
     size = 36,
-    thrust = 81100,
-    turn = 17110,
+    //thrust = 81100,
+    //turn = 17110,
     multipliers = new() {
         // Add appropriate multipliers here
     }
 },
 
 new Engine() {
-    name = "Cold Fusion Thrust",
+    name = "Cold Fusion //thrust",
     tech = 20,
     size = 368,
-    thrust = 30000,
-    turn = 18750,
+    //thrust = 30000,
+    //turn = 18750,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -18134,19 +18134,19 @@ new Engine() {
     name = "Damaged Hermes Engine",
     tech = 20,
     size = 31,
-    thrust = 10500,
-    turn = 1650,
+    //thrust = 10500,
+    //turn = 1650,
     multipliers = new() {
         // Add appropriate multipliers here
     }
 },
 
 new Engine() {
-    name = "Dark Thruster",
+    name = "Dark //thruster",
     tech = 20,
     size = 84,
-    thrust = 32900,
-    turn = 9770,
+    //thrust = 32900,
+    //turn = 9770,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -18156,8 +18156,8 @@ new Engine() {
     name = "Fine Tuned Mercurian Ramjet",
     tech = 20,
     size = 149,
-    thrust = 34600,
-    turn = 5140,
+    //thrust = 34600,
+    //turn = 5140,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -18167,8 +18167,8 @@ new Engine() {
     name = "Fine Tuned Qua Vazuk",
     tech = 20,
     size = 123,
-    thrust = 15700,
-    turn = 2620,
+    //thrust = 15700,
+    //turn = 2620,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -18178,8 +18178,8 @@ new Engine() {
     name = "Fine Tuned Titan Engine+",
     tech = 20,
     size = 165,
-    thrust = 29100,
-    turn = 6760,
+    //thrust = 29100,
+    //turn = 6760,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -18189,8 +18189,8 @@ new Engine() {
     name = "Fore Skysail",
     tech = 20,
     size = 201,
-    thrust = 64800,
-    turn = 3040,
+    //thrust = 64800,
+    //turn = 3040,
     multipliers = new() {
         range = 0.08f,
     }
@@ -18200,8 +18200,8 @@ new Engine() {
     name = "Giant Space Alien Legs",
     tech = 20,
     size = 180,
-    thrust = 38100,
-    turn = 4470,
+    //thrust = 38100,
+    //turn = 4470,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -18211,19 +18211,19 @@ new Engine() {
     name = "Knackered Ares War Horses",
     tech = 20,
     size = 49,
-    thrust = 17300,
-    turn = 2710,
+    //thrust = 17300,
+    //turn = 2710,
     multipliers = new() {
         damage = 0.03f,
     }
 },
 
 new Engine() {
-    name = "Lion Thruster",
+    name = "Lion //thruster",
     tech = 20,
     size = 109,
-    thrust = 41100,
-    turn = 8900,
+    //thrust = 41100,
+    //turn = 8900,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -18233,8 +18233,8 @@ new Engine() {
     name = "Lorentz Force Accelerator",
     tech = 20,
     size = 127,
-    thrust = 36100,
-    turn = 5640,
+    //thrust = 36100,
+    //turn = 5640,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -18244,8 +18244,8 @@ new Engine() {
     name = "Main Skysail",
     tech = 20,
     size = 157,
-    thrust = 36100,
-    turn = 5640,
+    //thrust = 36100,
+    //turn = 5640,
     multipliers = new() {
         range = 0.08f,
     }
@@ -18255,8 +18255,8 @@ new Engine() {
     name = "Mercurian Ramjet",
     tech = 20,
     size = 57,
-    thrust = 32000,
-    turn = 4760,
+    //thrust = 32000,
+    //turn = 4760,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -18266,8 +18266,8 @@ new Engine() {
     name = "Mizzen Skysail",
     tech = 20,
     size = 179,
-    thrust = 21200,
-    turn = 9960,
+    //thrust = 21200,
+    //turn = 9960,
     multipliers = new() {
         range = 0.08f,
     }
@@ -18277,8 +18277,8 @@ new Engine() {
     name = "Nyan Power",
     tech = 20,
     size = 222,
-    thrust = 126300,
-    turn = 27260,
+    //thrust = 126300,
+    //turn = 27260,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -18288,30 +18288,30 @@ new Engine() {
     name = "Panther Prowl",
     tech = 20,
     size = 20,
-    thrust = 13000,
-    turn = 3160,
+    //thrust = 13000,
+    //turn = 3160,
     multipliers = new() {
         // Add appropriate multipliers here
     }
 },
 
 new Engine() {
-    name = "Paxian Thruster",
+    name = "Paxian //thruster",
     tech = 20,
     size = 111,
-    thrust = 81100,
-    turn = 17110,
+    //thrust = 81100,
+    //turn = 17110,
     multipliers = new() {
         energyRegen = 0.1f,
     }
 },
 
 new Engine() {
-    name = "Primal Lion Thruster",
+    name = "Primal Lion //thruster",
     tech = 20,
     size = 140,
-    thrust = 47100,
-    turn = 9180,
+    //thrust = 47100,
+    //turn = 9180,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -18321,8 +18321,8 @@ new Engine() {
     name = "Primal Panther Prowl",
     tech = 20,
     size = 34,
-    thrust = 14100,
-    turn = 3440,
+    //thrust = 14100,
+    //turn = 3440,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -18332,8 +18332,8 @@ new Engine() {
     name = "Primal Rhino Charge",
     tech = 20,
     size = 420,
-    thrust = 83400,
-    turn = 18000,
+    //thrust = 83400,
+    //turn = 18000,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -18343,19 +18343,19 @@ new Engine() {
     name = "Primal Zebra Muscles",
     tech = 20,
     size = 197,
-    thrust = 26400,
-    turn = 7740,
+    //thrust = 26400,
+    //turn = 7740,
     multipliers = new() {
         // Add appropriate multipliers here
     }
 },
 
 new Engine() {
-    name = "Pulsed Plasma Thruster",
+    name = "Pulsed Plasma //thruster",
     tech = 20,
     size = 46,
-    thrust = 25700,
-    turn = 4020,
+    //thrust = 25700,
+    //turn = 4020,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -18365,19 +18365,19 @@ new Engine() {
     name = "Qua Vazuk",
     tech = 20,
     size = 32,
-    thrust = 14500,
-    turn = 2410,
+    //thrust = 14500,
+    //turn = 2410,
     multipliers = new() {
         // Add appropriate multipliers here
     }
 },
 
 new Engine() {
-    name = "Quantum Vacuum Hydro Thruster",
+    name = "Quantum Vacuum Hydro //thruster",
     tech = 20,
     size = 477,
-    thrust = 68000,
-    turn = 7970,
+    //thrust = 68000,
+    //turn = 7970,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -18387,8 +18387,8 @@ new Engine() {
     name = "Rhino Charge",
     tech = 20,
     size = 257,
-    thrust = 73300,
-    turn = 17340,
+    //thrust = 73300,
+    //turn = 17340,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -18398,8 +18398,8 @@ new Engine() {
     name = "Shorted Zeus Engine",
     tech = 20,
     size = 148,
-    thrust = 31400,
-    turn = 7370,
+    //thrust = 31400,
+    //turn = 7370,
     multipliers = new() {
         energyRegen = 0.05f,
     }
@@ -18409,19 +18409,19 @@ new Engine() {
     name = "The Emperor's Propulsor",
     tech = 20,
     size = 108,
-    thrust = 28200,
-    turn = 7070,
+    //thrust = 28200,
+    //turn = 7070,
     multipliers = new() {
         // Add appropriate multipliers here
     }
 },
 
 new Engine() {
-    name = "Thrust in Shadows",
+    name = "//thrust in Shadows",
     tech = 20,
     size = 74,
-    thrust = 33400,
-    turn = 8250,
+    //thrust = 33400,
+    //turn = 8250,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -18431,8 +18431,8 @@ new Engine() {
     name = "Titan Engine",
     tech = 20,
     size = 59,
-    thrust = 22300,
-    turn = 5180,
+    //thrust = 22300,
+    //turn = 5180,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -18442,19 +18442,19 @@ new Engine() {
     name = "Titan Engine+",
     tech = 20,
     size = 53,
-    thrust = 23415,
-    turn = 5439,
+    //thrust = 23415,
+    //turn = 5439,
     multipliers = new() {
         // Add appropriate multipliers here
     }
 },
 
 new Engine() {
-    name = "Unholy Lion Thruster",
+    name = "Unholy Lion //thruster",
     tech = 20,
     size = 154,
-    thrust = 44200,
-    turn = 9780,
+    //thrust = 44200,
+    //turn = 9780,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -18464,8 +18464,8 @@ new Engine() {
     name = "UrQa Qi Vazuk",
     tech = 20,
     size = 40,
-    thrust = 9000,
-    turn = 2820,
+    //thrust = 9000,
+    //turn = 2820,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -18475,8 +18475,8 @@ new Engine() {
     name = "Zaphragi Capital Engine",
     tech = 20,
     size = 651,
-    thrust = 92900,
-    turn = 19600,
+    //thrust = 92900,
+    //turn = 19600,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -18486,30 +18486,30 @@ new Engine() {
     name = "Zebra Muscles",
     tech = 20,
     size = 62,
-    thrust = 23400,
-    turn = 7390,
+    //thrust = 23400,
+    //turn = 7390,
     multipliers = new() {
         // Add appropriate multipliers here
     }
 },
 
 new Engine() {
-    name = "Amped Jupiter Olympios Thruster",
+    name = "Amped Jupiter Olympios //thruster",
     tech = 21,
     size = 777,
-    thrust = 100100,
-    turn = 22700,
+    //thrust = 100100,
+    //turn = 22700,
     multipliers = new() {
         energyRegen = 0.1f,
     }
 },
 
 new Engine() {
-    name = "Amped Jupiter Thruster",
+    name = "Amped Jupiter //thruster",
     tech = 21,
     size = 382,
-    thrust = 98200,
-    turn = 22260,
+    //thrust = 98200,
+    //turn = 22260,
     multipliers = new() {
         energyRegen = 0.05f,
     }
@@ -18519,8 +18519,8 @@ new Engine() {
     name = "Amped Zeus Engine",
     tech = 21,
     size = 329,
-    thrust = 83100,
-    turn = 18840,
+    //thrust = 83100,
+    //turn = 18840,
     multipliers = new() {
         energyRegen = 0.05f,
     }
@@ -18530,8 +18530,8 @@ new Engine() {
     name = "Amped Zeus Olympios Engine",
     tech = 21,
     size = 669,
-    thrust = 84700,
-    turn = 19210,
+    //thrust = 84700,
+    //turn = 19210,
     multipliers = new() {
         energyRegen = 0.1f,
     }
@@ -18541,8 +18541,8 @@ new Engine() {
     name = "Ares Black Stallions",
     tech = 21,
     size = 148,
-    thrust = 26100,
-    turn = 4490,
+    //thrust = 26100,
+    //turn = 4490,
     multipliers = new() {
         damage = 0.06f,
     }
@@ -18552,8 +18552,8 @@ new Engine() {
     name = "Ares War Horses",
     tech = 21,
     size = 58,
-    thrust = 25000,
-    turn = 3920,
+    //thrust = 25000,
+    //turn = 3920,
     multipliers = new() {
         damage = 0.03f,
     }
@@ -18563,8 +18563,8 @@ new Engine() {
     name = "Ares War Ponies",
     tech = 21,
     size = 44,
-    thrust = 19100,
-    turn = 3290,
+    //thrust = 19100,
+    //turn = 3290,
     multipliers = new() {
         damage = 0.03f,
     }
@@ -18574,8 +18574,8 @@ new Engine() {
     name = "Astro-Grinch's Humbug",
     tech = 21,
     size = 95,
-    thrust = 36000,
-    turn = 5080,
+    //thrust = 36000,
+    //turn = 5080,
     multipliers = new() {
         range = 0.1f,
         hostility = 0.1f,
@@ -18586,8 +18586,8 @@ new Engine() {
     name = "Boson Blower",
     tech = 21,
     size = 413,
-    thrust = 103600,
-    turn = 12960,
+    //thrust = 103600,
+    //turn = 12960,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -18597,8 +18597,8 @@ new Engine() {
     name = "Charging Ares War Horses",
     tech = 21,
     size = 90,
-    thrust = 27000,
-    turn = 4230,
+    //thrust = 27000,
+    //turn = 4230,
     multipliers = new() {
         damage = 0.06f,
     }
@@ -18608,8 +18608,8 @@ new Engine() {
     name = "Charging Mars War Marcher",
     tech = 21,
     size = 95,
-    thrust = 31900,
-    turn = 5000,
+    //thrust = 31900,
+    //turn = 5000,
     multipliers = new() {
         damage = 0.06f,
     }
@@ -18619,8 +18619,8 @@ new Engine() {
     name = "Dark Doom Engine",
     tech = 21,
     size = 127,
-    thrust = 35100,
-    turn = 10970,
+    //thrust = 35100,
+    //turn = 10970,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -18630,8 +18630,8 @@ new Engine() {
     name = "Distilled Neptune Engine",
     tech = 21,
     size = 32,
-    thrust = 15400,
-    turn = 6020,
+    //thrust = 15400,
+    //turn = 6020,
     multipliers = new() {
         energy = 0.15f,
     }
@@ -18641,8 +18641,8 @@ new Engine() {
     name = "Distilled Poseidon Engine",
     tech = 21,
     size = 30,
-    thrust = 13000,
-    turn = 5090,
+    //thrust = 13000,
+    //turn = 5090,
     multipliers = new() {
         energy = 0.15f,
     }
@@ -18652,19 +18652,19 @@ new Engine() {
     name = "Gigantic Wasp Wings",
     tech = 21,
     size = 156,
-    thrust = 88600,
-    turn = 18690,
+    //thrust = 88600,
+    //turn = 18690,
     multipliers = new() {
         // Add appropriate multipliers here
     }
 },
 
 new Engine() {
-    name = "Gluon Thruster",
+    name = "Gluon //thruster",
     tech = 21,
     size = 299,
-    thrust = 85200,
-    turn = 18380,
+    //thrust = 85200,
+    //turn = 18380,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -18674,8 +18674,8 @@ new Engine() {
     name = "Heavy Ares War Horses",
     tech = 21,
     size = 94,
-    thrust = 28800,
-    turn = 4280,
+    //thrust = 28800,
+    //turn = 4280,
     multipliers = new() {
         damage = 0.03f,
     }
@@ -18685,8 +18685,8 @@ new Engine() {
     name = "Heavy Charging Ares War Horses",
     tech = 21,
     size = 195,
-    thrust = 30800,
-    turn = 4570,
+    //thrust = 30800,
+    //turn = 4570,
     multipliers = new() {
         damage = 0.06f,
     }
@@ -18696,8 +18696,8 @@ new Engine() {
     name = "Heavy Charging Mars War Marcher",
     tech = 21,
     size = 220,
-    thrust = 36400,
-    turn = 5400,
+    //thrust = 36400,
+    //turn = 5400,
     multipliers = new() {
         damage = 0.06f,
     }
@@ -18707,8 +18707,8 @@ new Engine() {
     name = "Heavy Mars War Marcher",
     tech = 21,
     size = 105,
-    thrust = 34000,
-    turn = 5050,
+    //thrust = 34000,
+    //turn = 5050,
     multipliers = new() {
         damage = 0.03f,
     }
@@ -18718,8 +18718,8 @@ new Engine() {
     name = "Hermes Engine",
     tech = 21,
     size = 56,
-    thrust = 15200,
-    turn = 2380,
+    //thrust = 15200,
+    //turn = 2380,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -18729,8 +18729,8 @@ new Engine() {
     name = "Hermes Sandals",
     tech = 21,
     size = 79,
-    thrust = 18700,
-    turn = 3520,
+    //thrust = 18700,
+    //turn = 3520,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -18740,8 +18740,8 @@ new Engine() {
     name = "Higgs' Boson Emitter",
     tech = 21,
     size = 392,
-    thrust = 111900,
-    turn = 13990,
+    //thrust = 111900,
+    //turn = 13990,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -18751,8 +18751,8 @@ new Engine() {
     name = "Hydra Tail",
     tech = 21,
     size = 133,
-    thrust = 14700,
-    turn = 4600,
+    //thrust = 14700,
+    //turn = 4600,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -18762,30 +18762,30 @@ new Engine() {
     name = "Industrial Coalfurnace",
     tech = 21,
     size = 141,
-    thrust = 63300,
-    turn = 29680,
+    //thrust = 63300,
+    //turn = 29680,
     multipliers = new() {
         energyRegen = 2.1f,
     }
 },
 
 new Engine() {
-    name = "Jupiter Olympios Thruster",
+    name = "Jupiter Olympios //thruster",
     tech = 21,
     size = 278,
-    thrust = 57900,
-    turn = 13580,
+    //thrust = 57900,
+    //turn = 13580,
     multipliers = new() {
         energyRegen = 0.1f,
     }
 },
 
 new Engine() {
-    name = "Kidd's Thrusters",
+    name = "Kidd's //thrusters",
     tech = 21,
     size = 132,
-    thrust = 30400,
-    turn = 6190,
+    //thrust = 30400,
+    //turn = 6190,
     multipliers = new() {
         energyUseMultiplier = -0.04f,
     }
@@ -18795,8 +18795,8 @@ new Engine() {
     name = "Lepton Lurcher",
     tech = 21,
     size = 94,
-    thrust = 36300,
-    turn = 4540,
+    //thrust = 36300,
+    //turn = 4540,
     multipliers = new() {
         shield = 0.1f,
     }
@@ -18806,19 +18806,19 @@ new Engine() {
     name = "Mars Battle Mover",
     tech = 21,
     size = 47,
-    thrust = 22500,
-    turn = 3880,
+    //thrust = 22500,
+    //turn = 3880,
     multipliers = new() {
         damage = 0.03f,
     }
 },
 
 new Engine() {
-    name = "Mars Black Thruster",
+    name = "Mars Black //thruster",
     tech = 21,
     size = 156,
-    thrust = 30800,
-    turn = 5300,
+    //thrust = 30800,
+    //turn = 5300,
     multipliers = new() {
         damage = 0.06f,
     }
@@ -18828,8 +18828,8 @@ new Engine() {
     name = "Mercury Boosters",
     tech = 21,
     size = 86,
-    thrust = 22100,
-    turn = 4160,
+    //thrust = 22100,
+    //turn = 4160,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -18839,8 +18839,8 @@ new Engine() {
     name = "Muon The Moon",
     tech = 21,
     size = 112,
-    thrust = 42600,
-    turn = 5000,
+    //thrust = 42600,
+    //turn = 5000,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -18850,8 +18850,8 @@ new Engine() {
     name = "Neptune Hippios Engine",
     tech = 21,
     size = 76,
-    thrust = 26000,
-    turn = 8150,
+    //thrust = 26000,
+    //turn = 8150,
     multipliers = new() {
         energy = 0.3f,
     }
@@ -18861,8 +18861,8 @@ new Engine() {
     name = "Neutron Pusher",
     tech = 21,
     size = 156,
-    thrust = 59100,
-    turn = 9240,
+    //thrust = 59100,
+    //turn = 9240,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -18872,8 +18872,8 @@ new Engine() {
     name = "Poseidon Engine",
     tech = 21,
     size = 48,
-    thrust = 18300,
-    turn = 5750,
+    //thrust = 18300,
+    //turn = 5750,
     multipliers = new() {
         energy = 0.15f,
     }
@@ -18883,8 +18883,8 @@ new Engine() {
     name = "Poseidon Hippios Engine",
     tech = 21,
     size = 69,
-    thrust = 22000,
-    turn = 6890,
+    //thrust = 22000,
+    //turn = 6890,
     multipliers = new() {
         energy = 0.3f,
     }
@@ -18894,8 +18894,8 @@ new Engine() {
     name = "Proton Pusher",
     tech = 21,
     size = 112,
-    thrust = 58100,
-    turn = 7270,
+    //thrust = 58100,
+    //turn = 7270,
     multipliers = new() {
         hostility = 0.1f,
     }
@@ -18905,8 +18905,8 @@ new Engine() {
     name = "Quark Controller",
     tech = 21,
     size = 91,
-    thrust = 34600,
-    turn = 4330,
+    //thrust = 34600,
+    //turn = 4330,
     multipliers = new() {
         energyRegen = 0.1f,
     }
@@ -18916,8 +18916,8 @@ new Engine() {
     name = "Red Photon Capital Engine",
     tech = 21,
     size = 156,
-    thrust = 88600,
-    turn = 18690,
+    //thrust = 88600,
+    //turn = 18690,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -18927,8 +18927,8 @@ new Engine() {
     name = "Scopic Hermes Engine",
     tech = 21,
     size = 72,
-    thrust = 16800,
-    turn = 2630,
+    //thrust = 16800,
+    //turn = 2630,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -18938,8 +18938,8 @@ new Engine() {
     name = "Scopic Hermes Sandals",
     tech = 21,
     size = 127,
-    thrust = 20200,
-    turn = 3790,
+    //thrust = 20200,
+    //turn = 3790,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -18949,8 +18949,8 @@ new Engine() {
     name = "Scopic Mercury Boosters",
     tech = 21,
     size = 143,
-    thrust = 23900,
-    turn = 4480,
+    //thrust = 23900,
+    //turn = 4480,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -18960,19 +18960,19 @@ new Engine() {
     name = "Scopic Mercury Engine",
     tech = 21,
     size = 81,
-    thrust = 19900,
-    turn = 3110,
+    //thrust = 19900,
+    //turn = 3110,
     multipliers = new() {
         // Add appropriate multipliers here
     }
 },
 
 new Engine() {
-    name = "Singular Jupiter Thruster",
+    name = "Singular Jupiter //thruster",
     tech = 21,
     size = 91,
-    thrust = 24400,
-    turn = 6100,
+    //thrust = 24400,
+    //turn = 6100,
     multipliers = new() {
         energyRegen = 0.05f,
     }
@@ -18982,8 +18982,8 @@ new Engine() {
     name = "Singular Zeus Engine",
     tech = 21,
     size = 87,
-    thrust = 22100,
-    turn = 5550,
+    //thrust = 22100,
+    //turn = 5550,
     multipliers = new() {
         energyRegen = 0.05f,
     }
@@ -18993,8 +18993,8 @@ new Engine() {
     name = "Solarian Flare",
     tech = 21,
     size = 59,
-    thrust = 33300,
-    turn = 4950,
+    //thrust = 33300,
+    //turn = 4950,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -19004,8 +19004,8 @@ new Engine() {
     name = "Surging Neptune Engine",
     tech = 21,
     size = 99,
-    thrust = 31600,
-    turn = 9400,
+    //thrust = 31600,
+    //turn = 9400,
     multipliers = new() {
         energy = 0.15f,
     }
@@ -19015,8 +19015,8 @@ new Engine() {
     name = "Surging Neptune Hippios Engine",
     tech = 21,
     size = 398,
-    thrust = 52500,
-    turn = 15590,
+    //thrust = 52500,
+    //turn = 15590,
     multipliers = new() {
         energy = 0.3f,
     }
@@ -19026,8 +19026,8 @@ new Engine() {
     name = "Surging Poseidon Engine",
     tech = 21,
     size = 86,
-    thrust = 26800,
-    turn = 7960,
+    //thrust = 26800,
+    //turn = 7960,
     multipliers = new() {
         energy = 0.15f,
     }
@@ -19037,8 +19037,8 @@ new Engine() {
     name = "Tapered Hermes Engine",
     tech = 21,
     size = 47,
-    thrust = 16200,
-    turn = 2540,
+    //thrust = 16200,
+    //turn = 2540,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -19048,30 +19048,30 @@ new Engine() {
     name = "Tapered Mercury Engine",
     tech = 21,
     size = 51,
-    thrust = 19100,
-    turn = 3000,
+    //thrust = 19100,
+    //turn = 3000,
     multipliers = new() {
         // Add appropriate multipliers here
     }
 },
 
 new Engine() {
-    name = "Twisted Dual Thruster",
+    name = "Twisted Dual //thruster",
     tech = 21,
     size = 460,
-    thrust = 93000,
-    turn = 20360,
+    //thrust = 93000,
+    //turn = 20360,
     multipliers = new() {
         shield = 0.02f,
     }
 },
 
 new Engine() {
-    name = "Twisted Thruster",
+    name = "Twisted //thruster",
     tech = 21,
     size = 241,
-    thrust = 30500,
-    turn = 7630,
+    //thrust = 30500,
+    //turn = 7630,
     multipliers = new() {
         range = 0.1f,
         resistances = 0.1f,
@@ -19082,8 +19082,8 @@ new Engine() {
     name = "Zeus Engine",
     tech = 21,
     size = 197,
-    thrust = 45400,
-    turn = 10650,
+    //thrust = 45400,
+    //turn = 10650,
     multipliers = new() {
         energyRegen = 0.05f,
     }
@@ -19093,8 +19093,8 @@ new Engine() {
     name = "Zeus Olympios Engine",
     tech = 21,
     size = 247,
-    thrust = 49000,
-    turn = 11500,
+    //thrust = 49000,
+    //turn = 11500,
     multipliers = new() {
         energyRegen = 0.1f,
     }
@@ -19104,8 +19104,8 @@ new Engine() {
     name = "Antu Zrgga",
     tech = 22,
     size = 350,
-    thrust = 121700,
-    turn = 11510,
+    //thrust = 121700,
+    //turn = 11510,
     multipliers = new() {
         shieldRegen = 0.03f,
         energyRegen = 0.02f,
@@ -19116,8 +19116,8 @@ new Engine() {
     name = "Antu Zrggasamvita",
     tech = 22,
     size = 438,
-    thrust = 131500,
-    turn = 12430,
+    //thrust = 131500,
+    //turn = 12430,
     multipliers = new() {
         shieldRegen = 0.05f,
         energyRegen = 0.05f,
@@ -19129,8 +19129,8 @@ new Engine() {
     name = "Ayudhin Puccha",
     tech = 22,
     size = 160,
-    thrust = 49200,
-    turn = 10240,
+    //thrust = 49200,
+    //turn = 10240,
     multipliers = new() {
         shieldRegen = 0.03f,
         energyRegen = 0.02f,
@@ -19141,8 +19141,8 @@ new Engine() {
     name = "Ayudhin Pucchakrura",
     tech = 22,
     size = 233,
-    thrust = 53200,
-    turn = 11060,
+    //thrust = 53200,
+    //turn = 11060,
     multipliers = new() {
         shieldRegen = 0.05f,
         energyRegen = 0.05f,
@@ -19154,8 +19154,8 @@ new Engine() {
     name = "BFE",
     tech = 22,
     size = 711,
-    thrust = 136100,
-    turn = 10640,
+    //thrust = 136100,
+    //turn = 10640,
     multipliers = new() {
         energyRegen = 2.5f,
     }
@@ -19165,8 +19165,8 @@ new Engine() {
     name = "Broken Kalthi Advance",
     tech = 22,
     size = 76,
-    thrust = 28500,
-    turn = 3570,
+    //thrust = 28500,
+    //turn = 3570,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -19176,8 +19176,8 @@ new Engine() {
     name = "Cara Sur'ara",
     tech = 22,
     size = 111,
-    thrust = 28600,
-    turn = 6720,
+    //thrust = 28600,
+    //turn = 6720,
     multipliers = new() {
         shieldRegen = 0.05f,
         energyRegen = 0.05f,
@@ -19188,8 +19188,8 @@ new Engine() {
     name = "Cara Sura",
     tech = 22,
     size = 54,
-    thrust = 26500,
-    turn = 6230,
+    //thrust = 26500,
+    //turn = 6230,
     multipliers = new() {
         shieldRegen = 0.03f,
         energyRegen = 0.02f,
@@ -19200,8 +19200,8 @@ new Engine() {
     name = "Dhatri Yantra",
     tech = 22,
     size = 182,
-    thrust = 86400,
-    turn = 14650,
+    //thrust = 86400,
+    //turn = 14650,
     multipliers = new() {
         shieldRegen = 0.03f,
         energyRegen = 0.02f,
@@ -19212,8 +19212,8 @@ new Engine() {
     name = "Dhatri Yantradeva",
     tech = 22,
     size = 259,
-    thrust = 93300,
-    turn = 15820,
+    //thrust = 93300,
+    //turn = 15820,
     multipliers = new() {
         shieldRegen = 0.05f,
         energyRegen = 0.05f,
@@ -19222,11 +19222,11 @@ new Engine() {
 },
 
 new Engine() {
-    name = "Gargantuan Fission Thrust",
+    name = "Gargantuan Fission //thrust",
     tech = 22,
     size = 584,
-    thrust = 83300,
-    turn = 6510,
+    //thrust = 83300,
+    //turn = 6510,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -19236,8 +19236,8 @@ new Engine() {
     name = "Invigorated Propulsor",
     tech = 22,
     size = 124,
-    thrust = 23100,
-    turn = 3620,
+    //thrust = 23100,
+    //turn = 3620,
     multipliers = new() {
         energyRegen = 0.25f,
     }
@@ -19247,8 +19247,8 @@ new Engine() {
     name = "Janella Propella",
     tech = 22,
     size = 37,
-    thrust = 11800,
-    turn = 1390,
+    //thrust = 11800,
+    //turn = 1390,
     multipliers = new() {
         energyRegen = 0.25f,
     }
@@ -19258,8 +19258,8 @@ new Engine() {
     name = "Janella Propella+",
     tech = 22,
     size = 33,
-    thrust = 12390,
-    turn = 1459,
+    //thrust = 12390,
+    //turn = 1459,
     multipliers = new() {
         energyRegen = 0.25f,
     }
@@ -19269,8 +19269,8 @@ new Engine() {
     name = "Kalthi Advance",
     tech = 22,
     size = 171,
-    thrust = 42800,
-    turn = 5360,
+    //thrust = 42800,
+    //turn = 5360,
     multipliers = new() {
         energyRegen = 0.05f,
         hostility = 0.2f,
@@ -19278,11 +19278,11 @@ new Engine() {
 },
 
 new Engine() {
-    name = "Lunarian Thruster",
+    name = "Lunarian //thruster",
     tech = 22,
     size = 133,
-    thrust = 60300,
-    turn = 7550,
+    //thrust = 60300,
+    //turn = 7550,
     multipliers = new() {
         energyUseMultiplier = -0.02f,
         resistances = 0.01f,
@@ -19290,11 +19290,11 @@ new Engine() {
 },
 
 new Engine() {
-    name = "Miniaturized Nuclear Thruster",
+    name = "Miniaturized Nuclear //thruster",
     tech = 22,
     size = 82,
-    thrust = 46200,
-    turn = 5430,
+    //thrust = 46200,
+    //turn = 5430,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -19304,8 +19304,8 @@ new Engine() {
     name = "Mythos Pusher",
     tech = 22,
     size = 145,
-    thrust = 82800,
-    turn = 5500,
+    //thrust = 82800,
+    //turn = 5500,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -19315,8 +19315,8 @@ new Engine() {
     name = "Phased Delver",
     tech = 22,
     size = 114,
-    thrust = 19800,
-    turn = 3090,
+    //thrust = 19800,
+    //turn = 3090,
     multipliers = new() {
         shield = 0.15f,
     }
@@ -19326,8 +19326,8 @@ new Engine() {
     name = "SPIRE Drive",
     tech = 22,
     size = 268,
-    thrust = 31200,
-    turn = 4880,
+    //thrust = 31200,
+    //turn = 4880,
     multipliers = new() {
         energyUseMultiplier = -0.07f,
         hostility = 0.2f,
@@ -19335,11 +19335,11 @@ new Engine() {
 },
 
 new Engine() {
-    name = "Selenite Thruster",
+    name = "Selenite //thruster",
     tech = 22,
     size = 176,
-    thrust = 65200,
-    turn = 8150,
+    //thrust = 65200,
+    //turn = 8150,
     multipliers = new() {
         energyUseMultiplier = -0.05f,
         resistances = 0.02f,
@@ -19350,19 +19350,19 @@ new Engine() {
     name = "Triple Destroyer Ion Engine Frame",
     tech = 22,
     size = 903,
-    thrust = 134600,
-    turn = 15780,
+    //thrust = 134600,
+    //turn = 15780,
     multipliers = new() {
         // Add appropriate multipliers here
     }
 },
 
 new Engine() {
-    name = "Twisted Quadruple Thruster",
+    name = "Twisted Quadruple //thruster",
     tech = 22,
     size = 361,
-    thrust = 90300,
-    turn = 19770,
+    //thrust = 90300,
+    //turn = 19770,
     multipliers = new() {
         shield = 0.05f,
     }
@@ -19372,8 +19372,8 @@ new Engine() {
     name = "Wave Splitter",
     tech = 22,
     size = 340,
-    thrust = 39700,
-    turn = 6210,
+    //thrust = 39700,
+    //turn = 6210,
     multipliers = new() {
         damage = 0.05f,
         resistances = 0.05f,
@@ -19384,8 +19384,8 @@ new Engine() {
     name = "Zero Point Energized",
     tech = 22,
     size = 232,
-    thrust = 61300,
-    turn = 9590,
+    //thrust = 61300,
+    //turn = 9590,
     multipliers = new() {
         energy = 0.4f,
         energyRegen = 0.2f,
@@ -19397,8 +19397,8 @@ new Engine() {
     name = "BWV-3000 Engine",
     tech = 23,
     size = 766,
-    thrust = 253600,
-    turn = 5950,
+    //thrust = 253600,
+    //turn = 5950,
     multipliers = new() {
         damage = 0.05f,
         transferencePower = 0.15f,
@@ -19409,8 +19409,8 @@ new Engine() {
     name = "CXY-4000 Engine",
     tech = 23,
     size = 329,
-    thrust = 112000,
-    turn = 4380,
+    //thrust = 112000,
+    //turn = 4380,
     multipliers = new() {
         shieldRegen = 0.07f,
         energyRegen = 0.07f,
@@ -19422,8 +19422,8 @@ new Engine() {
     name = "Carrier Force",
     tech = 23,
     size = 326,
-    thrust = 143100,
-    turn = 9510,
+    //thrust = 143100,
+    //turn = 9510,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -19433,22 +19433,22 @@ new Engine() {
     name = "Celestial Drive",
     tech = 23,
     size = 388,
-    thrust = 105100,
-    turn = 3280,
+    //thrust = 105100,
+    //turn = 3280,
     multipliers = new() {
         damage = 0.08f,
-        rateOfFire = 0.08f,
+        firingCooldownDivider = 0.08f,
     }
 },
 
 new Engine() {
-    name = "Celestial Thruster",
+    name = "Celestial //thruster",
     tech = 23,
     size = 266,
-    thrust = 88900,
-    turn = 2780,
+    //thrust = 88900,
+    //turn = 2780,
     multipliers = new() {
-        rateOfFire = 0.08f,
+        firingCooldownDivider = 0.08f,
     }
 },
 
@@ -19456,8 +19456,8 @@ new Engine() {
     name = "Empyreal Churn",
     tech = 23,
     size = 287,
-    thrust = 82900,
-    turn = 2980,
+    //thrust = 82900,
+    //turn = 2980,
     multipliers = new() {
         energyUseMultiplier = -0.05f,
     }
@@ -19467,8 +19467,8 @@ new Engine() {
     name = "Empyreal Displacer",
     tech = 23,
     size = 417,
-    thrust = 168000,
-    turn = 9450,
+    //thrust = 168000,
+    //turn = 9450,
     multipliers = new() {
         shield = 0.15f,
     }
@@ -19478,8 +19478,8 @@ new Engine() {
     name = "Empyreal Glider",
     tech = 23,
     size = 191,
-    thrust = 57000,
-    turn = 2940,
+    //thrust = 57000,
+    //turn = 2940,
     multipliers = new() {
         energyUseMultiplier = -0.03f,
     }
@@ -19489,8 +19489,8 @@ new Engine() {
     name = "Fallen Propulsor",
     tech = 23,
     size = 348,
-    thrust = 50700,
-    turn = 9520,
+    //thrust = 50700,
+    //turn = 9520,
     multipliers = new() {
         damage = 0.1f,
     }
@@ -19500,8 +19500,8 @@ new Engine() {
     name = "Glorious Resolve",
     tech = 23,
     size = 190,
-    thrust = 83800,
-    turn = 5570,
+    //thrust = 83800,
+    //turn = 5570,
     multipliers = new() {
         energyUseMultiplier = -0.07f,
         damage = 0.1f,
@@ -19512,10 +19512,10 @@ new Engine() {
     name = "HBT-900 Engine",
     tech = 23,
     size = 303,
-    thrust = 69400,
-    turn = 21710,
+    //thrust = 69400,
+    //turn = 21710,
     multipliers = new() {
-        rateOfFire = 0.15f,
+        firingCooldownDivider = 0.15f,
     }
 },
 
@@ -19523,8 +19523,8 @@ new Engine() {
     name = "Imperiled Invigorated Propulsor",
     tech = 23,
     size = 129,
-    thrust = 32400,
-    turn = 5070,
+    //thrust = 32400,
+    //turn = 5070,
     multipliers = new() {
         energyRegen = 0.25f,
     }
@@ -19534,8 +19534,8 @@ new Engine() {
     name = "Imperiled Phased Delver",
     tech = 23,
     size = 121,
-    thrust = 22100,
-    turn = 3470,
+    //thrust = 22100,
+    //turn = 3470,
     multipliers = new() {
         shield = 0.15f,
     }
@@ -19545,8 +19545,8 @@ new Engine() {
     name = "Imperiled SPIRE Drive",
     tech = 23,
     size = 281,
-    thrust = 35000,
-    turn = 5470,
+    //thrust = 35000,
+    //turn = 5470,
     multipliers = new() {
         energyUseMultiplier = -0.07f,
         hostility = 0.2f,
@@ -19557,8 +19557,8 @@ new Engine() {
     name = "Imperiled Wave Splitter",
     tech = 23,
     size = 356,
-    thrust = 44400,
-    turn = 6950,
+    //thrust = 44400,
+    //turn = 6950,
     multipliers = new() {
         damage = 0.05f,
         resistances = 0.05f,
@@ -19569,8 +19569,8 @@ new Engine() {
     name = "Luminous Diametrical Harmonization Shunt",
     tech = 23,
     size = 584,
-    thrust = 115700,
-    turn = 18080,
+    //thrust = 115700,
+    //turn = 18080,
     multipliers = new() {
         range = -0.1f,
         resistances = 0.15f,
@@ -19582,8 +19582,8 @@ new Engine() {
     name = "Luminous Orthogonal Parallel Ionizer",
     tech = 23,
     size = 287,
-    thrust = 60200,
-    turn = 12510,
+    //thrust = 60200,
+    //turn = 12510,
     multipliers = new() {
         energyUseMultiplier = -0.15f,
         resistances = 0.05f,
@@ -19594,8 +19594,8 @@ new Engine() {
     name = "Matriarchal Drive",
     tech = 23,
     size = 349,
-    thrust = 398200,
-    turn = 12450,
+    //thrust = 398200,
+    //turn = 12450,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -19605,8 +19605,8 @@ new Engine() {
     name = "Mercenary Drive",
     tech = 23,
     size = 233,
-    thrust = 85900,
-    turn = 5700,
+    //thrust = 85900,
+    //turn = 5700,
     multipliers = new() {
         energyRegen = 0.08f,
     }
@@ -19616,8 +19616,8 @@ new Engine() {
     name = "RDX-7000 Engine",
     tech = 23,
     size = 397,
-    thrust = 70600,
-    turn = 22060,
+    //thrust = 70600,
+    //turn = 22060,
     multipliers = new() {
         damage = -0.07f,
         resistances = 0.15f,
@@ -19628,8 +19628,8 @@ new Engine() {
     name = "Redbeard's Impeller",
     tech = 23,
     size = 205,
-    thrust = 104000,
-    turn = 6340,
+    //thrust = 104000,
+    //turn = 6340,
     multipliers = new() {
         energyRegen = -0.1f,
         energyUseMultiplier = -0.15f,
@@ -19640,8 +19640,8 @@ new Engine() {
     name = "VZN-1000 Engine",
     tech = 23,
     size = 269,
-    thrust = 97400,
-    turn = 5030,
+    //thrust = 97400,
+    //turn = 5030,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -19651,8 +19651,8 @@ new Engine() {
     name = "Wondrous Propulsive Retroactive Dimunizer",
     tech = 23,
     size = 133,
-    thrust = 39500,
-    turn = 3090,
+    //thrust = 39500,
+    //turn = 3090,
     multipliers = new() {
         damage = 0.2f,
         resistances = -0.1f,
@@ -19663,8 +19663,8 @@ new Engine() {
     name = "XJQ-5000 Engine",
     tech = 23,
     size = 247,
-    thrust = 60900,
-    turn = 3140,
+    //thrust = 60900,
+    //turn = 3140,
     multipliers = new() {
         // Add appropriate multipliers here
     }
@@ -19674,8 +19674,8 @@ new Engine() {
     name = "ZYR-200 Engine",
     tech = 23,
     size = 230,
-    thrust = 59900,
-    turn = 9360,
+    //thrust = 59900,
+    //turn = 9360,
     multipliers = new() {
         energy = 0.2f,
     }
@@ -19744,8 +19744,8 @@ new Capacitor() {
     shieldBonus = 39400,
     energyBonus = 0,
     multipliers = new() {
-        speed = -0.01f,
-        inertialDampening = -0.15f,
+        //speed = -0.01f,
+        //intertialDampening = -0.15f,
     }
 },
 
@@ -19767,8 +19767,8 @@ new Capacitor() {
     shieldBonus = 54400,
     energyBonus = 0,
     multipliers = new() {
-        speed = -0.02f,
-        inertialDampening = -0.2f,
+        //speed = -0.02f,
+        //intertialDampening = -0.2f,
     }
 },
 
@@ -19801,8 +19801,8 @@ new Capacitor() {
     shieldBonus = 78000,
     energyBonus = 0,
     multipliers = new() {
-        speed = -0.03f,
-        inertialDampening = -0.25f,
+        //speed = -0.03f,
+        //intertialDampening = -0.25f,
     }
 },
 
@@ -19824,8 +19824,8 @@ new Capacitor() {
     shieldBonus = 91400,
     energyBonus = 0,
     multipliers = new() {
-        speed = -0.04f,
-        inertialDampening = -0.3f,
+        //speed = -0.04f,
+        //intertialDampening = -0.3f,
     }
 },
 
@@ -19836,8 +19836,8 @@ new Capacitor() {
     shieldBonus = 67000,
     energyBonus = 0,
     multipliers = new() {
-        speed = -0.05f,
-        inertialDampening = -0.35f,
+        //speed = -0.05f,
+        //intertialDampening = -0.35f,
     }
 },
 
@@ -19913,8 +19913,8 @@ new Capacitor() {
     shieldBonus = 0,
     energyBonus = 6400,
     multipliers = new() {
-        speed = -0.01f,
-        inertialDampening = -0.15f,
+        //speed = -0.01f,
+        //intertialDampening = -0.15f,
     }
 },
 
@@ -19947,8 +19947,8 @@ new Capacitor() {
     shieldBonus = 0,
     energyBonus = 9000,
     multipliers = new() {
-        speed = -0.02f,
-        inertialDampening = -0.2f,
+        //speed = -0.02f,
+        //intertialDampening = -0.2f,
     }
 },
 
@@ -19981,8 +19981,8 @@ new Capacitor() {
     shieldBonus = 0,
     energyBonus = 13000,
     multipliers = new() {
-        speed = -0.03f,
-        inertialDampening = -0.25f,
+        //speed = -0.03f,
+        //intertialDampening = -0.25f,
     }
 },
 
@@ -19993,8 +19993,8 @@ new Capacitor() {
     shieldBonus = 0,
     energyBonus = 15200,
     multipliers = new() {
-        speed = -0.04f,
-        inertialDampening = -0.3f,
+        //speed = -0.04f,
+        //intertialDampening = -0.3f,
     }
 },
 
@@ -20016,8 +20016,8 @@ new Capacitor() {
     shieldBonus = 0,
     energyBonus = 11000,
     multipliers = new() {
-        speed = -0.05f,
-        inertialDampening = -0.35f,
+        //speed = -0.05f,
+        //intertialDampening = -0.35f,
     }
 },
 
@@ -20062,7 +20062,7 @@ new Capacitor() {
     shieldBonus = 0,
     energyBonus = 21800,
     multipliers = new() {
-        rateOfFire = 0.05f,
+        firingCooldownDivider = 0.05f,
     }
 },
 
@@ -20281,7 +20281,7 @@ new Capacitor() {
     shieldBonus = 34400,
     energyBonus = 5450,
     multipliers = new() {
-        rateOfFire = 0.04f,
+        firingCooldownDivider = 0.04f,
     }
 },
 
@@ -20303,7 +20303,7 @@ new Capacitor() {
     shieldBonus = 127000,
     energyBonus = 20450,
     multipliers = new() {
-        rateOfFire = 0.1f,
+        firingCooldownDivider = 0.1f,
     }
 },
         };
@@ -20583,7 +20583,7 @@ new Capacitor() {
                 regen = 1542,
                 elec = 24,
                 multipliers = new() {
-                    speed = 0.02f,
+                    //speed = 0.02f,
                 }
             },
 
@@ -20785,7 +20785,7 @@ new Capacitor() {
                 regen = 2301,
                 elec = 60,
                 multipliers = new() {
-                    tracking = 0.07f,
+                    //tracking = 0.07f,
                 }
             },
 
@@ -20919,7 +20919,7 @@ new Capacitor() {
                 regen = 2242,
                 elec = 54,
                 multipliers = new() {
-                    tracking = 0.2f,
+                    //tracking = 0.2f,
                 }
             },
 
@@ -20930,7 +20930,7 @@ new Capacitor() {
                 regen = 3224,
                 elec = 91,
                 multipliers = new() {
-                    speed = 0.07f,
+                    //speed = 0.07f,
                 }
             },
 
@@ -21043,7 +21043,7 @@ new Capacitor() {
                 regen = 4443,
                 elec = 367,
                 multipliers = new() {
-                    tracking = -0.1f,
+                    //tracking = -0.1f,
                     critChance = 0.03f,
                     critDamage = 0.15f,
                 }
@@ -21056,7 +21056,7 @@ new Capacitor() {
                 regen = 2217,
                 elec = 18,
                 multipliers = new() {
-                    rateOfFire = 0.05f,
+                    firingCooldownDivider = 0.05f,
                     critChance = 0.05f,
                 }
             },
@@ -21069,7 +21069,7 @@ new Capacitor() {
                 elec = 154,
                 multipliers = new() {
                     damage = 0.1f,
-                    rateOfFire = 0.1f,
+                    firingCooldownDivider = 0.1f,
                     critChance = 0.1f,
                 }
             },
@@ -21094,7 +21094,7 @@ new Capacitor() {
                 elec = 71,
                 multipliers = new() {
                     damage = 0.05f,
-                    rateOfFire = 0.07f,
+                    firingCooldownDivider = 0.07f,
                     critChance = 0.07f,
                 }
             }, 
@@ -21160,7 +21160,7 @@ new Capacitor() {
                 size = 6,
                 multipliers = new() {
                     range = 0.05f,
-                    tracking = 0.05f,
+                    //tracking = 0.05f,
                 }
             },
 
@@ -21197,7 +21197,7 @@ new Capacitor() {
                 size = 9,
                 multipliers = new() {
                     energyRegen = 0.05f,
-                    tracking = 0.06f,
+                    //tracking = 0.06f,
                 }
             },
 
@@ -21404,7 +21404,7 @@ new Capacitor() {
                 tech = 6,
                 size = 24,
                 multipliers = new() {
-                    speed = 0.03f,
+                    //speed = 0.03f,
                 }
             },
 
@@ -21413,8 +21413,8 @@ new Capacitor() {
                 tech = 7,
                 size = 25,
                 multipliers = new() {
-                    rateOfFire = 0.05f,
-                    tracking = 0.15f,
+                    firingCooldownDivider = 0.05f,
+                    //tracking = 0.15f,
                 }
             },
 
@@ -21424,7 +21424,7 @@ new Capacitor() {
                 size = 14,
                 multipliers = new() {
                     energyRegen = 0.07f,
-                    tracking = 0.12f,
+                    //tracking = 0.12f,
                 }
             },
 
@@ -21452,7 +21452,7 @@ new Capacitor() {
                 size = 25,
                 multipliers = new() {
                     range = 0.05f,
-                    tracking = 0.1f,
+                    //tracking = 0.1f,
                     hostility = 0.05f,
                     resistances = 0.03f,
                 }
@@ -21526,7 +21526,7 @@ new Capacitor() {
                 tech = 8,
                 size = 28,
                 multipliers = new() {
-                    speed = 0.05f,
+                    //speed = 0.05f,
                 }
             },
 
@@ -21581,7 +21581,7 @@ new Capacitor() {
                 size = 21,
                 multipliers = new() {
                     energyRegen = 0.1f,
-                    tracking = 0.14f,
+                    //tracking = 0.14f,
                 }
             },
 
@@ -21636,7 +21636,7 @@ new Capacitor() {
                 size = 32,
                 multipliers = new() {
                     damage = 0.02f,
-                    rateOfFire = 0.02f,
+                    firingCooldownDivider = 0.02f,
                 }
             },
 
@@ -21654,7 +21654,7 @@ new Capacitor() {
                 tech = 10,
                 size = 16,
                 multipliers = new() {
-                    tracking = 0.15f,
+                    //tracking = 0.15f,
                 }
             },
 
@@ -21700,7 +21700,7 @@ new Capacitor() {
                 size = 38,
                 multipliers = new() {
                     damage = 0.03f,
-                    rateOfFire = 0.03f,
+                    firingCooldownDivider = 0.03f,
                 }
             },
 
@@ -21736,7 +21736,7 @@ new Capacitor() {
                 tech = 12,
                 size = 57,
                 multipliers = new() {
-                    tracking = 0.17f,
+                    //tracking = 0.17f,
                 }
             },
 
@@ -21808,7 +21808,7 @@ new Capacitor() {
                 tech = 14,
                 size = 13,
                 multipliers = new() {
-                    tracking = 0.19f,
+                    //tracking = 0.19f,
                 }
             },
 
@@ -21872,7 +21872,7 @@ new Capacitor() {
                 tech = 15,
                 size = 39,
                 multipliers = new() {
-                    tracking = 0.2f,
+                    //tracking = 0.2f,
                 }
             },
 
@@ -21891,7 +21891,7 @@ new Capacitor() {
                 size = 24,
                 multipliers = new() {
                     shieldRegen = 0.1f,
-                    tracking = 0.1f,
+                    //tracking = 0.1f,
                 }
             },
 
@@ -21909,7 +21909,7 @@ new Capacitor() {
                 tech = 17,
                 size = 20,
                 multipliers = new() {
-                    tracking = 0.22f,
+                    //tracking = 0.22f,
                 }
             },
 
@@ -21918,7 +21918,7 @@ new Capacitor() {
                 tech = 17,
                 size = 49,
                 multipliers = new() {
-                    tracking = 0.22f,
+                    //tracking = 0.22f,
                 }
             },
 
@@ -22008,7 +22008,7 @@ new Capacitor() {
                 tech = 18,
                 size = 39,
                 multipliers = new() {
-                    tracking = 0.23f,
+                    //tracking = 0.23f,
                 }
             },
 
@@ -22027,7 +22027,7 @@ new Capacitor() {
                 size = 32,
                 multipliers = new() {
                     shieldRegen = 0.07f,
-                    tracking = 0.24f,
+                    //tracking = 0.24f,
                 }
             },
 
@@ -22082,7 +22082,7 @@ new Capacitor() {
                 size = 20,
                 multipliers = new() {
                     shield = 0.15f,
-                    tracking = 0.25f,
+                    //tracking = 0.25f,
                 }
             },
 
@@ -22091,7 +22091,7 @@ new Capacitor() {
                 tech = 20,
                 size = 97,
                 multipliers = new() {
-                    tracking = 0.25f,
+                    //tracking = 0.25f,
                 }
             },
 
@@ -22136,7 +22136,7 @@ new Capacitor() {
                 tech = 20,
                 size = 46,
                 multipliers = new() {
-                    tracking = 0.06f,
+                    //tracking = 0.06f,
                 }
             },
 
@@ -22154,7 +22154,7 @@ new Capacitor() {
                 tech = 20,
                 size = 34,
                 multipliers = new() {
-                    tracking = 0.06f,
+                    //tracking = 0.06f,
                 }
             },
 
@@ -22390,7 +22390,7 @@ new Capacitor() {
                 tech = 21,
                 size = 27,
                 multipliers = new() {
-                    speed = 0.01f,
+                    //speed = 0.01f,
                 }
             },
 
@@ -22484,7 +22484,7 @@ new Capacitor() {
                 size = 100,
                 multipliers = new() {
                     damage = 0.03f,
-                    rateOfFire = 0.03f,
+                    firingCooldownDivider = 0.03f,
                 }
             },
 
@@ -22493,7 +22493,7 @@ new Capacitor() {
                 tech = 22,
                 size = 259,
                 multipliers = new() {
-                    rateOfFire = 0.15f,
+                    firingCooldownDivider = 0.15f,
                 }
             },
 
@@ -22552,7 +22552,7 @@ new Capacitor() {
                 tech = 22,
                 size = 28,
                 multipliers = new() {
-                    speed = 0.02f,
+                    //speed = 0.02f,
                 }
             },
 
@@ -22571,7 +22571,7 @@ new Capacitor() {
                 size = 80,
                 multipliers = new() {
                     range = 0.15f,
-                    tracking = 0.15f,
+                    //tracking = 0.15f,
                 }
             },
 
@@ -22600,7 +22600,7 @@ new Capacitor() {
                 tech = 23,
                 size = 50,
                 multipliers = new() {
-                    speed = 0.1f,
+                    //speed = 0.1f,
                 }
             },
 
@@ -22618,7 +22618,7 @@ new Capacitor() {
                 tech = 23,
                 size = 257,
                 multipliers = new() {
-                    rateOfFire = 0.15f,
+                    firingCooldownDivider = 0.15f,
                 }
             },
 
@@ -22637,7 +22637,7 @@ new Capacitor() {
                 size = 79,
                 multipliers = new() {
                     range = 0.15f,
-                    tracking = 0.15f,
+                    //tracking = 0.15f,
                 }
             },
 
@@ -22677,7 +22677,7 @@ new Capacitor() {
                 tech = 23,
                 size = 83,
                 multipliers = new() {
-                    tracking = 0.1f,
+                    //tracking = 0.1f,
                     resistances = 0.04f,
                         }
 
@@ -22894,7 +22894,7 @@ new Capacitor() {
                 tech = 7,
                 size = 8,
                 multipliers = new() {
-                    speed = 0.02f,
+                    //speed = 0.02f,
                 }
             },
 
@@ -22958,7 +22958,7 @@ new Capacitor() {
                 size = 12,
                 multipliers = new() {
                     range = 0.05f,
-                    speed = 0.05f,
+                    //speed = 0.05f,
                     hostility = -0.1f,
                 }
             },
@@ -23094,7 +23094,7 @@ new Capacitor() {
                 tech = 13,
                 size = 24,
                 multipliers = new() {
-                    tracking = 0.18f,
+                    //tracking = 0.18f,
                 }
             },
 
@@ -23113,7 +23113,7 @@ new Capacitor() {
                 size = 25,
                 multipliers = new() {
                     range = 0.1f,
-                    tracking = 0.1f,
+                    //tracking = 0.1f,
                 }
             },
 
@@ -23122,7 +23122,7 @@ new Capacitor() {
                 tech = 15,
                 size = 10,
                 multipliers = new() {
-                    speed = 0.05f,
+                    //speed = 0.05f,
                 }
             },
 
@@ -23131,7 +23131,7 @@ new Capacitor() {
                 tech = 19,
                 size = 30,
                 multipliers = new() {
-                    tracking = 0.24f,
+                    //tracking = 0.24f,
                 }
             },
 
@@ -23203,7 +23203,7 @@ new Capacitor() {
                 tech = 20,
                 size = 9,
                 multipliers = new() {
-                    speed = 0.01f,
+                    //speed = 0.01f,
                 }
             },
 
@@ -23221,8 +23221,8 @@ new Capacitor() {
                 tech = 20,
                 size = 23,
                 multipliers = new() {
-                    tracking = 0.25f,
-                    speed = 0.02f,
+                    //tracking = 0.25f,
+                    //speed = 0.02f,
                 }
             },
 
@@ -23231,7 +23231,7 @@ new Capacitor() {
                 tech = 20,
                 size = 23,
                 multipliers = new() {
-                    speed = 0.02f,
+                    //speed = 0.02f,
                 }
             },
 
@@ -23258,7 +23258,7 @@ new Capacitor() {
                 tech = 20,
                 size = 11,
                 multipliers = new() {
-                    speed = 0.05f,
+                    //speed = 0.05f,
                 }
             },
 
@@ -23321,7 +23321,7 @@ new Capacitor() {
                 tech = 21,
                 size = 12,
                 multipliers = new() {
-                    speed = 0.02f,
+                    //speed = 0.02f,
                 }
             },
 
@@ -23330,7 +23330,7 @@ new Capacitor() {
                 tech = 21,
                 size = 11,
                 multipliers = new() {
-                    speed = 0.02f,
+                    //speed = 0.02f,
                 }
             },
 
@@ -23348,7 +23348,7 @@ new Capacitor() {
                 tech = 21,
                 size = 14,
                 multipliers = new() {
-                    speed = 0.02f,
+                    //speed = 0.02f,
                 }
             },
 
@@ -23384,7 +23384,7 @@ new Capacitor() {
                 tech = 21,
                 size = 18,
                 multipliers = new() {
-                    speed = 0.04f,
+                    //speed = 0.04f,
                 }
             },
 
@@ -23393,7 +23393,7 @@ new Capacitor() {
                 tech = 21,
                 size = 15,
                 multipliers = new() {
-                    speed = 0.04f,
+                    //speed = 0.04f,
                 }
             },
 
@@ -23402,7 +23402,7 @@ new Capacitor() {
                 tech = 21,
                 size = 20,
                 multipliers = new() {
-                    speed = 0.04f,
+                    //speed = 0.04f,
                 }
             },
 
@@ -23411,7 +23411,7 @@ new Capacitor() {
                 tech = 21,
                 size = 16,
                 multipliers = new() {
-                    speed = 0.04f,
+                    //speed = 0.04f,
                 }
             },
 
@@ -23420,7 +23420,7 @@ new Capacitor() {
                 tech = 21,
                 size = 10,
                 multipliers = new() {
-                    speed = 0.02f,
+                    //speed = 0.02f,
                 }
             },
 
@@ -23429,7 +23429,7 @@ new Capacitor() {
                 tech = 21,
                 size = 11,
                 multipliers = new() {
-                    speed = 0.02f,
+                    //speed = 0.02f,
                 }
             },
 
@@ -23448,7 +23448,7 @@ new Capacitor() {
                 size = 17,
                 multipliers = new() {
                     shieldRegen = 0.07f,
-                    speed = 0.07f,
+                    //speed = 0.07f,
                 }
             },
 
@@ -23466,7 +23466,7 @@ new Capacitor() {
                 tech = 22,
                 size = 33,
                 multipliers = new() {
-                    speed = 0.1f,
+                    //speed = 0.1f,
                 }
             },
 
@@ -23520,7 +23520,7 @@ new Capacitor() {
                 tech = 23,
                 size = 32,
                 multipliers = new() {
-                    speed = 0.1f,
+                    //speed = 0.1f,
                 }
             },
 
@@ -23660,7 +23660,7 @@ new Cloak() {
     size = 22,
     elec = 35,
     multipliers = new() {
-        speed = 0.04f,
+        //speed = 0.04f,
     }
 },
 
@@ -23690,8 +23690,8 @@ new Cloak() {
     size = 26,
     elec = 53,
     multipliers = new() {
-        speed = 0.05f,
-        radar = 0.2f,
+        //speed = 0.05f,
+        //radar = 0.2f,
     }
 },
 
@@ -23701,7 +23701,7 @@ new Cloak() {
     size = 61,
     elec = 49,
     multipliers = new() {
-        speed = 0.06f,
+        //speed = 0.06f,
     }
 },
 
@@ -23751,8 +23751,8 @@ new Cloak() {
     size = 49,
     elec = 84,
     multipliers = new() {
-        speed = 0.07f,
-        radar = 0.25f,
+        //speed = 0.07f,
+        //radar = 0.25f,
     }
 },
 
@@ -23762,7 +23762,7 @@ new Cloak() {
     size = 23,
     elec = 21,
     multipliers = new() {
-        radar = 0.3f,
+        //radar = 0.3f,
     }
 },
 
@@ -23832,7 +23832,7 @@ new Cloak() {
     size = 53,
     elec = 47,
     multipliers = new() {
-        visibility = -0.05f,
+        //visibility = -0.05f,
     }
 },
 
@@ -23902,7 +23902,7 @@ new Cloak() {
     size = 29,
     elec = 29,
     multipliers = new() {
-        radar = 0.4f,
+        //radar = 0.4f,
     }
 },
 
@@ -23912,7 +23912,7 @@ new Cloak() {
     size = 113,
     elec = 95,
     multipliers = new() {
-        speed = 0.08f,
+        //speed = 0.08f,
     }
 },
 
@@ -23962,7 +23962,7 @@ new Cloak() {
     size = 10,
     elec = 28,
     multipliers = new() {
-        radar = 0.5f,
+        //radar = 0.5f,
     }
 },
 
@@ -24002,7 +24002,7 @@ new Cloak() {
     size = 72,
     elec = 66,
     multipliers = new() {
-        visibility = -0.1f,
+        //visibility = -0.1f,
     }
 },
 
@@ -24032,9 +24032,9 @@ new Cloak() {
     size = 18,
     elec = 116,
     multipliers = new() {
-        rateOfFire = 0.03f,
-        speed = 0.05f,
-        radar = -0.33f,
+        firingCooldownDivider = 0.03f,
+        //speed = 0.05f,
+        //radar = -0.33f,
     }
 },
 
@@ -24054,8 +24054,8 @@ new Cloak() {
     size = 42,
     elec = 139,
     multipliers = new() {
-        speed = 0.02f,
-        weight = -0.05f,
+        //speed = 0.02f,
+        //weight = -0.05f,
     }
 },
 
@@ -24136,7 +24136,7 @@ new Cloak() {
     elec = 285,
     multipliers = new() {
         shieldRegen = -0.1f,
-        speed = 0.02f,
+        //speed = 0.02f,
         resistances = 0.15f,
     }
 },
@@ -24147,8 +24147,8 @@ new Cloak() {
     size = 55,
     elec = 155,
     multipliers = new() {
-        speed = 0.04f,
-        weight = -0.1f,
+        //speed = 0.04f,
+        //weight = -0.1f,
     }
 },
 
@@ -24158,8 +24158,8 @@ new Cloak() {
     size = 142,
     elec = 171,
     multipliers = new() {
-        speed = 0.04f,
-        weight = -0.2f,
+        //speed = 0.04f,
+        //weight = -0.2f,
     }
 },
 
@@ -24169,8 +24169,8 @@ new Cloak() {
     size = 69,
     elec = 180,
     multipliers = new() {
-        speed = 0.08f,
-        weight = -0.1f,
+        //speed = 0.08f,
+        //weight = -0.1f,
     }
 },
 
@@ -24180,8 +24180,8 @@ new Cloak() {
     size = 161,
     elec = 196,
     multipliers = new() {
-        speed = 0.08f,
-        weight = -0.2f,
+        //speed = 0.08f,
+        //weight = -0.2f,
     }
 },
 
@@ -24191,8 +24191,8 @@ new Cloak() {
     size = 27,
     elec = 134,
     multipliers = new() {
-        speed = 0.04f,
-        weight = -0.1f,
+        //speed = 0.04f,
+        //weight = -0.1f,
     }
 },
 
@@ -24202,8 +24202,8 @@ new Cloak() {
     size = 75,
     elec = 180,
     multipliers = new() {
-        speed = 0.08f,
-        weight = -0.1f,
+        //speed = 0.08f,
+        //weight = -0.1f,
     }
 },
 
@@ -24213,8 +24213,8 @@ new Cloak() {
     size = 177,
     elec = 196,
     multipliers = new() {
-        speed = 0.08f,
-        weight = -0.2f,
+        //speed = 0.08f,
+        //weight = -0.2f,
     }
 },
 
@@ -24224,8 +24224,8 @@ new Cloak() {
     size = 30,
     elec = 134,
     multipliers = new() {
-        speed = 0.04f,
-        weight = -0.1f,
+        //speed = 0.04f,
+        //weight = -0.1f,
     }
 },
 
@@ -24236,7 +24236,7 @@ new Cloak() {
     elec = 167,
     multipliers = new() {
         damage = 0.1f,
-        speed = 0.02f,
+        //speed = 0.02f,
         critChance = 0.02f,
     }
 },
@@ -24259,7 +24259,7 @@ new Cloak() {
     elec = 132,
     multipliers = new() {
         damage = 0.02f,
-        speed = 0.1f,
+        //speed = 0.1f,
     }
 },
 
@@ -24270,7 +24270,7 @@ new Cloak() {
     elec = 525,
     multipliers = new() {
         damage = 0.15f,
-        rateOfFire = -0.05f,
+        firingCooldownDivider = -0.05f,
         range = 0.1f,
     }
 },
@@ -24292,7 +24292,7 @@ new Cloak() {
     elec = 176,
     multipliers = new() {
         damage = 0.05f,
-        radar = 0.25f,
+        //radar = 0.25f,
     }
 },
 
@@ -24303,7 +24303,7 @@ new Cloak() {
     elec = 144,
     multipliers = new() {
         damage = 0.05f,
-        rateOfFire = 0.05f,
+        firingCooldownDivider = 0.05f,
         resistances = 0.05f,
     }
 },
@@ -24336,7 +24336,7 @@ new Cloak() {
     elec = 153,
     multipliers = new() {
         damage = 0.05f,
-        speed = 0.1f,
+        //speed = 0.1f,
     }
 },
 
@@ -24390,7 +24390,7 @@ new Cloak() {
     elec = 143,
     multipliers = new() {
         range = -0.1f,
-        tracking = 0.35f,
+        //tracking = 0.35f,
     }
 },
 
@@ -24400,7 +24400,7 @@ new Cloak() {
     size = 113,
     elec = 187,
     multipliers = new() {
-        speed = 0.08f,
+        //speed = 0.08f,
         critChance = 0.12f,
     }
 },
@@ -24434,7 +24434,7 @@ new Cloak() {
     elec = 198,
     multipliers = new() {
         resistances = 0.05f,
-        tractorPower = 0.15f,
+        //tractorPower = 0.15f,
     }
 },
 
@@ -24444,7 +24444,7 @@ new Cloak() {
     size = 310,
     elec = 377,
     multipliers = new() {
-        tracking = -0.1f,
+        //tracking = -0.1f,
         critChance = 0.07f,
         critDamage = 0.15f,
     }
@@ -24452,1620 +24452,1615 @@ new Cloak() {
         };
         public static List<Overloader> overloaders = new() {
             new Overloader() {
-    name = "Damaged Volcom Mod",
-    tech = 0,
-    size = 6,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.05f,
-        rateOfFire = -0.05f,
-        range = -0.02f,
-    }
-},
-
-new Overloader() {
-    name = "Outlaw's Volcom Mods",
-    tech = 0,
-    size = 6,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.03f,
-    }
-},
-
-new Overloader() {
-    name = "Overloader Basic",
-    tech = 0,
-    size = 6,
-    elec = 25,
-    multipliers = new() {
-        damage = 0.12f,
-    }
-},
-
-new Overloader() {
-    name = "Overloader Stable 1",
-    tech = 0,
-    size = 6,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.04f,
-        rateOfFire = -0.04f,
-    }
-},
-
-new Overloader() {
-    name = "Prismatica's Mod",
-    tech = 0,
-    size = 6,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.1f,
-        rateOfFire = -0.15f,
-    }
-},
-
-new Overloader() {
-    name = "Nexus Scope",
-    tech = 1,
-    size = 8,
-    elec = 0,
-    multipliers = new() {
-        range = 0.08f,
-    }
-},
-
-new Overloader() {
-    name = "Nexus Fast Trigger",
-    tech = 2,
-    size = 10,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.01f,
-        rateOfFire = 0.1f,
-    }
-},
-
-new Overloader() {
-    name = "Overloader Projection",
-    tech = 2,
-    size = 10,
-    elec = 10,
-    multipliers = new() {
-        damage = -0.03f,
-        range = 0.3f,
-    }
-},
-
-new Overloader() {
-    name = "Frost Overloader",
-    tech = 3,
-    size = 12,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.01f,
-        rateOfFire = 0.05f,
-        tracking = 0.15f,
-    }
-},
-
-new Overloader() {
-    name = "Nexus Power Cells",
-    tech = 3,
-    size = 12,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.06f,
-    }
-},
-
-new Overloader() {
-    name = "Nexus Wonder all in One",
-    tech = 3,
-    size = 12,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.03f,
-        rateOfFire = 0.04f,
-        range = 0.04f,
-    }
-},
-
-new Overloader() {
-    name = "Blue Overloader Alpha",
-    tech = 4,
-    size = 14,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.06f,
-    }
-},
-
-new Overloader() {
-    name = "Celestica's Mod",
-    tech = 4,
-    size = 14,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.12f,
-        rateOfFire = -0.1f,
-    }
-},
-
-new Overloader() {
-    name = "Crusher's Special Modifications",
-    tech = 4,
-    size = 14,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.02f,
-        range = 0.1f,
-        critChance = 0.03f,
-    }
-},
-
-new Overloader() {
-    name = "Rime Overloader",
-    tech = 4,
-    size = 14,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.08f,
-    }
-},
-
-new Overloader() {
-    name = "Berserker Way",
-    tech = 5,
-    size = 16,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.23f,
-        range = -0.3f,
-    }
-},
-
-new Overloader() {
-    name = "Crazy Option",
-    tech = 5,
-    size = 16,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.08f,
-        rateOfFire = 0.02f,
-    }
-},
-
-new Overloader() {
-    name = "Neutralizing Focuser",
-    tech = 5,
-    size = 16,
-    elec = 0,
-    multipliers = new() {
-        rateOfFire = 0.23f,
-    }
-},
-
-new Overloader() {
-    name = "Offensive Drone Ops Tinkerer",
-    tech = 5,
-    size = 16,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.08f,
-        range = 0.03f,
-    }
-},
-
-new Overloader() {
-    name = "Overloader Rapid",
-    tech = 5,
-    size = 16,
-    elec = 17,
-    multipliers = new() {
-        damage = -0.02f,
-        rateOfFire = 0.4f,
-    }
-},
-
-new Overloader() {
-    name = "Overloader Stable 2",
-    tech = 5,
-    size = 16,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.08f,
-        rateOfFire = -0.05f,
-        range = 0.08f,
-    }
-},
-
-new Overloader() {
-    name = "Precision Attenuator",
-    tech = 5,
-    size = 16,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.05f,
-        critChance = 0.01f,
-        critDamage = 0.1f,
-    }
-},
-
-new Overloader() {
-    name = "Sniper Stabilitron",
-    tech = 5,
-    size = 16,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.03f,
-        range = 0.15f,
-    }
-},
-
-new Overloader() {
-    name = "Targeting Focuser",
-    tech = 5,
-    size = 16,
-    elec = 0,
-    multipliers = new() {
-        rateOfFire = 0.08f,
-        range = 0.1f,
-        tracking = 0.1f,
-    }
-},
-
-new Overloader() {
-    name = "Transference Economizer",
-    tech = 5,
-    size = 16,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.03f,
-        range = 0.05f,
-        transferenceEfficiency = 0.05f,
-    }
-},
-
-new Overloader() {
-    name = "Transference Targeter",
-    tech = 5,
-    size = 16,
-    elec = 0,
-    multipliers = new() {
-        damage = -0.08f,
-        rateOfFire = 0.02f,
-        range = 0.06f,
-        transferencePower = 0.4f,
-    }
-},
-
-new Overloader() {
-    name = "Cannon Mod",
-    tech = 6,
-    size = 19,
-    elec = 0,
-    multipliers = new() {
-        damage = -0.09f,
-        rateOfFire = 0.25f,
-        range = 0.25f,
-    }
-},
-
-new Overloader() {
-    name = "Heated Overloader",
-    tech = 6,
-    size = 19,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.11f,
-        rateOfFire = -0.1f,
-        range = 0.1f,
-    }
-},
-
-new Overloader() {
-    name = "Engineer Drone Controller",
-    tech = 7,
-    size = 21,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.01f,
-        range = 0.3f,
-    }
-},
-
-new Overloader() {
-    name = "Vulcanite Fire",
-    tech = 7,
-    size = 21,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.25f,
-        range = -0.25f,
-    }
-},
-
-new Overloader() {
-    name = "Banu Urk'qi'qii",
-    tech = 8,
-    size = 24,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.14f,
-    }
-},
-
-new Overloader() {
-    name = "Overloader Smooth",
-    tech = 8,
-    size = 24,
-    elec = 10,
-    multipliers = new() {
-        damage = 0.09f,
-        rateOfFire = 0.07f,
-        range = 0.07f,
-    }
-},
-
-new Overloader() {
-    name = "Berserker Method",
-    tech = 10,
-    size = 30,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.37f,
-        range = -0.4f,
-    }
-},
-
-new Overloader() {
-    name = "Crazy Controls",
-    tech = 10,
-    size = 30,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.13f,
-        rateOfFire = 0.04f,
-    }
-},
-
-new Overloader() {
-    name = "Neutralizing Focusator",
-    tech = 10,
-    size = 30,
-    elec = 0,
-    multipliers = new() {
-        rateOfFire = 0.38f,
-    }
-},
-
-new Overloader() {
-    name = "Offensive Drone Ops Manager",
-    tech = 10,
-    size = 30,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.12f,
-        range = 0.09f,
-    }
-},
-
-new Overloader() {
-    name = "Overloader Stable 3",
-    tech = 10,
-    size = 30,
-    elec = 0,
-    multipliers = new() {
-        damage = -0.03f,
-        rateOfFire = 0.45f,
-    }
-},
-
-new Overloader() {
-    name = "Precision Precizor",
-    tech = 10,
-    size = 30,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.08f,
-        critChance = 0.03f,
-        critDamage = 0.15f,
-    }
-},
-
-new Overloader() {
-    name = "Sniper Stabilizator",
-    tech = 10,
-    size = 30,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.06f,
-        range = 0.25f,
-    }
-},
-
-new Overloader() {
-    name = "Targeting Scanners",
-    tech = 10,
-    size = 30,
-    elec = 0,
-    multipliers = new() {
-        rateOfFire = 0.15f,
-        range = 0.15f,
-        tracking = 0.15f,
-    }
-},
-
-new Overloader() {
-    name = "Transference Concentrator",
-    tech = 10,
-    size = 30,
-    elec = 0,
-    multipliers = new() {
-        damage = -0.07f,
-        rateOfFire = 0.04f,
-        range = 0.1f,
-        transferencePower = 0.5f,
-    }
-},
-
-new Overloader() {
-    name = "Transference Qualitator",
-    tech = 10,
-    size = 30,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.03f,
-        range = 0.1f,
-        transferenceEfficiency = 0.1f,
-    }
-},
-
-new Overloader() {
-    name = "Mythic Celestica's Mod",
-    tech = 11,
-    size = 33,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.21f,
-    }
-},
-
-new Overloader() {
-    name = "Overloader Dastardly",
-    tech = 11,
-    size = 33,
-    elec = 35,
-    multipliers = new() {
-        damage = 0.39f,
-        rateOfFire = -0.05f,
-        range = -0.2f,
-    }
-},
-
-new Overloader() {
-    name = "Elephant Modifications",
-    tech = 13,
-    size = 39,
-    elec = 0,
-    multipliers = new() {
-        damage = -0.03f,
-        range = 0.2f,
-        transferenceEfficiency = 0.2f,
-    }
-},
-
-new Overloader() {
-    name = "Emergency Core Cooling System",
-    tech = 13,
-    size = 39,
-    elec = 35,
-    multipliers = new() {
-        damage = 0.4f,
-        rateOfFire = -0.1f,
-    }
-},
-
-new Overloader() {
-    name = "Overloader Stable 4",
-    tech = 13,
-    size = 39,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.09f,
-        rateOfFire = -0.12f,
-        range = 0.4f,
-    }
-},
-
-new Overloader() {
-    name = "Tiger Modifications",
-    tech = 13,
-    size = 39,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.25f,
-        rateOfFire = -0.1f,
-        range = -0.05f,
-    }
-},
-
-new Overloader() {
-    name = "Overloader Subtle",
-    tech = 14,
-    size = 42,
-    elec = 5,
-    multipliers = new() {
-        damage = 0.1f,
-        rateOfFire = 0.1f,
-        range = 0.1f,
-    }
-},
-
-new Overloader() {
-    name = "Turtle's Shell",
-    tech = 14,
-    size = 42,
-    elec = 0,
-    multipliers = new() {
-        damage = -0.21f,
-        transferencePower = 0.5f,
-        transferenceEfficiency = 0.2f,
-    }
-},
-
-new Overloader() {
-    name = "Crazy Settings",
-    tech = 15,
-    size = 45,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.19f,
-        rateOfFire = 0.05f,
-    }
-},
-
-new Overloader() {
-    name = "Emergency Shield Reconstructor",
-    tech = 15,
-    size = 45,
-    elec = 25,
-    multipliers = new() {
-        damage = -0.33f,
-        rateOfFire = 0.45f,
-        transferencePower = 1.4f,
-    }
-},
-
-new Overloader() {
-    name = "Neutralizing Focalizator",
-    tech = 15,
-    size = 45,
-    elec = 0,
-    multipliers = new() {
-        damage = -0.01f,
-        rateOfFire = 0.53f,
-    }
-},
-
-new Overloader() {
-    name = "Offensive Drone Ops Configurator",
-    tech = 15,
-    size = 45,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.16f,
-        range = 0.13f,
-    }
-},
-
-new Overloader() {
-    name = "Precision Accurator",
-    tech = 15,
-    size = 45,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.11f,
-        critChance = 0.05f,
-        critDamage = 0.2f,
-    }
-},
-
-new Overloader() {
-    name = "Sniper Stabilizer",
-    tech = 15,
-    size = 45,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.08f,
-        range = 0.35f,
-    }
-},
-
-new Overloader() {
-    name = "Targeting Computer",
-    tech = 15,
-    size = 45,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.01f,
-        rateOfFire = 0.22f,
-        range = 0.2f,
-        tracking = 0.2f,
-    }
-},
-
-new Overloader() {
-    name = "Transference Efficienator",
-    tech = 15,
-    size = 45,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.04f,
-        range = 0.15f,
-        transferenceEfficiency = 0.15f,
-    }
-},
-
-new Overloader() {
-    name = "Transference Focusor",
-    tech = 15,
-    size = 45,
-    elec = 0,
-    multipliers = new() {
-        damage = -0.06f,
-        rateOfFire = 0.07f,
-        range = 0.13f,
-        transferencePower = 0.6f,
-    }
-},
-
-new Overloader() {
-    name = "Latis Recta's Modifications",
-    tech = 16,
-    size = 49,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.09f,
-        rateOfFire = 0.25f,
-        range = 0.1f,
-        critChance = 0.05f,
-    }
-},
-
-new Overloader() {
-    name = "Orca's Teeth",
-    tech = 16,
-    size = 49,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.24f,
-        range = 0.15f,
-    }
-},
-
-new Overloader() {
-    name = "Overloader Stable 5",
-    tech = 16,
-    size = 49,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.39f,
-        rateOfFire = -0.25f,
-        range = -0.08f,
-    }
-},
-
-new Overloader() {
-    name = "Reaver's Rage",
-    tech = 16,
-    size = 49,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.3f,
-        rateOfFire = -0.22f,
-        range = 0.12f,
-    }
-},
-
-new Overloader() {
-    name = "Judicators Overloader",
-    tech = 17,
-    size = 52,
-    elec = 25,
-    multipliers = new() {
-        damage = 0.33f,
-        rateOfFire = -0.2f,
-        range = 0.2f,
-        hostility = -0.25f,
-    }
-},
-
-new Overloader() {
-    name = "Overloader King",
-    tech = 17,
-    size = 52,
-    elec = 17,
-    multipliers = new() {
-        damage = 0.19f,
-        range = 0.2f,
-    }
-},
-
-new Overloader() {
-    name = "Levasseur's Overloader",
-    tech = 19,
-    size = 59,
-    elec = 64,
-    multipliers = new() {
-        damage = 0.6f,
-        rateOfFire = 0.6f,
-        range = -0.33f,
-        tracking = -0.33f,
-    }
-},
-
-new Overloader() {
-    name = "Overloader Stable 6",
-    tech = 19,
-    size = 59,
-    elec = 0,
-    multipliers = new() {
-        damage = -0.01f,
-        rateOfFire = 0.5f,
-        range = 0.2f,
-    }
-},
-
-new Overloader() {
-    name = "Particle Acceleration Overloader",
-    tech = 19,
-    size = 59,
-    elec = 25,
-    multipliers = new() {
-        damage = -0.04f,
-        rateOfFire = 0.5f,
-        range = 0.55f,
-    }
-},
-
-new Overloader() {
-    name = "Testudo's Shell",
-    tech = 19,
-    size = 59,
-    elec = 0,
-    multipliers = new() {
-        damage = -0.06f,
-        transferencePower = 0.3f,
-        transferenceEfficiency = 0.2f,
-    }
-},
-
-new Overloader() {
-    name = "Anaconda's Venom Injector",
-    tech = 20,
-    size = 63,
-    elec = 25,
-    multipliers = new() {
-        damage = 0.26f,
-        rateOfFire = 0.1f,
-        critChance = 0.01f,
-        critDamage = 0.2f,
-    }
-},
-
-new Overloader() {
-    name = "Bart's Blasting Agent",
-    tech = 20,
-    size = 63,
-    elec = 55,
-    multipliers = new() {
-        damage = 0.71f,
-        rateOfFire = -0.5f,
-        range = 0.5f,
-    }
-},
-
-new Overloader() {
-    name = "Bedevere's Blessing",
-    tech = 20,
-    size = 63,
-    elec = 42,
-    multipliers = new() {
-        damage = 0.03f,
-        range = 0.3f,
-        tracking = -0.31f,
-        transferencePower = 0.8f,
-        transferenceEfficiency = 0.16f,
-    }
-},
-
-new Overloader() {
-    name = "Brutal Overloader",
-    tech = 20,
-    size = 63,
-    elec = 0,
-    multipliers = new() {
-        rateOfFire = 0.4f,
-        critChance = 0.1f,
-    }
-},
-
-new Overloader() {
-    name = "Death Warmed Overloader",
-    tech = 20,
-    size = 63,
-    elec = 25,
-    multipliers = new() {
-        damage = -0.05f,
-        rateOfFire = 0.6f,
-        range = 0.3f,
-        tracking = 0.2f,
-        hostility = 0.3f,
-    }
-},
-
-new Overloader() {
-    name = "Golagoay Vazaha Monkey Overloader",
-    tech = 20,
-    size = 63,
-    elec = 0,
-    multipliers = new() {
-        rateOfFire = -0.2f,
-        range = 0.27f,
-        transferencePower = 0.9f,
-    }
-},
-
-new Overloader() {
-    name = "Hephaestus Forged Overloader",
-    tech = 20,
-    size = 63,
-    elec = 25,
-    multipliers = new() {
-        damage = 0.87f,
-        rateOfFire = -0.25f,
-    }
-},
-
-new Overloader() {
-    name = "Marco's Cooler",
-    tech = 20,
-    size = 63,
-    elec = 25,
-    multipliers = new() {
-        damage = 0.36f,
-        range = 0.08f,
-        tracking = 0.1f,
-    }
-},
-
-new Overloader() {
-    name = "Mercurian Modifier",
-    tech = 20,
-    size = 63,
-    elec = 30,
-    multipliers = new() {
-        damage = 0.72f,
-        rateOfFire = 0.14f,
-        range = -0.5f,
-    }
-},
-
-new Overloader() {
-    name = "Overloader Titan",
-    tech = 20,
-    size = 63,
-    elec = 25,
-    multipliers = new() {
-        damage = 0.25f,
-        rateOfFire = -0.1f,
-        range = 0.3f,
-    }
-},
-
-new Overloader() {
-    name = "Panther Weapon Overloader",
-    tech = 20,
-    size = 63,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.23f,
-        rateOfFire = 0.2f,
-        range = -0.02f,
-    }
-},
-
-new Overloader() {
-    name = "Rhino Weapon Overloader",
-    tech = 20,
-    size = 63,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.15f,
-        range = 0.15f,
-        transferencePower = 0.3f,
-    }
-},
-
-new Overloader() {
-    name = "Silent Death",
-    tech = 20,
-    size = 63,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.53f,
-        range = -0.35f,
-    }
-},
-
-new Overloader() {
-    name = "Sputty's Eye",
-    tech = 20,
-    size = 63,
-    elec = 25,
-    multipliers = new() {
-        damage = 0.28f,
-        rateOfFire = 0.1f,
-        tracking = 0.3f,
-    }
-},
-
-new Overloader() {
-    name = "Swingarm's Hook",
-    tech = 20,
-    size = 63,
-    elec = 35,
-    multipliers = new() {
-        damage = 0.62f,
-        rateOfFire = -0.25f,
-        range = -0.25f,
-        tracking = 0.25f,
-    }
-},
-
-new Overloader() {
-    name = "Vigilante's Vice",
-    tech = 20,
-    size = 63,
-    elec = 25,
-    multipliers = new() {
-        damage = 0.2f,
-        rateOfFire = 0.1f,
-        range = 0.35f,
-    }
-},
-
-new Overloader() {
-    name = "Zebra Weapon Overloader",
-    tech = 20,
-    size = 63,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.31f,
-        rateOfFire = -0.06f,
-        range = 0.05f,
-    }
-},
-
-new Overloader() {
-    name = "Buzzing Oscillator",
-    tech = 21,
-    size = 67,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.39f,
-        rateOfFire = -0.25f,
-        range = 0.1f,
-    }
-},
-
-new Overloader() {
-    name = "Dark Overloader",
-    tech = 21,
-    size = 67,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.32f,
-        rateOfFire = -0.1f,
-        range = 0.1f,
-    }
-},
-
-new Overloader() {
-    name = "Glass Overloader",
-    tech = 21,
-    size = 67,
-    elec = 35,
-    multipliers = new() {
-        damage = 0.55f,
-        rateOfFire = 0.5f,
-        range = -0.15f,
-        hostility = 0.3f,
-    }
-},
-
-new Overloader() {
-    name = "Green Battleship Overloader",
-    tech = 21,
-    size = 67,
-    elec = 25,
-    multipliers = new() {
-        damage = 0.35f,
-        rateOfFire = -0.25f,
-        range = 0.5f,
-        hostility = 0.1f,
-    }
-},
-
-new Overloader() {
-    name = "Hermes Delirium Tremens",
-    tech = 21,
-    size = 67,
-    elec = 17,
-    multipliers = new() {
-        damage = 0.05f,
-        rateOfFire = 0.65f,
-        range = 0.1f,
-    }
-},
-
-new Overloader() {
-    name = "Hermes Power Punch",
-    tech = 21,
-    size = 67,
-    elec = 30,
-    multipliers = new() {
-        damage = 0.47f,
-        rateOfFire = -0.2f,
-        range = 0.1f,
-    }
-},
-
-new Overloader() {
-    name = "Jury Rigging of Hephaestus",
-    tech = 21,
-    size = 67,
-    elec = 25,
-    multipliers = new() {
-        damage = -0.25f,
-        rateOfFire = 1.0f,
-        range = 1.0f,
-    }
-},
-
-new Overloader() {
-    name = "Kidd's Volatile Wrath",
-    tech = 21,
-    size = 67,
-    elec = 35,
-    multipliers = new() {
-        damage = 0.43f,
-        rateOfFire = -0.15f,
-        range = 0.1f,
-    }
-},
-
-new Overloader() {
-    name = "Kidd's Wrath",
-    tech = 21,
-    size = 67,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.37f,
-        rateOfFire = -0.2f,
-        range = 0.05f,
-    }
-},
-
-new Overloader() {
-    name = "Lady Marvin's Fractured Amplifier",
-    tech = 21,
-    size = 1,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.5f,
-        rateOfFire = 2.25f,
-        range = -0.5f,
-        hostility = -0.42f,
-    }
-},
-
-new Overloader() {
-    name = "Lady Melvin's Shattered Aegis",
-    tech = 21,
-    size = 1,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.85f,
-        rateOfFire = -0.25f,
-        range = 0.5f,
-        hostility = 6.66f,
-    }
-},
-
-new Overloader() {
-    name = "Ocelli Modification",
-    tech = 21,
-    size = 67,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.19f,
-        rateOfFire = -0.15f,
-        range = 0.5f,
-        tracking = 0.15f,
-    }
-},
-
-new Overloader() {
-    name = "Rage of Ares",
-    tech = 21,
-    size = 67,
-    elec = 42,
-    multipliers = new() {
-        damage = 0.31f,
-        rateOfFire = 0.5f,
-        range = 0.5f,
-        tracking = -0.25f,
-    }
-},
-
-new Overloader() {
-    name = "Strength of Poseidon",
-    tech = 21,
-    size = 67,
-    elec = 25,
-    multipliers = new() {
-        damage = 0.62f,
-        critChance = -0.1f,
-    }
-},
-
-new Overloader() {
-    name = "Telendo Overloader",
-    tech = 21,
-    size = 67,
-    elec = 25,
-    multipliers = new() {
-        damage = 0.01f,
-        rateOfFire = 0.6f,
-        range = 0.2f,
-        tracking = 0.3f,
-    }
-},
-
-new Overloader() {
-    name = "Twisted Death Overloader",
-    tech = 21,
-    size = 67,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.31f,
-        range = -0.1f,
-    }
-},
-
-new Overloader() {
-    name = "Undead Narwhal's Pointy Horn",
-    tech = 21,
-    size = 67,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.29f,
-        range = 0.05f,
-    }
-},
-
-new Overloader() {
-    name = "Wrath of Zeus",
-    tech = 21,
-    size = 67,
-    elec = 42,
-    multipliers = new() {
-        damage = 0.43f,
-        range = 0.7f,
-        tracking = -0.25f,
-    }
-},
-
-new Overloader() {
-    name = "Crazy Specifications",
-    tech = 22,
-    size = 71,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.29f,
-        rateOfFire = 0.3f,
-        range = 0.15f,
-    }
-},
-
-new Overloader() {
-    name = "Divine Overloader",
-    tech = 22,
-    size = 71,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.21f,
-        rateOfFire = 0.25f,
-    }
-},
-
-new Overloader() {
-    name = "Frenzied Presence",
-    tech = 22,
-    size = 71,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.71f,
-        range = -0.55f,
-    }
-},
-
-new Overloader() {
-    name = "Isvasa Kostha",
-    tech = 22,
-    size = 71,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.03f,
-        range = 0.25f,
-        critDamage = 0.5f,
-    }
-},
-
-new Overloader() {
-    name = "Lockdown Protocol",
-    tech = 22,
-    size = 71,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.15f,
-        range = 0.2f,
-    }
-},
-
-new Overloader() {
-    name = "Neutralizing Scanner",
-    tech = 22,
-    size = 71,
-    elec = 0,
-    multipliers = new() {
-        damage = -0.03f,
-        rateOfFire = 0.75f,
-        range = -0.03f,
-    }
-},
-
-new Overloader() {
-    name = "Perilous Offensive Modifier",
-    tech = 22,
-    size = 71,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.11f,
-        rateOfFire = 0.35f,
-        range = 0.1f,
-    }
-},
-
-new Overloader() {
-    name = "Perilous Offensive Overloader",
-    tech = 22,
-    size = 71,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.1f,
-        rateOfFire = 0.3f,
-        range = 0.1f,
-    }
-},
-
-new Overloader() {
-    name = "Perilous Quickened Modifier",
-    tech = 22,
-    size = 71,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.02f,
-        rateOfFire = 0.7f,
-        range = 0.2f,
-        critChance = -0.05f,
-    }
-},
-
-new Overloader() {
-    name = "Perilous Quickened Overloader",
-    tech = 22,
-    size = 71,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.06f,
-        rateOfFire = 0.6f,
-        range = 0.1f,
-        critChance = -0.05f,
-    }
-},
-
-new Overloader() {
-    name = "Perilous Rejigging Modifier",
-    tech = 22,
-    size = 71,
-    elec = 0,
-    multipliers = new() {
-        damage = -0.14f,
-        range = 0.1f,
-        transferenceEfficiency = 0.5f,
-    }
-},
-
-new Overloader() {
-    name = "Perilous Rejigging Overloader",
-    tech = 22,
-    size = 71,
-    elec = 0,
-    multipliers = new() {
-        damage = -0.14f,
-        range = 0.1f,
-        transferenceEfficiency = 0.45f,
-    }
-},
-
-new Overloader() {
-    name = "Perilous Supportive Modifier",
-    tech = 22,
-    size = 71,
-    elec = 0,
-    multipliers = new() {
-        damage = -0.1f,
-        rateOfFire = 0.4f,
-        transferencePower = 0.8f,
-    }
-},
-
-new Overloader() {
-    name = "Perilous Supportive Overloader",
-    tech = 22,
-    size = 71,
-    elec = 0,
-    multipliers = new() {
-        damage = -0.1f,
-        rateOfFire = 0.35f,
-        transferencePower = 0.7f,
-    }
-},
-
-new Overloader() {
-    name = "Precision Pinpointer",
-    tech = 22,
-    size = 71,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.27f,
-        rateOfFire = -0.2f,
-        critChance = 0.05f,
-        critDamage = 0.3f,
-    }
-},
-
-new Overloader() {
-    name = "Stabilizing Coil",
-    tech = 22,
-    size = 71,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.32f,
-        rateOfFire = -0.2f,
-        range = 0.4f,
-        tracking = -0.25f,
-    }
-},
-
-new Overloader() {
-    name = "Strontium Overloader",
-    tech = 22,
-    size = 71,
-    elec = 0,
-    multipliers = new() {
-        damage = -0.01f,
-        rateOfFire = 0.5f,
-        range = 0.2f,
-        tracking = 0.25f,
-    }
-},
-
-new Overloader() {
-    name = "Targeting Mainframe",
-    tech = 22,
-    size = 71,
-    elec = 0,
-    multipliers = new() {
-        damage = -0.11f,
-        rateOfFire = 0.42f,
-        range = 0.42f,
-        tracking = 0.42f,
-    }
-},
-
-new Overloader() {
-    name = "Transference Optimizer",
-    tech = 22,
-    size = 71,
-    elec = 0,
-    multipliers = new() {
-        damage = -0.06f,
-        rateOfFire = -0.2f,
-        range = 0.15f,
-        transferenceEfficiency = 0.5f,
-    }
-},
-
-new Overloader() {
-    name = "Unstable Offensive Overloader",
-    tech = 22,
-    size = 71,
-    elec = 55,
-    multipliers = new() {
-        damage = 0.19f,
-        rateOfFire = 0.45f,
-        range = 0.1f,
-    }
-},
-
-new Overloader() {
-    name = "Unstable Quickened Overloader",
-    tech = 22,
-    size = 71,
-    elec = 55,
-    multipliers = new() {
-        damage = -0.09f,
-        rateOfFire = 0.9f,
-        range = 0.3f,
-        critChance = 0.1f,
-    }
-},
-
-new Overloader() {
-    name = "Unstable Supportive Overloader",
-    tech = 22,
-    size = 71,
-    elec = 55,
-    multipliers = new() {
-        rateOfFire = 0.5f,
-        range = 0.1f,
-        transferencePower = 0.6f,
-    }
-},
-
-new Overloader() {
-    name = "UrQa Ukuk'qa",
-    tech = 22,
-    size = 71,
-    elec = 0,
-    multipliers = new() {
-        damage = -0.04f,
-        rateOfFire = 0.33f,
-        range = 0.58f,
-        critChance = 0.03f,
-    }
-},
-
-new Overloader() {
-    name = "Zarkara Kostha",
-    tech = 22,
-    size = 71,
-    elec = 0,
-    multipliers = new() {
-        damage = 0.07f,
-        rateOfFire = 0.4f,
-        range = 0.15f,
-    }
-},
-
-new Overloader() {
-    name = "Aberrant Defocusizing Overloader",
-    tech = 23,
-    size = 75,
-    elec = 0,
-    multipliers = new() {
-        damage = 1.06f,
-        rateOfFire = 0.5f,
-        tracking = -0.67f,
-        critChance = -0.35f,
-        critDamage = -0.35f,
-    }
-},
-
-new Overloader() {
-    name = "Fallen Designator",
-    tech = 23,
-    size = 75,
-    elec = 25,
-    multipliers = new() {
-        damage = 0.3f,
-        rateOfFire = -0.1f,
-        range = 0.2f,
-        critChance = 0.1f,
-    }
-},
-
-new Overloader() {
-    name = "Glamorous Rejuvenating Curative Troche",
-    tech = 23,
-    size = 75,
-    elec = 55,
-    multipliers = new() {
-        damage = 0.08f,
-        range = 0.2f,
-        tracking = 0.35f,
-        transferencePower = 1.0f,
-    }
-},
-
-new Overloader() {
-    name = "Luminous Vexating Potentiation Analyzer",
-    tech = 23,
-    size = 75,
-    elec = 55,
-    multipliers = new() {
-        damage = 0.88f,
-        rateOfFire = 0.7f,
-        range = -0.33f,
-        tracking = -0.33f,
-    }
-},
-
-new Overloader() {
-    name = "Lustrous Corporeal Projection Mechanism",
-    tech = 23,
-    size = 75,
-    elec = 25,
-    multipliers = new() {
-        damage = 0.15f,
-        range = 0.45f,
-        tracking = 0.65f,
-    }
-},
-
-new Overloader() {
-    name = "Redbeard's Tricks",
-    tech = 23,
-    size = 75,
-    elec = 25,
-    multipliers = new() {
-        damage = 0.25f,
-        rateOfFire = 0.25f,
-        hostility = 0.1f,
-        critChance = 0.15f,
-        critDamage = 0.3f,
-    }
-},
-
-new Overloader() {
-    name = "XJQ-5000 Overloader",
-    tech = 23,
-    size = 75,
-    elec = 20,
-    multipliers = new() {
-        rateOfFire = 1.0f,
-    }
-},
-
-new Overloader() {
-    name = "ZYR-200 Overloader",
-    tech = 23,
-    size = 75,
-    elec = 46,
-    multipliers = new() {
-        damage = 0.5f,
-    }
-},
-
-
-
-
-
+                name = "Damaged Volcom Mod",
+                tech = 0,
+                size = 6,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.05f,
+                    firingCooldownDivider = -0.05f,
+                    range = -0.02f,
+                }
+            },
+
+            new Overloader() {
+                name = "Outlaw's Volcom Mods",
+                tech = 0,
+                size = 6,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.03f,
+                }
+            },
+
+            new Overloader() {
+                name = "Overloader Basic",
+                tech = 0,
+                size = 6,
+                elec = 25,
+                multipliers = new() {
+                    damage = 0.12f,
+                }
+            },
+
+            new Overloader() {
+                name = "Overloader Stable 1",
+                tech = 0,
+                size = 6,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.04f,
+                    firingCooldownDivider = -0.04f,
+                }
+            },
+
+            new Overloader() {
+                name = "Prismatica's Mod",
+                tech = 0,
+                size = 6,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.1f,
+                    firingCooldownDivider = -0.15f,
+                }
+            },
+
+            new Overloader() {
+                name = "Nexus Scope",
+                tech = 1,
+                size = 8,
+                elec = 0,
+                multipliers = new() {
+                    range = 0.08f,
+                }
+            },
+
+            new Overloader() {
+                name = "Nexus Fast Trigger",
+                tech = 2,
+                size = 10,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.01f,
+                    firingCooldownDivider = 0.1f,
+                }
+            },
+
+            new Overloader() {
+                name = "Overloader Projection",
+                tech = 2,
+                size = 10,
+                elec = 10,
+                multipliers = new() {
+                    damage = -0.03f,
+                    range = 0.3f,
+                }
+            },
+
+            new Overloader() {
+                name = "Frost Overloader",
+                tech = 3,
+                size = 12,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.01f,
+                    firingCooldownDivider = 0.05f,
+                    //tracking = 0.15f,
+                }
+            },
+
+            new Overloader() {
+                name = "Nexus Power Cells",
+                tech = 3,
+                size = 12,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.06f,
+                }
+            },
+
+            new Overloader() {
+                name = "Nexus Wonder all in One",
+                tech = 3,
+                size = 12,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.03f,
+                    firingCooldownDivider = 0.04f,
+                    range = 0.04f,
+                }
+            },
+
+            new Overloader() {
+                name = "Blue Overloader Alpha",
+                tech = 4,
+                size = 14,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.06f,
+                }
+            },
+
+            new Overloader() {
+                name = "Celestica's Mod",
+                tech = 4,
+                size = 14,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.12f,
+                    firingCooldownDivider = -0.1f,
+                }
+            },
+
+            new Overloader() {
+                name = "Crusher's Special Modifications",
+                tech = 4,
+                size = 14,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.02f,
+                    range = 0.1f,
+                    critChance = 0.03f,
+                }
+            },
+
+            new Overloader() {
+                name = "Rime Overloader",
+                tech = 4,
+                size = 14,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.08f,
+                }
+            },
+
+            new Overloader() {
+                name = "Berserker Way",
+                tech = 5,
+                size = 16,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.23f,
+                    range = -0.3f,
+                }
+            },
+
+            new Overloader() {
+                name = "Crazy Option",
+                tech = 5,
+                size = 16,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.08f,
+                    firingCooldownDivider = 0.02f,
+                }
+            },
+
+            new Overloader() {
+                name = "Neutralizing Focuser",
+                tech = 5,
+                size = 16,
+                elec = 0,
+                multipliers = new() {
+                    firingCooldownDivider = 0.23f,
+                }
+            },
+
+            new Overloader() {
+                name = "Offensive Drone Ops Tinkerer",
+                tech = 5,
+                size = 16,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.08f,
+                    range = 0.03f,
+                }
+            },
+
+            new Overloader() {
+                name = "Overloader Rapid",
+                tech = 5,
+                size = 16,
+                elec = 17,
+                multipliers = new() {
+                    damage = -0.02f,
+                    firingCooldownDivider = 0.4f,
+                }
+            },
+
+            new Overloader() {
+                name = "Overloader Stable 2",
+                tech = 5,
+                size = 16,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.08f,
+                    firingCooldownDivider = -0.05f,
+                    range = 0.08f,
+                }
+            },
+
+            new Overloader() {
+                name = "Precision Attenuator",
+                tech = 5,
+                size = 16,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.05f,
+                    critChance = 0.01f,
+                    critDamage = 0.1f,
+                }
+            },
+
+            new Overloader() {
+                name = "Sniper Stabilitron",
+                tech = 5,
+                size = 16,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.03f,
+                    range = 0.15f,
+                }
+            },
+
+            new Overloader() {
+                name = "Targeting Focuser",
+                tech = 5,
+                size = 16,
+                elec = 0,
+                multipliers = new() {
+                    firingCooldownDivider = 0.08f,
+                    range = 0.1f,
+                    //tracking = 0.1f,
+                }
+            },
+
+            new Overloader() {
+                name = "Transference Economizer",
+                tech = 5,
+                size = 16,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.03f,
+                    range = 0.05f,
+                    transferenceEfficiency = 0.05f,
+                }
+            },
+
+            new Overloader() {
+                name = "Transference Targeter",
+                tech = 5,
+                size = 16,
+                elec = 0,
+                multipliers = new() {
+                    damage = -0.08f,
+                    firingCooldownDivider = 0.02f,
+                    range = 0.06f,
+                    transferencePower = 0.4f,
+                }
+            },
+
+            new Overloader() {
+                name = "Cannon Mod",
+                tech = 6,
+                size = 19,
+                elec = 0,
+                multipliers = new() {
+                    damage = -0.09f,
+                    firingCooldownDivider = 0.25f,
+                    range = 0.25f,
+                }
+            },
+
+            new Overloader() {
+                name = "Heated Overloader",
+                tech = 6,
+                size = 19,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.11f,
+                    firingCooldownDivider = -0.1f,
+                    range = 0.1f,
+                }
+            },
+
+            new Overloader() {
+                name = "Engineer Drone Controller",
+                tech = 7,
+                size = 21,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.01f,
+                    range = 0.3f,
+                }
+            },
+
+            new Overloader() {
+                name = "Vulcanite Fire",
+                tech = 7,
+                size = 21,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.25f,
+                    range = -0.25f,
+                }
+            },
+
+            new Overloader() {
+                name = "Banu Urk'qi'qii",
+                tech = 8,
+                size = 24,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.14f,
+                }
+            },
+
+            new Overloader() {
+                name = "Overloader Smooth",
+                tech = 8,
+                size = 24,
+                elec = 10,
+                multipliers = new() {
+                    damage = 0.09f,
+                    firingCooldownDivider = 0.07f,
+                    range = 0.07f,
+                }
+            },
+
+            new Overloader() {
+                name = "Berserker Method",
+                tech = 10,
+                size = 30,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.37f,
+                    range = -0.4f,
+                }
+            },
+
+            new Overloader() {
+                name = "Crazy Controls",
+                tech = 10,
+                size = 30,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.13f,
+                    firingCooldownDivider = 0.04f,
+                }
+            },
+
+            new Overloader() {
+                name = "Neutralizing Focusator",
+                tech = 10,
+                size = 30,
+                elec = 0,
+                multipliers = new() {
+                    firingCooldownDivider = 0.38f,
+                }
+            },
+
+            new Overloader() {
+                name = "Offensive Drone Ops Manager",
+                tech = 10,
+                size = 30,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.12f,
+                    range = 0.09f,
+                }
+            },
+
+            new Overloader() {
+                name = "Overloader Stable 3",
+                tech = 10,
+                size = 30,
+                elec = 0,
+                multipliers = new() {
+                    damage = -0.03f,
+                    firingCooldownDivider = 0.45f,
+                }
+            },
+
+            new Overloader() {
+                name = "Precision Precizor",
+                tech = 10,
+                size = 30,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.08f,
+                    critChance = 0.03f,
+                    critDamage = 0.15f,
+                }
+            },
+
+            new Overloader() {
+                name = "Sniper Stabilizator",
+                tech = 10,
+                size = 30,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.06f,
+                    range = 0.25f,
+                }
+            },
+
+            new Overloader() {
+                name = "Targeting Scanners",
+                tech = 10,
+                size = 30,
+                elec = 0,
+                multipliers = new() {
+                    firingCooldownDivider = 0.15f,
+                    range = 0.15f,
+                    //tracking = 0.15f,
+                }
+            },
+
+            new Overloader() {
+                name = "Transference Concentrator",
+                tech = 10,
+                size = 30,
+                elec = 0,
+                multipliers = new() {
+                    damage = -0.07f,
+                    firingCooldownDivider = 0.04f,
+                    range = 0.1f,
+                    transferencePower = 0.5f,
+                }
+            },
+
+            new Overloader() {
+                name = "Transference Qualitator",
+                tech = 10,
+                size = 30,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.03f,
+                    range = 0.1f,
+                    transferenceEfficiency = 0.1f,
+                }
+            },
+
+            new Overloader() {
+                name = "Mythic Celestica's Mod",
+                tech = 11,
+                size = 33,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.21f,
+                }
+            },
+
+            new Overloader() {
+                name = "Overloader Dastardly",
+                tech = 11,
+                size = 33,
+                elec = 35,
+                multipliers = new() {
+                    damage = 0.39f,
+                    firingCooldownDivider = -0.05f,
+                    range = -0.2f,
+                }
+            },
+
+            new Overloader() {
+                name = "Elephant Modifications",
+                tech = 13,
+                size = 39,
+                elec = 0,
+                multipliers = new() {
+                    damage = -0.03f,
+                    range = 0.2f,
+                    transferenceEfficiency = 0.2f,
+                }
+            },
+
+            new Overloader() {
+                name = "Emergency Core Cooling System",
+                tech = 13,
+                size = 39,
+                elec = 35,
+                multipliers = new() {
+                    damage = 0.4f,
+                    firingCooldownDivider = -0.1f,
+                }
+            },
+
+            new Overloader() {
+                name = "Overloader Stable 4",
+                tech = 13,
+                size = 39,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.09f,
+                    firingCooldownDivider = -0.12f,
+                    range = 0.4f,
+                }
+            },
+
+            new Overloader() {
+                name = "Tiger Modifications",
+                tech = 13,
+                size = 39,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.25f,
+                    firingCooldownDivider = -0.1f,
+                    range = -0.05f,
+                }
+            },
+
+            new Overloader() {
+                name = "Overloader Subtle",
+                tech = 14,
+                size = 42,
+                elec = 5,
+                multipliers = new() {
+                    damage = 0.1f,
+                    firingCooldownDivider = 0.1f,
+                    range = 0.1f,
+                }
+            },
+
+            new Overloader() {
+                name = "Turtle's Shell",
+                tech = 14,
+                size = 42,
+                elec = 0,
+                multipliers = new() {
+                    damage = -0.21f,
+                    transferencePower = 0.5f,
+                    transferenceEfficiency = 0.2f,
+                }
+            },
+
+            new Overloader() {
+                name = "Crazy Settings",
+                tech = 15,
+                size = 45,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.19f,
+                    firingCooldownDivider = 0.05f,
+                }
+            },
+
+            new Overloader() {
+                name = "Emergency Shield Reconstructor",
+                tech = 15,
+                size = 45,
+                elec = 25,
+                multipliers = new() {
+                    damage = -0.33f,
+                    firingCooldownDivider = 0.45f,
+                    transferencePower = 1.4f,
+                }
+            },
+
+            new Overloader() {
+                name = "Neutralizing Focalizator",
+                tech = 15,
+                size = 45,
+                elec = 0,
+                multipliers = new() {
+                    damage = -0.01f,
+                    firingCooldownDivider = 0.53f,
+                }
+            },
+
+            new Overloader() {
+                name = "Offensive Drone Ops Configurator",
+                tech = 15,
+                size = 45,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.16f,
+                    range = 0.13f,
+                }
+            },
+
+            new Overloader() {
+                name = "Precision Accurator",
+                tech = 15,
+                size = 45,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.11f,
+                    critChance = 0.05f,
+                    critDamage = 0.2f,
+                }
+            },
+
+            new Overloader() {
+                name = "Sniper Stabilizer",
+                tech = 15,
+                size = 45,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.08f,
+                    range = 0.35f,
+                }
+            },
+
+            new Overloader() {
+                name = "Targeting Computer",
+                tech = 15,
+                size = 45,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.01f,
+                    firingCooldownDivider = 0.22f,
+                    range = 0.2f,
+                    //tracking = 0.2f,
+                }
+            },
+
+            new Overloader() {
+                name = "Transference Efficienator",
+                tech = 15,
+                size = 45,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.04f,
+                    range = 0.15f,
+                    transferenceEfficiency = 0.15f,
+                }
+            },
+
+            new Overloader() {
+                name = "Transference Focusor",
+                tech = 15,
+                size = 45,
+                elec = 0,
+                multipliers = new() {
+                    damage = -0.06f,
+                    firingCooldownDivider = 0.07f,
+                    range = 0.13f,
+                    transferencePower = 0.6f,
+                }
+            },
+
+            new Overloader() {
+                name = "Latis Recta's Modifications",
+                tech = 16,
+                size = 49,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.09f,
+                    firingCooldownDivider = 0.25f,
+                    range = 0.1f,
+                    critChance = 0.05f,
+                }
+            },
+
+            new Overloader() {
+                name = "Orca's Teeth",
+                tech = 16,
+                size = 49,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.24f,
+                    range = 0.15f,
+                }
+            },
+
+            new Overloader() {
+                name = "Overloader Stable 5",
+                tech = 16,
+                size = 49,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.39f,
+                    firingCooldownDivider = -0.25f,
+                    range = -0.08f,
+                }
+            },
+
+            new Overloader() {
+                name = "Reaver's Rage",
+                tech = 16,
+                size = 49,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.3f,
+                    firingCooldownDivider = -0.22f,
+                    range = 0.12f,
+                }
+            },
+
+            new Overloader() {
+                name = "Judicators Overloader",
+                tech = 17,
+                size = 52,
+                elec = 25,
+                multipliers = new() {
+                    damage = 0.33f,
+                    firingCooldownDivider = -0.2f,
+                    range = 0.2f,
+                    hostility = -0.25f,
+                }
+            },
+
+            new Overloader() {
+                name = "Overloader King",
+                tech = 17,
+                size = 52,
+                elec = 17,
+                multipliers = new() {
+                    damage = 0.19f,
+                    range = 0.2f,
+                }
+            },
+
+            new Overloader() {
+                name = "Levasseur's Overloader",
+                tech = 19,
+                size = 59,
+                elec = 64,
+                multipliers = new() {
+                    damage = 0.6f,
+                    firingCooldownDivider = 0.6f,
+                    range = -0.33f,
+                    //tracking = -0.33f,
+                }
+            },
+
+            new Overloader() {
+                name = "Overloader Stable 6",
+                tech = 19,
+                size = 59,
+                elec = 0,
+                multipliers = new() {
+                    damage = -0.01f,
+                    firingCooldownDivider = 0.5f,
+                    range = 0.2f,
+                }
+            },
+
+            new Overloader() {
+                name = "Particle Acceleration Overloader",
+                tech = 19,
+                size = 59,
+                elec = 25,
+                multipliers = new() {
+                    damage = -0.04f,
+                    firingCooldownDivider = 0.5f,
+                    range = 0.55f,
+                }
+            },
+
+            new Overloader() {
+                name = "Testudo's Shell",
+                tech = 19,
+                size = 59,
+                elec = 0,
+                multipliers = new() {
+                    damage = -0.06f,
+                    transferencePower = 0.3f,
+                    transferenceEfficiency = 0.2f,
+                }
+            },
+
+            new Overloader() {
+                name = "Anaconda's Venom Injector",
+                tech = 20,
+                size = 63,
+                elec = 25,
+                multipliers = new() {
+                    damage = 0.26f,
+                    firingCooldownDivider = 0.1f,
+                    critChance = 0.01f,
+                    critDamage = 0.2f,
+                }
+            },
+
+            new Overloader() {
+                name = "Bart's Blasting Agent",
+                tech = 20,
+                size = 63,
+                elec = 55,
+                multipliers = new() {
+                    damage = 0.71f,
+                    firingCooldownDivider = -0.5f,
+                    range = 0.5f,
+                }
+            },
+
+            new Overloader() {
+                name = "Bedevere's Blessing",
+                tech = 20,
+                size = 63,
+                elec = 42,
+                multipliers = new() {
+                    damage = 0.03f,
+                    range = 0.3f,
+                    //tracking = -0.31f,
+                    transferencePower = 0.8f,
+                    transferenceEfficiency = 0.16f,
+                }
+            },
+
+            new Overloader() {
+                name = "Brutal Overloader",
+                tech = 20,
+                size = 63,
+                elec = 0,
+                multipliers = new() {
+                    firingCooldownDivider = 0.4f,
+                    critChance = 0.1f,
+                }
+            },
+
+            new Overloader() {
+                name = "Death Warmed Overloader",
+                tech = 20,
+                size = 63,
+                elec = 25,
+                multipliers = new() {
+                    damage = -0.05f,
+                    firingCooldownDivider = 0.6f,
+                    range = 0.3f,
+                    //tracking = 0.2f,
+                    hostility = 0.3f,
+                }
+            },
+
+            new Overloader() {
+                name = "Golagoay Vazaha Monkey Overloader",
+                tech = 20,
+                size = 63,
+                elec = 0,
+                multipliers = new() {
+                    firingCooldownDivider = -0.2f,
+                    range = 0.27f,
+                    transferencePower = 0.9f,
+                }
+            },
+
+            new Overloader() {
+                name = "Hephaestus Forged Overloader",
+                tech = 20,
+                size = 63,
+                elec = 25,
+                multipliers = new() {
+                    damage = 0.87f,
+                    firingCooldownDivider = -0.25f,
+                }
+            },
+
+            new Overloader() {
+                name = "Marco's Cooler",
+                tech = 20,
+                size = 63,
+                elec = 25,
+                multipliers = new() {
+                    damage = 0.36f,
+                    range = 0.08f,
+                    //tracking = 0.1f,
+                }
+            },
+
+            new Overloader() {
+                name = "Mercurian Modifier",
+                tech = 20,
+                size = 63,
+                elec = 30,
+                multipliers = new() {
+                    damage = 0.72f,
+                    firingCooldownDivider = 0.14f,
+                    range = -0.5f,
+                }
+            },
+
+            new Overloader() {
+                name = "Overloader Titan",
+                tech = 20,
+                size = 63,
+                elec = 25,
+                multipliers = new() {
+                    damage = 0.25f,
+                    firingCooldownDivider = -0.1f,
+                    range = 0.3f,
+                }
+            },
+
+            new Overloader() {
+                name = "Panther Weapon Overloader",
+                tech = 20,
+                size = 63,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.23f,
+                    firingCooldownDivider = 0.2f,
+                    range = -0.02f,
+                }
+            },
+
+            new Overloader() {
+                name = "Rhino Weapon Overloader",
+                tech = 20,
+                size = 63,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.15f,
+                    range = 0.15f,
+                    transferencePower = 0.3f,
+                }
+            },
+
+            new Overloader() {
+                name = "Silent Death",
+                tech = 20,
+                size = 63,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.53f,
+                    range = -0.35f,
+                }
+            },
+
+            new Overloader() {
+                name = "Sputty's Eye",
+                tech = 20,
+                size = 63,
+                elec = 25,
+                multipliers = new() {
+                    damage = 0.28f,
+                    firingCooldownDivider = 0.1f,
+                    //tracking = 0.3f,
+                }
+            },
+
+            new Overloader() {
+                name = "Swingarm's Hook",
+                tech = 20,
+                size = 63,
+                elec = 35,
+                multipliers = new() {
+                    damage = 0.62f,
+                    firingCooldownDivider = -0.25f,
+                    range = -0.25f,
+                    //tracking = 0.25f,
+                }
+            },
+
+            new Overloader() {
+                name = "Vigilante's Vice",
+                tech = 20,
+                size = 63,
+                elec = 25,
+                multipliers = new() {
+                    damage = 0.2f,
+                    firingCooldownDivider = 0.1f,
+                    range = 0.35f,
+                }
+            },
+
+            new Overloader() {
+                name = "Zebra Weapon Overloader",
+                tech = 20,
+                size = 63,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.31f,
+                    firingCooldownDivider = -0.06f,
+                    range = 0.05f,
+                }
+            },
+
+            new Overloader() {
+                name = "Buzzing Oscillator",
+                tech = 21,
+                size = 67,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.39f,
+                    firingCooldownDivider = -0.25f,
+                    range = 0.1f,
+                }
+            },
+
+            new Overloader() {
+                name = "Dark Overloader",
+                tech = 21,
+                size = 67,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.32f,
+                    firingCooldownDivider = -0.1f,
+                    range = 0.1f,
+                }
+            },
+
+            new Overloader() {
+                name = "Glass Overloader",
+                tech = 21,
+                size = 67,
+                elec = 35,
+                multipliers = new() {
+                    damage = 0.55f,
+                    firingCooldownDivider = 0.5f,
+                    range = -0.15f,
+                    hostility = 0.3f,
+                }
+            },
+
+            new Overloader() {
+                name = "Green Battleship Overloader",
+                tech = 21,
+                size = 67,
+                elec = 25,
+                multipliers = new() {
+                    damage = 0.35f,
+                    firingCooldownDivider = -0.25f,
+                    range = 0.5f,
+                    hostility = 0.1f,
+                }
+            },
+
+            new Overloader() {
+                name = "Hermes Delirium Tremens",
+                tech = 21,
+                size = 67,
+                elec = 17,
+                multipliers = new() {
+                    damage = 0.05f,
+                    firingCooldownDivider = 0.65f,
+                    range = 0.1f,
+                }
+            },
+
+            new Overloader() {
+                name = "Hermes Power Punch",
+                tech = 21,
+                size = 67,
+                elec = 30,
+                multipliers = new() {
+                    damage = 0.47f,
+                    firingCooldownDivider = -0.2f,
+                    range = 0.1f,
+                }
+            },
+
+            new Overloader() {
+                name = "Jury Rigging of Hephaestus",
+                tech = 21,
+                size = 67,
+                elec = 25,
+                multipliers = new() {
+                    damage = -0.25f,
+                    firingCooldownDivider = 1.0f,
+                    range = 1.0f,
+                }
+            },
+
+            new Overloader() {
+                name = "Kidd's Volatile Wrath",
+                tech = 21,
+                size = 67,
+                elec = 35,
+                multipliers = new() {
+                    damage = 0.43f,
+                    firingCooldownDivider = -0.15f,
+                    range = 0.1f,
+                }
+            },
+
+            new Overloader() {
+                name = "Kidd's Wrath",
+                tech = 21,
+                size = 67,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.37f,
+                    firingCooldownDivider = -0.2f,
+                    range = 0.05f,
+                }
+            },
+
+            new Overloader() {
+                name = "Lady Marvin's Fractured Amplifier",
+                tech = 21,
+                size = 1,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.5f,
+                    firingCooldownDivider = 2.25f,
+                    range = -0.5f,
+                    hostility = -0.42f,
+                }
+            },
+
+            new Overloader() {
+                name = "Lady Melvin's Shattered Aegis",
+                tech = 21,
+                size = 1,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.85f,
+                    firingCooldownDivider = -0.25f,
+                    range = 0.5f,
+                    hostility = 6.66f,
+                }
+            },
+
+            new Overloader() {
+                name = "Ocelli Modification",
+                tech = 21,
+                size = 67,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.19f,
+                    firingCooldownDivider = -0.15f,
+                    range = 0.5f,
+                    //tracking = 0.15f,
+                }
+            },
+
+            new Overloader() {
+                name = "Rage of Ares",
+                tech = 21,
+                size = 67,
+                elec = 42,
+                multipliers = new() {
+                    damage = 0.31f,
+                    firingCooldownDivider = 0.5f,
+                    range = 0.5f,
+                    //tracking = -0.25f,
+                }
+            },
+
+            new Overloader() {
+                name = "Strength of Poseidon",
+                tech = 21,
+                size = 67,
+                elec = 25,
+                multipliers = new() {
+                    damage = 0.62f,
+                    critChance = -0.1f,
+                }
+            },
+
+            new Overloader() {
+                name = "Telendo Overloader",
+                tech = 21,
+                size = 67,
+                elec = 25,
+                multipliers = new() {
+                    damage = 0.01f,
+                    firingCooldownDivider = 0.6f,
+                    range = 0.2f,
+                    //tracking = 0.3f,
+                }
+            },
+
+            new Overloader() {
+                name = "Twisted Death Overloader",
+                tech = 21,
+                size = 67,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.31f,
+                    range = -0.1f,
+                }
+            },
+
+            new Overloader() {
+                name = "Undead Narwhal's Pointy Horn",
+                tech = 21,
+                size = 67,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.29f,
+                    range = 0.05f,
+                }
+            },
+
+            new Overloader() {
+                name = "Wrath of Zeus",
+                tech = 21,
+                size = 67,
+                elec = 42,
+                multipliers = new() {
+                    damage = 0.43f,
+                    range = 0.7f,
+                    //tracking = -0.25f,
+                }
+            },
+
+            new Overloader() {
+                name = "Crazy Specifications",
+                tech = 22,
+                size = 71,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.29f,
+                    firingCooldownDivider = 0.3f,
+                    range = 0.15f,
+                }
+            },
+
+            new Overloader() {
+                name = "Divine Overloader",
+                tech = 22,
+                size = 71,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.21f,
+                    firingCooldownDivider = 0.25f,
+                }
+            },
+
+            new Overloader() {
+                name = "Frenzied Presence",
+                tech = 22,
+                size = 71,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.71f,
+                    range = -0.55f,
+                }
+            },
+
+            new Overloader() {
+                name = "Isvasa Kostha",
+                tech = 22,
+                size = 71,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.03f,
+                    range = 0.25f,
+                    critDamage = 0.5f,
+                }
+            },
+
+            new Overloader() {
+                name = "Lockdown Protocol",
+                tech = 22,
+                size = 71,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.15f,
+                    range = 0.2f,
+                }
+            },
+
+            new Overloader() {
+                name = "Neutralizing Scanner",
+                tech = 22,
+                size = 71,
+                elec = 0,
+                multipliers = new() {
+                    damage = -0.03f,
+                    firingCooldownDivider = 0.75f,
+                    range = -0.03f,
+                }
+            },
+
+            new Overloader() {
+                name = "Perilous Offensive Modifier",
+                tech = 22,
+                size = 71,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.11f,
+                    firingCooldownDivider = 0.35f,
+                    range = 0.1f,
+                }
+            },
+
+            new Overloader() {
+                name = "Perilous Offensive Overloader",
+                tech = 22,
+                size = 71,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.1f,
+                    firingCooldownDivider = 0.3f,
+                    range = 0.1f,
+                }
+            },
+
+            new Overloader() {
+                name = "Perilous Quickened Modifier",
+                tech = 22,
+                size = 71,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.02f,
+                    firingCooldownDivider = 0.7f,
+                    range = 0.2f,
+                    critChance = -0.05f,
+                }
+            },
+
+            new Overloader() {
+                name = "Perilous Quickened Overloader",
+                tech = 22,
+                size = 71,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.06f,
+                    firingCooldownDivider = 0.6f,
+                    range = 0.1f,
+                    critChance = -0.05f,
+                }
+            },
+
+            new Overloader() {
+                name = "Perilous Rejigging Modifier",
+                tech = 22,
+                size = 71,
+                elec = 0,
+                multipliers = new() {
+                    damage = -0.14f,
+                    range = 0.1f,
+                    transferenceEfficiency = 0.5f,
+                }
+            },
+
+            new Overloader() {
+                name = "Perilous Rejigging Overloader",
+                tech = 22,
+                size = 71,
+                elec = 0,
+                multipliers = new() {
+                    damage = -0.14f,
+                    range = 0.1f,
+                    transferenceEfficiency = 0.45f,
+                }
+            },
+
+            new Overloader() {
+                name = "Perilous Supportive Modifier",
+                tech = 22,
+                size = 71,
+                elec = 0,
+                multipliers = new() {
+                    damage = -0.1f,
+                    firingCooldownDivider = 0.4f,
+                    transferencePower = 0.8f,
+                }
+            },
+
+            new Overloader() {
+                name = "Perilous Supportive Overloader",
+                tech = 22,
+                size = 71,
+                elec = 0,
+                multipliers = new() {
+                    damage = -0.1f,
+                    firingCooldownDivider = 0.35f,
+                    transferencePower = 0.7f,
+                }
+            },
+
+            new Overloader() {
+                name = "Precision Pinpointer",
+                tech = 22,
+                size = 71,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.27f,
+                    firingCooldownDivider = -0.2f,
+                    critChance = 0.05f,
+                    critDamage = 0.3f,
+                }
+            },
+
+            new Overloader() {
+                name = "Stabilizing Coil",
+                tech = 22,
+                size = 71,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.32f,
+                    firingCooldownDivider = -0.2f,
+                    range = 0.4f,
+                    //tracking = -0.25f,
+                }
+            },
+
+            new Overloader() {
+                name = "Strontium Overloader",
+                tech = 22,
+                size = 71,
+                elec = 0,
+                multipliers = new() {
+                    damage = -0.01f,
+                    firingCooldownDivider = 0.5f,
+                    range = 0.2f,
+                    //tracking = 0.25f,
+                }
+            },
+
+            new Overloader() {
+                name = "Targeting Mainframe",
+                tech = 22,
+                size = 71,
+                elec = 0,
+                multipliers = new() {
+                    damage = -0.11f,
+                    firingCooldownDivider = 0.42f,
+                    range = 0.42f,
+                    //tracking = 0.42f,
+                }
+            },
+
+            new Overloader() {
+                name = "Transference Optimizer",
+                tech = 22,
+                size = 71,
+                elec = 0,
+                multipliers = new() {
+                    damage = -0.06f,
+                    firingCooldownDivider = -0.2f,
+                    range = 0.15f,
+                    transferenceEfficiency = 0.5f,
+                }
+            },
+
+            new Overloader() {
+                name = "Unstable Offensive Overloader",
+                tech = 22,
+                size = 71,
+                elec = 55,
+                multipliers = new() {
+                    damage = 0.19f,
+                    firingCooldownDivider = 0.45f,
+                    range = 0.1f,
+                }
+            },
+
+            new Overloader() {
+                name = "Unstable Quickened Overloader",
+                tech = 22,
+                size = 71,
+                elec = 55,
+                multipliers = new() {
+                    damage = -0.09f,
+                    firingCooldownDivider = 0.9f,
+                    range = 0.3f,
+                    critChance = 0.1f,
+                }
+            },
+
+            new Overloader() {
+                name = "Unstable Supportive Overloader",
+                tech = 22,
+                size = 71,
+                elec = 55,
+                multipliers = new() {
+                    firingCooldownDivider = 0.5f,
+                    range = 0.1f,
+                    transferencePower = 0.6f,
+                }
+            },
+
+            new Overloader() {
+                name = "UrQa Ukuk'qa",
+                tech = 22,
+                size = 71,
+                elec = 0,
+                multipliers = new() {
+                    damage = -0.04f,
+                    firingCooldownDivider = 0.33f,
+                    range = 0.58f,
+                    critChance = 0.03f,
+                }
+            },
+
+            new Overloader() {
+                name = "Zarkara Kostha",
+                tech = 22,
+                size = 71,
+                elec = 0,
+                multipliers = new() {
+                    damage = 0.07f,
+                    firingCooldownDivider = 0.4f,
+                    range = 0.15f,
+                }
+            },
+
+            new Overloader() {
+                name = "Aberrant Defocusizing Overloader",
+                tech = 23,
+                size = 75,
+                elec = 0,
+                multipliers = new() {
+                    damage = 1.06f,
+                    firingCooldownDivider = 0.5f,
+                    //tracking = -0.67f,
+                    critChance = -0.35f,
+                    critDamage = -0.35f,
+                }
+            },
+
+            new Overloader() {
+                name = "Fallen Designator",
+                tech = 23,
+                size = 75,
+                elec = 25,
+                multipliers = new() {
+                    damage = 0.3f,
+                    firingCooldownDivider = -0.1f,
+                    range = 0.2f,
+                    critChance = 0.1f,
+                }
+            },
+
+            new Overloader() {
+                name = "Glamorous Rejuvenating Curative Troche",
+                tech = 23,
+                size = 75,
+                elec = 55,
+                multipliers = new() {
+                    damage = 0.08f,
+                    range = 0.2f,
+                    //tracking = 0.35f,
+                    transferencePower = 1.0f,
+                }
+            },
+
+            new Overloader() {
+                name = "Luminous Vexating Potentiation Analyzer",
+                tech = 23,
+                size = 75,
+                elec = 55,
+                multipliers = new() {
+                    damage = 0.88f,
+                    firingCooldownDivider = 0.7f,
+                    range = -0.33f,
+                    //tracking = -0.33f,
+                }
+            },
+
+            new Overloader() {
+                name = "Lustrous Corporeal Projection Mechanism",
+                tech = 23,
+                size = 75,
+                elec = 25,
+                multipliers = new() {
+                    damage = 0.15f,
+                    range = 0.45f,
+                    //tracking = 0.65f,
+                }
+            },
+
+            new Overloader() {
+                name = "Redbeard's Tricks",
+                tech = 23,
+                size = 75,
+                elec = 25,
+                multipliers = new() {
+                    damage = 0.25f,
+                    firingCooldownDivider = 0.25f,
+                    hostility = 0.1f,
+                    critChance = 0.15f,
+                    critDamage = 0.3f,
+                }
+            },
+
+            new Overloader() {
+                name = "XJQ-5000 Overloader",
+                tech = 23,
+                size = 75,
+                elec = 20,
+                multipliers = new() {
+                    firingCooldownDivider = 1.0f,
+                }
+            },
+
+            new Overloader() {
+                name = "ZYR-200 Overloader",
+                tech = 23,
+                size = 75,
+                elec = 46,
+                multipliers = new() {
+                    damage = 0.5f,
+                }
+            },
         };
         public static List<Augmenter> augmenters = new() {
            new() {
