@@ -35,6 +35,8 @@ namespace ssbot_6_cs
         private TextBox outputBox;
         private Label progressLabel;
 
+        private CheckedListBox allowedClassesList;
+
         private enum ScanningState { Idle, Running, Aborted }
         private ScanningState currentScanningState = ScanningState.Idle;
         private CancellationTokenSource cts;
@@ -76,7 +78,7 @@ namespace ssbot_6_cs
             };
 
             // Create a CheckedListBox for allowed classes.
-            CheckedListBox allowedClassesList = new CheckedListBox()
+            allowedClassesList = new CheckedListBox()
             {
                 Location = new Point(leftMargin + 180, rowY - 2), // adjust to right of label
                 Width = 150,
@@ -366,7 +368,6 @@ namespace ssbot_6_cs
                 minShipTech = (int)shipTechMin.Value,
                 maxShipTech = (int)shipTechMax.Value,
                 minAugTech = (int)augTechMin.Value,
-                // Score settings:
                 scoreValue_shield = (float)nudScoreShield.Value,
                 scoreValue_shieldRegen = (float)nudScoreShieldRegen.Value,
                 scoreValue_dps = (float)nudScoreDPS.Value,
@@ -415,9 +416,11 @@ Radars:      {planner.radars.Count}
 Cloaks:      {planner.cloaks.Count}
 Augmenters:  {planner.augmenters.Count}
 ";
-            outputBox.Text = summary;
 
             long possibleBuilds = planner.GetPossibleCombinations();
+            summary += $"\nTotal Possible Build Combinations: {possibleBuilds:N0}";
+            outputBox.Text = summary;
+
             if (possibleBuilds == 0)
             {
                 outputBox.Text = "No possible builds found. Check your tech level filters.";
@@ -427,60 +430,52 @@ Augmenters:  {planner.augmenters.Count}
                 return;
             }
 
-            // Start the genetic algorithm scanning process, passing the cancellation token.
+            // Setup progress reporter
             var progressIndicator = new Progress<int>(gen =>
             {
-                // Since you set Generations = 1000, update the label accordingly.
-                progressLabel.Text = $"Progress: {gen}/1000 ({(gen / 1000f) * 100:F1}%)";
+                progressLabel.Text = $"Progress: {planner.GetProgressString()}";
             });
 
-            // Start the genetic algorithm scan with progress reporting.
+            // ✅ This is the missing line: Start the task!
             var task = planner.GetBestBuildsGenetic(5, cts.Token, progressIndicator);
 
-            while (!task.IsCompleted)
+            try
             {
-                await Task.Delay(1000);
+                var bestBuilds = await task;
+
                 if (cts.Token.IsCancellationRequested)
-                    break;
-                progressLabel.Text = $"Progress: {planner.GetProgressString()}";
-                Application.DoEvents(); // keep UI responsive
+                {
+                    progressLabel.Text = "Progress: Scanning aborted.";
+                    return;
+                }
+
+                currentScanningState = ScanningState.Idle;
+                generateButton.Text = "Generate Builds";
+
+                if (bestBuilds.Count == 0)
+                {
+                    outputBox.Text = "No builds found.";
+                    progressLabel.Text = "Progress: No builds found.";
+                    return;
+                }
+
+                for (int i = 0; i < bestBuilds.Count; i++)
+                {
+                    bestBuilds[i].SaveToFile(planner, $"Build_{i + 1}");
+                }
+
+                outputBox.Text = string.Join("\r\n\r\n", bestBuilds.Select(b => FormatBuild(b)));
+                progressLabel.Text = "Progress: Build generation complete.";
             }
-
-            if (cts.Token.IsCancellationRequested)
+            catch (OperationCanceledException)
             {
-                progressLabel.Text = "Progress: Scanning aborted.";
-                // Remain in Aborted state so user can resume.
-                return;
+                progressLabel.Text = "Progress: Scanning cancelled.";
             }
-
-            // Scanning completed normally; reset state.
-            currentScanningState = ScanningState.Idle;
-            generateButton.Text = "Generate Builds";
-
-            if (task.IsFaulted)
+            catch (Exception ex)
             {
-                Exception ex = task.Exception?.InnerException ?? task.Exception;
                 outputBox.Text = "Error: " + ex.Message;
                 progressLabel.Text = "Progress: Error encountered.";
-                return;
             }
-
-            var bestBuilds = task.Result;
-            if (bestBuilds.Count == 0)
-            {
-                outputBox.Text = "No builds found.";
-                progressLabel.Text = "Progress: No builds found.";
-                return;
-            }
-
-            // Save each build to a file.
-            for (int i = 0; i < bestBuilds.Count; i++)
-            {
-                bestBuilds[i].SaveToFile(planner, $"Build_{i + 1}");
-            }
-
-            outputBox.Text = string.Join("\r\n\r\n", bestBuilds.Select(b => FormatBuild(b)));
-            progressLabel.Text = "Progress: Build generation complete.";
         }
 
         private string FormatBuild(ShipPlanner.Build build)
