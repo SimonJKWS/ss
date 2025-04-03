@@ -192,18 +192,6 @@ namespace ssbot_6_cs {
                 }
             }
 
-            public void ApplyAugmenters(List<ItemDatabase.Augmenter> augs)
-            {
-                augmenter1 = augmenter2 = augmenter3 = augmenter4 = augmenter5 = augmenter6 = null;
-
-                if (augs.Count > 0) augmenter1 = augs[0];
-                if (augs.Count > 1) augmenter2 = augs[1];
-                if (augs.Count > 2) augmenter3 = augs[2];
-                if (augs.Count > 3) augmenter4 = augs[3];
-                if (augs.Count > 4) augmenter5 = augs[4];
-                if (augs.Count > 5) augmenter6 = augs[5];
-            }
-
             public void CalculateStats(ShipPlanner plannerSettings) {
                 // Cache multiplier final values
                 float shieldMult = totalMultipliers.shield.GetFinalValue();
@@ -657,13 +645,7 @@ namespace ssbot_6_cs {
                 }
                 return best;
             }
-            private double EvaluateCandidate(Candidate candidate)
-            {
-                if (_arrays.Length < 12)
-                {
-                    Debug.WriteLine("Array setup invalid: not enough component arrays");
-                    return -1;
-                }
+            private double EvaluateCandidate(Candidate candidate) {
 
                 Build build = new Build();
                 build.ship = (ItemDatabase.Ship)_arrays[0][candidate.Genes[0]];
@@ -674,26 +656,24 @@ namespace ssbot_6_cs {
                 build.charger = (ItemDatabase.ShieldCharger)_arrays[5][candidate.Genes[5]];
                 build.radar = (ItemDatabase.Radar)_arrays[6][candidate.Genes[6]];
                 build.cloak = (ItemDatabase.Cloak)_arrays[7][candidate.Genes[7]];
-                int augSlots = build.ship.augSlots;
-                List<ItemDatabase.Augmenter> selectedAugs = new();
+                build.augmenter1 = (ItemDatabase.Augmenter)_arrays[8][candidate.Genes[8]];
+                build.augmenter2 = (ItemDatabase.Augmenter)_arrays[9][candidate.Genes[9]];
+                build.augmenter3 = (ItemDatabase.Augmenter)_arrays[10][candidate.Genes[10]];
+                build.augmenter4 = (ItemDatabase.Augmenter)_arrays[11][candidate.Genes[11]];
 
-                for (int i = 0; i < augSlots; i++)
+                int shipTech = build.ship.tech;
+                if (shipTech < build.augmenter1.tech || shipTech < build.augmenter2.tech ||
+                    shipTech < build.augmenter3.tech || shipTech < build.augmenter4.tech)
                 {
-                    var aug = (ItemDatabase.Augmenter)_arrays[8 + i][candidate.Genes[8 + i]];
-                    if (build.ship.tech < aug.tech)
-                        return -1; // tech check
-                    selectedAugs.Add(aug);
+                    return -1;
                 }
-
-                build.ApplyAugmenters(selectedAugs);
-
                 build.SumMultipliers();
                 build.CalculateStats(_planner);
                 build.score = build.GetBuildScore(_planner);
 
                 if (!build.IsAcceptableBuild(_planner) || build.score < 0)
                 {
-                    Debug.WriteLine("Build not acceptable (sustainability or elec regen)");
+                   
                     return -1;
                 }
 
@@ -701,29 +681,25 @@ namespace ssbot_6_cs {
             }
 
 
-            public async Task<List<Build>> Run(int builds, CancellationToken cancellationToken, IProgress<int> progress)
+            public async Task<List<Build>> Run(int builds)
             {
                 List<Candidate> population = InitializePopulation();
-                if (population.Count == 0)
-                    throw new InvalidOperationException("Initial population is empty. No valid builds could be created.");
                 Candidate bestCandidate = population.OrderByDescending(c => c.Fitness).First();
-
-                progress?.Report(0);  // ✅ Force first update before loop starts
 
                 for (currentGeneration = 0; currentGeneration < Generations; currentGeneration++)
                 {
-                    cancellationToken.ThrowIfCancellationRequested();
-
                     var newPopulation = new List<Candidate>();
+
                     while (newPopulation.Count < PopulationSize)
                     {
-                        cancellationToken.ThrowIfCancellationRequested();
                         Candidate parent1 = TournamentSelection(population);
                         Candidate parent2 = TournamentSelection(population);
 
                         Candidate child1, child2;
                         if (_random.NextDouble() < CrossoverRate)
+                        {
                             (child1, child2) = Crossover(parent1, parent2);
+                        }
                         else
                         {
                             child1 = new Candidate(_geneCount) { Genes = (int[])parent1.Genes.Clone() };
@@ -744,14 +720,9 @@ namespace ssbot_6_cs {
                         bestCandidate = genBest;
                     }
 
-                    // Report progress after each generation.
-                    progress?.Report(currentGeneration);
-
-                    if (currentGeneration % 10 == 0)
-                        await Task.Yield();
+                    await Task.Delay(10);
                 }
 
-                // Helper local function to create a Build from a Candidate.
                 void AddCandidate(ref List<Build> list, Candidate candidate)
                 {
                     Build build = new Build();
@@ -763,27 +734,21 @@ namespace ssbot_6_cs {
                     build.charger = (ItemDatabase.ShieldCharger)_arrays[5][candidate.Genes[5]];
                     build.radar = (ItemDatabase.Radar)_arrays[6][candidate.Genes[6]];
                     build.cloak = (ItemDatabase.Cloak)_arrays[7][candidate.Genes[7]];
-
-                    int augSlots = build.ship.augSlots;
-                    List<ItemDatabase.Augmenter> selectedAugs = new();
-
-                    for (int i = 0; i < augSlots; i++)
+                    build.augmenter1 = (ItemDatabase.Augmenter)_arrays[8][candidate.Genes[8]];
+                    build.augmenter2 = (ItemDatabase.Augmenter)_arrays[9][candidate.Genes[9]];
+                    build.augmenter3 = (ItemDatabase.Augmenter)_arrays[10][candidate.Genes[10]];
+                    build.augmenter4 = (ItemDatabase.Augmenter)_arrays[11][candidate.Genes[11]];
+                    int shipTech = build.ship.tech;
+                    if (shipTech < build.augmenter1.tech || shipTech < build.augmenter2.tech ||
+                        shipTech < build.augmenter3.tech || shipTech < build.augmenter4.tech)
                     {
-                        var aug = (ItemDatabase.Augmenter)_arrays[8 + i][candidate.Genes[8 + i]];
-                        if (build.ship.tech < aug.tech)
-                            return;
-                        selectedAugs.Add(aug);
+                        return;
                     }
-
-                    build.ApplyAugmenters(selectedAugs);
-
                     build.SumMultipliers();
                     build.CalculateStats(_planner);
                     build.score = build.GetBuildScore(_planner);
-
                     if (!build.IsAcceptableBuild(_planner) || build.score < 0)
                         return;
-
                     list.Add(build);
                 }
 
@@ -791,10 +756,8 @@ namespace ssbot_6_cs {
                 AddCandidate(ref ret, bestCandidate);
                 foreach (var candidate in population)
                 {
-                    cancellationToken.ThrowIfCancellationRequested();
                     AddCandidate(ref ret, candidate);
-                    if (ret.Count >= builds)
-                        break;
+                    if (ret.Count >= builds) break;
                 }
 
                 return ret;
