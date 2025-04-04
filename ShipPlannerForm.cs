@@ -1,6 +1,8 @@
 ﻿using System;
 using System.Drawing;
 using System.Linq;
+using System.Numerics;
+using System.Text.Json;
 using System.Windows.Forms;
 
 namespace ssbot_6_cs
@@ -36,11 +38,15 @@ namespace ssbot_6_cs
         ComboBox cbAug1Select, cbAug2Select, cbAug3Select, cbAug4Select;
         Button btnBuildShip;
 
-        private Button generateButton;
-        private TextBox outputBox;
+        private RichTextBox outputBox;
         private Label progressLabel;
 
+        private Panel topToolbar;
+        private Button btnGenerate, btnClear, btnExport, btnImport;
+
         private CheckedListBox allowedClassesList;
+
+        private ShipPlanner runningPlanner;
 
         private enum ScanningState { Idle, Running, Aborted }
         private ScanningState currentScanningState = ScanningState.Idle;
@@ -55,312 +61,557 @@ namespace ssbot_6_cs
         private void InitializeUI()
         {
             this.Text = "Ship Planner";
-            this.BackColor = Color.FromArgb(25, 25, 25);
+            this.Size = new Size(1400, 1000);
+            this.MinimumSize = new Size(1100, 800);
+            this.BackColor = Color.FromArgb(30, 30, 30);
             this.ForeColor = Color.White;
             this.Font = new Font("Segoe UI", 10);
-            this.FormBorderStyle = FormBorderStyle.FixedDialog;
-            this.MaximizeBox = false;
-            this.Size = new Size(1200, 1200);
+            this.FormBorderStyle = FormBorderStyle.Sizable;
+            this.MaximizeBox = true;
 
-            // Define margins and column positions.
-            int leftMargin = 20;      // left column margin for tech range stuff
-            int leftWidth = 350;      // approximate width for left column
-            int rightColumnX = leftMargin + leftWidth + 20;  // right column starts 20px after left column
-            int rowY = 20;            // starting vertical position for left column
-            int spacingY = 40;        // vertical spacing between rows
+            BuildTopToolbar();
 
-            // ----------------------------
-            // LEFT COLUMN: Tech Range Inputs
-            // ----------------------------
-
-            // Allowed Classes at the top.
-            Label lblAllowedClasses = new Label()
+            Panel divider = new Panel
             {
-                Text = "Allowed Classes:",
-                Location = new Point(leftMargin, rowY),
-                ForeColor = Color.Cyan,
-                AutoSize = true
+                Height = 1,
+                Dock = DockStyle.Top,
+                BackColor = Color.FromArgb(60, 60, 60)
+            };
+            this.Controls.Add(divider);
+            this.Controls.SetChildIndex(divider, 0);
+
+            // === MAIN SPLIT: Left Filters | Right Content ===
+            var mainSplit = new SplitContainer
+            {
+                Dock = DockStyle.Fill,
+                Orientation = Orientation.Vertical,
+                SplitterDistance = (int)(this.Width * 0.03),
+                BackColor = Color.FromArgb(30, 30, 30),
+                SplitterWidth = 3
             };
 
-            // Create a CheckedListBox for allowed classes.
-            allowedClassesList = new CheckedListBox()
+            // LEFT PANEL: Filters
+            Panel leftPanel = new Panel
             {
-                Location = new Point(leftMargin + 180, rowY - 2), // adjust to right of label
-                Width = 150,
-                Height = 100,
+                Dock = DockStyle.Fill,
+                AutoScroll = true,
+                BackColor = Color.FromArgb(25, 25, 25),
+                Padding = new Padding(5)
+            };
+            BuildLeftPanel(leftPanel);
+            mainSplit.Panel1.Controls.Add(leftPanel);
+
+            // RIGHT SPLIT: Output Top | Manual Panel Bottom
+            var rightSplit = new SplitContainer
+            {
+                Dock = DockStyle.Fill,
+                Orientation = Orientation.Horizontal,
+                SplitterDistance = 100, //500
+                SplitterWidth = 3,      // 4
+                BackColor = Color.FromArgb(25, 25, 25)
+            };
+
+            // OUTPUT PANEL
+            Panel outputPanel = new Panel
+            {
+                Dock = DockStyle.Fill,
+                Padding = new Padding(5),
+                BackColor = Color.FromArgb(25, 25, 25)
+            };
+            BuildOutputPanel(outputPanel);
+            rightSplit.Panel1.Controls.Add(outputPanel);
+
+            // MANUAL BUILD PANEL
+            Panel manualPanel = new Panel
+            {
+                Dock = DockStyle.Fill,
+                AutoScroll = true,
+                BackColor = Color.FromArgb(25, 25, 25),
+                Padding = new Padding(5)
+            };
+            BuildManualSelectionPanel(manualPanel);
+            rightSplit.Panel2.Controls.Add(manualPanel);
+
+            mainSplit.Panel2.Controls.Add(rightSplit);
+
+            // Add to form
+            this.Controls.Add(mainSplit);
+            this.Controls.SetChildIndex(mainSplit, 1); // Below toolbar
+        }
+
+        private void BuildTopToolbar()
+        {
+            topToolbar = new FlowLayoutPanel
+            {
+                Height = 48,
+                Dock = DockStyle.Top,
+                FlowDirection = FlowDirection.LeftToRight,
+                AutoSize = true,
+                WrapContents = false,
+                BackColor = Color.FromArgb(25, 25, 25),
+                Padding = new Padding(10, 8, 10, 8),
+            };
+
+            // Main buttons
+            btnGenerate = CreateToolbarButton("🚀 Generate Builds", Color.Lime);
+            btnGenerate.Click += GenerateButton_Click;
+
+            btnClear = CreateToolbarButton("🧹 Clear Output", Color.SkyBlue);
+            btnClear.Click += (s, e) => {
+                outputBox.Clear();
+                outputBox.SelectionColor = Color.White;
+            };
+
+            btnExport = CreateToolbarButton("💾 Export", Color.Goldenrod);
+            btnExport.Click += (s, e) => MessageBox.Show("Coming soon");
+
+            btnImport = CreateToolbarButton("📂 Import", Color.Orange);
+            btnImport.Click += (s, e) => MessageBox.Show("Coming soon");
+
+            topToolbar.Controls.AddRange(new[] { btnGenerate, btnClear, btnExport, btnImport });
+
+            // 🔸 Add separator AFTER main buttons
+            var separator = new Panel
+            {
+                Width = 1,
+                Height = 32,
+                BackColor = Color.Gray,
+                Margin = new Padding(10, 0, 10, 0)
+            };
+            topToolbar.Controls.Add(separator);
+
+            // Preset buttons
+            var btnExportPreset = CreateToolbarButton("📤 Export Preset", Color.Orange);
+            btnExportPreset.Click += (s, e) => ExportPreset();
+
+            var btnImportPreset = CreateToolbarButton("📥 Import Preset", Color.DeepSkyBlue);
+            btnImportPreset.Click += (s, e) => ImportPreset();
+
+            topToolbar.Controls.Add(btnExportPreset);
+            topToolbar.Controls.Add(btnImportPreset);
+
+            this.Controls.Add(topToolbar);
+        }
+
+        private Button CreateToolbarButton(string text, Color foreColor)
+        {
+            return new Button
+            {
+                Text = text,
+                FlatStyle = FlatStyle.Flat,
+                Height = 32,
+                Width = 140,
+                Margin = new Padding(10, 0, 0, 0),
+                Font = new Font("Segoe UI", 9, FontStyle.Bold),
+                BackColor = Color.FromArgb(40, 40, 40),
+                ForeColor = foreColor,
+                FlatAppearance = { BorderSize = 0 }
+            };
+        }
+
+        private void BuildLeftPanel(Panel leftPanel)
+        {
+            Label sectionHeader(string text) => new Label
+            {
+                Text = text,
+                Font = new Font("Segoe UI", 11, FontStyle.Bold),
+                ForeColor = Color.Cyan,
+                AutoSize = true,
+                Margin = new Padding(0, 10, 0, 5)
+            };
+
+            TableLayoutPanel container = new TableLayoutPanel
+            {
+                Dock = DockStyle.Fill,
+                AutoScroll = true,
+                ColumnCount = 1,   // 🔧 ONLY ONE COLUMN NEEDED
+                AutoSize = true,
+                Padding = new Padding(5),
+            };
+
+            // ===== ALLOWED CLASSES =====
+            container.Controls.Add(sectionHeader("Allowed Classes"));
+            allowedClassesList = new CheckedListBox
+            {
+                Size = new Size(300, 80),
+                BackColor = Color.FromArgb(40, 40, 40),
+                ForeColor = Color.White
+            };
+            allowedClassesList.Items.AddRange(new[] { "Sniper", "Gunner", "Engineer", "Shield Monkey", "Fleet Commander", "Speed Demon", "Berserker", "Seer" });
+            for (int i = 0; i < allowedClassesList.Items.Count; i++) allowedClassesList.SetItemChecked(i, true);
+            container.Controls.Add(allowedClassesList);
+
+            // ===== TECH RANGE FILTERS =====
+            container.Controls.Add(sectionHeader("Tech Level Filters"));
+
+            CreateTechRangeRow(container, "Ship Tech", out shipTechMin, out shipTechMax);
+            CreateTechRangeRow(container, "Weapon Tech", out weaponTechMin, out weaponTechMax);
+            CreateTechRangeRow(container, "Augmenter Tech", out augTechMin, out augTechMax);
+            CreateTechRangeRow(container, "Shield Tech", out shieldTechMin, out shieldTechMax);
+            CreateTechRangeRow(container, "Energy Tech", out energyTechMin, out energyTechMax);
+            CreateTechRangeRow(container, "Engine Tech", out engineTechMin, out engineTechMax);
+            CreateTechRangeRow(container, "Capacitor Tech", out capacitorTechMin, out capacitorTechMax);
+            CreateTechRangeRow(container, "Charger Tech", out chargerTechMin, out chargerTechMax);
+            CreateTechRangeRow(container, "Radar Tech", out radarTechMin, out radarTechMax);
+            CreateTechRangeRow(container, "Cloak Tech", out cloakTechMin, out cloakTechMax);
+
+            // ===== SCORE SETTINGS =====
+            container.Controls.Add(sectionHeader("Scoring Weights"));
+            BuildScoringInputs(container);
+
+            leftPanel.Controls.Add(container);
+        }
+
+        private void CreateTechRangeRow(Control container, string label, out NumericUpDown min, out NumericUpDown max)
+        {
+            Panel row = new Panel
+            {
+                Width = 300,
+                Height = 30
+            };
+
+            Label lbl = new Label
+            {
+                Text = label,
+                Width = 120,
+                ForeColor = Color.White,
+                TextAlign = ContentAlignment.MiddleLeft,
+                Location = new Point(0, 5)
+            };
+
+            min = new NumericUpDown
+            {
+                Minimum = 0,
+                Maximum = 99,
+                Value = 20, // Default min value
+                Width = 60,
+                Location = new Point(130, 3),
                 BackColor = Color.FromArgb(40, 40, 40),
                 ForeColor = Color.White
             };
 
-            string[] classes = new[] { "Sniper", "Gunner", "Engineer", "Shield Monkey", "Fleet Commander", "Speed Demon", "Berserker", "Seer" };
-            allowedClassesList.Items.AddRange(classes);
-            for (int i = 0; i < allowedClassesList.Items.Count; i++)
+            max = new NumericUpDown
             {
-                allowedClassesList.SetItemChecked(i, true);
-            }
-
-            this.Controls.Add(lblAllowedClasses);
-            this.Controls.Add(allowedClassesList);
-            rowY += spacingY + 80; // leave space for allowed classes
-
-            // Header for Tech Range Table.
-            Label lblItemTypeHeader = new Label()
-            {
-                Text = "Item Type",
-                Location = new Point(leftMargin, rowY),
-                ForeColor = Color.Cyan,
-                AutoSize = true
+                Minimum = 0,
+                Maximum = 99,
+                Value = 99, // Default max value
+                Width = 60,
+                Location = new Point(200, 3),
+                BackColor = Color.FromArgb(40, 40, 40),
+                ForeColor = Color.White
             };
-            Label lblMinHeader = new Label()
+
+            row.Controls.Add(lbl);
+            row.Controls.Add(min);
+            row.Controls.Add(max);
+            container.Controls.Add(row);
+        }
+
+        private void BuildScoringInputs(Control container)
+        {
+            void AddScoreInput(string label, ref NumericUpDown field, decimal min = -10, decimal max = 10, decimal def = 0)
             {
-                Text = "Minimum",
-                Location = new Point(leftMargin + 180, rowY),
-                ForeColor = Color.Cyan,
-                AutoSize = true
-            };
-            Label lblMaxHeader = new Label()
-            {
-                Text = "Maximum",
-                Location = new Point(leftMargin + 280, rowY),
-                ForeColor = Color.Cyan,
-                AutoSize = true
-            };
-            this.Controls.Add(lblItemTypeHeader);
-            this.Controls.Add(lblMinHeader);
-            this.Controls.Add(lblMaxHeader);
-            rowY += spacingY;
-
-            // Create tech range rows for each item type on left column.
-            CreateTechRangeRow("Ship Tech:", ref rowY, out shipTechMin, out shipTechMax, leftMargin);
-            CreateTechRangeRow("Weapon Tech:", ref rowY, out weaponTechMin, out weaponTechMax, leftMargin);
-            CreateTechRangeRow("Aug Tech:", ref rowY, out augTechMin, out augTechMax, leftMargin);
-            CreateTechRangeRow("Shield Tech:", ref rowY, out shieldTechMin, out shieldTechMax, leftMargin);
-            CreateTechRangeRow("Energy Tech:", ref rowY, out energyTechMin, out energyTechMax, leftMargin);
-            CreateTechRangeRow("Engine Tech:", ref rowY, out engineTechMin, out engineTechMax, leftMargin);
-            CreateTechRangeRow("Capacitor Tech:", ref rowY, out capacitorTechMin, out capacitorTechMax, leftMargin);
-            CreateTechRangeRow("Charger Tech:", ref rowY, out chargerTechMin, out chargerTechMax, leftMargin);
-            CreateTechRangeRow("Radar Tech:", ref rowY, out radarTechMin, out radarTechMax, leftMargin);
-            CreateTechRangeRow("Cloak Tech:", ref rowY, out cloakTechMin, out cloakTechMax, leftMargin);
-
-            // ----------------------------
-            // NEW: LEFT COLUMN: Score Settings Panel
-            // ----------------------------
-            GroupBox scoreGroupBox = new GroupBox()
-            {
-                Text = "Build Score Settings",
-                ForeColor = Color.Cyan,
-                Location = new Point(leftMargin, rowY),
-                Size = new Size(320, 500)
-            };
-            int scoreRowY = 25;
-            int scoreSpacingY = 30;
-            int scoreLabelX = 10;
-            int scoreControlX = 150;
-
-            // For each score parameter, create a label and a NumericUpDown.
-            Label lblScoreShield = new Label() { Text = "Score Shield:", Location = new Point(scoreLabelX, scoreRowY), AutoSize = true, ForeColor = Color.Cyan };
-            nudScoreShield = new NumericUpDown() { Minimum = -10, Maximum = 10, DecimalPlaces = 2, Increment = 0.1M, Value = 0, Location = new Point(scoreControlX, scoreRowY - 3), Width = 60, BackColor = Color.FromArgb(40, 40, 40), ForeColor = Color.White };
-            scoreGroupBox.Controls.Add(lblScoreShield);
-            scoreGroupBox.Controls.Add(nudScoreShield);
-            scoreRowY += scoreSpacingY;
-
-            Label lblScoreShieldRegen = new Label() { Text = "Score Shield Regen:", Location = new Point(scoreLabelX, scoreRowY), AutoSize = true, ForeColor = Color.Cyan };
-            nudScoreShieldRegen = new NumericUpDown() { Minimum = -10, Maximum = 10, DecimalPlaces = 2, Increment = 0.1M, Value = 0, Location = new Point(scoreControlX, scoreRowY - 3), Width = 60, BackColor = Color.FromArgb(40, 40, 40), ForeColor = Color.White };
-            scoreGroupBox.Controls.Add(lblScoreShieldRegen);
-            scoreGroupBox.Controls.Add(nudScoreShieldRegen);
-            scoreRowY += scoreSpacingY;
-
-            Label lblScoreDPS = new Label() { Text = "Score DPS:", Location = new Point(scoreLabelX, scoreRowY), AutoSize = true, ForeColor = Color.Cyan };
-            nudScoreDPS = new NumericUpDown() { Minimum = -10, Maximum = 10, DecimalPlaces = 2, Increment = 0.1M, Value = 0, Location = new Point(scoreControlX, scoreRowY - 3), Width = 60, BackColor = Color.FromArgb(40, 40, 40), ForeColor = Color.White };
-            scoreGroupBox.Controls.Add(lblScoreDPS);
-            scoreGroupBox.Controls.Add(nudScoreDPS);
-            scoreRowY += scoreSpacingY;
-
-            Label lblScoreSustDPS = new Label() { Text = "Score Sust DPS:", Location = new Point(scoreLabelX, scoreRowY), AutoSize = true, ForeColor = Color.Cyan };
-            nudScoreSustainableDPS = new NumericUpDown() { Minimum = -10, Maximum = 10, DecimalPlaces = 2, Increment = 0.1M, Value = 0, Location = new Point(scoreControlX, scoreRowY - 3), Width = 60, BackColor = Color.FromArgb(40, 40, 40), ForeColor = Color.White };
-            scoreGroupBox.Controls.Add(lblScoreSustDPS);
-            scoreGroupBox.Controls.Add(nudScoreSustainableDPS);
-            scoreRowY += scoreSpacingY;
-
-            Label lblScoreResist = new Label() { Text = "Score Resist:", Location = new Point(scoreLabelX, scoreRowY), AutoSize = true, ForeColor = Color.Cyan };
-            nudScoreResist = new NumericUpDown() { Minimum = -10, Maximum = 10, DecimalPlaces = 2, Increment = 0.1M, Value = 0, Location = new Point(scoreControlX, scoreRowY - 3), Width = 60, BackColor = Color.FromArgb(40, 40, 40), ForeColor = Color.White };
-            scoreGroupBox.Controls.Add(lblScoreResist);
-            scoreGroupBox.Controls.Add(nudScoreResist);
-            scoreRowY += scoreSpacingY;
-
-            Label lblScoreElec = new Label() { Text = "Score Energy Regen:", Location = new Point(scoreLabelX, scoreRowY), AutoSize = true, ForeColor = Color.Cyan };
-            nudScoreElec = new NumericUpDown() { Minimum = -10, Maximum = 10, DecimalPlaces = 2, Increment = 0.1M, Value = 0, Location = new Point(scoreControlX, scoreRowY - 3), Width = 60, BackColor = Color.FromArgb(40, 40, 40), ForeColor = Color.White };
-            scoreGroupBox.Controls.Add(lblScoreElec);
-            scoreGroupBox.Controls.Add(nudScoreElec);
-            scoreRowY += scoreSpacingY;
-
-            Label lblScoreHostility = new Label() { Text = "Score Hostility:", Location = new Point(scoreLabelX, scoreRowY), AutoSize = true, ForeColor = Color.Cyan };
-            nudScoreHostility = new NumericUpDown() { Minimum = -10, Maximum = 10, DecimalPlaces = 2, Increment = 0.1M, Value = 0, Location = new Point(scoreControlX, scoreRowY - 3), Width = 60, BackColor = Color.FromArgb(40, 40, 40), ForeColor = Color.White };
-            scoreGroupBox.Controls.Add(lblScoreHostility);
-            scoreGroupBox.Controls.Add(nudScoreHostility);
-            scoreRowY += scoreSpacingY;
-
-            Label lblScoreEnergy = new Label() { Text = "Score Energy:", Location = new Point(scoreLabelX, scoreRowY), AutoSize = true, ForeColor = Color.Cyan };
-            nudScoreEnergy = new NumericUpDown() { Minimum = -10, Maximum = 10, DecimalPlaces = 2, Increment = 0.1M, Value = 0, Location = new Point(scoreControlX, scoreRowY - 3), Width = 60, BackColor = Color.FromArgb(40, 40, 40), ForeColor = Color.White };
-            scoreGroupBox.Controls.Add(lblScoreEnergy);
-            scoreGroupBox.Controls.Add(nudScoreEnergy);
-            scoreRowY += scoreSpacingY;
-
-            Label lblScoreRange = new Label() { Text = "Score Range:", Location = new Point(scoreLabelX, scoreRowY), AutoSize = true, ForeColor = Color.Cyan };
-            nudScoreRange = new NumericUpDown() { Minimum = -10, Maximum = 10, DecimalPlaces = 2, Increment = 0.1M, Value = 0, Location = new Point(scoreControlX, scoreRowY - 3), Width = 60, BackColor = Color.FromArgb(40, 40, 40), ForeColor = Color.White };
-            scoreGroupBox.Controls.Add(lblScoreRange);
-            scoreGroupBox.Controls.Add(nudScoreRange);
-            scoreRowY += scoreSpacingY;
-
-            Label lblScoreCritChance = new Label() { Text = "Score Crit Chance:", Location = new Point(scoreLabelX, scoreRowY), AutoSize = true, ForeColor = Color.Cyan };
-            nudScoreCritChance = new NumericUpDown() { Minimum = -10, Maximum = 10, DecimalPlaces = 2, Increment = 0.1M, Value = 0, Location = new Point(scoreControlX, scoreRowY - 3), Width = 60, BackColor = Color.FromArgb(40, 40, 40), ForeColor = Color.White };
-            scoreGroupBox.Controls.Add(lblScoreCritChance);
-            scoreGroupBox.Controls.Add(nudScoreCritChance);
-            scoreRowY += scoreSpacingY;
-
-            Label lblScoreCritDamage = new Label() { Text = "Score Crit Damage:", Location = new Point(scoreLabelX, scoreRowY), AutoSize = true, ForeColor = Color.Cyan };
-            nudScoreCritDamage = new NumericUpDown() { Minimum = -10, Maximum = 10, DecimalPlaces = 2, Increment = 0.1M, Value = 0, Location = new Point(scoreControlX, scoreRowY - 3), Width = 60, BackColor = Color.FromArgb(40, 40, 40), ForeColor = Color.White };
-            scoreGroupBox.Controls.Add(lblScoreCritDamage);
-            scoreGroupBox.Controls.Add(nudScoreCritDamage);
-            scoreRowY += scoreSpacingY;
-
-            // Additional build parameters.
-            Label lblMinWeaponSustainability = new Label() { Text = "Min Weapon Sustain:", Location = new Point(scoreLabelX, scoreRowY), AutoSize = true, ForeColor = Color.Cyan };
-            nudMinWeaponSustainability = new NumericUpDown() { Minimum = 0, Maximum = 300, DecimalPlaces = 1, Increment = 0.5M, Value = 30, Location = new Point(scoreControlX, scoreRowY - 3), Width = 60, BackColor = Color.FromArgb(40, 40, 40), ForeColor = Color.White };
-            scoreGroupBox.Controls.Add(lblMinWeaponSustainability);
-            scoreGroupBox.Controls.Add(nudMinWeaponSustainability);
-            scoreRowY += scoreSpacingY;
-
-            Label lblMinElecRegen = new Label() { Text = "Min Elec Regen:", Location = new Point(scoreLabelX, scoreRowY), AutoSize = true, ForeColor = Color.Cyan };
-            nudMinElecRegen = new NumericUpDown() { Minimum = 0, Maximum = 100, DecimalPlaces = 1, Increment = 0.5M, Value = 1, Location = new Point(scoreControlX, scoreRowY - 3), Width = 60, BackColor = Color.FromArgb(40, 40, 40), ForeColor = Color.White };
-            scoreGroupBox.Controls.Add(lblMinElecRegen);
-            scoreGroupBox.Controls.Add(nudMinElecRegen);
-            scoreRowY += scoreSpacingY;
-
-            Label lblAdditionalElec = new Label() { Text = "Additional Elec:", Location = new Point(scoreLabelX, scoreRowY), AutoSize = true, ForeColor = Color.Cyan };
-            nudAdditionalElec = new NumericUpDown() { Minimum = -100, Maximum = 100, DecimalPlaces = 1, Increment = 0.5M, Value = 0, Location = new Point(scoreControlX, scoreRowY - 3), Width = 60, BackColor = Color.FromArgb(40, 40, 40), ForeColor = Color.White };
-            scoreGroupBox.Controls.Add(lblAdditionalElec);
-            scoreGroupBox.Controls.Add(nudAdditionalElec);
-            scoreRowY += scoreSpacingY;
-
-            Label lblAdditionalDPS = new Label() { Text = "Additional DPS:", Location = new Point(scoreLabelX, scoreRowY), AutoSize = true, ForeColor = Color.Cyan };
-            nudAdditionalDPSStat = new NumericUpDown() { Minimum = -100, Maximum = 100, DecimalPlaces = 1, Increment = 0.5M, Value = 0, Location = new Point(scoreControlX, scoreRowY - 3), Width = 60, BackColor = Color.FromArgb(40, 40, 40), ForeColor = Color.White };
-            scoreGroupBox.Controls.Add(lblAdditionalDPS);
-            scoreGroupBox.Controls.Add(nudAdditionalDPSStat);
-            scoreRowY += scoreSpacingY;
-
-            this.Controls.Add(scoreGroupBox);
-            rowY += scoreGroupBox.Height + 20; // update left column rowY after the score panel
-
-            // ----------------------------
-            // RIGHT COLUMN: Console/Control Area
-            // ----------------------------
-            int rightY = 20; // start at top of right column
-
-            generateButton = new Button()
-            {
-                Text = "Generate Builds",
-                Location = new Point(rightColumnX, rightY),
-                Width = 150,
-                Height = 35,
-                BackColor = Color.FromArgb(50, 50, 50),
-                ForeColor = Color.Lime,
-                FlatStyle = FlatStyle.Flat
-            };
-            generateButton.FlatAppearance.BorderColor = Color.Lime;
-            generateButton.FlatAppearance.BorderSize = 1;
-            generateButton.Click += GenerateButton_Click;
-            this.Controls.Add(generateButton);
-
-            rightY += 50;
-            progressLabel = new Label()
-            {
-                Text = "Progress: Idle",
-                Location = new Point(rightColumnX, rightY),
-                ForeColor = Color.Yellow,
-                AutoSize = true
-            };
-            this.Controls.Add(progressLabel);
-
-            rightY += 40;
-            outputBox = new TextBox()
-            {
-                Multiline = true,
-                ScrollBars = ScrollBars.Both,
-                Location = new Point(rightColumnX, rightY),
-                Width = 250,
-                Height = 600,
-                ReadOnly = true,
-                Font = new Font("Consolas", 10, FontStyle.Bold),
-                BackColor = Color.FromArgb(10, 10, 10),
-                ForeColor = Color.Lime
-            };
-            this.Controls.Add(outputBox);
-
-
-            // ----------------------------
-            // RIGHT OF CONSOLE: Manual Item Selection
-            // ----------------------------
-            int selectionX = outputBox.Right + 40;  // Gap between console and this panel
-            int selectionY = 20;
-            int dropdownWidth = 180;
-            int labelWidth = 100;
-            int controlHeight = 25;
-
-            void CreateSearchableCombo(string label, ref int y, out ComboBox comboBox, string[] items)
-            {
+                Panel row = new Panel { Width = 300, Height = 30 };
                 Label lbl = new Label
                 {
                     Text = label,
-                    Location = new Point(selectionX, y),
-                    ForeColor = Color.Cyan,
-                    AutoSize = true
+                    Width = 180,
+                    Location = new Point(0, 5),
+                    ForeColor = Color.White
                 };
-                comboBox = new ComboBox
+                field = new NumericUpDown
                 {
-                    Location = new Point(selectionX + labelWidth, y - 2),
-                    Width = dropdownWidth,
-                    DropDownStyle = ComboBoxStyle.DropDown,
-                    AutoCompleteMode = AutoCompleteMode.SuggestAppend,
-                    AutoCompleteSource = AutoCompleteSource.ListItems,
+                    Minimum = min,
+                    Maximum = max,
+                    DecimalPlaces = 2,
+                    Increment = 0.1M,
+                    Value = def,
+                    Width = 60,
+                    Location = new Point(190, 3),
                     BackColor = Color.FromArgb(40, 40, 40),
                     ForeColor = Color.White
                 };
-                comboBox.Items.AddRange(items);
-                this.Controls.Add(lbl);
-                this.Controls.Add(comboBox);
-                y += controlHeight + 10;
+                row.Controls.Add(lbl);
+                row.Controls.Add(field);
+                container.Controls.Add(row);
             }
 
-            // Dropdowns for each item type
-            CreateSearchableCombo("Ship:", ref selectionY, out cbShipSelect, ItemDatabase.ships.Select(s => s.name).ToArray());
-            CreateSearchableCombo("Weapon:", ref selectionY, out cbWeaponSelect, ItemDatabase.weapons.Select(w => w.name).ToArray());
-            CreateSearchableCombo("Shield:", ref selectionY, out cbShieldSelect, ItemDatabase.shields.Select(s => s.name).ToArray());
-            CreateSearchableCombo("Energy:", ref selectionY, out cbEnergySelect, ItemDatabase.energies.Select(e => e.name).ToArray());
-            CreateSearchableCombo("Engine:", ref selectionY, out cbEngineSelect, ItemDatabase.engines.Select(e => e.name).ToArray());
-            CreateSearchableCombo("Capacitor:", ref selectionY, out cbCapacitorSelect, ItemDatabase.capacitors.Select(c => c.name).ToArray());
-            CreateSearchableCombo("Charger:", ref selectionY, out cbChargerSelect, ItemDatabase.shieldchargers.Select(c => c.name).ToArray());
-            CreateSearchableCombo("Radar:", ref selectionY, out cbRadarSelect, ItemDatabase.radars.Select(r => r.name).ToArray());
-            CreateSearchableCombo("Cloak:", ref selectionY, out cbCloakSelect, ItemDatabase.cloaks.Select(c => c.name).ToArray());
-            CreateSearchableCombo("Augmenter 1:", ref selectionY, out cbAug1Select, ItemDatabase.augmenters.Select(a => a.name).ToArray());
-            CreateSearchableCombo("Augmenter 2:", ref selectionY, out cbAug2Select, ItemDatabase.augmenters.Select(a => a.name).ToArray());
-            CreateSearchableCombo("Augmenter 3:", ref selectionY, out cbAug3Select, ItemDatabase.augmenters.Select(a => a.name).ToArray());
-            CreateSearchableCombo("Augmenter 4:", ref selectionY, out cbAug4Select, ItemDatabase.augmenters.Select(a => a.name).ToArray());
+            AddScoreInput("Shield Weight", ref nudScoreShield);
+            AddScoreInput("Shield Regen Weight", ref nudScoreShieldRegen);
+            AddScoreInput("DPS Weight", ref nudScoreDPS);
+            AddScoreInput("Sustainable DPS Weight", ref nudScoreSustainableDPS);
+            AddScoreInput("Resistances Weight", ref nudScoreResist);
+            AddScoreInput("Energy Regen Weight", ref nudScoreElec);
+            AddScoreInput("Hostility Weight", ref nudScoreHostility);
+            AddScoreInput("Energy Amount Weight", ref nudScoreEnergy);
+            AddScoreInput("Range Weight", ref nudScoreRange);
+            AddScoreInput("Crit Chance Weight", ref nudScoreCritChance);
+            AddScoreInput("Crit Damage Weight", ref nudScoreCritDamage);
 
-            // Disable 2–4 until we know how many aug slots exist
+            AddScoreInput("Min Weapon Sustainability", ref nudMinWeaponSustainability, 0, 300, 30);
+            AddScoreInput("Min Elec Regen", ref nudMinElecRegen, 0, 100, 1);
+            AddScoreInput("Additional Elec", ref nudAdditionalElec, -100, 100, 0);
+            AddScoreInput("Additional DPS Stat", ref nudAdditionalDPSStat, -100, 100, 0);
+        }
+
+        private void BuildOutputPanel(Panel outputPanel)
+{
+    outputBox = new RichTextBox
+    {
+        Dock = DockStyle.Fill,
+        Font = new Font("Consolas", 10),
+        ReadOnly = true,
+        WordWrap = false,
+        BackColor = Color.FromArgb(15, 15, 15),
+        ForeColor = Color.White,
+        BorderStyle = BorderStyle.None,
+        ScrollBars = RichTextBoxScrollBars.Both
+    };
+
+    progressLabel = new Label
+    {
+        Text = "Progress: Idle",
+        ForeColor = Color.Yellow,
+        Font = new Font("Segoe UI", 9, FontStyle.Italic),
+        Height = 24,
+        Dock = DockStyle.Bottom,
+        TextAlign = ContentAlignment.MiddleLeft,
+        Padding = new Padding(5, 2, 0, 2)
+    };
+
+    outputPanel.Controls.Add(outputBox);
+    outputPanel.Controls.Add(progressLabel);
+}
+
+        private void ExportPreset()
+        {
+            // Create presets folder if it doesn't exist
+            string presetFolder = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "ShipPlannerPresets");
+            Directory.CreateDirectory(presetFolder);
+
+            ShipPlannerPreset preset = new ShipPlannerPreset
+            {
+                MinShipTech = (int)shipTechMin.Value,
+                MaxShipTech = (int)shipTechMax.Value,
+                MinAugTech = (int)augTechMin.Value,
+                MaxAugTech = (int)augTechMax.Value,
+                MinWeaponTech = (int)weaponTechMin.Value,
+                MaxWeaponTech = (int)weaponTechMax.Value,
+                MinShieldTech = (int)shieldTechMin.Value,
+                MaxShieldTech = (int)shieldTechMax.Value,
+                MinEnergyTech = (int)energyTechMin.Value,
+                MaxEnergyTech = (int)energyTechMax.Value,
+                MinEngineTech = (int)engineTechMin.Value,
+                MaxEngineTech = (int)engineTechMax.Value,
+                MinCapacitorTech = (int)capacitorTechMin.Value,
+                MaxCapacitorTech = (int)capacitorTechMax.Value,
+                MinChargerTech = (int)chargerTechMin.Value,
+                MaxChargerTech = (int)chargerTechMax.Value,
+                MinRadarTech = (int)radarTechMin.Value,
+                MaxRadarTech = (int)radarTechMax.Value,
+                MinCloakTech = (int)cloakTechMin.Value,
+                MaxCloakTech = (int)cloakTechMax.Value,
+
+                ScoreValue_Shield = (float)nudScoreShield.Value,
+                ScoreValue_ShieldRegen = (float)nudScoreShieldRegen.Value,
+                ScoreValue_Dps = (float)nudScoreDPS.Value,
+                ScoreValue_SustainableDps = (float)nudScoreSustainableDPS.Value,
+                ScoreValue_Resist = (float)nudScoreResist.Value,
+                ScoreValue_Elec = (float)nudScoreElec.Value,
+                ScoreValue_Hostility = (float)nudScoreHostility.Value,
+                ScoreValue_Energy = (float)nudScoreEnergy.Value,
+                ScoreValue_Range = (float)nudScoreRange.Value,
+                ScoreValue_CritChance = (float)nudScoreCritChance.Value,
+                ScoreValue_CritDamage = (float)nudScoreCritDamage.Value,
+
+                MinWeaponSustainability = (float)nudMinWeaponSustainability.Value,
+                MinElecRegen = (float)nudMinElecRegen.Value,
+                AdditionalElec = (float)nudAdditionalElec.Value,
+                AdditionalDpsStat = (float)nudAdditionalDPSStat.Value
+            };
+
+            var json = JsonSerializer.Serialize(preset, new JsonSerializerOptions { WriteIndented = true });
+
+            using SaveFileDialog dlg = new SaveFileDialog
+            {
+                Filter = "JSON Files (*.json)|*.json",
+                InitialDirectory = presetFolder,
+                FileName = "shipplanner_preset.json"
+            };
+
+            if (dlg.ShowDialog() == DialogResult.OK)
+            {
+                File.WriteAllText(dlg.FileName, json);
+                MessageBox.Show("Preset exported successfully.");
+            }
+        }
+
+        private void ImportPreset()
+        {
+            string presetFolder = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "ShipPlannerPresets");
+            Directory.CreateDirectory(presetFolder);
+
+            using OpenFileDialog dlg = new OpenFileDialog
+            {
+                Filter = "JSON Files (*.json)|*.json",
+                InitialDirectory = presetFolder,
+                Title = "Import Ship Planner Preset"
+            };
+
+            if (dlg.ShowDialog() == DialogResult.OK)
+            {
+                try
+                {
+                    var json = File.ReadAllText(dlg.FileName);
+                    var preset = JsonSerializer.Deserialize<ShipPlannerPreset>(json, new JsonSerializerOptions
+                    {
+                        PropertyNameCaseInsensitive = true
+                    });
+
+                    shipTechMin.Value = preset.MinShipTech;
+                    shipTechMax.Value = preset.MaxShipTech;
+                    augTechMin.Value = preset.MinAugTech;
+                    augTechMax.Value = preset.MaxAugTech;
+                    weaponTechMin.Value = preset.MinWeaponTech;
+                    weaponTechMax.Value = preset.MaxWeaponTech;
+                    shieldTechMin.Value = preset.MinShieldTech;
+                    shieldTechMax.Value = preset.MaxShieldTech;
+                    energyTechMin.Value = preset.MinEnergyTech;
+                    energyTechMax.Value = preset.MaxEnergyTech;
+                    engineTechMin.Value = preset.MinEngineTech;
+                    engineTechMax.Value = preset.MaxEngineTech;
+                    capacitorTechMin.Value = preset.MinCapacitorTech;
+                    capacitorTechMax.Value = preset.MaxCapacitorTech;
+                    chargerTechMin.Value = preset.MinChargerTech;
+                    chargerTechMax.Value = preset.MaxChargerTech;
+                    radarTechMin.Value = preset.MinRadarTech;
+                    radarTechMax.Value = preset.MaxRadarTech;
+                    cloakTechMin.Value = preset.MinCloakTech;
+                    cloakTechMax.Value = preset.MaxCloakTech;
+
+                    nudScoreShield.Value = (decimal)preset.ScoreValue_Shield;
+                    nudScoreShieldRegen.Value = (decimal)preset.ScoreValue_ShieldRegen;
+                    nudScoreDPS.Value = (decimal)preset.ScoreValue_Dps;
+                    nudScoreSustainableDPS.Value = (decimal)preset.ScoreValue_SustainableDps;
+                    nudScoreResist.Value = (decimal)preset.ScoreValue_Resist;
+                    nudScoreElec.Value = (decimal)preset.ScoreValue_Elec;
+                    nudScoreHostility.Value = (decimal)preset.ScoreValue_Hostility;
+                    nudScoreEnergy.Value = (decimal)preset.ScoreValue_Energy;
+                    nudScoreRange.Value = (decimal)preset.ScoreValue_Range;
+                    nudScoreCritChance.Value = (decimal)preset.ScoreValue_CritChance;
+                    nudScoreCritDamage.Value = (decimal)preset.ScoreValue_CritDamage;
+
+                    nudMinWeaponSustainability.Value = (decimal)preset.MinWeaponSustainability;
+                    nudMinElecRegen.Value = (decimal)preset.MinElecRegen;
+                    nudAdditionalElec.Value = (decimal)preset.AdditionalElec;
+                    nudAdditionalDPSStat.Value = (decimal)preset.AdditionalDpsStat;
+
+                    MessageBox.Show("Preset imported successfully.");
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show("Failed to import preset:\n" + ex.Message);
+                }
+            }
+        }
+
+        private void BuildManualSelectionPanel(Panel manualPanel)
+        {
+            Label sectionHeader(string text) => new Label
+            {
+                Text = text,
+                Font = new Font("Segoe UI", 11, FontStyle.Bold),
+                ForeColor = Color.Cyan,
+                AutoSize = true,
+                Margin = new Padding(0, 10, 0, 5)
+            };
+
+            TableLayoutPanel container = new TableLayoutPanel
+            {
+                Dock = DockStyle.Fill,
+                AutoScroll = true,
+                ColumnCount = 3,
+                AutoSize = true,
+                Padding = new Padding(5)
+            };
+
+            // Set column widths to evenly split the space
+            container.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 33f));
+            container.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 33f));
+            container.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 34f));
+
+            int row = 0;
+
+            // Manual Item Selection header
+            var manualHeader = sectionHeader("Manual Item Selection");
+            container.Controls.Add(manualHeader, 0, row);
+            container.SetColumnSpan(manualHeader, 2); // span cols 0 & 1
+
+            row++;
+            CreateSearchableCombo(container, "Ship:", out cbShipSelect, ItemDatabase.ships.Select(s => s.name).ToArray(), row, 0);
+            CreateSearchableCombo(container, "Weapon:", out cbWeaponSelect, ItemDatabase.weapons.Select(w => w.name).ToArray(), row, 1);
+            CreateSearchableCombo(container, "Shield:", out cbShieldSelect, ItemDatabase.shields.Select(s => s.name).ToArray(), row, 2);
+
+            row++;
+            CreateSearchableCombo(container, "Energy:", out cbEnergySelect, ItemDatabase.energies.Select(e => e.name).ToArray(), row, 0);
+            CreateSearchableCombo(container, "Engine:", out cbEngineSelect, ItemDatabase.engines.Select(e => e.name).ToArray(), row, 1);
+            CreateSearchableCombo(container, "Capacitor:", out cbCapacitorSelect, ItemDatabase.capacitors.Select(c => c.name).ToArray(), row, 2);
+
+            row++;
+            CreateSearchableCombo(container, "Charger:", out cbChargerSelect, ItemDatabase.shieldchargers.Select(c => c.name).ToArray(), row, 0);
+            CreateSearchableCombo(container, "Radar:", out cbRadarSelect, ItemDatabase.radars.Select(r => r.name).ToArray(), row, 1);
+            CreateSearchableCombo(container, "Cloak:", out cbCloakSelect, ItemDatabase.cloaks.Select(c => c.name).ToArray(), row, 2);
+
+            //++;
+            //container.Controls.Add(sectionHeader("Augmenters"), 0, row);
+            //container.SetColumnSpan(container.Controls[container.Controls.Count - 1], 3); // Span header across 3 columns
+
+            row++;
+            CreateSearchableCombo(container, "Augmenter 1:", out cbAug1Select, ItemDatabase.augmenters.Select(a => a.name).ToArray(), row, 0);
+            CreateSearchableCombo(container, "Augmenter 2:", out cbAug2Select, ItemDatabase.augmenters.Select(a => a.name).ToArray(), row, 1);
+            CreateSearchableCombo(container, "Augmenter 3:", out cbAug3Select, ItemDatabase.augmenters.Select(a => a.name).ToArray(), row, 2);
+
+            row++;
+            CreateSearchableCombo(container, "Augmenter 4:", out cbAug4Select, ItemDatabase.augmenters.Select(a => a.name).ToArray(), row, 0);
+
+            // Build button beside Augmenter 4 in column 1
+            btnBuildShip = new Button
+            {
+                Text = "Build Ship",
+                Width = 120,
+                Height = 30,
+                BackColor = Color.FromArgb(50, 50, 50),
+                ForeColor = Color.Lime,
+                FlatStyle = FlatStyle.Flat,
+                Margin = new Padding(0),
+                Anchor = AnchorStyles.Right
+            };
+            btnBuildShip.FlatAppearance.BorderColor = Color.Lime;
+            btnBuildShip.FlatAppearance.BorderSize = 1;
+            btnBuildShip.Click += ManualBuildButton_Click;
+
+            // Wrap in panel to position properly
+            Panel btnPanel = new Panel
+            {
+                Height = 32,
+                Dock = DockStyle.Fill,
+                Padding = new Padding(0, 0, 0, 0)
+            };
+            btnPanel.Controls.Add(btnBuildShip);
+            container.Controls.Add(btnPanel, 1, row); // 👉 Place it in col 1
+
+            // Initial disable
             cbAug2Select.Enabled = false;
             cbAug3Select.Enabled = false;
             cbAug4Select.Enabled = false;
 
-            // Update enabled state based on ship
             cbShipSelect.SelectedIndexChanged += (s, e) =>
             {
                 var shipName = cbShipSelect.SelectedItem?.ToString();
                 var ship = ItemDatabase.ships.FirstOrDefault(sh => sh.name == shipName);
                 if (ship != null)
                 {
-                    int slots = ship.augSlots; // <- adjust if your property is named differently
-
+                    int slots = ship.augSlots;
                     cbAug1Select.Enabled = slots >= 1;
                     cbAug2Select.Enabled = slots >= 2;
                     cbAug3Select.Enabled = slots >= 3;
@@ -372,213 +623,77 @@ namespace ssbot_6_cs
                 }
             };
 
-            // Build button
-            btnBuildShip = new Button()
+            manualPanel.Controls.Add(container);
+        }
+
+        private void CreateSearchableCombo(TableLayoutPanel table, string label, out ComboBox comboBox, string[] items, int row, int col)
+        {
+            Panel rowPanel = new Panel { Height = 32, Dock = DockStyle.Top };
+
+            Label lbl = new Label
             {
-                Text = "Build Ship",
-                Location = new Point(selectionX + 20, selectionY + 10),
+                Text = label,
                 Width = 120,
-                Height = 35,
-                BackColor = Color.FromArgb(50, 50, 50),
-                ForeColor = Color.Lime,
-                FlatStyle = FlatStyle.Flat
-            };
-            btnBuildShip.FlatAppearance.BorderColor = Color.Lime;
-            btnBuildShip.FlatAppearance.BorderSize = 1;
-
-            btnBuildShip.Click += (sender, e) =>
-            {
-                string shipName = cbShipSelect.SelectedItem?.ToString();
-                string weaponName = cbWeaponSelect.SelectedItem?.ToString();
-                string shieldName = cbShieldSelect.SelectedItem?.ToString();
-                string energyName = cbEnergySelect.SelectedItem?.ToString();
-                string engineName = cbEngineSelect.SelectedItem?.ToString();
-                string capacitorName = cbCapacitorSelect.SelectedItem?.ToString();
-                string chargerName = cbChargerSelect.SelectedItem?.ToString();
-                string radarName = cbRadarSelect.SelectedItem?.ToString();
-                string cloakName = cbCloakSelect.SelectedItem?.ToString();
-                string aug1 = cbAug1Select.SelectedItem?.ToString();
-                string aug2 = cbAug2Select.SelectedItem?.ToString();
-                string aug3 = cbAug3Select.SelectedItem?.ToString();
-                string aug4 = cbAug4Select.SelectedItem?.ToString();
-
-                // Lookup items
-                var ship = ItemDatabase.ships.FirstOrDefault(x => x.name == shipName);
-                var weapon = ItemDatabase.weapons.FirstOrDefault(x => x.name == weaponName);
-                var shield = ItemDatabase.shields.FirstOrDefault(x => x.name == shieldName);
-                var energy = ItemDatabase.energies.FirstOrDefault(x => x.name == energyName);
-                var engine = ItemDatabase.engines.FirstOrDefault(x => x.name == engineName);
-                var capacitor = ItemDatabase.capacitors.FirstOrDefault(x => x.name == capacitorName);
-                var charger = ItemDatabase.shieldchargers.FirstOrDefault(x => x.name == chargerName);
-                var radar = ItemDatabase.radars.FirstOrDefault(x => x.name == radarName);
-                var cloak = ItemDatabase.cloaks.FirstOrDefault(x => x.name == cloakName);
-                var aug1Item = ItemDatabase.augmenters.FirstOrDefault(x => x.name == aug1);
-                var aug2Item = ItemDatabase.augmenters.FirstOrDefault(x => x.name == aug2);
-                var aug3Item = ItemDatabase.augmenters.FirstOrDefault(x => x.name == aug3);
-                var aug4Item = ItemDatabase.augmenters.FirstOrDefault(x => x.name == aug4);
-
-                if (ship == null)
-                {
-                    MessageBox.Show("Please select a valid ship.");
-                    return;
-                }
-
-                // Build the planner and input weapon
-                ShipPlanner planner = new ShipPlanner();
-                if (weapon != null)
-                    planner.inputWeapons.Add(weapon);
-
-                planner.additionalDPSStat = (float)nudAdditionalDPSStat.Value;
-                planner.additionalElec = (float)nudAdditionalElec.Value;
-                planner.minElecRegen = (float)nudMinElecRegen.Value;
-                planner.minWeaponSustainability = (float)nudMinWeaponSustainability.Value;
-                planner.scoreValue_shield = (float)nudScoreShield.Value;
-                planner.scoreValue_shieldRegen = (float)nudScoreShieldRegen.Value;
-                planner.scoreValue_dps = (float)nudScoreDPS.Value;
-                planner.scoreValue_sustainableDps = (float)nudScoreSustainableDPS.Value;
-                planner.scoreValue_resist = (float)nudScoreResist.Value;
-                planner.scoreValue_elec = (float)nudScoreElec.Value;
-                planner.scoreValue_hostility = (float)nudScoreHostility.Value;
-                planner.scoreValue_energy = (float)nudScoreEnergy.Value;
-                planner.scoreValue_range = (float)nudScoreRange.Value;
-                planner.scoreValue_critChance = (float)nudScoreCritChance.Value;
-                planner.scoreValue_critDamage = (float)nudScoreCritDamage.Value;
-
-                // Create and fill the build
-                var build = new ShipPlanner.Build
-                {
-                    ship = ship,
-                    shield = shield,
-                    energy = energy,
-                    engine = engine,
-                    capacitor = capacitor,
-                    charger = charger,
-                    radar = radar,
-                    cloak = cloak,
-                    augmenter1 = aug1Item,
-                    augmenter2 = aug2Item,
-                    augmenter3 = aug3Item,
-                    augmenter4 = aug4Item
-                };
-
-                build.SumMultipliers();
-                build.CalculateStats(planner);
-                build.score = build.GetBuildScore(planner);
-
-                // Output results
-                outputBox.AppendText("=== Manual Build ===\r\n");
-                outputBox.AppendText($"Ship: {shipName ?? "None"}\r\n");
-                outputBox.AppendText($"Weapon: {weaponName ?? "None"}\r\n");
-                outputBox.AppendText($"Shield: {shieldName ?? "None"}\r\n");
-                outputBox.AppendText($"Energy: {energyName ?? "None"}\r\n");
-                outputBox.AppendText($"Engine: {engineName ?? "None"}\r\n");
-                outputBox.AppendText($"Capacitor: {capacitorName ?? "None"}\r\n");
-                outputBox.AppendText($"Charger: {chargerName ?? "None"}\r\n");
-                outputBox.AppendText($"Radar: {radarName ?? "None"}\r\n");
-                outputBox.AppendText($"Cloak: {cloakName ?? "None"}\r\n");
-                outputBox.AppendText($"Augmenter 1: {aug1 ?? "None"}\r\n");
-                outputBox.AppendText($"Augmenter 2: {aug2 ?? "None"}\r\n");
-                outputBox.AppendText($"Augmenter 3: {aug3 ?? "None"}\r\n");
-                outputBox.AppendText($"Augmenter 4: {aug4 ?? "None"}\r\n");
-
-                outputBox.AppendText($"\r\n== Calculated Stats ==\r\n");
-                outputBox.AppendText($"Shield: {build.stats.shield:F2}\r\n");
-                outputBox.AppendText($"Shield Regen: {build.stats.shieldRegen:F2}\r\n");
-                outputBox.AppendText($"Energy: {build.stats.energy:F2}\r\n");
-                outputBox.AppendText($"Energy Regen: {build.stats.energyRegen:F2}\r\n");
-                outputBox.AppendText($"Passive Drain: {build.stats.passiveEnergyDrain:F2}\r\n");
-                outputBox.AppendText($"DPS: {build.stats.dps:F2}\r\n");
-                outputBox.AppendText($"Sust. DPS: {build.stats.sustainableDps:F5}\r\n");
-                outputBox.AppendText($"Crit Chance: {build.stats.critChance:P2}\r\n");
-                outputBox.AppendText($"Crit Damage: {build.stats.critDamage:F2}\r\n");
-                outputBox.AppendText($"Hostility: {build.stats.hostility:F2}\r\n");
-                outputBox.AppendText($"Resistances: {build.stats.resistances:F2}\r\n");
-                outputBox.AppendText($"Score: {build.score:F2}\r\n\r\n");
+                Location = new Point(0, 6),
+                ForeColor = Color.White
             };
 
-            this.Controls.Add(btnBuildShip);
-
-
-        }
-
-
-
-
-
-
-
-        // Updated CreateTechRangeRow helper that accepts a left margin to position controls in the left column.
-        private void CreateTechRangeRow(string itemLabel, ref int rowY, out NumericUpDown minControl, out NumericUpDown maxControl, int leftMargin)
-        {
-            int labelX = leftMargin;
-            int minInputX = leftMargin + 180; // adjust relative to left margin
-            int maxInputX = leftMargin + 280;
-            int spacingY = 40;
-
-            Label lbl = new Label()
+            comboBox = new ComboBox
             {
-                Text = itemLabel,
-                Location = new Point(labelX, rowY),
-                ForeColor = Color.Cyan,
-                AutoSize = true
-            };
-            this.Controls.Add(lbl);
-
-            minControl = new NumericUpDown()
-            {
-                Minimum = 0,
-                Maximum = 99,
-                Value = 20,
-                Location = new Point(minInputX, rowY - 2),
-                Width = 60,
+                Width = 180,
+                Location = new Point(130, 2),
+                DropDownStyle = ComboBoxStyle.DropDown,
+                AutoCompleteMode = AutoCompleteMode.SuggestAppend,
+                AutoCompleteSource = AutoCompleteSource.ListItems,
                 BackColor = Color.FromArgb(40, 40, 40),
                 ForeColor = Color.White
             };
-            this.Controls.Add(minControl);
+            comboBox.Items.AddRange(items);
 
-            maxControl = new NumericUpDown()
-            {
-                Minimum = 0,
-                Maximum = 99,
-                Value = 99,
-                Location = new Point(maxInputX, rowY - 2),
-                Width = 60,
-                BackColor = Color.FromArgb(40, 40, 40),
-                ForeColor = Color.White
-            };
-            this.Controls.Add(maxControl);
-            rowY += spacingY;
+            rowPanel.Controls.Add(lbl);
+            rowPanel.Controls.Add(comboBox);
+
+            table.Controls.Add(rowPanel, col, row);
         }
-
-
-        private async void GenerateButton_Click(object sender, EventArgs e)
+        private void ManualBuildButton_Click(object sender, EventArgs e)
         {
-            // If scanning is running, user wants to abort.
-            if (currentScanningState == ScanningState.Running)
+            string shipName = cbShipSelect.SelectedItem?.ToString();
+            string weaponName = cbWeaponSelect.SelectedItem?.ToString();
+            string shieldName = cbShieldSelect.SelectedItem?.ToString();
+            string energyName = cbEnergySelect.SelectedItem?.ToString();
+            string engineName = cbEngineSelect.SelectedItem?.ToString();
+            string capacitorName = cbCapacitorSelect.SelectedItem?.ToString();
+            string chargerName = cbChargerSelect.SelectedItem?.ToString();
+            string radarName = cbRadarSelect.SelectedItem?.ToString();
+            string cloakName = cbCloakSelect.SelectedItem?.ToString();
+            string aug1 = cbAug1Select.SelectedItem?.ToString();
+            string aug2 = cbAug2Select.SelectedItem?.ToString();
+            string aug3 = cbAug3Select.SelectedItem?.ToString();
+            string aug4 = cbAug4Select.SelectedItem?.ToString();
+
+            // Lookup items
+            var ship = ItemDatabase.ships.FirstOrDefault(x => x.name == shipName);
+            var weapon = ItemDatabase.weapons.FirstOrDefault(x => x.name == weaponName);
+            var shield = ItemDatabase.shields.FirstOrDefault(x => x.name == shieldName);
+            var energy = ItemDatabase.energies.FirstOrDefault(x => x.name == energyName);
+            var engine = ItemDatabase.engines.FirstOrDefault(x => x.name == engineName);
+            var capacitor = ItemDatabase.capacitors.FirstOrDefault(x => x.name == capacitorName);
+            var charger = ItemDatabase.shieldchargers.FirstOrDefault(x => x.name == chargerName);
+            var radar = ItemDatabase.radars.FirstOrDefault(x => x.name == radarName);
+            var cloak = ItemDatabase.cloaks.FirstOrDefault(x => x.name == cloakName);
+            var aug1Item = ItemDatabase.augmenters.FirstOrDefault(x => x.name == aug1);
+            var aug2Item = ItemDatabase.augmenters.FirstOrDefault(x => x.name == aug2);
+            var aug3Item = ItemDatabase.augmenters.FirstOrDefault(x => x.name == aug3);
+            var aug4Item = ItemDatabase.augmenters.FirstOrDefault(x => x.name == aug4);
+
+            if (ship == null)
             {
-                // Signal cancellation and update state.
-                currentScanningState = ScanningState.Aborted;
-                cts.Cancel();
-                generateButton.Text = "Resume Scanning";
-                progressLabel.Text = "Progress: Scanning aborted.";
+                MessageBox.Show("Please select a valid ship.", "Ship Planner", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
-            // If scanning is aborted (or idle), then start a new scanning process.
-            if (currentScanningState == ScanningState.Aborted || currentScanningState == ScanningState.Idle)
-            {
-                // Create a new cancellation token source and update state.
-                cts = new CancellationTokenSource();
-                currentScanningState = ScanningState.Running;
-                generateButton.Text = "Abort Scanning";
-            }
 
-            outputBox.Text = "Generating builds... please wait...";
-            progressLabel.Text = "Progress: Starting build generation...";
-
-
-            // Create and initialize the planner using UI values.
-            // (Note: these fields come from the ShipPlanner SETUP region.)
-            ShipPlanner planner = new ShipPlanner
+            // Create planner
+            runningPlanner = new ShipPlanner
             {
                 minShipTech = (int)shipTechMin.Value,
                 maxShipTech = (int)shipTechMax.Value,
@@ -600,97 +715,270 @@ namespace ssbot_6_cs
                 additionalDPSStat = (float)nudAdditionalDPSStat.Value
             };
 
-            // Filter items using the tech ranges from the UI for every category.
-            // (For items other than ships and augmenters, we're now using the corresponding UI controls.)
-            planner.inputWeapons = ItemDatabase.weapons.Where(w => w.tech >= (int)weaponTechMin.Value && w.tech <= (int)weaponTechMax.Value).ToList();
-            planner.ships = ItemDatabase.ships.Where(s => s.tech >= (int)shipTechMin.Value && s.tech <= (int)shipTechMax.Value).ToList();
-            planner.augmenters = ItemDatabase.augmenters.Where(s => s.tech >= (int)augTechMin.Value && s.tech <= (int)augTechMax.Value).ToList();
-            planner.shields = ItemDatabase.shields.Where(s => s.tech >= (int)shieldTechMin.Value && s.tech <= (int)shieldTechMax.Value).ToList();
-            planner.energies = ItemDatabase.energies.Where(s => s.tech >= (int)energyTechMin.Value && s.tech <= (int)energyTechMax.Value).ToList();
-            planner.engines = ItemDatabase.engines.Where(s => s.tech >= (int)engineTechMin.Value && s.tech <= (int)engineTechMax.Value).ToList();
-            planner.capacitors = ItemDatabase.capacitors.Where(s => s.tech >= (int)capacitorTechMin.Value && s.tech <= (int)capacitorTechMax.Value).ToList();
-            planner.chargers = ItemDatabase.shieldchargers.Where(s => s.tech >= (int)chargerTechMin.Value && s.tech <= (int)chargerTechMax.Value).ToList();
-            planner.radars = ItemDatabase.radars.Where(s => s.tech >= (int)radarTechMin.Value && s.tech <= (int)radarTechMax.Value).ToList();
-            planner.cloaks = ItemDatabase.cloaks.Where(s => s.tech >= (int)cloakTechMin.Value && s.tech <= (int)cloakTechMax.Value).ToList();
+            if (weapon != null)
+                runningPlanner.inputWeapons.Add(weapon);
 
-            // (If you need to update the planner's internal filtering via UpdateViableItems,
-            // you might remove that call here since you already filtered using the UI values.)
-            // planner.UpdateViableItems();
+            // Create and score the build
+            var build = new ShipPlanner.Build
+            {
+                ship = ship,
+                shield = shield,
+                energy = energy,
+                engine = engine,
+                capacitor = capacitor,
+                charger = charger,
+                radar = radar,
+                cloak = cloak,
+                augmenter1 = aug1Item,
+                augmenter2 = aug2Item,
+                augmenter3 = aug3Item,
+                augmenter4 = aug4Item
+            };
 
-            var summary = $@"
-Filtered Item Counts:
----------------------
-Weapons:     {planner.inputWeapons.Count}
-Ships:       {planner.ships.Count}
-Shields:     {planner.shields.Count}
-Energies:    {planner.energies.Count}
-Engines:     {planner.engines.Count}
-Capacitors:  {planner.capacitors.Count}
-Chargers:    {planner.chargers.Count}
-Radars:      {planner.radars.Count}
-Cloaks:      {planner.cloaks.Count}
-Augmenters:  {planner.augmenters.Count}
-";
+            build.SumMultipliers();
+            build.CalculateStats(runningPlanner);
+            build.score = build.GetBuildScore(runningPlanner);
 
-            long possibleBuilds = planner.GetPossibleCombinations();
-            summary += $"\nTotal Possible Build Combinations: {possibleBuilds:N0}";
-            outputBox.Text = summary;
+            // Display output
+            outputBox.SelectionColor = Color.Cyan;
+            outputBox.AppendText("=== Manual Build ===\r\n");
+
+            void Add(string label, string value, Color? color = null)
+            {
+                outputBox.SelectionColor = Color.White;
+                outputBox.AppendText($"{label}: ");
+                outputBox.SelectionColor = color ?? Color.Lime;
+                outputBox.AppendText($"{value}\r\n");
+            }
+
+            Add("Ship", shipName);
+            Add("Weapon", weaponName);
+            Add("Shield", shieldName);
+            Add("Energy", energyName);
+            Add("Engine", engineName);
+            Add("Capacitor", capacitorName);
+            Add("Charger", chargerName);
+            Add("Radar", radarName);
+            Add("Cloak", cloakName);
+            Add("Augmenter 1", aug1);
+            Add("Augmenter 2", aug2);
+            Add("Augmenter 3", aug3);
+            Add("Augmenter 4", aug4);
+
+            outputBox.AppendText("\r\n");
+            outputBox.SelectionColor = Color.Cyan;
+            outputBox.AppendText("== Calculated Stats ==\r\n");
+
+            Color GetColor(double val, double mid = 50, double high = 100)
+            {
+                if (val >= high) return Color.LimeGreen;
+                if (val >= mid) return Color.Yellow;
+                return Color.OrangeRed;
+            }
+
+            Add("Shield", build.stats.shield.ToString("F2"), GetColor(build.stats.shield));
+            Add("Shield Regen", build.stats.shieldRegen.ToString("F2"), GetColor(build.stats.shieldRegen));
+            Add("Energy", build.stats.energy.ToString("F2"), GetColor(build.stats.energy));
+            Add("Energy Regen", build.stats.energyRegen.ToString("F2"), GetColor(build.stats.energyRegen));
+            Add("Passive Drain", build.stats.passiveEnergyDrain.ToString("F2"), Color.LightGray);
+            Add("DPS", build.stats.dps.ToString("F2"), GetColor(build.stats.dps, 500, 1000));
+            Add("Sust. DPS", build.stats.sustainableDps.ToString("F5"), GetColor(build.stats.sustainableDps, 400, 800));
+            Add("Crit Chance", build.stats.critChance.ToString("P2"), GetColor(build.stats.critChance * 100, 10, 20));
+            Add("Crit Damage", build.stats.critDamage.ToString("F2"), GetColor(build.stats.critDamage, 1.5, 2.5));
+            Add("Hostility", build.stats.hostility.ToString("F2"));
+            Add("Resistances", build.stats.resistances.ToString("F2"), GetColor(build.stats.resistances, 30, 50));
+            Add("Score", build.score.ToString("F2"), Color.Gold);
+
+            outputBox.AppendText("\r\n");
+        }
+
+        private async void GenerateButton_Click(object sender, EventArgs e)
+        {
+            if (currentScanningState == ScanningState.Running)
+            {
+                runningPlanner?.Cancel();
+                currentScanningState = ScanningState.Aborted;
+                btnGenerate.Text = "Generate Builds";
+                progressLabel.Text = "Progress: Scanning aborted.";
+                return;
+            }
+
+            outputBox.Text = "Generating builds... please wait...";
+            progressLabel.Text = "Progress: Starting build generation...";
+
+            currentScanningState = ScanningState.Running;
+            btnGenerate.Text = "Abort Scanning";
+
+            runningPlanner = new ShipPlanner
+            {
+                minShipTech = (int)shipTechMin.Value,
+                maxShipTech = (int)shipTechMax.Value,
+                minAugTech = (int)augTechMin.Value,
+                scoreValue_shield = (float)nudScoreShield.Value,
+                scoreValue_shieldRegen = (float)nudScoreShieldRegen.Value,
+                scoreValue_dps = (float)nudScoreDPS.Value,
+                scoreValue_sustainableDps = (float)nudScoreSustainableDPS.Value,
+                scoreValue_resist = (float)nudScoreResist.Value,
+                scoreValue_elec = (float)nudScoreElec.Value,
+                scoreValue_hostility = (float)nudScoreHostility.Value,
+                scoreValue_energy = (float)nudScoreEnergy.Value,
+                scoreValue_range = (float)nudScoreRange.Value,
+                scoreValue_critChance = (float)nudScoreCritChance.Value,
+                scoreValue_critDamage = (float)nudScoreCritDamage.Value,
+                minWeaponSustainability = (float)nudMinWeaponSustainability.Value,
+                minElecRegen = (float)nudMinElecRegen.Value,
+                additionalElec = (float)nudAdditionalElec.Value,
+                additionalDPSStat = (float)nudAdditionalDPSStat.Value
+            };
+
+            runningPlanner.inputWeapons = ItemDatabase.weapons.Where(w => w.tech >= (int)weaponTechMin.Value && w.tech <= (int)weaponTechMax.Value).ToList();
+            runningPlanner.ships = ItemDatabase.ships.Where(s => s.tech >= (int)shipTechMin.Value && s.tech <= (int)shipTechMax.Value).ToList();
+            runningPlanner.augmenters = ItemDatabase.augmenters.Where(s => s.tech >= (int)augTechMin.Value && s.tech <= (int)augTechMax.Value).ToList();
+            runningPlanner.shields = ItemDatabase.shields.Where(s => s.tech >= (int)shieldTechMin.Value && s.tech <= (int)shieldTechMax.Value).ToList();
+            runningPlanner.energies = ItemDatabase.energies.Where(s => s.tech >= (int)energyTechMin.Value && s.tech <= (int)energyTechMax.Value).ToList();
+            runningPlanner.engines = ItemDatabase.engines.Where(s => s.tech >= (int)engineTechMin.Value && s.tech <= (int)engineTechMax.Value).ToList();
+            runningPlanner.capacitors = ItemDatabase.capacitors.Where(s => s.tech >= (int)capacitorTechMin.Value && s.tech <= (int)capacitorTechMax.Value).ToList();
+            runningPlanner.chargers = ItemDatabase.shieldchargers.Where(s => s.tech >= (int)chargerTechMin.Value && s.tech <= (int)chargerTechMax.Value).ToList();
+            runningPlanner.radars = ItemDatabase.radars.Where(s => s.tech >= (int)radarTechMin.Value && s.tech <= (int)radarTechMax.Value).ToList();
+            runningPlanner.cloaks = ItemDatabase.cloaks.Where(s => s.tech >= (int)cloakTechMin.Value && s.tech <= (int)cloakTechMax.Value).ToList();
+
+            long possibleBuilds = runningPlanner.GetPossibleCombinations();
+            outputBox.Clear();
+
+            void WriteStatLine(string label, string value, Color labelColor, Color valueColor)
+            {
+                outputBox.SelectionColor = labelColor;
+                outputBox.AppendText(label);
+                outputBox.SelectionColor = valueColor;
+                outputBox.AppendText(value + "\r\n");
+            }
+
+            outputBox.SelectionColor = Color.DeepSkyBlue;
+            outputBox.AppendText("Filtered Item Counts:\r\n");
+            outputBox.SelectionColor = Color.Gray;
+            outputBox.AppendText("---------------------\r\n");
+
+            WriteStatLine("Weapons:     ", $"{runningPlanner.inputWeapons.Count}", Color.White, Color.Lime);
+            WriteStatLine("Ships:       ", $"{runningPlanner.ships.Count}", Color.White, Color.Lime);
+            WriteStatLine("Shields:     ", $"{runningPlanner.shields.Count}", Color.White, Color.Lime);
+            WriteStatLine("Energies:    ", $"{runningPlanner.energies.Count}", Color.White, Color.Lime);
+            WriteStatLine("Engines:     ", $"{runningPlanner.engines.Count}", Color.White, Color.Lime);
+            WriteStatLine("Capacitors:  ", $"{runningPlanner.capacitors.Count}", Color.White, Color.Lime);
+            WriteStatLine("Chargers:    ", $"{runningPlanner.chargers.Count}", Color.White, Color.Lime);
+            WriteStatLine("Radars:      ", $"{runningPlanner.radars.Count}", Color.White, Color.Lime);
+            WriteStatLine("Cloaks:      ", $"{runningPlanner.cloaks.Count}", Color.White, Color.Lime);
+            WriteStatLine("Augmenters:  ", $"{runningPlanner.augmenters.Count}", Color.White, Color.Lime);
+
+            outputBox.AppendText("\r\n");
+
+            WriteStatLine("Total Possible Build Combinations: ",
+                           $"{possibleBuilds:N0}",
+                           Color.Gold, Color.Yellow);
 
             if (possibleBuilds == 0)
             {
                 outputBox.Text = "No possible builds found. Check your tech level filters.";
                 progressLabel.Text = "Progress: Build generation aborted.";
                 currentScanningState = ScanningState.Idle;
-                generateButton.Text = "Generate Builds";
+                btnGenerate.Text = "Generate Builds";
                 return;
             }
 
-            // Setup progress reporter
-            int totalGenerations = 1000; // Should match the value used in your GA
-            var progressIndicator = new Progress<int>(gen =>
+            var progressIndicator = new Progress<ShipPlanner.GAProgressInfo>(info =>
             {
-                progressLabel.Text = $"Progress: {gen}/{totalGenerations} ({(gen / (float)totalGenerations) * 100:F1}%)";
+                progressLabel.Text = $"Progress: {info.CurrentGeneration}/{info.TotalGenerations} " +
+                                     $"({(info.CurrentGeneration / (float)info.TotalGenerations) * 100:F1}%). " +
+                                     $"Last improvement: {info.IterationsSinceLastImprovement} iterations, " +
+                                     $"{info.SecondsSinceLastImprovement:F1} sec ago. " +
+                                     $"Improvements in window: {info.ImprovementsInWindow}.";
             });
-
-            // Pass the progressIndicator to your genetic build generation
-            var task = planner.GetBestBuildsGenetic(planner, 5, progressIndicator);
 
             try
             {
-                var bestBuilds = await task;
+                var bestBuilds = await runningPlanner.GetBestBuildsGenetic(runningPlanner, 5, progressIndicator);
 
-                if (cts.Token.IsCancellationRequested)
+                if (currentScanningState == ScanningState.Aborted)
                 {
                     progressLabel.Text = "Progress: Scanning aborted.";
                     return;
                 }
 
-                currentScanningState = ScanningState.Idle;
-                generateButton.Text = "Generate Builds";
-
                 if (bestBuilds.Count == 0)
                 {
                     outputBox.Text = "No builds found.";
                     progressLabel.Text = "Progress: No builds found.";
-                    return;
                 }
-
-                for (int i = 0; i < bestBuilds.Count; i++)
+                else
                 {
-                    bestBuilds[i].SaveToFile(planner, $"Build_{i + 1}");
-                }
+                    for (int i = 0; i < bestBuilds.Count; i++)
+                    {
+                        bestBuilds[i].SaveToFile(runningPlanner, $"Build_{i + 1}");
+                    }
 
-                outputBox.Text = string.Join("\r\n\r\n", bestBuilds.Select(b => FormatBuild(b)));
-                progressLabel.Text = "Progress: Build generation complete.";
-            }
-            catch (OperationCanceledException)
-            {
-                progressLabel.Text = "Progress: Scanning cancelled.";
+                    outputBox.Clear();
+
+                    foreach (var build in bestBuilds)
+                    {
+                        outputBox.SelectionColor = Color.Cyan;
+                        outputBox.AppendText("=== Generated Build ===\r\n");
+
+                        void Add(string label, string value, Color? color = null)
+                        {
+                            outputBox.SelectionColor = Color.White;
+                            outputBox.AppendText($"{label}: ");
+                            outputBox.SelectionColor = color ?? Color.Lime;
+                            outputBox.AppendText($"{value}\r\n");
+                        }
+
+                        Color GetColor(double val, double mid = 50, double high = 100)
+                        {
+                            if (val >= high) return Color.LimeGreen;
+                            if (val >= mid) return Color.Yellow;
+                            return Color.OrangeRed;
+                        }
+
+                        Add("Ship", build.ship?.name);
+                        Add("Shield", build.shield?.name);
+                        Add("Energy", build.energy?.name);
+                        Add("Engine", build.engine?.name);
+                        Add("Capacitor", build.capacitor?.name);
+                        Add("Charger", build.charger?.name);
+                        Add("Radar", build.radar?.name);
+                        Add("Cloak", build.cloak?.name);
+                        Add("Augmenters", string.Join(", ", new[] {
+        build.augmenter1?.name,
+        build.augmenter2?.name,
+        build.augmenter3?.name,
+        build.augmenter4?.name
+    }.Where(a => !string.IsNullOrEmpty(a))));
+
+                        outputBox.AppendText("\r\n");
+                        outputBox.SelectionColor = Color.Cyan;
+                        outputBox.AppendText("== Calculated Stats ==\r\n");
+
+                        Add("Score", build.score.ToString("F2"), Color.Gold);
+                        Add("DPS", build.stats.dps.ToString("F2"), GetColor(build.stats.dps, 500, 1000));
+                        Add("Sustainable DPS", build.stats.sustainableDps.ToString("F2"), GetColor(build.stats.sustainableDps, 400, 800));
+                        Add("Shield", build.stats.shield.ToString("F2"), GetColor(build.stats.shield));
+                        Add("Energy", build.stats.energy.ToString("F2"), GetColor(build.stats.energy));
+                        Add("Shield Regen", build.stats.shieldRegen.ToString("F2"), GetColor(build.stats.shieldRegen));
+                        Add("Energy Regen", build.stats.energyRegen.ToString("F2"), GetColor(build.stats.energyRegen));
+
+                        outputBox.AppendText("\r\n\r\n");
+                    }
+                    progressLabel.Text = "Progress: Build generation complete.";
+                }
             }
             catch (Exception ex)
             {
                 outputBox.Text = "Error: " + ex.Message;
                 progressLabel.Text = "Progress: Error encountered.";
+            }
+            finally
+            {
+                currentScanningState = ScanningState.Idle;
+                btnGenerate.Text = "Generate Builds";
+                runningPlanner = null;
             }
         }
 
@@ -720,5 +1008,46 @@ Energy: {build.stats.energy:F2}
 Shield Regen: {build.stats.shieldRegen:F2}
 Energy Regen: {build.stats.energyRegen:F2}";
         }
+    }
+
+    public class ShipPlannerPreset
+    {
+        public int MinShipTech { get; set; }
+        public int MaxShipTech { get; set; }
+        public int MinAugTech { get; set; }
+        public int MaxAugTech { get; set; }
+        public int MinWeaponTech { get; set; }
+        public int MaxWeaponTech { get; set; }
+        public int MinShieldTech { get; set; }
+        public int MaxShieldTech { get; set; }
+        public int MinEnergyTech { get; set; }
+        public int MaxEnergyTech { get; set; }
+        public int MinEngineTech { get; set; }
+        public int MaxEngineTech { get; set; }
+        public int MinCapacitorTech { get; set; }
+        public int MaxCapacitorTech { get; set; }
+        public int MinChargerTech { get; set; }
+        public int MaxChargerTech { get; set; }
+        public int MinRadarTech { get; set; }
+        public int MaxRadarTech { get; set; }
+        public int MinCloakTech { get; set; }
+        public int MaxCloakTech { get; set; }
+
+        public float ScoreValue_Shield { get; set; }
+        public float ScoreValue_ShieldRegen { get; set; }
+        public float ScoreValue_Dps { get; set; }
+        public float ScoreValue_SustainableDps { get; set; }
+        public float ScoreValue_Resist { get; set; }
+        public float ScoreValue_Elec { get; set; }
+        public float ScoreValue_Hostility { get; set; }
+        public float ScoreValue_Energy { get; set; }
+        public float ScoreValue_Range { get; set; }
+        public float ScoreValue_CritChance { get; set; }
+        public float ScoreValue_CritDamage { get; set; }
+
+        public float MinWeaponSustainability { get; set; }
+        public float MinElecRegen { get; set; }
+        public float AdditionalElec { get; set; }
+        public float AdditionalDpsStat { get; set; }
     }
 }

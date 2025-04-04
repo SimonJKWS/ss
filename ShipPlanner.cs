@@ -455,7 +455,7 @@ namespace ssbot_6_cs {
         }
         */
         #endregion
-        public async Task<List<Build>> GetBestBuildsGenetic(ShipPlanner plannerSettings, int limit, IProgress<int> progress)
+        public async Task<List<Build>> GetBestBuildsGenetic(ShipPlanner plannerSettings, int limit, IProgress<GAProgressInfo> progress)
         {
             cancel = false;
             bool allZero = true;
@@ -489,17 +489,17 @@ namespace ssbot_6_cs {
             arrays[10] = augmenters.ToArray();
             arrays[11] = augmenters.ToArray();
             ga = new BuildGeneticAlgorithm(arrays, this);
-            ga.PopulationSize = 1000;
-            ga.Generations = 1000;
-            ga.CrossoverRate = 0.7f;
-            ga.MutationRate = 0.1f;
+            ga.PopulationSize = 5000;
+            ga.Generations = 5000;
+            ga.CrossoverRate = 0.9f;
+            ga.MutationRate = 0.04f;
 
 
             List<Build> ret = await ga.Run(limit, progress);
             Program.Log($"GetBestBuildGenetic() finished, total evaluated: {ga.currentGeneration} generations");
             return ret;
         }
-        
+
         public float GetIterationSpeed() {
             long now = DateTimeOffset.Now.ToUnixTimeMilliseconds();
             long elapsed = now - startTimestamp;
@@ -577,6 +577,17 @@ namespace ssbot_6_cs {
             }
         }
 
+        
+        public class GAProgressInfo
+        {
+            public int CurrentGeneration { get; set; }
+            public int TotalGenerations { get; set; }
+            public int LastImprovementGeneration { get; set; }
+            public double SecondsSinceLastImprovement { get; set; }
+            public int IterationsSinceLastImprovement { get; set; }
+            public int ImprovementsInWindow { get; set; }
+        }
+
         public class BuildGeneticAlgorithm {
             private readonly object[][] _arrays;
             private readonly ShipPlanner _planner;
@@ -589,6 +600,11 @@ namespace ssbot_6_cs {
             public float MutationRate { get; set; } = 0.1f;
 
             public int currentGeneration { get; private set; }
+            public int LastImprovementGeneration { get; private set; } = 0;
+            public long LastImprovementTimestamp { get; private set; } = 0;
+            private Queue<int> improvementGenerations = new Queue<int>();
+            private int windowSize = 50;
+            public int ImprovementsInWindow { get; private set; } = 0;
 
             public BuildGeneticAlgorithm(object[][] arrays, ShipPlanner planner) {
                 _arrays = arrays;
@@ -717,7 +733,7 @@ namespace ssbot_6_cs {
             }
 
 
-            public async Task<List<Build>> Run(int builds, IProgress<int> progress)
+            public async Task<List<Build>> Run(int limit, IProgress<GAProgressInfo> progress)
             {
                 List<Candidate> population = InitializePopulation();
                 Candidate bestCandidate = population.OrderByDescending(c => c.Fitness).First();
@@ -761,8 +777,30 @@ namespace ssbot_6_cs {
                     if (genBest.Fitness > bestCandidate.Fitness)
                     {
                         bestCandidate = genBest;
+                        LastImprovementGeneration = currentGeneration;
+                        LastImprovementTimestamp = DateTimeOffset.Now.ToUnixTimeMilliseconds();
+                        improvementGenerations.Enqueue(currentGeneration);
                     }
-                    progress?.Report(currentGeneration);
+
+                    // Remove improvements older than the sliding window (e.g. last 50 generations)
+                    while (improvementGenerations.Count > 0 && improvementGenerations.Peek() <= currentGeneration - windowSize)
+                    {
+                        improvementGenerations.Dequeue();
+                    }
+                    ImprovementsInWindow = improvementGenerations.Count;
+
+                    // Create a GAProgressInfo instance to report detailed progress
+                    var info = new GAProgressInfo
+                    {
+                        CurrentGeneration = currentGeneration,
+                        TotalGenerations = Generations,
+                        LastImprovementGeneration = LastImprovementGeneration,
+                        IterationsSinceLastImprovement = currentGeneration - LastImprovementGeneration,
+                        SecondsSinceLastImprovement = (DateTimeOffset.Now.ToUnixTimeMilliseconds() - LastImprovementTimestamp) / 1000.0,
+                        ImprovementsInWindow = ImprovementsInWindow
+                    };
+                    progress?.Report(info);
+
                     await Task.Delay(10);
                 }
 
@@ -797,7 +835,7 @@ namespace ssbot_6_cs {
                 AddCandidate(ref ret, bestCandidate);
                 foreach (var candidate in population) {
                     AddCandidate(ref ret, candidate);
-                    if (ret.Count >= builds) break;
+                    if (ret.Count >= limit) break;
                 }
 
                 return ret;

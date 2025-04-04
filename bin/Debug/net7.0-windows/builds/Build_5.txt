@@ -1,3816 +1,4296 @@
 === Scores 
-Shield score: 22585200
-Shield regen score: 1393.0502
-DPS score: 34.815468
-Sustainable DPS score: 1.1092789
+Shield score: 641190.06
+Shield regen score: 652.6
+DPS score: 62.84793
+Sustainable DPS score: 1.0656532
 Resistances score: 0
-Energy regen score: 378.73547
+Energy regen score: 484.26843
 === Weapons 
+Weapon: Capital Light of Peace
+DPE: 1.308892
+DPS: 4.8288083
+Crit DPS: 1.2796342
+Sustainable DPS: 0.008567133
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: Faranji Gatling Laser X
+DPE: 2.8045268
+DPS: 6.7500954
+Crit DPS: 1.788775
+Sustainable DPS: 0.09194929
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: Levasseur's Large Pulse
+DPE: 2.2620413
+DPS: 32.673332
+Crit DPS: 8.658432
+Sustainable DPS: 0.03003309
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: MagCannon VIII
+DPE: 2.193672
+DPS: 7.7511206
+Crit DPS: 2.0540466
+Sustainable DPS: 0.012687004
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: MagCannon VIII+
+DPE: 2.2961001
+DPS: 7.726705
+Crit DPS: 2.047577
+Sustainable DPS: 0.012044803
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: More Molten Copper
+DPE: 2.5135684
+DPS: 12.1017
+Crit DPS: 3.2069502
+Sustainable DPS: 0.022714235
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: Morgan's Explosive Pulse
+DPE: 0.8486458
+DPS: 14.737273
+Crit DPS: 3.9053774
+Sustainable DPS: 0.01126746
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: Omega Beam
+DPE: 2.8063161
+DPS: 9.503245
+Crit DPS: 2.5183597
+Sustainable DPS: 0.014444824
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: Reaver Laser
+DPE: 1.6821347
+DPS: 13.050001
+Crit DPS: 3.45825
+Sustainable DPS: 0.015990388
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: Super Duper Ice Sludger
+DPE: 1.6111112
+DPS: 10.556
+Crit DPS: 2.79734
+Sustainable DPS: 0.05823618
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: Unt Faranji Gatling X
+DPE: 2.24274
+DPS: 7.105
+Crit DPS: 1.8828249
+Sustainable DPS: 0.04796889
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: Bule Blaster 4
+DPE: 2.292387
+DPS: 26.024424
+Crit DPS: 6.896471
+Sustainable DPS: 0.030435989
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: Damaged Nemesis Pulse Cannon
+DPE: 2.037276
+DPS: 20.68976
+Crit DPS: 5.482786
+Sustainable DPS: 0.011782495
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: Golagoay Vazaha Big Pulse
+DPE: 2.5468764
+DPS: 25.686266
+Crit DPS: 6.80686
+Sustainable DPS: 0.040915962
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: Venusian Jackhammer
+DPE: 3.1840897
+DPS: 83.945335
+Crit DPS: 22.245514
+Sustainable DPS: 1.2788224
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: Venusian MagCannon
+DPE: 1.7789551
+DPS: 8.521109
+Crit DPS: 2.2580938
+Sustainable DPS: 0.0037336724
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: Venusian Pulse Gun
+DPE: 2.547165
+DPS: 12.23365
+Crit DPS: 3.2419167
+Sustainable DPS: 0.023017833
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: Venusian Ray
+DPE: 2.092817
+DPS: 13.852057
+Crit DPS: 3.6707954
+Sustainable DPS: 0.024701461
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: Zazatamzu Katur
+DPE: 1.8838584
+DPS: 12.796457
+Crit DPS: 3.3910608
+Sustainable DPS: 0.022235123
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
 Weapon: Anise Energy Rocket
-DPE: 0.48475033
-DPS: 9.524242
-Crit DPS: 6.024082
-Sustainable DPS: 0.022214955
+DPE: 0.87024236
+DPS: 20.51794
+Crit DPS: 5.437254
+Sustainable DPS: 0.0115541965
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Brutal Thorax
-DPE: 1.867057
-DPS: 17.94375
-Crit DPS: 11.349421
-Sustainable DPS: 0.029712332
+DPE: 3.3518116
+DPS: 38.655964
+Crit DPS: 10.24383
+Sustainable DPS: 0.015453644
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Bule Abadi Blaster
-DPE: 1.4362177
-DPS: 10.464999
-Crit DPS: 6.6191106
-Sustainable DPS: 0.0796403
+DPE: 2.5783527
+DPS: 22.5446
+Crit DPS: 5.9743195
+Sustainable DPS: 0.04142164
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Bule Blackhole Generator
-DPE: 0.035897434
-DPS: 0.16
-Crit DPS: 0.10119998
-Sustainable DPS: 0.001462455
+DPE: 0.064444445
+DPS: 0.34468573
+Crit DPS: 0.091341704
+Sustainable DPS: 0.0007606359
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Dark Fist
-DPE: 0.8750682
-DPS: 12.75909
-Crit DPS: 8.070124
-Sustainable DPS: 0.010025574
+DPE: 1.5709559
+DPS: 27.486729
+Crit DPS: 7.283983
+Sustainable DPS: 0.005214391
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Greminvoker
-DPE: 1.387632
-DPS: 0.805
-Crit DPS: 0.5091624
-Sustainable DPS: 0.04328222
+DPE: 2.4911299
+DPS: 1.7342
+Crit DPS: 0.45956302
+Sustainable DPS: 0.02251147
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Hephaestus' Blazing Mallet
-DPE: 1.18485
-DPS: 6.06
-Crit DPS: 3.8329492
-Sustainable DPS: 0.048270576
+DPE: 2.127088
+DPS: 13.054972
+Crit DPS: 3.459567
+Sustainable DPS: 0.025105957
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Hephaestus' Flashing Mallet
-DPE: 1.18485
-DPS: 6.06
-Crit DPS: 3.8329492
-Sustainable DPS: 0.048270576
+DPE: 2.127088
+DPS: 13.054972
+Crit DPS: 3.459567
+Sustainable DPS: 0.025105957
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Ice Laser
-DPE: 1.0775208
-DPS: 12.016666
-Crit DPS: 7.60054
-Sustainable DPS: 0.12193891
+DPE: 1.9344066
+DPS: 25.887335
+Crit DPS: 6.8601437
+Sustainable DPS: 0.06342152
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Kalos Anthos Pulse Cannon
-DPE: 1.4358974
-DPS: 9.66
-Crit DPS: 6.1099486
-Sustainable DPS: 0.07962255
+DPE: 2.577778
+DPS: 20.8104
+Crit DPS: 5.5147552
+Sustainable DPS: 0.041412394
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Lion V1 Bomb
-DPE: 1.8674524
-DPS: 40.286842
-Crit DPS: 25.481422
-Sustainable DPS: 0.25816506
+DPE: 3.3525217
+DPS: 86.78937
+Crit DPS: 22.99918
+Sustainable DPS: 0.13427395
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Lion V2 Rocket
-DPE: 0.93333334
-DPS: 14.386029
-Crit DPS: 9.099161
-Sustainable DPS: 0.0100733545
+DPE: 1.6755557
+DPS: 30.991617
+Crit DPS: 8.212778
+Sustainable DPS: 0.0052392418
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Lion V3 Rocket
-DPE: 0.5715822
-DPS: 9.069118
-Crit DPS: 5.7362156
-Sustainable DPS: 0.0061690174
+DPE: 1.0261261
+DPS: 19.53747
+Crit DPS: 5.177429
+Sustainable DPS: 0.003208561
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Mad Thorax
-DPE: 2.3348417
-DPS: 12.04
-Crit DPS: 7.6152983
-Sustainable DPS: 0.05754235
+DPE: 4.191597
+DPS: 25.9376
+Crit DPS: 6.8734627
+Sustainable DPS: 0.029928284
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Mercurian Disentegrator
-DPE: 1.5807468
-DPS: 58.566666
-Crit DPS: 37.04341
-Sustainable DPS: 2.1913667
+DPE: 2.837817
+DPS: 126.169334
+Crit DPS: 33.434875
+Sustainable DPS: 1.1397493
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Mercurian Emission
-DPE: 1.1849153
-DPS: 7.1099997
-Crit DPS: 4.497074
-Sustainable DPS: 0.048273236
+DPE: 2.1272054
+DPS: 15.316972
+Crit DPS: 4.058997
+Sustainable DPS: 0.02510734
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Mercurian MagCannon
-DPE: 1.00554
-DPS: 4.942168
-Crit DPS: 3.1259208
-Sustainable DPS: 0.0072844764
+DPE: 1.8051839
+DPS: 10.646843
+Crit DPS: 2.821413
+Sustainable DPS: 0.003788721
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Mercurian Pulse Gun
-DPE: 1.2926192
-DPS: 14.084848
-Crit DPS: 8.908665
-Sustainable DPS: 0.05923766
+DPE: 2.3205593
+DPS: 30.342789
+Crit DPS: 8.040838
+Sustainable DPS: 0.030810034
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Midas Touch
-DPE: 1.9253702
-DPS: 18.07361
-Crit DPS: 11.431557
-Sustainable DPS: 0.074142024
+DPE: 3.4564981
+DPS: 38.93572
+Crit DPS: 10.317965
+Sustainable DPS: 0.03856192
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Nemesis Heavy Pulse Cannon
-DPE: 1.005257
-DPS: 16.3975
-Crit DPS: 10.371416
-Sustainable DPS: 0.013935731
+DPE: 1.8046756
+DPS: 35.3249
+Crit DPS: 9.361099
+Sustainable DPS: 0.007248099
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Nemesis Pulse Cannon
-DPE: 1.1488914
-DPS: 11.13
-Crit DPS: 7.039724
-Sustainable DPS: 0.022934759
+DPE: 2.0625336
+DPS: 23.9772
+Crit DPS: 6.353958
+Sustainable DPS: 0.011928573
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Panther Paws
-DPE: 1.5798494
-DPS: 17.45
-Crit DPS: 11.037123
-Sustainable DPS: 0.40226734
+DPE: 2.836206
+DPS: 37.592285
+Crit DPS: 9.961954
+Sustainable DPS: 0.20922282
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Primal Lion V2 Rocket
-DPE: 0.93347126
-DPS: 15.333089
-Crit DPS: 9.698177
-Sustainable DPS: 0.010074844
+DPE: 1.6758033
+DPS: 33.031853
+Crit DPS: 8.753441
+Sustainable DPS: 0.0052400157
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Primal Panther Paws
-DPE: 1.5804033
-DPS: 18.975
-Crit DPS: 12.001685
-Sustainable DPS: 0.40240842
+DPE: 2.8372004
+DPS: 40.87757
+Crit DPS: 10.832556
+Sustainable DPS: 0.2092962
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Ruination Pulse Cannon
-DPE: 1.1489987
-DPS: 13.567105
-Crit DPS: 8.581192
-Sustainable DPS: 0.039710704
+DPE: 2.0627265
+DPS: 29.22742
+Crit DPS: 7.745266
+Sustainable DPS: 0.020653889
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Shorted Zeus Bolt
-DPE: 1.6153847
-DPS: 7.02
-Crit DPS: 4.4401493
-Sustainable DPS: 0.06581049
+DPE: 2.9
+DPS: 15.123086
+Crit DPS: 4.007618
+Sustainable DPS: 0.034228623
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Smashing Tusks
-DPE: 1.4358974
-DPS: 36.225
-Crit DPS: 22.912308
-Sustainable DPS: 1.1196922
+DPE: 2.577778
+DPS: 78.039
+Crit DPS: 20.680336
+Sustainable DPS: 0.58236194
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Solarblast Pulse Cannon
-DPE: 1.4050548
-DPS: 11.48
-Crit DPS: 7.2610984
-Sustainable DPS: 0.077912286
+DPE: 2.522408
+DPS: 24.7312
+Crit DPS: 6.553768
+Sustainable DPS: 0.040522877
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Solarlance Pulse Cannon
-DPE: 0.9827805
-DPS: 14.139999
-Crit DPS: 8.943548
-Sustainable DPS: 0.013624144
+DPE: 1.7643251
+DPS: 30.4616
+Crit DPS: 8.072323
+Sustainable DPS: 0.007086038
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Stygian Fist
-DPE: 0.7000404
-DPS: 19.02229
-Crit DPS: 12.031595
-Sustainable DPS: 0.005071332
+DPE: 1.2567393
+DPS: 40.979446
+Crit DPS: 10.859552
+Sustainable DPS: 0.0026376452
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Titan Laser
-DPE: 1.1849154
-DPS: 4.74
-Crit DPS: 2.9980493
-Sustainable DPS: 0.048273236
+DPE: 2.1272054
+DPS: 10.211315
+Crit DPS: 2.7059984
+Sustainable DPS: 0.025107345
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Titan Laser+
-DPE: 1.2424113
-DPS: 4.739782
-Crit DPS: 2.9979115
-Sustainable DPS: 0.04603503
+DPE: 2.2304242
+DPS: 10.210844
+Crit DPS: 2.7058735
+Sustainable DPS: 0.023943225
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Titan Laser+2
-DPE: 1.3024069
-DPS: 4.7363634
-Crit DPS: 2.9957492
-Sustainable DPS: 0.043851092
+DPE: 2.3381307
+DPS: 10.20348
+Crit DPS: 2.7039218
+Sustainable DPS: 0.022807341
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Titan MagCannon
-DPE: 1.0051281
-DPS: 4.822222
-Crit DPS: 3.050055
-Sustainable DPS: 0.0126385
+DPE: 1.8044446
+DPS: 10.388445
+Crit DPS: 2.7529378
+Sustainable DPS: 0.006573397
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Titan MagCannon+
-DPE: 1.0549214
-DPS: 4.823752
-Crit DPS: 3.0510225
-Sustainable DPS: 0.012049593
+DPE: 1.8938352
+DPS: 10.39174
+Crit DPS: 2.753811
+Sustainable DPS: 0.0062671006
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Titan MagCannon+2
-DPE: 1.1047146
-DPS: 4.8181815
-Crit DPS: 3.0474992
-Sustainable DPS: 0.011479918
+DPE: 1.9832258
+DPS: 10.37974
+Crit DPS: 2.7506309
+Sustainable DPS: 0.0059708077
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Titan Pulse Gun
-DPE: 1.1491082
-DPS: 10.849999
-Crit DPS: 6.862623
-Sustainable DPS: 0.03971448
+DPE: 2.0629227
+DPS: 23.374
+Crit DPS: 6.194109
+Sustainable DPS: 0.020655852
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Titan Pulse Gun+
-DPE: 1.2056857
-DPS: 10.842105
-Crit DPS: 6.85763
-Sustainable DPS: 0.03779579
+DPE: 2.1644928
+DPS: 23.356993
+Crit DPS: 6.189602
+Sustainable DPS: 0.019657927
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Titan Pulse Gun+2
-DPE: 1.2632387
-DPS: 10.843302
-Crit DPS: 6.858387
-Sustainable DPS: 0.036081787
+DPE: 2.2678142
+DPS: 23.35957
+Crit DPS: 6.1902847
+Sustainable DPS: 0.018766453
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Titan Torpedo
-DPE: 0.9333778
-DPS: 11.755333
-Crit DPS: 7.4352465
-Sustainable DPS: 0.00828114
+DPE: 1.6756353
+DPS: 25.324347
+Crit DPS: 6.710951
+Sustainable DPS: 0.004307094
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Titan Torpedo+
-DPE: 0.97969466
-DPS: 11.758576
-Crit DPS: 7.4372983
-Sustainable DPS: 0.007893989
+DPE: 1.7587852
+DPS: 25.331333
+Crit DPS: 6.712803
+Sustainable DPS: 0.0041057332
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Unt Faranji Paragon
-DPE: 1.1310879
-DPS: 5.421818
-Crit DPS: 3.429299
-Sustainable DPS: 0.018660624
+DPE: 2.0305722
+DPS: 11.680145
+Crit DPS: 3.0952387
+Sustainable DPS: 0.009705558
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Amped Chain Lightning
-DPE: 0.8673122
-DPS: 10.993181
-Crit DPS: 6.9531856
-Sustainable DPS: 0.022357605
+DPE: 1.5570319
+DPS: 23.682455
+Crit DPS: 6.2758503
+Sustainable DPS: 0.01162839
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Amped Jupiter Bolt
-DPE: 1.4782506
-DPS: 12.905128
-Crit DPS: 8.162491
-Sustainable DPS: 0.0485036
+DPE: 2.6538122
+DPS: 27.801334
+Crit DPS: 7.3673534
+Sustainable DPS: 0.025227163
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Amped Zeus Bolt
-DPE: 1.4789743
-DPS: 12.016666
-Crit DPS: 7.60054
-Sustainable DPS: 0.048527353
+DPE: 2.655111
+DPS: 25.887335
+Crit DPS: 6.8601437
+Sustainable DPS: 0.025239512
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Amplified Jupiter Arc Lightning
-DPE: 0.8673363
-DPS: 11.804544
-Crit DPS: 7.466373
-Sustainable DPS: 0.022358226
+DPE: 1.5570753
+DPS: 25.430363
+Crit DPS: 6.739046
+Sustainable DPS: 0.011628713
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Ball Lightning
-DPE: 0.69014937
-DPS: 5.1243587
-Crit DPS: 3.241156
-Sustainable DPS: 0.022644829
+DPE: 1.2389824
+DPS: 11.039333
+Crit DPS: 2.9254236
+Sustainable DPS: 0.01177778
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Bule Outbreak
-DPE: 1.4546286
-DPS: 14.315
-Crit DPS: 9.054235
-Sustainable DPS: 0.08066122
+DPE: 2.6114047
+DPS: 30.838598
+Crit DPS: 8.172228
+Sustainable DPS: 0.041952617
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Captain Kidd Blaster
-DPE: 1.1633176
-DPS: 11.9140005
-Crit DPS: 7.535604
-Sustainable DPS: 0.023222739
+DPE: 2.088432
+DPS: 25.66616
+Crit DPS: 6.8015327
+Sustainable DPS: 0.012078356
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Chain Lightning
-DPE: 0.5782011
-DPS: 7.3261366
-Crit DPS: 4.6337805
-Sustainable DPS: 0.014904889
+DPE: 1.0380087
+DPS: 15.782591
+Crit DPS: 4.1823864
+Sustainable DPS: 0.0077521657
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Dark Ion Laser
-DPE: 1.204516
-DPS: 7.5899997
-Crit DPS: 4.8006735
-Sustainable DPS: 0.04907176
+DPE: 2.1623933
+DPS: 16.351028
+Crit DPS: 4.333022
+Sustainable DPS: 0.025522662
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Flaming SnowCannon
-DPE: 1.0157645
-DPS: 4.83253
-Crit DPS: 3.0565746
-Sustainable DPS: 0.0073585454
+DPE: 1.8235391
+DPS: 10.410651
+Crit DPS: 2.7588224
+Sustainable DPS: 0.003827246
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Hephaestus' Blazing Hammer
-DPE: 1.6434562
-DPS: 9.66
-Crit DPS: 6.1099486
-Sustainable DPS: 0.066954106
+DPE: 2.950395
+DPS: 20.8104
+Crit DPS: 5.5147552
+Sustainable DPS: 0.03482342
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Hephaestus' Blazing Maul
-DPE: 0.8434309
-DPS: 5.31
-Crit DPS: 3.3585744
-Sustainable DPS: 0.034361225
+DPE: 1.5141593
+DPS: 11.439257
+Crit DPS: 3.0314026
+Sustainable DPS: 0.017871575
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Hephaestus' Blazing Striker
-DPE: 0.795391
-DPS: 5.69
-Crit DPS: 3.5989244
-Sustainable DPS: 0.032404087
+DPE: 1.4279164
+DPS: 12.257886
+Crit DPS: 3.2483397
+Sustainable DPS: 0.016853655
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Hephaestus' Flashing Hammer
-DPE: 1.6434562
-DPS: 9.66
-Crit DPS: 6.1099486
-Sustainable DPS: 0.066954106
+DPE: 2.950395
+DPS: 20.8104
+Crit DPS: 5.5147552
+Sustainable DPS: 0.03482342
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Hephaestus' Flashing Maul
-DPE: 0.8434309
-DPS: 5.31
-Crit DPS: 3.3585744
-Sustainable DPS: 0.034361225
+DPE: 1.5141593
+DPS: 11.439257
+Crit DPS: 3.0314026
+Sustainable DPS: 0.017871575
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Hephaestus' Flashing Striker
-DPE: 0.795391
-DPS: 5.69
-Crit DPS: 3.5989244
-Sustainable DPS: 0.032404087
+DPE: 1.4279164
+DPS: 12.257886
+Crit DPS: 3.2483397
+Sustainable DPS: 0.016853655
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Jupiter Arc Lightning
-DPE: 0.5782177
-DPS: 7.8670454
-Crit DPS: 4.9759054
-Sustainable DPS: 0.014905317
+DPE: 1.0380384
+DPS: 16.947865
+Crit DPS: 4.491184
+Sustainable DPS: 0.0077523887
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Jupiter Radial Lightning
-DPE: 0.6899422
-DPS: 6.0576925
-Crit DPS: 3.8314898
-Sustainable DPS: 0.022638034
+DPE: 1.2386106
+DPS: 13.050001
+Crit DPS: 3.45825
+Sustainable DPS: 0.011774244
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: MagCannon IX
-DPE: 1.2757975
-DPS: 4.284
-Crit DPS: 2.7096295
-Sustainable DPS: 0.025468122
+DPE: 2.2903602
+DPS: 9.22896
+Crit DPS: 2.4456744
+Sustainable DPS: 0.013246198
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: MagCannon IX+
-DPE: 1.3383366
-DPS: 4.2799997
-Crit DPS: 2.7070994
-Sustainable DPS: 0.024232704
+DPE: 2.4026327
+DPS: 9.220343
+Crit DPS: 2.4433908
+Sustainable DPS: 0.012603646
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Massif Torch
-DPE: 0.5982906
-DPS: 2.3333333
-Crit DPS: 1.4758329
-Sustainable DPS: 1.4758329
+DPE: 1.074074
+DPS: 5.0266666
+Crit DPS: 1.3320665
+Sustainable DPS: 1.3320665
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Nectar Torch
-DPE: 0.5982906
-DPS: 2.3333333
-Crit DPS: 1.4758329
-Sustainable DPS: 1.4758329
+DPE: 1.074074
+DPS: 5.0266666
+Crit DPS: 1.3320665
+Sustainable DPS: 1.3320665
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Prometheus' Death Trebuchet
-DPE: 1.2470863
-DPS: 4.494
-Crit DPS: 2.8424544
-Sustainable DPS: 0.024894973
+DPE: 2.238817
+DPS: 9.68136
+Crit DPS: 2.5655603
+Sustainable DPS: 0.012948098
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Really Big Lightning Bolt
-DPE: 0.4338508
-DPS: 2.2029412
-Crit DPS: 1.39336
-Sustainable DPS: 0.008324444
+DPE: 0.7788655
+DPS: 4.7457647
+Crit DPS: 1.2576275
+Sustainable DPS: 0.004329617
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Singular Jupiter Bolt
-DPE: 1.5061619
-DPS: 5.8288465
-Crit DPS: 3.6867447
-Sustainable DPS: 0.111193694
+DPE: 2.7039192
+DPS: 12.557001
+Crit DPS: 3.3276052
+Sustainable DPS: 0.057832833
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Singular Zeus Bolt
-DPE: 1.5069445
-DPS: 5.425
-Crit DPS: 3.431312
-Sustainable DPS: 0.11125148
+DPE: 2.7053242
+DPS: 11.687
+Crit DPS: 3.0970545
+Sustainable DPS: 0.057862874
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Smashing Cestus
-DPE: 1.4546967
-DPS: 42.65625
-Crit DPS: 26.980072
-Sustainable DPS: 1.1343514
+DPE: 2.611527
+DPS: 91.893745
+Crit DPS: 24.351845
+Sustainable DPS: 0.5899864
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Solarian Beam
-DPE: 1.2051528
-DPS: 7.03
-Crit DPS: 4.446474
-Sustainable DPS: 0.049097702
+DPE: 2.163536
+DPS: 15.144629
+Crit DPS: 4.0133266
+Sustainable DPS: 0.025536155
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Solarian MagCannon
-DPE: 1.0196928
-DPS: 4.8536143
-Crit DPS: 3.0699105
-Sustainable DPS: 0.0073870034
+DPE: 1.8305914
+DPS: 10.456073
+Crit DPS: 2.7708592
+Sustainable DPS: 0.003842047
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Solarian Pulse Gun
-DPE: 1.163146
-DPS: 16.12763
-Crit DPS: 10.200724
-Sustainable DPS: 0.04019964
+DPE: 2.088124
+DPS: 34.743526
+Crit DPS: 9.207033
+Sustainable DPS: 0.020908192
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Solarian Pulverizer
-DPE: 1.6003613
-DPS: 59.03333
-Crit DPS: 37.338573
-Sustainable DPS: 2.2185578
+DPE: 2.87303
+DPS: 127.17467
+Crit DPS: 33.701286
+Sustainable DPS: 1.1538917
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Vervaardiger EM-X
-DPE: 1.9924338
-DPS: 55.3
-Crit DPS: 34.97724
-Sustainable DPS: 1.2275919
+DPE: 3.5768933
+DPS: 119.132
+Crit DPS: 31.569977
+Sustainable DPS: 0.6384815
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Vulcan's Blazing Impact
-DPE: 0.8435159
-DPS: 5.7099996
-Crit DPS: 3.611574
-Sustainable DPS: 0.034364678
+DPE: 1.5143119
+DPS: 12.300971
+Crit DPS: 3.259757
+Sustainable DPS: 0.017873378
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Vulcan's Blazing Malleus
-DPE: 1.2049593
-DPS: 8.15
-Crit DPS: 5.154874
-Sustainable DPS: 0.04908982
+DPE: 2.1631887
+DPS: 17.557428
+Crit DPS: 4.6527185
+Sustainable DPS: 0.025532056
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Vulcan's Blazing Percussor
-DPE: 0.7952622
-DPS: 6.1099997
-Crit DPS: 3.864574
-Sustainable DPS: 0.03239884
+DPE: 1.4276851
+DPS: 13.162685
+Crit DPS: 3.4881115
+Sustainable DPS: 0.016850926
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Vulcan's Flashing Impact
-DPE: 0.8435159
-DPS: 5.7099996
-Crit DPS: 3.611574
-Sustainable DPS: 0.034364678
+DPE: 1.5143119
+DPS: 12.300971
+Crit DPS: 3.259757
+Sustainable DPS: 0.017873378
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Zeus Bolt
-DPE: 1.6425679
-DPS: 8.5199995
-Crit DPS: 5.388899
-Sustainable DPS: 0.06691792
+DPE: 2.9488008
+DPS: 18.354515
+Crit DPS: 4.863946
+Sustainable DPS: 0.03480461
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Zeus Lightning Torpedo
-DPE: 0.47260758
-DPS: 8.071084
-Crit DPS: 5.1049595
-Sustainable DPS: 0.0034237313
+DPE: 0.8484432
+DPS: 17.387423
+Crit DPS: 4.607667
+Sustainable DPS: 0.0017807137
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Antu Zakti
-DPE: 1.4396585
-DPS: 12.0575
-Crit DPS: 7.626367
-Sustainable DPS: 0.044905
+DPE: 2.58453
+DPS: 25.9753
+Crit DPS: 6.8834534
+Sustainable DPS: 0.023355488
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Antu Zaktisamvita
-DPE: 1.4396585
-DPS: 12.0575
-Crit DPS: 7.626367
-Sustainable DPS: 0.044905
+DPE: 2.58453
+DPS: 25.9753
+Crit DPS: 6.8834534
+Sustainable DPS: 0.023355488
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Cara Zuladur'ara
-DPE: 1.1630948
-DPS: 4.99589
-Crit DPS: 3.1598997
-Sustainable DPS: 0.010892424
+DPE: 2.0880322
+DPS: 10.762576
+Crit DPS: 2.8520827
+Sustainable DPS: 0.0056652483
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Cara Zuladura
-DPE: 1.1632313
-DPS: 4.6267123
-Crit DPS: 2.926395
-Sustainable DPS: 0.0108937025
+DPE: 2.088277
+DPS: 9.96726
+Crit DPS: 2.641324
+Sustainable DPS: 0.0056659128
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Corrupted Cyborg Emission
-DPE: 0.8903257
-DPS: 19.384615
-Crit DPS: 12.260767
-Sustainable DPS: 0.06572906
+DPE: 1.5983466
+DPS: 41.76
+Crit DPS: 11.066399
+Sustainable DPS: 0.034186266
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Corrupted Cyborg Thorax
-DPE: 2.405553
-DPS: 13.786957
-Crit DPS: 8.720248
-Sustainable DPS: 0.056735445
+DPE: 4.318541
+DPS: 29.701044
+Crit DPS: 7.870777
+Sustainable DPS: 0.029508617
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Dark Wave
-DPE: 0.4416059
-DPS: 9.293421
-Crit DPS: 5.8780875
-Sustainable DPS: 0.0152624
+DPE: 0.79278773
+DPS: 20.020683
+Crit DPS: 5.305481
+Sustainable DPS: 0.00793811
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Faded Omega Laser
-DPE: 1.335576
-DPS: 17.324999
-Crit DPS: 10.958059
-Sustainable DPS: 0.034428522
+DPE: 2.397677
+DPS: 37.323
+Crit DPS: 9.8905945
+Sustainable DPS: 0.017906584
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Flicker Clench
-DPE: 1.9845823
-DPS: 17.812162
-Crit DPS: 11.266191
-Sustainable DPS: 0.07234705
+DPE: 3.562798
+DPS: 38.372486
+Crit DPS: 10.168709
+Sustainable DPS: 0.03762835
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Fractal Beam
-DPE: 1.6696892
-DPS: 9.469999
-Crit DPS: 5.9897733
-Sustainable DPS: 0.06802283
+DPE: 2.99749
+DPS: 20.401085
+Crit DPS: 5.406287
+Sustainable DPS: 0.035379283
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Gigantic Solarian MagCannon
-DPE: 0.9046663
-DPS: 5.4739995
-Crit DPS: 3.4623039
-Sustainable DPS: 0.0045148525
+DPE: 1.6240914
+DPS: 11.792561
+Crit DPS: 3.1250286
+Sustainable DPS: 0.0023482156
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Gigantic Solarian Pulse Gun
-DPE: 1.0302565
-DPS: 15.0675
-Crit DPS: 9.530191
-Sustainable DPS: 0.0142822955
+DPE: 1.8495556
+DPS: 32.459698
+Crit DPS: 8.60182
+Sustainable DPS: 0.007428349
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Gigantic Solarian Pulverizer
-DPE: 1.0303099
-DPS: 49.855556
-Crit DPS: 31.533632
-Sustainable DPS: 0.07053352
+DPE: 1.8496518
+DPS: 107.40311
+Crit DPS: 28.461823
+Sustainable DPS: 0.03668511
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Hazardous Psycho Nuclear Burst
-DPE: 1.4717948
-DPS: 16.741667
-Crit DPS: 10.589102
-Sustainable DPS: 0.081613116
+DPE: 2.6422222
+DPS: 36.06633
+Crit DPS: 9.557577
+Sustainable DPS: 0.042447705
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Hazardous Psycho Nuclear Burst+
-DPE: 1.5435897
-DPS: 16.722221
-Crit DPS: 10.576803
-Sustainable DPS: 0.077636495
+DPE: 2.771111
+DPS: 36.02444
+Crit DPS: 9.546476
+Sustainable DPS: 0.04037943
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Light of War
-DPE: 1.3481249
-DPS: 4.8527026
-Crit DPS: 3.0693338
-Sustainable DPS: 0.04914528
+DPE: 2.420205
+DPS: 10.454108
+Crit DPS: 2.7703385
+Sustainable DPS: 0.0255609
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: MagCannon X
-DPE: 1.2934874
-DPS: 4.298
-Crit DPS: 2.7184844
-Sustainable DPS: 0.025821256
+DPE: 2.322118
+DPS: 9.25912
+Crit DPS: 2.4536667
+Sustainable DPS: 0.013429867
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Omega Laser
-DPE: 1.5024946
-DPS: 13.282051
-Crit DPS: 8.400896
-Sustainable DPS: 0.049299087
+DPE: 2.6973355
+DPS: 28.613333
+Crit DPS: 7.582533
+Sustainable DPS: 0.025640896
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Paxian Purifier
-DPE: 1.0109891
-DPS: 6.133333
-Crit DPS: 3.8793325
-Sustainable DPS: 0.012712195
+DPE: 1.8149661
+DPS: 13.212952
+Crit DPS: 3.5014324
+Sustainable DPS: 0.0066117253
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Quantum Cannon
-DPE: 1.1774712
-DPS: 17.214472
-Crit DPS: 10.888151
-Sustainable DPS: 0.040694736
+DPE: 2.1138413
+DPS: 37.084892
+Crit DPS: 9.827496
+Sustainable DPS: 0.021165697
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Smashing Talon
-DPE: 1.4721519
-DPS: 46.899998
-Crit DPS: 29.664242
-Sustainable DPS: 1.1479628
+DPE: 2.6428635
+DPS: 101.035995
+Crit DPS: 26.774536
+Sustainable DPS: 0.5970657
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Solarian Nova
-DPE: 0.44158465
-DPS: 50.555557
-Crit DPS: 31.976383
-Sustainable DPS: 0.27207217
+DPE: 0.79274964
+DPS: 108.91111
+Crit DPS: 28.861443
+Sustainable DPS: 0.14150715
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Spiral Surge
-DPE: 1.0019566
-DPS: 4.769608
-Crit DPS: 3.0167766
-Sustainable DPS: 0.019224886
+DPE: 1.7987506
+DPS: 10.275098
+Crit DPS: 2.7229009
+Sustainable DPS: 0.009999033
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Twisted Torch
-DPE: 0.5982906
-DPS: 2.3333333
-Crit DPS: 1.4758329
-Sustainable DPS: 1.4758329
+DPE: 1.074074
+DPS: 5.0266666
+Crit DPS: 1.3320665
+Sustainable DPS: 1.3320665
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Vigorous Clench
-DPE: 1.9845823
-DPS: 17.812162
-Crit DPS: 11.266191
-Sustainable DPS: 0.07234705
+DPE: 3.562798
+DPS: 38.372486
+Crit DPS: 10.168709
+Sustainable DPS: 0.03762835
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Vyakula Zakti
-DPE: 1.6153847
-DPS: 1.4092106
-Crit DPS: 0.8913255
-Sustainable DPS: 0.055829525
+DPE: 2.9
+DPS: 3.035842
+Crit DPS: 0.80449796
+Sustainable DPS: 0.029037429
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Zazatamzu Pajca
-DPE: 1.1020674
-DPS: 8.24
-Crit DPS: 5.2117987
-Sustainable DPS: 0.044898022
+DPE: 1.9784734
+DPS: 17.751314
+Crit DPS: 4.7040977
+Sustainable DPS: 0.023351863
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Celestial Particle Cannon
-DPE: 0.3347805
-DPS: 13.48421
-Crit DPS: 8.528761
-Sustainable DPS: 0.011570395
+DPE: 0.6010108
+DPS: 29.048841
+Crit DPS: 7.6979427
+Sustainable DPS: 0.0060178656
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Celestial Wither
-DPE: 1.3573537
-DPS: 31.40577
-Crit DPS: 19.864145
-Sustainable DPS: 0.1002078
+DPE: 2.436773
+DPS: 67.657005
+Crit DPS: 17.929104
+Sustainable DPS: 0.052118964
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Empyreal Pulse Cannon
-DPE: 1.1920851
-DPS: 23.606579
-Crit DPS: 14.931158
-Sustainable DPS: 0.041199815
+DPE: 2.1400766
+DPS: 50.855316
+Crit DPS: 13.476658
+Sustainable DPS: 0.02142839
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Fallen Secondary Desolation Beam
-DPE: 1.1874965
-DPS: 40.03125
-Crit DPS: 25.31976
-Sustainable DPS: 0.057874538
+DPE: 2.131839
+DPS: 86.23875
+Crit DPS: 22.853268
+Sustainable DPS: 0.030101066
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Fleeting Strikes
-DPE: 0.9048121
-DPS: 52.690907
-Crit DPS: 33.326992
-Sustainable DPS: 0.3731885
+DPE: 1.6243533
+DPS: 113.51128
+Crit DPS: 30.08049
+Sustainable DPS: 0.19409867
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Imperiled Fractal Beam
-DPE: 1.697427
-DPS: 10.8
-Crit DPS: 6.8309984
-Sustainable DPS: 0.06915287
+DPE: 3.0472858
+DPS: 23.266285
+Crit DPS: 6.1655655
+Sustainable DPS: 0.035967026
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Imperiled Quantum Cannon
-DPE: 1.1919701
-DPS: 19.047369
-Crit DPS: 12.047459
-Sustainable DPS: 0.041195843
+DPE: 2.1398704
+DPS: 41.033474
+Crit DPS: 10.873871
+Sustainable DPS: 0.021426324
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Imperiled Spiral Surge
-DPE: 1.018367
-DPS: 5.490196
-Crit DPS: 3.4725485
-Sustainable DPS: 0.019539759
+DPE: 1.8282112
+DPS: 11.827451
+Crit DPS: 3.1342745
+Sustainable DPS: 0.010162802
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Lustrous Focused Ordnance Assemblage
-DPE: 1.0429707
-DPS: 17.954998
-Crit DPS: 11.356534
-Sustainable DPS: 0.01445855
+DPE: 1.8723807
+DPS: 38.6802
+Crit DPS: 10.250252
+Sustainable DPS: 0.007520021
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Pretty Spray
-DPE: 1.4425298
-DPS: 2.298113
-Crit DPS: 1.4535563
-Sustainable DPS: 0.0256288
+DPE: 2.5896845
+DPS: 4.9507923
+Crit DPS: 1.31196
+Sustainable DPS: 0.013329768
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Red Bullets Alpha
-DPE: 0.34268528
-DPS: 11.7074995
-Crit DPS: 7.404992
-Sustainable DPS: 0.04275537
+DPE: 0.6152017
+DPS: 25.2213
+Crit DPS: 6.6836433
+Sustainable DPS: 0.022237446
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Super Molten Copper
-DPE: 1.3570487
-DPS: 10.651136
-Crit DPS: 6.736842
-Sustainable DPS: 0.03498205
+DPE: 2.436226
+DPS: 22.945591
+Crit DPS: 6.0805817
+Sustainable DPS: 0.01819448
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: Doomed Great Immolation
+DPE: 1.9492755
+DPS: 67.608665
+Crit DPS: 17.916294
+Sustainable DPS: 0.34794894
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: Jelly Laser
+DPE: 2.4301677
+DPS: 14.5414295
+Crit DPS: 3.8534784
+Sustainable DPS: 0.028683197
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: Plasmite Laser
+DPE: 1.1522787
+DPS: 13.931048
+Crit DPS: 3.6917276
+Sustainable DPS: 0.037778642
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: Sivar's Broken Glare
+DPE: 1.2595339
+DPS: 7.949314
+Crit DPS: 2.1065683
+Sustainable DPS: 0.014866244
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: Great Uu Quu
+DPE: 2.3914695
+DPS: 39.358803
+Crit DPS: 10.430082
+Sustainable DPS: 0.1536773
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Burning Bloom
-DPE: 0.85381705
-DPS: 2.2054794
-Crit DPS: 1.3949654
-Sustainable DPS: 0.007996027
+DPE: 1.5328048
+DPS: 4.751233
+Crit DPS: 1.2590766
+Sustainable DPS: 0.004158805
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Faulty Hermes Fire Starter
-DPE: 0.6842812
-DPS: 3.4777777
-Crit DPS: 2.199694
-Sustainable DPS: 0.008604164
+DPE: 1.2284478
+DPS: 7.4921265
+Crit DPS: 1.9854136
+Sustainable DPS: 0.0044751028
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Hephaestus' Burning Mallet
-DPE: 0.80692196
-DPS: 4.19
-Crit DPS: 2.6501746
-Sustainable DPS: 0.03287386
+DPE: 1.4486172
+DPS: 9.026458
+Crit DPS: 2.3920112
+Sustainable DPS: 0.017097987
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Jiji Quu
-DPE: 0.7333692
-DPS: 4.0899997
-Crit DPS: 2.5869243
-Sustainable DPS: 0.029877327
+DPE: 1.3165724
+DPS: 8.811029
+Crit DPS: 2.3349228
+Sustainable DPS: 0.015539467
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Lion Breath
-DPE: 0.87948716
-DPS: 8.315151
-Crit DPS: 5.259332
-Sustainable DPS: 0.040304802
+DPE: 1.578889
+DPS: 17.913212
+Crit DPS: 4.7470007
+Sustainable DPS: 0.020962887
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Lion Incinerator
-DPE: 1.1060053
-DPS: 29.283333
-Crit DPS: 18.521706
-Sustainable DPS: 0.6814397
+DPE: 1.9855429
+DPS: 63.08466
+Crit DPS: 16.717434
+Sustainable DPS: 0.35442278
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Primal Lion Breath
-DPE: 0.8795293
-DPS: 8.856061
-Crit DPS: 5.6014576
-Sustainable DPS: 0.040306736
+DPE: 1.5789646
+DPS: 19.078484
+Crit DPS: 5.0557976
+Sustainable DPS: 0.02096389
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Primal Lion Incinerator
-DPE: 1.1060948
-DPS: 31.849998
-Crit DPS: 20.145119
-Sustainable DPS: 0.6814947
+DPE: 1.9857037
+DPS: 68.614
+Crit DPS: 18.182709
+Sustainable DPS: 0.35445148
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Radish Torch
-DPE: 0.5982906
-DPS: 2.3333333
-Crit DPS: 1.4758329
-Sustainable DPS: 1.4758329
+DPE: 1.074074
+DPS: 5.0266666
+Crit DPS: 1.3320665
+Sustainable DPS: 1.3320665
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Seer's Searing Fire
-DPE: 1.4540734
-DPS: 44.8
-Crit DPS: 28.335995
-Sustainable DPS: 0.725674
+DPE: 2.6104078
+DPS: 96.51199
+Crit DPS: 25.575676
+Sustainable DPS: 0.37742943
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Sivar's Glare
-DPE: 0.72561914
-DPS: 4.73
-Crit DPS: 2.9917245
-Sustainable DPS: 0.029561592
+DPE: 1.3026592
+DPS: 10.189772
+Crit DPS: 2.7002892
+Sustainable DPS: 0.015375247
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Ukukuu Qu
-DPE: 0.9779872
-DPS: 6.0199995
-Crit DPS: 3.807649
-Sustainable DPS: 0.054230772
+DPE: 1.7557199
+DPS: 12.9688
+Crit DPS: 3.4367313
+Sustainable DPS: 0.028205907
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Burning Flower
-DPE: 0.76968515
-DPS: 3.0614457
-Crit DPS: 1.936364
-Sustainable DPS: 0.005575863
+DPE: 1.3817682
+DPS: 6.595229
+Crit DPS: 1.7477355
+Sustainable DPS: 0.002900056
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Dark Immolation
-DPE: 1.0041897
-DPS: 44.94
-Crit DPS: 28.424543
-Sustainable DPS: 0.5011537
+DPE: 1.8027596
+DPS: 96.8136
+Crit DPS: 25.655602
+Sustainable DPS: 0.26065448
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Dark Infernal Armament
-DPE: 0.99506074
-DPS: 8.134848
-Crit DPS: 5.1452904
-Sustainable DPS: 0.011400317
+DPE: 1.7863711
+DPS: 17.524788
+Crit DPS: 4.6440687
+Sustainable DPS: 0.0059294067
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Darkness Warmed Over
-DPE: 0.89036953
-DPS: 10.022727
-Crit DPS: 6.3393736
-Sustainable DPS: 0.040803514
+DPE: 1.5984251
+DPS: 21.591818
+Crit DPS: 5.7218313
+Sustainable DPS: 0.021222271
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: De-Focused Plasma Particle Distributor
-DPE: 0.8904871
-DPS: 18.348484
-Crit DPS: 11.605413
-Sustainable DPS: 0.040808897
+DPE: 1.5986363
+DPS: 39.527878
+Crit DPS: 10.474888
+Sustainable DPS: 0.021225074
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Hephaestus' Burning Hammer
-DPE: 1.1180347
-DPS: 6.69
-Crit DPS: 4.2314243
-Sustainable DPS: 0.045548532
+DPE: 2.0071385
+DPS: 14.412172
+Crit DPS: 3.8192253
+Sustainable DPS: 0.023690198
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Hephaestus' Burning Maul
-DPE: 0.57386
-DPS: 3.68
-Crit DPS: 2.3275995
-Sustainable DPS: 0.023378951
+DPE: 1.0302153
+DPS: 7.927772
+Crit DPS: 2.1008596
+Sustainable DPS: 0.012159603
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Hephaestus' Burning Striker
-DPE: 0.54107076
-DPS: 3.9399998
-Crit DPS: 2.4920492
-Sustainable DPS: 0.022043124
+DPE: 0.97135097
+DPS: 8.487886
+Crit DPS: 2.24929
+Sustainable DPS: 0.011464829
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Hermes Fire Maker
-DPE: 0.69381595
-DPS: 4.3444443
-Crit DPS: 2.7478604
-Sustainable DPS: 0.008724054
+DPE: 1.2455649
+DPS: 9.359174
+Crit DPS: 2.4801807
+Sustainable DPS: 0.004537458
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Hermes Fire Starter
-DPE: 0.6940171
-DPS: 4.0277777
-Crit DPS: 2.5475688
-Sustainable DPS: 0.008726583
+DPE: 1.2459259
+DPS: 8.676984
+Crit DPS: 2.2994008
+Sustainable DPS: 0.004538774
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Mercurius Comet Blazer
-DPE: 0.6938299
-DPS: 4.6666665
-Crit DPS: 2.9516659
-Sustainable DPS: 0.0087242285
+DPE: 1.2455899
+DPS: 10.053332
+Crit DPS: 2.664133
+Sustainable DPS: 0.004537549
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Vulcan's Burning Impact
-DPE: 0.5740683
-DPS: 3.95
-Crit DPS: 2.4983745
-Sustainable DPS: 0.02338744
+DPE: 1.0305893
+DPS: 8.509428
+Crit DPS: 2.2549982
+Sustainable DPS: 0.012164014
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Vulcan's Burning Malleus
-DPE: 0.81980807
-DPS: 5.65
-Crit DPS: 3.5736244
-Sustainable DPS: 0.033398833
+DPE: 1.4717507
+DPS: 12.171714
+Crit DPS: 3.225504
+Sustainable DPS: 0.01737103
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Vulcan's Burning Percussor
-DPE: 0.5411481
-DPS: 4.23
-Crit DPS: 2.6754746
-Sustainable DPS: 0.02204628
+DPE: 0.9714898
+DPS: 9.112629
+Crit DPS: 2.4148464
+Sustainable DPS: 0.011466464
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Amzuadizagni'a
-DPE: 0.6816841
-DPS: 5.330769
-Crit DPS: 3.3717108
-Sustainable DPS: 0.022367071
+DPE: 1.2237853
+DPS: 11.484
+Crit DPS: 3.0432596
+Sustainable DPS: 0.011633311
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Amzuagni
-DPE: 1.1128666
-DPS: 8.05
-Crit DPS: 5.0916243
-Sustainable DPS: 0.12593885
+DPE: 1.9978607
+DPS: 17.342001
+Crit DPS: 4.5956297
+Sustainable DPS: 0.06550191
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Antu Agniparvata
-DPE: 0.29995424
-DPS: 2.773077
-Crit DPS: 1.7539709
-Sustainable DPS: 0.009841947
+DPE: 0.5384893
+DPS: 5.9740005
+Crit DPS: 1.5831099
+Sustainable DPS: 0.0051188837
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Antu Agniparvatasamvita
-DPE: 0.2998958
-DPS: 2.9884615
-Crit DPS: 1.8902016
-Sustainable DPS: 0.009840028
+DPE: 0.5383844
+DPS: 6.438
+Crit DPS: 1.70607
+Sustainable DPS: 0.0051178867
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Burning Blossom
-DPE: 0.7804614
-DPS: 3.4746988
-Crit DPS: 2.1977465
-Sustainable DPS: 0.00565393
+DPE: 1.4011141
+DPS: 7.485494
+Crit DPS: 1.9836559
+Sustainable DPS: 0.0029406596
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Caracara Talons
-DPE: 0.82710063
-DPS: 7.202631
-Crit DPS: 4.555663
-Sustainable DPS: 0.028585533
+DPE: 1.4848427
+DPS: 15.516526
+Crit DPS: 4.1118793
+Sustainable DPS: 0.014867593
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Cracked Kalthi Fist
-DPE: 0.55238116
-DPS: 8.896622
-Crit DPS: 5.6271124
-Sustainable DPS: 0.0050342022
+DPE: 0.9916559
+DPS: 19.165867
+Crit DPS: 5.0789547
+Sustainable DPS: 0.0026183338
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Divine Immolation
-DPE: 0.3377613
-DPS: 31.30909
-Crit DPS: 19.802996
-Sustainable DPS: 0.13930917
+DPE: 0.606362
+DPS: 67.44873
+Crit DPS: 17.873913
+Sustainable DPS: 0.07245594
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Faded Assault Cannon
-DPE: 1.2928301
-DPS: 6.237
-Crit DPS: 3.9449017
-Sustainable DPS: 0.025808135
+DPE: 2.320938
+DPS: 13.43628
+Crit DPS: 3.5606136
+Sustainable DPS: 0.0134230405
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Faulty Kalthi Fiery Pulse
-DPE: 1.1117113
-DPS: 3.8587499
-Crit DPS: 2.4406588
-Sustainable DPS: 0.03467586
+DPE: 1.9957865
+DPS: 8.31285
+Crit DPS: 2.2029052
+Sustainable DPS: 0.018035224
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Faulty Kalthi Fire
-DPE: 1.1371537
-DPS: 4.72
-Crit DPS: 2.9853992
-Sustainable DPS: 0.04632743
+DPE: 2.0414617
+DPS: 10.168229
+Crit DPS: 2.6945806
+Sustainable DPS: 0.024095312
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Flaming Clench
-DPE: 1.350812
-DPS: 12.344595
-Crit DPS: 7.807955
-Sustainable DPS: 0.04924324
+DPE: 2.425029
+DPS: 26.593784
+Crit DPS: 7.047352
+Sustainable DPS: 0.025611844
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Fractured Kalthi Maul
-DPE: 0.47713965
-DPS: 2.4858973
-Crit DPS: 1.5723298
-Sustainable DPS: 0.015655663
+DPE: 0.8565793
+DPS: 5.355334
+Crit DPS: 1.4191635
+Sustainable DPS: 0.008142651
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Hazardous Ruthless Burst
-DPE: 1.0016251
-DPS: 11.608334
-Crit DPS: 7.3422694
-Sustainable DPS: 0.05554153
+DPE: 1.7981554
+DPS: 25.007666
+Crit DPS: 6.6270313
+Sustainable DPS: 0.028887646
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Hazardous Ruthless Burst+
-DPE: 1.3323817
-DPS: 11.555555
-Crit DPS: 7.3088875
-Sustainable DPS: 0.06701357
+DPE: 2.3919423
+DPS: 24.893967
+Crit DPS: 6.596901
+Sustainable DPS: 0.03485435
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Janayitrideva Zazatagni
-DPE: 0.61034685
-DPS: 2.554054
-Crit DPS: 1.6154388
-Sustainable DPS: 0.022249918
+DPE: 1.0957179
+DPS: 5.502162
+Crit DPS: 1.4580727
+Sustainable DPS: 0.01157238
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Jiqaz'Uu qa
-DPE: 0.9374854
-DPS: 11.983582
-Crit DPS: 7.5796137
-Sustainable DPS: 0.010422457
+DPE: 1.6830096
+DPS: 25.81606
+Crit DPS: 6.841255
+Sustainable DPS: 0.005420812
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Kalthi Fiery Pulse
-DPE: 1.1112715
-DPS: 5.775
-Crit DPS: 3.6526868
-Sustainable DPS: 0.034662142
+DPE: 1.994997
+DPS: 12.441
+Crit DPS: 3.2968645
+Sustainable DPS: 0.018028086
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Kalthi Fire
-DPE: 1.1366452
-DPS: 7.08
-Crit DPS: 4.478099
-Sustainable DPS: 0.046306714
+DPE: 2.0405486
+DPS: 15.252342
+Crit DPS: 4.04187
+Sustainable DPS: 0.024084533
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Kalthi Fist
-DPE: 0.55234355
-DPS: 13.342567
-Crit DPS: 8.439173
-Sustainable DPS: 0.005033859
+DPE: 0.99158823
+DPS: 28.743704
+Crit DPS: 7.6170807
+Sustainable DPS: 0.002618155
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Kalthi Immolation
-DPE: 1.1258475
-DPS: 44.566666
-Crit DPS: 28.18841
-Sustainable DPS: 0.69366485
+DPE: 2.0211642
+DPS: 96.00933
+Crit DPS: 25.442474
+Sustainable DPS: 0.3607813
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Kalthi Maul
-DPE: 0.47724283
-DPS: 3.9038463
-Crit DPS: 2.4691823
-Sustainable DPS: 0.01565905
+DPE: 0.8567645
+DPS: 8.41
+Crit DPS: 2.2286496
+Sustainable DPS: 0.00814441
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Lunarian Pulse Gun
-DPE: 0.99996984
-DPS: 7.525
-Crit DPS: 4.7595615
-Sustainable DPS: 0.025777256
+DPE: 1.795184
+DPS: 16.211
+Crit DPS: 4.2959146
+Sustainable DPS: 0.013406982
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Malfunctioning Kalthi Immolation
-DPE: 1.1264266
-DPS: 29.555555
-Crit DPS: 18.693886
-Sustainable DPS: 0.6940217
+DPE: 2.022204
+DPS: 63.67111
+Crit DPS: 16.87284
+Sustainable DPS: 0.36096677
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Titan's Fire
-DPE: 0.7036121
-DPS: 5.616667
-Crit DPS: 3.552541
-Sustainable DPS: 0.00884723
+DPE: 1.2631513
+DPS: 12.099905
+Crit DPS: 3.2064743
+Sustainable DPS: 0.0046015233
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Ukukuu Quu
-DPE: 1.0200508
-DPS: 10.803947
-Crit DPS: 6.833495
-Sustainable DPS: 0.03525411
+DPE: 1.831234
+DPS: 23.27479
+Crit DPS: 6.167818
+Sustainable DPS: 0.018335972
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Urqa Ukukuu Ki Qu
-DPE: 1.2746767
-DPS: 7.49
-Crit DPS: 4.737424
-Sustainable DPS: 0.07068263
+DPE: 2.2883482
+DPS: 16.1356
+Crit DPS: 4.2759333
+Sustainable DPS: 0.036762662
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Cyborg Pulse Gun
-DPE: 0.91259533
-DPS: 9.577272
-Crit DPS: 6.057624
-Sustainable DPS: 0.041822072
+DPE: 1.638326
+DPS: 20.632183
+Crit DPS: 5.4675283
+Sustainable DPS: 0.021752033
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Empyreal Cascade
-DPE: 0.76746875
-DPS: 25.565218
-Crit DPS: 16.169998
-Sustainable DPS: 0.07240362
+DPE: 1.3777891
+DPS: 55.074783
+Crit DPS: 14.594818
+Sustainable DPS: 0.037657764
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Empyreal Flame Cannon
-DPE: 0.81106234
-DPS: 13.189473
-Crit DPS: 8.34234
-Sustainable DPS: 0.028031234
+DPE: 1.4560502
+DPS: 28.413895
+Crit DPS: 7.529682
+Sustainable DPS: 0.014579295
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Empyreal Incinerator
-DPE: 1.0223954
-DPS: 56.7
-Crit DPS: 35.862743
-Sustainable DPS: 0.5102395
+DPE: 1.8354431
+DPS: 122.147995
+Crit DPS: 32.369217
+Sustainable DPS: 0.26538008
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Empyreal Wave Manipulator
-DPE: 0.65897435
-DPS: 13.492499
-Crit DPS: 8.534004
-Sustainable DPS: 0.009135265
+DPE: 1.183016
+DPS: 29.0667
+Crit DPS: 7.702675
+Sustainable DPS: 0.004751333
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Fallen Firestarter
-DPE: 0.6156791
-DPS: 7.6045456
-Crit DPS: 4.809874
-Sustainable DPS: 0.015870996
+DPE: 1.1052905
+DPS: 16.382364
+Crit DPS: 4.3413267
+Sustainable DPS: 0.008254647
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Incineration Rocket
-DPE: 0.6644129
-DPS: 13.031158
-Crit DPS: 8.242207
-Sustainable DPS: 0.0069645825
+DPE: 1.1927794
+DPS: 28.072842
+Crit DPS: 7.4393024
+Sustainable DPS: 0.0036223414
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Wildfire Bomb
-DPE: 1.1627731
-DPS: 36.810867
-Crit DPS: 23.28287
-Sustainable DPS: 0.10969695
+DPE: 2.0874548
+DPS: 79.30113
+Crit DPS: 21.014797
+Sustainable DPS: 0.057054352
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: Capital Armageddon Laser
+DPE: 1.6835488
+DPS: 5.4063406
+Crit DPS: 1.4326801
+Sustainable DPS: 0.0110193845
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: Capital Laser
+DPE: 1.6839756
+DPS: 5.0052767
+Crit DPS: 1.3263981
+Sustainable DPS: 0.0110221775
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: Green Battle Laser
+DPE: 1.6839756
+DPS: 5.0052767
+Crit DPS: 1.3263981
+Sustainable DPS: 0.0110221775
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: Anti-Capital System Mk III
+DPE: 2.0028777
+DPS: 6.51456
+Crit DPS: 1.7263584
+Sustainable DPS: 0.0115835555
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: Seer's Over-underminer
+DPE: 2.3101757
+DPS: 101.413
+Crit DPS: 26.874443
+Sustainable DPS: 0.33401993
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: Vervaardiger 'Rock Crusher' MG-X
+DPE: 3.161041
+DPS: 46.747997
+Crit DPS: 12.388218
+Sustainable DPS: 0.20313041
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Advanced Capital Armageddon Laser
-DPE: 0.9692308
-DPS: 2.8148937
-Crit DPS: 1.78042
-Sustainable DPS: 0.021897104
+DPE: 1.7400001
+DPS: 6.064085
+Crit DPS: 1.6069822
+Sustainable DPS: 0.0113888765
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Advanced Capital Laser
-DPE: 0.96945244
-DPS: 2.606383
-Crit DPS: 1.6485369
-Sustainable DPS: 0.021902112
+DPE: 1.7403979
+DPS: 5.6148934
+Crit DPS: 1.4879465
+Sustainable DPS: 0.0113914795
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Anti-Capital System Mk IV
-DPE: 1.1319929
-DPS: 3.1079998
-Crit DPS: 1.9658095
-Sustainable DPS: 0.022597421
+DPE: 2.0321972
+DPS: 6.6955204
+Crit DPS: 1.774313
+Sustainable DPS: 0.011753124
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Demolishing Pulse
-DPE: 1.0338463
-DPS: 9.0720005
-Crit DPS: 5.738039
-Sustainable DPS: 0.020638168
+DPE: 1.8560001
+DPS: 19.54368
+Crit DPS: 5.1790752
+Sustainable DPS: 0.010734094
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Great Open Uu Quu Excommunicator
-DPE: 1.2640926
-DPS: 8.446667
-Crit DPS: 5.342516
-Sustainable DPS: 0.07009573
+DPE: 2.2693474
+DPS: 18.196533
+Crit DPS: 4.8220806
+Sustainable DPS: 0.036457412
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Hephaestus' Forging Mallet
-DPE: 1.0668315
-DPS: 9.866667
-Crit DPS: 6.2406654
-Sustainable DPS: 0.12072923
+DPE: 1.9152166
+DPS: 21.25562
+Crit DPS: 5.632739
+Sustainable DPS: 0.062792346
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Kikale Mzungu Warfare
-DPE: 0.9692764
-DPS: 4.25
-Crit DPS: 2.6881244
-Sustainable DPS: 0.039488144
+DPE: 1.7400819
+DPS: 9.155714
+Crit DPS: 2.4262643
+Sustainable DPS: 0.020538136
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Mzungu Mkingaji
-DPE: 0.77554005
-DPS: 6.984091
-Crit DPS: 4.4174366
-Sustainable DPS: 0.0199919
+DPE: 1.3922793
+DPS: 15.045728
+Crit DPS: 3.9871178
+Sustainable DPS: 0.010397967
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Urquan Uppercut
-DPE: 0.6401291
-DPS: 3.57
-Crit DPS: 2.2580245
-Sustainable DPS: 0.026078744
+DPE: 1.1491842
+DPS: 7.6908
+Crit DPS: 2.038062
+Sustainable DPS: 0.0135637885
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Zebra Spitter
-DPE: 1.1316397
-DPS: 3.8219998
-Crit DPS: 2.4174144
-Sustainable DPS: 0.02259037
+DPE: 2.0315628
+DPS: 8.23368
+Crit DPS: 2.1819248
+Sustainable DPS: 0.011749452
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Advanced Red Photon Asteroid Drill
-DPE: 0.887339
-DPS: 6.7038455
-Crit DPS: 4.2401814
-Sustainable DPS: 0.029114915
+DPE: 1.5929848
+DPS: 14.442
+Crit DPS: 3.8271303
+Sustainable DPS: 0.015142931
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Anti-Capital System Mk V
-DPE: 1.1483319
-DPS: 3.3319998
-Crit DPS: 2.1074896
-Sustainable DPS: 0.022923589
+DPE: 2.0615294
+DPS: 7.17808
+Crit DPS: 1.9021912
+Sustainable DPS: 0.011922765
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Dark Diablo's Fork
-DPE: 0.8871579
-DPS: 7.3589745
-Crit DPS: 4.6545506
-Sustainable DPS: 0.029108975
+DPE: 1.5926596
+DPS: 15.853333
+Crit DPS: 4.201133
+Sustainable DPS: 0.015139835
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Dark Flaming Excommunicator
-DPE: 1.1217949
-DPS: 3.605
-Crit DPS: 2.280162
-Sustainable DPS: 0.022393845
+DPE: 2.013889
+DPS: 7.7662
+Crit DPS: 2.058043
+Sustainable DPS: 0.011647238
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Dark Gyre Mining Laser
-DPE: 0.9759501
-DPS: 16.267391
-Crit DPS: 10.289124
-Sustainable DPS: 0.092071906
+DPE: 1.752063
+DPS: 35.04461
+Crit DPS: 9.286821
+Sustainable DPS: 0.047887422
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Demolishing Surge
-DPE: 1.0470085
-DPS: 10.486
-Crit DPS: 6.632394
-Sustainable DPS: 0.020900922
+DPE: 1.8796297
+DPS: 22.58984
+Crit DPS: 5.986307
+Sustainable DPS: 0.010870756
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Hephaestus' Forging Hammer
-DPE: 1.4787741
-DPS: 15.75
-Crit DPS: 9.961873
-Sustainable DPS: 0.1673472
+DPE: 2.6547518
+DPS: 33.93
+Crit DPS: 8.991449
+Sustainable DPS: 0.08703877
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Hephaestus' Forging Maul
-DPE: 0.7592001
-DPS: 8.65
-Crit DPS: 5.4711237
-Sustainable DPS: 0.08591577
+DPE: 1.3629451
+DPS: 18.634571
+Crit DPS: 4.938161
+Sustainable DPS: 0.044685546
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Hephaestus' Forging Striker
-DPE: 0.7158886
-DPS: 9.266666
-Crit DPS: 5.861165
-Sustainable DPS: 0.081014365
+DPE: 1.2851906
+DPS: 19.963047
+Crit DPS: 5.290207
+Sustainable DPS: 0.042136293
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Red Photon Asteroid Drill
-DPE: 0.8871795
-DPS: 6.210256
-Crit DPS: 3.9279861
-Sustainable DPS: 0.02910968
+DPE: 1.5926985
+DPS: 13.378667
+Crit DPS: 3.5453463
+Sustainable DPS: 0.015140205
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Strontium Miner
-DPE: 0.9634649
-DPS: 5.1800003
-Crit DPS: 3.2763495
-Sustainable DPS: 0.039251387
+DPE: 1.729649
+DPS: 11.159201
+Crit DPS: 2.9571877
+Sustainable DPS: 0.020414993
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Vulcan's Forging Impact
-DPE: 0.75931656
-DPS: 9.3
-Crit DPS: 5.882249
-Sustainable DPS: 0.08592894
+DPE: 1.363154
+DPS: 20.034857
+Crit DPS: 5.3092365
+Sustainable DPS: 0.044692405
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Vulcan's Forging Malleus
-DPE: 1.0845435
-DPS: 13.283333
-Crit DPS: 8.401707
-Sustainable DPS: 0.12273363
+DPE: 1.9470139
+DPS: 28.616095
+Crit DPS: 7.5832653
+Sustainable DPS: 0.06383485
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Vulcan's Forging Percussor
-DPE: 0.71555555
-DPS: 9.966667
-Crit DPS: 6.303916
-Sustainable DPS: 0.08097669
+DPE: 1.2845926
+DPS: 21.471048
+Crit DPS: 5.689828
+Sustainable DPS: 0.042116694
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Adamantiumized Titan Mining Laser
-DPE: 1.0517212
-DPS: 18.299057
-Crit DPS: 11.574151
-Sustainable DPS: 0.018685471
+DPE: 1.8880901
+DPS: 39.4214
+Crit DPS: 10.446671
+Sustainable DPS: 0.009718481
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Akara Zuladura
-DPE: 0.37689593
-DPS: 3.327397
-Crit DPS: 2.1045783
-Sustainable DPS: 0.0035296439
+DPE: 0.676618
+DPS: 7.1681647
+Crit DPS: 1.8995633
+Sustainable DPS: 0.0018357992
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Amzuzazat Rasas
-DPE: 1.3526154
-DPS: 12.680769
-Crit DPS: 8.020584
-Sustainable DPS: 0.044381324
+DPE: 2.4282668
+DPS: 27.318
+Crit DPS: 7.2392693
+Sustainable DPS: 0.023083124
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Antu Pralinata
-DPE: 0.59495753
-DPS: 5.3397436
-Crit DPS: 3.377387
-Sustainable DPS: 0.019521443
+DPE: 1.0680903
+DPS: 11.503333
+Crit DPS: 3.0483828
+Sustainable DPS: 0.010153275
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Antu Pralinatasamvita
-DPE: 0.59520024
-DPS: 5.7615385
-Crit DPS: 3.6441724
-Sustainable DPS: 0.019529408
+DPE: 1.0685263
+DPS: 12.412001
+Crit DPS: 3.2891798
+Sustainable DPS: 0.01015742
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Defective Kalthi Planetary Blaster
-DPE: 0.39744887
-DPS: 9.997826
-Crit DPS: 6.3236237
-Sustainable DPS: 0.037495635
+DPE: 0.71351534
+DPS: 21.538174
+Crit DPS: 5.707616
+Sustainable DPS: 0.019501816
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Defective Kalthi Planetary Demolisher
-DPE: 1.2021389
-DPS: 45.881817
-Crit DPS: 29.020243
-Sustainable DPS: 0.49582043
+DPE: 2.1581259
+DPS: 98.84255
+Crit DPS: 26.193275
+Sustainable DPS: 0.2578807
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Demolishing Blast
-DPE: 1.0597644
-DPS: 12.019
-Crit DPS: 7.602016
-Sustainable DPS: 0.021155559
+DPE: 1.9025296
+DPS: 25.89236
+Crit DPS: 6.861475
+Sustainable DPS: 0.011003194
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Dhatri Akramavar
-DPE: 1.0468795
-DPS: 8.603636
-Crit DPS: 5.441798
-Sustainable DPS: 0.017271357
+DPE: 1.879398
+DPS: 18.53469
+Crit DPS: 4.9116926
+Sustainable DPS: 0.008982987
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Dhatri Devazaktirasa
-DPE: 1.0470937
-DPS: 6.5227275
-Crit DPS: 4.1256247
-Sustainable DPS: 0.017274896
+DPE: 1.8797826
+DPS: 14.051818
+Crit DPS: 3.723732
+Sustainable DPS: 0.0089848265
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Dhatri Zaktirasa
-DPE: 1.047376
-DPS: 6.0454545
-Crit DPS: 3.8237493
-Sustainable DPS: 0.017279552
+DPE: 1.8802894
+DPS: 13.023636
+Crit DPS: 3.4512634
+Sustainable DPS: 0.008987248
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Empyreal Comet Cracker
-DPE: 0.36748087
-DPS: 7.294737
-Crit DPS: 4.61392
-Sustainable DPS: 0.0014111729
+DPE: 0.65971565
+DPS: 15.714948
+Crit DPS: 4.164461
+Sustainable DPS: 0.0007339636
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Gigantic Mining Rocket
-DPE: 1.0826625
-DPS: 10.571325
-Crit DPS: 6.6863623
-Sustainable DPS: 0.011448138
+DPE: 1.9436369
+DPS: 22.773653
+Crit DPS: 6.035017
+Sustainable DPS: 0.005954277
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Kalthi Capital Planetary Demolisher
-DPE: 0.77130896
-DPS: 25.517187
-Crit DPS: 16.139618
-Sustainable DPS: 0.037590973
+DPE: 1.3846831
+DPS: 54.971313
+Crit DPS: 14.567398
+Sustainable DPS: 0.0195514
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Kalthi Planetary Blaster
-DPE: 0.3974273
-DPS: 15.004348
-Crit DPS: 9.490248
-Sustainable DPS: 0.037493605
+DPE: 0.7134766
+DPS: 32.323654
+Crit DPS: 8.565767
+Sustainable DPS: 0.019500757
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Kalthi Planetary Demolisher
-DPE: 1.2019528
-DPS: 68.82272
-Crit DPS: 43.530365
-Sustainable DPS: 0.49574375
+DPE: 2.1577916
+DPS: 148.26382
+Crit DPS: 39.28991
+Sustainable DPS: 0.25784072
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Lunarian Beam
-DPE: 0.90203816
-DPS: 6.15641
-Crit DPS: 3.8939288
-Sustainable DPS: 0.02959722
+DPE: 1.6193732
+DPS: 13.262667
+Crit DPS: 3.5146065
+Sustainable DPS: 0.015393776
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Lunarian Ray
-DPE: 0.90169495
-DPS: 6.65
-Crit DPS: 4.2061243
-Sustainable DPS: 0.029585956
+DPE: 1.6187571
+DPS: 14.326001
+Crit DPS: 3.7963905
+Sustainable DPS: 0.015387922
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Micro Mining Rocket
-DPE: 1.1410049
-DPS: 11.1292925
-Crit DPS: 7.039276
-Sustainable DPS: 0.023239797
+DPE: 2.0483756
+DPS: 23.975676
+Crit DPS: 6.353554
+Sustainable DPS: 0.012087224
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Mining Rocket
-DPE: 1.0826626
-DPS: 10.563637
-Crit DPS: 6.681499
-Sustainable DPS: 0.017861707
+DPE: 1.9436369
+DPS: 22.75709
+Crit DPS: 6.030628
+Sustainable DPS: 0.00929003
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Mining Rocket+
-DPE: 1.1367956
-DPS: 10.57279
-Crit DPS: 6.6872883
-Sustainable DPS: 0.017040642
+DPE: 2.040819
+DPS: 22.776812
+Crit DPS: 6.0358543
+Sustainable DPS: 0.008862989
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Mining Rocket+2
-DPE: 1.1909288
-DPS: 10.563636
-Crit DPS: 6.6814985
-Sustainable DPS: 0.016237913
+DPE: 2.1380007
+DPS: 22.757092
+Crit DPS: 6.030628
+Sustainable DPS: 0.008445482
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Nano Mining Rocket
-DPE: 1.1740718
-DPS: 11.466809
-Crit DPS: 7.2527556
-Sustainable DPS: 0.026866809
+DPE: 2.1077385
+DPS: 24.702784
+Crit DPS: 6.546238
+Sustainable DPS: 0.013973669
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Oversized Mining Rocket
-DPE: 1.082369
-DPS: 10.566456
-Crit DPS: 6.683282
-Sustainable DPS: 0.013523725
+DPE: 1.9431101
+DPS: 22.763165
+Crit DPS: 6.032238
+Sustainable DPS: 0.0070338096
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Seer's Sideminer
-DPE: 1.3521482
-DPS: 55.264996
-Crit DPS: 34.9551
-Sustainable DPS: 0.6748068
+DPE: 2.427428
+DPS: 119.056595
+Crit DPS: 31.549995
+Sustainable DPS: 0.35097304
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Selenite Pulverizer
-DPE: 1.3253217
-DPS: 19.483332
-Crit DPS: 12.323205
-Sustainable DPS: 0.20414157
+DPE: 2.3792682
+DPS: 41.972664
+Crit DPS: 11.122755
+Sustainable DPS: 0.10617585
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Titan Mining Laser
-DPE: 1.2019172
-DPS: 14.334091
-Crit DPS: 9.066311
-Sustainable DPS: 0.030983064
+DPE: 2.1577277
+DPS: 30.879728
+Crit DPS: 8.183128
+Sustainable DPS: 0.01611457
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Empyreal Extracting Cannon
-DPE: 0.3390065
-DPS: 7.2386365
-Crit DPS: 4.578437
-Sustainable DPS: 0.008738923
+DPE: 0.60859746
+DPS: 15.59409
+Crit DPS: 4.132434
+Sustainable DPS: 0.0045451913
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Kuhani Repeater
-DPE: 0.9436875
-DPS: 6.7444444
-Crit DPS: 4.2658606
-Sustainable DPS: 0.0118659455
+DPE: 1.6941439
+DPS: 14.52946
+Crit DPS: 3.8503065
+Sustainable DPS: 0.0061715827
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Luminous Focused Excavation Distributor
-DPE: 1.4604162
-DPS: 45.20526
-Crit DPS: 28.592321
-Sustainable DPS: 0.20189455
+DPE: 2.621795
+DPS: 97.38505
+Crit DPS: 25.807037
+Sustainable DPS: 0.105007164
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Lustrous Continuous Gyroscopic Borer
-DPE: 0.81446683
-DPS: 8.511364
-Crit DPS: 5.3834367
-Sustainable DPS: 0.020995356
+DPE: 1.4621619
+DPS: 18.335909
+Crit DPS: 4.8590155
+Sustainable DPS: 0.010919872
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Operative's Crusher
-DPE: 0.81439465
-DPS: 5.8293104
-Crit DPS: 3.6870382
-Sustainable DPS: 0.012081868
+DPE: 1.4620323
+DPS: 12.558
+Crit DPS: 3.3278694
+Sustainable DPS: 0.0062838863
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Wondrous Engrossed Boring Distributor
-DPE: 1.825488
-DPS: 22.26
-Crit DPS: 14.079448
-Sustainable DPS: 0.40490362
+DPE: 3.277186
+DPS: 47.9544
+Crit DPS: 12.707916
+Sustainable DPS: 0.21059401
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: Egg Chain Gun
+DPE: 3.7731185
+DPS: 18.246801
+Crit DPS: 4.8354025
+Sustainable DPS: 0.060615737
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: Rock Launcher
+DPE: 3.2879817
+DPS: 12.566666
+Crit DPS: 3.3301659
+Sustainable DPS: 0.052821927
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: Hot Glue Gun
+DPE: 3.738046
+DPS: 14.0244
+Crit DPS: 3.716466
+Sustainable DPS: 0.06005229
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: Siege Catapult
+DPE: 3.8210423
+DPS: 20.2072
+Crit DPS: 5.354907
+Sustainable DPS: 0.061385624
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: Vigilante Catapult
+DPE: 3.8217053
+DPS: 19.227
+Crit DPS: 5.095155
+Sustainable DPS: 0.061396286
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: Warm Death Catapult
+DPE: 3.2672434
+DPS: 7.6606402
+Crit DPS: 2.0300694
+Sustainable DPS: 0.018895956
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Antimatter Driver
-DPE: 2.156576
-DPS: 7.3733335
-Crit DPS: 4.6636324
-Sustainable DPS: 0.11958519
+DPE: 3.8715675
+DPS: 15.884266
+Crit DPS: 4.2093306
+Sustainable DPS: 0.06219733
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Earthshaking Cannon
-DPE: 1.7232074
-DPS: 24.15
-Crit DPS: 15.274872
-Sustainable DPS: 0.16256873
+DPE: 3.0935676
+DPS: 52.026
+Crit DPS: 13.786888
+Sustainable DPS: 0.084553435
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Faulty Hermes Caduceus
-DPE: 1.6004814
-DPS: 25.935001
-Crit DPS: 16.403885
-Sustainable DPS: 0.7987407
+DPE: 2.8732455
+DPS: 55.871403
+Crit DPS: 14.80592
+Sustainable DPS: 0.41543213
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Flaming Swingarm Catapult
-DPE: 1.5162542
-DPS: 19.295652
-Crit DPS: 12.204498
-Sustainable DPS: 0.14304464
+DPE: 2.7220373
+DPS: 41.568348
+Crit DPS: 11.015612
+Sustainable DPS: 0.07439878
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Hailstorm
-DPE: 2.3739953
-DPS: 8.429167
-Crit DPS: 5.3314466
-Sustainable DPS: 0.2056897
+DPE: 4.261887
+DPS: 18.158834
+Crit DPS: 4.812091
+Sustainable DPS: 0.10698106
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Hot Glue Sprayer
-DPE: 2.106657
-DPS: 8.75
-Crit DPS: 5.534374
-Sustainable DPS: 0.11681714
+DPE: 3.7819512
+DPS: 18.849998
+Crit DPS: 4.9952497
+Sustainable DPS: 0.06075763
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Lion Quick Snap
-DPE: 1.5752108
-DPS: 10.001514
-Crit DPS: 6.3259563
-Sustainable DPS: 0.018047038
+DPE: 2.827879
+DPS: 21.546122
+Crit DPS: 5.7097216
+Sustainable DPS: 0.009386427
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Medium Powered Knocker
-DPE: 2.1554668
-DPS: 4.6549997
-Crit DPS: 2.9442868
-Sustainable DPS: 0.06723207
+DPE: 3.8695765
+DPS: 10.0282
+Crit DPS: 2.657473
+Sustainable DPS: 0.034968007
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Primal Lion Quick Snap
-DPE: 1.3129667
-DPS: 10.070454
-Crit DPS: 6.3695607
-Sustainable DPS: 0.015042533
+DPE: 2.3570879
+DPS: 21.694635
+Crit DPS: 5.749078
+Sustainable DPS: 0.007823756
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Primal Rhino Cannon
-DPE: 1.5078274
-DPS: 4.961111
-Crit DPS: 3.1379023
-Sustainable DPS: 0.018959451
+DPE: 2.7069094
+DPS: 10.687651
+Crit DPS: 2.8322272
+Sustainable DPS: 0.009860978
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Primal Rhino Cannons
-DPE: 1.5079678
-DPS: 7.2999997
-Crit DPS: 4.617249
-Sustainable DPS: 0.018961215
+DPE: 2.7071612
+DPS: 15.726285
+Crit DPS: 4.167465
+Sustainable DPS: 0.009861896
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Primal Rhino Ray
-DPE: 1.6171272
-DPS: 18.044443
-Crit DPS: 11.413108
-Sustainable DPS: 0.9963555
+DPE: 2.9031286
+DPS: 38.87289
+Crit DPS: 10.301315
+Sustainable DPS: 0.5182134
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Primal Rhino Rays
-DPE: 1.6153846
-DPS: 4.8599997
-Crit DPS: 3.0739493
-Sustainable DPS: 0.06581048
+DPE: 2.9
+DPS: 10.469829
+Crit DPS: 2.7745047
+Sustainable DPS: 0.03422862
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Primal Zebra Bite Lasergun
-DPE: 2.1828983
-DPS: 38.394997
-Crit DPS: 24.28483
-Sustainable DPS: 1.0894033
+DPE: 3.9188225
+DPS: 82.7138
+Crit DPS: 21.919155
+Sustainable DPS: 0.56660837
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Primal Zebra Hooves Torpedoe
-DPE: 1.750248
-DPS: 8.236667
-Crit DPS: 5.2096906
-Sustainable DPS: 0.024263432
+DPE: 3.1421118
+DPS: 17.744133
+Crit DPS: 4.702195
+Sustainable DPS: 0.012619629
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Pulsius Sharpshooter
-DPE: 2.153846
-DPS: 4.2466664
-Crit DPS: 2.686016
-Sustainable DPS: 0.0530817
+DPE: 3.8666668
+DPS: 9.148533
+Crit DPS: 2.4243612
+Sustainable DPS: 0.027608264
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Pulsius Sharpshooter+
-DPE: 2.260355
-DPS: 4.2489405
-Crit DPS: 2.6874542
-Sustainable DPS: 0.050634652
+DPE: 4.0578756
+DPS: 9.153432
+Crit DPS: 2.4256592
+Sustainable DPS: 0.026335534
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Rhino Cannon
-DPE: 1.5082803
-DPS: 4.561111
-Crit DPS: 2.884902
-Sustainable DPS: 0.01896514
+DPE: 2.7077222
+DPS: 9.825936
+Crit DPS: 2.6038728
+Sustainable DPS: 0.009863938
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Rhino Cannons
-DPE: 1.5079678
-DPS: 7.2999997
-Crit DPS: 4.617249
-Sustainable DPS: 0.018961215
+DPE: 2.7071612
+DPS: 15.726285
+Crit DPS: 4.167465
+Sustainable DPS: 0.009861896
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Rhino Ray
-DPE: 1.7791274
-DPS: 21.972221
-Crit DPS: 13.897428
-Sustainable DPS: 1.0961682
+DPE: 3.193957
+DPS: 47.334442
+Crit DPS: 12.543625
+Sustainable DPS: 0.5701267
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Rhino Rays
-DPE: 1.779661
-DPS: 5.85
-Crit DPS: 3.7001243
-Sustainable DPS: 0.07250307
+DPE: 3.1949153
+DPS: 12.6025715
+Crit DPS: 3.3396816
+Sustainable DPS: 0.037709493
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Titanium Shredder
-DPE: 2.158832
-DPS: 5.0516667
-Crit DPS: 3.1951785
-Sustainable DPS: 0.1197103
+DPE: 3.8756175
+DPS: 10.882733
+Crit DPS: 2.883924
+Sustainable DPS: 0.06226239
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Titanium Shredder+
-DPE: 2.2635329
-DPS: 5.044444
-Crit DPS: 3.1906104
-Sustainable DPS: 0.113846816
+DPE: 4.0635805
+DPS: 10.867175
+Crit DPS: 2.8798013
+Sustainable DPS: 0.059212744
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Undead Rat Breath
-DPE: 2.3726978
-DPS: 9.58125
-Crit DPS: 6.0601397
-Sustainable DPS: 0.20557728
+DPE: 4.2595577
+DPS: 20.64075
+Crit DPS: 5.469799
+Sustainable DPS: 0.10692259
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Veneration Cylinder
-DPE: 1.939826
-DPS: 9.651515
-Crit DPS: 6.104582
-Sustainable DPS: 0.0888976
+DPE: 3.4824493
+DPS: 20.79212
+Crit DPS: 5.5099115
+Sustainable DPS: 0.04623643
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Vervaardiger 'Lance V' PS-Y
-DPE: 2.4230769
-DPS: 36.75
-Crit DPS: 23.24437
-Sustainable DPS: 1.4929227
+DPE: 4.35
+DPS: 79.17
+Crit DPS: 20.98005
+Sustainable DPS: 0.77648246
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Zebra Bite Lasergun
-DPE: 2.1818397
-DPS: 37.1
-Crit DPS: 23.465744
-Sustainable DPS: 1.0888749
+DPE: 3.9169216
+DPS: 79.923996
+Crit DPS: 21.17986
+Sustainable DPS: 0.56633353
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Zebra Hooves Torpedoe
-DPE: 1.7510397
-DPS: 9.088333
-Crit DPS: 5.748369
-Sustainable DPS: 0.024274409
+DPE: 3.1435332
+DPS: 19.578867
+Crit DPS: 5.1883993
+Sustainable DPS: 0.012625336
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Blockade Runner
-DPE: 2.1836228
-DPS: 4.62
-Crit DPS: 2.9221492
-Sustainable DPS: 0.0681103
+DPE: 3.9201233
+DPS: 9.9528
+Crit DPS: 2.6374917
+Sustainable DPS: 0.035424773
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Captain Bling Mass Driver
-DPE: 1.7451597
-DPS: 9.338
-Crit DPS: 5.9062843
-Sustainable DPS: 0.034837775
+DPE: 3.1329772
+DPS: 20.11672
+Crit DPS: 5.3309307
+Sustainable DPS: 0.018119436
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Corrupted Pulse
-DPE: 1.7449512
-DPS: 14.16579
-Crit DPS: 8.95986
-Sustainable DPS: 0.060307495
+DPE: 3.1326032
+DPS: 30.517157
+Crit DPS: 8.087046
+Sustainable DPS: 0.031366464
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Earthshaking Onslaught
-DPE: 1.7451205
-DPS: 27.75652
-Crit DPS: 17.555996
-Sustainable DPS: 0.16463606
+DPE: 3.1329072
+DPS: 59.79548
+Crit DPS: 15.845802
+Sustainable DPS: 0.08562869
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Frag Grenade
-DPE: 0.65436107
-DPS: 9.781578
-Crit DPS: 6.1868467
-Sustainable DPS: 0.02261546
+DPE: 1.174734
+DPS: 21.072315
+Crit DPS: 5.5841637
+Sustainable DPS: 0.011762503
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Giant High Powered Knockers
-DPE: 1.7459612
-DPS: 8.245999
-Crit DPS: 5.2155933
-Sustainable DPS: 0.034853768
+DPE: 3.134416
+DPS: 17.76424
+Crit DPS: 4.7075233
+Sustainable DPS: 0.018127756
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Hermes Caduceus
-DPE: 1.626772
-DPS: 31.5
-Crit DPS: 19.923746
-Sustainable DPS: 0.81186134
+DPE: 2.9204433
+DPS: 67.86
+Crit DPS: 17.982899
+Sustainable DPS: 0.42225632
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Hermes Stinging Caduceus
-DPE: 1.971379
-DPS: 54.727272
-Crit DPS: 34.61499
-Sustainable DPS: 0.8130924
+DPE: 3.539095
+DPS: 117.89818
+Crit DPS: 31.24302
+Sustainable DPS: 0.42289668
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Hermes Triflic Caduceus
-DPE: 1.625923
-DPS: 34.019997
-Crit DPS: 21.517643
-Sustainable DPS: 0.8114376
+DPE: 2.918919
+DPS: 73.288795
+Crit DPS: 19.421528
+Sustainable DPS: 0.42203587
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: High Powered Knocker
-DPE: 2.182628
-DPS: 4.7774997
-Crit DPS: 3.021768
-Sustainable DPS: 0.06807928
+DPE: 3.9183373
+DPS: 10.2921
+Crit DPS: 2.7274065
+Sustainable DPS: 0.035408642
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: High Powered Knockers
-DPE: 2.1834524
-DPS: 5.1625
-Crit DPS: 3.2652805
-Sustainable DPS: 0.06810498
+DPE: 3.9198167
+DPS: 11.121499
+Crit DPS: 2.947197
+Sustainable DPS: 0.035422005
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Scythe's Edge
-DPE: 2.9891253
-DPS: 7.4900002
-Crit DPS: 4.737424
-Sustainable DPS: 0.37294027
+DPE: 5.366192
+DPS: 16.135601
+Crit DPS: 4.275934
+Sustainable DPS: 0.19396959
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Trident Prongs
-DPE: 2.1826527
-DPS: 11.491666
-Crit DPS: 7.268477
-Sustainable DPS: 0.3361977
+DPE: 3.9183815
+DPS: 24.756332
+Crit DPS: 6.5604286
+Sustainable DPS: 0.17485946
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Undead Narwhal Horn
-DPE: 2.219179
-DPS: 43.75
-Crit DPS: 27.67187
-Sustainable DPS: 1.1075095
+DPE: 3.9839544
+DPS: 94.24999
+Crit DPS: 24.97625
+Sustainable DPS: 0.5760256
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Ayudhin Dvezakti
-DPE: 2.2076924
-DPS: 11.48
-Crit DPS: 7.2610984
-Sustainable DPS: 0.12241966
+DPE: 3.9633334
+DPS: 24.7312
+Crit DPS: 6.553768
+Sustainable DPS: 0.06367157
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Ayudhin Dvezaktikrura
-DPE: 2.207796
-DPS: 12.413333
-Crit DPS: 7.8514314
-Sustainable DPS: 0.12242543
+DPE: 3.9635198
+DPS: 26.741867
+Crit DPS: 7.0865936
+Sustainable DPS: 0.06367455
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Dangerous Dung
-DPE: 1.727249
-DPS: 10.549
-Crit DPS: 6.672241
-Sustainable DPS: 0.034480225
+DPE: 3.1008234
+DPS: 22.725561
+Crit DPS: 6.022274
+Sustainable DPS: 0.017933477
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Delquadrikamdon's Cannon
-DPE: 1.7663425
-DPS: 9.967999
-Crit DPS: 6.304758
-Sustainable DPS: 0.035260625
+DPE: 3.1710055
+DPS: 21.47392
+Crit DPS: 5.690589
+Sustainable DPS: 0.018339371
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Earthshaking Barrage
-DPE: 1.7667446
-DPS: 30.586956
-Crit DPS: 19.346245
-Sustainable DPS: 0.16667609
+DPE: 3.1717272
+DPS: 65.89304
+Crit DPS: 17.461655
+Sustainable DPS: 0.08668971
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Faded Torpedo
-DPE: 2.528115
-DPS: 9.595121
-Crit DPS: 6.068913
-Sustainable DPS: 0.0750558
+DPE: 4.538569
+DPS: 20.670635
+Crit DPS: 5.4777184
+Sustainable DPS: 0.039037205
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Savika Azurasa
-DPE: 2.208124
-DPS: 8.353333
-Crit DPS: 5.2834826
-Sustainable DPS: 0.122443624
+DPE: 3.9641087
+DPS: 17.995466
+Crit DPS: 4.768798
+Sustainable DPS: 0.06368401
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Bors Lance
-DPE: 1.5644692
-DPS: 15.289166
-Crit DPS: 9.670396
-Sustainable DPS: 0.02168801
+DPE: 2.808595
+DPS: 32.937233
+Crit DPS: 8.728367
+Sustainable DPS: 0.011280127
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Carcinizer Claw
-DPE: 1.7880559
-DPS: 23.952173
-Crit DPS: 15.149747
-Sustainable DPS: 0.16868661
+DPE: 3.209986
+DPS: 51.599827
+Crit DPS: 13.673954
+Sustainable DPS: 0.08773541
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Celestial Trebuchet
-DPE: 1.3181603
-DPS: 13.176042
-Crit DPS: 8.333845
-Sustainable DPS: 0.007138073
+DPE: 2.3664117
+DPS: 28.38496
+Crit DPS: 7.5220146
+Sustainable DPS: 0.0037125754
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Empyreal Breaker Cannon
-DPE: 0.670481
-DPS: 8.326316
-Crit DPS: 5.2663937
-Sustainable DPS: 0.023172585
+DPE: 1.2036731
+DPS: 17.937263
+Crit DPS: 4.753374
+Sustainable DPS: 0.012052267
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Empyreal Heavy Driver
-DPE: 1.78821
-DPS: 17.306578
-Crit DPS: 10.946408
-Sustainable DPS: 0.061802562
+DPE: 3.210263
+DPS: 37.283314
+Crit DPS: 9.880077
+Sustainable DPS: 0.032144066
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Luminous Impeded Trifurcated Arsenal
-DPE: 1.5724304
-DPS: 6.8333335
-Crit DPS: 4.3220825
-Sustainable DPS: 0.019771768
+DPE: 2.822887
+DPS: 14.720951
+Crit DPS: 3.9010515
+Sustainable DPS: 0.010283472
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Lustrous Tempered Bifurcated Arsenal
-DPE: 1.5724857
-DPS: 6.088889
-Crit DPS: 3.8512216
-Sustainable DPS: 0.019772464
+DPE: 2.8229861
+DPS: 13.117206
+Crit DPS: 3.476059
+Sustainable DPS: 0.0102838315
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Molten Metal Sprayer
-DPE: 1.748005
-DPS: 12.710526
-Crit DPS: 8.039406
-Sustainable DPS: 0.060413033
+DPE: 3.1380856
+DPS: 27.382105
+Crit DPS: 7.256258
+Sustainable DPS: 0.03142136
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Outrider Light Torpedo
-DPE: 1.3731138
-DPS: 12.517647
-Crit DPS: 7.91741
-Sustainable DPS: 0.01481985
+DPE: 2.4650662
+DPS: 26.966587
+Crit DPS: 7.146145
+Sustainable DPS: 0.007707936
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Ruined Forerunner Torpedo
-DPE: 1.1216404
-DPS: 8.589189
-Crit DPS: 5.4326606
-Sustainable DPS: 0.040888894
+DPE: 2.0136118
+DPS: 18.503569
+Crit DPS: 4.9034452
+Sustainable DPS: 0.021266682
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: The Five Piece
-DPE: 1.787938
-DPS: 16.625
-Crit DPS: 10.51531
-Sustainable DPS: 0.061793163
+DPE: 3.2097745
+DPS: 35.815
+Crit DPS: 9.490974
+Sustainable DPS: 0.03213918
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: Bule Defiler
+DPE: 2.0107176
+DPS: 15.934533
+Crit DPS: 4.2226515
+Sustainable DPS: 0.03230249
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: Ethereal Laser S
+DPE: 1.4957966
+DPS: 16.300762
+Crit DPS: 4.319702
+Sustainable DPS: 0.049041234
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: Neutron Point Defense
+DPE: 1.4965135
+DPS: 2.3912573
+Crit DPS: 0.6336832
+Sustainable DPS: 0.017663306
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: Damaged Irradiating Pulse
+DPE: 1.3039689
+DPS: 14.7784
+Crit DPS: 3.916276
+Sustainable DPS: 0.02094846
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: Doomsday Bomb
+DPE: 1.2375242
+DPS: 25.8796
+Crit DPS: 6.8580933
+Sustainable DPS: 0.004235009
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: MoveZigZagger
+DPE: 1.6737516
+DPS: 23.98438
+Crit DPS: 6.3558598
+Sustainable DPS: 0.05487566
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: Neutralizing Discharge
+DPE: 1.6298814
+DPS: 15.71336
+Crit DPS: 4.1640406
+Sustainable DPS: 0.009426348
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: Neutron Bomb
+DPE: 1.6500083
+DPS: 21.589533
+Crit DPS: 5.7212257
+Sustainable DPS: 0.006626909
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: Neutronia Big MagCannon
+DPE: 1.4233596
+DPS: 22.26284
+Crit DPS: 5.8996525
+Sustainable DPS: 0.014251967
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: ZigZagger
+DPE: 1.6738191
+DPS: 58.141777
+Crit DPS: 15.40757
+Sustainable DPS: 0.29877955
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Brackish Poseidon Current
-DPE: 0.8621754
-DPS: 3.7899997
-Crit DPS: 2.3971744
-Sustainable DPS: 0.03512487
+DPE: 1.5478102
+DPS: 8.164742
+Crit DPS: 2.1636567
+Sustainable DPS: 0.018268758
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Bule Abadi Befouler
-DPE: 1.1493343
-DPS: 8.703334
-Crit DPS: 5.5048575
-Sustainable DPS: 0.06373222
+DPE: 2.0633287
+DPS: 18.749468
+Crit DPS: 4.968609
+Sustainable DPS: 0.033147696
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Dark Curse Gatling
-DPE: 1.1658533
-DPS: 3.2717392
-Crit DPS: 2.0693746
-Sustainable DPS: 0.10998753
+DPE: 2.0929842
+DPS: 7.0482607
+Crit DPS: 1.8677888
+Sustainable DPS: 0.057205487
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Hephaestus' Glowing Mallet
-DPE: 0.9478153
-DPS: 9.25
-Crit DPS: 5.850624
-Sustainable DPS: 0.10726063
+DPE: 1.7015542
+DPS: 19.927141
+Crit DPS: 5.280692
+Sustainable DPS: 0.055787202
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Irradiating Pulse
-DPE: 0.5882353
-DPS: 12.213158
-Crit DPS: 7.7248206
-Sustainable DPS: 0.020330079
+DPE: 1.0560225
+DPS: 26.31063
+Crit DPS: 6.9723167
+Sustainable DPS: 0.010573856
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Lion Scratch
-DPE: 0.86191237
-DPS: 7.683333
-Crit DPS: 4.859707
-Sustainable DPS: 0.09753931
+DPE: 1.547338
+DPS: 16.552095
+Crit DPS: 4.386305
+Sustainable DPS: 0.050731067
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Neutralizing Pulse
-DPE: 0.9189925
-DPS: 8.505
-Crit DPS: 5.3794117
-Sustainable DPS: 0.018345399
+DPE: 1.6498104
+DPS: 18.3222
+Crit DPS: 4.855383
+Sustainable DPS: 0.009541606
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Point Defense Zeta
-DPE: 0.8618547
-DPS: 1.8166666
-Crit DPS: 1.1490414
-Sustainable DPS: 0.097532794
+DPE: 1.5472345
+DPS: 3.913619
+Crit DPS: 1.0371089
+Sustainable DPS: 0.05072767
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Primal Lion Scratch
-DPE: 0.86215794
-DPS: 8.349999
-Crit DPS: 5.2813735
-Sustainable DPS: 0.0975671
+DPE: 1.547779
+DPS: 17.988285
+Crit DPS: 4.7668953
+Sustainable DPS: 0.050745524
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Sterile Cannon
-DPE: 0.80413204
-DPS: 2.43883
-Crit DPS: 1.5425596
-Sustainable DPS: 0.0045417883
+DPE: 1.4436086
+DPS: 5.2539363
+Crit DPS: 1.392293
+Sustainable DPS: 0.0023622243
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Sucky Ares Sapper
-DPE: 1.4220612
-DPS: 3.0833333
-Crit DPS: 1.950208
-Sustainable DPS: 0.040232304
+DPE: 2.5529385
+DPS: 6.6423807
+Crit DPS: 1.760231
+Sustainable DPS: 0.020925181
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: The Emperor's Drone Controller
-DPE: 0.8621732
-DPS: 8.15
-Crit DPS: 5.154874
-Sustainable DPS: 0.097568825
+DPE: 1.5478064
+DPS: 17.557428
+Crit DPS: 4.6527185
+Sustainable DPS: 0.050746426
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: The Emperor's Ray
-DPE: 0.8532346
-DPS: 7.7089744
-Crit DPS: 4.875925
-Sustainable DPS: 0.027995897
+DPE: 1.5317594
+DPS: 16.607334
+Crit DPS: 4.4009438
+Sustainable DPS: 0.014560919
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: The Emperors Ray
-DPE: 1.3303843
-DPS: 3.5304346
-Crit DPS: 2.2329993
-Sustainable DPS: 0.12550949
+DPE: 2.3883567
+DPS: 7.6055655
+Crit DPS: 2.0154748
+Sustainable DPS: 0.06527861
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Unholy Laser
-DPE: 1.293113
-DPS: 13.916667
-Crit DPS: 8.80229
-Sustainable DPS: 0.14633663
+DPE: 2.3214457
+DPS: 29.980474
+Crit DPS: 7.944826
+Sustainable DPS: 0.076111
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Zeta Gatling Laser
-DPE: 1.2977006
-DPS: 2.5666666
-Crit DPS: 1.6234163
-Sustainable DPS: 0.14685582
+DPE: 2.3296819
+DPS: 5.529333
+Crit DPS: 1.4652734
+Sustainable DPS: 0.07638103
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Amplificative Oscillation Ion Emitter
-DPE: 0.55182767
-DPS: 5.1871796
-Crit DPS: 3.2808905
-Sustainable DPS: 0.018106287
+DPE: 0.990662
+DPS: 11.174667
+Crit DPS: 2.9612865
+Sustainable DPS: 0.009417241
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Ares Sapper
-DPE: 1.4461355
-DPS: 3.7666667
-Crit DPS: 2.3824162
-Sustainable DPS: 0.040913407
+DPE: 2.5961578
+DPS: 8.114476
+Crit DPS: 2.1503363
+Sustainable DPS: 0.021279426
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Bloodstained Ares Sapper
-DPE: 1.4455705
-DPS: 5.089189
-Crit DPS: 3.2189114
-Sustainable DPS: 0.05269762
+DPE: 2.595143
+DPS: 10.963568
+Crit DPS: 2.905345
+Sustainable DPS: 0.027408496
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Bloodstained Mars Sapper
-DPE: 1.4469119
-DPS: 5.4675674
-Crit DPS: 3.4582357
-Sustainable DPS: 0.05274652
+DPE: 2.5975516
+DPS: 11.778703
+Crit DPS: 3.121356
+Sustainable DPS: 0.02743394
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Dark Maelstrom's Rocket
-DPE: 0.947888
-DPS: 12.055555
-Crit DPS: 7.6251373
-Sustainable DPS: 0.016222756
+DPE: 1.7016847
+DPS: 25.97111
+Crit DPS: 6.8823433
+Sustainable DPS: 0.008437601
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Dark Scorch's Hecatomb
-DPE: 1.7544785
-DPS: 49.95
-Crit DPS: 31.593369
-Sustainable DPS: 1.7869284
+DPE: 3.1497066
+DPS: 107.60657
+Crit DPS: 28.51574
+Sustainable DPS: 0.9293973
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Distilled Neptune Current
-DPE: 0.96444446
-DPS: 5.0375
-Crit DPS: 3.186218
-Sustainable DPS: 0.061392643
+DPE: 1.7314075
+DPS: 10.852214
+Crit DPS: 2.8758364
+Sustainable DPS: 0.031930856
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Distilled Poseidon Current
-DPE: 0.9642936
-DPS: 4.6875
-Crit DPS: 2.9648433
-Sustainable DPS: 0.061383042
+DPE: 1.7311366
+DPS: 10.098214
+Crit DPS: 2.6760268
+Sustainable DPS: 0.03192587
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Ethereal Laser Z
-DPE: 0.8762238
-DPS: 8.95
-Crit DPS: 5.6608734
-Sustainable DPS: 0.09915888
+DPE: 1.5730304
+DPS: 19.280857
+Crit DPS: 5.1094265
+Sustainable DPS: 0.051573414
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Heavy Ares Sapper
-DPE: 1.3138795
-DPS: 4.1669807
-Crit DPS: 2.6356149
-Sustainable DPS: 0.023343122
+DPE: 2.3587265
+DPS: 8.976868
+Crit DPS: 2.37887
+Sustainable DPS: 0.012140968
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Heavy Bloodstained Ares Sapper
-DPE: 1.3141025
-DPS: 5.1904254
-Crit DPS: 3.2829432
-Sustainable DPS: 0.02968853
+DPE: 2.359127
+DPS: 11.181659
+Crit DPS: 2.9631395
+Sustainable DPS: 0.015441271
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Heavy Bloodstained Mars Sapper
-DPE: 1.3149502
-DPS: 5.5702124
-Crit DPS: 3.5231586
-Sustainable DPS: 0.029707683
+DPE: 2.3606486
+DPS: 11.999829
+Crit DPS: 3.1799545
+Sustainable DPS: 0.01545123
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Heavy Mars Sapper
-DPE: 1.3141719
-DPS: 4.4773583
-Crit DPS: 2.8319287
-Sustainable DPS: 0.023348318
+DPE: 2.3592515
+DPS: 9.64551
+Crit DPS: 2.5560598
+Sustainable DPS: 0.012143668
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Hephaestus' Glowing Hammer
-DPE: 1.3142616
-DPS: 14.766667
-Crit DPS: 9.339915
-Sustainable DPS: 0.14872995
+DPE: 2.3594124
+DPS: 31.811619
+Crit DPS: 8.4300785
+Sustainable DPS: 0.07735576
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Hephaestus' Glowing Maul
-DPE: 0.6744619
-DPS: 8.116667
-Crit DPS: 5.133791
-Sustainable DPS: 0.07632627
+DPE: 1.2108196
+DPS: 17.485619
+Crit DPS: 4.633689
+Sustainable DPS: 0.039697967
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Hephaestus' Glowing Striker
-DPE: 0.6360646
-DPS: 8.7
-Crit DPS: 5.5027485
-Sustainable DPS: 0.07198098
+DPE: 1.1418874
+DPS: 18.742285
+Crit DPS: 4.9667053
+Sustainable DPS: 0.037437953
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Nanite Ares Sapper
-DPE: 1.6436186
-DPS: 2.925641
-Crit DPS: 1.8504676
-Sustainable DPS: 0.053929575
+DPE: 2.9506867
+DPS: 6.3026667
+Crit DPS: 1.6702065
+Sustainable DPS: 0.028049253
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Nanite Mars Sapper
-DPE: 1.6449087
-DPS: 3.1499999
-Crit DPS: 1.9923745
-Sustainable DPS: 0.053971905
+DPE: 2.953003
+DPS: 6.7860003
+Crit DPS: 1.7982898
+Sustainable DPS: 0.02807127
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Neptune Hippios Current
-DPE: 0.8760905
-DPS: 3.5148935
-Crit DPS: 2.2231698
-Sustainable DPS: 0.019792855
+DPE: 1.5727911
+DPS: 7.572085
+Crit DPS: 2.0066023
+Sustainable DPS: 0.010294438
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Neutralizing Surge
-DPE: 0.9305517
-DPS: 9.835
-Crit DPS: 6.2206364
-Sustainable DPS: 0.018576147
+DPE: 1.6705618
+DPS: 21.1874
+Crit DPS: 5.614661
+Sustainable DPS: 0.0096616205
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Poseidon Current
-DPE: 0.8766968
-DPS: 4.65
-Crit DPS: 2.9411244
-Sustainable DPS: 0.03571647
+DPE: 1.5738796
+DPS: 10.017428
+Crit DPS: 2.6546183
+Sustainable DPS: 0.018576454
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Poseidon Hippios Current
-DPE: 0.8764724
-DPS: 3.2691488
-Crit DPS: 2.0677361
-Sustainable DPS: 0.01980148
+DPE: 1.5734769
+DPS: 7.042681
+Crit DPS: 1.8663106
+Sustainable DPS: 0.010298929
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Surging Neptune Current
-DPE: 0.7887013
-DPS: 7.06282
-Crit DPS: 4.4672327
-Sustainable DPS: 0.025878465
+DPE: 1.4159068
+DPS: 15.215334
+Crit DPS: 4.0320635
+Sustainable DPS: 0.013459624
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Surging Neptune Hippios Current
-DPE: 0.7885516
-DPS: 4.7215686
-Crit DPS: 2.9863915
-Sustainable DPS: 0.01513021
+DPE: 1.415638
+DPS: 10.171608
+Crit DPS: 2.695476
+Sustainable DPS: 0.007869357
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Surging Poseidon Current
-DPE: 0.7886231
-DPS: 6.56923
-Crit DPS: 4.155037
-Sustainable DPS: 0.025875898
+DPE: 1.4157665
+DPS: 14.152
+Crit DPS: 3.7502804
+Sustainable DPS: 0.01345829
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Surging Poseidon Hippios Current
-DPE: 0.78856266
-DPS: 4.3990192
-Crit DPS: 2.7823792
-Sustainable DPS: 0.015130421
+DPE: 1.4156576
+DPS: 9.476745
+Crit DPS: 2.5113373
+Sustainable DPS: 0.007869466
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Vulcan's Flashing Malleus
-DPE: 0.9641756
-DPS: 6.79
-Crit DPS: 4.294674
-Sustainable DPS: 0.039280336
+DPE: 1.7309248
+DPS: 14.627601
+Crit DPS: 3.8763142
+Sustainable DPS: 0.020430058
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Vulcan's Flashing Percussor
-DPE: 0.63620454
-DPS: 5.0899997
-Crit DPS: 3.2194242
-Sustainable DPS: 0.025918858
+DPE: 1.1421387
+DPS: 10.965315
+Crit DPS: 2.9058084
+Sustainable DPS: 0.013480632
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Vulcan's Glowing Impact
-DPE: 0.6748512
-DPS: 8.716667
-Crit DPS: 5.513291
-Sustainable DPS: 0.076370314
+DPE: 1.2115185
+DPS: 18.77819
+Crit DPS: 4.97622
+Sustainable DPS: 0.039720878
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Vulcan's Glowing Malleus
-DPE: 0.9638887
-DPS: 12.449999
-Crit DPS: 7.874623
-Sustainable DPS: 0.10907958
+DPE: 1.7304097
+DPS: 26.820856
+Crit DPS: 7.107527
+Sustainable DPS: 0.05673326
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Vulcan's Glowing Percussor
-DPE: 0.63615716
-DPS: 9.333333
-Crit DPS: 5.9033318
-Sustainable DPS: 0.07199146
+DPE: 1.1420535
+DPS: 20.106667
+Crit DPS: 5.328266
+Sustainable DPS: 0.037443396
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Ayudhin Akrama
-DPE: 0.9795402
-DPS: 6.8599997
-Crit DPS: 4.338949
-Sustainable DPS: 0.039906297
+DPE: 1.7585081
+DPS: 14.778399
+Crit DPS: 3.916276
+Sustainable DPS: 0.02075562
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Ayudhin Akramakrura
-DPE: 0.9793815
-DPS: 7.4100003
-Crit DPS: 4.6868243
-Sustainable DPS: 0.039899826
+DPE: 1.758223
+DPS: 15.963258
+Crit DPS: 4.2302628
+Sustainable DPS: 0.020752253
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Bule Abadi Transgressor
-DPE: 1.1781646
-DPS: 9.205
-Crit DPS: 5.822161
-Sustainable DPS: 0.0653309
+DPE: 2.1150863
+DPS: 19.8302
+Crit DPS: 5.255003
+Sustainable DPS: 0.03397919
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Cirdan's Proton Stream
-DPE: 1.0597426
-DPS: 13.607575
-Crit DPS: 8.60679
-Sustainable DPS: 0.048565477
+DPE: 1.9024903
+DPS: 29.314608
+Crit DPS: 7.7683697
+Sustainable DPS: 0.025259336
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Corrupted Conversion Ray
-DPE: 1.3461539
-DPS: 0.23709677
-Crit DPS: 0.14996368
-Sustainable DPS: 0.06990794
+DPE: 2.4166667
+DPS: 0.5107742
+Crit DPS: 0.13535514
+Sustainable DPS: 0.03635974
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Corrupted Cyborg Neutronizer
-DPE: 1.0684171
-DPS: 25.024998
-Crit DPS: 15.828308
-Sustainable DPS: 0.0788768
+DPE: 1.9180632
+DPS: 53.911
+Crit DPS: 14.286415
+Sustainable DPS: 0.041024532
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Damaged Kalthi Scopic Blaster
-DPE: 0.82718
-DPS: 5.4944444
-Crit DPS: 3.4752355
-Sustainable DPS: 0.010400977
+DPE: 1.4849851
+DPS: 11.836603
+Crit DPS: 3.1366997
+Sustainable DPS: 0.0054096403
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Damaged Kalthi Striker
-DPE: 0.58808833
-DPS: 4.4833336
-Crit DPS: 2.835708
-Sustainable DPS: 0.0665517
+DPE: 1.0557587
+DPS: 9.658381
+Crit DPS: 2.5594711
+Sustainable DPS: 0.03461414
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Hazardous Oomping Burst
-DPE: 1.1778538
-DPS: 13.941667
-Crit DPS: 8.818102
-Sustainable DPS: 0.06531366
+DPE: 2.1145282
+DPS: 30.034332
+Crit DPS: 7.959097
+Sustainable DPS: 0.03397022
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Hazardous Oomping Burst+
-DPE: 1.2320646
-DPS: 13.888889
-Crit DPS: 8.784721
-Sustainable DPS: 0.061968017
+DPE: 2.2118495
+DPS: 29.920633
+Crit DPS: 7.9289665
+Sustainable DPS: 0.032230113
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Kalthi Elucidator Beam
-DPE: 0.7835118
-DPS: 16.248075
-Crit DPS: 10.276905
-Sustainable DPS: 0.057843424
+DPE: 1.4065903
+DPS: 35.003002
+Crit DPS: 9.275795
+Sustainable DPS: 0.030084888
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Kalthi Scopic Blaster
-DPE: 0.8272018
-DPS: 8.244444
-Crit DPS: 5.2146096
-Sustainable DPS: 0.010401249
+DPE: 1.4850242
+DPS: 17.760887
+Crit DPS: 4.7066345
+Sustainable DPS: 0.005409782
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Kalthi Striker
-DPE: 0.58762413
-DPS: 6.733333
-Crit DPS: 4.2588325
-Sustainable DPS: 0.06649917
+DPE: 1.0549253
+DPS: 14.505525
+Crit DPS: 3.8439636
+Sustainable DPS: 0.03458681
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Lunarian Pulverizer
-DPE: 1.1774544
-DPS: 44.8875
-Crit DPS: 28.391338
-Sustainable DPS: 0.9181619
+DPE: 2.1138108
+DPS: 96.7005
+Crit DPS: 25.625633
+Sustainable DPS: 0.4775442
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Neutralizing Blast
-DPE: 0.94223446
-DPS: 11.263
-Crit DPS: 7.1238456
-Sustainable DPS: 0.018809365
+DPE: 1.6915352
+DPS: 24.26372
+Crit DPS: 6.429886
+Sustainable DPS: 0.009782921
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Neutron Clench
-DPE: 1.5874598
-DPS: 14.841891
-Crit DPS: 9.387495
-Sustainable DPS: 0.057870135
+DPE: 2.8498685
+DPS: 31.973677
+Crit DPS: 8.473024
+Sustainable DPS: 0.030098777
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Point Defense Xray
-DPE: 0.8226496
-DPS: 1.375
-Crit DPS: 0.8696873
-Sustainable DPS: 0.20946622
+DPE: 1.4768518
+DPS: 2.9621427
+Crit DPS: 0.78496766
+Sustainable DPS: 0.10894523
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Polarized Catapult
-DPE: 0.9420329
-DPS: 14.202632
-Crit DPS: 8.983163
-Sustainable DPS: 0.032557726
+DPE: 1.6911733
+DPS: 30.596527
+Crit DPS: 8.10808
+Sustainable DPS: 0.016933564
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Rajanicaravizvadrz Matra
-DPE: 0.56113565
-DPS: 8.963043
-Crit DPS: 5.6691236
-Sustainable DPS: 0.05293798
+DPE: 1.0073721
+DPS: 19.308958
+Crit DPS: 5.1168737
+Sustainable DPS: 0.027533514
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Salvaged Kalthi Elucidator Beam
-DPE: 0.78342944
-DPS: 10.823076
-Crit DPS: 6.8455944
-Sustainable DPS: 0.057837345
+DPE: 1.4064424
+DPS: 23.316002
+Crit DPS: 6.1787395
+Sustainable DPS: 0.03008172
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Selenite Beam
-DPE: 0.71243393
-DPS: 14.95577
-Crit DPS: 9.459522
-Sustainable DPS: 0.052596044
+DPE: 1.2789887
+DPS: 32.219
+Crit DPS: 8.538034
+Sustainable DPS: 0.027355673
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Selenite Ray
-DPE: 0.7122507
-DPS: 16.153847
-Crit DPS: 10.217306
-Sustainable DPS: 0.05258252
+DPE: 1.2786597
+DPS: 34.8
+Crit DPS: 9.222
+Sustainable DPS: 0.02734864
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Subjugator Laser
-DPE: 0.48005134
-DPS: 2.03
-Crit DPS: 1.2839746
-Sustainable DPS: 0.019557204
+DPE: 0.8618065
+DPS: 4.3732
+Crit DPS: 1.1588979
+Sustainable DPS: 0.010171876
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Vazi Pralinata
-DPE: 0.3526999
-DPS: 3.3294868
-Crit DPS: 2.1059
-Sustainable DPS: 0.01157261
+DPE: 0.6331804
+DPS: 7.172667
+Crit DPS: 1.9007568
+Sustainable DPS: 0.0060190186
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Vazi Pralinatasamvita
-DPE: 0.3526426
-DPS: 3.5987177
-Crit DPS: 2.2761884
-Sustainable DPS: 0.011570729
+DPE: 0.6330775
+DPS: 7.752667
+Crit DPS: 2.0544567
+Sustainable DPS: 0.0060180407
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Withering Burst
-DPE: 0.96208286
-DPS: 11.228689
-Crit DPS: 7.1021447
-Sustainable DPS: 0.012903514
+DPE: 1.7271677
+DPS: 24.189804
+Crit DPS: 6.4102974
+Sustainable DPS: 0.0067112315
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Celestial Defiler
-DPE: 0.73240405
-DPS: 14.082353
-Crit DPS: 8.907086
-Sustainable DPS: 0.007904749
+DPE: 1.3148397
+DPS: 30.33741
+Crit DPS: 8.039413
+Sustainable DPS: 0.00411133
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Empyreal Solar Pulse
-DPE: 0.26785076
-DPS: 11.798684
-Crit DPS: 7.462666
-Sustainable DPS: 0.009257225
+DPE: 0.4808559
+DPS: 25.417736
+Crit DPS: 6.7357006
+Sustainable DPS: 0.0048147663
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Imperiled Polarized Catapult
-DPE: 0.953683
-DPS: 15.694736
-Crit DPS: 9.926918
-Sustainable DPS: 0.032960366
+DPE: 1.7120883
+DPS: 33.810947
+Crit DPS: 8.9599
+Sustainable DPS: 0.017142981
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Imperiled Withering Burst
-DPE: 0.97654396
-DPS: 12.543549
-Crit DPS: 7.933793
-Sustainable DPS: 0.0126783755
+DPE: 1.7531289
+DPS: 27.022387
+Crit DPS: 7.1609325
+Sustainable DPS: 0.006594136
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Luminous Accelerated Accretion Applicator
-DPE: 0.5858482
-DPS: 20.551176
-Crit DPS: 12.998616
-Sustainable DPS: 0.0040467135
+DPE: 1.0517371
+DPS: 44.273106
+Crit DPS: 11.732372
+Sustainable DPS: 0.0021047315
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Luminous Distended Refractive Emission
-DPE: 0.7962522
-DPS: 13.896591
-Crit DPS: 8.789593
-Sustainable DPS: 0.02052582
+DPE: 1.4294623
+DPS: 29.937227
+Crit DPS: 7.933365
+Sustainable DPS: 0.010675661
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Operative's Blaster
-DPE: 0.34326133
-DPS: 19.813044
-Crit DPS: 12.531748
-Sustainable DPS: 0.032383546
+DPE: 0.61623585
+DPS: 42.682957
+Crit DPS: 11.310984
+Sustainable DPS: 0.016842972
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Out of Phase
-DPE: 0.7339031
-DPS: 7.298666
-Crit DPS: 4.6164055
-Sustainable DPS: 0.0065113553
+DPE: 1.3175309
+DPS: 15.723413
+Crit DPS: 4.166704
+Sustainable DPS: 0.003386614
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Point Defense Omega
-DPE: 0.79640007
-DPS: 2.705769
-Crit DPS: 1.7113986
-Sustainable DPS: 0.058794912
+DPE: 1.4297279
+DPS: 5.8290005
+Crit DPS: 1.5446849
+Sustainable DPS: 0.03057976
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Red Beam Alpha
-DPE: 1.0748906
-DPS: 20.923914
-Crit DPS: 13.234373
-Sustainable DPS: 0.10140603
+DPE: 1.9296846
+DPS: 45.076088
+Crit DPS: 11.945164
+Sustainable DPS: 0.052742183
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Wondrous Swelled Refractive Emission
-DPE: 0.8961316
-DPS: 6.87
-Crit DPS: 4.345274
-Sustainable DPS: 0.036508236
+DPE: 1.6087694
+DPS: 14.799943
+Crit DPS: 3.9219847
+Sustainable DPS: 0.018988257
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: Bule Stethl
+DPE: 1.3737792
+DPS: 185.658
+Crit DPS: 49.19937
+Sustainable DPS: 0.11753242
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: Larceny Laser
+DPE: 1.1514058
+DPS: 128.934
+Crit DPS: 34.16751
+Sustainable DPS: 0.1375848
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: Love Cylinder
+DPE: 1.5346663
+DPS: 8.02256
+Crit DPS: 2.1259785
+Sustainable DPS: 0.0088756755
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: Morgan's Liposuction
+DPE: 1.935747
+DPS: 43.193428
+Crit DPS: 11.446259
+Sustainable DPS: 0.14279729
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: Prognosticator Cylinder
+DPE: 1.5346385
+DPS: 8.927361
+Crit DPS: 2.3657503
+Sustainable DPS: 0.008875514
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: Vampyre Fang
+DPE: 1.3082708
+DPS: 15.510858
+Crit DPS: 4.1103773
+Sustainable DPS: 0.042893004
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: Damaged Excise Pulse Cannon
+DPE: 1.4255537
+DPS: 21.896162
+Crit DPS: 5.8024826
+Sustainable DPS: 0.008244627
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: Toomuch Liposuction
+DPE: 1.782854
+DPS: 19.176731
+Crit DPS: 5.081834
+Sustainable DPS: 0.028641824
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Excise Pulse Cannon
-DPE: 0.8043012
-DPS: 11.787999
-Crit DPS: 7.455908
-Sustainable DPS: 0.01605587
+DPE: 1.4439123
+DPS: 25.39472
+Crit DPS: 6.729601
+Sustainable DPS: 0.0083508035
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Hephaestus' Paring Mallet
-DPE: 0.82949734
-DPS: 6.41
-Crit DPS: 4.054324
-Sustainable DPS: 0.033793572
+DPE: 1.4891454
+DPS: 13.808971
+Crit DPS: 3.659377
+Sustainable DPS: 0.017576339
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Lacerating Bloom
-DPE: 0.7743033
-DPS: 3.2410958
-Crit DPS: 2.0499926
-Sustainable DPS: 0.0072513777
+DPE: 1.390059
+DPS: 6.982247
+Crit DPS: 1.8502955
+Sustainable DPS: 0.0037715079
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Lancing Tusks
-DPE: 1.005312
-DPS: 38.325
-Crit DPS: 24.240559
-Sustainable DPS: 0.7839278
+DPE: 1.8047742
+DPS: 82.563
+Crit DPS: 21.879196
+Sustainable DPS: 0.4077278
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Panther Fang
-DPE: 1.0177662
-DPS: 52.989998
-Crit DPS: 33.516167
-Sustainable DPS: 0.50792927
+DPE: 1.8271328
+DPS: 114.155594
+Crit DPS: 30.251228
+Sustainable DPS: 0.2641785
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Panther Fangs
-DPE: 1.0178335
-DPS: 65.835
-Crit DPS: 41.64063
-Sustainable DPS: 0.5079628
+DPE: 1.8272538
+DPS: 141.82741
+Crit DPS: 37.58426
+Sustainable DPS: 0.264196
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Primal Panther Fangs
-DPE: 1.0179386
-DPS: 54.845
-Crit DPS: 34.689457
-Sustainable DPS: 0.5080153
+DPE: 1.8274422
+DPS: 118.1518
+Crit DPS: 31.310226
+Sustainable DPS: 0.26422325
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Psionic Wave Amplifier Delta
-DPE: 0.9046154
-DPS: 60.136364
-Crit DPS: 38.036243
-Sustainable DPS: 0.37310734
+DPE: 1.624
+DPS: 129.5509
+Crit DPS: 34.330986
+Sustainable DPS: 0.19405642
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Sweeney T's Razor
-DPE: 0.7538944
-DPS: 6.25
-Crit DPS: 3.9531243
-Sustainable DPS: 0.03071352
+DPE: 1.35342
+DPS: 13.464286
+Crit DPS: 3.5680351
+Sustainable DPS: 0.015974374
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Dark Diablo's Trident
-DPE: 0.68984646
-DPS: 8.767948
-Crit DPS: 5.545726
-Sustainable DPS: 0.022634892
+DPE: 1.2384387
+DPS: 18.888666
+Crit DPS: 5.005496
+Sustainable DPS: 0.011772608
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Hephaestus' Paring Hammer
-DPE: 1.1500683
-DPS: 10.219999
-Crit DPS: 6.4641485
-Sustainable DPS: 0.046853572
+DPE: 2.0646465
+DPS: 22.0168
+Crit DPS: 5.8344517
+Sustainable DPS: 0.02436896
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Hephaestus' Paring Maul
-DPE: 0.59023875
-DPS: 5.62
-Crit DPS: 3.554649
-Sustainable DPS: 0.024046218
+DPE: 1.0596191
+DPS: 12.107086
+Crit DPS: 3.2083778
+Sustainable DPS: 0.012506654
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Hephaestus' Paring Striker
-DPE: 0.5566784
-DPS: 6.02
-Crit DPS: 3.8076491
-Sustainable DPS: 0.022678977
+DPE: 0.9993704
+DPS: 12.968801
+Crit DPS: 3.4367323
+Sustainable DPS: 0.01179554
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Kleptomaniac Laser
-DPE: 0.6745175
-DPS: 70.76363
-Crit DPS: 44.757988
-Sustainable DPS: 0.27820376
+DPE: 1.2109197
+DPS: 152.44508
+Crit DPS: 40.39794
+Sustainable DPS: 0.14469627
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Lacerating Flower
-DPE: 0.6978242
-DPS: 4.5036144
-Crit DPS: 2.8485355
-Sustainable DPS: 0.005055278
+DPE: 1.2527606
+DPS: 9.702073
+Crit DPS: 2.5710492
+Sustainable DPS: 0.0026292952
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Lancing Cestus
-DPE: 1.0177515
-DPS: 45.149998
-Crit DPS: 28.557367
-Sustainable DPS: 0.79362786
+DPE: 1.8271062
+DPS: 97.266
+Crit DPS: 25.77549
+Sustainable DPS: 0.41277298
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Strontium Cannon
-DPE: 0.69778603
-DPS: 7.8444443
-Crit DPS: 4.96161
-Sustainable DPS: 0.008773974
+DPE: 1.2526922
+DPS: 16.899174
+Crit DPS: 4.478281
+Sustainable DPS: 0.0045634224
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Vervaardiger 'Lacerator' SG-X
-DPE: 1.3947766
-DPS: 58.566666
-Crit DPS: 37.04341
-Sustainable DPS: 0.85935944
+DPE: 2.503956
+DPS: 126.16932
+Crit DPS: 33.434868
+Sustainable DPS: 0.44696042
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Vulcan's Paring Impact
-DPE: 0.5901484
-DPS: 6.04
-Crit DPS: 3.8202991
-Sustainable DPS: 0.024042537
+DPE: 1.059457
+DPS: 13.011887
+Crit DPS: 3.4481497
+Sustainable DPS: 0.01250474
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Vulcan's Paring Malleus
-DPE: 0.8432087
-DPS: 8.63
-Crit DPS: 5.458474
-Sustainable DPS: 0.034352172
+DPE: 1.5137606
+DPS: 18.591486
+Crit DPS: 4.9267435
+Sustainable DPS: 0.01786687
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Vulcan's Paring Percussor
-DPE: 0.55643606
-DPS: 6.47
-Crit DPS: 4.0922737
-Sustainable DPS: 0.022669101
+DPE: 0.9989353
+DPS: 13.938229
+Crit DPS: 3.6936302
+Sustainable DPS: 0.011790402
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Capital Death Trebuchet Driver
-DPE: 0.70520836
-DPS: 24.453335
-Crit DPS: 15.466731
-Sustainable DPS: 0.017379913
+DPE: 1.266017
+DPS: 52.679466
+Crit DPS: 13.960056
+Sustainable DPS: 0.009039447
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Capital Lipo Driver
-DPE: 0.9273931
-DPS: 19.207575
-Crit DPS: 12.148788
-Sustainable DPS: 0.042500217
+DPE: 1.6648916
+DPS: 41.37861
+Crit DPS: 10.96533
+Sustainable DPS: 0.022104744
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Cara Amzuchid
-DPE: 1.2861117
-DPS: 18.632353
-Crit DPS: 11.784961
-Sustainable DPS: 0.2220936
+DPE: 2.3088768
+DPS: 40.13941
+Crit DPS: 10.636942
+Sustainable DPS: 0.115512826
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Cara Amzuchidara
-DPE: 1.285623
-DPS: 20.114704
-Crit DPS: 12.722548
-Sustainable DPS: 0.22200918
+DPE: 2.3079994
+DPS: 43.33282
+Crit DPS: 11.483196
+Sustainable DPS: 0.11546895
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Chid Adiz Mardana
-DPE: 1.133453
-DPS: 17.36875
-Crit DPS: 10.985732
-Sustainable DPS: 0.09820559
+DPE: 2.0348182
+DPS: 37.41725
+Crit DPS: 9.915571
+Sustainable DPS: 0.051077608
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Corrupted Cyborg Incision
-DPE: 0.62323636
-DPS: 20.515383
-Crit DPS: 12.975977
-Sustainable DPS: 0.046010956
+DPE: 1.1188579
+DPS: 44.196
+Crit DPS: 11.711941
+Sustainable DPS: 0.023930715
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Corrupted Cyborg Reach
-DPE: 1.4621327
-DPS: 4.101282
-Crit DPS: 2.5940604
-Sustainable DPS: 0.047974754
+DPE: 2.6248763
+DPS: 8.835334
+Crit DPS: 2.3413634
+Sustainable DPS: 0.024952099
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Harrier Talons
-DPE: 0.72385776
-DPS: 6.5333333
-Crit DPS: 4.132333
-Sustainable DPS: 0.009101802
+DPE: 1.2994971
+DPS: 14.074666
+Crit DPS: 3.729786
+Sustainable DPS: 0.004733927
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Hazardous PUT-TY Burst
-DPE: 1.0302889
-DPS: 17.733334
-Crit DPS: 11.2163315
-Sustainable DPS: 0.057130985
+DPE: 1.849614
+DPS: 38.202663
+Crit DPS: 10.123705
+Sustainable DPS: 0.029714331
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Hazardous PUT-TY Burst+
-DPE: 1.0811256
-DPS: 17.722221
-Crit DPS: 11.209303
-Sustainable DPS: 0.054376367
+DPE: 1.9408778
+DPS: 38.178726
+Crit DPS: 10.117361
+Sustainable DPS: 0.028281627
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Lacerating Blossom
-DPE: 0.7077056
-DPS: 5.127711
-Crit DPS: 3.2432766
-Sustainable DPS: 0.0051268623
+DPE: 1.2705002
+DPS: 11.046555
+Crit DPS: 2.9273367
+Sustainable DPS: 0.002666527
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Lancing Talon
-DPE: 1.0303054
-DPS: 49.7
-Crit DPS: 31.435244
-Sustainable DPS: 0.80341727
+DPE: 1.8496436
+DPS: 107.068
+Crit DPS: 28.373016
+Sustainable DPS: 0.41786447
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Phased Cannon
-DPE: 0.9272558
-DPS: 22.855
-Crit DPS: 14.455785
-Sustainable DPS: 0.1156897
+DPE: 1.664645
+DPS: 49.2362
+Crit DPS: 13.047592
+Sustainable DPS: 0.06017125
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Rajanicaragupta Amzuchid
-DPE: 1.1690894
-DPS: 11.34
-Crit DPS: 7.172549
-Sustainable DPS: 0.04762849
+DPE: 2.098794
+DPS: 24.4296
+Crit DPS: 6.4738445
+Sustainable DPS: 0.024772005
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Resection Clench
-DPE: 1.3890383
-DPS: 18.843243
-Crit DPS: 11.918348
-Sustainable DPS: 0.05063676
+DPE: 2.4936547
+DPS: 40.59373
+Crit DPS: 10.757338
+Sustainable DPS: 0.026336635
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Selenite Pulse Gun
-DPE: 0.8243058
-DPS: 19.673683
-Crit DPS: 12.443602
-Sustainable DPS: 0.028488943
+DPE: 1.4798253
+DPS: 42.382736
+Crit DPS: 11.231424
+Sustainable DPS: 0.014817353
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Single Lacerating Blossom
-DPE: 0.70775515
-DPS: 5.153012
-Crit DPS: 3.2592793
-Sustainable DPS: 0.005127221
+DPE: 1.2705891
+DPS: 11.10106
+Crit DPS: 2.941781
+Sustainable DPS: 0.002666714
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Vampyre Large Fang
-DPE: 0.70109373
-DPS: 11.9
-Crit DPS: 7.526748
-Sustainable DPS: 0.06614174
+DPE: 1.2586304
+DPS: 25.636
+Crit DPS: 6.793539
+Sustainable DPS: 0.034400906
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Crystalline Cannon
-DPE: 0.73382175
-DPS: 16.606579
-Crit DPS: 10.503658
-Sustainable DPS: 0.02536171
+DPE: 1.3173848
+DPS: 35.775314
+Crit DPS: 9.480457
+Sustainable DPS: 0.013190852
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Empyreal Divide
-DPE: 0.5485797
-DPS: 27.278124
-Crit DPS: 17.25341
-Sustainable DPS: 0.02673591
+DPE: 0.98483115
+DPS: 58.764874
+Crit DPS: 15.572689
+Sustainable DPS: 0.013905583
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Imperiled Phased Cannon
-DPE: 0.93855166
-DPS: 26.564999
-Crit DPS: 16.802359
-Sustainable DPS: 0.117099054
+DPE: 1.6849238
+DPS: 57.2286
+Crit DPS: 15.165577
+Sustainable DPS: 0.060904257
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Luminous Destabilizing Implosion Rigidifier
-DPE: 0.20505647
-DPS: 14.291667
-Crit DPS: 9.039477
-Sustainable DPS: 0.002842668
+DPE: 0.36812517
+DPS: 30.788332
+Crit DPS: 8.158907
+Sustainable DPS: 0.0014784968
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Luminous Discrete Oscillator Cluster
-DPE: 0.83116996
-DPS: 110.08846
-Crit DPS: 69.630936
-Sustainable DPS: 0.24544734
+DPE: 1.492148
+DPS: 237.16202
+Crit DPS: 62.84793
+Sustainable DPS: 0.12765935
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Luminous Iterative Focusing Emitter
-DPE: 1.2816378
-DPS: 23.579348
-Crit DPS: 14.913935
-Sustainable DPS: 0.030227678
+DPE: 2.300845
+DPS: 50.796654
+Crit DPS: 13.461113
+Sustainable DPS: 0.015721686
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Operative's Barrage
-DPE: 0.6420639
-DPS: 11.956
-Crit DPS: 7.5621686
-Sustainable DPS: 0.0056965365
+DPE: 1.1526576
+DPS: 25.75664
+Crit DPS: 6.82551
+Sustainable DPS: 0.00296282
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Slice and Dice
-DPE: 0.9387652
-DPS: 16.863636
-Crit DPS: 10.666248
-Sustainable DPS: 0.043021373
+DPE: 1.685307
+DPS: 36.32909
+Crit DPS: 9.627209
+Sustainable DPS: 0.022375798
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Wondrous Weakened Ruptured Rigidifier
-DPE: 1.1473051
-DPS: 12.789582
-Crit DPS: 8.089409
-Sustainable DPS: 0.09940577
+DPE: 2.059686
+DPS: 27.552418
+Crit DPS: 7.3013897
+Sustainable DPS: 0.051701833
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: Apprentice's Wand
+DPE: 5.533109
+DPS: 5.3408337
+Crit DPS: 1.4153209
+Sustainable DPS: 0.13889103
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: Master Chain Gatling Transfer Prototype
+DPE: 4.53883
+DPS: 2.9931517
+Crit DPS: 0.79318523
+Sustainable DPS: 0.060261987
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: Golagoay Vazaha Re-structron
+DPE: 5.1197534
+DPS: 21.5644
+Crit DPS: 5.7145653
+Sustainable DPS: 0.74024653
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: Healing Burst IV
+DPE: 4.6140704
+DPS: 14.597441
+Crit DPS: 3.8683214
+Sustainable DPS: 0.10674108
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: Parasitic Shield Transference IV
+DPE: 5.624757
+DPS: 7.897158
+Crit DPS: 2.0927467
+Sustainable DPS: 0.22528067
+HPS: 0
+Crit HPS: 0
+Sustainable HPS: 0
+Weapon: Parasitic Shield Transference IV+
+DPE: 5.8791423
+DPS: 7.881005
+Crit DPS: 2.0884662
+Sustainable DPS: 0.21465214
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Armada Chain Gatling Transfer
-DPE: 2.905983
-DPS: 0.714
-Crit DPS: 0.4516049
-Sustainable DPS: 0.058010712
+DPE: 5.216932
+DPS: 1.5381601
+Crit DPS: 0.40761244
+Sustainable DPS: 0.030171897
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Armada Charge Wand
-DPE: 2.8967867
-DPS: 2.975
-Crit DPS: 1.881687
-Sustainable DPS: 0.16063094
+DPE: 5.2004223
+DPS: 6.409
+Crit DPS: 1.6983848
+Sustainable DPS: 0.08354557
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Armada Wand
-DPE: 2.9017096
-DPS: 2.2633333
-Crit DPS: 1.431558
-Sustainable DPS: 0.1609039
+DPE: 5.2092595
+DPS: 4.875867
+Crit DPS: 1.2921047
+Sustainable DPS: 0.08368756
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Brackish Poseidon Shield Transference
-DPE: 2.8994086
-DPS: 1.029
-Crit DPS: 0.6508424
-Sustainable DPS: 0.057879478
+DPE: 5.205128
+DPS: 2.2167602
+Crit DPS: 0.58744144
+Sustainable DPS: 0.030103633
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Bunny Resurrection
-DPE: 2.8974361
-DPS: 2.3730001
-Crit DPS: 1.5009222
-Sustainable DPS: 0.057840098
+DPE: 5.2015877
+DPS: 5.11212
+Crit DPS: 1.3547118
+Sustainable DPS: 0.030083152
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Chain Gatling Overcharger
-DPE: 2.5925927
-DPS: 0.96515155
-Crit DPS: 0.61045825
-Sustainable DPS: 0.11881235
+DPE: 4.654321
+DPS: 2.079212
+Crit DPS: 0.5509912
+Sustainable DPS: 0.061795365
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Lover's Protection
-DPE: 2.6054592
-DPS: 3.340909
-Crit DPS: 2.1131244
-Sustainable DPS: 0.11940198
+DPE: 4.6774197
+DPS: 7.1972723
+Crit DPS: 1.9072771
+Sustainable DPS: 0.062102042
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Master Chain Gatling Transfer
-DPE: 2.5994694
-DPS: 1.3363636
-Crit DPS: 0.8452498
-Sustainable DPS: 0.11912748
+DPE: 4.6666675
+DPS: 2.878909
+Crit DPS: 0.76291084
+Sustainable DPS: 0.061959278
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Primal Rhino Restructuranter
-DPE: 2.3259387
-DPS: 8.65
-Crit DPS: 5.4711237
-Sustainable DPS: 0.14805987
+DPE: 4.1756144
+DPS: 18.634571
+Crit DPS: 4.938161
+Sustainable DPS: 0.077007264
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Rhino Restructuranter
-DPE: 2.3245778
-DPS: 6.1949997
-Crit DPS: 3.9183366
-Sustainable DPS: 0.12890114
+DPE: 4.1731706
+DPS: 13.345799
+Crit DPS: 3.5366364
+Sustainable DPS: 0.06704262
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: The Emperor's Wand
-DPE: 2.8949547
-DPS: 2.1875
-Crit DPS: 1.3835936
-Sustainable DPS: 0.09029776
+DPE: 5.1971326
+DPS: 4.7124996
+Crit DPS: 1.2488124
+Sustainable DPS: 0.046964664
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Distilled Neptune Shield Transference
-DPE: 3.220211
-DPS: 2.0015624
-Crit DPS: 1.2659879
-Sustainable DPS: 0.15694213
+DPE: 5.7810464
+DPS: 4.3119373
+Crit DPS: 1.1426632
+Sustainable DPS: 0.081627004
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Distilled Poseidon Shield Transference
-DPE: 3.2262254
-DPS: 1.2425001
-Crit DPS: 0.78588116
-Sustainable DPS: 0.10063056
+DPE: 5.791843
+DPS: 2.6767
+Crit DPS: 0.70932543
+Sustainable DPS: 0.05233885
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Faranji Gatling Shield Transference
-DPE: 2.952092
-DPS: 1.4583334
-Crit DPS: 0.92239565
-Sustainable DPS: 0.16369769
+DPE: 5.2997074
+DPS: 3.1416664
+Crit DPS: 0.83254147
+Sustainable DPS: 0.0851406
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Neptune Hippios Shield Transference
-DPE: 2.9447117
-DPS: 1.47
-Crit DPS: 0.9297748
-Sustainable DPS: 0.058783837
+DPE: 5.2864585
+DPS: 3.1668
+Crit DPS: 0.8392019
+Sustainable DPS: 0.030573998
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Parasitic Shield Transference V
-DPE: 3.2463768
-DPS: 3.8315787
-Crit DPS: 2.4234731
-Sustainable DPS: 0.44879386
+DPE: 5.8280196
+DPS: 8.254315
+Crit DPS: 2.1873937
+Sustainable DPS: 0.23342168
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Parasitic Shield Transference V+
-DPE: 3.4024525
-DPS: 3.8341706
-Crit DPS: 2.4251122
-Sustainable DPS: 0.4287865
+DPE: 6.1082125
+DPS: 8.259899
+Crit DPS: 2.1888733
+Sustainable DPS: 0.22301568
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Poseidon Hippios Shield Transference
-DPE: 2.931624
-DPS: 1.372
-Crit DPS: 0.8677898
-Sustainable DPS: 0.05852257
+DPE: 5.2629633
+DPS: 2.9556801
+Crit DPS: 0.7832551
+Sustainable DPS: 0.030438114
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Poseidon Shield Transference
-DPE: 2.95338
-DPS: 1.267
-Crit DPS: 0.8013773
-Sustainable DPS: 0.05895688
+DPE: 5.3020205
+DPS: 2.72948
+Crit DPS: 0.72331214
+Sustainable DPS: 0.030663999
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Surging Neptune Hippios Shield Transference
-DPE: 2.3616736
-DPS: 10.625
-Crit DPS: 6.720311
-Sustainable DPS: 0.15033461
+DPE: 4.239766
+DPS: 22.889284
+Crit DPS: 6.0656605
+Sustainable DPS: 0.07819037
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Surging Neptune Shield Transference
-DPE: 2.3648074
-DPS: 6.486666
-Crit DPS: 4.1028156
-Sustainable DPS: 0.13113193
+DPE: 4.2453923
+DPS: 13.974133
+Crit DPS: 3.703145
+Sustainable DPS: 0.06820288
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Surging Poseidon Hippios Shield Transference
-DPE: 2.3610113
-DPS: 6.5683336
-Crit DPS: 4.1544704
-Sustainable DPS: 0.13092144
+DPE: 4.238578
+DPS: 14.150066
+Crit DPS: 3.7497673
+Sustainable DPS: 0.068093404
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Surging Poseidon Shield Transference
-DPE: 2.3639777
-DPS: 3.481579
-Crit DPS: 2.2020984
-Sustainable DPS: 0.08170175
+DPE: 4.243903
+DPS: 7.5003157
+Crit DPS: 1.9875836
+Sustainable DPS: 0.04249381
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Vazaha Chain Gatling Bound
-DPE: 2.3557694
-DPS: 1.7407895
-Crit DPS: 1.1010492
-Sustainable DPS: 0.08141807
+DPE: 4.2291675
+DPS: 3.7501578
+Crit DPS: 0.9937918
+Sustainable DPS: 0.042346258
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Alien Regenerative Burst
-DPE: 2.9800026
-DPS: 3.0362499
-Crit DPS: 1.9204277
-Sustainable DPS: 0.092950515
+DPE: 5.3498144
+DPS: 6.54095
+Crit DPS: 1.7333517
+Sustainable DPS: 0.048344396
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Dhatri Bhisaj
-DPE: 2.991453
-DPS: 1.54
-Crit DPS: 0.9740498
-Sustainable DPS: 0.05971691
+DPE: 5.3703704
+DPS: 3.3176
+Crit DPS: 0.879164
+Sustainable DPS: 0.031059302
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Dhatri Bhisajdeva
-DPE: 2.9871795
-DPS: 1.6309999
-Crit DPS: 1.0316073
-Sustainable DPS: 0.0596316
+DPE: 5.3626986
+DPS: 3.51364
+Crit DPS: 0.93111444
+Sustainable DPS: 0.031014925
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Dhatri Bhisajdeva'a
-DPE: 2.987593
-DPS: 1.8059999
-Crit DPS: 1.1422946
-Sustainable DPS: 0.05963986
+DPE: 5.363441
+DPS: 3.89064
+Crit DPS: 1.0310194
+Sustainable DPS: 0.03101922
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Healing Burst V
-DPE: 2.6996439
-DPS: 7.7279997
-Crit DPS: 4.8879585
-Sustainable DPS: 0.21556666
+DPE: 4.8465037
+DPS: 16.648321
+Crit DPS: 4.411805
+Sustainable DPS: 0.11211816
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Kalthi Aid
-DPE: 2.998138
-DPS: 2.61625
-Crit DPS: 1.6547778
-Sustainable DPS: 0.093516186
+DPE: 5.382372
+DPS: 5.63615
+Crit DPS: 1.4935799
+Sustainable DPS: 0.04863861
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Mythos Stream
-DPE: 2.9959514
-DPS: 1.5539999
-Crit DPS: 0.98290473
-Sustainable DPS: 0.05980671
+DPE: 5.3784466
+DPS: 3.3477602
+Crit DPS: 0.8871565
+Sustainable DPS: 0.03110601
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Oozing Parasitic Shield Transference
-DPE: 3.3036046
-DPS: 4.6789474
-Crit DPS: 2.9594336
-Sustainable DPS: 0.45670527
+DPE: 5.9307575
+DPS: 10.079789
+Crit DPS: 2.671144
+Sustainable DPS: 0.23753649
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Oozing Parasitic Shield Transference+
-DPE: 3.4596803
-DPS: 4.678392
-Crit DPS: 2.9590824
-Sustainable DPS: 0.43599856
+DPE: 6.2109504
+DPS: 10.078592
+Crit DPS: 2.670827
+Sustainable DPS: 0.22676672
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Oozing Parasitic Shield Transference+2
-DPE: 3.6287627
-DPS: 4.672249
-Crit DPS: 2.9551969
-Sustainable DPS: 0.41459224
+DPE: 6.514493
+DPS: 10.065359
+Crit DPS: 2.6673203
+Sustainable DPS: 0.21563314
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Point Defense Gatling Shield Transference
-DPE: 4.142012
-DPS: 0.42
-Crit DPS: 0.26564994
-Sustainable DPS: 0.082684964
+DPE: 7.4358974
+DPS: 0.9048
+Crit DPS: 0.23977196
+Sustainable DPS: 0.043005183
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Shattered Kalthi Aid
-DPE: 2.9810479
-DPS: 1.67125
-Crit DPS: 1.0570655
-Sustainable DPS: 0.092983134
+DPE: 5.3516912
+DPS: 3.60035
+Crit DPS: 0.95409274
+Sustainable DPS: 0.048361354
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Shield Revitalizer
-DPE: 2.10119
-DPS: 8.069445
-Crit DPS: 5.103923
-Sustainable DPS: 0.080912486
+DPE: 3.7721362
+DPS: 17.383888
+Crit DPS: 4.6067305
+Sustainable DPS: 0.0420833
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Vaidaya Bhisajamzu
-DPE: 2.6993191
-DPS: 4.0833335
-Crit DPS: 2.582708
-Sustainable DPS: 0.12370336
+DPE: 4.84592
+DPS: 8.796666
+Crit DPS: 2.3311162
+Sustainable DPS: 0.06433921
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Celestial Astrarium Wand
-DPE: 2.1339376
-DPS: 3.2013333
-Crit DPS: 2.0248427
-Sustainable DPS: 0.018932777
+DPE: 3.8309264
+DPS: 6.8965864
+Crit DPS: 1.8275952
+Sustainable DPS: 0.009847107
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Celestial Surge Transference
-DPE: 2.439394
-DPS: 6.976667
-Crit DPS: 4.4127407
-Sustainable DPS: 0.13526787
+DPE: 4.379293
+DPS: 15.029734
+Crit DPS: 3.9828796
+Sustainable DPS: 0.07035402
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Empyreal Transference
-DPE: 2.4422026
-DPS: 7.7466664
-Crit DPS: 4.8997655
-Sustainable DPS: 0.1354236
+DPE: 4.3843355
+DPS: 16.688534
+Crit DPS: 4.4224615
+Sustainable DPS: 0.07043504
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Imperiled Shield Revitalizer
-DPE: 2.1356406
-DPS: 8.895833
-Crit DPS: 5.626613
-Sustainable DPS: 0.0822391
+DPE: 3.8339837
+DPS: 19.164165
+Crit DPS: 5.0785036
+Sustainable DPS: 0.042773288
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 Weapon: Luminous Transmographic Nullification Lineament
-DPE: 2.4419503
-DPS: 7.081915
-Crit DPS: 4.47931
-Sustainable DPS: 0.055169147
+DPE: 4.383882
+DPS: 15.256468
+Crit DPS: 4.042964
+Sustainable DPS: 0.028693965
 HPS: 0
 Crit HPS: 0
 Sustainable HPS: 0
 === Stats 
-Shield: 2258520
-Energy: 118680.01
-Shield regen: 4643.5005
-Energy regen: 1262.4515
+Shield: 1282380.1
+Energy: 954500
+Shield regen: 1305.2
+Energy regen: 807.114
 Passive energy drain: 186
-Energy use multiplier: 0.78
+Energy use multiplier: 0.9
 Hostility: 0
 Resistances: 0
-DPS: 69.630936
-Sustainable DPS: 2.2185578
+DPS: 62.84793
+Sustainable DPS: 1.3320665
 HPS: 0
 Sustainable HPS: 0
 Additional energy regen: 0
-Crit chance: -0.15000005
+Crit chance: -0.3
 Crit damage: 2.45
 === Items 
 Ship: Ruined Shujaa
 Shield: Luminous Abated Impedance Shell
-Energy: ZYR-200 Energy
-Engine: Imperiled Phased Delver
-Capacitor: XJQ-5000 Capacitor
+Energy: Celestial Stellar Battery
+Engine: Phased Delver
+Capacitor: Dark Kobaldstein's Circuit
 Charger: Poseidon Charger
-Radar: Twisted Mechanical Eye
+Radar: Torchbearer
 Cloak: Incorporeal Sheath
-Augmenter 1: Adv. Sup. Defensive Augmenter
-Augmenter 2: Adv. Sup. Defensive Augmenter
-Augmenter 3: Albatross Augmenter
-Augmenter 4: Undead Narwhal Augmenter
+Augmenter 1: Sup. Holding Augmenter
+Augmenter 2: Poseidon's Reserve Augmenter
+Augmenter 3: Ult. Artillery Augmenter
+Augmenter 4: Ult. Frenzy Augmenter
 Augmenter 5: 
 Augmenter 6: 
 === End 

@@ -480,13 +480,17 @@ namespace ssbot_6_cs {
                 }
 
                 // Create a progress indicator that logs progress.
-                var progressIndicator = new Progress<int>(gen =>
+                var progressIndicator = new Progress<ShipPlanner.GAProgressInfo>(info =>
                 {
-                    // Generations are set to 1000 in our genetic algorithm.
-                    Program.Log($"Progress reported: {gen}/1000 ({(gen / 1000f) * 100:F1}%)");
+                    // For example, if generations are set to 1000:
+                    Program.Log($"Progress reported: {info.CurrentGeneration}/{info.TotalGenerations} " +
+                                $"({(info.CurrentGeneration / (float)info.TotalGenerations) * 100:F1}%), " +
+                                $"Last improvement: {info.IterationsSinceLastImprovement} iterations, " +
+                                $"{info.SecondsSinceLastImprovement:F1} sec ago, " +
+                                $"Improvements in window: {info.ImprovementsInWindow}");
                 });
 
-                // Call the instance method on the shipPlanner object, passing in the progress indicator.
+                // Call the genetic build generation method with the updated progress indicator.
                 var task = shipPlanner.GetBestBuildsGenetic(shipPlanner, 5, progressIndicator);
 
                 while (!task.IsCompleted)
