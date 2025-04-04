@@ -1,7 +1,4 @@
-﻿using System.Diagnostics;
-using ssbot_6_cs;
-using static ssbot_6_cs.ItemDatabase;
-using static ssbot_6_cs.ShipPlanner;
+﻿using static ssbot_6_cs.ItemDatabase;
 
 namespace ssbot_6_cs {
     internal partial class ShipPlanner {
@@ -39,6 +36,21 @@ namespace ssbot_6_cs {
         public float scoreValue_range = 0;
         public float scoreValue_critChance = 0;
         public float scoreValue_critDamage = 0;
+        public List<float> GetAllScores() {
+            return new List<float> {
+                scoreValue_shield,
+                scoreValue_shieldRegen,
+                scoreValue_dps,
+                scoreValue_sustainableDps,
+                scoreValue_resist,
+                scoreValue_elec,
+                scoreValue_hostility,
+                scoreValue_energy,
+                scoreValue_range,
+                scoreValue_critChance,
+                scoreValue_critDamage
+            };
+        }
 
         public int maxShipTech = 99;
         public int minShipTech = 20;
@@ -61,6 +73,7 @@ namespace ssbot_6_cs {
 
         #endregion
         private int runningMode = 0;
+        private bool cancel = false;
         private long possibleCombinations;
         private long thisIteration;
         private long startTimestamp;
@@ -131,12 +144,10 @@ namespace ssbot_6_cs {
 
         }
 
-        public long GetPossibleCombinations()
-        {
+        public long GetPossibleCombinations() {
             long total = 0;
 
-            foreach (var ship in ships)
-            {
+            foreach (var ship in ships) {
                 int augSlots = ship.augSlots;
 
                 // Avoid Math.Pow with 0 augs — treat as 1 combo
@@ -337,7 +348,33 @@ namespace ssbot_6_cs {
             }
         }
 
-        public async Task<List<Build>> GetBestBuilds(ShipPlanner plannerSettings, int limit) {
+        #region OLD
+        /*
+         * private static IEnumerable<object[]> CartesianProduct(object[][] arrays) {
+            if (arrays.Any(a => a == null || a.Length == 0))
+                yield break;
+
+            int[] indices = new int[arrays.Length];
+            object[] combination = new object[arrays.Length];
+
+            while (true) {
+                for (int i = 0; i < arrays.Length; i++) {
+                    combination[i] = arrays[i][indices[i]];
+                }
+                yield return combination;
+
+                for (int pos = arrays.Length - 1; pos >= 0; pos--) {
+                    if (++indices[pos] < arrays[pos].Length)
+                        break;
+                    indices[pos] = 0;
+                    if (pos == 0)
+                        yield break;
+                }
+            }
+        }
+
+
+         * public async Task<List<Build>> GetBestBuilds(ShipPlanner plannerSettings, int limit) {
             runningMode = 0;
             startTimestamp = DateTimeOffset.Now.ToUnixTimeMilliseconds();
             List<Build> ret = new List<Build>();
@@ -416,8 +453,25 @@ namespace ssbot_6_cs {
                 ret = ret.GetRange(0, limit);
             return ret;
         }
-        public async Task<List<Build>> GetBestBuildsGenetic(ShipPlanner plannerSettings, int limit)
-        {
+        */
+        #endregion
+        public async Task<List<Build>> GetBestBuildsGenetic(ShipPlanner plannerSettings, int limit) {
+            cancel = false;
+            bool allZero = true;
+            foreach (var score in GetAllScores()) {
+                if(score < 0) {
+                    Program.Log("Score is negative, aborting");
+                    return new List<Build>();
+                }
+                if(score != 0.0f) {
+                    allZero = false;
+                }
+            }
+            if (allZero) {
+                Program.Log("All scores are zero, aborting");
+                return new List<Build>();
+            }
+
             runningMode = 1;
             startTimestamp = DateTimeOffset.Now.ToUnixTimeMilliseconds();
             object[][] arrays = new object[12][];
@@ -442,30 +496,7 @@ namespace ssbot_6_cs {
             Program.Log($"GetBestBuildGenetic() finished, total evaluated: {ga.currentGeneration} generations");
             return ret;
         }
-
-        private static IEnumerable<object[]> CartesianProduct(object[][] arrays) {
-            if (arrays.Any(a => a == null || a.Length == 0))
-                yield break;
-
-            int[] indices = new int[arrays.Length];
-            object[] combination = new object[arrays.Length];
-
-            while (true) {
-                for (int i = 0; i < arrays.Length; i++) {
-                    combination[i] = arrays[i][indices[i]];
-                }
-                yield return combination;
-
-                for (int pos = arrays.Length - 1; pos >= 0; pos--) {
-                    if (++indices[pos] < arrays[pos].Length)
-                        break;
-                    indices[pos] = 0;
-                    if (pos == 0)
-                        yield break;
-                }
-            }
-        }
-
+        
         public float GetIterationSpeed() {
             long now = DateTimeOffset.Now.ToUnixTimeMilliseconds();
             long elapsed = now - startTimestamp;
@@ -478,7 +509,7 @@ namespace ssbot_6_cs {
         }
 
         public float GetRemainingTimeSeconds() {
-            if(runningMode == 0) {
+            if (runningMode == 0) {
                 return (possibleCombinations - thisIteration) / GetIterationSpeed();
             } else if (runningMode == 1) {
                 return (ga.Generations - ga.currentGeneration) / GetIterationSpeed();
@@ -508,6 +539,10 @@ namespace ssbot_6_cs {
                 time = GetRemainingTimeSeconds();
             }
             return $"{current}/{total} ({percent:F1}%), {speed:F1} iterations/s, {time:F0}s remaining";
+        }
+        
+        public void Cancel() {
+            cancel = true;
         }
     }
 
@@ -647,7 +682,6 @@ namespace ssbot_6_cs {
                 return best;
             }
             private double EvaluateCandidate(Candidate candidate) {
-
                 Build build = new Build();
                 build.ship = (ItemDatabase.Ship)_arrays[0][candidate.Genes[0]];
                 build.shield = (ItemDatabase.Shield)_arrays[1][candidate.Genes[1]];
@@ -657,24 +691,22 @@ namespace ssbot_6_cs {
                 build.charger = (ItemDatabase.ShieldCharger)_arrays[5][candidate.Genes[5]];
                 build.radar = (ItemDatabase.Radar)_arrays[6][candidate.Genes[6]];
                 build.cloak = (ItemDatabase.Cloak)_arrays[7][candidate.Genes[7]];
-                build.augmenter1 = (ItemDatabase.Augmenter)_arrays[8][candidate.Genes[8]];
-                build.augmenter2 = (ItemDatabase.Augmenter)_arrays[9][candidate.Genes[9]];
-                build.augmenter3 = (ItemDatabase.Augmenter)_arrays[10][candidate.Genes[10]];
-                build.augmenter4 = (ItemDatabase.Augmenter)_arrays[11][candidate.Genes[11]];
+                if (build.ship.augSlots >= 1) build.augmenter1 = (ItemDatabase.Augmenter)_arrays[8][candidate.Genes[8]];
+                if (build.ship.augSlots >= 2) build.augmenter2 = (ItemDatabase.Augmenter)_arrays[9][candidate.Genes[9]];
+                if (build.ship.augSlots >= 3) build.augmenter3 = (ItemDatabase.Augmenter)_arrays[10][candidate.Genes[10]];
+                if (build.ship.augSlots >= 4) build.augmenter4 = (ItemDatabase.Augmenter)_arrays[11][candidate.Genes[11]];
 
                 int shipTech = build.ship.tech;
-                if (shipTech < build.augmenter1.tech || shipTech < build.augmenter2.tech ||
-                    shipTech < build.augmenter3.tech || shipTech < build.augmenter4.tech)
-                {
+                if (shipTech < build.augmenter1?.tech || shipTech < build.augmenter2?.tech ||
+                    shipTech < build.augmenter3?.tech || shipTech < build.augmenter4?.tech) {
                     return -1;
                 }
                 build.SumMultipliers();
                 build.CalculateStats(_planner);
                 build.score = build.GetBuildScore(_planner);
 
-                if (!build.IsAcceptableBuild(_planner) || build.score < 0)
-                {
-                   
+                if (!build.IsAcceptableBuild(_planner) || build.score < 0) {
+
                     return -1;
                 }
 
@@ -682,27 +714,26 @@ namespace ssbot_6_cs {
             }
 
 
-            public async Task<List<Build>> Run(int builds)
-            {
+            public async Task<List<Build>> Run(int builds) {
                 List<Candidate> population = InitializePopulation();
                 Candidate bestCandidate = population.OrderByDescending(c => c.Fitness).First();
 
-                for (currentGeneration = 0; currentGeneration < Generations; currentGeneration++)
-                {
+                for (currentGeneration = 0; currentGeneration < Generations; currentGeneration++) {
+                    if(_planner.cancel) {
+                        _planner.cancel = false;
+                        Program.Log("Genetic algorithm cancelled");
+                        break;
+                    }
                     var newPopulation = new List<Candidate>();
 
-                    while (newPopulation.Count < PopulationSize)
-                    {
+                    while (newPopulation.Count < PopulationSize) {
                         Candidate parent1 = TournamentSelection(population);
                         Candidate parent2 = TournamentSelection(population);
 
                         Candidate child1, child2;
-                        if (_random.NextDouble() < CrossoverRate)
-                        {
+                        if (_random.NextDouble() < CrossoverRate) {
                             (child1, child2) = Crossover(parent1, parent2);
-                        }
-                        else
-                        {
+                        } else {
                             child1 = new Candidate(_geneCount) { Genes = (int[])parent1.Genes.Clone() };
                             child2 = new Candidate(_geneCount) { Genes = (int[])parent2.Genes.Clone() };
                         }
@@ -716,16 +747,14 @@ namespace ssbot_6_cs {
 
                     population = newPopulation;
                     Candidate genBest = population.OrderByDescending(c => c.Fitness).First();
-                    if (genBest.Fitness > bestCandidate.Fitness)
-                    {
+                    if (genBest.Fitness > bestCandidate.Fitness) {
                         bestCandidate = genBest;
                     }
 
                     await Task.Delay(10);
                 }
 
-                void AddCandidate(ref List<Build> list, Candidate candidate)
-                {
+                void AddCandidate(ref List<Build> list, Candidate candidate) {
                     Build build = new Build();
                     build.ship = (ItemDatabase.Ship)_arrays[0][candidate.Genes[0]];
                     build.shield = (ItemDatabase.Shield)_arrays[1][candidate.Genes[1]];
@@ -741,8 +770,7 @@ namespace ssbot_6_cs {
                     build.augmenter4 = (ItemDatabase.Augmenter)_arrays[11][candidate.Genes[11]];
                     int shipTech = build.ship.tech;
                     if (shipTech < build.augmenter1.tech || shipTech < build.augmenter2.tech ||
-                        shipTech < build.augmenter3.tech || shipTech < build.augmenter4.tech)
-                    {
+                        shipTech < build.augmenter3.tech || shipTech < build.augmenter4.tech) {
                         return;
                     }
                     build.SumMultipliers();
@@ -755,8 +783,7 @@ namespace ssbot_6_cs {
 
                 List<Build> ret = new List<Build>();
                 AddCandidate(ref ret, bestCandidate);
-                foreach (var candidate in population)
-                {
+                foreach (var candidate in population) {
                     AddCandidate(ref ret, candidate);
                     if (ret.Count >= builds) break;
                 }
