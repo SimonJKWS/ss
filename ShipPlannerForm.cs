@@ -646,13 +646,14 @@ Augmenters:  {planner.augmenters.Count}
             }
 
             // Setup progress reporter
+            int totalGenerations = 1000; // Should match the value used in your GA
             var progressIndicator = new Progress<int>(gen =>
             {
-                progressLabel.Text = $"Progress: {planner.GetProgressString()}";
+                progressLabel.Text = $"Progress: {gen}/{totalGenerations} ({(gen / (float)totalGenerations) * 100:F1}%)";
             });
 
-            // ✅ This is the missing line: Start the task!
-            var task = planner.GetBestBuildsGenetic(planner, 5);
+            // Pass the progressIndicator to your genetic build generation
+            var task = planner.GetBestBuildsGenetic(planner, 5, progressIndicator);
 
             try
             {

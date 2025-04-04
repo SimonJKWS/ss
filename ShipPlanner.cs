@@ -455,7 +455,8 @@ namespace ssbot_6_cs {
         }
         */
         #endregion
-        public async Task<List<Build>> GetBestBuildsGenetic(ShipPlanner plannerSettings, int limit) {
+        public async Task<List<Build>> GetBestBuildsGenetic(ShipPlanner plannerSettings, int limit, IProgress<int> progress)
+        {
             cancel = false;
             bool allZero = true;
             foreach (var score in GetAllScores()) {
@@ -492,7 +493,9 @@ namespace ssbot_6_cs {
             ga.Generations = 1000;
             ga.CrossoverRate = 0.7f;
             ga.MutationRate = 0.1f;
-            List<Build> ret = await ga.Run(limit);
+
+
+            List<Build> ret = await ga.Run(limit, progress);
             Program.Log($"GetBestBuildGenetic() finished, total evaluated: {ga.currentGeneration} generations");
             return ret;
         }
@@ -714,26 +717,34 @@ namespace ssbot_6_cs {
             }
 
 
-            public async Task<List<Build>> Run(int builds) {
+            public async Task<List<Build>> Run(int builds, IProgress<int> progress)
+            {
                 List<Candidate> population = InitializePopulation();
                 Candidate bestCandidate = population.OrderByDescending(c => c.Fitness).First();
 
-                for (currentGeneration = 0; currentGeneration < Generations; currentGeneration++) {
-                    if(_planner.cancel) {
+                for (currentGeneration = 0; currentGeneration < Generations; currentGeneration++)
+                {
+                    if (_planner.cancel)
+                    {
                         _planner.cancel = false;
                         Program.Log("Genetic algorithm cancelled");
                         break;
                     }
+
                     var newPopulation = new List<Candidate>();
 
-                    while (newPopulation.Count < PopulationSize) {
+                    while (newPopulation.Count < PopulationSize)
+                    {
                         Candidate parent1 = TournamentSelection(population);
                         Candidate parent2 = TournamentSelection(population);
 
                         Candidate child1, child2;
-                        if (_random.NextDouble() < CrossoverRate) {
+                        if (_random.NextDouble() < CrossoverRate)
+                        {
                             (child1, child2) = Crossover(parent1, parent2);
-                        } else {
+                        }
+                        else
+                        {
                             child1 = new Candidate(_geneCount) { Genes = (int[])parent1.Genes.Clone() };
                             child2 = new Candidate(_geneCount) { Genes = (int[])parent2.Genes.Clone() };
                         }
@@ -747,10 +758,11 @@ namespace ssbot_6_cs {
 
                     population = newPopulation;
                     Candidate genBest = population.OrderByDescending(c => c.Fitness).First();
-                    if (genBest.Fitness > bestCandidate.Fitness) {
+                    if (genBest.Fitness > bestCandidate.Fitness)
+                    {
                         bestCandidate = genBest;
                     }
-
+                    progress?.Report(currentGeneration);
                     await Task.Delay(10);
                 }
 

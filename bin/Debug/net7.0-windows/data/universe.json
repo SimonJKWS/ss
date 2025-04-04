@@ -228,7 +228,7 @@
     "id": 32870,
     "name": "Lagtown",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 0.1,
     "isInstance": false,
     "isDungeon": false,
@@ -44280,7 +44280,7 @@
     "wormholes": [
       {
         "name": "Wormhole to Paxian Stronghold",
-        "leadsTo": "Paxian Stronghold"
+        "leadsTo": "DG Kaus Australis 4.1022"
       },
       {
         "name": "Wormhole to Sargent",
@@ -50934,27 +50934,64 @@
     "wormholeNames": []
   },
   {
-    "id": 0,
+    "id": 210307,
     "name": "Prejudice",
     "layer": "Kalthi Depths",
-    "ownedBy": "",
-    "dangerFactor": 0.0,
+    "ownedBy": null,
+    "dangerFactor": 4.5,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
+    "wormholes": [
+      {
+        "name": "Rift to Twisted Minion Leader",
+        "leadsTo": "Twisted Minion Leader"
+      },
+      {
+        "name": "Rift to Twisted Nikola",
+        "leadsTo": "Twisted Nikola"
+      },
+      {
+        "name": "Rift to Dragon Eye",
+        "leadsTo": "Dragon Eye"
+      },
+      {
+        "name": "Rift to Twisted Fate of Death",
+        "leadsTo": "Twisted Fate of Death"
+      },
+      {
+        "name": "Rift to Mechanical Hound",
+        "leadsTo": "Mechanical Hound"
+      },
+      {
+        "name": "Rift to Twisted Eyeballs",
+        "leadsTo": "Twisted Eyeballs"
+      },
+      {
+        "name": "Wormhole to Zephram's Worlds",
+        "leadsTo": "Zephram's Worlds"
+      }
+    ],
     "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
+    "stars": 3,
+    "planets": 4,
     "moons": 0,
-    "asteroids": 0,
-    "aistations": 0,
+    "asteroids": 100,
+    "aistations": 4,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Rift to Twisted Minion Leader",
+      "Rift to Twisted Nikola",
+      "Rift to Dragon Eye",
+      "Rift to Twisted Fate of Death",
+      "Rift to Mechanical Hound",
+      "Rift to Twisted Eyeballs",
+      "Wormhole to Zephram's Worlds"
+    ]
   },
   {
     "id": 33302,
@@ -55648,6 +55685,347 @@
     "wormholeNames": [
       "Wormhole to Ares Arena",
       "Wormhole to Arena 3"
+    ]
+  },
+  {
+    "id": 0,
+    "name": "Twisted Minion Leader",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "Twisted Nikola",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "Dragon Eye",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "This wormhole requires a key of type Twisted Eye Key x 3",
+    "explored": false,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "Twisted Fate of Death",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "Mechanical Hound",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "Twisted Eyeballs",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 140954096,
+    "name": "Twisted Earth",
+    "layer": "EarthForce Space",
+    "ownedBy": "",
+    "dangerFactor": 3.8,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Prejudice",
+        "leadsTo": "Prejudice"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 150,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to Prejudice"
+    ]
+  },
+  {
+    "id": 0,
+    "name": "Return to Prejudice",
+    "layer": "EarthForce Space",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 141876394,
+    "name": "Twisted Earth Surface",
+    "layer": "EarthForce Space",
+    "ownedBy": "",
+    "dangerFactor": 0.1,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Return to Prejudice",
+        "leadsTo": "Return to Prejudice"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 200,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Return to Prejudice"
+    ]
+  },
+  {
+    "id": 141005758,
+    "name": "Determination of Prejudice",
+    "layer": "EarthForce Space",
+    "ownedBy": "",
+    "dangerFactor": 3.8,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Prejudice",
+        "leadsTo": "Prejudice"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 120,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to Prejudice"
+    ]
+  },
+  {
+    "id": 142108551,
+    "name": "Twisted Fate of Death Chamber",
+    "layer": "EarthForce Space",
+    "ownedBy": "",
+    "dangerFactor": 0.1,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Return to Prejudice",
+        "leadsTo": "Return to Prejudice"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 2,
+    "moons": 0,
+    "asteroids": 50,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Return to Prejudice"
+    ]
+  },
+  {
+    "id": 141351895,
+    "name": "The Platform of Prejudice",
+    "layer": "EarthForce Space",
+    "ownedBy": "",
+    "dangerFactor": 3.8,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Prejudice",
+        "leadsTo": "Prejudice"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 120,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to Prejudice"
+    ]
+  },
+  {
+    "id": 142504048,
+    "name": "Twisted Nikola's Chamber",
+    "layer": "EarthForce Space",
+    "ownedBy": null,
+    "dangerFactor": 0.1,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Return to Prejudice",
+        "leadsTo": "Return to Prejudice"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 50,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Return to Prejudice"
     ]
   },
   {
@@ -73637,16 +74015,25 @@
     "wormholeNames": []
   },
   {
-    "id": 0,
+    "id": 152425544,
     "name": "DG Kaus Australis 4.1022",
     "layer": "Kalthi Depths",
     "ownedBy": "",
-    "dangerFactor": 0.0,
+    "dangerFactor": 41.486275,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Kaus Australis",
+        "leadsTo": "Kaus Australis"
+      },
+      {
+        "name": "Wormhole to DG Kaus Australis 3.1022",
+        "leadsTo": "DG Kaus Australis 3.1022"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 5,
     "planets": 0,
     "moons": 0,
     "asteroids": 0,
@@ -73654,10 +74041,13 @@
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Kaus Australis",
+      "Wormhole to DG Kaus Australis 3.1022"
+    ]
   },
   {
     "id": 0,
@@ -77064,16 +77454,29 @@
     "wormholeNames": []
   },
   {
-    "id": 0,
+    "id": 152419186,
     "name": "DG Maia 16.980",
     "layer": "Kalthi Depths",
     "ownedBy": "",
-    "dangerFactor": 0.0,
+    "dangerFactor": 44.394745,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Maia",
+        "leadsTo": "Maia"
+      },
+      {
+        "name": "Wormhole to DG Maia 11.980A",
+        "leadsTo": "DG Maia 11.980A"
+      },
+      {
+        "name": "Wormhole to DG Maia 3.980C",
+        "leadsTo": "DG Maia 3.980C"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 3,
     "planets": 0,
     "moons": 0,
     "asteroids": 0,
@@ -77081,22 +77484,35 @@
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Maia",
+      "Wormhole to DG Maia 11.980A",
+      "Wormhole to DG Maia 3.980C"
+    ]
   },
   {
-    "id": 0,
+    "id": 152425668,
     "name": "DG Maia 3.1024",
     "layer": "Kalthi Depths",
     "ownedBy": "",
-    "dangerFactor": 0.0,
+    "dangerFactor": 44.620472,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Maia",
+        "leadsTo": "Maia"
+      },
+      {
+        "name": "Wormhole to DG Maia 2.1024",
+        "leadsTo": "DG Maia 2.1024"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
     "planets": 0,
     "moons": 0,
     "asteroids": 0,
@@ -77104,79 +77520,118 @@
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Maia",
+      "Wormhole to DG Maia 2.1024"
+    ]
   },
   {
-    "id": 0,
+    "id": 152433109,
     "name": "DG Maia 6.1079",
     "layer": "Kalthi Depths",
     "ownedBy": "",
-    "dangerFactor": 0.0,
+    "dangerFactor": 44.455734,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
-    "moons": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Maia",
+        "leadsTo": "Maia"
+      },
+      {
+        "name": "Wormhole to DG Maia 5.1079",
+        "leadsTo": "DG Maia 5.1079"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 3,
+    "moons": 1,
     "asteroids": 0,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Maia",
+      "Wormhole to DG Maia 5.1079"
+    ]
   },
   {
-    "id": 0,
+    "id": 152438201,
     "name": "DG Maia 6.1116",
     "layer": "Kalthi Depths",
     "ownedBy": "",
-    "dangerFactor": 0.0,
+    "dangerFactor": 44.74217,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Maia",
+        "leadsTo": "Maia"
+      },
+      {
+        "name": "Wormhole to DG Maia 5.1116",
+        "leadsTo": "DG Maia 5.1116"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 3,
     "moons": 0,
     "asteroids": 0,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Maia",
+      "Wormhole to DG Maia 5.1116"
+    ]
   },
   {
-    "id": 0,
+    "id": 152439057,
     "name": "DG Maia 5.1123",
     "layer": "Kalthi Depths",
     "ownedBy": "",
-    "dangerFactor": 0.0,
+    "dangerFactor": 44.850307,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Maia",
+        "leadsTo": "Maia"
+      },
+      {
+        "name": "Wormhole to DG Maia 4.1123",
+        "leadsTo": "DG Maia 4.1123"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 1,
     "moons": 0,
     "asteroids": 0,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Maia",
+      "Wormhole to DG Maia 4.1123"
+    ]
   },
   {
     "id": 0,
@@ -78856,5 +79311,1176 @@
     "scheduledForRemap": false,
     "isProto": false,
     "wormholeNames": []
+  },
+  {
+    "id": 152425561,
+    "name": "DG Kaus Australis 3.1022",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 41.895462,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Kaus Australis 4.1022",
+        "leadsTo": "DG Kaus Australis 4.1022"
+      },
+      {
+        "name": "Wormhole to DG Kaus Australis 2.1022",
+        "leadsTo": "DG Kaus Australis 2.1022"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Kaus Australis 4.1022",
+      "Wormhole to DG Kaus Australis 2.1022"
+    ]
+  },
+  {
+    "id": 152425569,
+    "name": "DG Kaus Australis 2.1022",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 42.408245,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Kaus Australis 3.1022",
+        "leadsTo": "DG Kaus Australis 3.1022"
+      },
+      {
+        "name": "Wormhole to DG Kaus Australis 1.1022",
+        "leadsTo": "DG Kaus Australis 1.1022"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Kaus Australis 3.1022",
+      "Wormhole to DG Kaus Australis 1.1022"
+    ]
+  },
+  {
+    "id": 152425581,
+    "name": "DG Kaus Australis 1.1022",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 42.93293,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Kaus Australis 2.1022",
+        "leadsTo": "DG Kaus Australis 2.1022"
+      },
+      {
+        "name": "Wormhole to DG Kaus Australis 0.1022",
+        "leadsTo": "DG Kaus Australis 0.1022"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 2,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Kaus Australis 2.1022",
+      "Wormhole to DG Kaus Australis 0.1022"
+    ]
+  },
+  {
+    "id": 152425592,
+    "name": "DG Kaus Australis 0.1022",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 43.40341,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Kaus Australis 1.1022",
+        "leadsTo": "DG Kaus Australis 1.1022"
+      },
+      {
+        "name": "Wormhole to Kaus Australis",
+        "leadsTo": "Kaus Australis"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Kaus Australis 1.1022",
+      "Wormhole to Kaus Australis"
+    ]
+  },
+  {
+    "id": 152438218,
+    "name": "DG Maia 5.1116",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 45.27454,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Maia 6.1116",
+        "leadsTo": "DG Maia 6.1116"
+      },
+      {
+        "name": "Wormhole to DG Maia 4.1116",
+        "leadsTo": "DG Maia 4.1116"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 3,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Maia 6.1116",
+      "Wormhole to DG Maia 4.1116"
+    ]
+  },
+  {
+    "id": 152438230,
+    "name": "DG Maia 4.1116",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 45.754257,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Maia 5.1116",
+        "leadsTo": "DG Maia 5.1116"
+      },
+      {
+        "name": "Wormhole to DG Maia 3.1116",
+        "leadsTo": "DG Maia 3.1116"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Maia 5.1116",
+      "Wormhole to DG Maia 3.1116"
+    ]
+  },
+  {
+    "id": 152438240,
+    "name": "DG Maia 3.1116",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 46.237972,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Maia 4.1116",
+        "leadsTo": "DG Maia 4.1116"
+      },
+      {
+        "name": "Wormhole to DG Maia 2.1116",
+        "leadsTo": "DG Maia 2.1116"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Maia 4.1116",
+      "Wormhole to DG Maia 2.1116"
+    ]
+  },
+  {
+    "id": 152438252,
+    "name": "DG Maia 2.1116",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 46.615524,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Maia 3.1116",
+        "leadsTo": "DG Maia 3.1116"
+      },
+      {
+        "name": "Wormhole to DG Maia 1.1116",
+        "leadsTo": "DG Maia 1.1116"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Maia 3.1116",
+      "Wormhole to DG Maia 1.1116"
+    ]
+  },
+  {
+    "id": 152438265,
+    "name": "DG Maia 1.1116",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 47.212612,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Maia 2.1116",
+        "leadsTo": "DG Maia 2.1116"
+      },
+      {
+        "name": "Wormhole to DG Maia 0.1116",
+        "leadsTo": "DG Maia 0.1116"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Maia 2.1116",
+      "Wormhole to DG Maia 0.1116"
+    ]
+  },
+  {
+    "id": 152438274,
+    "name": "DG Maia 0.1116",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 47.661682,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Maia 1.1116",
+        "leadsTo": "DG Maia 1.1116"
+      },
+      {
+        "name": "Wormhole to Maia",
+        "leadsTo": "Maia"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Maia 1.1116",
+      "Wormhole to Maia"
+    ]
+  },
+  {
+    "id": 152419197,
+    "name": "DG Maia 11.980A",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 45.019398,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Maia 16.980",
+        "leadsTo": "DG Maia 16.980"
+      },
+      {
+        "name": "Wormhole to DG Maia 10.980A",
+        "leadsTo": "DG Maia 10.980A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 4,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Maia 16.980",
+      "Wormhole to DG Maia 10.980A"
+    ]
+  },
+  {
+    "id": 0,
+    "name": "DG Maia 3.980C",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 152419209,
+    "name": "DG Maia 10.980A",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 45.40417,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Maia 11.980A",
+        "leadsTo": "DG Maia 11.980A"
+      },
+      {
+        "name": "Wormhole to DG Maia 9.980A",
+        "leadsTo": "DG Maia 9.980A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Maia 11.980A",
+      "Wormhole to DG Maia 9.980A"
+    ]
+  },
+  {
+    "id": 152419219,
+    "name": "DG Maia 9.980A",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 45.79172,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Maia 10.980A",
+        "leadsTo": "DG Maia 10.980A"
+      },
+      {
+        "name": "Wormhole to DG Maia 3.980A",
+        "leadsTo": "DG Maia 3.980A"
+      },
+      {
+        "name": "Wormhole to DG Maia 4.980B",
+        "leadsTo": "DG Maia 4.980B"
+      }
+    ],
+    "dungeons": 3,
+    "stars": 1,
+    "planets": 2,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Maia 10.980A",
+      "Wormhole to DG Maia 3.980A",
+      "Wormhole to DG Maia 4.980B"
+    ]
+  },
+  {
+    "id": 0,
+    "name": "DG Maia 3.980A",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 152419284,
+    "name": "DG Maia 4.980B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 46.34994,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Maia 9.980A",
+        "leadsTo": "DG Maia 9.980A"
+      },
+      {
+        "name": "Wormhole to DG Maia 3.980B",
+        "leadsTo": "DG Maia 3.980B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 3,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Maia 9.980A",
+      "Wormhole to DG Maia 3.980B"
+    ]
+  },
+  {
+    "id": 152419296,
+    "name": "DG Maia 3.980B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 46.8329,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Maia 4.980B",
+        "leadsTo": "DG Maia 4.980B"
+      },
+      {
+        "name": "Wormhole to DG Maia 2.980B",
+        "leadsTo": "DG Maia 2.980B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 2,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Maia 4.980B",
+      "Wormhole to DG Maia 2.980B"
+    ]
+  },
+  {
+    "id": 152419306,
+    "name": "DG Maia 2.980B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 47.273266,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Maia 3.980B",
+        "leadsTo": "DG Maia 3.980B"
+      },
+      {
+        "name": "Wormhole to DG Maia 1.980B",
+        "leadsTo": "DG Maia 1.980B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 3,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Maia 3.980B",
+      "Wormhole to DG Maia 1.980B"
+    ]
+  },
+  {
+    "id": 152419319,
+    "name": "DG Maia 1.980B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 47.8713,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Maia 2.980B",
+        "leadsTo": "DG Maia 2.980B"
+      },
+      {
+        "name": "Wormhole to DG Maia 0.980B",
+        "leadsTo": "DG Maia 0.980B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Maia 2.980B",
+      "Wormhole to DG Maia 0.980B"
+    ]
+  },
+  {
+    "id": 152419330,
+    "name": "DG Maia 0.980B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 48.49497,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Maia 1.980B",
+        "leadsTo": "DG Maia 1.980B"
+      },
+      {
+        "name": "Wormhole to Maia",
+        "leadsTo": "Maia"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Maia 1.980B",
+      "Wormhole to Maia"
+    ]
+  },
+  {
+    "id": 152439067,
+    "name": "DG Maia 4.1123",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 45.4326,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Maia 5.1123",
+        "leadsTo": "DG Maia 5.1123"
+      },
+      {
+        "name": "Wormhole to DG Maia 3.1123",
+        "leadsTo": "DG Maia 3.1123"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Maia 5.1123",
+      "Wormhole to DG Maia 3.1123"
+    ]
+  },
+  {
+    "id": 152439076,
+    "name": "DG Maia 3.1123",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 45.896694,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Maia 4.1123",
+        "leadsTo": "DG Maia 4.1123"
+      },
+      {
+        "name": "Wormhole to DG Maia 2.1123",
+        "leadsTo": "DG Maia 2.1123"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Maia 4.1123",
+      "Wormhole to DG Maia 2.1123"
+    ]
+  },
+  {
+    "id": 152439089,
+    "name": "DG Maia 2.1123",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 46.36811,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Maia 3.1123",
+        "leadsTo": "DG Maia 3.1123"
+      },
+      {
+        "name": "Wormhole to DG Maia 1.1123",
+        "leadsTo": "DG Maia 1.1123"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Maia 3.1123",
+      "Wormhole to DG Maia 1.1123"
+    ]
+  },
+  {
+    "id": 152439106,
+    "name": "DG Maia 1.1123",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 46.92506,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Maia 2.1123",
+        "leadsTo": "DG Maia 2.1123"
+      },
+      {
+        "name": "Wormhole to DG Maia 0.1123",
+        "leadsTo": "DG Maia 0.1123"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Maia 2.1123",
+      "Wormhole to DG Maia 0.1123"
+    ]
+  },
+  {
+    "id": 152439115,
+    "name": "DG Maia 0.1123",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 47.349293,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Maia 1.1123",
+        "leadsTo": "DG Maia 1.1123"
+      },
+      {
+        "name": "Wormhole to Maia",
+        "leadsTo": "Maia"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 2,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Maia 1.1123",
+      "Wormhole to Maia"
+    ]
+  },
+  {
+    "id": 152433122,
+    "name": "DG Maia 5.1079",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 45.05523,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Maia 6.1079",
+        "leadsTo": "DG Maia 6.1079"
+      },
+      {
+        "name": "Wormhole to DG Maia 4.1079",
+        "leadsTo": "DG Maia 4.1079"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Maia 6.1079",
+      "Wormhole to DG Maia 4.1079"
+    ]
+  },
+  {
+    "id": 152433137,
+    "name": "DG Maia 4.1079",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 45.50389,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Maia 5.1079",
+        "leadsTo": "DG Maia 5.1079"
+      },
+      {
+        "name": "Wormhole to DG Maia 3.1079",
+        "leadsTo": "DG Maia 3.1079"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 4,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Maia 5.1079",
+      "Wormhole to DG Maia 3.1079"
+    ]
+  },
+  {
+    "id": 152433150,
+    "name": "DG Maia 3.1079",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 46.050453,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Maia 4.1079",
+        "leadsTo": "DG Maia 4.1079"
+      },
+      {
+        "name": "Wormhole to DG Maia 2.1079",
+        "leadsTo": "DG Maia 2.1079"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Maia 4.1079",
+      "Wormhole to DG Maia 2.1079"
+    ]
+  },
+  {
+    "id": 152433161,
+    "name": "DG Maia 2.1079",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 46.6626,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Maia 3.1079",
+        "leadsTo": "DG Maia 3.1079"
+      },
+      {
+        "name": "Wormhole to DG Maia 1.1079",
+        "leadsTo": "DG Maia 1.1079"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Maia 3.1079",
+      "Wormhole to DG Maia 1.1079"
+    ]
+  },
+  {
+    "id": 152433179,
+    "name": "DG Maia 1.1079",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 47.172127,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Maia 2.1079",
+        "leadsTo": "DG Maia 2.1079"
+      },
+      {
+        "name": "Wormhole to DG Maia 0.1079",
+        "leadsTo": "DG Maia 0.1079"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Maia 2.1079",
+      "Wormhole to DG Maia 0.1079"
+    ]
+  },
+  {
+    "id": 152433188,
+    "name": "DG Maia 0.1079",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 47.709473,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Maia 1.1079",
+        "leadsTo": "DG Maia 1.1079"
+      },
+      {
+        "name": "Wormhole to Maia",
+        "leadsTo": "Maia"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 2,
+    "moons": 1,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Maia 1.1079",
+      "Wormhole to Maia"
+    ]
+  },
+  {
+    "id": 152425677,
+    "name": "DG Maia 2.1024",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 45.09747,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Maia 3.1024",
+        "leadsTo": "DG Maia 3.1024"
+      },
+      {
+        "name": "Wormhole to DG Maia 1.1024",
+        "leadsTo": "DG Maia 1.1024"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Maia 3.1024",
+      "Wormhole to DG Maia 1.1024"
+    ]
+  },
+  {
+    "id": 152425687,
+    "name": "DG Maia 1.1024",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 45.573692,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Maia 2.1024",
+        "leadsTo": "DG Maia 2.1024"
+      },
+      {
+        "name": "Wormhole to DG Maia 0.1024",
+        "leadsTo": "DG Maia 0.1024"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Maia 2.1024",
+      "Wormhole to DG Maia 0.1024"
+    ]
+  },
+  {
+    "id": 152425697,
+    "name": "DG Maia 0.1024",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 46.03624,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Maia 1.1024",
+        "leadsTo": "DG Maia 1.1024"
+      },
+      {
+        "name": "Wormhole to Maia",
+        "leadsTo": "Maia"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Maia 1.1024",
+      "Wormhole to Maia"
+    ]
   }
 ]

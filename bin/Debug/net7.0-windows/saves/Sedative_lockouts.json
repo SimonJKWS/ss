@@ -29,6 +29,61 @@
       "lockoutGalaxy": "Ares Arena",
       "lockoutStart": 1743218315382,
       "lockoutTime": 524486000
+    },
+    {
+      "lockoutGalaxy": "DG Maia 0.1116",
+      "lockoutStart": 1743704269643,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Maia 0.980B",
+      "lockoutStart": 1743704530092,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Maia 0.1123",
+      "lockoutStart": 1743704761089,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Maia 0.1079",
+      "lockoutStart": 1743704889446,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Maia 0.1024",
+      "lockoutStart": 1743704964559,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "Twisted Earth",
+      "lockoutStart": 1743705388797,
+      "lockoutTime": 37412000
+    },
+    {
+      "lockoutGalaxy": "Twisted Earth Surface",
+      "lockoutStart": 1743705747859,
+      "lockoutTime": 37066000
+    },
+    {
+      "lockoutGalaxy": "Determination of Prejudice",
+      "lockoutStart": 1743706509394,
+      "lockoutTime": 36291000
+    },
+    {
+      "lockoutGalaxy": "Twisted Fate of Death Chamber",
+      "lockoutStart": 1743706633668,
+      "lockoutTime": 36167000
+    },
+    {
+      "lockoutGalaxy": "The Plat",
+      "lockoutStart": 1743706913923,
+      "lockoutTime": 35887000
+    },
+    {
+      "lockoutGalaxy": "Twisted Nikola's Chamber",
+      "lockoutStart": 1743707358818,
+      "lockoutTime": 35442000
     }
   ]
 }

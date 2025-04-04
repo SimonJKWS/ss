@@ -487,7 +487,7 @@ namespace ssbot_6_cs {
                 });
 
                 // Call the instance method on the shipPlanner object, passing in the progress indicator.
-                var task = shipPlanner.GetBestBuildsGenetic(shipPlanner, 5);
+                var task = shipPlanner.GetBestBuildsGenetic(shipPlanner, 5, progressIndicator);
 
                 while (!task.IsCompleted)
                 {

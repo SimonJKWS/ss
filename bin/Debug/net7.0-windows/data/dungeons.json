@@ -5562,7 +5562,87 @@
     "rootGalaxy": "Kaus Australis",
     "depth": 4,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Kaus Australis 4.1022",
+        "mobs": [
+          {
+            "name": "sss.. ahhhh..",
+            "ship": "Roc",
+            "level": 3292,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Kaus Australis 3.1022",
+        "mobs": [
+          {
+            "name": "Baneful I'm 2 Buzzy for my Hive the Terrible",
+            "ship": "Loyal Hive",
+            "level": 3255,
+            "amount": 5
+          },
+          {
+            "name": "Loyal Wasp",
+            "ship": "Killer Wasp Fighter",
+            "level": 3255,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Kaus Australis 2.1022",
+        "mobs": [
+          {
+            "name": "The Senior Notebooks",
+            "ship": "Rogue Fuzz",
+            "level": 3260,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Kaus Australis 1.1022",
+        "mobs": [
+          {
+            "name": "Djibooty",
+            "ship": "Hostship",
+            "level": 3290,
+            "amount": 7
+          },
+          {
+            "name": "Ghostitudes",
+            "ship": "Ghost Fighter Hull",
+            "level": 3286,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Kaus Australis 0.1022",
+        "mobs": [
+          {
+            "name": "lily B.A.R.T.",
+            "ship": "Super Omega BattleStation",
+            "level": 3265,
+            "amount": 4
+          },
+          {
+            "name": "burns2candles",
+            "ship": "Crystal Abomination",
+            "level": 4010,
+            "amount": 1
+          },
+          {
+            "name": "Crystal Shard Fighter",
+            "ship": "Crystal Shard Fighter Hull",
+            "level": 4010,
+            "amount": 1
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Keauhou 14.898",
@@ -6605,35 +6685,604 @@
     "rootGalaxy": "Maia",
     "depth": 16,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Maia 16.980",
+        "mobs": [
+          {
+            "name": "man servant",
+            "ship": "Blood Drop",
+            "level": 3510,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Maia 11.980A",
+        "mobs": [
+          {
+            "name": "Gorilla Violence",
+            "ship": "Glaucopennia",
+            "level": 3520,
+            "amount": 1
+          },
+          {
+            "name": "fermina.daza",
+            "ship": "Frail Glaucopennia",
+            "level": 3525,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Maia 10.980A",
+        "mobs": [
+          {
+            "name": "Prop Joe",
+            "ship": "Decrepit Phoenix",
+            "level": 3526,
+            "amount": 3
+          },
+          {
+            "name": "Pardesi Pardesi",
+            "ship": "Phoenix",
+            "level": 3547,
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Maia 9.980A",
+        "mobs": [
+          {
+            "name": "Rach Bookreader",
+            "ship": "Obsidian Freighter",
+            "level": 3510,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Maia 9.980A",
+        "mobs": [
+          {
+            "name": "Rach Bookreader",
+            "ship": "Obsidian Freighter",
+            "level": 3510,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Maia 4.980B",
+        "mobs": [
+          {
+            "name": "I'm doing my part!",
+            "ship": "Minute Force",
+            "level": 3564,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Maia 4.980B",
+        "mobs": [
+          {
+            "name": "I'm doing my part!",
+            "ship": "Minute Force",
+            "level": 3564,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Maia 3.980B",
+        "mobs": [
+          {
+            "name": "Cap'n Calvin",
+            "ship": "Minute Force",
+            "level": 3537,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Maia 3.980B",
+        "mobs": [
+          {
+            "name": "Cap'n Calvin",
+            "ship": "Minute Force",
+            "level": 3537,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Maia 2.980B",
+        "mobs": [
+          {
+            "name": "Angst Gene",
+            "ship": "Delquadrakimdan",
+            "level": 3510,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Maia 2.980B",
+        "mobs": [
+          {
+            "name": "Angst Gene",
+            "ship": "Delquadrakimdan",
+            "level": 3510,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Maia 1.980B",
+        "mobs": [
+          {
+            "name": "pickled peppers",
+            "ship": "Decrepit Phoenix",
+            "level": 3528,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Maia 1.980B",
+        "mobs": [
+          {
+            "name": "pickled peppers",
+            "ship": "Decrepit Phoenix",
+            "level": 3528,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Maia 0.980B",
+        "mobs": [
+          {
+            "name": "damdifno",
+            "ship": "Phunka.zip",
+            "level": 3545,
+            "amount": 6
+          },
+          {
+            "name": "Omission Mission",
+            "ship": "Guisarme",
+            "level": 4505,
+            "amount": 1
+          },
+          {
+            "name": "Phunka.zipped",
+            "ship": "Phunka.zipped Fighter Hull",
+            "level": 3520,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Maia 0.980B",
+        "mobs": [
+          {
+            "name": "damdifno",
+            "ship": "Phunka.zip",
+            "level": 3545,
+            "amount": 6
+          },
+          {
+            "name": "Omission Mission",
+            "ship": "Guisarme",
+            "level": 4505,
+            "amount": 1
+          },
+          {
+            "name": "Phunka.zipped",
+            "ship": "Phunka.zipped Fighter Hull",
+            "level": 3520,
+            "amount": 7
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Maia 3.1024",
     "rootGalaxy": "Maia",
     "depth": 3,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Maia 3.1024",
+        "mobs": [
+          {
+            "name": "Coeur-de-Singh",
+            "ship": "Obsidian Freighter",
+            "level": 3523,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Maia 2.1024",
+        "mobs": [
+          {
+            "name": "Robot Hell",
+            "ship": "Chromatic Equanimizer",
+            "level": 3515,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Maia 1.1024",
+        "mobs": [
+          {
+            "name": "Homepwner",
+            "ship": "Psionic Glare",
+            "level": 3547,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Maia 0.1024",
+        "mobs": [
+          {
+            "name": "RTSclickfest",
+            "ship": "Henry",
+            "level": 3250,
+            "amount": 8
+          },
+          {
+            "name": "perchance2sigh",
+            "ship": "Jelly Mothership",
+            "level": 4018,
+            "amount": 1
+          },
+          {
+            "name": "Jelly Spawn",
+            "ship": "Jelly Spawn Fighter Hull",
+            "level": 4018,
+            "amount": 1
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Maia 6.1079",
     "rootGalaxy": "Maia",
     "depth": 6,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Maia 6.1079",
+        "mobs": [
+          {
+            "name": "Queen of Hearts",
+            "ship": "Acidrain",
+            "level": 3510,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Maia 5.1079",
+        "mobs": [
+          {
+            "name": "Hummus On Ice",
+            "ship": "Chromatic Equanimizer",
+            "level": 3520,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Maia 4.1079",
+        "mobs": [
+          {
+            "name": "Yamacheater",
+            "ship": "Blood Drop",
+            "level": 3532,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Maia 3.1079",
+        "mobs": [
+          {
+            "name": "my muse",
+            "ship": "Minute Force",
+            "level": 3532,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Maia 2.1079",
+        "mobs": [
+          {
+            "name": "Jump the Shark",
+            "ship": "Obsidian Freighter",
+            "level": 3505,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Maia 1.1079",
+        "mobs": [
+          {
+            "name": "50135",
+            "ship": "Blood Drop",
+            "level": 3526,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Maia 0.1079",
+        "mobs": [
+          {
+            "name": "To the MOON",
+            "ship": "Chromatic Equanimizer",
+            "level": 3536,
+            "amount": 4
+          },
+          {
+            "name": "Canned BALD Eagle",
+            "ship": "Crystal Shard",
+            "level": 4529,
+            "amount": 1
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Maia 6.1116",
     "rootGalaxy": "Maia",
     "depth": 6,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Maia 6.1116",
+        "mobs": [
+          {
+            "name": "Glad-Eye",
+            "ship": "Minute Force",
+            "level": 3570,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Maia 6.1116",
+        "mobs": [
+          {
+            "name": "Glad-Eye",
+            "ship": "Minute Force",
+            "level": 3570,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Maia 5.1116",
+        "mobs": [
+          {
+            "name": "Gambling on shoes",
+            "ship": "Psionic Glare",
+            "level": 3529,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Maia 4.1116",
+        "mobs": [
+          {
+            "name": "Anime is life",
+            "ship": "Phunka.zip",
+            "level": 3516,
+            "amount": 4
+          },
+          {
+            "name": "Phunka.zipped",
+            "ship": "Phunka.zipped Fighter Hull",
+            "level": 3516,
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Maia 4.1116",
+        "mobs": [
+          {
+            "name": "Anime is life",
+            "ship": "Phunka.zip",
+            "level": 3516,
+            "amount": 5
+          },
+          {
+            "name": "Phunka.zipped",
+            "ship": "Phunka.zipped Fighter Hull",
+            "level": 3533,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Maia 3.1116",
+        "mobs": [
+          {
+            "name": "Demonica",
+            "ship": "Decrepit Phoenix",
+            "level": 3533,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Maia 2.1116",
+        "mobs": [
+          {
+            "name": "Come2Butthead",
+            "ship": "Acidrain",
+            "level": 3526,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Maia 1.1116",
+        "mobs": [
+          {
+            "name": "Liber-Tea",
+            "ship": "Minute Force",
+            "level": 3537,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Maia 0.1116",
+        "mobs": [
+          {
+            "name": "ArticlesOfInc",
+            "ship": "Phunka.zip",
+            "level": 3528,
+            "amount": 4
+          },
+          {
+            "name": "Jelly Spawn",
+            "ship": "Jelly Spawn Fighter Hull",
+            "level": 4015,
+            "amount": 1
+          },
+          {
+            "name": "Phunka.zipped",
+            "ship": "Phunka.zipped Fighter Hull",
+            "level": 3510,
+            "amount": 4
+          },
+          {
+            "name": "Bekas Pacarmu",
+            "ship": "Jelly Mothership",
+            "level": 4015,
+            "amount": 1
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Maia 5.1123",
     "rootGalaxy": "Maia",
     "depth": 5,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Maia 5.1123",
+        "mobs": [
+          {
+            "name": "CcAaSsEe",
+            "ship": "Obsidian Freighter",
+            "level": 3513,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Maia 4.1123",
+        "mobs": [
+          {
+            "name": "I'm all inn",
+            "ship": "Delquadrakimdan",
+            "level": 3542,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Maia 3.1123",
+        "mobs": [
+          {
+            "name": "tony aronica",
+            "ship": "Phunka.zip",
+            "level": 3515,
+            "amount": 5
+          },
+          {
+            "name": "Phunka.zipped",
+            "ship": "Phunka.zipped Fighter Hull",
+            "level": 3510,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Maia 3.1123",
+        "mobs": [
+          {
+            "name": "tony aronica",
+            "ship": "Phunka.zip",
+            "level": 3515,
+            "amount": 5
+          },
+          {
+            "name": "Phunka.zipped",
+            "ship": "Phunka.zipped Fighter Hull",
+            "level": 3537,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Maia 2.1123",
+        "mobs": [
+          {
+            "name": "Speakin' Irigu",
+            "ship": "Blood Drop",
+            "level": 3505,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Maia 1.1123",
+        "mobs": [
+          {
+            "name": "gude-willy waught",
+            "ship": "Redder Wattage",
+            "level": 3515,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Maia 0.1123",
+        "mobs": [
+          {
+            "name": "edlderberies",
+            "ship": "Hawk",
+            "level": 3552,
+            "amount": 4
+          },
+          {
+            "name": "NyamuK",
+            "ship": "Palatial Pax",
+            "level": 4039,
+            "amount": 1
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Jaris 3.1097",

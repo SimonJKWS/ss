@@ -70,5 +70,9 @@
   {
     "name": "Arena Gate",
     "leadsTo": "Arena 3"
+  },
+  {
+    "name": "Wormhole to Paxian Stronghold",
+    "leadsTo": "DG Kaus Australis 4.1022"
   }
 ]

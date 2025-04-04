@@ -1870,7 +1870,7 @@ namespace ssbot_6_cs {
                                 }
                                 else
                                 {
-                                    _ = TryReclaimShipViaGui();
+                                    //SendKey((char)Keys.R);
                                 }
                             }
                             else if (OwnShip.stasisType == 1 && !IsAutopilotOn() || distance > 50f && !IsAutopilotOn())
