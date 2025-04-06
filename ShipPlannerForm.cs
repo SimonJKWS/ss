@@ -4,6 +4,8 @@ using System.Linq;
 using System.Numerics;
 using System.Text.Json;
 using System.Windows.Forms;
+using static ssbot_6_cs.ItemDatabase;
+using static ssbot_6_cs.ItemDatabase.Multipliers;
 
 namespace ssbot_6_cs
 {
@@ -162,10 +164,10 @@ namespace ssbot_6_cs
                 outputBox.SelectionColor = Color.White;
             };
 
-            btnExport = CreateToolbarButton("💾 Export", Color.Goldenrod);
+            btnExport = CreateToolbarButton("TBC", Color.Goldenrod);
             btnExport.Click += (s, e) => MessageBox.Show("Coming soon");
 
-            btnImport = CreateToolbarButton("📂 Import", Color.Orange);
+            btnImport = CreateToolbarButton("TBC", Color.Orange);
             btnImport.Click += (s, e) => MessageBox.Show("Coming soon");
 
             topToolbar.Controls.AddRange(new[] { btnGenerate, btnClear, btnExport, btnImport });
@@ -187,8 +189,16 @@ namespace ssbot_6_cs
             var btnImportPreset = CreateToolbarButton("📥 Import Preset", Color.DeepSkyBlue);
             btnImportPreset.Click += (s, e) => ImportPreset();
 
+            var btnExportManualSelection = CreateToolbarButton("📤 Export Manual Selection", Color.Orange);
+            btnExportManualSelection.Click += (s, e) => ExportManualSelectionPreset();
+
+            var btnImportManualSelection = CreateToolbarButton("📥 Import Manual Selection", Color.DeepSkyBlue);
+            btnImportManualSelection.Click += (s, e) => ImportManualSelectionPreset();
+
             topToolbar.Controls.Add(btnExportPreset);
             topToolbar.Controls.Add(btnImportPreset);
+            topToolbar.Controls.Add(btnExportManualSelection);
+            topToolbar.Controls.Add(btnImportManualSelection);
 
             this.Controls.Add(topToolbar);
         }
@@ -515,6 +525,89 @@ namespace ssbot_6_cs
             }
         }
 
+        private void ExportManualSelectionPreset()
+        {
+            string presetFolder = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "ShipPlannerPresets");
+            Directory.CreateDirectory(presetFolder);
+
+            ManualItemSelectionPreset preset = new ManualItemSelectionPreset
+            {
+                Ship = cbShipSelect.SelectedItem?.ToString(),
+                Weapon = cbWeaponSelect.SelectedItem?.ToString(),
+                Shield = cbShieldSelect.SelectedItem?.ToString(),
+                Energy = cbEnergySelect.SelectedItem?.ToString(),
+                Engine = cbEngineSelect.SelectedItem?.ToString(),
+                Capacitor = cbCapacitorSelect.SelectedItem?.ToString(),
+                Charger = cbChargerSelect.SelectedItem?.ToString(),
+                Radar = cbRadarSelect.SelectedItem?.ToString(),
+                Cloak = cbCloakSelect.SelectedItem?.ToString(),
+                Aug1 = cbAug1Select.SelectedItem?.ToString(),
+                Aug2 = cbAug2Select.SelectedItem?.ToString(),
+                Aug3 = cbAug3Select.SelectedItem?.ToString(),
+                Aug4 = cbAug4Select.SelectedItem?.ToString()
+            };
+
+            var json = JsonSerializer.Serialize(preset, new JsonSerializerOptions { WriteIndented = true });
+
+            using SaveFileDialog dlg = new SaveFileDialog
+            {
+                Filter = "JSON Files (*.json)|*.json",
+                InitialDirectory = presetFolder,
+                FileName = "manual_item_selection_preset.json"
+            };
+
+            if (dlg.ShowDialog() == DialogResult.OK)
+            {
+                File.WriteAllText(dlg.FileName, json);
+                MessageBox.Show("Manual item selection preset exported successfully.");
+            }
+        }
+
+        private void ImportManualSelectionPreset()
+        {
+            string presetFolder = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "ShipPlannerPresets");
+            Directory.CreateDirectory(presetFolder);
+
+            using OpenFileDialog dlg = new OpenFileDialog
+            {
+                Filter = "JSON Files (*.json)|*.json",
+                InitialDirectory = presetFolder,
+                Title = "Import Manual Item Selection Preset"
+            };
+
+            if (dlg.ShowDialog() == DialogResult.OK)
+            {
+                try
+                {
+                    var json = File.ReadAllText(dlg.FileName);
+                    var preset = JsonSerializer.Deserialize<ManualItemSelectionPreset>(json, new JsonSerializerOptions
+                    {
+                        PropertyNameCaseInsensitive = true
+                    });
+
+                    cbShipSelect.SelectedItem = preset.Ship;
+                    cbWeaponSelect.SelectedItem = preset.Weapon;
+                    cbShieldSelect.SelectedItem = preset.Shield;
+                    cbEnergySelect.SelectedItem = preset.Energy;
+                    cbEngineSelect.SelectedItem = preset.Engine;
+                    cbCapacitorSelect.SelectedItem = preset.Capacitor;
+                    cbChargerSelect.SelectedItem = preset.Charger;
+                    cbRadarSelect.SelectedItem = preset.Radar;
+                    cbCloakSelect.SelectedItem = preset.Cloak;
+                    cbAug1Select.SelectedItem = preset.Aug1;
+                    cbAug2Select.SelectedItem = preset.Aug2;
+                    cbAug3Select.SelectedItem = preset.Aug3;
+                    cbAug4Select.SelectedItem = preset.Aug4;
+
+                    MessageBox.Show("Manual item selection preset imported successfully.");
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show("Failed to import manual item selection preset:\n" + ex.Message);
+                }
+            }
+        }
+
         private void BuildManualSelectionPanel(Panel manualPanel)
         {
             Label sectionHeader(string text) => new Label
@@ -655,6 +748,7 @@ namespace ssbot_6_cs
 
             table.Controls.Add(rowPanel, col, row);
         }
+
         private void ManualBuildButton_Click(object sender, EventArgs e)
         {
             string shipName = cbShipSelect.SelectedItem?.ToString();
@@ -780,16 +874,107 @@ namespace ssbot_6_cs
             Add("Shield Regen", build.stats.shieldRegen.ToString("F2"), GetColor(build.stats.shieldRegen));
             Add("Energy", build.stats.energy.ToString("F2"), GetColor(build.stats.energy));
             Add("Energy Regen", build.stats.energyRegen.ToString("F2"), GetColor(build.stats.energyRegen));
-            Add("Passive Drain", build.stats.passiveEnergyDrain.ToString("F2"), Color.LightGray);
+            Add("Additional Energy Regen", build.stats.additionalEnergyRegen.ToString("F2"), GetColor(build.stats.additionalEnergyRegen));
+            Add("Passive Energy Drain", build.stats.passiveEnergyDrain.ToString("F2"), Color.LightGray);
+            Add("Energy Use Multiplier", build.stats.energyUseMultiplier.ToString("F2"), Color.LightGray);
+            Add("Hostility", build.stats.hostility.ToString("F2"), Color.LightGray);
+            Add("Resistances", build.stats.resistances.ToString("F2"), GetColor(build.stats.resistances, 30, 50));
             Add("DPS", build.stats.dps.ToString("F2"), GetColor(build.stats.dps, 500, 1000));
-            Add("Sust. DPS", build.stats.sustainableDps.ToString("F5"), GetColor(build.stats.sustainableDps, 400, 800));
+            Add("Sustainable DPS", build.stats.sustainableDps.ToString("F2"), GetColor(build.stats.sustainableDps, 400, 800));
+            Add("HPS", build.stats.hps.ToString("F2"), GetColor(build.stats.hps, 50, 100));
+            Add("Sustainable HPS", build.stats.sustainableHps.ToString("F2"), GetColor(build.stats.sustainableHps, 40, 80));
             Add("Crit Chance", build.stats.critChance.ToString("P2"), GetColor(build.stats.critChance * 100, 10, 20));
             Add("Crit Damage", build.stats.critDamage.ToString("F2"), GetColor(build.stats.critDamage, 1.5, 2.5));
-            Add("Hostility", build.stats.hostility.ToString("F2"));
-            Add("Resistances", build.stats.resistances.ToString("F2"), GetColor(build.stats.resistances, 30, 50));
             Add("Score", build.score.ToString("F2"), Color.Gold);
 
             outputBox.AppendText("\r\n");
+            outputBox.SelectionColor = Color.Cyan;
+
+            PrintMultiplierBreakdown(build);
+        }
+
+        private void PrintMultiplierBreakdown(ShipPlanner.Build build)
+        {
+            outputBox.AppendText("== Multipliers ==\r\n");
+
+            void AddMultiplier(string label, Multiplier mult, List<(string name, Multiplier)> sources)
+            {
+                float baseValue = 1.0f;
+                float totalAdd = mult.additive.Sum();
+                float totalMult = mult.multiplicative.Aggregate(1f, (acc, val) => acc * val);
+                float finalValue = (baseValue + totalAdd) * totalMult;
+
+                outputBox.SelectionColor = Color.White;
+                outputBox.AppendText($"{label}: ");
+                outputBox.SelectionColor = Color.Lime;
+                outputBox.AppendText($"{finalValue:F2}\r\n");
+
+                foreach (var (itemName, itemMult) in sources)
+                {
+
+                    if (itemMult.additive.Any())
+                    {
+                        float add = itemMult.additive.Sum();
+                        outputBox.SelectionColor = Color.Gray;
+                        outputBox.AppendText($"  - {itemName}: ");
+                        outputBox.SelectionColor = Color.LightGray;
+                        outputBox.AppendText($"+{add:F2} additive\r\n");
+                    }
+
+                    if (itemMult.multiplicative.Any())
+                    {
+                        foreach (var mul in itemMult.multiplicative)
+                        {
+                            outputBox.SelectionColor = Color.Gray;
+                            outputBox.AppendText($"  - {itemName}: ");
+                            outputBox.SelectionColor = Color.LightGray;
+                            outputBox.AppendText($"×{mul:F2} multiplicative\r\n");
+                        }
+                    }
+                }
+
+                outputBox.SelectionColor = Color.DarkGray;
+                outputBox.AppendText($"  - Final: (1.00 + {totalAdd:F2}) × {totalMult:F2} = {finalValue:F2}\r\n\r\n");
+            }
+
+            List<(string name, ItemDatabase.Multipliers.Multiplier)> ExtractSources(
+    Func<ItemDatabase.Multipliers, ItemDatabase.Multipliers.Multiplier> selector)
+            {
+                var list = new List<(string, ItemDatabase.Multipliers.Multiplier)>();
+                var items = new ItemDatabase.ItemData[] {
+        build.ship, build.shield, build.energy, build.engine, build.capacitor, build.charger,
+        build.radar, build.cloak, build.augmenter1, build.augmenter2, build.augmenter3,
+        build.augmenter4, build.augmenter5, build.augmenter6
+    };
+
+                foreach (var item in items)
+                {
+                    if (item == null) continue;
+                    var mult = selector(item.multipliers);
+                    if (!mult.IsEmpty())
+                    {
+                        list.Add((item.name, mult));
+                    }
+                }
+
+                return list;
+            }
+
+            // Output all multipliers
+            AddMultiplier("Shield Multiplier", build.totalMultipliers.shield, ExtractSources(m => m.shield));
+            AddMultiplier("Energy Multiplier", build.totalMultipliers.energy, ExtractSources(m => m.energy));
+            AddMultiplier("Shield Regen Multiplier", build.totalMultipliers.shieldRegen, ExtractSources(m => m.shieldRegen));
+            AddMultiplier("Energy Regen Multiplier", build.totalMultipliers.energyRegen, ExtractSources(m => m.energyRegen));
+            AddMultiplier("Energy Use Multiplier", build.totalMultipliers.energyUseMultiplier, ExtractSources(m => m.energyUseMultiplier));
+            AddMultiplier("Damage Multiplier", build.totalMultipliers.damage, ExtractSources(m => m.damage));
+            AddMultiplier("Range Multiplier", build.totalMultipliers.range, ExtractSources(m => m.range));
+            AddMultiplier("Firing Cooldown Divider", build.totalMultipliers.firingCooldownDivider, ExtractSources(m => m.firingCooldownDivider));
+            AddMultiplier("Hostility Multiplier", build.totalMultipliers.hostility, ExtractSources(m => m.hostility));
+            AddMultiplier("Resistance Multiplier", build.totalMultipliers.resistances, ExtractSources(m => m.resistances));
+            AddMultiplier("Crit Chance Multiplier", build.totalMultipliers.critChance, ExtractSources(m => m.critChance));
+            AddMultiplier("Crit Damage Multiplier", build.totalMultipliers.critDamage, ExtractSources(m => m.critDamage));
+            AddMultiplier("Transference Power Multiplier", build.totalMultipliers.transferencePower, ExtractSources(m => m.transferencePower));
+            AddMultiplier("Transference Efficiency Multiplier", build.totalMultipliers.transferenceEfficiency, ExtractSources(m => m.transferenceEfficiency));
         }
 
         private async void GenerateButton_Click(object sender, EventArgs e)
@@ -1049,5 +1234,22 @@ Energy Regen: {build.stats.energyRegen:F2}";
         public float MinElecRegen { get; set; }
         public float AdditionalElec { get; set; }
         public float AdditionalDpsStat { get; set; }
+    }
+
+    public class ManualItemSelectionPreset
+    {
+        public string Ship { get; set; }
+        public string Weapon { get; set; }
+        public string Shield { get; set; }
+        public string Energy { get; set; }
+        public string Engine { get; set; }
+        public string Capacitor { get; set; }
+        public string Charger { get; set; }
+        public string Radar { get; set; }
+        public string Cloak { get; set; }
+        public string Aug1 { get; set; }
+        public string Aug2 { get; set; }
+        public string Aug3 { get; set; }
+        public string Aug4 { get; set; }
     }
 }
