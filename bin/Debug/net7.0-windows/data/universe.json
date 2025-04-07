@@ -138,7 +138,7 @@
     "id": 32792,
     "name": "New Hanoi",
     "layer": "EarthForce Space",
-    "ownedBy": "Earthforce",
+    "ownedBy": "",
     "dangerFactor": 0.0,
     "isInstance": false,
     "isDungeon": false,
@@ -288,7 +288,7 @@
     "id": 33319,
     "name": "Sol",
     "layer": "EarthForce Space",
-    "ownedBy": "Earthforce",
+    "ownedBy": null,
     "dangerFactor": 0.0,
     "isInstance": false,
     "isDungeon": false,
@@ -4862,7 +4862,7 @@
     "id": 53286,
     "name": "Arena Lobby",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "The Lobbyists",
     "dangerFactor": 0.1,
     "isInstance": false,
     "isDungeon": false,
@@ -44273,7 +44273,7 @@
     "id": 37171,
     "name": "Kaus Australis",
     "layer": "Kalthi Depths",
-    "ownedBy": "",
+    "ownedBy": "Paxian Operatives",
     "dangerFactor": 4.1,
     "isInstance": false,
     "isDungeon": false,
@@ -50428,7 +50428,7 @@
     "id": 37217,
     "name": "Mieville",
     "layer": "Kalthi Depths",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 4.5,
     "isInstance": false,
     "isDungeon": false,
@@ -50525,27 +50525,34 @@
     ]
   },
   {
-    "id": 0,
+    "id": 210096,
     "name": "Paxian Foothold",
     "layer": "Kalthi Depths",
-    "ownedBy": "",
-    "dangerFactor": 0.0,
+    "ownedBy": "Paxian Operatives",
+    "dangerFactor": 4.6,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
+    "wormholes": [
+      {
+        "name": "Wormhole to Mieville",
+        "leadsTo": "Mieville"
+      }
+    ],
     "dungeons": 0,
-    "stars": 0,
+    "stars": 2,
     "planets": 0,
-    "moons": 0,
-    "asteroids": 0,
-    "aistations": 0,
+    "moons": 7,
+    "asteroids": 130,
+    "aistations": 1,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Mieville"
+    ]
   },
   {
     "id": 37187,
@@ -52578,27 +52585,39 @@
     "wormholeNames": []
   },
   {
-    "id": 0,
+    "id": 210224,
     "name": "Temporal Interstice",
     "layer": "Kalthi Depths",
     "ownedBy": "",
-    "dangerFactor": 0.0,
+    "dangerFactor": 4.7,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
+    "wormholes": [
+      {
+        "name": "Wormhole to Temporal Causeway",
+        "leadsTo": "Temporal Causeway"
+      },
+      {
+        "name": "Wormhole to Ix",
+        "leadsTo": "Ix"
+      }
+    ],
     "dungeons": 0,
-    "stars": 0,
+    "stars": 9,
     "planets": 0,
     "moons": 0,
-    "asteroids": 0,
+    "asteroids": 100,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Temporal Causeway",
+      "Wormhole to Ix"
+    ]
   },
   {
     "id": 156692,
@@ -56027,6 +56046,99 @@
     "wormholeNames": [
       "Return to Prejudice"
     ]
+  },
+  {
+    "id": 210248,
+    "name": "Temporal Causeway",
+    "layer": "Nowhen",
+    "ownedBy": "Red Rogues",
+    "dangerFactor": 4.8,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Red Outpost",
+        "leadsTo": "Red Outpost"
+      },
+      {
+        "name": "Wormhole to Temporal Interstice",
+        "leadsTo": "Temporal Interstice"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 8,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 250,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "This wormhole requires a key of type Temporal Keycard Alpha.",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to Red Outpost",
+      "Wormhole to Temporal Interstice"
+    ]
+  },
+  {
+    "id": 210274,
+    "name": "Red Outpost",
+    "layer": "Nowhen",
+    "ownedBy": "Red Rogues",
+    "dangerFactor": 4.9,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Temporal Causeway",
+        "leadsTo": "Temporal Causeway"
+      },
+      {
+        "name": "Temporal Rift",
+        "leadsTo": "Temporal Rift"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 8,
+    "planets": 0,
+    "moons": 1,
+    "asteroids": 350,
+    "aistations": 1,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to Temporal Causeway",
+      "Temporal Rift"
+    ]
+  },
+  {
+    "id": 0,
+    "name": "Temporal Rift",
+    "layer": "Nowhen",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "This wormhole has no gate.",
+    "explored": false,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": []
   },
   {
     "id": 0,

@@ -343,6 +343,32 @@
                 }
             }
 
+            // 🔁 From Gunner: Step 1 - Identify Engineer
+            BotInstance? engineerBot = Program.bots.FirstOrDefault(b => b.botSettings.squadRole == AI_Assist.Role.Engi);
+            if (engineerBot == null || engineerBot.playerEntity == null)
+            {
+                bot.LogAction("Engineer bot not found or invalid. Skipping combat.");
+                bot.StopShip();
+                bot.Shoot(false);
+                return false;
+            }
+
+            // 🔁 Step 2: Compute distance to Engineer
+            float engineerDistance = Vector2.Distance(bot.playerEntity.position, engineerBot.playerEntity.position);
+
+            // 🔁 Step 3: Restrict movement if beyond allowed range
+            if (engineerDistance >= 2000f)
+            {
+                bot.LogAction("Too far from Engineer (>2000 units), moving closer.");
+                if (allowMovement)
+                {
+                    bot.Autopilot(engineerBot.playerEntity.position);
+                    moved = true;
+                }
+                bot.Shoot(false);
+                return false; // Skip further combat logic
+            }
+
             // Priority target
             if (target == null) GetPriorityTarget();
             // Normal target
@@ -370,6 +396,29 @@
             //if(!bot.tractorUsedThisFrame) {
             //    bot.Tractor(target);
             //}
+
+            // 🔁 From Gunner: Step 5 - Check target distance from Engineer
+            float fcToTargetDist = Vector2.Distance(bot.playerEntity.position, target.position);
+            float engineerToTargetDist = Vector2.Distance(engineerBot.playerEntity.position, target.position);
+
+            float maxAllowedDistance = 2000f;
+
+            if (engineerToTargetDist > maxAllowedDistance)
+            {
+                bot.LogAction($"Target too far from bot ({fcToTargetDist} units), repositioning.");
+                Vector2 directionToTarget = target.position - engineerBot.playerEntity.position;
+                if (directionToTarget.x != 0 || directionToTarget.y != 0) directionToTarget.Normalize();
+
+                Vector2 idealPosition = engineerBot.playerEntity.position + directionToTarget * 2000f;
+
+                if (allowMovement)
+                {
+                    bot.Autopilot(idealPosition);
+                    moved = true;
+                }
+                bot.Shoot(false);
+                return false;
+            }
 
             // **🔹 Optimized Fighter Deployment**
             float targetDistance = bot.playerEntity.Distance(target);
@@ -402,13 +451,6 @@
                 {
                     //bot.Log($"[ERROR] Not enough fighters available. Needed: {fightersNeeded}, Available: {fighterItem?.quantity ?? 0}");
                 }
-            }
-
-            // **🔹 Movement Adjustments**
-            if (!target.isVisible && allowMovement)
-            {
-                bot.Autopilot(ref target);
-                moved = true;
             }
 
             var weaponItem = bot.inventory.GetItem(Program.MainWeapons);
