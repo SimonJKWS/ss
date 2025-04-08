@@ -1,66 +1,61 @@
-﻿using System.Security.Cryptography.X509Certificates;
-using static ssbot_6_cs.ShipPlanner;
+﻿using static ssbot_6_cs.ShipPlanner;
 
-namespace ssbot_6_cs {
-    internal class ItemDatabase {
-        public struct Multipliers {
-            public struct Multiplier {
+namespace ssbot_6_cs
+{
+    internal class ItemDatabase
+    {
+        public enum ShipType { Undefined, LightFighter, HeavyFighter, SupportFreighter, IndustrialFreighter, CapitalShip }
+        public struct Multipliers
+        {
+            public struct Multiplier
+            {
                 public List<float> additive;
                 public List<float> multiplicative;
 
-                public Multiplier() {
+                public Multiplier()
+                {
                     additive = new List<float>();
                     multiplicative = new List<float>();
                 }
-                public static implicit operator Multiplier(float value) {
-                    return new Multiplier() {
-                        additive = new List<float> { value },
-                        multiplicative = new List<float>()
-                    };
+                public Multiplier(float value)
+                {
+                    additive = new List<float>();
+                    multiplicative = new List<float>();
+                    if (value != 0) additive.Add(value);
                 }
-                //public static Multiplier operator +(Multiplier a, Multiplier b) {
-                //    var ret = new Multiplier {
-                //        additive = new List<float>(a.additive.Count + b.additive.Count),
-                //        multiplicative = new List<float>(a.multiplicative.Count + b.multiplicative.Count)
-                //    };
-                //    ret.additive.AddRange(a.additive);
-                //    ret.additive.AddRange(b.additive);
-                //    ret.multiplicative.AddRange(a.multiplicative);
-                //    ret.multiplicative.AddRange(b.multiplicative);
-                //    return ret;
-                //}
-                //public static Multiplier operator *(Multiplier a, Multiplier b) {
-                //    var ret = new Multiplier {
-                //        additive = new List<float>(a.additive.Count),
-                //        multiplicative = new List<float>(a.multiplicative.Count + 1)
-                //    };
-                //    ret.additive.AddRange(a.additive);
-                //    ret.multiplicative.AddRange(a.multiplicative);
-                //    ret.multiplicative.Add(b.GetFinalValue());
-                //    return ret;
-                //}
+                public static implicit operator Multiplier(float value) => new(value);
 
-                public readonly void Add(Multiplier other) {
+                public readonly void Add(Multiplier other)
+                {
                     if (other.additive != null) additive.AddRange(other.additive);
                     if (other.multiplicative != null) multiplicative.AddRange(other.multiplicative);
                 }
-                public readonly void Multiply(Multiplier other) {
+                public readonly void Multiply(Multiplier other)
+                {
                     multiplicative.Add(other.GetFinalValue());
                 }
-                public readonly float GetFinalValue() {
+                public readonly void Multiply(float value)
+                {
+                    multiplicative.Add(value);
+                }
+                public readonly float GetFinalValue()
+                {
                     float result = 1;
-                    for (int i = 0; i < additive.Count; i++) {
+                    for (int i = 0; i < additive.Count; i++)
+                    {
                         result += additive[i];
                     }
-                    for (int i = 0; i < multiplicative.Count; i++) {
+                    for (int i = 0; i < multiplicative.Count; i++)
+                    {
                         result *= multiplicative[i];
                     }
                     return result;
                 }
 
-                public bool IsEmpty() {
-                    if (additive == null) additive = new();
-                    if (multiplicative == null) multiplicative = new();
+                public bool IsEmpty()
+                {
+                    additive ??= new();
+                    multiplicative ??= new();
                     return additive.Count == 0 && multiplicative.Count == 0;
                 }
             }
@@ -80,7 +75,8 @@ namespace ssbot_6_cs {
             public Multiplier transferencePower;
             public Multiplier transferenceEfficiency;
 
-            public Multipliers() {
+            public Multipliers()
+            {
                 shield = new();
                 energy = new();
                 shieldRegen = new();
@@ -96,46 +92,8 @@ namespace ssbot_6_cs {
                 transferencePower = new();
                 transferenceEfficiency = new();
             }
-
-            //public static Multipliers operator +(Multipliers a, Multipliers b) {
-            //    return new Multipliers {
-            //        shield = a.shield + b.shield,
-            //        energy = a.energy + b.energy,
-            //        shieldRegen = a.shieldRegen + b.shieldRegen,
-            //        energyRegen = a.energyRegen + b.energyRegen,
-            //        energyUseMultiplier = a.energyUseMultiplier + b.energyUseMultiplier,
-            //        damage = a.damage + b.damage,
-            //        range = a.range + b.range,
-            //        firingCooldownDivider = a.firingCooldownDivider + b.firingCooldownDivider,
-            //        hostility = a.hostility + b.hostility,
-            //        resistances = a.resistances + b.resistances,
-            //        critChance = a.critChance + b.critChance,
-            //        critDamage = a.critDamage + b.critDamage,
-            //        transferencePower = a.transferencePower + b.transferencePower,
-            //        transferenceEfficiency = a.transferenceEfficiency + b.transferenceEfficiency,
-            //    };
-            //}
-
-            //public static Multipliers operator *(Multipliers a, Multipliers b) {
-            //    return new Multipliers {
-            //        shield = a.shield * b.shield,
-            //        energy = a.energy * b.energy,
-            //        shieldRegen = a.shieldRegen * b.shieldRegen,
-            //        energyRegen = a.energyRegen * b.energyRegen,
-            //        energyUseMultiplier = a.energyUseMultiplier * b.energyUseMultiplier,
-            //        damage = a.damage * b.damage,
-            //        range = a.range * b.range,
-            //        firingCooldownDivider = a.firingCooldownDivider * b.firingCooldownDivider,
-            //        hostility = a.hostility * b.hostility,
-            //        resistances = a.resistances * b.resistances,
-            //        critChance = a.critChance * b.critChance,
-            //        critDamage = a.critDamage * b.critDamage,
-            //        transferencePower = a.transferencePower * b.transferencePower,
-            //        transferenceEfficiency = a.transferenceEfficiency * b.transferenceEfficiency,
-            //    };
-            //}
-
-            public readonly void Add(Multipliers other) {
+            public readonly void Add(Multipliers other)
+            {
                 shield.Add(other.shield);
                 energy.Add(other.energy);
                 shieldRegen.Add(other.shieldRegen);
@@ -152,7 +110,8 @@ namespace ssbot_6_cs {
                 transferenceEfficiency.Add(other.transferenceEfficiency);
             }
 
-            public  readonly void Multiply(Multipliers other) {
+            public readonly void Multiply(Multipliers other)
+            {
                 shield.Multiply(other.shield);
                 energy.Multiply(other.energy);
                 shieldRegen.Multiply(other.shieldRegen);
@@ -168,26 +127,66 @@ namespace ssbot_6_cs {
                 transferencePower.Multiply(other.transferencePower);
                 transferenceEfficiency.Multiply(other.transferenceEfficiency);
             }
+            public readonly void Multiply(float value)
+            {
+                shield.Multiply(value);
+                energy.Multiply(value);
+                shieldRegen.Multiply(value);
+                energyRegen.Multiply(value);
+                energyUseMultiplier.Multiply(value);
+                damage.Multiply(value);
+                range.Multiply(value);
+                firingCooldownDivider.Multiply(value);
+                hostility.Multiply(value);
+                resistances.Multiply(value);
+                critChance.Multiply(value);
+                critDamage.Multiply(value);
+                transferencePower.Multiply(value);
+                transferenceEfficiency.Multiply(value);
+            }
 
-            public bool IsEmpty() {
-                return shield.IsEmpty() 
-                    && energy.IsEmpty() 
-                    && shieldRegen.IsEmpty() 
-                    && energyRegen.IsEmpty() 
-                    && energyUseMultiplier.IsEmpty() 
-                    && damage.IsEmpty() 
-                    && range.IsEmpty() 
-                    && firingCooldownDivider.IsEmpty() 
-                    && hostility.IsEmpty() 
-                    && resistances.IsEmpty() 
-                    && critChance.IsEmpty() 
-                    && critDamage.IsEmpty() 
-                    && transferencePower.IsEmpty() 
+            public bool IsEmpty()
+            {
+                return shield.IsEmpty()
+                    && energy.IsEmpty()
+                    && shieldRegen.IsEmpty()
+                    && energyRegen.IsEmpty()
+                    && energyUseMultiplier.IsEmpty()
+                    && damage.IsEmpty()
+                    && range.IsEmpty()
+                    && firingCooldownDivider.IsEmpty()
+                    && hostility.IsEmpty()
+                    && resistances.IsEmpty()
+                    && critChance.IsEmpty()
+                    && critDamage.IsEmpty()
+                    && transferencePower.IsEmpty()
                     && transferenceEfficiency.IsEmpty();
+            }
+
+            public string AsString { // property for debugger
+                get {
+                    var s = "";
+                    if(shield.GetFinalValue() != 0) s += $"shield: {shield.GetFinalValue()} ";
+                    if (shieldRegen.GetFinalValue() != 0) s += $"shieldRegen: {shieldRegen.GetFinalValue()} ";
+                    if (energy.GetFinalValue() != 0) s += $"energy: {energy.GetFinalValue()} ";
+                    if (energyRegen.GetFinalValue() != 0) s += $"energyRegen: {energyRegen.GetFinalValue()} ";
+                    if (energyUseMultiplier.GetFinalValue() != 0) s += $"energyUseMultiplier: {energyUseMultiplier.GetFinalValue()} ";
+                    if (damage.GetFinalValue() != 0) s += $"damage: {damage.GetFinalValue()} ";
+                    if (range.GetFinalValue() != 0) s += $"range: {range.GetFinalValue()} ";
+                    if (firingCooldownDivider.GetFinalValue() != 0) s += $"firingCooldownDivider: {firingCooldownDivider.GetFinalValue()} ";
+                    if (hostility.GetFinalValue() != 0) s += $"hostility: {hostility.GetFinalValue()} ";
+                    if (resistances.GetFinalValue() != 0) s += $"resistances: {resistances.GetFinalValue()} ";
+                    if (critChance.GetFinalValue() != 0) s += $"critChance: {critChance.GetFinalValue()} ";
+                    if (critDamage.GetFinalValue() != 0) s += $"critDamage: {critDamage.GetFinalValue()} ";
+                    if (transferencePower.GetFinalValue() != 0) s += $"transferencePower: {transferencePower.GetFinalValue()} ";
+                    if (transferenceEfficiency.GetFinalValue() != 0) s += $"transferenceEfficiency: {transferenceEfficiency.GetFinalValue()} ";
+                    return s;
+                }
             }
         }
 
-        public abstract class ItemData {
+        public abstract class ItemData
+        {
             public string name = "";
             public int tech;
             public int size;
@@ -195,10 +194,12 @@ namespace ssbot_6_cs {
             public Multipliers multipliers;
             public bool hasAnyMultipiers { get; private set; }
 
-            public override string ToString() {
+            public override string ToString()
+            {
                 return name;
             }
-            public void CheckIfHasMultipliers() {
+            public void CheckIfHasMultipliers()
+            {
                 hasAnyMultipiers = multipliers.IsEmpty() == false;
             }
         }
@@ -206,9 +207,11 @@ namespace ssbot_6_cs {
         public static List<T> FilterItems<T>(
                 List<T> items,
                 List<(Func<T, double> Selector, bool HigherIsBetter)> criteria,
-                int maxPerField = 5, bool filterExceptionForMultiplliers = false) where T : ItemData {
+                int maxPerField = 5, bool filterExceptionForMultiplliers = false) where T : ItemData
+        {
             var result = new HashSet<T>();
-            foreach (var criterion in criteria) {
+            foreach (var criterion in criteria)
+            {
                 List<T> sorted;
                 if (criterion.HigherIsBetter)
                     sorted = items.OrderByDescending(criterion.Selector).ToList();
@@ -217,18 +220,21 @@ namespace ssbot_6_cs {
                 foreach (var item in sorted.Take(maxPerField))
                     result.Add(item);
             }
-            if (filterExceptionForMultiplliers) {
+            if (filterExceptionForMultiplliers)
+            {
                 foreach (var item in items)
                     if (item.multipliers.IsEmpty() == false)
                         result.Add(item);
             }
-            if(result.Count == 0) {
+            if (result.Count == 0)
+            {
                 result.Add(items[0]);
             }
             return result.ToList();
         }
 
-        public static void FixMultiplierShittery() {
+        public static void FixMultiplierShittery()
+        {
             var allItems = new List<ItemData>();
             allItems.AddRange(ships);
             allItems.AddRange(weapons);
@@ -242,16 +248,20 @@ namespace ssbot_6_cs {
             allItems.AddRange(augmenters);
             allItems.AddRange(overloaders);
 
-            foreach (var item in allItems) {
+            foreach (var item in allItems)
+            {
                 item.CheckIfHasMultipliers();
             }
         }
 
-        public class Ship: ItemData {
+        public class Ship: ItemData
+        {
             public int augSlots;
+            public ShipType shipType;
         }
 
-        public class Weapon: ItemData {
+        public class Weapon: ItemData
+        {
             public float damage;
             public float firingCooldown;
             public float range;
@@ -269,7 +279,8 @@ namespace ssbot_6_cs {
             public float critHps;
             public float sustainableHps;
 
-            public Weapon(string name, int tech, int size,  float damage, float rateOfFire, float range, float electricity) {
+            public Weapon(string name, int tech, int size, float damage, float rateOfFire, float range, float electricity)
+            {
                 this.name = name;
                 this.tech = tech;
                 this.size = size;
@@ -283,7 +294,8 @@ namespace ssbot_6_cs {
                 this.sustainableFor = 1;
             }
 
-            public Weapon(Weapon cloneFrom) {
+            public Weapon(Weapon cloneFrom)
+            {
                 this.name = cloneFrom.name;
                 this.size = cloneFrom.size;
 
@@ -300,7 +312,8 @@ namespace ssbot_6_cs {
             public void CalculateStats(float energyRegen, float energyBank, float energyUseMult,
                 float rangeMult, float damageMult, float additionalDPS, float cooldownDivider,
                 float critDamageMult, float critChance,
-                float transferencePowerMult, float transferenceEffMult, float shieldRegen) {
+                float transferencePowerMult, float transferenceEffMult, float shieldRegen)
+            {
                 energyUse *= energyUseMult;
                 range *= rangeMult;
                 damage = (damage + firingCooldown * additionalDPS) * damageMult;
@@ -313,11 +326,13 @@ namespace ssbot_6_cs {
                 critDps = dps + (critChance * critDamageMult * dps);
                 float sustainPercent = 1;
                 float energyNet = energyRegen - energyDrainPerSecond;
-                if (energyNet < 0) {
+                if (energyNet < 0)
+                {
                     sustainPercent = energyRegen / energyDrainPerSecond;
                 }
                 sustainableDps = critDps * sustainPercent;
-                if (damage < 0) {
+                if (damage < 0)
+                {
                     hps = -dps * transferencePowerMult;
                     critHps = -critDps * transferencePowerMult;
                     float shieldPerSecond = critHps / transferenceEffMult;
@@ -331,42 +346,52 @@ namespace ssbot_6_cs {
                 this.sustainableFor = (float)(energyBank / finalEnergyDrain);
             }
 
-            public float GetHostilityPerSecond(float hostility) {
+            public float GetHostilityPerSecond(float hostility)
+            {
                 return dps * hostility;
             }
         }
 
 
-        public class Shield: ItemData {
+        public class Shield: ItemData
+        {
             public float bank;
             public float regen;
             public float elec;
         }
-        public class Energy: ItemData {
+        public class Energy: ItemData
+        {
             public float bank;
             public float regen;
         }
-        public class Engine: ItemData {
+        public class Engine: ItemData
+        {
 
         }
-        public class Capacitor: ItemData {
+        public class Capacitor: ItemData
+        {
             public float shieldBank;
             public float energyBank;
         }
-        public class ShieldCharger: ItemData {
+        public class ShieldCharger: ItemData
+        {
             public float regen;
             public float elec;
         }
-        public class Radar: ItemData {
+        public class Radar: ItemData
+        {
 
         }
-        public class Cloak: ItemData {
+        public class Cloak: ItemData
+        {
             public float elec;
         }
-        public class Overloader: ItemData {
+        public class Overloader: ItemData
+        {
             public float elec;
         }
-        public class Augmenter: ItemData {
+        public class Augmenter: ItemData
+        {
             public int tech;
         }
         public static List<Ship> ships = new() {
@@ -21554,7 +21579,7 @@ new Capacitor() {
                     firingCooldownDivider = 0.07f,
                     critChance = 0.07f,
                 }
-            }, 
+            },
         };
         public static List<Radar> radars = new() {
             new Radar() {
@@ -23989,7 +24014,7 @@ new Capacitor() {
                     damage = 0.07f,
                 }
             },
-        };        
+        };
         public static List<Cloak> cloaks = new() {
             new Cloak() {
     name = "Minicoat",

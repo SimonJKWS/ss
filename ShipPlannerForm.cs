@@ -829,7 +829,7 @@ namespace ssbot_6_cs
                 augmenter4 = aug4Item
             };
 
-            build.SumMultipliers();
+            build.SumMultipliers(runningPlanner);
             build.CalculateStats(runningPlanner);
             build.score = build.GetBuildScore(runningPlanner);
 
