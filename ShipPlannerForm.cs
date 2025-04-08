@@ -40,6 +40,11 @@ namespace ssbot_6_cs
         ComboBox cbAug1Select, cbAug2Select, cbAug3Select, cbAug4Select;
         Button btnBuildShip;
 
+        private NumericUpDown nudPopulationSize;
+        private NumericUpDown nudGenerations;
+        private NumericUpDown nudCrossoverRate;
+        private NumericUpDown nudMutationRate;
+
         private RichTextBox outputBox;
         private Label progressLabel;
 
@@ -269,6 +274,14 @@ namespace ssbot_6_cs
             container.Controls.Add(sectionHeader("Scoring Weights"));
             BuildScoringInputs(container);
 
+            // == GA SETTINGS == 
+            container.Controls.Add(sectionHeader("Genetic Algorithm Settings"));
+
+            AddGAInput("Population Size", ref nudPopulationSize, 100, 20000, 1000, 1, container);
+            AddGAInput("Generations", ref nudGenerations, 100, 20000, 1000, 1, container);
+            AddGAInput("Crossover Rate", ref nudCrossoverRate, 0, 1, 0.7m, 0.01m, container);
+            AddGAInput("Mutation Rate", ref nudMutationRate, 0, 1, 0.1m, 0.01m, container);
+
             leftPanel.Controls.Add(container);
         }
 
@@ -362,6 +375,34 @@ namespace ssbot_6_cs
             AddScoreInput("Min Elec Regen", ref nudMinElecRegen, 0, 100, 1);
             AddScoreInput("Additional Elec", ref nudAdditionalElec, -100, 100, 0);
             AddScoreInput("Additional DPS Stat", ref nudAdditionalDPSStat, -100, 100, 0);
+        }
+
+        private void AddGAInput(string label, ref NumericUpDown field, decimal min, decimal max, decimal def, decimal increment = 1, Control container = null)
+        {
+            Panel row = new Panel { Width = 300, Height = 30 };
+            Label lbl = new Label
+            {
+                Text = label,
+                Width = 180,
+                Location = new Point(0, 5),
+                ForeColor = Color.White
+            };
+            field = new NumericUpDown
+            {
+                Minimum = min,
+                Maximum = max,
+                DecimalPlaces = increment < 1 ? 2 : 0,
+                Increment = increment,
+                Value = def,
+                Width = 60,
+                Location = new Point(190, 3),
+                BackColor = Color.FromArgb(40, 40, 40),
+                ForeColor = Color.White
+            };
+            row.Controls.Add(lbl);
+            row.Controls.Add(field);
+
+            container?.Controls.Add(row); // ✅ this adds it to the container passed in
         }
 
         private void BuildOutputPanel(Panel outputPanel)
@@ -1080,6 +1121,12 @@ namespace ssbot_6_cs
 
             try
             {
+
+                runningPlanner.GeneticPopulationSize = (int)nudPopulationSize.Value;
+                runningPlanner.GeneticGenerations = (int)nudGenerations.Value;
+                runningPlanner.GeneticCrossoverRate = (float)nudCrossoverRate.Value;
+                runningPlanner.GeneticMutationRate = (float)nudMutationRate.Value;
+
                 var bestBuilds = await runningPlanner.GetBestBuildsGenetic(runningPlanner, 5, progressIndicator);
 
                 if (currentScanningState == ScanningState.Aborted)

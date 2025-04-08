@@ -67,6 +67,11 @@ namespace ssbot_6_cs {
         public int augTweaking = 10; // +0.5% agu per level
         public int impTweaking = 0; // +1% aug per level
 
+        public int GeneticPopulationSize { get; set; } = 1000;
+        public int GeneticGenerations { get; set; } = 1000;
+        public float GeneticCrossoverRate { get; set; } = 0.7f;
+        public float GeneticMutationRate { get; set; } = 0.1f;
+
         public List<CharacterClass> classes = new();
         public List<ItemDatabase.Ship> ships = new();
         public List<ItemDatabase.Shield> shields = new();
@@ -547,10 +552,10 @@ namespace ssbot_6_cs {
             arrays[(int)Candidate.GeneType.Augmenter3] = augmenters.ToArray();
             arrays[(int)Candidate.GeneType.Augmenter4] = augmenters.ToArray();
             ga = new BuildGeneticAlgorithm(arrays, this);
-            ga.PopulationSize = 5000;
-            ga.Generations = 5000;
-            ga.CrossoverRate = 0.9f;
-            ga.MutationRate = 0.04f;
+            ga.PopulationSize = plannerSettings.GeneticPopulationSize;
+            ga.Generations = plannerSettings.GeneticGenerations;
+            ga.CrossoverRate = plannerSettings.GeneticCrossoverRate;
+            ga.MutationRate = plannerSettings.GeneticMutationRate;
 
 
             List<Build> ret = await ga.Run(limit, progress);
