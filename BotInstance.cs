@@ -1224,6 +1224,110 @@ namespace ssbot_6_cs {
             return false;
         }
 
+        private long lastSpeedHackUpdate = 0;
+        private const double speedHackMultiplier = 1.7;
+        private double lastKnownGameMaxSpeed = 0;
+
+        private void UpdateSpeedHack()
+        {
+            if (Program.time < lastSpeedHackUpdate + 1000) return;
+            lastSpeedHackUpdate = Program.time;
+
+            if (playerEntity?.baseAddress == IntPtr.Zero) return;
+
+            var maxSpeedAddr = playerEntity.baseAddress + Memory.Offsets.entity_speedMax;
+            var currentSpeedAddr = playerEntity.baseAddress + Memory.Offsets.entity_speed;
+
+            // === Special case: "Ion Cannon" skip buff under 40 speed ===
+            if (playerEntity.name == "Ion Cannon")
+            {
+                double currentSpeed = memory.Read<double>(currentSpeedAddr);
+                if (currentSpeed <= 0.04)
+                {
+                    return; // Skip speed hack entirely while buff is active
+                }
+            }
+
+            double actualGameSpeed = memory.Read<double>(maxSpeedAddr);
+
+            if (actualGameSpeed < lastKnownGameMaxSpeed || lastKnownGameMaxSpeed == 0)
+            {
+                lastKnownGameMaxSpeed = actualGameSpeed;
+            }
+
+            double boostedSpeed = lastKnownGameMaxSpeed * speedHackMultiplier;
+
+            if (Math.Abs(actualGameSpeed - boostedSpeed) > 0.01)
+            {
+                memory.Write(boostedSpeed, maxSpeedAddr);
+            }
+        }
+
+        private long lastAccelerationHackUpdate = 0;
+        private const double accelerationHackMultiplier = 1.35;
+        private double lastKnownGameAcceleration = 0;
+
+        private void UpdateAccelerationHack()
+        {
+            if (Program.time < lastAccelerationHackUpdate + 1000) return;
+            lastAccelerationHackUpdate = Program.time;
+
+            if (playerEntity?.baseAddress == IntPtr.Zero) return;
+
+            var accelerationAddr = playerEntity.baseAddress + Memory.Offsets.entity_acceleration;
+
+            double actualGameAcceleration = memory.Read<double>(accelerationAddr);
+
+            // If this value changed significantly (maybe from game debuff/buff), update our "clean" value
+            if (Math.Abs(actualGameAcceleration - lastKnownGameAcceleration) > 0.00001 &&
+                (lastKnownGameAcceleration == 0 || actualGameAcceleration < lastKnownGameAcceleration * 1.1))
+            {
+                lastKnownGameAcceleration = actualGameAcceleration;
+            }
+
+            double boostedAcceleration = lastKnownGameAcceleration * accelerationHackMultiplier;
+
+            // Only write if not already boosted (and game hasn't already overwritten it)
+            if (Math.Abs(actualGameAcceleration - boostedAcceleration) > 0.00001)
+            {
+                memory.Write(boostedAcceleration, accelerationAddr);
+                //Program.Log($"[AccelHack] Boosted accel from {actualGameAcceleration:F6} -> {boostedAcceleration:F6}");
+            }
+        }
+
+        private long lastTurningHackUpdate = 0;
+        private const double turningHackMultiplier = 1.35; // 35% boost
+        private double lastKnownGameTurning = 0;
+
+        private void UpdateTurningHack()
+        {
+            if (Program.time < lastTurningHackUpdate + 1000) return; // Run once per second
+            lastTurningHackUpdate = Program.time;
+
+            if (playerEntity?.baseAddress == IntPtr.Zero) return;
+
+            var turningAddr = playerEntity.baseAddress + 0x968; // Offset for turning speed
+
+            double actualGameTurning = memory.Read<double>(turningAddr);
+
+            // Update stored value only if the game changes it or first time
+            if (Math.Abs(actualGameTurning - lastKnownGameTurning) > 0.00001 &&
+                (lastKnownGameTurning == 0 || actualGameTurning < lastKnownGameTurning * 1.1))
+            {
+                lastKnownGameTurning = actualGameTurning;
+            }
+
+            double boostedTurning = lastKnownGameTurning * turningHackMultiplier;
+
+            // Only write if needed
+            if (Math.Abs(actualGameTurning - boostedTurning) > 0.00001)
+            {
+                memory.Write(boostedTurning, turningAddr);
+                //Program.Log($"[TurnHack] Boosted turn from {actualGameTurning:F6} -> {boostedTurning:F6}");
+            }
+        }
+
+
         private void CheckEnergyBankFuel()
         {
             var energyBank = inventory.GetItem(Program.ENMEngeryBanks);
@@ -1800,9 +1904,42 @@ namespace ssbot_6_cs {
                         onDock?.Invoke();
                         memory.UpdateAddresses();
                     }
+
+                    try
+                    {
+                        if (playerEntity != null && playerEntity.baseAddress != IntPtr.Zero)
+                        {
+                            double desiredVision = 800.0;
+                            double desiredDetection = 20000.0;
+
+                            // Only write if current values are off (minimal writes = stealthier)
+                            double currentVision = memory.Read<double>(playerEntity.baseAddress + 0x5B0);
+                            if (Math.Abs(currentVision - desiredVision) > 1.0)
+                                memory.Write<double>(desiredVision, playerEntity.baseAddress + 0x5B0);
+
+                            double currentDetection = memory.Read<double>(playerEntity.baseAddress + 0x5B8);
+                            if (Math.Abs(currentDetection - desiredDetection) > 1.0)
+                                memory.Write<double>(desiredDetection, playerEntity.baseAddress + 0x5B8);
+                        }
+                    }
+                    catch (Exception radarEx)
+                    {
+                        Program.Log($"[Radar Patch] Exception: {radarEx.Message}");
+                    }
+
+
                     // Update data
                     UpdatePlayerData();
-                    if(Program.time > entityListUpdateCooldown) {
+
+
+                    // Megic
+
+                    UpdateSpeedHack();
+                    UpdateAccelerationHack();
+                    UpdateTurningHack();
+
+
+                    if (Program.time > entityListUpdateCooldown) {
                         entityList.Update(memory, this);
                         entityListUpdateCooldown = Program.time + 50;
                     }
