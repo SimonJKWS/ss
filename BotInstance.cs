@@ -1933,7 +1933,6 @@ namespace ssbot_6_cs {
 
 
                     // Megic
-
                     UpdateSpeedHack();
                     UpdateAccelerationHack();
                     UpdateTurningHack();
