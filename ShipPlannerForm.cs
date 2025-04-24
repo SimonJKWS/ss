@@ -15,7 +15,7 @@ namespace ssbot_6_cs
         private NumericUpDown shipTechMin, shipTechMax, augTechMin, augTechMax;
         private NumericUpDown shieldTechMin, shieldTechMax, energyTechMin, energyTechMax;
         private NumericUpDown engineTechMin, engineTechMax, capacitorTechMin, capacitorTechMax;
-        private NumericUpDown chargerTechMin, chargerTechMax, radarTechMin, radarTechMax;
+        private NumericUpDown chargerTechMin, chargerTechMax, overloaderTechMin, overloaderTechMax, radarTechMin, radarTechMax;
         private NumericUpDown weaponTechMin, weaponTechMax;
         private NumericUpDown cloakTechMin, cloakTechMax;
         // Score settings controls (fields)
@@ -37,7 +37,7 @@ namespace ssbot_6_cs
 
         ComboBox cbShipSelect, cbWeaponSelect, cbShieldSelect, cbEnergySelect, cbEngineSelect;
         ComboBox cbCapacitorSelect, cbChargerSelect, cbRadarSelect, cbCloakSelect;
-        ComboBox cbAug1Select, cbAug2Select, cbAug3Select, cbAug4Select;
+        ComboBox cbAug1Select, cbAug2Select, cbAug3Select, cbOverloaderSelect, cbAug4Select;
         Button btnBuildShip;
 
         private NumericUpDown nudPopulationSize;
@@ -51,8 +51,7 @@ namespace ssbot_6_cs
         private Panel topToolbar;
         private Button btnGenerate, btnClear, btnExport, btnImport;
 
-        private CheckedListBox allowedClassesList;
-
+        private ComboBox cbAllowedClass;
         private ShipPlanner runningPlanner;
 
         private enum ScanningState { Idle, Running, Aborted }
@@ -164,7 +163,8 @@ namespace ssbot_6_cs
             btnGenerate.Click += GenerateButton_Click;
 
             btnClear = CreateToolbarButton("🧹 Clear Output", Color.SkyBlue);
-            btnClear.Click += (s, e) => {
+            btnClear.Click += (s, e) =>
+            {
                 outputBox.Clear();
                 outputBox.SelectionColor = Color.White;
             };
@@ -244,17 +244,21 @@ namespace ssbot_6_cs
                 Padding = new Padding(5),
             };
 
-            // ===== ALLOWED CLASSES =====
-            container.Controls.Add(sectionHeader("Allowed Classes"));
-            allowedClassesList = new CheckedListBox
+            // ===== ALLOWED CLASS =====
+            container.Controls.Add(sectionHeader("Allowed Class"));
+            cbAllowedClass = new ComboBox
             {
-                Size = new Size(300, 80),
+                DropDownStyle = ComboBoxStyle.DropDownList,
+                Width = 300,
                 BackColor = Color.FromArgb(40, 40, 40),
                 ForeColor = Color.White
             };
-            allowedClassesList.Items.AddRange(new[] { "Sniper", "Gunner", "Engineer", "Shield Monkey", "Fleet Commander", "Speed Demon", "Berserker", "Seer" });
-            for (int i = 0; i < allowedClassesList.Items.Count; i++) allowedClassesList.SetItemChecked(i, true);
-            container.Controls.Add(allowedClassesList);
+            cbAllowedClass.Items.AddRange(new[] {
+    "Ranger", "Gunner", "Engineer", "Shield Monkey",
+    "Fleet Commander", "Speed Demon", "Berserker", "Seer"
+});
+            cbAllowedClass.SelectedIndex = 0;  // default
+            container.Controls.Add(cbAllowedClass);
 
             // ===== TECH RANGE FILTERS =====
             container.Controls.Add(sectionHeader("Tech Level Filters"));
@@ -266,6 +270,7 @@ namespace ssbot_6_cs
             CreateTechRangeRow(container, "Energy Tech", out energyTechMin, out energyTechMax);
             CreateTechRangeRow(container, "Engine Tech", out engineTechMin, out engineTechMax);
             CreateTechRangeRow(container, "Capacitor Tech", out capacitorTechMin, out capacitorTechMax);
+            CreateTechRangeRow(container, "Overloader Tech", out overloaderTechMin, out overloaderTechMax);
             CreateTechRangeRow(container, "Charger Tech", out chargerTechMin, out chargerTechMax);
             CreateTechRangeRow(container, "Radar Tech", out radarTechMin, out radarTechMax);
             CreateTechRangeRow(container, "Cloak Tech", out cloakTechMin, out cloakTechMax);
@@ -406,33 +411,33 @@ namespace ssbot_6_cs
         }
 
         private void BuildOutputPanel(Panel outputPanel)
-{
-    outputBox = new RichTextBox
-    {
-        Dock = DockStyle.Fill,
-        Font = new Font("Consolas", 10),
-        ReadOnly = true,
-        WordWrap = false,
-        BackColor = Color.FromArgb(15, 15, 15),
-        ForeColor = Color.White,
-        BorderStyle = BorderStyle.None,
-        ScrollBars = RichTextBoxScrollBars.Both
-    };
+        {
+            outputBox = new RichTextBox
+            {
+                Dock = DockStyle.Fill,
+                Font = new Font("Consolas", 10),
+                ReadOnly = true,
+                WordWrap = false,
+                BackColor = Color.FromArgb(15, 15, 15),
+                ForeColor = Color.White,
+                BorderStyle = BorderStyle.None,
+                ScrollBars = RichTextBoxScrollBars.Both
+            };
 
-    progressLabel = new Label
-    {
-        Text = "Progress: Idle",
-        ForeColor = Color.Yellow,
-        Font = new Font("Segoe UI", 9, FontStyle.Italic),
-        Height = 24,
-        Dock = DockStyle.Bottom,
-        TextAlign = ContentAlignment.MiddleLeft,
-        Padding = new Padding(5, 2, 0, 2)
-    };
+            progressLabel = new Label
+            {
+                Text = "Progress: Idle",
+                ForeColor = Color.Yellow,
+                Font = new Font("Segoe UI", 9, FontStyle.Italic),
+                Height = 24,
+                Dock = DockStyle.Bottom,
+                TextAlign = ContentAlignment.MiddleLeft,
+                Padding = new Padding(5, 2, 0, 2)
+            };
 
-    outputPanel.Controls.Add(outputBox);
-    outputPanel.Controls.Add(progressLabel);
-}
+            outputPanel.Controls.Add(outputBox);
+            outputPanel.Controls.Add(progressLabel);
+        }
 
         private void ExportPreset()
         {
@@ -456,6 +461,8 @@ namespace ssbot_6_cs
                 MaxEngineTech = (int)engineTechMax.Value,
                 MinCapacitorTech = (int)capacitorTechMin.Value,
                 MaxCapacitorTech = (int)capacitorTechMax.Value,
+                MinOverloaderTech = (int)overloaderTechMin.Value,
+                MaxOverloaderTech = (int)overloaderTechMax.Value,
                 MinChargerTech = (int)chargerTechMin.Value,
                 MaxChargerTech = (int)chargerTechMax.Value,
                 MinRadarTech = (int)radarTechMin.Value,
@@ -531,6 +538,8 @@ namespace ssbot_6_cs
                     energyTechMax.Value = preset.MaxEnergyTech;
                     engineTechMin.Value = preset.MinEngineTech;
                     engineTechMax.Value = preset.MaxEngineTech;
+                    overloaderTechMin.Value = preset.MinOverloaderTech;
+                    overloaderTechMax.Value = preset.MaxOverloaderTech;
                     capacitorTechMin.Value = preset.MinCapacitorTech;
                     capacitorTechMax.Value = preset.MaxCapacitorTech;
                     chargerTechMin.Value = preset.MinChargerTech;
@@ -707,6 +716,7 @@ namespace ssbot_6_cs
 
             row++;
             CreateSearchableCombo(container, "Augmenter 4:", out cbAug4Select, ItemDatabase.augmenters.Select(a => a.name).ToArray(), row, 0);
+            CreateSearchableCombo(container, "Overloader:", out cbOverloaderSelect, ItemDatabase.overloaders.Select(a => a.name).ToArray(), row, 1);
 
             // Build button beside Augmenter 4 in column 1
             btnBuildShip = new Button
@@ -1035,6 +1045,7 @@ namespace ssbot_6_cs
             currentScanningState = ScanningState.Running;
             btnGenerate.Text = "Abort Scanning";
 
+            // Instantiate planner with all your score & tech settings
             runningPlanner = new ShipPlanner
             {
                 minShipTech = (int)shipTechMin.Value,
@@ -1057,25 +1068,67 @@ namespace ssbot_6_cs
                 additionalDPSStat = (float)nudAdditionalDPSStat.Value
             };
 
-            runningPlanner.inputWeapons = ItemDatabase.weapons.Where(w => w.tech >= (int)weaponTechMin.Value && w.tech <= (int)weaponTechMax.Value).ToList();
-            runningPlanner.ships = ItemDatabase.ships.Where(s => s.tech >= (int)shipTechMin.Value && s.tech <= (int)shipTechMax.Value).ToList();
-            runningPlanner.augmenters = ItemDatabase.augmenters.Where(s => s.tech >= (int)augTechMin.Value && s.tech <= (int)augTechMax.Value).ToList();
-            runningPlanner.shields = ItemDatabase.shields.Where(s => s.tech >= (int)shieldTechMin.Value && s.tech <= (int)shieldTechMax.Value).ToList();
-            runningPlanner.energies = ItemDatabase.energies.Where(s => s.tech >= (int)energyTechMin.Value && s.tech <= (int)energyTechMax.Value).ToList();
-            runningPlanner.engines = ItemDatabase.engines.Where(s => s.tech >= (int)engineTechMin.Value && s.tech <= (int)engineTechMax.Value).ToList();
-            runningPlanner.capacitors = ItemDatabase.capacitors.Where(s => s.tech >= (int)capacitorTechMin.Value && s.tech <= (int)capacitorTechMax.Value).ToList();
-            runningPlanner.chargers = ItemDatabase.shieldchargers.Where(s => s.tech >= (int)chargerTechMin.Value && s.tech <= (int)chargerTechMax.Value).ToList();
-            runningPlanner.radars = ItemDatabase.radars.Where(s => s.tech >= (int)radarTechMin.Value && s.tech <= (int)radarTechMax.Value).ToList();
-            runningPlanner.cloaks = ItemDatabase.cloaks.Where(s => s.tech >= (int)cloakTechMin.Value && s.tech <= (int)cloakTechMax.Value).ToList();
+            // Read and parse the “Allowed Class” dropdown,
+            // mapping names like “Shield Monkey” → enum ShieldMonkey, etc.
+            var chosenClass = cbAllowedClass.SelectedItem?.ToString();
+            if (!string.IsNullOrEmpty(chosenClass))
+            {
+                var enumName = chosenClass.Replace(" ", "");
+                var cls = (CharacterClass)Enum.Parse(typeof(CharacterClass), enumName);
+                runningPlanner.AllowedClass = cls;
+                runningPlanner.classes = new List<CharacterClass> { cls };
+            }
+            else
+            {
+                // fallback to all classes
+                runningPlanner.classes = Enum.GetValues(typeof(CharacterClass)).Cast<CharacterClass>().ToList();
+            }
 
+            // Now apply all of your tech filters:
+            runningPlanner.inputWeapons = ItemDatabase.weapons
+                .Where(w => w.tech >= (int)weaponTechMin.Value && w.tech <= (int)weaponTechMax.Value)
+                .ToList();
+            runningPlanner.ships = ItemDatabase.ships
+                .Where(s => s.tech >= (int)shipTechMin.Value && s.tech <= (int)shipTechMax.Value)
+                .ToList();
+            runningPlanner.augmenters = ItemDatabase.augmenters
+                .Where(a => a.tech >= (int)augTechMin.Value && a.tech <= (int)augTechMax.Value)
+                .ToList();
+            runningPlanner.shields = ItemDatabase.shields
+                .Where(s => s.tech >= (int)shieldTechMin.Value && s.tech <= (int)shieldTechMax.Value)
+                .ToList();
+            runningPlanner.energies = ItemDatabase.energies
+                .Where(e => e.tech >= (int)energyTechMin.Value && e.tech <= (int)energyTechMax.Value)
+                .ToList();
+            runningPlanner.engines = ItemDatabase.engines
+                .Where(e => e.tech >= (int)engineTechMin.Value && e.tech <= (int)engineTechMax.Value)
+                .ToList();
+            runningPlanner.capacitors = ItemDatabase.capacitors
+                .Where(c => c.tech >= (int)capacitorTechMin.Value && c.tech <= (int)capacitorTechMax.Value)
+                .ToList();
+            runningPlanner.chargers = ItemDatabase.shieldchargers
+                .Where(c => c.tech >= (int)chargerTechMin.Value && c.tech <= (int)chargerTechMax.Value)
+                .ToList();
+            runningPlanner.overloaders = ItemDatabase.overloaders
+                .Where(c => c.tech >= (int)overloaderTechMin.Value && c.tech <= (int)overloaderTechMax.Value)
+                .ToList();
+            runningPlanner.radars = ItemDatabase.radars
+                .Where(r => r.tech >= (int)radarTechMin.Value && r.tech <= (int)radarTechMax.Value)
+                .ToList();
+            runningPlanner.cloaks = ItemDatabase.cloaks
+                .Where(c => c.tech >= (int)cloakTechMin.Value && c.tech <= (int)cloakTechMax.Value)
+                .ToList();
+
+            // Compute expected total combinations
             long possibleBuilds = runningPlanner.GetPossibleCombinations();
             outputBox.Clear();
 
-            void WriteStatLine(string label, string value, Color labelColor, Color valueColor)
+            // Print out item counts & combinations...
+            void WriteStatLine(string label, string value, Color lcol, Color vcol)
             {
-                outputBox.SelectionColor = labelColor;
+                outputBox.SelectionColor = lcol;
                 outputBox.AppendText(label);
-                outputBox.SelectionColor = valueColor;
+                outputBox.SelectionColor = vcol;
                 outputBox.AppendText(value + "\r\n");
             }
 
@@ -1090,16 +1143,14 @@ namespace ssbot_6_cs
             WriteStatLine("Energies:    ", $"{runningPlanner.energies.Count}", Color.White, Color.Lime);
             WriteStatLine("Engines:     ", $"{runningPlanner.engines.Count}", Color.White, Color.Lime);
             WriteStatLine("Capacitors:  ", $"{runningPlanner.capacitors.Count}", Color.White, Color.Lime);
+            WriteStatLine("Overloaders: ", $"{runningPlanner.overloaders.Count}", Color.White, Color.Lime);
             WriteStatLine("Chargers:    ", $"{runningPlanner.chargers.Count}", Color.White, Color.Lime);
             WriteStatLine("Radars:      ", $"{runningPlanner.radars.Count}", Color.White, Color.Lime);
             WriteStatLine("Cloaks:      ", $"{runningPlanner.cloaks.Count}", Color.White, Color.Lime);
             WriteStatLine("Augmenters:  ", $"{runningPlanner.augmenters.Count}", Color.White, Color.Lime);
 
             outputBox.AppendText("\r\n");
-
-            WriteStatLine("Total Possible Build Combinations: ",
-                           $"{possibleBuilds:N0}",
-                           Color.Gold, Color.Yellow);
+            WriteStatLine("Total Possible Build Combinations: ", $"{possibleBuilds:N0}", Color.Gold, Color.Yellow);
 
             if (possibleBuilds == 0)
             {
@@ -1110,23 +1161,24 @@ namespace ssbot_6_cs
                 return;
             }
 
+            // Progress reporter
             var progressIndicator = new Progress<ShipPlanner.GAProgressInfo>(info =>
             {
                 progressLabel.Text = $"Progress: {info.CurrentGeneration}/{info.TotalGenerations} " +
-                                     $"({(info.CurrentGeneration / (float)info.TotalGenerations) * 100:F1}%). " +
-                                     $"Last improvement: {info.IterationsSinceLastImprovement} iterations, " +
-                                     $"{info.SecondsSinceLastImprovement:F1} sec ago. " +
-                                     $"Improvements in window: {info.ImprovementsInWindow}.";
+                                     $"({info.CurrentGeneration / (float)info.TotalGenerations:P1}), " +
+                                     $"last imp {info.IterationsSinceLastImprovement} gens / {info.SecondsSinceLastImprovement:F1}s ago, " +
+                                     $"window improvements: {info.ImprovementsInWindow}";
             });
 
             try
             {
-
+                // Hook up GA parameters
                 runningPlanner.GeneticPopulationSize = (int)nudPopulationSize.Value;
                 runningPlanner.GeneticGenerations = (int)nudGenerations.Value;
                 runningPlanner.GeneticCrossoverRate = (float)nudCrossoverRate.Value;
                 runningPlanner.GeneticMutationRate = (float)nudMutationRate.Value;
 
+                // Run it!
                 var bestBuilds = await runningPlanner.GetBestBuildsGenetic(runningPlanner, 5, progressIndicator);
 
                 if (currentScanningState == ScanningState.Aborted)
@@ -1142,47 +1194,49 @@ namespace ssbot_6_cs
                 }
                 else
                 {
+                    // Save to files & display summary
                     for (int i = 0; i < bestBuilds.Count; i++)
-                    {
                         bestBuilds[i].SaveToFile(runningPlanner, $"Build_{i + 1}");
-                    }
 
                     outputBox.Clear();
-
                     foreach (var build in bestBuilds)
                     {
                         outputBox.SelectionColor = Color.Cyan;
                         outputBox.AppendText("=== Generated Build ===\r\n");
 
-                        void Add(string label, string value, Color? color = null)
+                        void Add(string lbl, string val, Color? col = null)
                         {
                             outputBox.SelectionColor = Color.White;
-                            outputBox.AppendText($"{label}: ");
-                            outputBox.SelectionColor = color ?? Color.Lime;
-                            outputBox.AppendText($"{value}\r\n");
+                            outputBox.AppendText($"{lbl}: ");
+                            outputBox.SelectionColor = col ?? Color.Lime;
+                            outputBox.AppendText($"{val}\r\n");
                         }
 
-                        Color GetColor(double val, double mid = 50, double high = 100)
-                        {
-                            if (val >= high) return Color.LimeGreen;
-                            if (val >= mid) return Color.Yellow;
-                            return Color.OrangeRed;
-                        }
+                        Color GetColor(double v, double mid = 50, double hi = 100)
+                            => v >= hi ? Color.LimeGreen : v >= mid ? Color.Yellow : Color.OrangeRed;
 
+
+                        Add("Class", build._class?.ToString());
                         Add("Ship", build.ship?.name);
                         Add("Shield", build.shield?.name);
+                        if (build.itemSlots.shieldSlots >= 2 && build.shield2 != null)
+                            Add("Shield 2", build.shield2.name);
                         Add("Energy", build.energy?.name);
+                        if (build.itemSlots.energySlots >= 2 && build.energy2 != null)
+                            Add("Energy 2", build.energy2.name);
                         Add("Engine", build.engine?.name);
                         Add("Capacitor", build.capacitor?.name);
+                        if (build.itemSlots.capacitorSlots >= 2 && build.capacitor2 != null)
+                            Add("Capacitor 2", build.capacitor2.name);
                         Add("Charger", build.charger?.name);
                         Add("Radar", build.radar?.name);
                         Add("Cloak", build.cloak?.name);
                         Add("Augmenters", string.Join(", ", new[] {
-        build.augmenter1?.name,
-        build.augmenter2?.name,
-        build.augmenter3?.name,
-        build.augmenter4?.name
-    }.Where(a => !string.IsNullOrEmpty(a))));
+                    build.augmenter1?.name,
+                    build.augmenter2?.name,
+                    build.augmenter3?.name,
+                    build.augmenter4?.name
+                }.Where(n => !string.IsNullOrEmpty(n))));
 
                         outputBox.AppendText("\r\n");
                         outputBox.SelectionColor = Color.Cyan;
@@ -1195,7 +1249,6 @@ namespace ssbot_6_cs
                         Add("Energy", build.stats.energy.ToString("F2"), GetColor(build.stats.energy));
                         Add("Shield Regen", build.stats.shieldRegen.ToString("F2"), GetColor(build.stats.shieldRegen));
                         Add("Energy Regen", build.stats.energyRegen.ToString("F2"), GetColor(build.stats.energyRegen));
-
                         outputBox.AppendText("\r\n\r\n");
                     }
                     progressLabel.Text = "Progress: Build generation complete.";
@@ -1214,34 +1267,11 @@ namespace ssbot_6_cs
             }
         }
 
-        private string FormatBuild(ShipPlanner.Build build)
-        {
-            return
-            $@"Ship: {build.ship?.name}
-Shield: {build.shield?.name}
-Energy: {build.energy?.name}
-Engine: {build.engine?.name}
-Capacitor: {build.capacitor?.name}
-Charger: {build.charger?.name}
-Radar: {build.radar?.name}
-Cloak: {build.cloak?.name}
-Augmenters: {string.Join(", ", new[] {
-    build.augmenter1?.name,
-    build.augmenter2?.name,
-    build.augmenter3?.name,
-    build.augmenter4?.name
-}.Where(a => !string.IsNullOrEmpty(a)))}
 
-Score: {build.score:F2}
-DPS: {build.stats.dps:F2}
-Sustainable DPS: {build.stats.sustainableDps:F2}
-Shield: {build.stats.shield:F2}
-Energy: {build.stats.energy:F2}
-Shield Regen: {build.stats.shieldRegen:F2}
-Energy Regen: {build.stats.energyRegen:F2}";
-        }
+
+
+
     }
-
     public class ShipPlannerPreset
     {
         public int MinShipTech { get; set; }
@@ -1258,6 +1288,10 @@ Energy Regen: {build.stats.energyRegen:F2}";
         public int MaxEngineTech { get; set; }
         public int MinCapacitorTech { get; set; }
         public int MaxCapacitorTech { get; set; }
+
+        public int MinOverloaderTech { get; set; }
+
+        public int MaxOverloaderTech { get; set; }
         public int MinChargerTech { get; set; }
         public int MaxChargerTech { get; set; }
         public int MinRadarTech { get; set; }

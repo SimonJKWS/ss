@@ -127,7 +127,6 @@ namespace ssbot_6_cs {
             }
 
             ItemDatabase.FixMultiplierShittery();
-            CharacterClass.Setup();
             Application.Run(new BotWindow());
             UnhookWindowsHookEx(_hookId);
         }
