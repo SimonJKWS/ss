@@ -1,3 +1,189 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "DG Alnitak 0.149",
+      "lockoutStart": 1747509423289,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Alnitak 6.149",
+      "lockoutStart": 1747509425450,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Proposition 0.264B",
+      "lockoutStart": 1747509585838,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Proposition 3.264B",
+      "lockoutStart": 1747509591173,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Proposition 0.264A",
+      "lockoutStart": 1747509688082,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Proposition 3.264A",
+      "lockoutStart": 1747509694246,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Proposition 9.264",
+      "lockoutStart": 1747509694253,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Frank's Furter 0.83C",
+      "lockoutStart": 1747509807569,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Frank's Furter 2.83C",
+      "lockoutStart": 1747509812882,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Frank's Furter 12.83",
+      "lockoutStart": 1747509812890,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Trango Parsec 0.342B",
+      "lockoutStart": 1747509957851,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Trango Parsec 5.342B",
+      "lockoutStart": 1747509968667,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Trango Parsec 0.342A",
+      "lockoutStart": 1747510160833,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Trango Parsec 2.342A",
+      "lockoutStart": 1747510169480,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Trango Parsec 10.342",
+      "lockoutStart": 1747510169487,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Bailey 0.451B",
+      "lockoutStart": 1747510344147,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Bailey 3.451B",
+      "lockoutStart": 1747510347162,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Bailey 0.451A",
+      "lockoutStart": 1747510515334,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Bailey 7.451A",
+      "lockoutStart": 1747510544104,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Bailey 12.451",
+      "lockoutStart": 1747510544115,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tuttle 0.85B",
+      "lockoutStart": 1747510733241,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tuttle 5.85B",
+      "lockoutStart": 1747510741152,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tuttle 0.85A",
+      "lockoutStart": 1747510885152,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tuttle 4.85A",
+      "lockoutStart": 1747510892776,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tuttle 11.85",
+      "lockoutStart": 1747510892783,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kabdhilinan 0.296B",
+      "lockoutStart": 1747511720752,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kabdhilinan 2.296B",
+      "lockoutStart": 1747511733945,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kabdhilinan 0.296A",
+      "lockoutStart": 1747511870285,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kabdhilinan 2.296A",
+      "lockoutStart": 1747511910768,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kabdhilinan 7.296",
+      "lockoutStart": 1747511910780,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Huygens Star 0.114",
+      "lockoutStart": 1747512244028,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Huygens Star 3.114",
+      "lockoutStart": 1747512261582,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Frank's Furter 0.95B",
+      "lockoutStart": 1747512442497,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Frank's Furter 5.95B",
+      "lockoutStart": 1747512447967,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Frank's Furter 0.95A",
+      "lockoutStart": 1747512575395,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Frank's Furter 3.95A",
+      "lockoutStart": 1747512577108,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Frank's Furter 11.95",
+      "lockoutStart": 1747512577136,
+      "lockoutTime": 3600000
+    }
+  ]
 }

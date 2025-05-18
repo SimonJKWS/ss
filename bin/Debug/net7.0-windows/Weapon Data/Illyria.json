@@ -1,0 +1,14 @@
+[
+  {
+    "id": 0,
+    "name": "Light Laser",
+    "range": 355,
+    "dps": 215
+  },
+  {
+    "id": 0,
+    "name": "Ethereal Laser",
+    "range": 355,
+    "dps": 243
+  }
+]

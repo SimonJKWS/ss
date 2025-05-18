@@ -1,18 +1,218 @@
 {
   "list": [
     {
-      "lockoutGalaxy": "DG Choctaw 0.483",
-      "lockoutStart": 1742526036269,
+      "lockoutGalaxy": "DG Beech 0.250B",
+      "lockoutStart": 1745866408266,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Choctaw 6.483",
-      "lockoutStart": 1742526071214,
+      "lockoutGalaxy": "DG Beech 2.250B",
+      "lockoutStart": 1745866440196,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Solar Beach 0.78",
-      "lockoutStart": 1742526182289,
+      "lockoutGalaxy": "DG Beech 0.250A",
+      "lockoutStart": 1745866577879,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Beech 4.250A",
+      "lockoutStart": 1745866599287,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Beech 10.250",
+      "lockoutStart": 1745866599293,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Nascent 0.164A",
+      "lockoutStart": 1745866792022,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Nascent 4.164A",
+      "lockoutStart": 1745866814182,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Nascent 12.164",
+      "lockoutStart": 1745866814201,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Golfer's Guile 0.496",
+      "lockoutStart": 1745867067315,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Golfer's Guile 8.496",
+      "lockoutStart": 1745867082774,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Karoth 0.458",
+      "lockoutStart": 1745867202225,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Karoth 4.458",
+      "lockoutStart": 1745867210840,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Salmagundi 0.475A",
+      "lockoutStart": 1745867347367,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Salmagundi 2.475A",
+      "lockoutStart": 1745867355461,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Salmagundi 11.475",
+      "lockoutStart": 1745867355517,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Microscopium 0.205B",
+      "lockoutStart": 1745867873744,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Microscopium 2.205B",
+      "lockoutStart": 1745867891195,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Microscopium 0.205A",
+      "lockoutStart": 1745868006942,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Microscopium 2.205A",
+      "lockoutStart": 1745868017915,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Microscopium 9.205",
+      "lockoutStart": 1745868017929,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Disseon 0.56A",
+      "lockoutStart": 1745868486032,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Disseon 3.56A",
+      "lockoutStart": 1745868498573,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Disseon 12.56",
+      "lockoutStart": 1745868498592,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Boromp 0.34C",
+      "lockoutStart": 1745868883546,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Boromp 3.34C",
+      "lockoutStart": 1745868898373,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Boromp 12.34",
+      "lockoutStart": 1745868898397,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kini 0.270B",
+      "lockoutStart": 1745869053732,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kini 2.270B",
+      "lockoutStart": 1745869059238,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kini 0.270A",
+      "lockoutStart": 1745869223097,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kini 4.270A",
+      "lockoutStart": 1745869228726,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kini 8.270",
+      "lockoutStart": 1745869228738,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Lincoln 0.124",
+      "lockoutStart": 1745869391493,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Lincoln 3.124",
+      "lockoutStart": 1745869391652,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Solar Winds 0.359B",
+      "lockoutStart": 1745869551310,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Solar Winds 3.359B",
+      "lockoutStart": 1745869554939,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Solar Winds 0.359A",
+      "lockoutStart": 1745869653483,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Solar Winds 3.359A",
+      "lockoutStart": 1745869666142,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Solar Winds 8.359",
+      "lockoutStart": 1745869666160,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Solar Winds 0.526C",
+      "lockoutStart": 1745869722214,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Solar Winds 2.526C",
+      "lockoutStart": 1745869730701,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Solar Winds 12.526",
+      "lockoutStart": 1745869730727,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Thelma 0.284A",
+      "lockoutStart": 1745869844217,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Thelma 2.284A",
+      "lockoutStart": 1745869847738,
       "lockoutTime": 3600000
     }
   ]

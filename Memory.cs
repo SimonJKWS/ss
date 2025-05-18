@@ -38,6 +38,7 @@ namespace ssbot_6_cs {
         public MemoryAddress credits = new(0x8833F0, 0x0);
         public MemoryAddress renderState = new(0x8831DC, 0x0); //Render State in CE
         public MemoryAddress clientFocused = new(0x856DFC, 0x0); // This is the address that gets NOP'd -> Purpose is to NOP code that amends and then set this to 1 to trick game into thinking it's focused
+        public MemoryAddress clientFocused2 = new(0x91D4D8, 0x0);
         public MemoryAddress isDocked = new(0x8D6580, 0x0);
         public MemoryAddress dockedAt = new(0x00858714, new List<int> { 0x0, 0x8, 0x4, 0x9C }, 0x0);
         public MemoryAddress guiStart = new(GUI_BASE, new List<int> { 0x38, 0x20 }, 0x0);
@@ -63,11 +64,11 @@ namespace ssbot_6_cs {
         public MemoryAddress autopilotPosY = new(0x883380 + 0xC, 0x0);
         public MemoryAddress autopilotTargetEntityID = new(0x883380 + 0x2C, 0x0);
         // == Input ==
-        public MemoryAddress hotkey0itemID1 = new(0x008D68CC, new List<int> { 0x4, 0x0, 0x8, 0x0, 0x1C }, 0x0);
-        public MemoryAddress hotkey0itemID2 = new(0x008D68CC, new List<int> { 0x4, 0x0, 0x8, 0x0, 0x18 }, 0x0);
+        public MemoryAddress hotkey0itemID1 = new(0x008D893C, new List<int> { 0x4, 0x0, 0x8, 0x0, 0x1C }, 0x0);
+        public MemoryAddress hotkey0itemID2 = new(0x008D893C, new List<int> { 0x4, 0x0, 0x8, 0x0, 0x18 }, 0x0);
         public MemoryAddress input_spacebar = new(0x883440, 0x0);
-        public MemoryAddress input_shipStopped = new(0x883458, 0x0);
-        public MemoryAddress loginInput = new(0x0087F1B8, new List<int> { 0x40, 0x0, 0x0, 0x4, 0x1C, 0x1CC }, 0x0);
+        public MemoryAddress input_shipStopped = new(0x95D7D1, 0x0);
+        public MemoryAddress loginInput = new(0x00883234, new List<int> { 0x40, 0x0, 0x0, 0x4, 0x1C, 0x1CC }, 0x0);
         // == Chat ==
         public MemoryAddress chatMessageListBegin = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x8, 0xC, 0, 0x570, 0x10 }, 0);
         public MemoryAddress chatMessageListEnd = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x8, 0xC, 0, 0x570, 0x14 }, 0);
@@ -103,6 +104,7 @@ namespace ssbot_6_cs {
         public MemoryAddress ReclaimDialogToggle = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x1C, 0xC, 0x4, 0x0 }, 0x98);
         public MemoryAddress characterSelectionWindow = new(GUI_BASE, new List<int> { 0x40, 0x8, 0x14, 0x18 }, 0x0);
         public MemoryAddress blackBoxStaticText = new(GUI_BASE, new List<int> { 0xC, 0xC, 0xC, 0x30, 0xC, 0x14 }, 0x0);
+        public MemoryAddress GUIMaxSpeed = new(GUI_BASE, new List<int> { 0x38, 0x4, 0x20, 0xC, 0x2C, 0x9C }, 0x0);
 
 
         // REMEMBER ENTITY LIST
@@ -132,7 +134,15 @@ namespace ssbot_6_cs {
             public const int entity_speed = 0x300;
             public const int entity_speedMax = 0x948;
             public const int entity_acceleration = 0x970;
-            public const int entity_turning = 968;
+            public const int entity_turning = 0x968;
+
+            public const int entity_posxStored = 0x68;
+            public const int entity_posyStored = 0x70;
+            public const int entity_posxStored2 = 0x360;
+            public const int entity_posyStored2 = 0x368;
+
+            public const int entity_tempPosx = 0xF8;
+            public const int entity_tempPosy = 0x100;
 
             public const int entity_isVisible = 0xE8;
             public const int entity_isTractored = 0x198;
@@ -167,6 +177,7 @@ namespace ssbot_6_cs {
             credits.ResolveAddress(this);
             renderState.ResolveAddress(this);
             clientFocused.ResolveAddress(this);
+            clientFocused2.ResolveAddress(this);
             isDocked.ResolveAddress(this);
             dockedAt.ResolveAddress(this);
             guiStart.ResolveAddress(this);
@@ -224,7 +235,8 @@ namespace ssbot_6_cs {
             shipDialogToggle.ResolveAddress(this);
             stationShipWindowToggle.ResolveAddress(this);
             characterSelectionWindow.ResolveAddress(this);
-            blackBoxStaticText.ResolveAddress(this);
+            GUIMaxSpeed.ResolveAddress(this);
+
         }
 
         private void ResolveModuleBaseAddress() {
@@ -471,6 +483,11 @@ namespace ssbot_6_cs {
             handle.Free();
 
             return value;
+        }
+
+        public void WriteBytes(nint address, byte[] bytes)
+        {
+            WriteProcessMemory(hProcess, (IntPtr)address, bytes, (uint)bytes.Length, out _);
         }
 
         public void Write<T>(T value, nint address) {

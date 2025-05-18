@@ -1,3 +1,159 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "DG Tresa 0.287B",
+      "lockoutStart": 1747509443399,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tresa 5.287B",
+      "lockoutStart": 1747509454393,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tresa 0.287A",
+      "lockoutStart": 1747509504081,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tresa 2.287A",
+      "lockoutStart": 1747509516829,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tresa 9.287",
+      "lockoutStart": 1747509516836,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Akbal 0.420",
+      "lockoutStart": 1747509657353,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Akbal 3.420",
+      "lockoutStart": 1747509662199,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Epsilon Lipi 0.376B",
+      "lockoutStart": 1747509863215,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Epsilon Lipi 4.376B",
+      "lockoutStart": 1747509867603,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Epsilon Lipi 0.376A",
+      "lockoutStart": 1747510029495,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Epsilon Lipi 6.376A",
+      "lockoutStart": 1747510035948,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Epsilon Lipi 12.376",
+      "lockoutStart": 1747510035957,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Microscopium 0.205A",
+      "lockoutStart": 1747510247930,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Microscopium 2.205A",
+      "lockoutStart": 1747510248808,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Microscopium 0.205B",
+      "lockoutStart": 1747510323412,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Microscopium 2.205B",
+      "lockoutStart": 1747510349644,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Microscopium 9.205",
+      "lockoutStart": 1747510349651,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Benda 0.158A",
+      "lockoutStart": 1747510463423,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Benda 4.158A",
+      "lockoutStart": 1747510476259,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Benda 0.158B",
+      "lockoutStart": 1747510629237,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Benda 5.158B",
+      "lockoutStart": 1747510631939,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Benda 11.158",
+      "lockoutStart": 1747510631949,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Auriga 0.488B",
+      "lockoutStart": 1747511514610,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Auriga 2.488B",
+      "lockoutStart": 1747511537154,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Auriga 0.488A",
+      "lockoutStart": 1747511624209,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Auriga 2.488A",
+      "lockoutStart": 1747511637994,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Auriga 6.488",
+      "lockoutStart": 1747511638004,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Rasende 0.424",
+      "lockoutStart": 1747511865475,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Rasende 3.424",
+      "lockoutStart": 1747511871262,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zandra 0.94",
+      "lockoutStart": 1747512211495,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zandra 6.94",
+      "lockoutStart": 1747512264502,
+      "lockoutTime": 3600000
+    }
+  ]
 }

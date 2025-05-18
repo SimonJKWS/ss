@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using System.Drawing;  // add at top
 
 namespace ssbot_6_cs {
     internal abstract class AI {
@@ -36,7 +37,7 @@ namespace ssbot_6_cs {
         public virtual bool End() { return true; }
         // ===== Internal methods
         public void LogAction(string action) => bot.LogAction(action);
-
+        // new two-param
         public bool TraversePath() => bot!.TraversePath();
         public bool SetPathTo(string destination) => bot!.SetPathTo(destination);
 

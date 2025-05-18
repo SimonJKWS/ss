@@ -1,53 +1,123 @@
 {
   "list": [
     {
-      "lockoutGalaxy": "DG Auva 0.27B",
-      "lockoutStart": 1741946186828,
-      "lockoutTime": 587015000
-    },
-    {
-      "lockoutGalaxy": "DG Auva 0.27A",
-      "lockoutStart": 1741946347804,
-      "lockoutTime": 586854000
-    },
-    {
-      "lockoutGalaxy": "DG Zone 0.34B",
-      "lockoutStart": 1741976323855,
-      "lockoutTime": 556877000
-    },
-    {
-      "lockoutGalaxy": "DG Benbova 0.31",
-      "lockoutStart": 1742188094536,
-      "lockoutTime": 345106000
-    },
-    {
-      "lockoutGalaxy": "DG Duzakh 0.196A",
-      "lockoutStart": 1742525634012,
+      "lockoutGalaxy": "DG Lucifer 0.293",
+      "lockoutStart": 1747509387669,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Duzakh 3.196A",
-      "lockoutStart": 1742525642334,
+      "lockoutGalaxy": "DG Lucifer 3.293",
+      "lockoutStart": 1747509388422,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Duzakh 0.196B",
-      "lockoutStart": 1742526061740,
+      "lockoutGalaxy": "DG Scheddi 0.344",
+      "lockoutStart": 1747509586307,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Duzakh 3.196B",
-      "lockoutStart": 1742526063515,
+      "lockoutGalaxy": "DG Scheddi 4.344",
+      "lockoutStart": 1747509595014,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Duzakh 8.196",
-      "lockoutStart": 1742526063552,
+      "lockoutGalaxy": "DG Drosu 0.415A",
+      "lockoutStart": 1747509833058,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Duzakh 0.408B",
-      "lockoutStart": 1742526197467,
+      "lockoutGalaxy": "DG Drosu 2.415A",
+      "lockoutStart": 1747509834898,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Drosu 0.415B",
+      "lockoutStart": 1747510092013,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Drosu 8.415B",
+      "lockoutStart": 1747510108131,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Drosu 12.415",
+      "lockoutStart": 1747510108135,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Artemis 0.507A",
+      "lockoutStart": 1747510258765,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Artemis 2.507A",
+      "lockoutStart": 1747510284902,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Artemis 0.507B",
+      "lockoutStart": 1747510587346,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Artemis 8.507B",
+      "lockoutStart": 1747510594019,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Artemis 12.507",
+      "lockoutStart": 1747510594029,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Alrami 0.347C",
+      "lockoutStart": 1747511576460,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Alrami 3.347C",
+      "lockoutStart": 1747511579065,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Alrami 11.347",
+      "lockoutStart": 1747511579072,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Formica 0.491A",
+      "lockoutStart": 1747511860627,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Formica 4.491A",
+      "lockoutStart": 1747511863140,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Formica 0.491B",
+      "lockoutStart": 1747511917505,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Formica 2.491B",
+      "lockoutStart": 1747511931148,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Formica 8.491",
+      "lockoutStart": 1747511931171,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Huygens Star 0.266",
+      "lockoutStart": 1747512337507,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Huygens Star 3.266",
+      "lockoutStart": 1747512344617,
       "lockoutTime": 3600000
     }
   ]

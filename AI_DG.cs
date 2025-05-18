@@ -307,12 +307,13 @@ namespace ssbot_6_cs {
             }else if(bot.isInDungeon && bot.shieldPercent < 0.7f) {
                 waitingForRegen = true;
             }
-            if(waitingForRegen) {
+            if (waitingForRegen)
+            {
                 LogAction("Waiting for shield regen");
-                if(bot.shieldPercent > 0.9f) waitingForRegen = false;
+                if (bot.shieldPercent > 0.9f) waitingForRegen = false;
                 ScoopLoot(5000, out var moved, true);
                 var a = bot.combatai.Update(!moved, !moved, out moved);
-                if(!moved) bot.StopShip();
+                if (!moved) bot.StopShip();
                 var regenTweak = bot.inventory.GetItem(Program.ShieldRegenTweakGenNames);
 
                 if (regenTweak != null && !bot.inventory.IsItemOnCooldown(regenTweak.name))
@@ -321,7 +322,7 @@ namespace ssbot_6_cs {
                 }
                 return;
             }
-
+           
             if (bot.isInDungeon) //Equip Combat Aura if In DG
             {
                 var combatAura = bot.inventory.GetItem(Program.DPEAuraNames);
@@ -332,7 +333,7 @@ namespace ssbot_6_cs {
                 if (!combatAura.isEquipped)
                 {
                     bot!.SendKey('6');
-                    Thread.Sleep(300);
+                    Thread.Sleep(1000);
                     // If the aura is still not equipped, then UseItem() is toggling it
                     if (!combatAura.isEquipped)
                     {
@@ -351,7 +352,7 @@ namespace ssbot_6_cs {
                 if (!TravelAura.isEquipped)
                 {
                     bot!.SendKey('7');
-                    Thread.Sleep(300);// Allow status update
+                    Thread.Sleep(1000);// Allow status update
                     // If the aura is still not equipped, then UseItem() is toggling it
                     if (!TravelAura.isEquipped)
                     {
@@ -373,7 +374,7 @@ namespace ssbot_6_cs {
 
             if (IsBotIdle())
             {
-                LogAction("**Bot is idle for more than 3 minutes.**");               
+                LogAction("**BOT IDLE**");               
             }
 
             if (bot.dumpLoots) {
@@ -467,7 +468,7 @@ namespace ssbot_6_cs {
                         LogAction("Reaching next gate");
                         var a = ScoopLoot(1500, out var _, true);
                         bot.combatai.Update(false, false, out var _);
-                        bot.TryUseSpeedUp(target);
+                        //bot.TryUseSpeedUp(target);
                         if(!a) bot.Autopilot(ref target);
                         if(Vector2.Distance(player.position, target.position) < 200) hasReachedNextGate = true;
                     } else {
@@ -530,7 +531,7 @@ namespace ssbot_6_cs {
                 LogAction("Reaching next gate");
                 var a = ScoopLoot(1500, out var moved, true);
                 bot.combatai.Update(false, false, out var _);
-                bot.TryUseSpeedUp(targetWormhole);
+                //bot.TryUseSpeedUp(targetWormhole);
                 if(!moved) bot.Autopilot(ref targetWormhole);
                 if(Vector2.Distance(player.position, targetWormhole.position) < MathF.Max(200, player.size / 2 )) hasReachedNextGate = true;
                 return;
@@ -593,7 +594,8 @@ namespace ssbot_6_cs {
                         return;
                     } else {
                         LogAction("Moving to next level");
-                        bot.TryUseSpeedUp(targetWormhole);
+                        bot.TryUseSpeedUp(targetWormhole); // watch this shit (issue1)
+
                         bot.WarpThrough(targetWormhole);
                         //if(Vector2.Distance(player.position, targetWormhole.position) < 100) bot.StopShip();
                     }

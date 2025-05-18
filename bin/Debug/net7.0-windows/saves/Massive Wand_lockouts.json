@@ -1,3 +1,179 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "DG Giauzar 0.100",
+      "lockoutStart": 1747509400521,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Giauzar 6.100",
+      "lockoutStart": 1747509423576,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Apathy 0.227B",
+      "lockoutStart": 1747509621278,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Apathy 4.227B",
+      "lockoutStart": 1747509623086,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Apathy 0.227A",
+      "lockoutStart": 1747509806070,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Apathy 6.227A",
+      "lockoutStart": 1747509817977,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Apathy 12.227",
+      "lockoutStart": 1747509817985,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Trango Parsec 0.479A",
+      "lockoutStart": 1747510005787,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Trango Parsec 2.479A",
+      "lockoutStart": 1747510017176,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Trango Parsec 0.479B",
+      "lockoutStart": 1747510117390,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Trango Parsec 4.479B",
+      "lockoutStart": 1747510118705,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Trango Parsec 8.479",
+      "lockoutStart": 1747510118712,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Napolean 0.514",
+      "lockoutStart": 1747510253435,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Napolean 3.514",
+      "lockoutStart": 1747510434055,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Cayless 0.531",
+      "lockoutStart": 1747510578329,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Cayless 4.531",
+      "lockoutStart": 1747510581412,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Alrami 0.252B",
+      "lockoutStart": 1747511446219,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Alrami 3.252B",
+      "lockoutStart": 1747511449473,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Alrami 0.252A",
+      "lockoutStart": 1747511584642,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Alrami 5.252A",
+      "lockoutStart": 1747511587466,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Alrami 10.252",
+      "lockoutStart": 1747511587477,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Hellingtons 0.81A",
+      "lockoutStart": 1747511804453,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Hellingtons 3.81A",
+      "lockoutStart": 1747511823172,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Hellingtons 0.81B",
+      "lockoutStart": 1747511907345,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Hellingtons 2.81B",
+      "lockoutStart": 1747511912661,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Hellingtons 8.81",
+      "lockoutStart": 1747511912672,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ginsberg 0.74",
+      "lockoutStart": 1747512099264,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ginsberg 6.74",
+      "lockoutStart": 1747512103654,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Puppis 0.375",
+      "lockoutStart": 1747512230637,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Puppis 3.375",
+      "lockoutStart": 1747512250948,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Thelma 0.284B",
+      "lockoutStart": 1747512370651,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Thelma 2.284B",
+      "lockoutStart": 1747512377133,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Thelma 0.284A",
+      "lockoutStart": 1747512447954,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Thelma 2.284A",
+      "lockoutStart": 1747512455225,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Thelma 6.284",
+      "lockoutStart": 1747512455243,
+      "lockoutTime": 3600000
+    }
+  ]
 }

@@ -94,14 +94,6 @@
 
             // Step 1: Identify the Engineer bot
             BotInstance? engineerBot = Program.bots.FirstOrDefault(b => b.botSettings.squadRole == AI_Assist.Role.Engi);
-            if (engineerBot == null || engineerBot.playerEntity == null)
-            {
-                bot.LogAction("Engineer bot not found or invalid. Skipping combat.");
-                bot.StopShip();
-                bot.Shoot(false);
-                return false;
-            }
-
             // Step 2: Compute distances
             float engineerDistance = Vector2.Distance(bot.playerEntity.position, engineerBot.playerEntity.position);
 
@@ -143,6 +135,7 @@
             if (target == null)
             {
                 bot.Shoot(false);
+                
                 lastTargetId = targetId;
                 LogCombatState("Idle");
                 return false;
@@ -225,10 +218,15 @@
                     else
                     {
                         if (allowMovement) bot.StopShip();
-                        //if (allowRotation) bot.RotateTowards(ref target);
+                        if (allowRotation) bot.RotateTowards(ref target);
                     }
 
                     if (dist < w.range * 1.1f) bot.Shoot(true);
+                    var DB = bot.inventory.GetItem(Program.GunnerDB);
+                    var GunnerTweaks = bot.inventory.GetItem(Program.GunnerTweaks);
+
+                    bot.inventory.UseItem(DB);
+                    bot.inventory.UseItem(GunnerTweaks);
                 }
             }
             else if (allowMovement)
@@ -264,29 +262,39 @@
             return true;
         }
     }
-    internal class CombatAI_FC: CombatAI {
+
+
+    internal class CombatAI_FC : CombatAI
+    {
         public override string name => "FC";
         private long fighterCooldown;
         private bool hasFighters;
         private Dictionary<string, int> fighters = new();
         private long checkFightersCooldown;
 
-        public override void Start(BotInstance bot) {
+        public override void Start(BotInstance bot)
+        {
             base.Start(bot);
             bot.gameChat.onNewChatMessage += OnNewChatMessage;
             bot.inventory.Update();
             hasFighters = true;
 
-            foreach(var fighterName in Program.FighterNames) {
+            foreach (var fighterName in Program.FighterNames)
+            {
                 var fighterItem = bot.inventory.GetItem(fighterName);
-                if(fighterItem != null) {
+                if (fighterItem != null)
+                {
                     fighters.Add(fighterName, fighterItem.quantity);
                 }
                 fighterItem = bot.inventory.GetItem("Destroyed " + fighterName);
-                if(fighterItem != null) {
-                    if(fighters.ContainsKey(fighterName)) {
+                if (fighterItem != null)
+                {
+                    if (fighters.ContainsKey(fighterName))
+                    {
                         fighters[fighterName] += fighterItem.quantity;
-                    } else {
+                    }
+                    else
+                    {
                         fighters.Add(fighterName, fighterItem.quantity);
                     }
                 }
@@ -295,20 +303,14 @@
 
         private void OnNewChatMessage(GameChat.ChatMessage message)
         {
-            if (message.message.Contains("maximum capacity"))
+            if (message.message.Contains("maximum capacity") || message.message.Contains("Not enough energy to charge"))
             {
-                //Program.Log("[DEBUG] Fighter Bay is full. Setting cooldown.");
-                fighterCooldown = Program.time + 30000; // 30 seconds cooldown
+                fighterCooldown = Program.time + 5 * 1000;
             }
-            else if (message.message.Contains("Not enough energy to charge"))
-            {
-                //Program.Log("[DEBUG] Not enough energy, delaying fighter launch.");
-                fighterCooldown = Program.time + 5000; // Shorter cooldown for energy shortage
-            }
-            else if (message.message.Contains("cannot launch a destroyed fighter"))
+            if (message.message.Contains("cannot launch a destroyed fighter"))
             {
                 bot.needRepair = true;
-                fighterCooldown = Program.time + 1000;
+                fighterCooldown = Program.time + 1 * 1000;
             }
         }
 
@@ -316,24 +318,27 @@
         {
             moved = false;
             target = priorityTarget;
-
-            // Check fighter state (Prevent unnecessary actions)
+            // Check fighter state
             if (Program.time > checkFightersCooldown && !bot.needRepair)
             {
                 checkFightersCooldown = Program.time + 5000;
                 int totalFightersSum = 0;
                 int totalFightersCurrent = 0;
                 int destroyedFighters = 0;
-
-                foreach (var fighterName in fighters.Keys)
+                var enumerator = fighters.GetEnumerator();
+                while (enumerator.MoveNext())
                 {
-                    var f = bot.inventory.GetItem(fighterName);
+                    totalFightersSum += enumerator.Current.Value;
+                    var f = bot.inventory.GetItem(enumerator.Current.Key);
                     if (f != null)
+                    {
                         totalFightersCurrent += f.quantity;
-
-                    var destroyedFighter = bot.inventory.GetDestroyedItem(fighterName);
-                    if (destroyedFighter != null)
-                        destroyedFighters += destroyedFighter.quantity;
+                    }
+                    f = bot.inventory.GetDestroyedItem(enumerator.Current.Key);
+                    if (f != null)
+                    {
+                        destroyedFighters += f.quantity;
+                    }
                 }
 
                 if (destroyedFighters > 4)
@@ -341,32 +346,6 @@
                     bot!.LogSpecial("Going to repair fighters");
                     bot!.needRepair = true;
                 }
-            }
-
-            // 🔁 From Gunner: Step 1 - Identify Engineer
-            BotInstance? engineerBot = Program.bots.FirstOrDefault(b => b.botSettings.squadRole == AI_Assist.Role.Engi);
-            if (engineerBot == null || engineerBot.playerEntity == null)
-            {
-                bot.LogAction("Engineer bot not found or invalid. Skipping combat.");
-                bot.StopShip();
-                bot.Shoot(false);
-                return false;
-            }
-
-            // 🔁 Step 2: Compute distance to Engineer
-            float engineerDistance = Vector2.Distance(bot.playerEntity.position, engineerBot.playerEntity.position);
-
-            // 🔁 Step 3: Restrict movement if beyond allowed range
-            if (engineerDistance >= 2000f)
-            {
-                bot.LogAction("Too far from Engineer (>2000 units), moving closer.");
-                if (allowMovement)
-                {
-                    bot.Autopilot(engineerBot.playerEntity.position);
-                    moved = true;
-                }
-                bot.Shoot(false);
-                return false; // Skip further combat logic
             }
 
             // Priority target
@@ -393,64 +372,26 @@
                 return false;
             }
             // Tractor
-            //if(!bot.tractorUsedThisFrame) {
-            //    bot.Tractor(target);
-            //}
-
-            // 🔁 From Gunner: Step 5 - Check target distance from Engineer
-            float fcToTargetDist = Vector2.Distance(bot.playerEntity.position, target.position);
-            float engineerToTargetDist = Vector2.Distance(engineerBot.playerEntity.position, target.position);
-
-            float maxAllowedDistance = 2000f;
-
-            if (engineerToTargetDist > maxAllowedDistance)
+            /*
+            if (!bot.tractorUsedThisFrame)
             {
-                bot.LogAction($"Target too far from bot ({fcToTargetDist} units), repositioning.");
-                Vector2 directionToTarget = target.position - engineerBot.playerEntity.position;
-                if (directionToTarget.x != 0 || directionToTarget.y != 0) directionToTarget.Normalize();
-
-                Vector2 idealPosition = engineerBot.playerEntity.position + directionToTarget * 2000f;
-
-                if (allowMovement)
-                {
-                    bot.Autopilot(idealPosition);
-                    moved = true;
-                }
-                bot.Shoot(false);
-                return false;
+                bot.Tractor(target);
             }
+            */
 
-            // **🔹 Optimized Fighter Deployment**
+            // Fighters
             float targetDistance = bot.playerEntity.Distance(target);
-            int deployedFighters = bot.GetDeployedFighters();
-            int fightersNeeded = Math.Max(0, 4 - deployedFighters); // ✅ Ensure fightersNeeded is never negative
-            bool canLaunch = Program.time > fighterCooldown;
-
-            if (fightersNeeded > 0 && canLaunch && targetDistance <= 3000)
+            Inventory.Item fighterItem = bot.inventory.GetItem(fighters.Select(e => e.Key).ToArray());
+            if (fighterItem != null && targetDistance <= 3000 && Program.time > fighterCooldown)
             {
-                var fighterItem = bot.inventory.GetItem(fighters.Select(e => e.Key).ToArray());
-
-                if (fighterItem != null && fighterItem.quantity >= fightersNeeded) // ✅ Check if enough fighters are available
-                {
-                    bot.SelectTarget(ref target);
-
-                    for (int i = 0; i < fightersNeeded; i++)
-                    {
-                        // ✅ Delay to prevent launch issues
-                        Task.Delay(200);
-
-                        bot.inventory.UseFighterItem(fighterItem);
-                        deployedFighters++;
-                        //Program.Log($"[DEBUG] Launched fighter: {fighterItem.name}. Fighters deployed: {deployedFighters}");
-                    }
-
-                    // ✅ Set cooldown ONLY if fighters were launched successfully
-                    fighterCooldown = Program.time + 3000; // Short 3-second cooldown to prevent spamming
-                }
-                else
-                {
-                    //bot.Log($"[ERROR] Not enough fighters available. Needed: {fightersNeeded}, Available: {fighterItem?.quantity ?? 0}");
-                }
+                bot.SelectTarget(ref target);
+                bot.inventory.UseItem(fighterItem);
+            }
+            // If target not visible then move to it
+            if (!target.isVisible && allowMovement)
+            {
+                bot.Autopilot(ref target);
+                moved = true;
             }
 
             var weaponItem = bot.inventory.GetItem(Program.MainWeapons);
@@ -466,15 +407,8 @@
                     }
                     else
                     {
-                        var selectedWeapon = bot.GetSelectedWeaponName(); // Get the currently selected weapon
-
-                        // Only switch weapons if the selected weapon is incorrect
-                        if (selectedWeapon != weaponItem.name)
-                        {
-                            bot.inventory.UseWeapon(weaponItem);
-                        }
+                        bot.inventory.UseItem(weaponItem);
                     }
-
                     var mask = new List<int>() { Entity.EntityTypes.star, Entity.EntityTypes.planet, Entity.EntityTypes.wormhole };
                     if (allowMovement && bot.Raycast(bot.playerEntity.position, target.position, mask, 0) != null)
                     {
@@ -518,40 +452,169 @@
         }
     }
 
-    internal class CombatAI_Sniper: CombatAI {
-        public override string name => "Sniper";
+    internal class CombatAI_SquadFC : CombatAI
+    {
+        public override string name => "Squad FC";
+        private long fighterCooldown;
+        private bool hasFighters;
+        private Dictionary<string, int> fighters = new();
+        private long checkFightersCooldown;
 
-        public override bool Update(bool allowMovement, bool allowRotation, out bool moved, float maxTargetRange = 4000, Entity? priorityTarget = null) {           
-            moved = false;
-            // Step 1: Identify the Engineer bot
-            BotInstance? engineerBot = Program.bots.FirstOrDefault(b => b.botSettings.squadRole == AI_Assist.Role.Engi);
-            if (engineerBot == null || engineerBot.playerEntity == null)
+        public override void Start(BotInstance bot)
+        {
+            base.Start(bot);
+            bot.gameChat.onNewChatMessage += OnNewChatMessage;
+            bot.inventory.Update();
+            hasFighters = true;
+
+            foreach (var fighterName in Program.FighterNames)
             {
-                bot.LogAction("Engineer bot not found or invalid. Skipping combat.");
-                bot.StopShip();
+                var fighterItem = bot.inventory.GetItem(fighterName);
+                if (fighterItem != null)
+                {
+                    fighters.Add(fighterName, fighterItem.quantity);
+                }
+                fighterItem = bot.inventory.GetItem("Destroyed " + fighterName);
+                if (fighterItem != null)
+                {
+                    if (fighters.ContainsKey(fighterName))
+                    {
+                        fighters[fighterName] += fighterItem.quantity;
+                    }
+                    else
+                    {
+                        fighters.Add(fighterName, fighterItem.quantity);
+                    }
+                }
+            }
+        }
+
+        private void OnNewChatMessage(GameChat.ChatMessage message)
+        {
+            if (message.message.Contains("maximum capacity"))
+            {
+                //Program.Log("[DEBUG] Fighter Bay is full. Setting cooldown.");
+                fighterCooldown = Program.time + 30000; // 30 seconds cooldown
+            }
+            else if (message.message.Contains("Not enough energy to charge"))
+            {
+                //Program.Log("[DEBUG] Not enough energy, delaying fighter launch.");
+                fighterCooldown = Program.time + 5000; // Shorter cooldown for energy shortage
+            }
+            else if (message.message.Contains("cannot launch a destroyed fighter"))
+            {
+                bot.needRepair = true;
+                fighterCooldown = Program.time + 1000;
+            }
+        }
+
+        public override bool Update(bool allowMovement, bool allowRotation, out bool moved, float maxTargetRange = 2000, Entity? priorityTarget = null)
+        {
+            moved = false;
+            target = priorityTarget;
+            // Check fighter state
+            if (Program.time > checkFightersCooldown && !bot.needRepair)
+            {
+                checkFightersCooldown = Program.time + 5000;
+                int totalFightersSum = 0;
+                int totalFightersCurrent = 0;
+                int destroyedFighters = 0;
+                var enumerator = fighters.GetEnumerator();
+                while (enumerator.MoveNext())
+                {
+                    totalFightersSum += enumerator.Current.Value;
+                    var f = bot.inventory.GetItem(enumerator.Current.Key);
+                    if (f != null)
+                    {
+                        totalFightersCurrent += f.quantity;
+                    }
+                    f = bot.inventory.GetDestroyedItem(enumerator.Current.Key);
+                    if (f != null)
+                    {
+                        destroyedFighters += f.quantity;
+                    }
+                }
+
+                if (destroyedFighters > 4)
+                {
+                    bot!.LogSpecial("Going to repair fighters");
+                    bot!.needRepair = true;
+                }
+            }
+
+            // Priority target
+            if (target == null) GetPriorityTarget();
+            // Normal target
+            if (target == null) GetTarget(maxTargetRange);
+
+            string targetName = target != null ? target.name : "None";
+            string shipName = target != null && !string.IsNullOrEmpty(target.shipname) ? target.shipname : "Unknown";
+
+            // 🔹 Fix implicit conversion from double to float
+            float shieldPercentage = target != null ? (float)(target.shield / target.shieldMax * 100) : 0f;
+            float energyPercentage = target != null ? (float)(target.energy / target.energyMax * 100) : 0f;
+
+            // 🔹 Rename 'distance' to 'targetDistance' to avoid CS0128 error
+
+            // 🔹 Corrected label format
+            string targetInfo = $"{targetName} ({shipName}) | Shields: {shieldPercentage:F1}% | Energy: {energyPercentage:F1}% ";
+            if (BotWindow.instance != null)
+            {
+                BotWindow.instance?.UpdateBotTarget(bot.playerEntity.name, targetInfo);
+            }
+
+            bool targetIsIrradiated = false;
+            if (target != null)
+            {
+                targetIsIrradiated = bot.entityList.irradiatedShips.Contains(target);
+            }
+            // Mark as enemy
+            if (target != null && !targetIsIrradiated && targetId != lastTargetId)
+            {
+                bot.SelectTarget(ref target);
+                bot.MarkAsEnemy();
+            }
+            // Unshoot
+            if (target == null)
+            {
                 bot.Shoot(false);
+                lastTargetId = targetId;
                 return false;
             }
-
-            // Step 2: Compute distances
-            float engineerDistance = Vector2.Distance(bot.playerEntity.position, engineerBot.playerEntity.position);
-
-            // Step 3: Restrict movement if beyond allowed range
-            if (engineerDistance >= 500f)
+            // Tractor
+            
+            //if (!bot.tractorUsedThisFrame)
+            //{
+            //    bot.Tractor(target);
+            //}
+            
+            // Fighters
+            float targetDistance = bot.playerEntity.Distance(target);
+            Inventory.Item fighterItem = bot.inventory.GetItem(fighters.Select(e => e.Key).ToArray());
+            if (fighterItem != null && targetDistance <= 3000 && Program.time > fighterCooldown)
             {
-                bot.LogAction("Too far from Engineer (>500 units), moving closer.");
-                if (allowMovement)
-                {
-                    bot.Autopilot(engineerBot.playerEntity.position);
-                    moved = true;
-                }
-                bot.Shoot(false);
-                return false; // Do not execute normal combat logic if too far
+                bot.SelectTarget(ref target);
+                bot.inventory.UseItem(fighterItem);
             }
 
-            // Step 4: Target selection logic
+            var weaponItem = bot.inventory.GetItem(Program.MainWeapons);
+          
+            lastTargetId = targetId;
+            return true;
+        }
+    }
+
+    internal class CombatAI_Sniper : CombatAI
+    {
+        public override string name => "Sniper";
+
+        public override bool Update(bool allowMovement, bool allowRotation, out bool moved, float maxTargetRange = 4000, Entity? priorityTarget = null)
+        {
+            moved = false;
             target = priorityTarget;
+            // Priority target
             if (target == null) GetPriorityTarget();
+            // Normal target
             if (target == null) GetTarget(maxTargetRange);
 
             string targetName = target != null ? target.name : "None";
@@ -573,103 +636,51 @@
 
             if (target == null)
             {
-                bot.Shoot(false);
-                lastTargetId = targetId;
-                LogCombatState("Idle");
+                bot!.Shoot(false);
+                lastTargetId = 0;
                 return false;
             }
 
-            // Step 5: Compute additional distances
-            float sniperToTargetDist = Vector2.Distance(bot.playerEntity.position, target.position);
-            float engineerToTargetDist = Vector2.Distance(engineerBot.playerEntity.position, target.position);
-
-            Weapon selectedWeapon = GetOptimalWeapon(sniperToTargetDist) ?? GetHighestDpsWeapon();
-            float maxAllowedDistance = 500f + selectedWeapon.range; // Allowable range to engage target
-
-            // Step 6: Check if the target is too far away
-            if (engineerToTargetDist > maxAllowedDistance)
+            // Rotate towards target
+            if (allowMovement && target != null)
             {
-                bot.LogAction($"Target too far from bot ({sniperToTargetDist - selectedWeapon.range} units), repositioning.");
-
-                // Find a midpoint position between Engineer and Target
-                Vector2 directionToTarget = target.position - engineerBot.playerEntity.position;
-                if (directionToTarget.x != 0 || directionToTarget.y != 0) directionToTarget.Normalize();
-
-                Vector2 idealPosition = engineerBot.playerEntity.position + directionToTarget * 500f;
-
-                if (allowMovement)
-                {
-                    bot.Autopilot(idealPosition);
-                    moved = true;
-                }
-                bot.Shoot(false);
-                return false; // Do not engage directly yet
-            }
-
-            // Step 7: Normal combat logic below this point since we're within safe range of Engineer
-            if (!target.isVisible && allowMovement)
-            {
-                bot.Autopilot(ref target);
+                bot!.StopSilent();
                 moved = true;
             }
-
-            bool selectedTarget = false;
-            if (!bot.weaponUsedThisFrame)
+            if (allowRotation && target != null)
             {
-                var dist = bot.playerEntity.Distance(target);
-                var w = GetOptimalWeapon(dist) ?? GetHighestDpsWeapon();
+                bot!.RotateTowards(ref target);
+                moved = true;
+            }
+            var distance = Vector2.Distance(bot!.playerEntity.position, target.position);
+            var weapon = GetOptimalWeapon(distance);
 
-                var weaponItem = bot.inventory.GetItem(w.name);
-                if (weaponItem == null)
+            if (weapon != null)
+            {
+                var weaponItem = bot.inventory.GetItem(weapon.name);
+                bot.inventory.UseItem(weaponItem);
+                //bot.SelectWeapon(weapon.id);
+                if (distance < weapon.range)
                 {
-                    lastTargetId = targetId;
-                    return false;
-                }
-
-                var GunnerWeapon = bot.GetSelectedWeaponName();
-                if (GunnerWeapon != weaponItem.name)
-                {
-                    bot.inventory.UseWeapon(weaponItem);
-                }
-
-                var mask = new List<int> { Entity.EntityTypes.star, Entity.EntityTypes.planet, Entity.EntityTypes.wormhole };
-                if (allowMovement && bot.Raycast(bot.playerEntity.position, target.position, mask, 0) != null)
-                {
-                    bot.Autopilot(ref target);
-                    bot.Shoot(true);
-                    moved = true;
-                }
-                else
-                {
-                    bot.SelectTarget(ref target);
-                    selectedTarget = true;
-
-                    if (dist > w.range)
-                    {
-                        if (allowMovement)
-                        {
-                            bot.Autopilot(ref target);
-                            moved = true;
-                        }
-                        bot.Shoot(false);
-                    }
+                    var RangerDevice = bot.inventory.GetItem(Program.RangerDevice);
+                    if (RangerDevice != null && RangerDevice.charge == 1)
+                        bot.Shoot(true);
                     else
-                    {
-                        if (allowMovement) bot.StopShip();
-                        if (allowRotation) bot.RotateTowards(ref target);
-                    }
-
-                    if (dist < w.range * 1.1f) bot.Shoot(true);
+                        bot.Shoot(false);
                 }
             }
+
             else if (allowMovement)
             {
-                bot.StopShip();
+                bot.StopSilent();
             }
+            bot.SelectTarget(ref target);
+            MarkEnemy();
 
             lastTargetId = target.id;
             LogCombatState("Fighting");
             return true;
         }
     }
+
 }

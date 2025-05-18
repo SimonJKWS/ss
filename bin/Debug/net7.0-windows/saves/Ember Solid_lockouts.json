@@ -1,8 +1,138 @@
 {
   "list": [
     {
-      "lockoutGalaxy": "DG Anomalous 0.202",
-      "lockoutStart": 1742526145851,
+      "lockoutGalaxy": "DG Ellison 0.459A",
+      "lockoutStart": 1745861075465,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ellison 2.459A",
+      "lockoutStart": 1745861118088,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ellison 0.459B",
+      "lockoutStart": 1745861360094,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ellison 4.459B",
+      "lockoutStart": 1745861381819,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ellison 8.459",
+      "lockoutStart": 1745861381830,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Sham 0.218",
+      "lockoutStart": 1745861639659,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Sham 5.218",
+      "lockoutStart": 1745861642634,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Retina 0.494",
+      "lockoutStart": 1745861984396,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Retina 8.494",
+      "lockoutStart": 1745861990289,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Napolean 0.514",
+      "lockoutStart": 1745862573585,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Napolean 3.514",
+      "lockoutStart": 1745862576922,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Frank's Furter 0.83C",
+      "lockoutStart": 1745862675317,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Frank's Furter 2.83C",
+      "lockoutStart": 1745862684487,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Frank's Furter 12.83",
+      "lockoutStart": 1745862684498,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Huygens Star 0.114",
+      "lockoutStart": 1745862778273,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Huygens Star 3.114",
+      "lockoutStart": 1745862820085,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Disseon 0.56A",
+      "lockoutStart": 1745863443264,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Disseon 3.56A",
+      "lockoutStart": 1745863477495,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Disseon 12.56",
+      "lockoutStart": 1745863477508,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Muscida 0.161",
+      "lockoutStart": 1745863843445,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Muscida 4.161",
+      "lockoutStart": 1745863859447,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Dubhe 0.411A",
+      "lockoutStart": 1745864037726,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Dubhe 3.411A",
+      "lockoutStart": 1745864043730,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Dubhe 0.411B",
+      "lockoutStart": 1745864155094,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Dubhe 3.411B",
+      "lockoutStart": 1745864175376,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Dubhe 9.411",
+      "lockoutStart": 1745864175386,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Golfer's Guile 0.496",
+      "lockoutStart": 1745864500835,
       "lockoutTime": 3600000
     }
   ]

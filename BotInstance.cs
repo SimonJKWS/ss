@@ -2,6 +2,7 @@
 using Newtonsoft.Json;
 using System.Collections.Generic;
 using System.Diagnostics;
+using System.Drawing;
 using System.Diagnostics.CodeAnalysis;
 using System.Runtime.InteropServices;
 using System.Text;
@@ -106,6 +107,7 @@ namespace ssbot_6_cs {
         public void LogAction(string action) {
             actionStack?.Add(action);
         }
+
         public AI? ai { get; private set; }
         public CombatAI? combatai { get; private set; }
         private System.Type? nextAIType;
@@ -215,15 +217,15 @@ namespace ssbot_6_cs {
 
                 if (thread != null && thread.ThreadState == System.Threading.ThreadState.Unstarted)
                     thread.Start();
-
-                //// CODE FOR ClientFocus 
-                var addr = memory.AoBScan("0F 94 05 ?? ?? ?? ?? 80 3D");
-                if (addr != 0)
-                    for (int i = 0; i < 7; i++)
+                
+                // AOB PATCH FOR CLIENT FOCUS
+                var addr3 = memory.AoBScan("39 05 ?? ?? ?? ?? 0F 94 05");
+                if (addr3 != 0)
+                    for (int i = 0; i < 6; i++)
                     {
-                        memory.Write<byte>(0x90, addr + i); // 0x90 is the opcode for NOP
+                        memory.Write<byte>(0x90, addr3 + i);
                     }
-               
+
                 memory.Write<byte>(1, memory.clientFocused);
                 byte clientFocusedValue = memory.Read<byte>(memory.clientFocused); // Verify the clientFocused value
                 if (clientFocusedValue == 1)
@@ -234,6 +236,9 @@ namespace ssbot_6_cs {
                 {
                     Program.Log($"Failed to set clientFocused, found {clientFocusedValue} instead.");
                 }
+                
+                //PatchTeleportDesyncAndRotation();
+
             }
             catch (System.Exception e)
             {
@@ -241,7 +246,21 @@ namespace ssbot_6_cs {
             }
         }
 
-
+        // CODE FOR ClientFocus 
+        /*
+        var addr = memory.AoBScan("0F 94 05 ?? ?? ?? ?? 80 3D");
+        if (addr != 0)
+            for (int i = 0; i < 7; i++)
+            {
+                memory.Write<byte>(0x90, addr + i); 
+            }
+        var addr2 = memory.AoBScan("0F 94 05 ?? ?? ?? ?? 0F 84");
+        if (addr2 != 0)
+            for (int i = 0; i < 7; i++)
+            {
+                memory.Write<byte>(0x90, addr2 + i);
+            }
+        */
 
 
         public void UpdateWindowText() {
@@ -688,7 +707,7 @@ namespace ssbot_6_cs {
             bool useTorches = false;
             if (!weaponUsedThisFrame && dist > maxTorchDist && playerEntity.energyPercent > 0.5f)
             {
-                var aboveMaxSpeed = playerEntity.speed > playerEntity.speedMax * 1.99f;
+                var aboveMaxSpeed = playerEntity.speed > (playerEntity.speedMax*0.85f);
                 if (!aboveMaxSpeed && forwardDot > 0f)
                     useTorches = true;
 
@@ -759,17 +778,20 @@ namespace ssbot_6_cs {
                     }
                 }
             }
-            if(wormhole == null) {
+            if (wormhole == null)
+            {
                 var target = currentPath.GetNextNode().name;
                 LogAction("Can't find wormhole to " + target);
 
                 // Try to update current node
-                if(!currentPath.UpdateCurrentNode(currentLocation)) {
+                if (!currentPath.UpdateCurrentNode(currentLocation))
+                {
                     LogAction("Can't update current node");
 
                     // Try to repath
                     currentPath = UniverseMap.GetPath(currentLocation, currentPath.GetLastNode());
-                    if(!currentPath.isValid) {
+                    if (!currentPath.isValid)
+                    {
                         LogAction("Can't repath");
                         Thread.Sleep(1000);
                         return false;
@@ -777,11 +799,11 @@ namespace ssbot_6_cs {
                     return false;
                 }
 
-                if(playerEntity.speed > 0) StopShip();
+                if (playerEntity.speed > 0) StopShip();
                 else Unstop();
                 return false;
-            }
-            TryUseSpeedUp(wormhole);
+            }            
+            //TryUseSpeedUp(wormhole);
             WarpThrough(wormhole);
 
             return false;
@@ -911,7 +933,9 @@ namespace ssbot_6_cs {
         public void Unstop() {
             isShipStopped = false;
             memory.Write<bool>(false, memory.input_shipStopped.finalAddress);
+            PostMessage(hWindow, WM_KEYDOWN, 0x53, 0);
             PostMessage(hWindow, WM_KEYUP, 0x53, 0);
+            //SendKey((char)0x53);
         }
         public async Task TryReclaimShipViaGui()
         {
@@ -963,6 +987,8 @@ namespace ssbot_6_cs {
             if (!state)
             {
                 PostMessage(hWindow, WM_KEYUP, VK_SPACE, 0);
+                shootCooldown = 0;
+                shootAtTargetID = 0;
                 isShooting = false;
                 mtxShoot = false;
                 return;
@@ -1007,7 +1033,6 @@ namespace ssbot_6_cs {
 
         public void Autopilot(bool state)
         {
-            Unstop();
             ReleaseRotation();
             memory.Write<bool>(state, memory.autopilotOn.finalAddress);
         }
@@ -1225,108 +1250,147 @@ namespace ssbot_6_cs {
         }
 
         private long lastSpeedHackUpdate = 0;
-        private const double speedHackMultiplier = 1.7;
-        private double lastKnownGameMaxSpeed = 0;
 
         private void UpdateSpeedHack()
         {
-            if (Program.time < lastSpeedHackUpdate + 1000) return;
+
+            bool shipInfoOpen = memory.Read<bool>(memory.shipInfoToggle.finalAddress);
+
+            if (shipInfoOpen)
+            {
+                return;
+            }
+
+            //if (currentLocation.name == "Free Market") return; // Annoying asf buff shit
+            if (Program.time < lastSpeedHackUpdate + 250) return; // Check every 0.25s
             lastSpeedHackUpdate = Program.time;
 
             if (playerEntity?.baseAddress == IntPtr.Zero) return;
 
             var maxSpeedAddr = playerEntity.baseAddress + Memory.Offsets.entity_speedMax;
-            var currentSpeedAddr = playerEntity.baseAddress + Memory.Offsets.entity_speed;
-
-            // === Special case: "Ion Cannon" skip buff under 40 speed ===
+            var guiSpeedAddr = memory.GUIMaxSpeed;
             if (playerEntity.name == "Ion Cannon")
             {
-                double currentSpeed = memory.Read<double>(currentSpeedAddr);
-                if (currentSpeed <= 0.04)
+                double maxSpeed = memory.Read<double>(maxSpeedAddr);
+                if (maxSpeed <= 0.04)
                 {
                     return; // Skip speed hack entirely while buff is active
                 }
             }
 
-            double actualGameSpeed = memory.Read<double>(maxSpeedAddr);
+            if (guiSpeedAddr == IntPtr.Zero) return;
 
-            if (actualGameSpeed < lastKnownGameMaxSpeed || lastKnownGameMaxSpeed == 0)
+            // FIX: Read it as a Unicode string, then parse
+            string guiSpeedText = memory.ReadWString(guiSpeedAddr);
+            if (string.IsNullOrWhiteSpace(guiSpeedText)) return;
+
+            if (!int.TryParse(guiSpeedText.Trim(), out int guiSpeed)) return;
+
+            if (guiSpeed <= 0) return; // No valid speed
+
+            // calculate and cap at 1010
+            double desiredSpeed = (guiSpeed / 1000.0) * 2.0;
+            double newMaxSpeed = Math.Min(desiredSpeed, 1.01);
+
+            double currentMaxSpeed = memory.Read<double>(maxSpeedAddr);
+
+            if (Math.Abs(currentMaxSpeed - newMaxSpeed) > 0.0001)
             {
-                lastKnownGameMaxSpeed = actualGameSpeed;
-            }
-
-            double boostedSpeed = lastKnownGameMaxSpeed * speedHackMultiplier;
-
-            if (Math.Abs(actualGameSpeed - boostedSpeed) > 0.01)
-            {
-                memory.Write(boostedSpeed, maxSpeedAddr);
+                memory.Write(newMaxSpeed, maxSpeedAddr);
             }
         }
 
-        private long lastAccelerationHackUpdate = 0;
-        private const double accelerationHackMultiplier = 1.35;
-        private double lastKnownGameAcceleration = 0;
+        private double baseAcceleration = 0;
+        private double baseTurning = 0;
+        private bool hacksInitialized = false;
+        private const double hackMultiplier = 1.45;
 
-        private void UpdateAccelerationHack()
+        private void InitializeHacks()
         {
-            if (Program.time < lastAccelerationHackUpdate + 1000) return;
-            lastAccelerationHackUpdate = Program.time;
-
             if (playerEntity?.baseAddress == IntPtr.Zero) return;
 
-            var accelerationAddr = playerEntity.baseAddress + Memory.Offsets.entity_acceleration;
+            // Cache the game’s original values exactly once
+            var accelAddr = playerEntity.baseAddress + Memory.Offsets.entity_acceleration;
+            var turningAddr = playerEntity.baseAddress + 0x968;
 
-            double actualGameAcceleration = memory.Read<double>(accelerationAddr);
-
-            // If this value changed significantly (maybe from game debuff/buff), update our "clean" value
-            if (Math.Abs(actualGameAcceleration - lastKnownGameAcceleration) > 0.00001 &&
-                (lastKnownGameAcceleration == 0 || actualGameAcceleration < lastKnownGameAcceleration * 1.1))
-            {
-                lastKnownGameAcceleration = actualGameAcceleration;
-            }
-
-            double boostedAcceleration = lastKnownGameAcceleration * accelerationHackMultiplier;
-
-            // Only write if not already boosted (and game hasn't already overwritten it)
-            if (Math.Abs(actualGameAcceleration - boostedAcceleration) > 0.00001)
-            {
-                memory.Write(boostedAcceleration, accelerationAddr);
-                //Program.Log($"[AccelHack] Boosted accel from {actualGameAcceleration:F6} -> {boostedAcceleration:F6}");
-            }
+            baseAcceleration = memory.Read<double>(accelAddr);
+            baseTurning = memory.Read<double>(turningAddr);
+            hacksInitialized = true;
         }
 
-        private long lastTurningHackUpdate = 0;
-        private const double turningHackMultiplier = 1.35; // 35% boost
-        private double lastKnownGameTurning = 0;
-
-        private void UpdateTurningHack()
+        private void ApplyAccelerationHack()
         {
-            if (Program.time < lastTurningHackUpdate + 1000) return; // Run once per second
-            lastTurningHackUpdate = Program.time;
+            if (!hacksInitialized) InitializeHacks();
+            if (!hacksInitialized) return;
 
-            if (playerEntity?.baseAddress == IntPtr.Zero) return;
-
-            var turningAddr = playerEntity.baseAddress + 0x968; // Offset for turning speed
-
-            double actualGameTurning = memory.Read<double>(turningAddr);
-
-            // Update stored value only if the game changes it or first time
-            if (Math.Abs(actualGameTurning - lastKnownGameTurning) > 0.00001 &&
-                (lastKnownGameTurning == 0 || actualGameTurning < lastKnownGameTurning * 1.1))
-            {
-                lastKnownGameTurning = actualGameTurning;
-            }
-
-            double boostedTurning = lastKnownGameTurning * turningHackMultiplier;
-
-            // Only write if needed
-            if (Math.Abs(actualGameTurning - boostedTurning) > 0.00001)
-            {
-                memory.Write(boostedTurning, turningAddr);
-                //Program.Log($"[TurnHack] Boosted turn from {actualGameTurning:F6} -> {boostedTurning:F6}");
-            }
+            var accelAddr = playerEntity.baseAddress + Memory.Offsets.entity_acceleration;
+            double boosted = baseAcceleration * hackMultiplier;
+            memory.Write(boosted, accelAddr);
+            // clamp so we never go below 0.0033
+            if (boosted < 0.0001645)
+                boosted = 0.0001645;
         }
 
+        private void ApplyTurningHack()
+        {
+            if (!hacksInitialized) InitializeHacks();
+            if (!hacksInitialized) return;
+
+            var turningAddr = playerEntity.baseAddress + 0x968;
+            double boosted = baseTurning * hackMultiplier;
+
+            // clamp so we never go below 0.0033
+            if (boosted < 0.0033)
+                boosted = 0.0033;
+
+            memory.Write(boosted, turningAddr);
+
+        }
+
+        private void PatchTeleportDesyncAndRotation()
+        {
+            // ————————————— Position desync fixes —————————————
+
+            // 1) NOP subsd xmm0,[esi+OFF_POSX2]
+            var subsdPat = memory.AoBScan("F2 0F 5C 86 ?? ?? ?? ??");
+            if (subsdPat != 0)
+            {
+                for (int i = 0; i < 8; i++)
+                    memory.Write<byte>(0x90, subsdPat + i);
+                Program.LogSpecial($"NOP’d subsd pos-check @0x{subsdPat:X}");
+            }
+
+            // 2) NOP movsd [esi+OFF_POSX2],xmm1 & [esi+OFF_POSY2],xmm2
+            var posStores = memory.AoBScan(
+                "F2 0F 11 8E ?? ?? ?? ?? F2 0F 11 96 ?? ?? ?? ??"
+            );
+            if (posStores != 0)
+            {
+                for (int i = 0; i < 16; i++)
+                    memory.Write<byte>(0x90, posStores + i);
+                Program.LogSpecial($"NOP’d movsd pos-stores @0x{posStores:X}");
+            }
+
+            // ————————————— Rotation fixes —————————————
+
+            // 3) NOP movsd [esi+OFF_ROTATION],xmm0  (at 2F6B27)
+            var rotXPat = memory.AoBScan("F2 0F 11 86 08 03 00 00");
+            if (rotXPat != 0)
+            {
+                for (int i = 0; i < 8; i++)
+                    memory.Write<byte>(0x90, rotXPat + i);
+                Program.LogSpecial($"NOP’d rotation-X store @0x{rotXPat:X}");
+            }
+
+            // 4) NOP movsd [esi+OFF_ROTATION2],xmm0  (at 2F6B2F)
+            var rotYPat = memory.AoBScan("F2 0F 11 86 10 01 00 00");
+            if (rotYPat != 0)
+            {
+                for (int i = 0; i < 8; i++)
+                    memory.Write<byte>(0x90, rotYPat + i);
+                Program.LogSpecial($"NOP’d rotation-Y store @0x{rotYPat:X}");
+            }
+        }
 
         private void CheckEnergyBankFuel()
         {
@@ -1340,6 +1404,14 @@ namespace ssbot_6_cs {
                 fuelName = "Energon";
                 crateName = "Energon Ball";
             }
+
+            if (energyBank == null)
+            {
+                energyBank = inventory.GetItem(Program.PromEnergyBanks);
+                fuelName = "Promethium";
+                crateName = "Promethium Crystals";
+            }
+
 
             if (energyBank != null && energyBank.isEquipped)
             {
@@ -1370,6 +1442,7 @@ namespace ssbot_6_cs {
                         Autopilot(false);
                     } else {
                         if(!weaponUsedThisFrame) TryUseSpeedUp(wormhole);
+                        Unstop();
                         Autopilot(ref wormhole);
                     }
                 } else {
@@ -1454,7 +1527,7 @@ namespace ssbot_6_cs {
                     TraversePath();
                     mtxDumpLoots = false;
                     return false;
-                }
+                }                
                 Vector2 pos;
                 // Check docked station
                 if(IsDocked()) {
@@ -1472,7 +1545,10 @@ namespace ssbot_6_cs {
                         ai?.LogAction("Transferring items");
                         // At correct station
                         // Toggle inventory window on
-                        if(!memory.Read<bool>(memory.inventoryToggle)) {
+                        await Task.Delay(3000);
+                        if (!memory.Read<bool>(memory.inventoryToggle)) {
+
+                            ai?.LogAction("Opening Inventory Window");
                             memory.Write(true, memory.inventoryToggle);
                             await Task.Delay(100);
                         }
@@ -1486,63 +1562,68 @@ namespace ssbot_6_cs {
                             MouseMove(new Vector2(0, 0));
                             await RightClick(pos);
                             timer = Program.time + 1000;
-                            while(!memory.Read<bool>(memory.itemOptionsToggle) && Program.time < timer) {
+                            ai?.LogAction("Opening Item Options");
+                            while (!memory.Read<bool>(memory.itemOptionsToggle) && Program.time < timer) {
                                 await Task.Delay(100);
                             }
                             if(!memory.Read<bool>(memory.itemOptionsToggle)) {
-                                ai?.LogAction("Failed to open inventory window");
+                                ai?.LogAction("Failed to open item options");
                                 mtxDumpLoots = false;
                                 await Task.Delay(500);
                                 return false;
                             }
                         }
+                        // Read the list of item‐options and find the “Transfer all…” index
                         var itemOptions = memory.ReadWString(memory.itemOptionsList).Split("|");
                         var indexOfAll = Array.FindIndex(itemOptions, x => x.Contains("Transfer all..."));
-                        if(indexOfAll == -1) {
+                        if (indexOfAll == -1)
+                        {
                             ai?.LogAction("Failed to find 'Transfer all' option");
                             await Task.Delay(1000);
                             mtxDumpLoots = false;
                             return false;
                         }
-                        var posY = indexOfAll * 14 + 5; //13 is how many bars down the Transfer All is (seems to change either 13 or 14)
+
+                        // Calculate the on‐screen hover position (middle of that menu bar)
+                        int barHeight = 13;  // you can read this from memory if available
                         pos = memory.ReadVector2Int(memory.itemOptionsPosition);
-                        pos += new Vector2(10, posY);
+                        pos += new Vector2(10, indexOfAll * barHeight + barHeight / 2);
                         pos *= Program.GetDPIScaling();
-                        v = memory.Read<bool>(memory.itemTransferAllOptionsToggle);
+
+                        // Hover + small delay to let the UI highlight the item
+                        ai?.LogAction($"Hovering over 'Transfer all...' at {pos}");
+                        MouseMove(pos);
+                        await Task.Delay(2000);
+
+
+                        // Wait up to 1 s for the submenu‐open flag
+                        timer = Program.time + 1000;
+                        while (!memory.Read<bool>(memory.itemTransferAllOptionsToggle) && Program.time < timer)
+                        {
+                            await Task.Delay(50);
+                        }
                         if (!memory.Read<bool>(memory.itemTransferAllOptionsToggle))
                         {
-                            memory.Write(true, memory.itemTransferAllOptionsToggle);
-                            await Task.Delay(100);
+                            ai?.LogAction("Failed to open 'Transfer all' submenu after click");
+                            mtxDumpLoots = false;
+                            return false;
                         }
-                        // Check if transfer options are open
-                        if (!v) {
-                            MouseMove(pos);
-                            timer = Program.time + 1000;
-                            while(!memory.Read<bool>(memory.itemTransferAllOptionsToggle) && Program.time < timer) {
-                                await Task.Delay(100);
-                            }
-                            if(!memory.Read<bool>(memory.itemTransferAllOptionsToggle)) {
-                                ai?.LogAction("Failed to open inventory options toggle");
-                                await Task.Delay(500);
-                                mtxDumpLoots = false;
-                                return false;
-                            }
-                            await Task.Delay(1000);
-                        }
+
+                        // Compute and click the “Transfer all to base” entry inside that submenu
                         pos = memory.ReadVector2Int(memory.itemTransferAllOptionsPosition);
-                        // Click on transfer all to base
                         pos += new Vector2(25, 10);
                         pos *= Program.GetDPIScaling();
-                        MouseMove(pos);
-                        await Task.Delay(1000);
 
-                        List<Inventory.Item> itemsBefore;
-                        // Copy current items from inventory
-                        itemsBefore = new List<Inventory.Item>(inventory.items);
-                        // Click
+                        ai?.LogAction($"Clicking 'Transfer all to base' at {pos}");
+                        MouseMove(pos);
+                        await Task.Delay(100);
                         await LeftClick(pos);
+
+                        // Copy inventory, wait for the count to drop, etc.
+                        List<Inventory.Item> itemsBefore = new List<Inventory.Item>(inventory.items);
                         var timeMax = Program.time + 5000;
-                        while(inventory.items.Count == itemsBefore.Count && Program.time < timeMax) {
+                        while (inventory.items.Count == itemsBefore.Count && Program.time < timeMax)
+                        {
                             await Task.Delay(100);
                             inventory.Update();
                         }
@@ -1780,7 +1861,7 @@ namespace ssbot_6_cs {
             if(allowMovement && (filtered.Count > 1 || Program.time > lastTargetDebrisSetAt + 10000 || (targetDebris.speed < 10 && Program.time > lastTargetDebrisSetAt + 1000))
                 || Vector2.Distance(targetDebris.position, playerEntity.position) > 1000) { // Replace 1000 with tractor range
                 moved = true;
-                TryUseSpeedUp(targetDebris);
+                //TryUseSpeedUp(targetDebris);
                 Autopilot(ref targetDebris);
             }
             if(Program.time > lastScoopHoldStartTime + 500 && isScooping) {
@@ -1904,13 +1985,13 @@ namespace ssbot_6_cs {
                         onDock?.Invoke();
                         memory.UpdateAddresses();
                     }
-
+ 
                     try
                     {
                         if (playerEntity != null && playerEntity.baseAddress != IntPtr.Zero)
                         {
-                            double desiredVision = 800.0;
-                            double desiredDetection = 20000.0;
+                            double desiredVision = 1609.582714;
+                            double desiredDetection = 104490.44584;
 
                             // Only write if current values are off (minimal writes = stealthier)
                             double currentVision = memory.Read<double>(playerEntity.baseAddress + 0x5B0);
@@ -1927,15 +2008,14 @@ namespace ssbot_6_cs {
                         Program.Log($"[Radar Patch] Exception: {radarEx.Message}");
                     }
 
-
                     // Update data
                     UpdatePlayerData();
 
 
                     // Megic
                     UpdateSpeedHack();
-                    UpdateAccelerationHack();
-                    UpdateTurningHack();
+                    ApplyAccelerationHack();
+                    ApplyTurningHack();
 
 
                     if (Program.time > entityListUpdateCooldown) {

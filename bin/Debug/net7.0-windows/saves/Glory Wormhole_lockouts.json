@@ -1,18 +1,108 @@
 {
   "list": [
     {
-      "lockoutGalaxy": "DG Languid 0.42B",
-      "lockoutStart": 1742066083720,
-      "lockoutTime": 467118000
+      "lockoutGalaxy": "DG Lucifer 0.249B",
+      "lockoutStart": 1747509450822,
+      "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Languid 3.42B",
-      "lockoutStart": 1742066083721,
-      "lockoutTime": 467118000000
+      "lockoutGalaxy": "DG Lucifer 2.249B",
+      "lockoutStart": 1747509466964,
+      "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Choctaw 0.144",
-      "lockoutStart": 1742526151641,
+      "lockoutGalaxy": "DG Lucifer 0.249A",
+      "lockoutStart": 1747509583282,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Lucifer 2.249A",
+      "lockoutStart": 1747509587681,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Lucifer 7.249",
+      "lockoutStart": 1747509587693,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Drosu 0.310",
+      "lockoutStart": 1747509820878,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Drosu 5.310",
+      "lockoutStart": 1747509825817,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Bethon 0.162",
+      "lockoutStart": 1747510125149,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Bethon 6.162",
+      "lockoutStart": 1747510152419,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Cliche 0.121B",
+      "lockoutStart": 1747510318542,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Cliche 2.121B",
+      "lockoutStart": 1747510339980,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Cliche 0.121A",
+      "lockoutStart": 1747510567973,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Cliche 5.121A",
+      "lockoutStart": 1747510569907,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Cliche 10.121",
+      "lockoutStart": 1747510569917,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Greek Fire 0.35",
+      "lockoutStart": 1747510899510,
+      "lockoutTime": 465499000
+    },
+    {
+      "lockoutGalaxy": "DG Greek Fire 5.35",
+      "lockoutStart": 1747510902509,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kabdhilinan 0.461B",
+      "lockoutStart": 1747512308207,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kabdhilinan 7.461B",
+      "lockoutStart": 1747512310953,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kabdhilinan 0.461A",
+      "lockoutStart": 1747512491157,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kabdhilinan 3.461A",
+      "lockoutStart": 1747512545569,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kabdhilinan 12.461",
+      "lockoutStart": 1747512545578,
       "lockoutTime": 3600000
     }
   ]

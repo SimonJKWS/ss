@@ -1,3 +1,74 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "DG Melur 0.499A",
+      "lockoutStart": 1745866616549,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Melur 2.499A",
+      "lockoutStart": 1745866620898,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Melur 12.499",
+      "lockoutStart": 1745866620912,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Cayless 0.531",
+      "lockoutStart": 1745866883548,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Cayless 4.531",
+      "lockoutStart": 1745866888781,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Luukkonen 0.69B",
+      "lockoutStart": 1745867098153,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Luukkonen 2.69B",
+      "lockoutStart": 1745867130666,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Luukkonen 0.69A",
+      "lockoutStart": 1745867357576,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Luukkonen 2.69A",
+      "lockoutStart": 1745867361656,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Luukkonen 6.69",
+      "lockoutStart": 1745867361693,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Generations 0.352",
+      "lockoutStart": 1745867745023,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Generations 3.352",
+      "lockoutStart": 1745867776484,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Dislor 0.82A",
+      "lockoutStart": 1745868336803,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Dislor 3.82A",
+      "lockoutStart": 1745868347950,
+      "lockoutTime": 3600000
+    }
+  ]
 }

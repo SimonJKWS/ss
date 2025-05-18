@@ -127,7 +127,17 @@ namespace ssbot_6_cs
                 hasLootTarget = bot.ScoopLoot(combatDistance, out moved, true, null, pos);
                 if (hasLootTarget) state = State.Combat;
             }
-           
+
+            if (bot.shieldPercent < 0.9f)
+            {
+                var regenTweak = bot.inventory.GetItem(Program.ShieldRegenTweakGenNames);
+
+                if (regenTweak != null && !bot.inventory.IsItemOnCooldown(regenTweak.name))
+                {
+                    bot.inventory.UseItem(regenTweak);
+                }
+            }
+
             if (bot.combatai != null) bot.combatai.targetMode = CombatAI.TargetMode.Nearest;
             switch (bot.botSettings.squadRole)
             {
@@ -140,48 +150,14 @@ namespace ssbot_6_cs
                     Attack(ref moved);
                     break;
                 case Role.Healer:
+                { 
+                    // Healer Setup
                     var primaryTarget = bot.entityList.FindByName(bot.botSettings.focusHeal, ref bot.entityList.allShips);
                     var highestRangeWeapon = GetHealingWeaponWithHighestRange();
                     if (highestRangeWeapon == null)
                     {
                         LogAction("No healing weapons");
                         break;
-                    }
-                    Entity? secondaryTarget = null;
-                    if (primaryTarget == null || primaryTarget.shieldPercent > 0.9f)
-                    {
-                        Entity? lowestShield = null;
-                        double lowestShieldPercent = 0.5f;
-
-                        // Get secondary target with < 35% shield
-                        if (lowestShield == null)
-                        {
-                            lowestShieldPercent = 0.35f;
-                            bot.entityList.Enumerate(entity =>
-                            {
-                                if (entity.shieldMax > 0 && entity.shieldPercent < lowestShieldPercent && Vector2.Distance(player.position, entity.position) < highestRangeWeapon.range)
-                                {
-                                    lowestShieldPercent = entity.shieldPercent;
-                                    lowestShield = entity;
-                                }
-                                return true;
-                            }, bot.entityList.friendly);
-                        }
-                        // Get secondary target within healing range and <95% shield
-                        if (lowestShield == null)
-                        {
-                            lowestShieldPercent = 0.75f;
-                            bot.entityList.Enumerate(entity =>
-                            {
-                                if (entity.shieldMax > 0 && entity.shieldPercent < lowestShieldPercent && Vector2.Distance(player.position, entity.position) < highestRangeWeapon.range)
-                                {
-                                    lowestShieldPercent = entity.shieldPercent;
-                                    lowestShield = entity;
-                                }
-                                return true;
-                            }, bot.entityList.friendly);
-                        }
-                        secondaryTarget = lowestShield;
                     }
 
                     void Heal(Entity entity)
@@ -231,6 +207,60 @@ namespace ssbot_6_cs
                         }
                     }
 
+                    // Steal‐shield branch
+                    if (bot.playerEntity.name == "Curse" && bot.shieldPercent < 0.70f)
+                    {
+                            // pick the nearest hostile in range
+                            var stealTarget = bot.entityList.GetNearest(
+                                bot.entityList.viableTargets,
+                                bot.playerEntity.position,
+                                highestRangeWeapon.range
+                            );
+                            if (stealTarget != null)
+                        {
+                            Heal(stealTarget);                
+                            LogAction("**Stealing Shields**");
+                            break;                           
+                        }
+                    }
+                    Entity? secondaryTarget = null;
+                    if (primaryTarget == null || primaryTarget.shieldPercent > 0.9f)
+                    {
+                        Entity? lowestShield = null;
+                        double lowestShieldPercent = 0.5f;
+
+                        // Get secondary target with < 35% shield
+                        if (lowestShield == null)
+                        {
+                            lowestShieldPercent = 0.35f;
+                            bot.entityList.Enumerate(entity =>
+                            {
+                                if (entity.shieldMax > 0 && entity.shieldPercent < lowestShieldPercent && Vector2.Distance(bot.playerEntity.position, entity.position) < highestRangeWeapon.range)
+                                {
+                                    lowestShieldPercent = entity.shieldPercent;
+                                    lowestShield = entity;
+                                }
+                                return true;
+                            }, bot.entityList.friendly);
+                        }
+                        // Get secondary target within healing range and <95% shield
+                        if (lowestShield == null)
+                        {
+                            lowestShieldPercent = 0.75f;
+                            bot.entityList.Enumerate(entity =>
+                            {
+                                if (entity.shieldMax > 0 && entity.shieldPercent < lowestShieldPercent && Vector2.Distance(bot.playerEntity.position, entity.position) < highestRangeWeapon.range)
+                                {
+                                    lowestShieldPercent = entity.shieldPercent;
+                                    lowestShield = entity;
+                                }
+                                return true;
+                            }, bot.entityList.friendly);
+                        }
+                        secondaryTarget = lowestShield;
+                    }
+
+                   
                     if (primaryTarget != null && primaryTarget.shieldPercent <= 0.9f)
                     {
                         Heal(primaryTarget);
@@ -256,6 +286,7 @@ namespace ssbot_6_cs
                     }
 
                     break;
+                    }
                 case Role.Engi:
                     bool shouldElec = true;
                     bool hasLoot = bot.entityList.loot.Count > 0;
@@ -271,7 +302,7 @@ namespace ssbot_6_cs
 
                         if (target.energy / target.energyMax > 0.9f && hasLoot) shouldElec = false;
                         if (shouldElec) bot.Tractor(target);
-                        if (target.relation != 2 || target.relation != 3)
+                        if (target.relation != 2 && target.relation != 3)
                         {
                             shouldElec = false;
                             LogAction("Skipping target: Not in squad (relation != 2)");

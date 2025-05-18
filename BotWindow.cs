@@ -984,7 +984,7 @@ namespace ssbot_6_cs {
                             bot.Log("Set Combat AI to Gunner for Gunner role");
                             break;
                         case Role.FC:
-                            bot.SetCombatAI<CombatAI_FC>();
+                            bot.SetCombatAI<CombatAI_SquadFC>();
                             bot.Log("Set Combat AI to FC for FC role");
                             break;
                         // Add additional cases if desired.

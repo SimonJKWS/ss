@@ -1,3 +1,104 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "DG Zandra 0.94",
+      "lockoutStart": 1745860107782,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zandra 6.94",
+      "lockoutStart": 1745860115404,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zandra 0.398A",
+      "lockoutStart": 1745860265286,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zandra 3.398A",
+      "lockoutStart": 1745860291741,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zandra 0.398B",
+      "lockoutStart": 1745860429486,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zandra 4.398B",
+      "lockoutStart": 1745860436160,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zandra 10.398",
+      "lockoutStart": 1745860436169,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Hellingtons 0.81A",
+      "lockoutStart": 1745860762054,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Hellingtons 3.81A",
+      "lockoutStart": 1745860765897,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Hellingtons 0.81B",
+      "lockoutStart": 1745860895237,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Hellingtons 2.81B",
+      "lockoutStart": 1745860901602,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Hellingtons 8.81",
+      "lockoutStart": 1745860901624,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Brujitos 0.32",
+      "lockoutStart": 1745861476799,
+      "lockoutTime": 300524000
+    },
+    {
+      "lockoutGalaxy": "DG Brujitos 7.32",
+      "lockoutStart": 1745861479943,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Sham 0.332",
+      "lockoutStart": 1745861704702,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Sham 4.332",
+      "lockoutStart": 1745861727942,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kitharz 0.542",
+      "lockoutStart": 1745862106165,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kitharz 5.542",
+      "lockoutStart": 1745862111984,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Cliche 0.121B",
+      "lockoutStart": 1745862758608,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Cliche 2.121B",
+      "lockoutStart": 1745862769339,
+      "lockoutTime": 3600000
+    }
+  ]
 }

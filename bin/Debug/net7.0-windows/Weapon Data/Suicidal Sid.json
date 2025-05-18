@@ -1,14 +1,20 @@
-[
+﻿[
   {
     "id": 0,
     "name": "Radish Torch",
-    "range": 162,
-    "dps": 78164.84
+    "range": 156,
+    "dps": 13880
   },
   {
     "id": 0,
-    "name": "Advanced Red Photon Asteroid Drill",
-    "range": 1764,
-    "dps": 252402.4
+    "name": "Grand Eclipse Extracting Drill",
+    "range": 2087,
+    "dps": 70443
+  },
+  {
+    "id": 0,
+    "name": "Grand Eclipse Heavy Mass Driver",
+    "range": 2801,
+    "dps": 67832
   }
 ]

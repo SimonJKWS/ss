@@ -53,6 +53,9 @@ namespace ssbot_6_cs {
         public Vector2 position2;
         public Vector2 velocity;
 
+        public Vector2 storedPosition;
+        public Vector2 tempPosx;
+
         public double rotation;
         public double rotation2;
         public double speed;

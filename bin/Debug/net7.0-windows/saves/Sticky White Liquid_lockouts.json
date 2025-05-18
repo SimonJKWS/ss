@@ -1,3 +1,109 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "DG Vess 0.50A",
+      "lockoutStart": 1747510458201,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Vess 4.50A",
+      "lockoutStart": 1747510489762,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Vess 0.50B",
+      "lockoutStart": 1747510597771,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Vess 2.50B",
+      "lockoutStart": 1747510604838,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Vess 8.50",
+      "lockoutStart": 1747510604846,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Midian 0.450",
+      "lockoutStart": 1747511488683,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Midian 3.450",
+      "lockoutStart": 1747511507460,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Idiosyncratic 0.211",
+      "lockoutStart": 1747511686875,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Idiosyncratic 3.211",
+      "lockoutStart": 1747511693091,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Harlan 0.339A",
+      "lockoutStart": 1747511940318,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Harlan 2.339A",
+      "lockoutStart": 1747511942646,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Harlan 0.339B",
+      "lockoutStart": 1747512037825,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Harlan 3.339B",
+      "lockoutStart": 1747512048371,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Harlan 7.339",
+      "lockoutStart": 1747512048388,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kitharz 0.483B",
+      "lockoutStart": 1747512229990,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kitharz 3.483B",
+      "lockoutStart": 1747512231628,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kitharz 0.483A",
+      "lockoutStart": 1747512349825,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kitharz 3.483A",
+      "lockoutStart": 1747512355754,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kitharz 8.483",
+      "lockoutStart": 1747512355767,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Miami 0.466",
+      "lockoutStart": 1747512516912,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Miami 5.466",
+      "lockoutStart": 1747512527945,
+      "lockoutTime": 3600000
+    }
+  ]
 }

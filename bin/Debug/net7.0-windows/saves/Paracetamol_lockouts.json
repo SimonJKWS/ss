@@ -1,3 +1,24 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "Rear Brawler Fleet",
+      "lockoutStart": 1747431552220,
+      "lockoutTime": 544848000
+    },
+    {
+      "lockoutGalaxy": "Apex Fleet",
+      "lockoutStart": 1747432150022,
+      "lockoutTime": 544251000
+    },
+    {
+      "lockoutGalaxy": "Protection Fleet",
+      "lockoutStart": 1747432572185,
+      "lockoutTime": 543828000
+    },
+    {
+      "lockoutGalaxy": "Artillery Fleet",
+      "lockoutStart": 1747432965558,
+      "lockoutTime": 543435000
+    }
+  ]
 }

@@ -1,53 +1,208 @@
 {
   "list": [
     {
-      "lockoutGalaxy": "DG Kobil 3.85B",
-      "lockoutStart": 1742170666409,
-      "lockoutTime": 3600000000
-    },
-    {
-      "lockoutGalaxy": "DG Phenoko 0.40",
-      "lockoutStart": 1742175217288,
-      "lockoutTime": 357983000
-    },
-    {
-      "lockoutGalaxy": "DG Lan 0.12A",
-      "lockoutStart": 1742176555068,
-      "lockoutTime": 356646000
-    },
-    {
-      "lockoutGalaxy": "DG Lan 0.12B",
-      "lockoutStart": 1742176712769,
-      "lockoutTime": 356488000
-    },
-    {
-      "lockoutGalaxy": "DG Zone 0.34B",
-      "lockoutStart": 1742178950582,
-      "lockoutTime": 354251000
-    },
-    {
-      "lockoutGalaxy": "DG Zone 3.34B",
-      "lockoutStart": 1742178950584,
-      "lockoutTime": 354251000000
-    },
-    {
-      "lockoutGalaxy": "DG Gambit 0.212B",
-      "lockoutStart": 1742525652706,
+      "lockoutGalaxy": "DG Tresa 0.356",
+      "lockoutStart": 1747509415039,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Gambit 2.212B",
-      "lockoutStart": 1742525661381,
+      "lockoutGalaxy": "DG Tresa 3.356",
+      "lockoutStart": 1747509417541,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Gambit 0.212A",
-      "lockoutStart": 1742526072680,
+      "lockoutGalaxy": "DG Apathy 0.43C",
+      "lockoutStart": 1747509608982,
+      "lockoutTime": 34790000
+    },
+    {
+      "lockoutGalaxy": "DG Apathy 3.43C",
+      "lockoutStart": 1747509613346,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Gambit 3.212A",
-      "lockoutStart": 1742526084488,
+      "lockoutGalaxy": "DG Apathy 13.43",
+      "lockoutStart": 1747509613353,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Alruccabah 0.423B",
+      "lockoutStart": 1747509795739,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Alruccabah 3.423B",
+      "lockoutStart": 1747509797520,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Alruccabah 0.423A",
+      "lockoutStart": 1747509961464,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Alruccabah 7.423A",
+      "lockoutStart": 1747509970733,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Alruccabah 12.423",
+      "lockoutStart": 1747509970741,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Huygens Star 0.505A",
+      "lockoutStart": 1747510120439,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Huygens Star 3.505A",
+      "lockoutStart": 1747510124141,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Huygens Star 12.505",
+      "lockoutStart": 1747510124149,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Wendy Bird 0.33A",
+      "lockoutStart": 1747510319577,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Wendy Bird 3.33A",
+      "lockoutStart": 1747510326025,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Wendy Bird 0.33B",
+      "lockoutStart": 1747510403744,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Wendy Bird 2.33B",
+      "lockoutStart": 1747510431264,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Wendy Bird 7.33",
+      "lockoutStart": 1747510431272,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Disseon 0.56A",
+      "lockoutStart": 1747511107756,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Disseon 3.56A",
+      "lockoutStart": 1747511124933,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Disseon 12.56",
+      "lockoutStart": 1747511124942,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kini 0.262A",
+      "lockoutStart": 1747511272415,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kini 2.262A",
+      "lockoutStart": 1747511281048,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kini 0.262B",
+      "lockoutStart": 1747511348997,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kini 2.262B",
+      "lockoutStart": 1747511357209,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kini 6.262",
+      "lockoutStart": 1747511357218,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Beech 0.250B",
+      "lockoutStart": 1747511569291,
+      "lockoutTime": 3578000
+    },
+    {
+      "lockoutGalaxy": "DG Beech 2.250B",
+      "lockoutStart": 1747511564540,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Beech 0.250A",
+      "lockoutStart": 1747511660518,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Beech 4.250A",
+      "lockoutStart": 1747511820965,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Beech 10.250",
+      "lockoutStart": 1747511820980,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Nascent 0.164A",
+      "lockoutStart": 1747512001879,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Nascent 4.164A",
+      "lockoutStart": 1747512008674,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Nascent 12.164",
+      "lockoutStart": 1747512008686,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Golfer's Guile 0.217B",
+      "lockoutStart": 1747512178082,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Golfer's Guile 4.217B",
+      "lockoutStart": 1747512181388,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Golfer's Guile 0.217A",
+      "lockoutStart": 1747512257941,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Golfer's Guile 2.217A",
+      "lockoutStart": 1747512267869,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Golfer's Guile 8.217",
+      "lockoutStart": 1747512267886,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Golfer's Guile 0.496",
+      "lockoutStart": 1747512472998,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Golfer's Guile 8.496",
+      "lockoutStart": 1747512495325,
       "lockoutTime": 3600000
     }
   ]

@@ -57,7 +57,8 @@ namespace ssbot_6_cs {
                         await Task.Delay(5000);
                         bot.memory.UpdateAddresses();
                         bot.memory.WriteWString(alt, bot.memory.loginInput);
-                        bot.SendKey((char)Keys.Enter);                       
+                        await Task.Delay(1000);
+                        await bot.SendKey((char)Keys.Enter);                       
 
                     }
                     lock(Program.bots) {

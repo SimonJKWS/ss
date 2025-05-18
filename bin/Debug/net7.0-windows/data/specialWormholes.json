@@ -74,5 +74,17 @@
   {
     "name": "Wormhole to Paxian Stronghold",
     "leadsTo": "DG Kaus Australis 4.1022"
+  },
+  {
+    "name": "Wormhole to Paxian Foothold",
+    "leadsTo": "DG Mieville 16.982"
+  },
+  {
+    "name": "Wormhole to Esoteric",
+    "leadsTo": "Bohr"
+  },
+  {
+    "name": "Wormhole to Bleak",
+    "leadsTo": "Partridge"
   }
 ]

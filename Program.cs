@@ -79,10 +79,15 @@ namespace ssbot_6_cs {
         public static readonly string[] MissileNames = new string[] { "Visphotakapad Ksaravis'ayu", "Ksaravis'ayu", "Large MIRV Rocket", "Large Paxian Missile", "Medium Paxian Missile", "Large Disintergrator Missile" };
         public static readonly string[] MissileCrateNames = new string[] { "Visphotakapad Ksaravis'ayu Pod", "Ksaravis'ayu Pod", "Ammo Crate - Large MIRV Rocket", "Ammo Crate - Large Paxian Missile", "Ammo Crate - Medium Paxian Missile", "Ammo Crate - Large Disintergrator Missile" };
         public static readonly string[] HPSDrones = new string[] { "Red Medic", "Twisted Extensive Charge Drone", "Samgrahaka Bhisajvar", "Heavy Kidd Drone" };
+        public static readonly string[] RangerDevice = new string[] { "Ranger Quick Scope" };
+
+        public static readonly string[] GunnerDB = new string[] { "Gunner Targeting Computer" };
+        public static readonly string[] GunnerTweaks = new string[] { "Fallen Shelling Focus" };
 
         //Fueled Banks:
         public static readonly string[] ENMEngeryBanks = new string[] { "Empyreal Inferno Core", "Red Photon Power Matrix", "Gargantuan Yallow" };
         public static readonly string[] EnergonEngeryBanks = new string[] { "Energon Vigor" };
+        public static readonly string[] PromEnergyBanks = new string[] { "HBT-900 Energy", "Celestial Stellar Battery" };
         // Prospecting (Temp: ,"Perilous Space", "Kalthi Depths", "Subspace Dimension"
         public static readonly string[] ProspectableLayers = new string[] { 
             "EarthForce Space", "Wild Space"
@@ -91,7 +96,7 @@ namespace ssbot_6_cs {
         public static readonly string[] SystemScanners = new string[] { "EDVAC Intensive Prospecting Scanner", "Test Prospect Scanner" };
         public static readonly string[] SurfaceScanners = new string[] { "Assayer's Scanner", "Test Scanner" };
         public static readonly string[] ProspectorBeams = new string[] { "Drilling Beam", "Deeper Core Drilling Beam", "Precision Drilling Beam", "Sensitive Drilling Beam" };
-        public static readonly string[] IgnoredProspectableNodes = new string[] { "Silicon", "Metals", "Nuclear Waste", "Xeno Isotope", "Pyrite", "Tin" };
+        public static readonly string[] IgnoredProspectableNodes = new string[] { "Silicon", "Metals", "Nuclear Waste", "Xeno Isotope", "Pyrite", "Tin", "Jelly Beans", "Copper", "Titanium" };
 
         public const long ProspectingCooldown = 48 * 60 * 60 * 1000; // 48 hours
 

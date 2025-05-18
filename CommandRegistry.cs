@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using static System.Windows.Forms.VisualStyles.VisualStyleElement;
 using static ssbot_6_cs.AI_Assist;
 using static ssbot_6_cs.BotInstance;
 
@@ -32,7 +33,8 @@ namespace ssbot_6_cs
             { Keys.F9, CommandF9 },
             { Keys.F10, CommandStopShipsInSameGalAsLeader },
             { Keys.F11, CommandGetToLeadersGal },
-            { Keys.F12, CommandSetLeader }
+            { Keys.F12, CommandSetLeader },
+            { Keys.B, CommandHopForward }
         };
 
         // List of command entries for UI display.
@@ -50,6 +52,7 @@ namespace ssbot_6_cs
             new CommandEntry { Key = Keys.F10, Description = "Stop Ships in Leader's Galaxy" },
             new CommandEntry { Key = Keys.F11, Description = "Move to Leader's Galaxy" },
             new CommandEntry { Key = Keys.F12, Description = "Set Leader" }
+           
         };
 
         private static void CommandAPToLeader()
@@ -68,11 +71,12 @@ namespace ssbot_6_cs
                     if (bot.currentLocation != leader.currentLocation) continue;
                     if (bot.ai is AI_Assist)
                     {
+                        bot.Unstop();
                         bot.Autopilot(leader.playerEntity.position);
                     }
                 }
             }
-            Program.LogSpecial("F1: Autopilot to leader executed.");
+            //Program.LogSpecial("F1: Autopilot to leader executed.");
         }
 
         private static void CommandAPToLeaderTarget()
@@ -80,13 +84,13 @@ namespace ssbot_6_cs
             var leader = AI_Assist.GetLeaderBot();
             if (leader == null)
             {
-                Program.LogSpecial("F4: Leader not found");
+                Program.LogSpecial("F2: Leader not found");
                 return;
             }
             var leadersTarget = leader.entityList.GetEntityByID(leader.GetSelectedTargetID());
             if (leadersTarget == null)
             {
-                Program.LogSpecial("F4: Leader's target not found");
+                Program.LogSpecial("F2: Leader's target not found");
                 return;
             }
             lock (Program.bots)
@@ -97,12 +101,13 @@ namespace ssbot_6_cs
                     if (bot.currentLocation != leader.currentLocation) continue;
                     if (bot.ai is AI_Assist)
                     {
+                        bot.Unstop();
                         float initialDistance = bot.playerEntity.Distance(leadersTarget.position);
                         bot.Autopilot(leadersTarget.position);
                     }
                 }
             }
-            Program.LogSpecial("F2: Autopilot to leader's target executed.");
+            //Program.LogSpecial("F2: Autopilot to leader's target executed.");
         }
 
         private static void CommandSetPriorityTarget()
@@ -142,7 +147,7 @@ namespace ssbot_6_cs
         private static async Task TrySpeedUpUntilMaxOrDestination(BotInstance bot, Vector2 targetPos)
         {
             while (bot.IsAutopilotOn() && (bot.playerEntity.Distance(targetPos) > 50 &&
-                   bot.playerEntity.speed < bot.playerEntity.speedMax * 2))
+                   bot.playerEntity.speed < bot.playerEntity.speedMax))
             {
                 bot.TryUseSpeedUp(targetPos);
                 await Task.Delay(100);
@@ -303,7 +308,7 @@ namespace ssbot_6_cs
             ArrangeBotsHorizontallyDirection(dpsBots, baseDPS, lateral, 200f);
             ArrangeBotsHorizontallyDirection(others, baseOthers, lateral, 100f);
             ArrangeBotsHorizontallyDirection(engineerBots, baseEngineer, lateral, 200f);
-            Program.LogSpecial("F8: Role-based formation executed");
+            //Program.LogSpecial("F8: Role-based formation executed");
         }
 
         private static Vector2 GetFormationBase(Vector2 leaderPos, float rowDistance, float leaderRotation)
@@ -524,7 +529,7 @@ namespace ssbot_6_cs
                 while (ownedDrones.Count > 0)
                 {
                     var nearestDrone = ownedDrones.OrderBy(d => bot.playerEntity.Distance(d.position)).First();
-                    bot.Autopilot(nearestDrone.position);
+                    if (!bot.IsAutopilotOn()) bot.Autopilot(nearestDrone.position);
                     bot.SelectTarget(nearestDrone.id);
                     if (bot.playerEntity.Distance(nearestDrone.position) > 300)
                     {
@@ -532,15 +537,13 @@ namespace ssbot_6_cs
                         bot.SelectTarget(nearestDrone.id);
                     }
 
-                    if (bot.playerEntity.Distance(nearestDrone.position) < 70)
+                    if (bot.playerEntity.Distance(nearestDrone.position) < 100)
                     {
                         bot.SelectTarget(nearestDrone.id);
                         await Task.Delay(100);
                         bot.Scoop();
-                        bot.Scoop();
                         await Task.Delay(100);
                         ownedDrones.Remove(nearestDrone);
-                        await Task.Delay(100);
                     }                   
                 }
             }
@@ -607,6 +610,7 @@ namespace ssbot_6_cs
                         if (!(bot.ai is AI_Assist)) continue;
                         if (bot.botSettings.squadRole != Role.FC) continue;
                         if (bot.IsDocked()) continue;
+                        if (bot.playerEntity.energyPercent < 0.2) continue;
                         var amplifier = bot.inventory.GetItem(Program.FieldAmplifierNames);
                         if (amplifier != null)
                         {
@@ -635,6 +639,32 @@ namespace ssbot_6_cs
                 fcAmplifierCTS?.Cancel();
                 Program.LogSpecial("FC Field Amplifier loop DISABLED.");
             }
+        }
+
+        private static void CommandHopForward()
+        {
+            var bot = Program.GetForegroundWindowBot();
+            if (bot == null) return;
+
+            var Target = bot.entityList.GetEntityByID(bot.GetSelectedTargetID());
+            if (Target == null)
+            {
+                Program.LogSpecial("No Target");
+                return;
+            }
+            var dest = Target.position;
+
+            var add1 = bot.playerEntity.baseAddress;
+
+            var MaxSpeed = bot.playerEntity.speedMax;
+
+            bot.memory.Write<double>(1000, add1 + Memory.Offsets.entity_speedMax);
+            bot.memory.Write<double>(dest.x, add1 + Memory.Offsets.entity_posx);
+            bot.memory.Write<double>(dest.y, add1 + Memory.Offsets.entity_posy);
+
+            Task.Delay(200);
+            //bot.memory.Write<double>(MaxSpeed/1000, add1 + Memory.Offsets.entity_speedMax);
+
         }
 
         public static void ChangeToProspectorShip()

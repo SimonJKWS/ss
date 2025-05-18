@@ -1,3 +1,154 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "DG Alnitak 0.462",
+      "lockoutStart": 1747509422978,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Alnitak 4.462",
+      "lockoutStart": 1747509438830,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Alula Australis 0.328C",
+      "lockoutStart": 1747509648007,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Alula Australis 4.328C",
+      "lockoutStart": 1747509659498,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Alula Australis 13.328",
+      "lockoutStart": 1747509659507,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Fischer 0.265A",
+      "lockoutStart": 1747509865649,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Fischer 4.265A",
+      "lockoutStart": 1747509877112,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Fischer 0.265B",
+      "lockoutStart": 1747510007166,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Fischer 4.265B",
+      "lockoutStart": 1747510024181,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Fischer 10.265",
+      "lockoutStart": 1747510024188,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Microscopium 0.156A",
+      "lockoutStart": 1747510294572,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Microscopium 3.156A",
+      "lockoutStart": 1747510313777,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Microscopium 0.156B",
+      "lockoutStart": 1747510421837,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Microscopium 5.156B",
+      "lockoutStart": 1747510454749,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Microscopium 11.156",
+      "lockoutStart": 1747510454756,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Melur 0.499A",
+      "lockoutStart": 1747510616970,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Melur 2.499A",
+      "lockoutStart": 1747510622095,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Melur 12.499",
+      "lockoutStart": 1747510622100,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ellison 0.459A",
+      "lockoutStart": 1747511467826,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ellison 2.459A",
+      "lockoutStart": 1747511495486,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ellison 0.459B",
+      "lockoutStart": 1747511689321,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ellison 4.459B",
+      "lockoutStart": 1747511692529,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ellison 8.459",
+      "lockoutStart": 1747511692534,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Muscida 0.161",
+      "lockoutStart": 1747512049054,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Muscida 4.161",
+      "lockoutStart": 1747512057619,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kitharz 0.542",
+      "lockoutStart": 1747512249920,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kitharz 5.542",
+      "lockoutStart": 1747512252099,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zelazny 0.445A",
+      "lockoutStart": 1747512440867,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zelazny 4.445A",
+      "lockoutStart": 1747512442900,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zelazny 12.445",
+      "lockoutStart": 1747512442912,
+      "lockoutTime": 3600000
+    }
+  ]
 }

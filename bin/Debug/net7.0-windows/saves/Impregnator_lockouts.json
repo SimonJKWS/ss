@@ -1,3 +1,119 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "DG Tresa 0.426",
+      "lockoutStart": 1747509387608,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tresa 3.426",
+      "lockoutStart": 1747509400557,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Scheddi 0.546B",
+      "lockoutStart": 1747509561188,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Scheddi 3.546B",
+      "lockoutStart": 1747509572891,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Scheddi 0.546A",
+      "lockoutStart": 1747509708099,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Scheddi 5.546A",
+      "lockoutStart": 1747509714760,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Scheddi 10.546",
+      "lockoutStart": 1747509714765,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Yolen 0.335",
+      "lockoutStart": 1747509963652,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Yolen 6.335",
+      "lockoutStart": 1747509974137,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Vindemiatrix 0.223B",
+      "lockoutStart": 1747510202138,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Vindemiatrix 3.223B",
+      "lockoutStart": 1747510207256,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Vindemiatrix 0.223A",
+      "lockoutStart": 1747510273052,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Vindemiatrix 2.223A",
+      "lockoutStart": 1747510279646,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Vindemiatrix 8.223",
+      "lockoutStart": 1747510279653,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Generations 0.352",
+      "lockoutStart": 1747510453244,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Generations 3.352",
+      "lockoutStart": 1747510487159,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Auva 0.215A",
+      "lockoutStart": 1747510735698,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Auva 6.215A",
+      "lockoutStart": 1747510737685,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Auva 0.215B",
+      "lockoutStart": 1747510909208,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Auva 5.215B",
+      "lockoutStart": 1747510912133,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Auva 13.215",
+      "lockoutStart": 1747510912141,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Brujitos 0.427",
+      "lockoutStart": 1747512178235,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Brujitos 3.427",
+      "lockoutStart": 1747512196779,
+      "lockoutTime": 3600000
+    }
+  ]
 }
