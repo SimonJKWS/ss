@@ -34,7 +34,7 @@ namespace ssbot_6_cs
             { Keys.F10, CommandStopShipsInSameGalAsLeader },
             { Keys.F11, CommandGetToLeadersGal },
             { Keys.F12, CommandSetLeader },
-            { Keys.B, CommandHopForward }
+            //{ Keys.B, CommandHopForward }
         };
 
         // List of command entries for UI display.
@@ -295,19 +295,20 @@ namespace ssbot_6_cs
                     }
                 }
             }
-            float rowGunner = 200f, rowFC = 400f, rowDPS = 400f, rowEngineer = 750f, rowOthers = 400f;
+            float rowGunner = 550f, rowFC = 900f, rowDPS = 1000f, rowEngineer = 1300f, rowOthers = 2000f, rowHealer = 1300f;
             Vector2 baseGunner = GetFormationBase(leaderPos, rowGunner, leaderRotation);
             Vector2 baseFC = GetFormationBase(leaderPos, rowFC, leaderRotation);
             Vector2 baseDPS = GetFormationBase(leaderPos, rowDPS, leaderRotation);
             Vector2 baseEngineer = GetFormationBase(leaderPos, rowEngineer, leaderRotation);
+            Vector2 baseHealer = GetFormationBase(leaderPos, rowHealer, leaderRotation);
             Vector2 baseOthers = GetFormationBase(leaderPos, rowOthers, leaderRotation);
             Vector2 lateral = GetLateralDirection(leaderRotation);
-            ArrangeBotsHorizontallyDirection(gunnerBots, baseGunner, lateral, 600f);
-            ArrangeBotsHorizontallyDirection(fcBots, baseFC, lateral, 300f);
-            ArrangeBotsHorizontallyDirection(healerBots, baseFC, lateral, 300f);
-            ArrangeBotsHorizontallyDirection(dpsBots, baseDPS, lateral, 200f);
-            ArrangeBotsHorizontallyDirection(others, baseOthers, lateral, 100f);
-            ArrangeBotsHorizontallyDirection(engineerBots, baseEngineer, lateral, 200f);
+            ArrangeBotsHorizontallyDirection(gunnerBots, baseGunner, lateral, 800f);
+            ArrangeBotsHorizontallyDirection(fcBots, baseFC, lateral, 1250f);
+            ArrangeBotsHorizontallyDirection(healerBots, baseHealer, lateral, 800f);
+            ArrangeBotsHorizontallyDirection(dpsBots, baseDPS, lateral, 700f);
+            ArrangeBotsHorizontallyDirection(others, baseOthers, lateral, 800f);
+            ArrangeBotsHorizontallyDirection(engineerBots, baseEngineer, lateral, 800f);
             //Program.LogSpecial("F8: Role-based formation executed");
         }
 
@@ -423,6 +424,7 @@ namespace ssbot_6_cs
                 HotkeyCommands[key].Invoke();
         }
 
+        // To make multiple engineer bots deploy drones at the same time, run their DeployDroneForBot tasks in parallel, e.g.:
         public static async void CommandLayHealerDrones()
         {
             List<BotInstance> engineerBots = new List<BotInstance>();
@@ -439,7 +441,8 @@ namespace ssbot_6_cs
                 Program.LogSpecial("No engineer bots available for drone deployment.");
                 return;
             }
-            foreach (var bot in engineerBots)
+
+            var deployTasks = engineerBots.Select(async bot =>
             {
                 int totalCount = 0;
                 Dictionary<string, int> available = new Dictionary<string, int>();
@@ -452,7 +455,7 @@ namespace ssbot_6_cs
                 if (totalCount < 7)
                 {
                     bot.Log("Not enough healer drones available. Required: 7, Available: " + totalCount);
-                    continue;
+                    return;
                 }
                 List<string> chosenDrones = new List<string>();
                 foreach (var droneName in Program.HPSDrones)
@@ -477,7 +480,10 @@ namespace ssbot_6_cs
                 }
                 bot.Autopilot(basePos);
                 bot.Log("Drone deployment complete; returning to base position.");
-            }
+            }).ToList();
+
+            await Task.WhenAll(deployTasks);
+
             Program.LogSpecial("CommandLayHealerDrones executed.");
         }
 
@@ -512,7 +518,9 @@ namespace ssbot_6_cs
                 Program.LogSpecial("No engineer bots available for scooping owned drones.");
                 return;
             }
-            foreach (var bot in engineerBots)
+
+            // Run scoop tasks in parallel for all engineer bots
+            var scoopTasks = engineerBots.Select(async bot =>
             {
                 string engineerName = bot.playerEntity.name;
                 var ownedDrones = bot.entityList.allEntities
@@ -523,7 +531,7 @@ namespace ssbot_6_cs
                 if (ownedDrones.Count == 0)
                 {
                     bot.Log("No owned drones found to scoop.");
-                    continue;
+                    return;
                 }
                 bot.Log("Found " + ownedDrones.Count + " owned drones. Initiating scoop sequence.");
                 while (ownedDrones.Count > 0)
@@ -544,9 +552,12 @@ namespace ssbot_6_cs
                         bot.Scoop();
                         await Task.Delay(100);
                         ownedDrones.Remove(nearestDrone);
-                    }                   
+                    }
                 }
-            }
+            }).ToList();
+
+            await Task.WhenAll(scoopTasks);
+
             Program.LogSpecial("CommandScoopOwnedDrones executed.");
         }
 

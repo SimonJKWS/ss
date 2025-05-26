@@ -23,7 +23,19 @@
     "rootGalaxy": "Lagtown",
     "depth": 4,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Lagtown 4.435",
+        "mobs": [
+          {
+            "name": "Jump the Shark",
+            "ship": "Mini Volcom",
+            "level": 9,
+            "amount": 7
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Lagtown 6.93",
@@ -2098,10 +2110,16 @@
         "galaxy": "DG Ginsberg 5.74",
         "mobs": [
           {
-            "name": "Pecan baby, Pecan",
+            "name": "Nutley Mutler",
             "ship": "Inequanimity",
-            "level": 477,
+            "level": 461,
             "amount": 3
+          },
+          {
+            "name": "Inequalization Missile",
+            "ship": "Tiny Nut Missile Hull",
+            "level": 516,
+            "amount": 1
           }
         ]
       },
@@ -3656,7 +3674,7 @@
         "galaxy": "DG Alrami 2.123B",
         "mobs": [
           {
-            "name": "No Nut the Firebrand!",
+            "name": "Roasted Nuts",
             "ship": "Inequanimity",
             "level": 494,
             "amount": 7
@@ -3664,8 +3682,8 @@
           {
             "name": "Inequalization Missile",
             "ship": "Tiny Nut Missile Hull",
-            "level": 477,
-            "amount": 2
+            "level": 494,
+            "amount": 4
           }
         ]
       },
@@ -3673,10 +3691,16 @@
         "galaxy": "DG Alrami 1.123B",
         "mobs": [
           {
-            "name": "Sweet Chariot",
+            "name": "x.t.c",
             "ship": "Emerald Carrier",
-            "level": 318,
+            "level": 285,
             "amount": 8
+          },
+          {
+            "name": "AI Medium Armor Piercing Missile",
+            "ship": "Medium Armor Piercing Missile Hull",
+            "level": 301,
+            "amount": 2
           }
         ]
       },
@@ -3759,10 +3783,16 @@
         "galaxy": "DG Alrami 2.252A",
         "mobs": [
           {
-            "name": "Vincent Volaju",
+            "name": "Strongest Will",
             "ship": "Diamond Carrier",
             "level": 343,
             "amount": 5
+          },
+          {
+            "name": "AI Medium Kinetic Missile",
+            "ship": "Medium Kinetic Missile Hull",
+            "level": 326,
+            "amount": 2
           }
         ]
       },
@@ -3985,10 +4015,16 @@
         "galaxy": "DG Alrami 2.347C",
         "mobs": [
           {
-            "name": "overCooked",
+            "name": "SamaSama",
             "ship": "Emerald Carrier",
             "level": 285,
             "amount": 8
+          },
+          {
+            "name": "AI Medium Armor Piercing Missile",
+            "ship": "Medium Armor Piercing Missile Hull",
+            "level": 285,
+            "amount": 2
           }
         ]
       },
@@ -4132,10 +4168,16 @@
         "galaxy": "DG Formica 1.39B",
         "mobs": [
           {
-            "name": "damdifno",
+            "name": "caste iron",
             "ship": "Emerald Carrier",
-            "level": 318,
+            "level": 301,
             "amount": 5
+          },
+          {
+            "name": "AI Medium Armor Piercing Missile",
+            "ship": "Medium Armor Piercing Missile Hull",
+            "level": 301,
+            "amount": 2
           }
         ]
       },
@@ -4179,10 +4221,16 @@
         "galaxy": "DG Formica 4.491A",
         "mobs": [
           {
-            "name": "Sputtery Futterluts",
+            "name": "Almond Eyes",
             "ship": "Inequanimity",
-            "level": 477,
+            "level": 461,
             "amount": 3
+          },
+          {
+            "name": "Inequalization Missile",
+            "ship": "Tiny Nut Missile Hull",
+            "level": 456,
+            "amount": 4
           }
         ]
       },
@@ -4429,7 +4477,7 @@
         "galaxy": "DG Retina 2.494",
         "mobs": [
           {
-            "name": "S.B. Blue Shirt",
+            "name": "S.B. Blues",
             "ship": "Space Blue Gamma",
             "level": 535,
             "amount": 4
@@ -4438,7 +4486,7 @@
             "name": "Space Blue Alpha Prototype Fighter",
             "ship": "Space Blue Alpha Fighter Hull",
             "level": 535,
-            "amount": 1
+            "amount": 2
           }
         ]
       },
@@ -5700,10 +5748,16 @@
         "galaxy": "DG Asmondae 5.18",
         "mobs": [
           {
-            "name": "S.B. Lord Azure",
+            "name": "S.B. Blue In Check",
             "ship": "Space Blue Gamma",
-            "level": 540,
+            "level": 551,
             "amount": 8
+          },
+          {
+            "name": "Space Blue Alpha Prototype Fighter",
+            "ship": "Space Blue Alpha Fighter Hull",
+            "level": 520,
+            "amount": 1
           }
         ]
       },
@@ -6116,22 +6170,22 @@
         "galaxy": "DG Ongar 0.315A",
         "mobs": [
           {
-            "name": "AngryUdder",
-            "ship": "Nephil",
-            "level": 871,
-            "amount": 1
-          },
-          {
-            "name": "S.B. Bluebird",
+            "name": "S.B. Midnight Bleu",
             "ship": "Space Blue Gamma Scout",
             "level": 277,
             "amount": 6
           },
           {
+            "name": "hasty elk",
+            "ship": "Nephil",
+            "level": 884,
+            "amount": 1
+          },
+          {
             "name": "Space Blue Missile",
             "ship": "Space Blue Missile Hull",
             "level": 277,
-            "amount": 3
+            "amount": 4
           }
         ]
       },
@@ -6156,16 +6210,16 @@
         "galaxy": "DG Ongar 1.315B",
         "mobs": [
           {
-            "name": "S.B. Midnight Bleu",
+            "name": "S.B. Bluetoe",
             "ship": "Space Blue Gamma",
-            "level": 538,
+            "level": 520,
             "amount": 5
           },
           {
             "name": "Space Blue Alpha Prototype Fighter",
             "ship": "Space Blue Alpha Fighter Hull",
-            "level": 538,
-            "amount": 1
+            "level": 520,
+            "amount": 2
           }
         ]
       },
@@ -6226,16 +6280,16 @@
         "galaxy": "DG Ongar 3.432B",
         "mobs": [
           {
-            "name": "Tranquility in a Nutshell",
+            "name": "Nutvis has Left The Building",
             "ship": "Inequanimity",
-            "level": 494,
+            "level": 477,
             "amount": 8
           },
           {
             "name": "Inequalization Missile",
             "ship": "Tiny Nut Missile Hull",
             "level": 461,
-            "amount": 2
+            "amount": 4
           }
         ]
       },
@@ -6288,10 +6342,16 @@
         "galaxy": "DG Ongar 5.432A",
         "mobs": [
           {
-            "name": "KickTheGongAround",
+            "name": "-Green-T-",
             "ship": "Diamond Transport",
-            "level": 312,
+            "level": 292,
             "amount": 8
+          },
+          {
+            "name": "AI Small Kinetic Missile",
+            "ship": "Small Kinetic Missile Hull",
+            "level": 296,
+            "amount": 1
           }
         ]
       },
@@ -7004,28 +7064,28 @@
         "galaxy": "DG Frank's Furter 0.83C",
         "mobs": [
           {
-            "name": "oneandoneistwo",
+            "name": "belligerent badass",
             "ship": "Ruby Transport",
             "level": 210,
             "amount": 4
           },
           {
-            "name": "Siouxpersizeme",
+            "name": "cairo-practor",
             "ship": "Diamond Carrier",
-            "level": 326,
+            "level": 306,
             "amount": 1
-          },
-          {
-            "name": "AI Medium Kinetic Missile",
-            "ship": "Medium Kinetic Missile Hull",
-            "level": 326,
-            "amount": 2
           },
           {
             "name": "AI Small Kinetic Missile",
             "ship": "Small Kinetic Missile Hull",
-            "level": 206,
-            "amount": 1
+            "level": 210,
+            "amount": 2
+          },
+          {
+            "name": "AI Medium Kinetic Missile",
+            "ship": "Medium Kinetic Missile Hull",
+            "level": 306,
+            "amount": 2
           }
         ]
       },
@@ -7490,16 +7550,16 @@
         "galaxy": "DG Alnitak 2.7B",
         "mobs": [
           {
-            "name": "Tranquility in a Nutshell",
+            "name": "Don't go Hazel on me baby!",
             "ship": "Inequanimity",
-            "level": 456,
+            "level": 461,
             "amount": 4
           },
           {
             "name": "Inequalization Missile",
             "ship": "Tiny Nut Missile Hull",
             "level": 494,
-            "amount": 6
+            "amount": 8
           }
         ]
       },
@@ -7507,16 +7567,16 @@
         "galaxy": "DG Alnitak 1.7B",
         "mobs": [
           {
-            "name": "NutCycle",
+            "name": "Walnut Sauce",
             "ship": "Inequanimity",
-            "level": 477,
+            "level": 516,
             "amount": 4
           },
           {
             "name": "Inequalization Missile",
             "ship": "Tiny Nut Missile Hull",
-            "level": 477,
-            "amount": 2
+            "level": 516,
+            "amount": 4
           }
         ]
       },
@@ -8242,7 +8302,7 @@
         "galaxy": "DG Scheddi 3.344",
         "mobs": [
           {
-            "name": "Cell",
+            "name": "make sum toys",
             "ship": "Diamond Carrier",
             "level": 310,
             "amount": 5
@@ -8251,7 +8311,7 @@
             "name": "AI Medium Kinetic Missile",
             "ship": "Medium Kinetic Missile Hull",
             "level": 306,
-            "amount": 2
+            "amount": 4
           }
         ]
       },
@@ -8551,22 +8611,22 @@
         "galaxy": "DG Giauzar 0.100",
         "mobs": [
           {
-            "name": "Cowboy Doo-Wop",
-            "ship": "Dark Transport",
-            "level": 815,
-            "amount": 1
-          },
-          {
-            "name": "dem apples",
+            "name": "messy breakup",
             "ship": "Sapphire Carrier",
             "level": 224,
             "amount": 7
           },
           {
-            "name": "Dark Fighter Defender",
-            "ship": "Dark Fighter",
+            "name": "Hal",
+            "ship": "Dark Transport",
             "level": 815,
             "amount": 1
+          },
+          {
+            "name": "AI Medium Surgical Strike Missile",
+            "ship": "Medium Surgical Strike Missile Hull",
+            "level": 224,
+            "amount": 2
           }
         ]
       }
@@ -11304,16 +11364,22 @@
         "galaxy": "DG Harlan 0.339A",
         "mobs": [
           {
-            "name": "S.B. Blues",
+            "name": "S.B. Blue Jade",
             "ship": "Space Blue Gamma",
-            "level": 515,
+            "level": 548,
             "amount": 1
           },
           {
-            "name": "Adi Da",
+            "name": "BukuIniAkuPinjam",
             "ship": "Ruby Transport",
             "level": 210,
             "amount": 5
+          },
+          {
+            "name": "Space Blue Alpha Prototype Fighter",
+            "ship": "Space Blue Alpha Fighter Hull",
+            "level": 548,
+            "amount": 1
           }
         ]
       },
@@ -11321,16 +11387,16 @@
         "galaxy": "DG Harlan 3.339B",
         "mobs": [
           {
-            "name": "S.B. Peacock",
+            "name": "S.B. Tearblue",
             "ship": "Space Blue Gamma",
-            "level": 520,
+            "level": 535,
             "amount": 2
           },
           {
             "name": "Space Blue Alpha Prototype Fighter",
             "ship": "Space Blue Alpha Fighter Hull",
-            "level": 520,
-            "amount": 1
+            "level": 535,
+            "amount": 2
           }
         ]
       },
@@ -12008,10 +12074,16 @@
         "galaxy": "DG Dubhe 1.411A",
         "mobs": [
           {
-            "name": "baby boomer",
+            "name": "Nothing Stronger than Family",
             "ship": "Diamond Carrier",
-            "level": 310,
+            "level": 343,
             "amount": 4
+          },
+          {
+            "name": "AI Medium Kinetic Missile",
+            "ship": "Medium Kinetic Missile Hull",
+            "level": 310,
+            "amount": 2
           }
         ]
       },
@@ -12667,10 +12739,16 @@
         "galaxy": "DG Kitharz 5.542",
         "mobs": [
           {
-            "name": "Sputtery Futterluts",
+            "name": "Nutty Nutty Pie Pie",
             "ship": "Inequanimity",
-            "level": 494,
+            "level": 477,
             "amount": 6
+          },
+          {
+            "name": "Inequalization Missile",
+            "ship": "Tiny Nut Missile Hull",
+            "level": 461,
+            "amount": 2
           }
         ]
       },
@@ -12678,16 +12756,16 @@
         "galaxy": "DG Kitharz 4.542",
         "mobs": [
           {
-            "name": "S.B. Midnight Bleu",
+            "name": "S.B. Riverblue",
             "ship": "Space Blue Gamma",
-            "level": 538,
+            "level": 520,
             "amount": 5
           },
           {
             "name": "Space Blue Alpha Prototype Fighter",
             "ship": "Space Blue Alpha Fighter Hull",
-            "level": 515,
-            "amount": 2
+            "level": 520,
+            "amount": 4
           }
         ]
       },
@@ -12706,10 +12784,16 @@
         "galaxy": "DG Kitharz 2.542",
         "mobs": [
           {
-            "name": "veryBoots",
+            "name": "gruntXtreme",
             "ship": "Emerald Carrier",
-            "level": 318,
+            "level": 285,
             "amount": 8
+          },
+          {
+            "name": "AI Medium Armor Piercing Missile",
+            "ship": "Medium Armor Piercing Missile Hull",
+            "level": 285,
+            "amount": 1
           }
         ]
       },
@@ -14237,22 +14321,22 @@
         "galaxy": "DG Faraday 0.233",
         "mobs": [
           {
-            "name": "Vincent Volaju",
+            "name": "S.B. Peacock",
+            "ship": "Space Blue Gamma",
+            "level": 530,
+            "amount": 5
+          },
+          {
+            "name": "takeYer6bucks",
             "ship": "Cleft Claw",
             "level": 1224,
             "amount": 1
           },
           {
-            "name": "S.B. Blau",
-            "ship": "Space Blue Gamma",
-            "level": 520,
-            "amount": 5
-          },
-          {
             "name": "Space Blue Alpha Prototype Fighter",
             "ship": "Space Blue Alpha Fighter Hull",
-            "level": 520,
-            "amount": 1
+            "level": 533,
+            "amount": 2
           }
         ]
       }
@@ -16276,16 +16360,16 @@
         "galaxy": "DG Night Lantern 1.235A",
         "mobs": [
           {
-            "name": "Ambiance",
+            "name": "Doctored Thoughts",
             "ship": "Scruple",
-            "level": 1002,
+            "level": 1015,
             "amount": 4
           },
           {
             "name": "AI Medium Armor Piercing Missile",
             "ship": "Medium Armor Piercing Missile Hull",
-            "level": 999,
-            "amount": 2
+            "level": 1015,
+            "amount": 4
           }
         ]
       },
@@ -16293,22 +16377,22 @@
         "galaxy": "DG Night Lantern 0.235A",
         "mobs": [
           {
-            "name": "S.B. Slate",
+            "name": "S.B. Cornflower Eyes",
             "ship": "Space Blue Gamma",
-            "level": 530,
+            "level": 543,
             "amount": 6
           },
           {
-            "name": "Loathsome Mitosis",
+            "name": "Beastly Glimmer",
             "ship": "Bigger Green",
-            "level": 1510,
+            "level": 1528,
             "amount": 1
           },
           {
             "name": "Space Blue Alpha Prototype Fighter",
             "ship": "Space Blue Alpha Fighter Hull",
-            "level": 525,
-            "amount": 1
+            "level": 530,
+            "amount": 2
           }
         ]
       },
@@ -16629,10 +16713,16 @@
         "galaxy": "DG Alruccabah 1.423B",
         "mobs": [
           {
-            "name": "The Shakes",
+            "name": "UltimateResource2",
             "ship": "Diamond Transport",
             "level": 312,
             "amount": 5
+          },
+          {
+            "name": "AI Small Kinetic Missile",
+            "ship": "Small Kinetic Missile Hull",
+            "level": 312,
+            "amount": 2
           }
         ]
       },
@@ -17167,16 +17257,22 @@
         "galaxy": "DG Fischer 0.265B",
         "mobs": [
           {
-            "name": "Happiness",
+            "name": "Utopian Warior",
+            "ship": "Nephil",
+            "level": 334,
+            "amount": 3
+          },
+          {
+            "name": "Immunity",
             "ship": "Scruple",
-            "level": 989,
+            "level": 999,
             "amount": 1
           },
           {
-            "name": "pickled peppers",
-            "ship": "Nephil",
-            "level": 356,
-            "amount": 3
+            "name": "AI Medium Armor Piercing Missile",
+            "ship": "Medium Armor Piercing Missile Hull",
+            "level": 999,
+            "amount": 2
           }
         ]
       }
@@ -17262,10 +17358,16 @@
         "galaxy": "DG Gienah 1.117",
         "mobs": [
           {
-            "name": "Nutstorm",
+            "name": "Fruity as a Nut Cake",
             "ship": "Inequanimity",
             "level": 516,
             "amount": 8
+          },
+          {
+            "name": "Inequalization Missile",
+            "ship": "Tiny Nut Missile Hull",
+            "level": 516,
+            "amount": 4
           }
         ]
       },
@@ -18551,16 +18653,16 @@
         "galaxy": "DG Yolen 1.335",
         "mobs": [
           {
-            "name": "Sleep",
+            "name": "Power",
             "ship": "Scruple",
-            "level": 989,
+            "level": 1002,
             "amount": 7
           },
           {
             "name": "AI Medium Armor Piercing Missile",
             "ship": "Medium Armor Piercing Missile Hull",
-            "level": 1009,
-            "amount": 2
+            "level": 1005,
+            "amount": 4
           }
         ]
       },
@@ -19014,7 +19116,7 @@
         "galaxy": "DG Proposition 3.264B",
         "mobs": [
           {
-            "name": "S.B. Sad Blue Man",
+            "name": "S.B. Buttgenbachite",
             "ship": "Space Blue Gamma",
             "level": 538,
             "amount": 4
@@ -19022,8 +19124,8 @@
           {
             "name": "Space Blue Alpha Prototype Fighter",
             "ship": "Space Blue Alpha Fighter Hull",
-            "level": 535,
-            "amount": 1
+            "level": 520,
+            "amount": 2
           }
         ]
       },
@@ -19145,16 +19247,16 @@
         "galaxy": "DG Benda 2.158A",
         "mobs": [
           {
-            "name": "Deep Tought",
+            "name": "Wonder",
             "ship": "Scruple",
-            "level": 1016,
+            "level": 1004,
             "amount": 5
           },
           {
             "name": "AI Medium Armor Piercing Missile",
             "ship": "Medium Armor Piercing Missile Hull",
-            "level": 1016,
-            "amount": 4
+            "level": 999,
+            "amount": 6
           }
         ]
       },
@@ -24195,7 +24297,30 @@
     "rootGalaxy": "Ceron",
     "depth": 15,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Ceron 15.976",
+        "mobs": [
+          {
+            "name": "Wavey Ravey",
+            "ship": "Rat Rod",
+            "level": 3765,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ceron 10.976B",
+        "mobs": [
+          {
+            "name": "Pigeon Statue",
+            "ship": "Weregoblin",
+            "level": 3765,
+            "amount": 5
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Asterian Quarter 10.984",
@@ -24468,6 +24593,34 @@
     "name": "DG Ombat Ots 4.653",
     "rootGalaxy": "Ombat Ots",
     "depth": 4,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Dilbertio 11.994",
+    "rootGalaxy": "Dilbertio",
+    "depth": 11,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Malevelon Creekbed 5.660",
+    "rootGalaxy": "Malevelon Creekbed",
+    "depth": 5,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Folie 12.1009",
+    "rootGalaxy": "Folie",
+    "depth": 12,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Folie 10.1057",
+    "rootGalaxy": "Folie",
+    "depth": 10,
     "isFullyExplored": false,
     "levels": []
   }

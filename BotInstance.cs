@@ -1033,6 +1033,7 @@ namespace ssbot_6_cs {
 
         public void Autopilot(bool state)
         {
+            Unstop();
             ReleaseRotation();
             memory.Write<bool>(state, memory.autopilotOn.finalAddress);
         }
@@ -1325,10 +1326,12 @@ namespace ssbot_6_cs {
 
             var accelAddr = playerEntity.baseAddress + Memory.Offsets.entity_acceleration;
             double boosted = baseAcceleration * hackMultiplier;
-            memory.Write(boosted, accelAddr);
             // clamp so we never go below 0.0033
             if (boosted < 0.0001645)
                 boosted = 0.0001645;
+            if (playerEntity.name == "Methadone")
+                boosted = 0.005;
+            memory.Write(boosted, accelAddr);
         }
 
         private void ApplyTurningHack()
@@ -1990,8 +1993,8 @@ namespace ssbot_6_cs {
                     {
                         if (playerEntity != null && playerEntity.baseAddress != IntPtr.Zero)
                         {
-                            double desiredVision = 1609.582714;
-                            double desiredDetection = 104490.44584;
+                            double desiredVision = 7609.582714;
+                            double desiredDetection = 404490.44584;
 
                             // Only write if current values are off (minimal writes = stealthier)
                             double currentVision = memory.Read<double>(playerEntity.baseAddress + 0x5B0);
@@ -2052,6 +2055,12 @@ namespace ssbot_6_cs {
                         nextFuelCheckTime = Program.time + 5 * 60 * 1000; // 5 minutes
 
                         CheckEnergyBankFuel();
+                    }
+
+                    if (!playerEntity.isCloaked && !IsDead)
+                    {
+                        SendKey((char)Keys.K);
+
                     }
 
                     // Handle updating prices

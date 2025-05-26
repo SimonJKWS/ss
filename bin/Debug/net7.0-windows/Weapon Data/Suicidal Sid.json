@@ -2,19 +2,25 @@
   {
     "id": 0,
     "name": "Radish Torch",
-    "range": 156,
-    "dps": 13880
+    "range": 158,
+    "dps": 32200
   },
   {
     "id": 0,
     "name": "Grand Eclipse Extracting Drill",
-    "range": 2087,
-    "dps": 70443
+    "range": 2101,
+    "dps": 112278
   },
   {
     "id": 0,
     "name": "Grand Eclipse Heavy Mass Driver",
-    "range": 2801,
-    "dps": 67832
+    "range": 2824,
+    "dps": 109825
+  },
+  {
+    "id": 0,
+    "name": "Neutronia",
+    "range": 1220,
+    "dps": 36334
   }
 ]

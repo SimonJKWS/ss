@@ -62,6 +62,7 @@ namespace ssbot_6_cs {
         public double speedMax;
 
         public bool isVisible;
+        public bool isCloaked;
         public bool isTractored;
         public byte relation;
 
@@ -121,6 +122,9 @@ namespace ssbot_6_cs {
                 var isVisibleFloat2 = memory.Read<int>(entityAddress + Memory.Offsets.entity_isVisible);
                 isVisible = isVisibleFloat2 > 0;
 
+                var isCloakedDouble2 = memory.Read<double>(entityAddress + Memory.Offsets.entity_isCloaked);
+                isCloaked = isCloakedDouble2 > 0;
+
                 int bitset2 = memory.Read<int>(entityAddress + Memory.Offsets.entity_isTractored);
                 isTractored = (bitset2 & (1 << 2)) != 0;
 
@@ -174,6 +178,10 @@ namespace ssbot_6_cs {
 
             var isVisibleFloat = BitConverter.ToSingle(buffer, Memory.Offsets.entity_isVisible);
             isVisible = isVisibleFloat > 0;
+
+            var isCloakedDouble = memory.Read<double>(entityAddress + Memory.Offsets.entity_isCloaked);
+            isCloaked = isCloakedDouble > 0;
+
             var bitset = BitConverter.ToInt32(buffer, Memory.Offsets.entity_isTractored);
             // Extract first bit from bitset
             isTractored = (bitset & (1 << 2)) != 0;
