@@ -422,7 +422,7 @@
                         bot.Shoot(true);
                         if (allowMovement)
                         {
-                            if (bot.playerEntity.Distance(target) > 1200)
+                            if (bot.playerEntity.Distance(target) > 500)
                             { // Replace with weapon range
                                 bot.TryUseSpeedUp(target);
                                 bot.Autopilot(ref target);
@@ -664,7 +664,10 @@
                 {
                     var RangerDevice = bot.inventory.GetItem(Program.RangerDevice);
                     if (RangerDevice != null && RangerDevice.charge == 1)
+                    {
+                        bot.StopShip();
                         bot.Shoot(true);
+                    }
                     else
                         bot.Shoot(false);
                 }

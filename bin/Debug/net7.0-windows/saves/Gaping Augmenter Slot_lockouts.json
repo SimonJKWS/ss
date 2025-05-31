@@ -1,158 +1,183 @@
 {
   "list": [
     {
-      "lockoutGalaxy": "DG Melur 0.51",
-      "lockoutStart": 1747510804135,
-      "lockoutTime": 465595000
+      "lockoutGalaxy": "DG Vindemiatrix 2.25B",
+      "lockoutStart": 1748456084223,
+      "lockoutTime": 125117000000
     },
     {
-      "lockoutGalaxy": "DG Brujitos 0.32",
-      "lockoutStart": 1747602844303,
-      "lockoutTime": 373552000
+      "lockoutGalaxy": "DG Formica 8.491",
+      "lockoutStart": 1748524214768,
+      "lockoutTime": 3600000000
     },
     {
-      "lockoutGalaxy": "DG Retina 0.494",
-      "lockoutStart": 1747604241402,
+      "lockoutGalaxy": "DG Hellingtons 8.81",
+      "lockoutStart": 1748524609815,
+      "lockoutTime": 3600000000
+    },
+    {
+      "lockoutGalaxy": "DG Newton 3.45B",
+      "lockoutStart": 1748531802622,
+      "lockoutTime": 49399000000
+    },
+    {
+      "lockoutGalaxy": "DG Clarke 3.145A",
+      "lockoutStart": 1748537036945,
+      "lockoutTime": 2976000000
+    },
+    {
+      "lockoutGalaxy": "DG Midian 0.450",
+      "lockoutStart": 1748636257963,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Retina 8.494",
-      "lockoutStart": 1747604251946,
+      "lockoutGalaxy": "DG Midian 3.450",
+      "lockoutStart": 1748636275736,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Ongar 0.315B",
-      "lockoutStart": 1747605011458,
+      "lockoutGalaxy": "DG Hawthorne 0.522",
+      "lockoutStart": 1748636430045,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Ongar 2.315B",
-      "lockoutStart": 1747605026935,
+      "lockoutGalaxy": "DG Hawthorne 4.522",
+      "lockoutStart": 1748636433265,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Ongar 0.315A",
-      "lockoutStart": 1747605132901,
+      "lockoutGalaxy": "DG Clarke 0.145B",
+      "lockoutStart": 1748636616779,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Ongar 3.315A",
-      "lockoutStart": 1747605147959,
+      "lockoutGalaxy": "DG Clarke 3.145B",
+      "lockoutStart": 1748636622131,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Ongar 7.315",
-      "lockoutStart": 1747605147976,
+      "lockoutGalaxy": "DG Clarke 9.145",
+      "lockoutStart": 1748636622167,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Napolean 0.514",
-      "lockoutStart": 1747605302794,
+      "lockoutGalaxy": "DG Kabdhilinan 0.296B",
+      "lockoutStart": 1748636792706,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Napolean 3.514",
-      "lockoutStart": 1747605313954,
+      "lockoutGalaxy": "DG Kabdhilinan 2.296B",
+      "lockoutStart": 1748636794870,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Melur 0.499A",
-      "lockoutStart": 1747605469103,
+      "lockoutGalaxy": "DG Kabdhilinan 0.296A",
+      "lockoutStart": 1748636853329,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Melur 2.499A",
-      "lockoutStart": 1747605478187,
+      "lockoutGalaxy": "DG Kabdhilinan 2.296A",
+      "lockoutStart": 1748636872210,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Melur 12.499",
-      "lockoutStart": 1747605478206,
+      "lockoutGalaxy": "DG Kabdhilinan 7.296",
+      "lockoutStart": 1748636872246,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Auva 0.215A",
-      "lockoutStart": 1747605680345,
+      "lockoutGalaxy": "DG Kitharz 0.542",
+      "lockoutStart": 1748637130062,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Auva 6.215A",
-      "lockoutStart": 1747605681033,
+      "lockoutGalaxy": "DG Kitharz 5.542",
+      "lockoutStart": 1748637135458,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Auva 0.215B",
-      "lockoutStart": 1747605844405,
+      "lockoutGalaxy": "DG Bailey 0.236A",
+      "lockoutStart": 1748637601580,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Auva 5.215B",
-      "lockoutStart": 1747605853770,
+      "lockoutGalaxy": "DG Bailey 2.236A",
+      "lockoutStart": 1748637608135,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Auva 13.215",
-      "lockoutStart": 1747605853785,
+      "lockoutGalaxy": "DG Bailey 0.236B",
+      "lockoutStart": 1748637718827,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Dislor 0.82B",
-      "lockoutStart": 1747606135304,
+      "lockoutGalaxy": "DG Bailey 2.236B",
+      "lockoutStart": 1748637752371,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Dislor 5.82B",
-      "lockoutStart": 1747606146963,
+      "lockoutGalaxy": "DG Bailey 8.236",
+      "lockoutStart": 1748637752457,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Dislor 0.82A",
-      "lockoutStart": 1747606389506,
+      "lockoutGalaxy": "DG Cliche 0.308B",
+      "lockoutStart": 1748638028325,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Dislor 3.82A",
-      "lockoutStart": 1747606396780,
+      "lockoutGalaxy": "DG Cliche 6.308B",
+      "lockoutStart": 1748638049795,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Dislor 11.82",
-      "lockoutStart": 1747606396800,
+      "lockoutGalaxy": "DG Cliche 0.308A",
+      "lockoutStart": 1748638128753,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Huygens Star 0.266",
-      "lockoutStart": 1747606579823,
+      "lockoutGalaxy": "DG Cliche 2.308A",
+      "lockoutStart": 1748638141288,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Huygens Star 3.266",
-      "lockoutStart": 1747606583918,
+      "lockoutGalaxy": "DG Cliche 10.308",
+      "lockoutStart": 1748638141328,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Huygens Star 0.505A",
-      "lockoutStart": 1747606694393,
+      "lockoutGalaxy": "DG Dooinoat 0.210",
+      "lockoutStart": 1748638563969,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Huygens Star 3.505A",
-      "lockoutStart": 1747606695332,
+      "lockoutGalaxy": "DG Dooinoat 3.210",
+      "lockoutStart": 1748638586264,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Huygens Star 12.505",
-      "lockoutStart": 1747606695347,
+      "lockoutGalaxy": "DG Auriga 0.488B",
+      "lockoutStart": 1748638746096,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Jantar 0.492C",
-      "lockoutStart": 1747607062748,
+      "lockoutGalaxy": "DG Auriga 2.488B",
+      "lockoutStart": 1748638751005,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Jantar 2.492C",
-      "lockoutStart": 1747607079271,
+      "lockoutGalaxy": "DG Auriga 0.488A",
+      "lockoutStart": 1748638853432,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Auriga 2.488A",
+      "lockoutStart": 1748638856320,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Auriga 6.488",
+      "lockoutStart": 1748638856456,
       "lockoutTime": 3600000
     }
   ]

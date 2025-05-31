@@ -74,7 +74,13 @@ namespace ssbot_6_cs
                         bot.Unstop();
                         bot.Autopilot(leader.playerEntity.position);
                     }
+                    if (bot.playerEntity.name == "Curse") {
+                        var SpeedBoost = bot.inventory.GetItem(Program.ShellSpeedBoost);
+                        if (SpeedBoost != null && SpeedBoost.isEquipped)
+                            bot.inventory.UseItem(SpeedBoost);
+                    }
                 }
+
             }
             //Program.LogSpecial("F1: Autopilot to leader executed.");
         }
@@ -104,6 +110,12 @@ namespace ssbot_6_cs
                         bot.Unstop();
                         float initialDistance = bot.playerEntity.Distance(leadersTarget.position);
                         bot.Autopilot(leadersTarget.position);
+                    }
+                    if (bot.playerEntity.name == "Curse")
+                    {
+                        var SpeedBoost = bot.inventory.GetItem(Program.ShellSpeedBoost);
+                        if (SpeedBoost != null && SpeedBoost.isEquipped)
+                            bot.inventory.UseItem(SpeedBoost);
                     }
                 }
             }
@@ -284,6 +296,7 @@ namespace ssbot_6_cs
                 {
                     if (bot == leader || bot.IsDead || bot.currentLocation != leader.currentLocation || !(bot.ai is AI_Assist))
                         continue;
+                    bot.Unstop();
                     switch (bot.botSettings.squadRole)
                     {
                         case Role.Gunner: gunnerBots.Add(bot); break;
@@ -304,7 +317,7 @@ namespace ssbot_6_cs
             Vector2 baseOthers = GetFormationBase(leaderPos, rowOthers, leaderRotation);
             Vector2 lateral = GetLateralDirection(leaderRotation);
             ArrangeBotsHorizontallyDirection(gunnerBots, baseGunner, lateral, 800f);
-            ArrangeBotsHorizontallyDirection(fcBots, baseFC, lateral, 1250f);
+            ArrangeBotsHorizontallyDirection(fcBots, baseFC, lateral, 850f);
             ArrangeBotsHorizontallyDirection(healerBots, baseHealer, lateral, 800f);
             ArrangeBotsHorizontallyDirection(dpsBots, baseDPS, lateral, 700f);
             ArrangeBotsHorizontallyDirection(others, baseOthers, lateral, 800f);
@@ -393,7 +406,14 @@ namespace ssbot_6_cs
                 foreach (var bot in Program.bots)
                 {
                     if (bot == leader) continue;
+                    if (!(bot.ai is AI_Assist assistAI)) continue;
                     bot.forceMoveToGalaxy = leaderGalaxy;
+                    if (bot.playerEntity.name == "Curse")
+                    {
+                        var SpeedBoost = bot.inventory.GetItem(Program.ShellSpeedBoost);
+                        if (SpeedBoost != null && SpeedBoost.isEquipped)
+                            bot.inventory.UseItem(SpeedBoost);
+                    }
                 }
             }
             Program.LogSpecial("F11: Command to move to leader's galaxy executed.");
@@ -427,137 +447,158 @@ namespace ssbot_6_cs
         // To make multiple engineer bots deploy drones at the same time, run their DeployDroneForBot tasks in parallel, e.g.:
         public static async void CommandLayHealerDrones()
         {
-            List<BotInstance> engineerBots = new List<BotInstance>();
+            const int dronesRequired = 7;
+            const float circleRadius = 300f;
+            const float deployThreshold = 100f;
+
+            // 1) Find all alive engineer bots
+            var engineerBots = new List<BotInstance>();
             lock (Program.bots)
             {
                 foreach (var bot in Program.bots)
-                {
                     if (bot.botSettings.squadRole == Role.Engi && !bot.IsDead)
                         engineerBots.Add(bot);
-                }
             }
+
             if (engineerBots.Count == 0)
             {
                 Program.LogSpecial("No engineer bots available for drone deployment.");
                 return;
             }
 
+            // 2) Launch one async task per bot
             var deployTasks = engineerBots.Select(async bot =>
             {
-                int totalCount = 0;
-                Dictionary<string, int> available = new Dictionary<string, int>();
-                foreach (var droneName in Program.HPSDrones)
+                // Count available healer‐drone items
+                var available = Program.HPSDrones.ToDictionary(
+                    name => name,
+                    name => bot.inventory.items
+                                   .Where(i => i.name.Equals(name, StringComparison.OrdinalIgnoreCase))
+                                   .Sum(i => i.quantity)
+                );
+                int totalCount = available.Values.Sum();
+                if (totalCount < dronesRequired)
                 {
-                    int count = bot.inventory.items.Where(i => string.Equals(i.name, droneName, StringComparison.OrdinalIgnoreCase)).Sum(i => i.quantity);
-                    available[droneName] = count;
-                    totalCount += count;
-                }
-                if (totalCount < 7)
-                {
-                    bot.Log("Not enough healer drones available. Required: 7, Available: " + totalCount);
+                    bot.Log($"Not enough healer drones available. Required: {dronesRequired}, Available: {totalCount}");
                     return;
                 }
-                List<string> chosenDrones = new List<string>();
-                foreach (var droneName in Program.HPSDrones)
+
+                // Pick the first N drones from inventory
+                var chosen = new List<string>();
+                foreach (var name in Program.HPSDrones)
                 {
-                    while (available[droneName] > 0 && chosenDrones.Count < 7)
+                    while (available[name] > 0 && chosen.Count < dronesRequired)
                     {
-                        chosenDrones.Add(droneName);
-                        available[droneName]--;
+                        chosen.Add(name);
+                        available[name]--;
                     }
-                    if (chosenDrones.Count >= 7)
-                        break;
+                    if (chosen.Count >= dronesRequired) break;
                 }
-                Vector2 basePos = bot.playerEntity.position;
-                await DeployDroneForBot(bot, chosenDrones[0], basePos);
-                int dronesToDeploy = 6;
-                float radius = 200f;
-                for (int i = 0; i < dronesToDeploy; i++)
+
+                // Center + 6 around a circle
+                var center = bot.playerEntity.position;
+                for (int i = 0; i < dronesRequired; i++)
                 {
-                    float angle = (float)(2 * Math.PI * i / dronesToDeploy);
-                    Vector2 dropPos = basePos + new Vector2((float)Math.Cos(angle), (float)Math.Sin(angle)) * radius;
-                    await DeployDroneForBot(bot, chosenDrones[i + 1], dropPos);
+                    Vector2 targetPos;
+                    if (i == 0)
+                    {
+                        targetPos = center;
+                    }
+                    else
+                    {
+                        float angle = (float)(2 * Math.PI * (i - 1) / (dronesRequired - 1));
+                        targetPos = center + new Vector2((float)Math.Cos(angle), (float)Math.Sin(angle)) * circleRadius;
+                    }
+
+                    // Move into position
+                    bot.Unstop();
+                    bot.Autopilot(targetPos);
+                    while (bot.playerEntity.Distance(targetPos) > deployThreshold)
+                        await Task.Delay(100);
+
+                    // Deploy
+                    var item = bot.inventory.GetItem(chosen[i]);
+                    if (item != null && item.charge > 0)
+                        bot.inventory.UseItem(item);
+                    else
+                        bot.Log($"Failed to deploy drone: {chosen[i]}");
+
+                    await Task.Delay(500);
                 }
-                bot.Autopilot(basePos);
+
+                // Return and log
+                bot.Autopilot(center);
                 bot.Log("Drone deployment complete; returning to base position.");
             }).ToList();
 
             await Task.WhenAll(deployTasks);
-
             Program.LogSpecial("CommandLayHealerDrones executed.");
-        }
-
-        private static async Task DeployDroneForBot(BotInstance bot, string droneName, Vector2 targetPos)
-        {
-            bot.Autopilot(targetPos);
-            while (bot.playerEntity.Distance(targetPos) > 50)
-            {
-                await Task.Delay(100);
-            }
-            var droneItem = bot.inventory.GetItem(droneName);
-            if (droneItem != null && droneItem.charge > 0)
-                bot.inventory.UseItem(droneItem);
-            else
-                bot.Log("Failed to deploy drone: " + droneName);
-            await Task.Delay(500);
         }
 
         public static async void CommandScoopOwnedDrones()
         {
-            List<BotInstance> engineerBots = new List<BotInstance>();
+            const float scoopRange = 100f;
+
+            // 1) Find all alive engineer bots
+            var engineerBots = new List<BotInstance>();
             lock (Program.bots)
             {
                 foreach (var bot in Program.bots)
-                {
                     if (bot.botSettings.squadRole == Role.Engi && !bot.IsDead)
                         engineerBots.Add(bot);
-                }
             }
+
             if (engineerBots.Count == 0)
             {
                 Program.LogSpecial("No engineer bots available for scooping owned drones.");
                 return;
             }
 
-            // Run scoop tasks in parallel for all engineer bots
+            // 2) Launch one async task per bot
             var scoopTasks = engineerBots.Select(async bot =>
             {
-                string engineerName = bot.playerEntity.name;
-                var ownedDrones = bot.entityList.allEntities
-                    .Where(e => !string.IsNullOrEmpty(e.name) &&
-                                e.name.StartsWith("TD") &&
-                                e.name.IndexOf("(" + engineerName + ")", StringComparison.OrdinalIgnoreCase) >= 0)
+                string engName = bot.playerEntity.name;
+                var owned = bot.entityList.allEntities
+                    .Where(e => !string.IsNullOrEmpty(e.name)
+                             && e.name.StartsWith("TD")
+                             && e.name.Contains($"({engName})"))
                     .ToList();
-                if (ownedDrones.Count == 0)
+
+                if (owned.Count == 0)
                 {
                     bot.Log("No owned drones found to scoop.");
                     return;
                 }
-                bot.Log("Found " + ownedDrones.Count + " owned drones. Initiating scoop sequence.");
-                while (ownedDrones.Count > 0)
+
+                bot.Log($"Found {owned.Count} owned drones. Initiating scoop sequence.");
+
+                while (owned.Count > 0)
                 {
-                    var nearestDrone = ownedDrones.OrderBy(d => bot.playerEntity.Distance(d.position)).First();
-                    if (!bot.IsAutopilotOn()) bot.Autopilot(nearestDrone.position);
-                    bot.SelectTarget(nearestDrone.id);
-                    if (bot.playerEntity.Distance(nearestDrone.position) > 300)
+                    // Move to nearest
+                    var nearest = owned.OrderBy(e => bot.playerEntity.Distance(e.position)).First();
+                    if (!bot.IsAutopilotOn())
+                        bot.Unstop();
+                        bot.Autopilot(nearest.position);
+
+                    bot.SelectTarget(nearest.id);
+                    if (bot.playerEntity.Distance(nearest.position) > scoopRange)
                     {
-                        await TrySpeedUpUntilMaxOrDestination(bot, nearestDrone.position);
-                        bot.SelectTarget(nearestDrone.id);
+                        await TrySpeedUpUntilMaxOrDestination(bot, nearest.position);
+                        bot.SelectTarget(nearest.id);
                     }
 
-                    if (bot.playerEntity.Distance(nearestDrone.position) < 100)
+                    // Scoop when in range
+                    if (bot.playerEntity.Distance(nearest.position) <= scoopRange)
                     {
-                        bot.SelectTarget(nearestDrone.id);
                         await Task.Delay(100);
                         bot.Scoop();
                         await Task.Delay(100);
-                        ownedDrones.Remove(nearestDrone);
+                        owned.Remove(nearest);
                     }
                 }
             }).ToList();
 
             await Task.WhenAll(scoopTasks);
-
             Program.LogSpecial("CommandScoopOwnedDrones executed.");
         }
 

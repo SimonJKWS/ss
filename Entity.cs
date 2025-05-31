@@ -463,8 +463,23 @@ namespace ssbot_6_cs {
                 return fromList!.FirstOrDefault(e => e.name == name)!;
             }
         }
- 
- 
+
+        public Entity FindByNameHealer(string name, ref List<Entity> fromList)
+        {
+            lock (entityListLock)
+            {
+                return fromList!.FirstOrDefault(e => e.name == name && e.shieldMax > 1)!;
+            }
+        }
+
+        public List<Entity> FindTraders()
+    => allShips.Where(e =>
+        string.Equals(e.teamname, "Traders", StringComparison.OrdinalIgnoreCase)
+        && !e.name.StartsWith("WB", StringComparison.OrdinalIgnoreCase)
+        && !e.name.StartsWith("TB", StringComparison.OrdinalIgnoreCase)
+        && !e.name.StartsWith("CB", StringComparison.OrdinalIgnoreCase)
+    ).ToList();
+
         public Entity FindWormhole(string name) {
             lock(entityListLock) {
                 var ret = wormholes.FirstOrDefault(e => e.name == "Gate to " + name);

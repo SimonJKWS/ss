@@ -65,13 +65,14 @@ namespace ssbot_6_cs {
             "Delquad Spawn", "Ayudhin Fighter",  "Nightfury Hatchling", "Pax Cosmologica Fighter",  "Kidd's Henchman",  "Hawk Hatchling", "Harrier Hatchling", "Zeus Chair", "Qokuji'qii", "Panther Kitten Fighter", "Cerberus Fighter", "Honey Striker", "Twisted Striker"
         };
         public static readonly string[] TorchNames = new string[] { "Radish Torch", "Twisted Torch", "Nectar Torch" };
-        public static readonly string[] DPEAuraNames = new string[] { "Celestial Offensive Order", "Celestial Devastation Order", "Commander's Enlightenment" };
+        public static readonly string[] DPEAuraNames = new string[] { "Celestial Offensive Order", "Commander's Elevation", "Celestial Devastation Order", "Commander's Enlightenment" };
         public static readonly string[] HealingWeapons = new string[] { "Anti-Transmographic Decombulator" };
         public static readonly string[] TravelAuraNames = new string[] { "Capital Ship Traveling Field 6", "Capital Ship Traveling Field 7", "Capital Ship Traveling Field 8" };
         public static readonly string[] FieldAmplifierNames = new string[] { "Amplified Field Amplification Device" };
+        public static readonly string[] ShellSpeedBoost = new string[] { "Matriarchal Blessing" };
         public static readonly string[] GroupTranswarpNames = new string[] { "Blue Photon Armada Transwarp" };
         public static readonly string[] SelfTranswarpNames = new string[] { "?" };
-        public static readonly string[] ShieldRegenTweakGenNames = new string[] { "Super Shield Service", "Shield Salvation Device" };
+        public static readonly string[] ShieldRegenTweakGenNames = new string[] { "Super Shield Service", "Shield Salvation Device", "Large Shield Battery" };
         public static readonly string[] AfterburnerTweakGenNames = new string[] { "Oilheart's Best Supersonic Afterburner" };
         public static readonly string[] ElecTractors = new string[] { "Twisted Energizing Beam", "Zeus' Energizing Beam" };
         public static readonly string[] Scoops = new string[] { "Twisted Vortex Scoop" };
@@ -83,6 +84,9 @@ namespace ssbot_6_cs {
 
         public static readonly string[] GunnerDB = new string[] { "Gunner Targeting Computer" };
         public static readonly string[] GunnerTweaks = new string[] { "Fallen Shelling Focus" };
+
+        // SHM RELATED
+        public static readonly string[] MatriachHPS = new string[] { "Matriarchal Overwhelming Fury", "Large Field Hospital" };
 
         //Fueled Banks:
         public static readonly string[] ENMEngeryBanks = new string[] { "Empyreal Inferno Core", "Red Photon Power Matrix", "Gargantuan Yallow" };

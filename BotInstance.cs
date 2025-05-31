@@ -157,6 +157,7 @@ namespace ssbot_6_cs {
         public long bossScriptRescanCooldown;
         private long adminScanCooldown;
         private long nextFuelCheckTime = 0;
+        private double traderScanCooldown = 0;
 
 
         public enum LoginState { NotLoggedIn, CharacterSelection, InGame }
@@ -724,6 +725,7 @@ namespace ssbot_6_cs {
 
                         if (selectedWeapon != torchItem.name) // Only switch if incorrect weapon is selected
                         {
+                            if (playerEntity.speed < 1) SendKey((char)Keys.W);
                             inventory.UseWeapon(torchItem);
                             memory.Write(0, memory.selectedTarget1.finalAddress);
                             memory.Write(0, memory.selectedTarget2.finalAddress);
@@ -757,6 +759,7 @@ namespace ssbot_6_cs {
             // If path is completed or invalid, or the length is 0, or next node is null, return true
             if(currentPath.isCompleted || !currentPath.isValid || currentPath.Length() == 0 || currentPath.GetNextNode() == null) {
                 LogAction("Path invalid");
+                ai.CancelCurrentTarget();
                 return true;
             }
 
@@ -933,9 +936,11 @@ namespace ssbot_6_cs {
         public void Unstop() {
             isShipStopped = false;
             memory.Write<bool>(false, memory.input_shipStopped.finalAddress);
-            PostMessage(hWindow, WM_KEYDOWN, 0x53, 0);
-            PostMessage(hWindow, WM_KEYUP, 0x53, 0);
-            //SendKey((char)0x53);
+            if (playerEntity.speed < 1)
+            {
+                PostMessage(hWindow, WM_KEYDOWN, 0x53, 0);
+                PostMessage(hWindow, WM_KEYUP, 0x53, 0);
+            }
         }
         public async Task TryReclaimShipViaGui()
         {
@@ -1043,7 +1048,6 @@ namespace ssbot_6_cs {
             // Store the target into both variables.
             currentTarget = position;
             lastAutopilotTarget = position; // This preserves the target for the current autopilot command.
-
             memory.Write<int>((int)position.x, memory.autopilotPosX.finalAddress);
             memory.Write<int>((int)position.y, memory.autopilotPosY.finalAddress);
             Autopilot(true);
@@ -1523,6 +1527,26 @@ namespace ssbot_6_cs {
                     mtxDumpLoots = false;
                     return false;
                 }
+
+                if (combatai is CombatAI_FC)
+                {
+                    var TravelAura = inventory.GetItem(Program.TravelAuraNames);
+                    if (TravelAura == null)
+                    {
+                        return true;
+                    }
+                    if (!TravelAura.isEquipped)
+                    {
+                        SendKey('7');
+                        Thread.Sleep(1000);// Allow status update
+                                           // If the aura is still not equipped, then UseItem() is toggling it
+                        if (!TravelAura.isEquipped)
+                        {
+                            return false; // Prevent looping
+                        }
+                    }
+
+                }
                 // Check location
                 if(currentLocation != targetGal) {
                     ai?.LogAction("Going home to dump loots");
@@ -1758,7 +1782,7 @@ namespace ssbot_6_cs {
             switch(loginState) {
                 case LoginState.NotLoggedIn:
                     SendKey((char)0x0D);
-                    Thread.Sleep(1000);
+                    Thread.Sleep(8000);
                     break;
                 case LoginState.CharacterSelection:
                     var window = new SSGuiElement();
@@ -1783,7 +1807,7 @@ namespace ssbot_6_cs {
                         LogAction($"Character {selectedCharacter} not found");
                         return;
                     }
-
+                    if (IsCharacterSelected)
                     // send key where if characterIndex is 0 then key is 1 etc
                     SendKey((char)(characterIndex + 1 + '0'));
                     Thread.Sleep(500);
@@ -1993,8 +2017,8 @@ namespace ssbot_6_cs {
                     {
                         if (playerEntity != null && playerEntity.baseAddress != IntPtr.Zero)
                         {
-                            double desiredVision = 7609.582714;
-                            double desiredDetection = 404490.44584;
+                            double desiredVision = 27609.582714;
+                            double desiredDetection = 804490.44584;
 
                             // Only write if current values are off (minimal writes = stealthier)
                             double currentVision = memory.Read<double>(playerEntity.baseAddress + 0x5B0);
@@ -2037,6 +2061,20 @@ namespace ssbot_6_cs {
                             paused = true;
                             StopShip();
                             LogSpecial("Detected admins: " + string.Join(", ", admins.Select(a => a.name)));
+                        }
+                    }
+                    // Trader Scan
+                    if (Program.time > traderScanCooldown)
+                    {
+                        traderScanCooldown = Program.time + 5000; // 10-second cooldown
+                                                                  // find all ships whose teamname is exactly "Traders"
+                        var traders = entityList.FindTraders();
+
+                        if (traders.Count > 0)
+                        {
+                            LogSpecial("!!! Tarder In Gal !!!" + string.Join(",", currentLocation));
+                            LogSpecial("Detected traders: " + string.Join(", ", traders.Select(t => t.name)));
+                            LogSpecial("!!! Tarder In Gal !!!" + string.Join(",", currentLocation));
                         }
                     }
 

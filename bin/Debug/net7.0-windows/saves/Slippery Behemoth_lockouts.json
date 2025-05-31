@@ -1,8 +1,208 @@
 {
   "list": [
     {
-      "lockoutGalaxy": "DG Duzakh 0.205A",
-      "lockoutStart": 1742526191840,
+      "lockoutGalaxy": "DG Giddins 8.253",
+      "lockoutStart": 1748457217349,
+      "lockoutTime": 3600000000
+    },
+    {
+      "lockoutGalaxy": "DG Gienah 3.117",
+      "lockoutStart": 1748636173872,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Gorilla Grabbe 10.159",
+      "lockoutStart": 1748636249584,
+      "lockoutTime": 3600000000
+    },
+    {
+      "lockoutGalaxy": "DG Gorilla Grabbe 0.503",
+      "lockoutStart": 1748636384631,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Gorilla Grabbe 6.503",
+      "lockoutStart": 1748636401247,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Azmidiske 5.163",
+      "lockoutStart": 1748636431249,
+      "lockoutTime": 3600000000
+    },
+    {
+      "lockoutGalaxy": "DG Jansky 0.147",
+      "lockoutStart": 1748636629465,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Jansky 6.147",
+      "lockoutStart": 1748636642939,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Jansky 0.544",
+      "lockoutStart": 1748636752402,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Jansky 5.544",
+      "lockoutStart": 1748636764735,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Wisp 0.46B",
+      "lockoutStart": 1748636929715,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Wisp 2.46B",
+      "lockoutStart": 1748636933768,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Wisp 0.46A",
+      "lockoutStart": 1748637057686,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Wisp 4.46A",
+      "lockoutStart": 1748637076235,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Wisp 9.46",
+      "lockoutStart": 1748637076277,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Languid 0.131",
+      "lockoutStart": 1748637265104,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Languid 6.131",
+      "lockoutStart": 1748637391371,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Horatio 0.105",
+      "lockoutStart": 1748637586622,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Horatio 4.105",
+      "lockoutStart": 1748637588158,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ganer 0.153",
+      "lockoutStart": 1748637741306,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ganer 6.153",
+      "lockoutStart": 1748637754859,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ganer 0.179",
+      "lockoutStart": 1748637864826,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ganer 3.179",
+      "lockoutStart": 1748637868932,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ganer 0.471",
+      "lockoutStart": 1748637986243,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ganer 5.471",
+      "lockoutStart": 1748637992822,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zelro 0.73",
+      "lockoutStart": 1748638137412,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zelro 3.73",
+      "lockoutStart": 1748638184890,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zelro 0.321B",
+      "lockoutStart": 1748638367819,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zelro 2.321B",
+      "lockoutStart": 1748638386256,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zelro 0.321A",
+      "lockoutStart": 1748638473048,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zelro 2.321A",
+      "lockoutStart": 1748638477031,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zelro 10.321",
+      "lockoutStart": 1748638477101,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zelro 0.413",
+      "lockoutStart": 1748638635684,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Zelro 6.413",
+      "lockoutStart": 1748638659777,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Pippin 0.277A",
+      "lockoutStart": 1748638785118,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Pippin 2.277A",
+      "lockoutStart": 1748638807185,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Pippin 0.277B",
+      "lockoutStart": 1748638908715,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Pippin 4.277B",
+      "lockoutStart": 1748638926977,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Pippin 8.277",
+      "lockoutStart": 1748638927047,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Siguho 0.57",
+      "lockoutStart": 1748639120925,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Siguho 3.57",
+      "lockoutStart": 1748639128041,
       "lockoutTime": 3600000
     }
   ]

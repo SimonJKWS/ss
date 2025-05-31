@@ -1,3 +1,169 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "DG Tomkyns 4.13B",
+      "lockoutStart": 1748533361492,
+      "lockoutTime": 47840000000
+    },
+    {
+      "lockoutGalaxy": "DG Apathy 3.43C",
+      "lockoutStart": 1748536066483,
+      "lockoutTime": 45135000000
+    },
+    {
+      "lockoutGalaxy": "DG Asmondae 0.18",
+      "lockoutStart": 1748636309861,
+      "lockoutTime": 549691000
+    },
+    {
+      "lockoutGalaxy": "DG Asmondae 5.18",
+      "lockoutStart": 1748636315630,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Brujitos 7.32",
+      "lockoutStart": 1748636416782,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Rasende 0.424",
+      "lockoutStart": 1748636527207,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Rasende 3.424",
+      "lockoutStart": 1748636536002,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Newton 3.45B",
+      "lockoutStart": 1748636667380,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Newton 0.45A",
+      "lockoutStart": 1748636817972,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Newton 3.45A",
+      "lockoutStart": 1748636836801,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Newton 11.45",
+      "lockoutStart": 1748636836855,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kitharz 0.483A",
+      "lockoutStart": 1748637024071,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kitharz 3.483A",
+      "lockoutStart": 1748637038382,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kitharz 0.483B",
+      "lockoutStart": 1748637179920,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kitharz 3.483B",
+      "lockoutStart": 1748637187383,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kitharz 8.483",
+      "lockoutStart": 1748637187455,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Faraday 0.233",
+      "lockoutStart": 1748637714785,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Faraday 4.233",
+      "lockoutStart": 1748637723139,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Dislor 0.82B",
+      "lockoutStart": 1748638026270,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Dislor 5.82B",
+      "lockoutStart": 1748638039045,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Dislor 0.82A",
+      "lockoutStart": 1748638190906,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Dislor 3.82A",
+      "lockoutStart": 1748638203555,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Dislor 11.82",
+      "lockoutStart": 1748638203598,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Alrami 0.347C",
+      "lockoutStart": 1748638638066,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Alrami 3.347C",
+      "lockoutStart": 1748638644019,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Alrami 11.347",
+      "lockoutStart": 1748638644120,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Formica 0.39A",
+      "lockoutStart": 1748638746751,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Formica 2.39A",
+      "lockoutStart": 1748638761474,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Formica 0.39B",
+      "lockoutStart": 1748638856801,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Formica 5.39B",
+      "lockoutStart": 1748638857339,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Formica 9.39",
+      "lockoutStart": 1748638857426,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Retina 0.494",
+      "lockoutStart": 1748639045508,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Retina 8.494",
+      "lockoutStart": 1748639062009,
+      "lockoutTime": 3600000
+    }
+  ]
 }

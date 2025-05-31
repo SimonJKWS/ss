@@ -1,3 +1,224 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "DG Tiptree 10.508",
+      "lockoutStart": 1748455685227,
+      "lockoutTime": 3600000000
+    },
+    {
+      "lockoutGalaxy": "DG Dictum 6.220",
+      "lockoutStart": 1748633605664,
+      "lockoutTime": 3600000000
+    },
+    {
+      "lockoutGalaxy": "DG Isi 10.298",
+      "lockoutStart": 1748635404469,
+      "lockoutTime": 3600000000
+    },
+    {
+      "lockoutGalaxy": "DG Gershwin 0.26A",
+      "lockoutStart": 1748636311131,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Gershwin 6.26A",
+      "lockoutStart": 1748636314945,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Gershwin 11.26",
+      "lockoutStart": 1748636315026,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Jeter 0.464",
+      "lockoutStart": 1748636415145,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Jeter 3.464",
+      "lockoutStart": 1748636443772,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tuvkhun 0.193A",
+      "lockoutStart": 1748636563025,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tuvkhun 3.193A",
+      "lockoutStart": 1748636567207,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tuvkhun 0.193B",
+      "lockoutStart": 1748636713406,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tuvkhun 5.193B",
+      "lockoutStart": 1748636715482,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tuvkhun 10.193",
+      "lockoutStart": 1748636715543,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tuvkhun 0.194B",
+      "lockoutStart": 1748636833117,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tuvkhun 3.194B",
+      "lockoutStart": 1748636841355,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tuvkhun 0.194A",
+      "lockoutStart": 1748636946728,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tuvkhun 3.194A",
+      "lockoutStart": 1748636968524,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Tuvkhun 9.194",
+      "lockoutStart": 1748636968566,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Brachium 0.232",
+      "lockoutStart": 1748637216324,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Brachium 7.232",
+      "lockoutStart": 1748637221844,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Aetolia 0.399",
+      "lockoutStart": 1748637362580,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Aetolia 4.399",
+      "lockoutStart": 1748637370307,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Aetolia 0.414",
+      "lockoutStart": 1748637468227,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Aetolia 5.414",
+      "lockoutStart": 1748637474558,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Akbal 0.420",
+      "lockoutStart": 1748637610956,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Akbal 3.420",
+      "lockoutStart": 1748637616850,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Nostalgia 0.294",
+      "lockoutStart": 1748637832267,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Nostalgia 7.294",
+      "lockoutStart": 1748637839078,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Indris 0.24B",
+      "lockoutStart": 1748637937847,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Indris 2.24B",
+      "lockoutStart": 1748637949255,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Indris 0.24A",
+      "lockoutStart": 1748638086179,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Indris 5.24A",
+      "lockoutStart": 1748638099105,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Indris 11.24",
+      "lockoutStart": 1748638099164,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kleeia 0.425B",
+      "lockoutStart": 1748638359411,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kleeia 4.425B",
+      "lockoutStart": 1748638364415,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kleeia 0.425A",
+      "lockoutStart": 1748638454880,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kleeia 2.425A",
+      "lockoutStart": 1748638465749,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Kleeia 10.425",
+      "lockoutStart": 1748638465852,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Languid 0.20",
+      "lockoutStart": 1748638683434,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Languid 10.20",
+      "lockoutStart": 1748638705337,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Languid 0.481",
+      "lockoutStart": 1748638854573,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Languid 7.481",
+      "lockoutStart": 1748638859298,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Jansky 0.147",
+      "lockoutStart": 1748639065570,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Jansky 6.147",
+      "lockoutStart": 1748639072926,
+      "lockoutTime": 3600000
+    }
+  ]
 }

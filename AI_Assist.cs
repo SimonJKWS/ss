@@ -152,7 +152,8 @@ namespace ssbot_6_cs
                 case Role.Healer:
                 { 
                     // Healer Setup
-                    var primaryTarget = bot.entityList.FindByName(bot.botSettings.focusHeal, ref bot.entityList.allShips);
+                    var primaryTarget = bot.entityList.FindByNameHealer(bot.botSettings.focusHeal, ref bot.entityList.allShips);
+
                     var highestRangeWeapon = GetHealingWeaponWithHighestRange();
                     if (highestRangeWeapon == null)
                     {
@@ -163,8 +164,8 @@ namespace ssbot_6_cs
                     void Heal(Entity entity)
                     {
                         var distance = Vector2.Distance(bot.playerEntity.position, entity.position);
-                        var bestWeapon = GetHealingWeaponWithHighestRange()!;
-                        var bestWeaponInRange = GetBestHealingWeaponWithRange(distance)!;
+                        var bestWeapon = GetBestHealingWeapon()!;
+                        var bestWeaponInRange = GetBestHealingWeaponWithinRange(distance)!;
                         if (bestWeaponInRange == null)
                             bestWeaponInRange = highestRangeWeapon;
 
@@ -208,7 +209,7 @@ namespace ssbot_6_cs
                     }
 
                     // Steal‐shield branch
-                    if (bot.playerEntity.name == "Curse" && bot.shieldPercent < 0.70f)
+                    if (bot.shieldPercent < 0.60f)
                     {
                             // pick the nearest hostile in range
                             var stealTarget = bot.entityList.GetNearest(
@@ -266,12 +267,31 @@ namespace ssbot_6_cs
                         Heal(primaryTarget);
                         LogAction("**Healing**");
                     }
+                    if (primaryTarget != null && primaryTarget.shieldPercent <= 0.7f)
+                    {
+                        Heal(primaryTarget);
+                        var MatriachHPS = bot.inventory.GetItem(Program.MatriachHPS);
+                            if (MatriachHPS != null && MatriachHPS.isEquipped)
+                            {
+                                bot.inventory.UseItem(MatriachHPS);
+                            }
+                        LogAction("**Healing**");
+                        }
                     else if (secondaryTarget != null)
                     {
                         Heal(secondaryTarget);
+                        var MatriachHPS = bot.inventory.GetItem(Program.MatriachHPS);
+                            if (MatriachHPS != null && MatriachHPS.isEquipped)
+                            {
+                                bot.inventory.UseItem(MatriachHPS);
+                            }
                         LogAction("**Healing**");
                     }
-                    else if (primaryTarget != null && player.energyPercent > 0.3f)
+                    else if (primaryTarget != null && primaryTarget.shieldPercent > 0.97f)
+                        {
+                            bot.Shoot(false);
+                        }
+                    else if (primaryTarget != null && player.energyPercent > 0.1f)
                     {
                         Heal(primaryTarget);
                         LogAction("**Healing**");
@@ -280,6 +300,7 @@ namespace ssbot_6_cs
                     {
                         bot.Shoot(false);
                     }
+                    
                     else
                     {
                         bot.Shoot(false);
@@ -362,7 +383,7 @@ namespace ssbot_6_cs
             double lowestDps = 0;
             foreach (var weapon in bot!.weapons)
             {
-                if (weapon.dps > lowestDps)
+                if (weapon.dps < lowestDps)
                 {
                     lowestDps = weapon.dps;
                     ret = weapon;
@@ -370,15 +391,16 @@ namespace ssbot_6_cs
             }
             return ret;
         }
-        public Weapon? GetBestHealingWeaponWithRange(double range)
+        public Weapon? GetBestHealingWeaponWithinRange(double range)
         {
             Weapon? ret = null;
             double highestRange = 0;
+            double highestDPS = 0;
             foreach (var weapon in bot!.weapons)
             {
-                if (weapon.dps < 0 && weapon.range > highestRange)
+                if (weapon.dps < 0 && weapon.range > range)
                 {
-                    highestRange = weapon.range;
+                    highestDPS = weapon.dps;
                     ret = weapon;
                 }
             }

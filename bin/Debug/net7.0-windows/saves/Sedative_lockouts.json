@@ -1,3 +1,34 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "Bakii'Qa",
+      "lockoutStart": 1748359796229,
+      "lockoutTime": 221403000
+    },
+    {
+      "lockoutGalaxy": "The Plat",
+      "lockoutStart": 1748360359127,
+      "lockoutTime": 48040000
+    },
+    {
+      "lockoutGalaxy": "Determination of Prejudice",
+      "lockoutStart": 1748360652358,
+      "lockoutTime": 47747000
+    },
+    {
+      "lockoutGalaxy": "Twisted Fate of Death Chamber",
+      "lockoutStart": 1748360974971,
+      "lockoutTime": 220224000
+    },
+    {
+      "lockoutGalaxy": "Twisted Earth",
+      "lockoutStart": 1748361211131,
+      "lockoutTime": 47188000
+    },
+    {
+      "lockoutGalaxy": "Twisted Earth Surface",
+      "lockoutStart": 1748361331765,
+      "lockoutTime": 219868000
+    }
+  ]
 }

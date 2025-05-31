@@ -1,14 +1,8 @@
-[
+﻿[
   {
     "id": 0,
-    "name": "Fallen Secondary Desolation Beam x2",
-    "range": 1592,
-    "dps": 98431
-  },
-  {
-    "id": 0,
-    "name": "Fallen Secondary Desolation Beam x3",
-    "range": 1751,
-    "dps": 120295
+    "name": "Fallen Secondary Desolation Beam",
+    "range": 1755,
+    "dps": 215065
   }
 ]
