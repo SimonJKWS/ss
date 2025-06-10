@@ -115,13 +115,12 @@ internal class AI_FarmAnatolia : AI
             isMovingToStart = false;
         }
 
-        // 2️⃣  Boss‐skip: if “Strategos” is here, mark cleared & warp away
-        if (bot.entityList.allShips.Any(e => e.shipname == "Strategos"))
+        // 1️⃣ ARRIVAL RESET: clear skip target if we've just warped in
+        if (targetNextGalaxy != null && here == targetNextGalaxy)
         {
-            LogAction("Boss ‘Strategos’ spotted—skipping system");
-            if (!IsAtSafePoint())
-                FlyOut(GetNearestSafePoint());
-            return;
+            LogAction($"Arrived at {here}, resuming normal run.");
+            targetNextGalaxy = null;
+            // no return here—you want to keep going
         }
 
         // 2️⃣b  Faction‐avoid: if any outsider shows up, flee to (–15000, 0)
@@ -134,6 +133,35 @@ internal class AI_FarmAnatolia : AI
                 FlyOut(GetNearestSafePoint());
             return;
         }
+
+        // 2️⃣ BOSS-SKIP: Strategos spotted?
+        if (bot.entityList.allShips.Any(e => e.shipname == "Strategos"))
+        {
+            LogAction("Boss ‘Strategos’ spotted—skipping system");
+
+            // pick the next one only once
+            if (targetNextGalaxy == null)
+            {
+                currentIndex = (currentIndex + 1) % galaxies.Count;
+                targetNextGalaxy = galaxies[currentIndex];
+                LogAction($"  → Jumping {here} → {targetNextGalaxy}");
+            }
+
+            bot.SetPathTo(targetNextGalaxy);
+            bot.TraversePath();
+            return;  // bail out this tick so no other logic runs
+        }
+
+        /* OLD STRAT CODE
+        // 2️⃣  Boss‐skip: if “Strategos” is here, mark cleared & warp away
+        if (bot.entityList.allShips.Any(e => e.shipname == "Strategos"))
+        {
+            LogAction("Boss ‘Strategos’ spotted—skipping system");
+            if (!IsAtSafePoint())
+                FlyOut(GetNearestSafePoint());
+            return;
+        }
+        */
         //=============================================
         float sp = bot.playerEntity.shieldPercent;
         float ep = bot.playerEntity.energyPercent;
@@ -209,18 +237,26 @@ internal class AI_FarmAnatolia : AI
         const float minX = -10000f, maxX = 10000f;
         const float minY = -10000f, maxY = 10000f;
 
-
-        // Filter and sort valid debris
+        // Retarded Debris Code
         var debrisList = bot.entityList.debris
             .Where(d => d.isValid && !ignoredDebris.Contains(d.id))
             .Where(d =>
             {
-                if (d.position.x < minX || d.position.x > maxX || d.position.y < minY || d.position.y > maxY)
+                if (d.debrisType != Entity.DebrisTypes.cubeDebris)
+                {
+                    ignoredDebris.Add(d.id);
+                    LogAction($"Debris {d.id} (waste, type=0x{d.debrisType:X4}) — ignoring.");
+                    return false;
+                }
+
+                if (d.position.x < minX || d.position.x > maxX
+                 || d.position.y < minY || d.position.y > maxY)
                 {
                     ignoredDebris.Add(d.id);
                     LogAction($"Debris {d.id} is out of bounds, ignoring.");
                     return false;
                 }
+
                 return true;
             })
             .OrderBy(d => Vector2.Distance(bot.playerEntity.position, d.position))
@@ -235,7 +271,7 @@ internal class AI_FarmAnatolia : AI
             {
                 bot.Shoot(false);
                 bot.Autopilot(debris.position);
-                return; // let the bot fly to this one before doing anything else
+                return; // fly first, then scoop
             }
 
             lastTriedDebrisId = debris.id;
@@ -246,7 +282,7 @@ internal class AI_FarmAnatolia : AI
             bot.ScoopUnhold();
             Thread.Sleep(20); // Let event system catch up
 
-            // If still exists after scoop attempt, assume failed and remove it
+            // If still there after scoop, assume failure
             var stillThere = bot.entityList.GetEntityByID(debris.id);
             if (stillThere != null && Vector2.Distance(bot.playerEntity.position, stillThere.position) <= 50f)
             {
@@ -322,16 +358,28 @@ internal class AI_FarmAnatolia : AI
     private Vector2 GetSafeRetreatPoint()
     {
         const float combatRadius = 10_000f;
+        const float minX = -10000f, maxX = 10000f;
+        const float minY = -10000f, maxY = 10000f;
 
         var anatolians = bot.entityList.allShips
             .Where(e => e.teamname == "Anatolians")
             .ToList();
 
+        // Only include stars within bounds and safe from Anatolians
         var safeSuns = bot.entityList.stars
-            .Where(sun => anatolians.All(e => Vector2.Distance(e.position, sun.position) > combatRadius))
+            .Where(sun =>
+                sun.position.x >= minX && sun.position.x <= maxX &&
+                sun.position.y >= minY && sun.position.y <= maxY &&
+                anatolians.All(e => Vector2.Distance(e.position, sun.position) > combatRadius))
             .ToList();
 
-        var candidates = safeSuns.Any() ? safeSuns : bot.entityList.stars;
+        var candidates = safeSuns.Any()
+            ? safeSuns
+            : bot.entityList.stars
+                .Where(sun =>
+                    sun.position.x >= minX && sun.position.x <= maxX &&
+                    sun.position.y >= minY && sun.position.y <= maxY)
+                .ToList();
 
         var targetStar = candidates
             .OrderBy(s => Vector2.Distance(bot.playerEntity.position, s.position))
@@ -343,7 +391,7 @@ internal class AI_FarmAnatolia : AI
             return targetStar.position + dir * 700f;
         }
 
-        return new Vector2(-14500f, 0f); // fallback point
+        return new Vector2(-14500f, 0f); // fallback point outside normal bounds
     }
 
     private void FlyOut(Vector2 destination)

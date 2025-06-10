@@ -12487,16 +12487,16 @@
         "galaxy": "DG Jantar 2.492C",
         "mobs": [
           {
-            "name": "Nutstorm",
+            "name": "Nutty for Sputty",
             "ship": "Inequanimity",
-            "level": 494,
+            "level": 516,
             "amount": 8
           },
           {
             "name": "Inequalization Missile",
             "ship": "Tiny Nut Missile Hull",
-            "level": 516,
-            "amount": 2
+            "level": 494,
+            "amount": 4
           }
         ]
       },
@@ -14228,7 +14228,7 @@
         "galaxy": "DG Alrami 1.123A",
         "mobs": [
           {
-            "name": "fuzzy truffle",
+            "name": "beast with horns",
             "ship": "Diamond Carrier",
             "level": 326,
             "amount": 4
@@ -14236,8 +14236,8 @@
           {
             "name": "AI Medium Kinetic Missile",
             "ship": "Medium Kinetic Missile Hull",
-            "level": 326,
-            "amount": 2
+            "level": 306,
+            "amount": 4
           }
         ]
       },
@@ -21555,16 +21555,16 @@
         "galaxy": "DG Scheddi 1.546B",
         "mobs": [
           {
-            "name": "S.B. Water",
+            "name": "S.B. Blunight",
             "ship": "Space Blue Gamma",
-            "level": 530,
+            "level": 520,
             "amount": 8
           },
           {
             "name": "Space Blue Alpha Prototype Fighter",
             "ship": "Space Blue Alpha Fighter Hull",
-            "level": 533,
-            "amount": 4
+            "level": 528,
+            "amount": 6
           }
         ]
       },
@@ -27968,7 +27968,19 @@
     "rootGalaxy": "Maxwell's Purchase",
     "depth": 3,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Maxwell's Purchase 3.246",
+        "mobs": [
+          {
+            "name": "Alphorkashae",
+            "ship": "Icepick",
+            "level": 1323,
+            "amount": 4
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Aldridge 8.666",
@@ -28680,8 +28692,81 @@
     "name": "DG Echo 5.316",
     "rootGalaxy": "Echo",
     "depth": 5,
-    "isFullyExplored": false,
-    "levels": []
+    "isFullyExplored": true,
+    "levels": [
+      {
+        "galaxy": "DG Echo 5.316",
+        "mobs": [
+          {
+            "name": "Virulent Lemmy Le Grun",
+            "ship": "Big Green",
+            "level": 950,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Echo 4.316",
+        "mobs": [
+          {
+            "name": "faded scar",
+            "ship": "Prog Rosemaries",
+            "level": 1429,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Echo 3.316",
+        "mobs": [
+          {
+            "name": "Peddle Past",
+            "ship": "Prog Rosemaries",
+            "level": 1410,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Echo 2.316",
+        "mobs": [
+          {
+            "name": "While-U-Wait",
+            "ship": "Roused Slumberchrome",
+            "level": 1023,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Echo 1.316",
+        "mobs": [
+          {
+            "name": "Grimm's Tails",
+            "ship": "Roused Slumberchrome",
+            "level": 1005,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Echo 0.316",
+        "mobs": [
+          {
+            "name": "Your DaYs ArE NuMbErEd",
+            "ship": "Vulture",
+            "level": 1728,
+            "amount": 1
+          },
+          {
+            "name": "SororityComplex",
+            "ship": "Rosemaries",
+            "level": 929,
+            "amount": 5
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Pliant 6.543",
@@ -28701,15 +28786,151 @@
     "name": "DG Trara 11.103",
     "rootGalaxy": "Trara",
     "depth": 11,
-    "isFullyExplored": false,
-    "levels": []
+    "isFullyExplored": true,
+    "levels": [
+      {
+        "galaxy": "DG Trara 11.103",
+        "mobs": [
+          {
+            "name": "Depraved Mean Green",
+            "ship": "Big Green",
+            "level": 981,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Trara 2.103A",
+        "mobs": [
+          {
+            "name": "Parnengamord",
+            "ship": "Icepick",
+            "level": 1320,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Trara 1.103A",
+        "mobs": [
+          {
+            "name": "Bad Carrion Emmission",
+            "ship": "Big Green",
+            "level": 965,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Trara 0.103A",
+        "mobs": [
+          {
+            "name": "Nefarious Forgotten the Lost",
+            "ship": "UnForgone",
+            "level": 1633,
+            "amount": 1
+          },
+          {
+            "name": "Gabriele",
+            "ship": "Shadow Turtle",
+            "level": 445,
+            "amount": 6
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Trara 14.254",
     "rootGalaxy": "Trara",
     "depth": 14,
-    "isFullyExplored": false,
-    "levels": []
+    "isFullyExplored": true,
+    "levels": [
+      {
+        "galaxy": "DG Trara 14.254",
+        "mobs": [
+          {
+            "name": "Poisonous Forgone",
+            "ship": "Forgone",
+            "level": 1123,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Trara 4.254A",
+        "mobs": [
+          {
+            "name": "Chakra",
+            "ship": "Scruple",
+            "level": 1013,
+            "amount": 6
+          },
+          {
+            "name": "AI Medium Armor Piercing Missile",
+            "ship": "Medium Armor Piercing Missile Hull",
+            "level": 1007,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Trara 3.254A",
+        "mobs": [
+          {
+            "name": "Ernie Shackleton",
+            "ship": "Prog Rosemaries",
+            "level": 1423,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Trara 2.254A",
+        "mobs": [
+          {
+            "name": "xoxoxox",
+            "ship": "Prog Rosemaries",
+            "level": 1420,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Trara 1.254A",
+        "mobs": [
+          {
+            "name": "Ambiance",
+            "ship": "Scruple",
+            "level": 1004,
+            "amount": 8
+          },
+          {
+            "name": "AI Medium Armor Piercing Missile",
+            "ship": "Medium Armor Piercing Missile Hull",
+            "level": 1002,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Trara 0.254A",
+        "mobs": [
+          {
+            "name": "I wanna be a cowboy baby",
+            "ship": "Cleft Claw",
+            "level": 1224,
+            "amount": 1
+          },
+          {
+            "name": "de-press-ion",
+            "ship": "Awakened Slumberchrome",
+            "level": 615,
+            "amount": 7
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Hisstorixus 5.102",
@@ -33071,10 +33292,16 @@
         "galaxy": "DG Olson 11.518",
         "mobs": [
           {
-            "name": "Lawsonomy",
+            "name": "The Server Hamster",
             "ship": "Emerald Carrier",
-            "level": 280,
+            "level": 301,
             "amount": 4
+          },
+          {
+            "name": "AI Medium Armor Piercing Missile",
+            "ship": "Medium Armor Piercing Missile Hull",
+            "level": 301,
+            "amount": 2
           }
         ]
       },
@@ -36838,8 +37065,81 @@
     "name": "DG Galileo 5.38",
     "rootGalaxy": "Galileo",
     "depth": 5,
-    "isFullyExplored": false,
-    "levels": []
+    "isFullyExplored": true,
+    "levels": [
+      {
+        "galaxy": "DG Galileo 5.38",
+        "mobs": [
+          {
+            "name": "Loves Milk in Bags",
+            "ship": "Roused Slumberchrome",
+            "level": 1018,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Galileo 4.38",
+        "mobs": [
+          {
+            "name": "Don King Donuts",
+            "ship": "Roused Slumberchrome",
+            "level": 1010,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Galileo 3.38",
+        "mobs": [
+          {
+            "name": "Gluon Gun",
+            "ship": "Prog Rosemaries",
+            "level": 1426,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Galileo 2.38",
+        "mobs": [
+          {
+            "name": "snowcone angel",
+            "ship": "Roused Slumberchrome",
+            "level": 1023,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Galileo 1.38",
+        "mobs": [
+          {
+            "name": "Death-Dealing The Loony Kiwi",
+            "ship": "Bigger Green",
+            "level": 1523,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Galileo 0.38",
+        "mobs": [
+          {
+            "name": "Gibroldoben the Lost",
+            "ship": "Angry Icepick",
+            "level": 1815,
+            "amount": 1
+          },
+          {
+            "name": "lying liar",
+            "ship": "Rosemaries",
+            "level": 932,
+            "amount": 5
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Alcyone 6.692",
@@ -37416,7 +37716,41 @@
     "rootGalaxy": "Dublin",
     "depth": 4,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Dublin 4.500",
+        "mobs": [
+          {
+            "name": "Vert",
+            "ship": "Big Green",
+            "level": 710,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Dublin 3.500",
+        "mobs": [
+          {
+            "name": "CheapTrinket",
+            "ship": "Prog Rosemaries",
+            "level": 1416,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Dublin 2.500",
+        "mobs": [
+          {
+            "name": "Atrocious Vert",
+            "ship": "Big Green",
+            "level": 955,
+            "amount": 8
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Garland 4.673",

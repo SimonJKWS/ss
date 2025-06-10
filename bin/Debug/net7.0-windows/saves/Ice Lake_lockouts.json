@@ -29,6 +29,31 @@
       "lockoutGalaxy": "Brawler Fleet",
       "lockoutStart": 1749253957250,
       "lockoutTime": 536844000
+    },
+    {
+      "lockoutGalaxy": "DG Trara 0.103A",
+      "lockoutStart": 1749578450926,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Trara 11.103",
+      "lockoutStart": 1749578461153,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Trara 0.254A",
+      "lockoutStart": 1749578596841,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Trara 14.254",
+      "lockoutStart": 1749578604954,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Echo 0.316",
+      "lockoutStart": 1749578723304,
+      "lockoutTime": 3600000
     }
   ]
 }

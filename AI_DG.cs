@@ -332,7 +332,7 @@ namespace ssbot_6_cs {
                 }
                 if (!combatAura.isEquipped)
                 {
-                    bot!.SendKey('6');
+                    bot!.inventory.UseItem(combatAura);
                     Thread.Sleep(1000);
                     // If the aura is still not equipped, then UseItem() is toggling it
                     if (!combatAura.isEquipped)

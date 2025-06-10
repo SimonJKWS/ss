@@ -138,7 +138,7 @@
     "id": 32792,
     "name": "New Hanoi",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "Earthforce",
     "dangerFactor": 0.0,
     "isInstance": false,
     "isDungeon": false,
@@ -288,7 +288,7 @@
     "id": 33319,
     "name": "Sol",
     "layer": "EarthForce Space",
-    "ownedBy": "",
+    "ownedBy": "Earthforce",
     "dangerFactor": 0.0,
     "isInstance": false,
     "isDungeon": false,
@@ -608,7 +608,7 @@
     "id": 40835,
     "name": "Free Market",
     "layer": "EarthForce Space",
-    "ownedBy": "Earthforce",
+    "ownedBy": "",
     "dangerFactor": 0.1,
     "isInstance": false,
     "isDungeon": false,
@@ -978,7 +978,7 @@
     "id": 52179,
     "name": "Lyceum",
     "layer": "Serengeti",
-    "ownedBy": "Lyceum",
+    "ownedBy": null,
     "dangerFactor": 0.1,
     "isInstance": false,
     "isDungeon": false,
@@ -2459,7 +2459,7 @@
     "id": 40934,
     "name": "Shadow",
     "layer": "EarthForce Space",
-    "ownedBy": "Earthforce",
+    "ownedBy": "The Lush Shadows",
     "dangerFactor": 0.1,
     "isInstance": false,
     "isDungeon": false,
@@ -4778,7 +4778,7 @@
     "id": 32821,
     "name": "Asellus Primus",
     "layer": "EarthForce Space",
-    "ownedBy": "Garganites",
+    "ownedBy": "",
     "dangerFactor": 0.5,
     "isInstance": false,
     "isDungeon": false,
@@ -19785,7 +19785,7 @@
     "id": 33175,
     "name": "Kabdhilinan",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 1.9,
     "isInstance": false,
     "isDungeon": false,
@@ -24950,7 +24950,7 @@
     "id": 33309,
     "name": "Kalust",
     "layer": "EarthForce Space",
-    "ownedBy": "The Lush Shadows",
+    "ownedBy": "",
     "dangerFactor": 0.2,
     "isInstance": false,
     "isDungeon": false,
@@ -27383,7 +27383,7 @@
     "id": 33086,
     "name": "Bailey",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 1.7,
     "isInstance": false,
     "isDungeon": false,
@@ -28572,7 +28572,7 @@
     "id": 33160,
     "name": "Cliche",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 1.9,
     "isInstance": false,
     "isDungeon": false,
@@ -37063,7 +37063,7 @@
     "id": 33024,
     "name": "Proposition",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 1.4,
     "isInstance": false,
     "isDungeon": false,
@@ -38321,7 +38321,7 @@
     "id": 33074,
     "name": "Yolen",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 2.0,
     "isInstance": false,
     "isDungeon": false,
@@ -49763,7 +49763,7 @@
     "id": 157572,
     "name": "Pamphylia",
     "layer": "Anatolian Expanse",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 2.3,
     "isInstance": false,
     "isDungeon": false,
@@ -50958,7 +50958,7 @@
     "id": 157027,
     "name": "Phyrgia",
     "layer": "Anatolian Expanse",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 2.3,
     "isInstance": false,
     "isDungeon": false,
@@ -51038,7 +51038,7 @@
     "id": 156868,
     "name": "Doris",
     "layer": "Anatolian Expanse",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 2.4,
     "isInstance": false,
     "isDungeon": false,
@@ -70528,7 +70528,7 @@
     "id": 73869,
     "name": "DG Lagtown 6.93",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 1.281405,
     "isInstance": false,
     "isDungeon": true,
@@ -76551,7 +76551,7 @@
     "id": 91865,
     "name": "DG Kini 6.262",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 18.6382,
     "isInstance": false,
     "isDungeon": true,
@@ -80708,7 +80708,7 @@
     "id": 104983,
     "name": "DG Epsilon Lipi 12.376",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 14.924929,
     "isInstance": false,
     "isDungeon": true,
@@ -80916,7 +80916,7 @@
     "id": 85613,
     "name": "DG Microscopium 9.205",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 17.611885,
     "isInstance": false,
     "isDungeon": true,
@@ -82804,27 +82804,39 @@
     ]
   },
   {
-    "id": 0,
+    "id": 90175,
     "name": "DG Maxwell's Purchase 3.246",
     "layer": "EarthForce Space",
-    "ownedBy": "",
-    "dangerFactor": 0.0,
+    "ownedBy": null,
+    "dangerFactor": 21.61965,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Maxwell's Purchase",
+        "leadsTo": "Maxwell's Purchase"
+      },
+      {
+        "name": "Wormhole to DG Maxwell's Purchase 2.246",
+        "leadsTo": "DG Maxwell's Purchase 2.246"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 2,
     "moons": 0,
     "asteroids": 0,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Maxwell's Purchase",
+      "Wormhole to DG Maxwell's Purchase 2.246"
+    ]
   },
   {
     "id": 0,
@@ -83580,16 +83592,25 @@
     ]
   },
   {
-    "id": 0,
+    "id": 97967,
     "name": "DG Echo 5.316",
     "layer": "EarthForce Space",
     "ownedBy": "",
-    "dangerFactor": 0.0,
+    "dangerFactor": 22.733559,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Echo",
+        "leadsTo": "Echo"
+      },
+      {
+        "name": "Wormhole to DG Echo 4.316",
+        "leadsTo": "DG Echo 4.316"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 3,
     "planets": 0,
     "moons": 0,
     "asteroids": 0,
@@ -83597,10 +83618,13 @@
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Echo",
+      "Wormhole to DG Echo 4.316"
+    ]
   },
   {
     "id": 0,
@@ -83649,16 +83673,29 @@
     "wormholeNames": []
   },
   {
-    "id": 0,
+    "id": 74993,
     "name": "DG Trara 11.103",
     "layer": "EarthForce Space",
     "ownedBy": "",
-    "dangerFactor": 0.0,
+    "dangerFactor": 21.79845,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Trara",
+        "leadsTo": "Trara"
+      },
+      {
+        "name": "Wormhole to DG Trara 2.103A",
+        "leadsTo": "DG Trara 2.103A"
+      },
+      {
+        "name": "Wormhole to DG Trara 7.103B",
+        "leadsTo": "DG Trara 7.103B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 2,
     "planets": 0,
     "moons": 0,
     "asteroids": 0,
@@ -83666,33 +83703,54 @@
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Trara",
+      "Wormhole to DG Trara 2.103A",
+      "Wormhole to DG Trara 7.103B"
+    ]
   },
   {
-    "id": 0,
+    "id": 90965,
     "name": "DG Trara 14.254",
     "layer": "EarthForce Space",
     "ownedBy": "",
-    "dangerFactor": 0.0,
+    "dangerFactor": 21.958323,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Trara",
+        "leadsTo": "Trara"
+      },
+      {
+        "name": "Wormhole to DG Trara 4.254A",
+        "leadsTo": "DG Trara 4.254A"
+      },
+      {
+        "name": "Wormhole to DG Trara 8.254B",
+        "leadsTo": "DG Trara 8.254B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 3,
     "moons": 0,
     "asteroids": 0,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Trara",
+      "Wormhole to DG Trara 4.254A",
+      "Wormhole to DG Trara 8.254B"
+    ]
   },
   {
     "id": 0,
@@ -87848,7 +87906,7 @@
     "id": 99276,
     "name": "DG Alula Australis 13.328",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 16.410627,
     "isInstance": false,
     "isDungeon": true,
@@ -88522,7 +88580,7 @@
     "id": 80469,
     "name": "DG Benda 11.158",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 20.778757,
     "isInstance": false,
     "isDungeon": true,
@@ -89442,27 +89500,39 @@
     ]
   },
   {
-    "id": 0,
+    "id": 67362,
     "name": "DG Galileo 5.38",
     "layer": "EarthForce Space",
     "ownedBy": "",
-    "dangerFactor": 0.0,
+    "dangerFactor": 22.954939,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Galileo",
+        "leadsTo": "Galileo"
+      },
+      {
+        "name": "Wormhole to DG Galileo 4.38",
+        "leadsTo": "DG Galileo 4.38"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 2,
     "moons": 0,
     "asteroids": 0,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Galileo",
+      "Wormhole to DG Galileo 4.38"
+    ]
   },
   {
     "id": 0,
@@ -90214,27 +90284,39 @@
     ]
   },
   {
-    "id": 0,
+    "id": 118913,
     "name": "DG Dublin 4.500",
     "layer": "EarthForce Space",
     "ownedBy": "",
-    "dangerFactor": 0.0,
+    "dangerFactor": 22.673513,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Dublin",
+        "leadsTo": "Dublin"
+      },
+      {
+        "name": "Wormhole to DG Dublin 3.500",
+        "leadsTo": "DG Dublin 3.500"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 2,
     "moons": 0,
     "asteroids": 0,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Dublin",
+      "Wormhole to DG Dublin 3.500"
+    ]
   },
   {
     "id": 0,
@@ -99734,7 +99816,7 @@
     "id": 117865,
     "name": "DG Formica 4.491A",
     "layer": "EarthForce Space",
-    "ownedBy": "",
+    "ownedBy": null,
     "dangerFactor": 13.922061,
     "isInstance": false,
     "isDungeon": true,
@@ -99979,7 +100061,7 @@
     "id": 114061,
     "name": "DG Alnitak 7.457",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 13.860319,
     "isInstance": false,
     "isDungeon": true,
@@ -102024,7 +102106,7 @@
     "id": 114109,
     "name": "DG Alnitak 0.457A",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 15.002855,
     "isInstance": false,
     "isDungeon": true,
@@ -105226,7 +105308,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
@@ -106399,7 +106481,7 @@
     "id": 109917,
     "name": "DG Akbal 2.420",
     "layer": "EarthForce Space",
-    "ownedBy": "",
+    "ownedBy": null,
     "dangerFactor": 14.260114,
     "isInstance": false,
     "isDungeon": true,
@@ -110237,7 +110319,7 @@
     "id": 76992,
     "name": "DG Alrami 1.123B",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 16.558449,
     "isInstance": false,
     "isDungeon": true,
@@ -110377,7 +110459,7 @@
     "id": 64633,
     "name": "DG Tomkyns 2.13A",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 20.049732,
     "isInstance": false,
     "isDungeon": true,
@@ -115747,7 +115829,7 @@
     "id": 110579,
     "name": "DG Brujitos 1.427",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 17.347624,
     "isInstance": false,
     "isDungeon": true,
@@ -115887,7 +115969,7 @@
     "id": 73494,
     "name": "DG Kalach 7.90",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 17.981136,
     "isInstance": false,
     "isDungeon": true,
@@ -116977,7 +117059,7 @@
     "id": 80973,
     "name": "DG Bethon 3.162",
     "layer": "EarthForce Space",
-    "ownedBy": "",
+    "ownedBy": null,
     "dangerFactor": 21.18543,
     "isInstance": false,
     "isDungeon": true,
@@ -119957,7 +120039,7 @@
     "id": 69175,
     "name": "DG Melur 1.51",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 21.43963,
     "isInstance": false,
     "isDungeon": true,
@@ -120912,7 +120994,7 @@
     "id": 72627,
     "name": "DG Dislor 2.82B",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 22.813835,
     "isInstance": false,
     "isDungeon": true,
@@ -121227,7 +121309,7 @@
     "id": 79289,
     "name": "DG Clarke 0.145A",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 22.718407,
     "isInstance": false,
     "isDungeon": true,
@@ -121897,7 +121979,7 @@
     "id": 79321,
     "name": "DG Clarke 1.145B",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 22.272947,
     "isInstance": false,
     "isDungeon": true,
@@ -122707,7 +122789,7 @@
     "id": 72822,
     "name": "DG Frank's Furter 0.83C",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 14.317842,
     "isInstance": false,
     "isDungeon": true,
@@ -124602,7 +124684,7 @@
     "id": 67034,
     "name": "DG Boromp 2.34C",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 18.557426,
     "isInstance": false,
     "isDungeon": true,
@@ -125342,7 +125424,7 @@
     "id": 104957,
     "name": "DG Puppis 1.375",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 15.464261,
     "isInstance": false,
     "isDungeon": true,
@@ -130372,7 +130454,7 @@
     "id": 119858,
     "name": "DG Artemis 3.507B",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 23.202627,
     "isInstance": false,
     "isDungeon": true,
@@ -180011,6 +180093,798 @@
     "id": 0,
     "name": "DG Linaweaver 17.1104",
     "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 75003,
+    "name": "DG Trara 2.103A",
+    "layer": "EarthForce Space",
+    "ownedBy": "",
+    "dangerFactor": 22.23442,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Trara 11.103",
+        "leadsTo": "DG Trara 11.103"
+      },
+      {
+        "name": "Wormhole to DG Trara 1.103A",
+        "leadsTo": "DG Trara 1.103A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Trara 11.103",
+      "Wormhole to DG Trara 1.103A"
+    ]
+  },
+  {
+    "id": 0,
+    "name": "DG Trara 7.103B",
+    "layer": "EarthForce Space",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "DG Maxwell's Purchase 2.246",
+    "layer": "EarthForce Space",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 75012,
+    "name": "DG Trara 1.103A",
+    "layer": "EarthForce Space",
+    "ownedBy": "",
+    "dangerFactor": 22.66699,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Trara 2.103A",
+        "leadsTo": "DG Trara 2.103A"
+      },
+      {
+        "name": "Wormhole to DG Trara 0.103A",
+        "leadsTo": "DG Trara 0.103A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Trara 2.103A",
+      "Wormhole to DG Trara 0.103A"
+    ]
+  },
+  {
+    "id": 75023,
+    "name": "DG Trara 0.103A",
+    "layer": "EarthForce Space",
+    "ownedBy": "",
+    "dangerFactor": 23.12033,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Trara 1.103A",
+        "leadsTo": "DG Trara 1.103A"
+      },
+      {
+        "name": "Wormhole to Trara",
+        "leadsTo": "Trara"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Trara 1.103A",
+      "Wormhole to Trara"
+    ]
+  },
+  {
+    "id": 90982,
+    "name": "DG Trara 4.254A",
+    "layer": "EarthForce Space",
+    "ownedBy": "",
+    "dangerFactor": 22.39749,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Trara 14.254",
+        "leadsTo": "DG Trara 14.254"
+      },
+      {
+        "name": "Wormhole to DG Trara 3.254A",
+        "leadsTo": "DG Trara 3.254A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 3,
+    "moons": 1,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 3 enemies remain.",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Trara 14.254",
+      "Wormhole to DG Trara 3.254A"
+    ]
+  },
+  {
+    "id": 0,
+    "name": "DG Trara 8.254B",
+    "layer": "EarthForce Space",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 90995,
+    "name": "DG Trara 3.254A",
+    "layer": "EarthForce Space",
+    "ownedBy": "",
+    "dangerFactor": 22.794102,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Trara 4.254A",
+        "leadsTo": "DG Trara 4.254A"
+      },
+      {
+        "name": "Wormhole to DG Trara 2.254A",
+        "leadsTo": "DG Trara 2.254A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Trara 4.254A",
+      "Wormhole to DG Trara 2.254A"
+    ]
+  },
+  {
+    "id": 91008,
+    "name": "DG Trara 2.254A",
+    "layer": "EarthForce Space",
+    "ownedBy": "",
+    "dangerFactor": 23.249985,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Trara 3.254A",
+        "leadsTo": "DG Trara 3.254A"
+      },
+      {
+        "name": "Wormhole to DG Trara 1.254A",
+        "leadsTo": "DG Trara 1.254A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
+    "moons": 1,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Trara 3.254A",
+      "Wormhole to DG Trara 1.254A"
+    ]
+  },
+  {
+    "id": 91018,
+    "name": "DG Trara 1.254A",
+    "layer": "EarthForce Space",
+    "ownedBy": "",
+    "dangerFactor": 23.714985,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Trara 2.254A",
+        "leadsTo": "DG Trara 2.254A"
+      },
+      {
+        "name": "Wormhole to DG Trara 0.254A",
+        "leadsTo": "DG Trara 0.254A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 2,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Trara 2.254A",
+      "Wormhole to DG Trara 0.254A"
+    ]
+  },
+  {
+    "id": 91034,
+    "name": "DG Trara 0.254A",
+    "layer": "EarthForce Space",
+    "ownedBy": "",
+    "dangerFactor": 24.189283,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Trara 1.254A",
+        "leadsTo": "DG Trara 1.254A"
+      },
+      {
+        "name": "Wormhole to Trara",
+        "leadsTo": "Trara"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 4,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Trara 1.254A",
+      "Wormhole to Trara"
+    ]
+  },
+  {
+    "id": 67372,
+    "name": "DG Galileo 4.38",
+    "layer": "EarthForce Space",
+    "ownedBy": "",
+    "dangerFactor": 23.41272,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Galileo 5.38",
+        "leadsTo": "DG Galileo 5.38"
+      },
+      {
+        "name": "Wormhole to DG Galileo 3.38",
+        "leadsTo": "DG Galileo 3.38"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 4,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Galileo 5.38",
+      "Wormhole to DG Galileo 3.38"
+    ]
+  },
+  {
+    "id": 67389,
+    "name": "DG Galileo 3.38",
+    "layer": "EarthForce Space",
+    "ownedBy": "",
+    "dangerFactor": 23.880974,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Galileo 4.38",
+        "leadsTo": "DG Galileo 4.38"
+      },
+      {
+        "name": "Wormhole to DG Galileo 2.38",
+        "leadsTo": "DG Galileo 2.38"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 3,
+    "moons": 2,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Galileo 4.38",
+      "Wormhole to DG Galileo 2.38"
+    ]
+  },
+  {
+    "id": 67403,
+    "name": "DG Galileo 2.38",
+    "layer": "EarthForce Space",
+    "ownedBy": "",
+    "dangerFactor": 24.303658,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Galileo 3.38",
+        "leadsTo": "DG Galileo 3.38"
+      },
+      {
+        "name": "Wormhole to DG Galileo 1.38",
+        "leadsTo": "DG Galileo 1.38"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Galileo 3.38",
+      "Wormhole to DG Galileo 1.38"
+    ]
+  },
+  {
+    "id": 97977,
+    "name": "DG Echo 4.316",
+    "layer": "EarthForce Space",
+    "ownedBy": "",
+    "dangerFactor": 23.188229,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Echo 5.316",
+        "leadsTo": "DG Echo 5.316"
+      },
+      {
+        "name": "Wormhole to DG Echo 3.316",
+        "leadsTo": "DG Echo 3.316"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Echo 5.316",
+      "Wormhole to DG Echo 3.316"
+    ]
+  },
+  {
+    "id": 67413,
+    "name": "DG Galileo 1.38",
+    "layer": "EarthForce Space",
+    "ownedBy": "",
+    "dangerFactor": 24.78973,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Galileo 2.38",
+        "leadsTo": "DG Galileo 2.38"
+      },
+      {
+        "name": "Wormhole to DG Galileo 0.38",
+        "leadsTo": "DG Galileo 0.38"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 3,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Galileo 2.38",
+      "Wormhole to DG Galileo 0.38"
+    ]
+  },
+  {
+    "id": 97986,
+    "name": "DG Echo 3.316",
+    "layer": "EarthForce Space",
+    "ownedBy": "",
+    "dangerFactor": 23.651995,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Echo 4.316",
+        "leadsTo": "DG Echo 4.316"
+      },
+      {
+        "name": "Wormhole to DG Echo 2.316",
+        "leadsTo": "DG Echo 2.316"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 3,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Echo 4.316",
+      "Wormhole to DG Echo 2.316"
+    ]
+  },
+  {
+    "id": 67426,
+    "name": "DG Galileo 0.38",
+    "layer": "EarthForce Space",
+    "ownedBy": "",
+    "dangerFactor": 25.228365,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Galileo 1.38",
+        "leadsTo": "DG Galileo 1.38"
+      },
+      {
+        "name": "Wormhole to Galileo",
+        "leadsTo": "Galileo"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 3,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Galileo 1.38",
+      "Wormhole to Galileo"
+    ]
+  },
+  {
+    "id": 98002,
+    "name": "DG Echo 2.316",
+    "layer": "EarthForce Space",
+    "ownedBy": "",
+    "dangerFactor": 24.125034,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Echo 3.316",
+        "leadsTo": "DG Echo 3.316"
+      },
+      {
+        "name": "Wormhole to DG Echo 1.316",
+        "leadsTo": "DG Echo 1.316"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Echo 3.316",
+      "Wormhole to DG Echo 1.316"
+    ]
+  },
+  {
+    "id": 98010,
+    "name": "DG Echo 1.316",
+    "layer": "EarthForce Space",
+    "ownedBy": "",
+    "dangerFactor": 24.607534,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Echo 2.316",
+        "leadsTo": "DG Echo 2.316"
+      },
+      {
+        "name": "Wormhole to DG Echo 0.316",
+        "leadsTo": "DG Echo 0.316"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Echo 2.316",
+      "Wormhole to DG Echo 0.316"
+    ]
+  },
+  {
+    "id": 98018,
+    "name": "DG Echo 0.316",
+    "layer": "EarthForce Space",
+    "ownedBy": "",
+    "dangerFactor": 25.099686,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Echo 1.316",
+        "leadsTo": "DG Echo 1.316"
+      },
+      {
+        "name": "Wormhole to Echo",
+        "leadsTo": "Echo"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Echo 1.316",
+      "Wormhole to Echo"
+    ]
+  },
+  {
+    "id": 118928,
+    "name": "DG Dublin 3.500",
+    "layer": "EarthForce Space",
+    "ownedBy": "",
+    "dangerFactor": 23.10585,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Dublin 4.500",
+        "leadsTo": "DG Dublin 4.500"
+      },
+      {
+        "name": "Wormhole to DG Dublin 2.500",
+        "leadsTo": "DG Dublin 2.500"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Dublin 4.500",
+      "Wormhole to DG Dublin 2.500"
+    ]
+  },
+  {
+    "id": 118936,
+    "name": "DG Dublin 2.500",
+    "layer": "EarthForce Space",
+    "ownedBy": "",
+    "dangerFactor": 23.567968,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Dublin 3.500",
+        "leadsTo": "DG Dublin 3.500"
+      },
+      {
+        "name": "Wormhole to DG Dublin 1.500",
+        "leadsTo": "DG Dublin 1.500"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Dublin 3.500",
+      "Wormhole to DG Dublin 1.500"
+    ]
+  },
+  {
+    "id": 0,
+    "name": "DG Dublin 1.500",
+    "layer": "EarthForce Space",
     "ownedBy": "",
     "dangerFactor": 0.0,
     "isInstance": false,

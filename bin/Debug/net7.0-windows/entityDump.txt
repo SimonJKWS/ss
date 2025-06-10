@@ -1,187 +1,240 @@
-===== 3052A470 =====
-Name: Sun (K class)
+===== 387EE6C0 =====
+Name: Sun (G class)
 Team: 
 Type: F7D4
+Debris Type: 19C019C
 Ship: 
-ID: 1B3EE
-Position: (249.3493, -241.62276)
-Distance: 1910.2378
+ID: 1208E
+Position: (432, -17)
+Distance: 2494.8213
 Visible: True
 Tractored: False
 Irradiated: True
-===== 2F320FA0 =====
-Name: Sun (K class)
+===== 387F1648 =====
+Name: Mustardfar
 Team: 
-Type: F7D4
+Type: D69C
+Debris Type: 550055
 Ship: 
-ID: 1B3EF
-Position: (103, -756)
-Distance: 1647.218
+ID: 1208F
+Position: (407.03134, -719.5355)
+Distance: 3127.1409
 Visible: True
 Tractored: False
 Irradiated: True
-===== 2FA0E108 =====
-Name: Sun (K class)
+===== 387EF150 =====
+Name: Astronlingandoland
 Team: 
-Type: F7D4
+Type: D69C
+Debris Type: 1880188
 Ship: 
-ID: 1B3F0
-Position: (169.52002, -291.90112)
-Distance: 1817.8389
+ID: 12090
+Position: (-321.36432, -563.8929)
+Distance: 3372.6138
 Visible: True
 Tractored: False
 Irradiated: True
-===== 2D22B0E0 =====
+===== 387F0128 =====
+Name: New Jersey
+Team: 
+Type: D69C
+Debris Type: 9B009B
+Ship: 
+ID: 12091
+Position: (-235.59445, 1125.5985)
+Distance: 2198.1677
+Visible: True
+Tractored: False
+Irradiated: True
+===== 387F0670 =====
+Name: Lamatro
+Team: 
+Type: D0CC
+Debris Type: 210021
+Ship: 
+ID: 12092
+Position: (-118.3974, 956.0896)
+Distance: 2179.42
+Visible: True
+Tractored: False
+Irradiated: True
+===== E4F16678 =====
 Name: 
 Team: 
 Type: C12C
+Debris Type: 1F401F40
 Ship: 
-ID: 1B3F1
-Position: (-227, -117)
-Distance: 1536.2355
-Visible: True
-Tractored: False
-Irradiated: True
-===== 2E7D0F78 =====
-Name: 
-Team: 
-Type: C12C
-Ship: 
-ID: 1B3F2
+ID: 12093
 Position: (0, 0)
-Distance: 1790.9972
+Distance: 2730.8564
 Visible: True
 Tractored: False
 Irradiated: True
-===== 2F384B00 =====
+===== E4F17008 =====
 Name: 
 Team: 
 Type: C12C
+Debris Type: 4000400
 Ship: 
-ID: 1B3F3
+ID: 12094
 Position: (0, 0)
-Distance: 1790.9972
+Distance: 2730.8564
 Visible: True
 Tractored: False
 Irradiated: True
-===== 2F09B4A0 =====
+===== E4F16B40 =====
 Name: 
 Team: 
 Type: C12C
+Debris Type: 4000400
 Ship: 
-ID: 1B3F4
+ID: 12095
 Position: (0, 0)
-Distance: 1790.9972
+Distance: 2730.8564
 Visible: True
 Tractored: False
 Irradiated: True
-===== 305FC988 =====
+===== 3C98BA10 =====
 Name: Wormhole to Lagtown
 Team: 
 Type: FEB8
+Debris Type: 600060
 Ship: 
-ID: 1B3F8
-Position: (-487, -789)
-Distance: 1057.2117
+ID: 12098
+Position: (823, -352)
+Distance: 2627.746
 Visible: True
 Tractored: False
 Irradiated: True
-===== 305DB168 =====
-Name: Wormhole to DG Lagtown 3.435
+===== 3C98BE98 =====
+Name: Wormhole to DG Lagtown 5.93
 Team: 
 Type: FEB8
+Debris Type: 300030
 Ship: 
-ID: 1B402
-Position: (-1032, -654)
-Distance: 570.38
+ID: 120A4
+Position: (731, 425)
+Distance: 1961.9991
 Visible: True
 Tractored: False
 Irradiated: True
-===== 30801020 =====
-Name: Zen Ten Ten
-Team: DX434
+===== 3C9810D8 =====
+Name: 
+Team: 
+Type: C124
+Debris Type: 0
+Ship: 
+ID: 120A5
+Position: (776, 492)
+Distance: 1881.4357
+Visible: True
+Tractored: False
+Irradiated: True
+===== 17977870 =====
+Name: Corpse
+Team: DX92
 Type: F6F8
-Ship: Mini Volcom
-ID: 4CE7A30
-Position: (-1193.5945, -70.58416)
-Distance: 916.93176
+Debris Type: 230023
+Ship: Tear
+ID: C0B5CB
+Position: (240.7366, -34.430096)
+Distance: 2613.578
 Visible: True
 Tractored: False
 Irradiated: False
-===== 3080DA70 =====
-Name: Weirdplanet
-Team: DX434
+===== 17974648 =====
+Name: Hit Scorpion
+Team: DX92
 Type: F6F8
-Ship: Mini Volcom
-ID: 4CF5D45
-Position: (262.30743, -271.95215)
-Distance: 1911.8418
+Debris Type: 230023
+Ship: Tear
+ID: C0B5CD
+Position: (-102.25518, 892.3376)
+Distance: 2200.549
 Visible: True
 Tractored: False
 Irradiated: False
-===== 2FAF14B8 =====
+===== 17975050 =====
+Name: HahahaLOL HAHA
+Team: DX92
+Type: F6F8
+Debris Type: 230023
+Ship: Tear
+ID: C0B5CF
+Position: (555.42145, -734.00134)
+Distance: 3080.8218
+Visible: True
+Tractored: False
+Irradiated: False
+===== 17978278 =====
+Name: Ph4rt
+Team: DX92
+Type: F6F8
+Debris Type: 230023
+Ship: Tear
+ID: C0B5D1
+Position: (-99.225655, -87.74364)
+Distance: 2861.6582
+Visible: True
+Tractored: False
+Irradiated: False
+===== 17975A58 =====
+Name: Mad Caps
+Team: DX92
+Type: F6F8
+Debris Type: 230023
+Ship: Tear
+ID: C0B5D3
+Position: (734.9369, -660.91956)
+Distance: 2948.1985
+Visible: True
+Tractored: False
+Irradiated: False
+===== 17976E68 =====
+Name: Corpse
+Team: DX92
+Type: F6F8
+Debris Type: 230023
+Ship: Tear
+ID: C0B5D5
+Position: (-432.6728, 1042.3333)
+Distance: 2411.6726
+Visible: True
+Tractored: False
+Irradiated: False
+===== E4F15358 =====
 Name: 
 Team: 
 Type: BE44
+Debris Type: 1440144
 Ship: 
-ID: 4D059D7
-Position: (-1535.9109, -921.2212)
+ID: 4C985B8
+Position: (1727.1715, 2115.2908)
 Distance: 0
 Visible: True
 Tractored: False
 Irradiated: True
-===== 3087E898 =====
-Name: Gentle Reader
-Team: DX434
-Type: F6F8
-Ship: Mini Volcom
-ID: 4DAE124
-Position: (124.28595, -164.3038)
-Distance: 1824.6033
+===== 3C98A368 =====
+Name: 
+Team: 
+Type: BB44
+Debris Type: 160016
+Ship: 
+ID: 4B44D19
+Position: (1337.7542, 2080.6465)
+Distance: 390.95538
 Visible: True
 Tractored: False
-Irradiated: False
-===== 30AB8FA8 =====
-Name: sunburnt
-Team: DX434
-Type: F6F8
-Ship: Mini Volcom
-ID: 4DC5845
-Position: (500.03265, -333.57156)
-Distance: 2119.0562
+Irradiated: True
+===== 3C989EE0 =====
+Name: 
+Team: 
+Type: BB44
+Debris Type: 1F001F
+Ship: 
+ID: 4C990C3
+Position: (1520.667, 2053.013)
+Distance: 215.69109
 Visible: True
 Tractored: False
-Irradiated: False
-===== 30AC33F8 =====
-Name: M*A*S*Hing U
-Team: DX434
-Type: F6F8
-Ship: Mini Volcom
-ID: 4DE9D38
-Position: (1346.308, -710.64233)
-Distance: 2889.9011
-Visible: True
-Tractored: False
-Irradiated: False
-===== 30AD0440 =====
-Name: duhsuji
-Team: DX434
-Type: F6F8
-Ship: Mini Volcom
-ID: 4E54CC6
-Position: (212.17581, -336.4623)
-Distance: 1843.2987
-Visible: True
-Tractored: False
-Irradiated: False
-===== 309C5250 =====
-Name: waltzing ma~
-Team: DX434
-Type: F6F8
-Ship: Mini Volcom
-ID: 4E9619A
-Position: (1547.7489, -1903.3008)
-Distance: 3236.269
-Visible: True
-Tractored: False
-Irradiated: False
+Irradiated: True

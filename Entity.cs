@@ -4,9 +4,11 @@ using System.Drawing;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using static ssbot_6_cs.Entity;
 
 namespace ssbot_6_cs {
-    internal class Entity {
+    internal class Entity
+    {
         public static class EntityTypes
         {
             public const ushort ship = 0xF6F8;
@@ -22,11 +24,19 @@ namespace ssbot_6_cs {
             public const ushort playerbase = 0xFB54;
             public const ushort aibase = 0xE558;
         }
+        public static class DebrisTypes
+        {
+            public const uint cubeDebris = 0x001F001F;
+            public const uint wasteDebris = 0x00160016;
+            public const uint bindoDebris = 0x00280028;
+        }
+
         public bool isValid;
         public nint baseAddress;
         public string? name;
         public string? teamname;
         public ushort type;
+        public uint debrisType;
         public uint id;
         public string? shipname;
         public string? shiptype;
@@ -79,8 +89,10 @@ namespace ssbot_6_cs {
             byte[] buffer = new byte[0x2000];
 
             memory.ReadMemoryChunk(entityAddress, ref buffer, out var bytesRead);
-            if(bytesRead == 0) {
+            if(bytesRead == 0)
+            {
                 type = (ushort)memory.Read<short>(entityAddress + Memory.Offsets.entity_type);
+                debrisType = (uint)memory.Read<uint>(entityAddress + Memory.Offsets.entity_debrisType);
                 id = memory.Read<uint>(entityAddress + Memory.Offsets.entity_id);
                 name = memory.ReadString(entityAddress + Memory.Offsets.entity_name);
                 if(type == EntityTypes.ship || type == EntityTypes.drone || type == EntityTypes.playerbase || type == EntityTypes.aibase) {
@@ -137,6 +149,7 @@ namespace ssbot_6_cs {
             }
 
             type = (ushort)BitConverter.ToInt16(buffer, Memory.Offsets.entity_type);
+            debrisType = (uint)BitConverter.ToInt32(buffer, Memory.Offsets.entity_debrisType);
             id = BitConverter.ToUInt32(buffer, Memory.Offsets.entity_id);
             name = memory.ReadString(entityAddress + Memory.Offsets.entity_name);
 
@@ -575,6 +588,7 @@ namespace ssbot_6_cs {
                 $"Name: {entity.name}\n" +
                 $"Team: {entity.teamname}\n" +
                 $"Type: {entity.type:X}\n" +
+                $"Debris Type: {entity.debrisType:X}\n" +
                 $"Ship: {entity.shipname:X}\n" +
                 $"ID: {entity.id:X}\n" +
                 $"Position: {entity.position}\n" +

@@ -893,12 +893,12 @@ namespace ssbot_6_cs
             var SDTrack = bot.inventory.GetItem(Program.SDTracker);
             var SDTweak = bot.inventory.GetItem(Program.SDTweak);
             var SDDevice = bot.inventory.GetItem(Program.SDDevice);
-            if (dist < wRange * 1.05)
+            if (dist < wRange)
             {
-                bot.Shoot(dist < wRange * 1.05);
+                bot.Shoot(dist < wRange);
                 bot.inventory.UseItem(SDTweak);
                 bot.inventory.UseItem(SDTrack);
-                if (bot.playerEntity.energyPercent < 0.3f && SDDevice.charge > 0.25)
+                if (bot.playerEntity.energyPercent < 0.5f && SDDevice.charge > 0.3)
                 {
                     bot.inventory.UseItem(SDDevice);
                     bot.SendKey('6');

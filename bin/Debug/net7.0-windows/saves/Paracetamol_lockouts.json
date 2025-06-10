@@ -29,6 +29,16 @@
       "lockoutGalaxy": "Brawler Fleet",
       "lockoutStart": 1749253957225,
       "lockoutTime": 536844000
+    },
+    {
+      "lockoutGalaxy": "DG Maxwell's Purchase 3.246",
+      "lockoutStart": 1749578554119,
+      "lockoutTime": 3600000000
+    },
+    {
+      "lockoutGalaxy": "DG Galileo 0.38",
+      "lockoutStart": 1749578672564,
+      "lockoutTime": 3600000
     }
   ]
 }
