@@ -34,7 +34,18 @@ namespace ssbot_6_cs
             { Keys.F10, CommandStopShipsInSameGalAsLeader },
             { Keys.F11, CommandGetToLeadersGal },
             { Keys.F12, CommandSetLeader },
-            //{ Keys.B, CommandHopForward }
+            // Toggle Fire‐At‐Will on 'B'
+            { Keys.B, () => {
+                // 1) flip the flag…
+                AI_Assist.fireAtWill = !AI_Assist.fireAtWill;
+                // 2) update the button color on your BotWindow form:
+                BotWindow.instance?.Invoke(new Action(() =>
+                BotWindow.instance.FireAtWillButton.BackColor
+                  = AI_Assist.fireAtWill
+                    ? Color.DarkGreen
+                    : Color.FromArgb(80,80,80)
+                ));
+            } },
         };
 
         // List of command entries for UI display.
@@ -71,14 +82,12 @@ namespace ssbot_6_cs
                     if (bot.currentLocation != leader.currentLocation) continue;
                     if (bot.ai is AI_Assist)
                     {
+                        
                         bot.Unstop();
                         bot.Autopilot(leader.playerEntity.position);
+                        if (bot.playerEntity.speed == 0) bot.Autopilot(leader.playerEntity.position);
                     }
-                    if (bot.playerEntity.name == "Curse") {
-                        var SpeedBoost = bot.inventory.GetItem(Program.ShellSpeedBoost);
-                        if (SpeedBoost != null && SpeedBoost.isEquipped)
-                            bot.inventory.UseItem(SpeedBoost);
-                    }
+                    
                 }
 
             }
@@ -107,20 +116,26 @@ namespace ssbot_6_cs
                     if (bot.currentLocation != leader.currentLocation) continue;
                     if (bot.ai is AI_Assist)
                     {
+
                         bot.Unstop();
                         float initialDistance = bot.playerEntity.Distance(leadersTarget.position);
                         bot.Autopilot(leadersTarget.position);
+
                     }
-                    if (bot.playerEntity.name == "Curse")
-                    {
-                        var SpeedBoost = bot.inventory.GetItem(Program.ShellSpeedBoost);
-                        if (SpeedBoost != null && SpeedBoost.isEquipped)
-                            bot.inventory.UseItem(SpeedBoost);
-                    }
+
                 }
             }
             //Program.LogSpecial("F2: Autopilot to leader's target executed.");
         }
+
+        /*
+         if (bot.playerEntity.name == "Curse")
+                        {
+                            var SpeedBoost = bot.inventory.GetItem(Program.ShellSpeedBoost);
+                            if (SpeedBoost != null && SpeedBoost.isEquipped)
+                                bot.inventory.UseItem(SpeedBoost);
+                        }
+        */
 
         private static void CommandSetPriorityTarget()
         {
@@ -308,7 +323,7 @@ namespace ssbot_6_cs
                     }
                 }
             }
-            float rowGunner = 550f, rowFC = 900f, rowDPS = 1000f, rowEngineer = 1300f, rowOthers = 2000f, rowHealer = 1300f;
+            float rowGunner = 350f, rowFC = 900f, rowDPS = 1000f, rowEngineer = 1300f, rowOthers = 2000f, rowHealer = 1300f;
             Vector2 baseGunner = GetFormationBase(leaderPos, rowGunner, leaderRotation);
             Vector2 baseFC = GetFormationBase(leaderPos, rowFC, leaderRotation);
             Vector2 baseDPS = GetFormationBase(leaderPos, rowDPS, leaderRotation);
@@ -408,15 +423,10 @@ namespace ssbot_6_cs
                     if (bot == leader) continue;
                     if (!(bot.ai is AI_Assist assistAI)) continue;
                     bot.forceMoveToGalaxy = leaderGalaxy;
-                    if (bot.playerEntity.name == "Curse")
-                    {
-                        var SpeedBoost = bot.inventory.GetItem(Program.ShellSpeedBoost);
-                        if (SpeedBoost != null && SpeedBoost.isEquipped)
-                            bot.inventory.UseItem(SpeedBoost);
-                    }
+                   
                 }
             }
-            Program.LogSpecial("F11: Command to move to leader's galaxy executed.");
+            //Program.LogSpecial("F11: Command to move to leader's galaxy executed.");
         }
 
         private static void CommandSetLeader()
@@ -620,7 +630,7 @@ namespace ssbot_6_cs
                     }
                 }
             }
-            Program.LogSpecial("Travel aura command executed for all Gunners and FCs.");
+            //Program.LogSpecial("Travel aura command executed for all Gunners and FCs.");
         }
 
         public static void CommandCombatAuras()
@@ -645,7 +655,7 @@ namespace ssbot_6_cs
                     }
                 }
             }
-            Program.LogSpecial("Combat Auras command executed: Gunner travel auras disabled; FC DPE auras enabled.");
+            //Program.LogSpecial("Combat Auras command executed: Gunner travel auras disabled; FC DPE auras enabled.");
         }
 
         public static bool FCAmplifierLoopEnabled = false;

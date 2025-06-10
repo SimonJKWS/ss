@@ -212,6 +212,7 @@ namespace ssbot_6_cs {
         private static string outputLog = "";
         private static string updatedLog = "";
         private static string currentItem = "";
+        private static string scrapLog = "";
         private static SSGuiElement? blackBoxText;
         private static bool mtx;
         private static string lastAction = "";
@@ -324,7 +325,8 @@ namespace ssbot_6_cs {
             ExtractMCData(blackBoxText.text, out var buyData, out var sellData);
             var scrapValue = ExtractScrapValue(blackBoxText.text);
             long minimumPrice = scrapValue;
-            if(sellData.Count > 0) minimumPrice = (long)(sellData[0].price * 1.1f);
+            scrapLog += $"{currentItem},{scrapValue}\n";
+            if (sellData.Count > 0) minimumPrice = (long)(sellData[0].price * 1.1f);
 
             // If there's no buy data, continue because can't find price
             if(buyData.Count == 0) {
@@ -386,6 +388,7 @@ namespace ssbot_6_cs {
             }
             File.WriteAllText("MCDataExtractor\\_output_changes.txt", updatedLog);
             File.WriteAllText("MCDataExtractor\\_output_export.txt", exportString);
+            File.WriteAllText("MCDataExtractor\\_output_scrap_values.txt", scrapLog);
         }
     }
 }

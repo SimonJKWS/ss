@@ -82,9 +82,23 @@ namespace ssbot_6_cs {
         public static readonly string[] HPSDrones = new string[] { "Red Medic", "Twisted Extensive Charge Drone", "Samgrahaka Bhisajvar", "Heavy Kidd Drone", "Celestial Siege Drone" };
         public static readonly string[] RangerDevice = new string[] { "Ranger Quick Scope" };
 
+        // GUNNER
         public static readonly string[] GunnerDB = new string[] { "Gunner Targeting Computer" };
-        public static readonly string[] GunnerTweaks = new string[] { "Fallen Shelling Focus" };
+        public static readonly string[] GunnerTweaks = new string[] { "Fallen Shelling Focus", "Ruined Shujaa Cannon" };
 
+        //SD
+        public static readonly string[] SDTracker = new string[] { "Speed Demon Target Tracker" };
+        public static readonly string[] SDTweak = new string[] { "Fallen Shelling Focus" };
+        public static readonly string[] SDDevice = new string[] { "Speed Demon Overdrive Device" };
+
+        // JY TWEAKS
+        public static readonly string[] JYTweaks = new string[] { "Junkyard Defensive Aggression Pill", "Junkyard Quickened Abilities Pill", "Junkyard Regenerative Powershot Pill", "Junkyard Marksman's Aim Pill", "Nightfury's Burst" };
+
+        public static readonly string[] BlockerDevices = new string[] { "Advanced Blockade" };
+
+        // WARP DEVICES
+        public static readonly string[] WarperDevices = new string[] { "Peacekeeper's Displacer", "Fallen Rapid Relocator"};
+        public static readonly string[] WarperDevices2 = new string[] { "Hyperdrive Propulsion Systems 1000", "Hyperdrive Propulsion Systems 5000", "Peacekeeper's Displacer" };
         // SHM RELATED
         public static readonly string[] MatriachHPS = new string[] { "Matriarchal Overwhelming Fury", "Large Field Hospital" };
 
@@ -94,7 +108,7 @@ namespace ssbot_6_cs {
         public static readonly string[] PromEnergyBanks = new string[] { "HBT-900 Energy", "Celestial Stellar Battery" };
         // Prospecting (Temp: ,"Perilous Space", "Kalthi Depths", "Subspace Dimension"
         public static readonly string[] ProspectableLayers = new string[] { 
-            "EarthForce Space", "Wild Space", "Kalthi Depths" //"Perilous Space"
+            "EarthForce Space", "Wild Space", //"Kalthi Depths" //"Perilous Space"
         };
 
         public static readonly string[] SystemScanners = new string[] { "EDVAC Intensive Prospecting Scanner", "Test Prospect Scanner" };
@@ -108,7 +122,7 @@ namespace ssbot_6_cs {
         // Bases
         public static readonly string[] PlanetScanners = new string[] { "Armada Planet Scanner" };
         // Base
-        public static string homeGalaxy = "Alamak"; //  "Lychee" "Suyoto"
+        public static string homeGalaxy = "Lewis"; //  "Lychee" "Suyoto"
         public static string dumpBase = "Dump";
         public static string team = "Trawlers";     // "Eminence Front"  "Trawlers"
         public static string homeAIBase = "Zoimer";     //AI Base in HomeGalaxy (Where ships are docked)
@@ -118,6 +132,27 @@ namespace ssbot_6_cs {
         public static string teamEF = "Eminence Front";
         public static string homeAIBaseEF = "Lindres";
 
+        public static readonly string[] AnatolianGalaxies = new[]
+        {
+            "Thrace",
+            "Aeolis",
+            "Galatia",
+            "Caria",
+            "Phyrgia",
+            "Ionia",
+            "Pisidia",
+            "Troad",
+            "Pamphylia",
+            "Lydia",
+            "Pontus",
+            "Cilicia",
+            "Doris",
+            "Paphlagonia",
+            "Lycaonia",
+            "Bithynia",
+            "Mysia",
+            "Lycia"
+        };
 
         public static List<string> forbiddenSystems = new();
         public static List<string> bossSystems = new();

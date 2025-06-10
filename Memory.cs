@@ -67,7 +67,7 @@ namespace ssbot_6_cs {
         public MemoryAddress hotkey0itemID1 = new(0x008D893C, new List<int> { 0x4, 0x0, 0x8, 0x0, 0x1C }, 0x0);
         public MemoryAddress hotkey0itemID2 = new(0x008D893C, new List<int> { 0x4, 0x0, 0x8, 0x0, 0x18 }, 0x0);
         public MemoryAddress input_spacebar = new(0x883440, 0x0);
-        public MemoryAddress input_shipStopped = new(0x95D7D1, 0x0);
+        public MemoryAddress input_shipStopped = new(0x883458, 0x0);
         public MemoryAddress loginInput = new(0x00883234, new List<int> { 0x40, 0x0, 0x0, 0x4, 0x1C, 0x1CC }, 0x0);
         // == Chat ==
         public MemoryAddress chatMessageListBegin = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x8, 0xC, 0, 0x570, 0x10 }, 0);
@@ -135,7 +135,6 @@ namespace ssbot_6_cs {
             public const int entity_speedMax = 0x948;
             public const int entity_acceleration = 0x970;
             public const int entity_turning = 0x968;
-
             public const int entity_posxStored = 0x68;
             public const int entity_posyStored = 0x70;
             public const int entity_posxStored2 = 0x360;
@@ -148,6 +147,14 @@ namespace ssbot_6_cs {
             public const int entity_isTractored = 0x198;
             public const int entity_isCloaked = 0x5C0;
             public const int entity_stasisType = 0x4F3;
+
+
+            public const int entity_vision = 0x5B0;
+            public const int entity_detection = 0x5B8;
+
+
+
+
 
             public const int entity_inventory = 0x460;
             public const int entity_size = 0x31A;

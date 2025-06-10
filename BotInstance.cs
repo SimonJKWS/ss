@@ -218,7 +218,7 @@ namespace ssbot_6_cs {
 
                 if (thread != null && thread.ThreadState == System.Threading.ThreadState.Unstarted)
                     thread.Start();
-                
+
                 // AOB PATCH FOR CLIENT FOCUS
                 var addr3 = memory.AoBScan("39 05 ?? ?? ?? ?? 0F 94 05");
                 if (addr3 != 0)
@@ -226,7 +226,19 @@ namespace ssbot_6_cs {
                     {
                         memory.Write<byte>(0x90, addr3 + i);
                     }
+                nint addrNative = memory.AoBScan("C3 C7 05 ?? ?? ?? ?? 02 00 00 00");
+                if (addrNative != 0)
+                {
+                    // cast once up‐front
+                    int addr = (int)addrNative;
 
+                    // start 1 byte past C3 (at the C7) and NOP 10 bytes
+                    int start = addr + 1;
+                    for (int i = 0; i < 10; i++)
+                    {
+                        memory.Write<byte>(0x90, start + i);
+                    }
+                }
                 memory.Write<byte>(1, memory.clientFocused);
                 byte clientFocusedValue = memory.Read<byte>(memory.clientFocused); // Verify the clientFocused value
                 if (clientFocusedValue == 1)
@@ -237,32 +249,12 @@ namespace ssbot_6_cs {
                 {
                     Program.Log($"Failed to set clientFocused, found {clientFocusedValue} instead.");
                 }
-                
-                //PatchTeleportDesyncAndRotation();
-
             }
             catch (System.Exception e)
             {
                 LogError($"Error in Attach: {e.Message}");
             }
         }
-
-        // CODE FOR ClientFocus 
-        /*
-        var addr = memory.AoBScan("0F 94 05 ?? ?? ?? ?? 80 3D");
-        if (addr != 0)
-            for (int i = 0; i < 7; i++)
-            {
-                memory.Write<byte>(0x90, addr + i); 
-            }
-        var addr2 = memory.AoBScan("0F 94 05 ?? ?? ?? ?? 0F 84");
-        if (addr2 != 0)
-            for (int i = 0; i < 7; i++)
-            {
-                memory.Write<byte>(0x90, addr2 + i);
-            }
-        */
-
 
         public void UpdateWindowText() {
             SetWindowText(hWindow, name);
@@ -694,7 +686,12 @@ namespace ssbot_6_cs {
         // Modify TryUseSpeedUp to set the flag appropriately.
         public bool isUsingSpeedUp = false;
 
-        public async Task TryUseSpeedUp(Vector2 target, float maxTorchDist = 50)
+        /*
+         * This method attempts to use a speed-up mechanism (like torches or warp devices) based on the distance to a target.
+         * It checks if the player is far enough from the target and if the player is moving fast enough to warrant using speed-ups.
+         * If conditions are met, it uses the appropriate item from the inventory.
+
+        public async void TryUseSpeedUp(Vector2 target, float maxTorchDist = 200)
         {
             if (maxTorchDist == 0) maxTorchDist = playerEntity.size;
             var dist = playerEntity.Distance(target);
@@ -703,15 +700,40 @@ namespace ssbot_6_cs {
 
             var direction = (target - playerEntity.position).normalized;
             var forwardDot = Vector2.Dot(forward, direction);
-            var velocityDot = (!useVelocity) ? 1 : Vector2.Dot(direction, playerEntity.velocity.normalized);
-
             bool useTorches = false;
+            var velocityDot = (!useVelocity) ? 1 : Vector2.Dot(direction, playerEntity.velocity.normalized);
+            // If very far from wormhole, use OBA
+            if (dist > 1500)
+            {
+                if (forwardDot > 0.9f 
+                    && velocityDot > 0.99f
+                    && ai is AI_Assist
+                    && AI_Assist.useWarpers)
+                {
+                    var item = inventory.GetItem(Program.WarperDevices);
+                    var item2 = inventory.GetItem(Program.WarperDevices2);
+                    if (item != null) inventory.UseItem(item);
+                    if (item2 != null) inventory.UseItem(item2);
+                }
+            }
+            if (dist > 1100)
+            {
+                if (forwardDot > 0.9f
+                    && velocityDot > 0.99f
+                    && ai is AI_Assist
+                    && AI_Assist.useWarpers)
+                {
+                    
+                    var item2 = inventory.GetItem(Program.WarperDevices2);
+                    if (item2 != null) inventory.UseItem(item2);
+                }
+            }
+            // If far from wormhole, use radish torches
             if (!weaponUsedThisFrame && dist > maxTorchDist && playerEntity.energyPercent > 0.5f)
             {
                 var aboveMaxSpeed = playerEntity.speed > (playerEntity.speedMax*0.85f);
                 if (!aboveMaxSpeed && forwardDot > 0f)
                     useTorches = true;
-
                 if (useTorches)
                 {
                     // Set the flag indicating that torches (speed-up) are being used.
@@ -749,7 +771,45 @@ namespace ssbot_6_cs {
                 isUsingSpeedUp = false;
             }
         }
+        */
+        public async void TryUseSpeedUp(Vector2 target, float maxTorchDist = 200)
+        {
+            if (maxTorchDist == 0) maxTorchDist = playerEntity.size;
+            var dist = playerEntity.Distance(target);
+            bool useVelocity = playerEntity.velocity.magnitude > 10f;
+            Vector2 forward = playerEntity.Forward();
 
+            var direction = (target - playerEntity.position).normalized;
+            var forwardDot = Vector2.Dot(forward, direction);
+            bool useTorches = false;
+            var velocityDot = (!useVelocity) ? 1 : Vector2.Dot(direction, playerEntity.velocity.normalized);
+            // If very far from wormhole, use OBA
+            if (dist > 1500)
+            {
+                if (forwardDot > 0.9f
+                    && velocityDot > 0.99f
+                    && ai is AI_Assist
+                    && AI_Assist.useWarpers)
+                {
+                    var item = inventory.GetItem(Program.WarperDevices);
+                    var item2 = inventory.GetItem(Program.WarperDevices2);
+                    if (item != null) inventory.UseItem(item);
+                    if (item2 != null) inventory.UseItem(item2);
+                }
+            }
+            if (dist > 1100)
+            {
+                if (forwardDot > 0.9f
+                    && velocityDot > 0.99f
+                    && ai is AI_Assist
+                    && AI_Assist.useWarpers)
+                {
+
+                    var item2 = inventory.GetItem(Program.WarperDevices2);
+                    if (item2 != null) inventory.UseItem(item2);
+                }
+            }
+        }
 
         public void TryUseSpeedUp(Entity target) => TryUseSpeedUp(target.position);
 
@@ -759,7 +819,7 @@ namespace ssbot_6_cs {
             // If path is completed or invalid, or the length is 0, or next node is null, return true
             if(currentPath.isCompleted || !currentPath.isValid || currentPath.Length() == 0 || currentPath.GetNextNode() == null) {
                 LogAction("Path invalid");
-                ai.CancelCurrentTarget();
+                if (ai is AI_DG) ai.CancelCurrentTarget(); // LINE OUT WHEN NOT USING AI_DG
                 return true;
             }
 
@@ -806,7 +866,7 @@ namespace ssbot_6_cs {
                 else Unstop();
                 return false;
             }            
-            //TryUseSpeedUp(wormhole);
+            TryUseSpeedUp(wormhole);
             WarpThrough(wormhole);
 
             return false;
@@ -931,56 +991,24 @@ namespace ssbot_6_cs {
         }
         public void StopShip() {
             isShipStopped = true;
+            memory.Write<bool>(true, memory.input_shipStopped.finalAddress);
             PostMessage(hWindow, WM_KEYDOWN, 0x53, 0);
         }
-        public void Unstop() {
-            isShipStopped = false;
+        public async void Unstop() {
+            
             memory.Write<bool>(false, memory.input_shipStopped.finalAddress);
-            if (playerEntity.speed < 1)
+            if (playerEntity.speed <= 0.002)
             {
+                //SendKeyWithAlt('S');
+                PostMessage(hWindow, WM_KEYUP, 0x53, 0);
                 PostMessage(hWindow, WM_KEYDOWN, 0x53, 0);
                 PostMessage(hWindow, WM_KEYUP, 0x53, 0);
+                await SendKey((char)Keys.S);
+                //SendKey((char)Keys.S); SendKey((char)Keys.S);
             }
+            isShipStopped = false;
         }
-        public async Task TryReclaimShipViaGui()
-        {
-            try
-            {
-                bool ReclaimDialogOpen = memory.Read<bool>(memory.ReclaimDialogToggle.finalAddress);
-               
-                if (!ReclaimDialogOpen)
-                {
-                    memory.Write(true, memory.ReclaimDialogToggle);
-                    
-                }
 
-                var overlay = SSGuiElement.FindByName(memory, "upperOverlayLayer", 1, true);
-                if (overlay == null)
-                {
-                    LogError("Could not find 'upperOverlayLayer'.");
-                    return;
-                }
-
-                overlay.GetChildren(memory);
-                var reclaimDialog = overlay.FindChildByName(memory, "genericListDialog", 2);
-                if (reclaimDialog == null)
-                {
-                    LogError("Could not find 'genericListDialog' inside overlay.");
-                    return;
-                }
-
-                reclaimDialog.GetChildren(memory);
-                var reclaimButton = reclaimDialog.FindChildByName(memory, "genericListButton2", 3);
-
-                SSGuiElement.Click(reclaimButton, this);
-                LogAction("Clicked 'Reclaim ship here' button.");
-                await Task.Delay(2000); 
-            }
-            catch (Exception ex)
-            {
-                LogError($"Error in TryReclaimShipViaGui: {ex.Message}");
-            }
-        }
         private bool mtxShoot;
         private float shootCooldown;
 
@@ -1029,38 +1057,37 @@ namespace ssbot_6_cs {
         }
         private Vector2 currentTarget;
         private Vector2 lastAutopilotTarget;  // New field to store the active target for the current autopilot command.
-        private const float targetThreshold = 5f; // Define how close is "close enough"
 
         public bool IsAutopilotOn()
         {
             return memory.Read<byte>(memory.autopilotOn) != 0;
         }
-
         public void Autopilot(bool state)
         {
+            memory.Write<bool>(state, memory.autopilotOn.finalAddress);
             Unstop();
             ReleaseRotation();
-            memory.Write<bool>(state, memory.autopilotOn.finalAddress);
         }
-
         public void Autopilot(Vector2 position)
         {
             // Store the target into both variables.
             currentTarget = position;
             lastAutopilotTarget = position; // This preserves the target for the current autopilot command.
+            
             memory.Write<int>((int)position.x, memory.autopilotPosX.finalAddress);
             memory.Write<int>((int)position.y, memory.autopilotPosY.finalAddress);
             Autopilot(true);
 
             var direction = (position - playerEntity.position).normalized;
             var dot = Vector2.Dot(direction, playerEntity.velocity.normalized);
-            if (playerEntity.speed > playerEntity.speedMax)
-            {
+            
+                if (playerEntity.speed > playerEntity.speedMax + 10)
+                {
                 if (dot <= 0)
                     StopShip();
                 else
                     Unstop();
-            }
+                }
         }
 
         public void AutopilotOff()
@@ -1081,10 +1108,11 @@ namespace ssbot_6_cs {
             }
 
             float distance = Vector2.Distance(playerEntity.position, lastAutopilotTarget);
-            if (distance <= targetThreshold)
+            if (distance <= 30f)
             {
                 AutopilotOff(); // This call now clears the flag.
             }
+            TryUseSpeedUp(lastAutopilotTarget);
         }
 
         public void Autopilot(ref Entity entity)
@@ -1105,7 +1133,8 @@ namespace ssbot_6_cs {
             PostMessage(hWindow, WM_KEYUP, 0x53, 0);
         }
         private bool mtxRotateTowards;
-        public async void RotateTowards(Vector2 position) {
+        public async void RotateTowards(Vector2 position) 
+        {
             if(mtxRotateTowards) return;
             mtxRotateTowards = true;
             float targetAngle = (float)(AngleTo(position) + Math.PI);
@@ -1266,23 +1295,14 @@ namespace ssbot_6_cs {
                 return;
             }
 
-            //if (currentLocation.name == "Free Market") return; // Annoying asf buff shit
-            if (Program.time < lastSpeedHackUpdate + 250) return; // Check every 0.25s
+            if (Program.time < lastSpeedHackUpdate + 50) return; // Check every 0.25s
             lastSpeedHackUpdate = Program.time;
 
             if (playerEntity?.baseAddress == IntPtr.Zero) return;
 
             var maxSpeedAddr = playerEntity.baseAddress + Memory.Offsets.entity_speedMax;
+            var currentSpeedAddr = playerEntity.baseAddress + Memory.Offsets.entity_speed;
             var guiSpeedAddr = memory.GUIMaxSpeed;
-            if (playerEntity.name == "Ion Cannon")
-            {
-                double maxSpeed = memory.Read<double>(maxSpeedAddr);
-                if (maxSpeed <= 0.04)
-                {
-                    return; // Skip speed hack entirely while buff is active
-                }
-            }
-
             if (guiSpeedAddr == IntPtr.Zero) return;
 
             // FIX: Read it as a Unicode string, then parse
@@ -1296,10 +1316,13 @@ namespace ssbot_6_cs {
             // calculate and cap at 1010
             double desiredSpeed = (guiSpeed / 1000.0) * 2.0;
             double newMaxSpeed = Math.Min(desiredSpeed, 1.01);
-
+            if (playerEntity.name == "Ion Cannon" && newMaxSpeed > 0.4 && playerEntity.shipname == "Resplendent Nullifier Edge")
+            {
+                newMaxSpeed = 0.44;
+            }
             double currentMaxSpeed = memory.Read<double>(maxSpeedAddr);
 
-            if (Math.Abs(currentMaxSpeed - newMaxSpeed) > 0.0001)
+            if (Math.Abs(currentMaxSpeed - newMaxSpeed) > 0.001)
             {
                 memory.Write(newMaxSpeed, maxSpeedAddr);
             }
@@ -1316,7 +1339,7 @@ namespace ssbot_6_cs {
 
             // Cache the game’s original values exactly once
             var accelAddr = playerEntity.baseAddress + Memory.Offsets.entity_acceleration;
-            var turningAddr = playerEntity.baseAddress + 0x968;
+            var turningAddr = playerEntity.baseAddress + Memory.Offsets.entity_turning;
 
             baseAcceleration = memory.Read<double>(accelAddr);
             baseTurning = memory.Read<double>(turningAddr);
@@ -1333,7 +1356,7 @@ namespace ssbot_6_cs {
             // clamp so we never go below 0.0033
             if (boosted < 0.0001645)
                 boosted = 0.0001645;
-            if (playerEntity.name == "Methadone")
+            if (playerEntity.shipname == "Ruined Haraka")
                 boosted = 0.005;
             memory.Write(boosted, accelAddr);
         }
@@ -1348,55 +1371,27 @@ namespace ssbot_6_cs {
 
             // clamp so we never go below 0.0033
             if (boosted < 0.0033)
+            {
                 boosted = 0.0033;
+            }
+            if (boosted > 0.009)
+            {
+                boosted = 0.009;
+            }
 
             memory.Write(boosted, turningAddr);
 
         }
 
-        private void PatchTeleportDesyncAndRotation()
+        private void PatchVision()
         {
-            // ————————————— Position desync fixes —————————————
-
-            // 1) NOP subsd xmm0,[esi+OFF_POSX2]
-            var subsdPat = memory.AoBScan("F2 0F 5C 86 ?? ?? ?? ??");
-            if (subsdPat != 0)
-            {
-                for (int i = 0; i < 8; i++)
-                    memory.Write<byte>(0x90, subsdPat + i);
-                Program.LogSpecial($"NOP’d subsd pos-check @0x{subsdPat:X}");
-            }
-
-            // 2) NOP movsd [esi+OFF_POSX2],xmm1 & [esi+OFF_POSY2],xmm2
-            var posStores = memory.AoBScan(
-                "F2 0F 11 8E ?? ?? ?? ?? F2 0F 11 96 ?? ?? ?? ??"
-            );
-            if (posStores != 0)
-            {
-                for (int i = 0; i < 16; i++)
-                    memory.Write<byte>(0x90, posStores + i);
-                Program.LogSpecial($"NOP’d movsd pos-stores @0x{posStores:X}");
-            }
-
-            // ————————————— Rotation fixes —————————————
-
-            // 3) NOP movsd [esi+OFF_ROTATION],xmm0  (at 2F6B27)
-            var rotXPat = memory.AoBScan("F2 0F 11 86 08 03 00 00");
-            if (rotXPat != 0)
-            {
-                for (int i = 0; i < 8; i++)
-                    memory.Write<byte>(0x90, rotXPat + i);
-                Program.LogSpecial($"NOP’d rotation-X store @0x{rotXPat:X}");
-            }
-
-            // 4) NOP movsd [esi+OFF_ROTATION2],xmm0  (at 2F6B2F)
-            var rotYPat = memory.AoBScan("F2 0F 11 86 10 01 00 00");
-            if (rotYPat != 0)
-            {
-                for (int i = 0; i < 8; i++)
-                    memory.Write<byte>(0x90, rotYPat + i);
-                Program.LogSpecial($"NOP’d rotation-Y store @0x{rotYPat:X}");
-            }
+            if (playerEntity?.baseAddress == IntPtr.Zero) return;
+            double desiredVision = 27609.582714;
+            double desiredDetection = 804490.44584;
+            var PlayerVision = playerEntity.baseAddress + Memory.Offsets.entity_vision;
+            var PlayerDetection = playerEntity.baseAddress + Memory.Offsets.entity_detection;
+            memory.Write<double>(desiredVision, PlayerVision);
+            memory.Write<double>(desiredDetection, PlayerDetection);
         }
 
         private void CheckEnergyBankFuel()
@@ -1441,7 +1436,7 @@ namespace ssbot_6_cs {
 
         public void WarpThrough(Entity wormhole, bool slowDown = false) {
             var dist = playerEntity.Distance(wormhole);
-            if(dist > playerEntity.size * 0.9f + wormhole.size * 0.75f) {
+            if(dist > playerEntity.size * 0.6f + wormhole.size * 0.7f) {
                 if(!slowDown) {
                     var direction = (wormhole.position - playerEntity.position).normalized;
                     var dot = Vector2.Dot(direction, playerEntity.velocity.normalized);
@@ -1454,12 +1449,13 @@ namespace ssbot_6_cs {
                     }
                 } else {
                     if(!weaponUsedThisFrame) TryUseSpeedUp(wormhole);
+                    Unstop();
                     Autopilot(ref wormhole);
                 }
             } else {
                 Autopilot(false);
             }
-            if(dist < playerEntity.size * 0.9f + wormhole.size * 0.75f) {
+            if(dist < playerEntity.size * 0.9f + wormhole.size * 0.9) {
                 lastTargetWormhole = wormhole.name;
                 SelectTarget(ref wormhole, true);
                 Jump();
@@ -1535,7 +1531,7 @@ namespace ssbot_6_cs {
                     {
                         return true;
                     }
-                    if (!TravelAura.isEquipped)
+                    if (!TravelAura.isEquipped && !isInDungeon)
                     {
                         SendKey('7');
                         Thread.Sleep(1000);// Allow status update
@@ -1678,7 +1674,7 @@ namespace ssbot_6_cs {
                         }
                         memory.Write(false, memory.inventoryToggle);
                         dumpLoots = false;
-                        if(pauseAfterDumpingLoots) paused = true;
+                        //if(pauseAfterDumpingLoots) paused = true;
 
                         return dumped;
                     }
@@ -1779,7 +1775,7 @@ namespace ssbot_6_cs {
         public void LogIn() {
             if(selectedCharacter == "") return;
             LogAction("Logging in");
-            switch(loginState) {
+            switch (loginState) {
                 case LoginState.NotLoggedIn:
                     SendKey((char)0x0D);
                     Thread.Sleep(8000);
@@ -1793,24 +1789,25 @@ namespace ssbot_6_cs {
 
                     //if(window.children[10].text.Contains("subscription expires")) isp2p = true;
                     List<string> characters = new();
-                    for(int i = 17; i <= 25; i += 2) {
-                        if(i > window.children.Count) break;
+                    for (int i = 17; i <= 25; i += 2) {
+                        if (i > window.children.Count) break;
                         // Extract text from start to \n
                         var text = window.children[i].text;
                         var index = text.IndexOf('\n');
-                        if(index != -1) text = text.Substring(0, index);
+                        if (index != -1) text = text.Substring(0, index);
                         characters.Add(text);
                     }
 
                     int characterIndex = characters.IndexOf(selectedCharacter);
-                    if(characterIndex == -1) {
+                    if (characterIndex == -1) {
                         LogAction($"Character {selectedCharacter} not found");
                         return;
                     }
-                    if (IsCharacterSelected)
+                    if (IsCharacterSelected) { 
                     // send key where if characterIndex is 0 then key is 1 etc
                     SendKey((char)(characterIndex + 1 + '0'));
                     Thread.Sleep(500);
+                    }
 
                     break;
                 case LoginState.InGame:
@@ -1850,62 +1847,73 @@ namespace ssbot_6_cs {
         #endregion
         #region ===== Scooping
         protected Entity? targetDebris;
-        private uint targetDebrisId;
+        public uint targetDebrisId;
         protected long lastTargetDebrisSetAt;
         protected long lastScoopHoldStartTime;
 
         protected Dictionary<uint, long> ignoredDebris = new();
 
 
-        public bool ScoopLoot(float maxDistance, out bool moved, bool allowMovement = false, EntityList.LootFilterCallback? lootFilter = null, Vector2 anchorPosition = default) {
+        public bool ScoopLoot(float maxDistance, out bool moved, bool allowMovement = false, EntityList.LootFilterCallback? lootFilter = null, Vector2 anchorPosition = default)
+        {
             moved = false;
-            if(targetDebris == null) targetDebris = null;
-            if(this.targetDebris != null) {
+            if (targetDebris == null) targetDebris = null;
+            if (this.targetDebris != null)
+            {
                 this.targetDebris = entityList.GetEntityByID(targetDebris.id);
-                if(this.targetDebris == null) {
+                if (this.targetDebris == null)
+                {
                     this.targetDebris = null;
                 }
             }
-            if(anchorPosition == default) anchorPosition = playerEntity.position;
+            if (anchorPosition == default) anchorPosition = playerEntity.position;
             // See if can get new target debris
-            if(targetDebris == null || Program.time > lastTargetDebrisSetAt + 2000) {
+            if (targetDebris == null || Program.time > lastTargetDebrisSetAt + 2000)
+            {
                 var nearestDebris = entityList.GetNearestLoot(anchorPosition, ignoredDebris, lootFilter);
-                if(nearestDebris != null && Vector2.Distance(nearestDebris.position, anchorPosition) < maxDistance) {
+                if (nearestDebris != null && Vector2.Distance(nearestDebris.position, anchorPosition) < maxDistance)
+                {
                     targetDebris = nearestDebris;
-                    if(targetDebris.id != targetDebrisId) lastTargetDebrisSetAt = Program.time;
+                    if (targetDebris.id != targetDebrisId) lastTargetDebrisSetAt = Program.time;
                     targetDebrisId = targetDebris.id;
                 }
             }
-            if(targetDebris == null) targetDebrisId = 0;
-            if(targetDebrisId != 0 && Program.time > lastTargetDebrisSetAt + 30000) {
-                if(!ignoredDebris.ContainsKey(targetDebrisId))
+            if (targetDebris == null) targetDebrisId = 0;
+            if (targetDebrisId != 0 && Program.time > lastTargetDebrisSetAt + 30000)
+            {
+                if (!ignoredDebris.ContainsKey(targetDebrisId))
                     ignoredDebris.Add(targetDebrisId, Program.time + 5 * 60 * 1000);
             }
             // Scoop target debris
-            if(targetDebris == null) return false;
+            if (targetDebris == null) return false;
 
             var filtered = entityList.GetLootInRange(targetDebris.position, 2000);
-            if(allowMovement && (filtered.Count > 1 || Program.time > lastTargetDebrisSetAt + 10000 || (targetDebris.speed < 10 && Program.time > lastTargetDebrisSetAt + 1000))
-                || Vector2.Distance(targetDebris.position, playerEntity.position) > 1000) { // Replace 1000 with tractor range
+            if (allowMovement && (filtered.Count > 1 || Program.time > lastTargetDebrisSetAt + 10000 || (targetDebris.speed < 10 && Program.time > lastTargetDebrisSetAt + 1000))
+                || Vector2.Distance(targetDebris.position, playerEntity.position) > 1000)
+            { // Replace 1000 with tractor range
                 moved = true;
                 //TryUseSpeedUp(targetDebris);
                 Autopilot(ref targetDebris);
             }
-            if(Program.time > lastScoopHoldStartTime + 500 && isScooping) {
+            if (Program.time > lastScoopHoldStartTime + 500 && isScooping)
+            {
                 ScoopUnhold();
                 Thread.Sleep(50);
             }
-            if(!tractorUsedThisFrame) {
-                if(playerEntity.speed > 100) StopShip();
+            if (!tractorUsedThisFrame)
+            {
+                if (playerEntity.speed > 350 && combatai is not CombatAI_SpeedDemon) StopShip();
                 else Unstop();
-                if(targetDebris != null) {
+                if (targetDebris != null)
+                {
                     SelectTarget(ref targetDebris);
-                    Tractor(targetDebris);
+                    if (combatai is not CombatAI_SpeedDemon) Tractor(targetDebris);
                 }
             }
             //bot.SelectTarget(0);
             isScooping = true;
-            if(Program.time > lastScoopHoldStartTime + 800 && Vector2.Distance(playerEntity.position, targetDebris.position) < 500) {
+            if (Program.time > lastScoopHoldStartTime + 800 && Vector2.Distance(playerEntity.position, targetDebris.position) < 500)
+            {
                 ScoopHold();
                 lastScoopHoldStartTime = Program.time;
             }
@@ -2012,42 +2020,16 @@ namespace ssbot_6_cs {
                         onDock?.Invoke();
                         memory.UpdateAddresses();
                     }
- 
-                    try
-                    {
-                        if (playerEntity != null && playerEntity.baseAddress != IntPtr.Zero)
-                        {
-                            double desiredVision = 27609.582714;
-                            double desiredDetection = 804490.44584;
 
-                            // Only write if current values are off (minimal writes = stealthier)
-                            double currentVision = memory.Read<double>(playerEntity.baseAddress + 0x5B0);
-                            if (Math.Abs(currentVision - desiredVision) > 1.0)
-                                memory.Write<double>(desiredVision, playerEntity.baseAddress + 0x5B0);
-
-                            double currentDetection = memory.Read<double>(playerEntity.baseAddress + 0x5B8);
-                            if (Math.Abs(currentDetection - desiredDetection) > 1.0)
-                                memory.Write<double>(desiredDetection, playerEntity.baseAddress + 0x5B8);
-                        }
-                    }
-                    catch (Exception radarEx)
-                    {
-                        Program.Log($"[Radar Patch] Exception: {radarEx.Message}");
-                    }
 
                     // Update data
                     UpdatePlayerData();
 
 
-                    // Megic
-                    UpdateSpeedHack();
-                    ApplyAccelerationHack();
-                    ApplyTurningHack();
-
 
                     if (Program.time > entityListUpdateCooldown) {
                         entityList.Update(memory, this);
-                        entityListUpdateCooldown = Program.time + 50;
+                        entityListUpdateCooldown = Program.time + 200;
                     }
                     gameChat.Update();
                     inventory.Update();
@@ -2072,9 +2054,9 @@ namespace ssbot_6_cs {
 
                         if (traders.Count > 0)
                         {
-                            LogSpecial("!!! Tarder In Gal !!!" + string.Join(",", currentLocation));
-                            LogSpecial("Detected traders: " + string.Join(", ", traders.Select(t => t.name)));
-                            LogSpecial("!!! Tarder In Gal !!!" + string.Join(",", currentLocation));
+                            LogYellow("!!! Tarder In Gal !!!");
+                            LogYellow("Detected traders: " + string.Join(", ", traders.Select(t => t.name)));
+                            LogYellow("!!! Tarder In Gal !!!");
                         }
                     }
 
@@ -2085,6 +2067,15 @@ namespace ssbot_6_cs {
                         SystemChanged();
                         lastLocationName = sysName;
                     }
+
+                    // Megic
+                    UpdateSpeedHack();
+
+
+                    ApplyAccelerationHack();
+                    ApplyTurningHack();
+
+                    PatchVision();
 
 
                     // Check Fuel
@@ -2191,18 +2182,6 @@ namespace ssbot_6_cs {
                         {
                             LogAction("Going to dump loots");
                             BringLootsHome();
-                        }
-                        else if (currentTask != BotTask.None)
-                        {
-                            switch (currentTask)
-                            {
-                                case BotTask.SwitchToProspector:
-                                    _ = TaskSwitchToShip("bPROSPECTOR");
-                                    break;
-                                case BotTask.SwitchToMainShip:
-                                    _ = TaskSwitchToShip("aMAINSHIP");
-                                    break;
-                            }
                         }
                         else if (combatai != null && autoRunBosses && currentBossScript != null)
                         {

@@ -1,298 +1,153 @@
 {
   "list": [
     {
-      "lockoutGalaxy": "DG Tomkyns 4.13B",
-      "lockoutStart": 1747603370581,
-      "lockoutTime": 466378000000
+      "lockoutGalaxy": "DG Greek Fire 0.35",
+      "lockoutStart": 1749216411923,
+      "lockoutTime": 574389000
     },
     {
-      "lockoutGalaxy": "DG Apathy 3.43C",
-      "lockoutStart": 1748476295751,
-      "lockoutTime": 18505000000
-    },
-    {
-      "lockoutGalaxy": "DG Karoth 4.458",
-      "lockoutStart": 1748524083353,
-      "lockoutTime": 3600000000
-    },
-    {
-      "lockoutGalaxy": "DG Solar Winds 8.359",
-      "lockoutStart": 1748524143148,
-      "lockoutTime": 3600000000
-    },
-    {
-      "lockoutGalaxy": "DG Golfer's Guile 8.217",
-      "lockoutStart": 1748524343759,
-      "lockoutTime": 3600000000
-    },
-    {
-      "lockoutGalaxy": "DG Jiu Kan 10.532",
-      "lockoutStart": 1748524771610,
-      "lockoutTime": 3600000000
-    },
-    {
-      "lockoutGalaxy": "DG Kini 12.229",
-      "lockoutStart": 1748526140080,
-      "lockoutTime": 3600000000
-    },
-    {
-      "lockoutGalaxy": "DG Newton 3.45B",
-      "lockoutStart": 1748526676487,
-      "lockoutTime": 54525000000
-    },
-    {
-      "lockoutGalaxy": "DG Brujitos 7.32",
-      "lockoutStart": 1748535346601,
-      "lockoutTime": 3600000000
-    },
-    {
-      "lockoutGalaxy": "DG Brujitos 3.427",
-      "lockoutStart": 1748535368172,
-      "lockoutTime": 3600000000
-    },
-    {
-      "lockoutGalaxy": "DG Puppis 3.375",
-      "lockoutStart": 1748542511133,
-      "lockoutTime": 3600000000
-    },
-    {
-      "lockoutGalaxy": "DG Vindemiatrix 0.25B",
-      "lockoutStart": 1748632598558,
-      "lockoutTime": 553402000
-    },
-    {
-      "lockoutGalaxy": "DG Auriga 6.488",
-      "lockoutStart": 1748634145698,
-      "lockoutTime": 3600000000
-    },
-    {
-      "lockoutGalaxy": "DG Formica 0.39A",
-      "lockoutStart": 1748636182623,
+      "lockoutGalaxy": "DG Bailey 0.236A",
+      "lockoutStart": 1749239739252,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Formica 2.39A",
-      "lockoutStart": 1748636188637,
+      "lockoutGalaxy": "DG Bailey 2.236A",
+      "lockoutStart": 1749239746766,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Formica 0.39B",
-      "lockoutStart": 1748636270481,
+      "lockoutGalaxy": "DG Bailey 0.236B",
+      "lockoutStart": 1749239823779,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Formica 5.39B",
-      "lockoutStart": 1748636277728,
+      "lockoutGalaxy": "DG Bailey 2.236B",
+      "lockoutStart": 1749239862891,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Formica 9.39",
-      "lockoutStart": 1748636277750,
+      "lockoutGalaxy": "DG Bailey 8.236",
+      "lockoutStart": 1749239862899,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Retina 0.494",
-      "lockoutStart": 1748636496200,
+      "lockoutGalaxy": "DG Bailey 0.243",
+      "lockoutStart": 1749240016810,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Retina 8.494",
-      "lockoutStart": 1748636509374,
+      "lockoutGalaxy": "DG Bailey 4.243",
+      "lockoutStart": 1749240039304,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Zandra 0.398A",
-      "lockoutStart": 1748636625090,
+      "lockoutGalaxy": "DG Wendy Bird 0.33B",
+      "lockoutStart": 1749240137559,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Zandra 3.398A",
-      "lockoutStart": 1748636653089,
+      "lockoutGalaxy": "DG Wendy Bird 2.33B",
+      "lockoutStart": 1749240153340,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Zandra 10.398",
-      "lockoutStart": 1748636664865,
-      "lockoutTime": 3600000000
-    },
-    {
-      "lockoutGalaxy": "DG Napolean 3.514",
-      "lockoutStart": 1748636946218,
+      "lockoutGalaxy": "DG Wendy Bird 0.33A",
+      "lockoutStart": 1749240258353,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Trango Parsec 0.342A",
-      "lockoutStart": 1748637059381,
+      "lockoutGalaxy": "DG Wendy Bird 3.33A",
+      "lockoutStart": 1749240280988,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Trango Parsec 2.342A",
-      "lockoutStart": 1748637065599,
+      "lockoutGalaxy": "DG Wendy Bird 7.33",
+      "lockoutStart": 1749240280996,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Trango Parsec 0.342B",
-      "lockoutStart": 1748637256650,
+      "lockoutGalaxy": "DG Unuk 0.322B",
+      "lockoutStart": 1749240528361,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Trango Parsec 5.342B",
-      "lockoutStart": 1748637270433,
+      "lockoutGalaxy": "DG Unuk 5.322B",
+      "lockoutStart": 1749240533067,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Trango Parsec 10.342",
-      "lockoutStart": 1748637270528,
+      "lockoutGalaxy": "DG Unuk 0.322A",
+      "lockoutStart": 1749240646325,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Epsilon Lipi 0.376A",
-      "lockoutStart": 1748637475434,
+      "lockoutGalaxy": "DG Unuk 2.322A",
+      "lockoutStart": 1749240646634,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Epsilon Lipi 6.376A",
-      "lockoutStart": 1748637479533,
+      "lockoutGalaxy": "DG Unuk 10.322",
+      "lockoutStart": 1749240646640,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Epsilon Lipi 0.376B",
-      "lockoutStart": 1748637590863,
+      "lockoutGalaxy": "DG Microscopium 0.205A",
+      "lockoutStart": 1749240879323,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Epsilon Lipi 4.376B",
-      "lockoutStart": 1748637601096,
+      "lockoutGalaxy": "DG Microscopium 2.205A",
+      "lockoutStart": 1749240888649,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Epsilon Lipi 12.376",
-      "lockoutStart": 1748637601145,
+      "lockoutGalaxy": "DG Microscopium 0.205B",
+      "lockoutStart": 1749240967939,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Pothal 0.550",
-      "lockoutStart": 1748637693350,
+      "lockoutGalaxy": "DG Microscopium 2.205B",
+      "lockoutStart": 1749240983219,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Pothal 3.550",
-      "lockoutStart": 1748637699353,
+      "lockoutGalaxy": "DG Microscopium 9.205",
+      "lockoutStart": 1749240983226,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Proposition 0.264B",
-      "lockoutStart": 1748637857111,
+      "lockoutGalaxy": "DG Vindemiatrix 0.223B",
+      "lockoutStart": 1749241145611,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Proposition 3.264B",
-      "lockoutStart": 1748637863483,
+      "lockoutGalaxy": "DG Vindemiatrix 3.223B",
+      "lockoutStart": 1749241159049,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Proposition 0.264A",
-      "lockoutStart": 1748637974367,
+      "lockoutGalaxy": "DG Vindemiatrix 0.223A",
+      "lockoutStart": 1749241229209,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Proposition 3.264A",
-      "lockoutStart": 1748637976344,
+      "lockoutGalaxy": "DG Vindemiatrix 2.223A",
+      "lockoutStart": 1749241229424,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Proposition 9.264",
-      "lockoutStart": 1748637976394,
+      "lockoutGalaxy": "DG Vindemiatrix 8.223",
+      "lockoutStart": 1749241229439,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Apathy 0.43A",
-      "lockoutStart": 1748638182049,
+      "lockoutGalaxy": "DG Cliche 0.121B",
+      "lockoutStart": 1749241347224,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Apathy 3.43A",
-      "lockoutStart": 1748638192564,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Apathy 0.43B",
-      "lockoutStart": 1748638305231,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Apathy 3.43B",
-      "lockoutStart": 1748638308401,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Apathy 13.43",
-      "lockoutStart": 1748638308494,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Apathy 0.227A",
-      "lockoutStart": 1748638489787,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Apathy 6.227A",
-      "lockoutStart": 1748638499006,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Apathy 0.227B",
-      "lockoutStart": 1748638591637,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Apathy 4.227B",
-      "lockoutStart": 1748638593221,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Apathy 12.227",
-      "lockoutStart": 1748638593331,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Ancaeus 0.96A",
-      "lockoutStart": 1748638831063,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Ancaeus 5.96A",
-      "lockoutStart": 1748638842151,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Ancaeus 13.96",
-      "lockoutStart": 1748638842206,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Ancaeus 0.355A",
-      "lockoutStart": 1748638999269,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Ancaeus 4.355A",
-      "lockoutStart": 1748639004898,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Ancaeus 0.355B",
-      "lockoutStart": 1748639119962,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Ancaeus 4.355B",
-      "lockoutStart": 1748639122647,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Ancaeus 11.355",
-      "lockoutStart": 1748639122736,
+      "lockoutGalaxy": "DG Cliche 2.121B",
+      "lockoutStart": 1749241357962,
       "lockoutTime": 3600000
     }
   ]

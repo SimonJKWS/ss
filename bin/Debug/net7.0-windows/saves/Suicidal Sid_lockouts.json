@@ -1,3 +1,14 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "Amphitheatre of Lumination",
+      "lockoutStart": 1749342531671,
+      "lockoutTime": 448270000
+    },
+    {
+      "lockoutGalaxy": "DG Clarke 0.145A",
+      "lockoutStart": 1749413509063,
+      "lockoutTime": 3600000
+    }
+  ]
 }

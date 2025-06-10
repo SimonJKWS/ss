@@ -90,5 +90,17 @@
   {
     "name": "Wormhole to DG Muphrid 1.467B",
     "leadsTo": "DG Muphrid 2.467B"
+  },
+  {
+    "name": "Wormhole to Bleak",
+    "leadsTo": "Bakii'Qi"
+  },
+  {
+    "name": "Wormhole to Isot",
+    "leadsTo": "DG Isot 5.1128"
+  },
+  {
+    "name": "Wormhole to Red Jaipur",
+    "leadsTo": "DG IC 2574 4.528"
   }
 ]

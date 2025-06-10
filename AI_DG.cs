@@ -28,7 +28,7 @@ namespace ssbot_6_cs {
         private bool waitingForRegen;
         private string lastGalaxyVisited = "";
         private DateTime galaxyEnterTime = DateTime.MinValue;
-        private readonly TimeSpan idleThreshold = TimeSpan.FromMinutes(3); // 3-minute threshold
+        private readonly TimeSpan idleThreshold = TimeSpan.FromMinutes(1); // 3-minute threshold
 
         private static object mtxDgStart = new();
 
@@ -266,7 +266,7 @@ namespace ssbot_6_cs {
                 bot.StopShip();
                 return;
             }
-
+            
             if(bot.isInDungeon && bot.shieldPercent < 0.3f && 
                 (bot.previousLocation == null ||
                 UniverseMap.GetDungeonDepthLevel(currentLocation?.name!) < UniverseMap.GetDungeonDepthLevel(bot.previousLocation?.name!))) {
@@ -374,7 +374,13 @@ namespace ssbot_6_cs {
 
             if (IsBotIdle())
             {
-                LogAction("**BOT IDLE**");               
+                LogAction("**BOT IDLE**");
+                if (bot.playerEntity.speed < 2)
+                {
+                    bot.Unstop();
+                    bot.SendKey((char)Keys.S);
+                }
+                
             }
 
             if (bot.dumpLoots) {
@@ -436,7 +442,7 @@ namespace ssbot_6_cs {
                         return;
                     }
                     TraversePath();
-                    ScoopLoot(1000, out var _, false);
+                    //ScoopLoot(1000, out var _, false);
                 } else {
                     if(fullClearMode) {
                         if(!ScoopLoot(2000, out var _, true)) if(!bot.combatai.Update(true, true, out var _)) {
@@ -594,7 +600,7 @@ namespace ssbot_6_cs {
                         return;
                     } else {
                         LogAction("Moving to next level");
-                        bot.TryUseSpeedUp(targetWormhole); // watch this shit (issue1)
+                        //bot.TryUseSpeedUp(targetWormhole); // watch this shit (issue1)
 
                         bot.WarpThrough(targetWormhole);
                         //if(Vector2.Distance(player.position, targetWormhole.position) < 100) bot.StopShip();

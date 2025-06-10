@@ -1,213 +1,113 @@
 {
   "list": [
     {
-      "lockoutGalaxy": "DG Giauzar 0.100",
-      "lockoutStart": 1748636276508,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Giauzar 6.100",
-      "lockoutStart": 1748636308093,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Giauzar 0.178",
-      "lockoutStart": 1748636388868,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Giauzar 3.178",
-      "lockoutStart": 1748636409748,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Araro 0.23A",
-      "lockoutStart": 1748636581617,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Araro 3.23A",
-      "lockoutStart": 1748636584635,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Araro 0.23B",
-      "lockoutStart": 1748636696372,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Araro 2.23B",
-      "lockoutStart": 1748636699401,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Araro 7.23",
-      "lockoutStart": 1748636699484,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Azmidiske 0.163",
-      "lockoutStart": 1748636858050,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Azmidiske 5.163",
-      "lockoutStart": 1748636868551,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Judicious 0.120A",
-      "lockoutStart": 1748637044268,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Judicious 3.120A",
-      "lockoutStart": 1748637050775,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Judicious 0.120B",
-      "lockoutStart": 1748637206369,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Judicious 4.120B",
-      "lockoutStart": 1748637209847,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Judicious 10.120",
-      "lockoutStart": 1748637209890,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Gorilla Grabbe 0.159A",
-      "lockoutStart": 1748637357867,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Gorilla Grabbe 5.159A",
-      "lockoutStart": 1748637364817,
-      "lockoutTime": 3600000
-    },
-    {
       "lockoutGalaxy": "DG Gorilla Grabbe 0.159B",
-      "lockoutStart": 1748637482494,
+      "lockoutStart": 1749239477286,
       "lockoutTime": 3600000
     },
     {
       "lockoutGalaxy": "DG Gorilla Grabbe 3.159B",
-      "lockoutStart": 1748637488133,
+      "lockoutStart": 1749239482181,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Gorilla Grabbe 0.159A",
+      "lockoutStart": 1749239744759,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Gorilla Grabbe 5.159A",
+      "lockoutStart": 1749239749687,
       "lockoutTime": 3600000
     },
     {
       "lockoutGalaxy": "DG Gorilla Grabbe 10.159",
-      "lockoutStart": 1748637488183,
+      "lockoutStart": 1749239749694,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Head of Hydrus 0.536",
-      "lockoutStart": 1748637671927,
+      "lockoutGalaxy": "DG Gorilla Grabbe 0.503",
+      "lockoutStart": 1749239920653,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Head of Hydrus 6.536",
-      "lockoutStart": 1748637678174,
+      "lockoutGalaxy": "DG Gorilla Grabbe 6.503",
+      "lockoutStart": 1749239924061,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Isi 0.165B",
-      "lockoutStart": 1748637764709,
+      "lockoutGalaxy": "DG Aetolia 0.399",
+      "lockoutStart": 1749240088419,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Isi 2.165B",
-      "lockoutStart": 1748637855097,
+      "lockoutGalaxy": "DG Aetolia 4.399",
+      "lockoutStart": 1749240103600,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Isi 0.165A",
-      "lockoutStart": 1748637968870,
+      "lockoutGalaxy": "DG Aetolia 0.414",
+      "lockoutStart": 1749240229297,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Isi 2.165A",
-      "lockoutStart": 1748637978925,
+      "lockoutGalaxy": "DG Aetolia 5.414",
+      "lockoutStart": 1749240240255,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Isi 6.165",
-      "lockoutStart": 1748637978964,
+      "lockoutGalaxy": "DG Brachium 0.232",
+      "lockoutStart": 1749240499821,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Amuru 0.8",
-      "lockoutStart": 1748638258565,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Amuru 9.8",
-      "lockoutStart": 1748638275083,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Linebarger 0.27",
-      "lockoutStart": 1748638416292,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Linebarger 3.27",
-      "lockoutStart": 1748638417647,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Linebarger 0.470B",
-      "lockoutStart": 1748638522611,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Linebarger 2.470B",
-      "lockoutStart": 1748638524883,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Linebarger 0.470A",
-      "lockoutStart": 1748638603109,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Linebarger 4.470A",
-      "lockoutStart": 1748638660985,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Linebarger 8.470",
-      "lockoutStart": 1748638661077,
+      "lockoutGalaxy": "DG Brachium 7.232",
+      "lockoutStart": 1749240510523,
       "lockoutTime": 3600000
     },
     {
       "lockoutGalaxy": "DG Gershwin 0.26B",
-      "lockoutStart": 1748638908566,
+      "lockoutStart": 1749240665084,
       "lockoutTime": 3600000
     },
     {
       "lockoutGalaxy": "DG Gershwin 2.26B",
-      "lockoutStart": 1748638924847,
+      "lockoutStart": 1749240668024,
       "lockoutTime": 3600000
     },
     {
       "lockoutGalaxy": "DG Gershwin 0.26A",
-      "lockoutStart": 1748639165490,
+      "lockoutStart": 1749240860520,
       "lockoutTime": 3600000
     },
     {
       "lockoutGalaxy": "DG Gershwin 6.26A",
-      "lockoutStart": 1748639169791,
+      "lockoutStart": 1749240864858,
       "lockoutTime": 3600000
     },
     {
       "lockoutGalaxy": "DG Gershwin 11.26",
-      "lockoutStart": 1748639169839,
+      "lockoutStart": 1749240864864,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Nostalgia 0.294",
+      "lockoutStart": 1749241094643,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Nostalgia 7.294",
+      "lockoutStart": 1749241109375,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Indris 0.24B",
+      "lockoutStart": 1749241233092,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Indris 2.24B",
+      "lockoutStart": 1749241238188,
       "lockoutTime": 3600000
     }
   ]

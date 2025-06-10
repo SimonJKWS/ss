@@ -22,6 +22,7 @@ namespace ssbot_6_cs {
             instance = this;
             InitializeComponent();
 
+
             Timer tmr = new Timer();
             tmr.Interval = 50;   // milliseconds
             tmr.Tick += Tick;  // set handler
@@ -824,7 +825,7 @@ namespace ssbot_6_cs {
             AllowCombatMovementButton.BackColor = AI_Assist.allowCombatMovement ? Color.DarkGreen : Color.FromArgb(80, 80, 80);
         }
 
-        private void button21_Click(object sender, EventArgs e) { // Toggle fire at will
+        public void button21_Click(object sender, EventArgs e) { // Toggle fire at will
             AI_Assist.fireAtWill = !AI_Assist.fireAtWill;
             FireAtWillButton.BackColor = AI_Assist.fireAtWill ? Color.DarkGreen : Color.FromArgb(80, 80, 80);
         }
@@ -876,6 +877,12 @@ namespace ssbot_6_cs {
             UseSuperitemButton.BackColor = AI_Assist.useSuperitems ? Color.DarkGreen : Color.FromArgb(80, 80, 80);
         }
 
+        private void UseWarperButton_Click(object sender, EventArgs e)
+        { // Use superitems
+            AI_Assist.useWarpers = !AI_Assist.useWarpers;
+            UseWarpersButton.BackColor = AI_Assist.useWarpers ? Color.DarkGreen : Color.FromArgb(80, 80, 80);
+        }
+
 
         private void btnOpenCommands_Click(object sender, EventArgs e) {
             // Create and show a new instance of CommandPanelForm.
@@ -886,6 +893,7 @@ namespace ssbot_6_cs {
         private void btnToggleFCAmplifier_Click(object sender, EventArgs e) {
             CommandRegistry.ToggleFCFieldAmplifierLoop();
             btnToggleFCAmplifier.Text = CommandRegistry.FCAmplifierLoopEnabled ? "FC Amplifier: ON" : "FC Amplifier: OFF";
+            btnToggleFCAmplifier.BackColor = CommandRegistry.FCAmplifierLoopEnabled ? Color.DarkGreen : Color.FromArgb(80, 80, 80);
         }
 
         private void btnLayDrones_Click(object sender, EventArgs e) {

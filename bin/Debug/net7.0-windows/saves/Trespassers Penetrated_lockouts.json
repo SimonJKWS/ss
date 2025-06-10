@@ -1,183 +1,123 @@
 {
   "list": [
     {
-      "lockoutGalaxy": "DG Apathy 3.43C",
-      "lockoutStart": 1748551976322,
-      "lockoutTime": 39504000000
-    },
-    {
-      "lockoutGalaxy": "DG Tomkyns 4.13B",
-      "lockoutStart": 1748554467567,
-      "lockoutTime": 26734000000
-    },
-    {
-      "lockoutGalaxy": "DG Alula Australis 0.328C",
-      "lockoutStart": 1748636248494,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Alula Australis 4.328C",
-      "lockoutStart": 1748636256273,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Alula Australis 13.328",
-      "lockoutStart": 1748636256300,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Alnitak 0.149",
-      "lockoutStart": 1748636396222,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Alnitak 6.149",
-      "lockoutStart": 1748636400127,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Zabrat 0.288A",
-      "lockoutStart": 1748636565633,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Zabrat 5.288A",
-      "lockoutStart": 1748636572288,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Zabrat 0.288B",
-      "lockoutStart": 1748636680263,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Zabrat 3.288B",
-      "lockoutStart": 1748636681107,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Zabrat 10.288",
-      "lockoutStart": 1748636681153,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Huygens Star 0.266",
-      "lockoutStart": 1748636868532,
-      "lockoutTime": 3600000
-    },
-    {
       "lockoutGalaxy": "DG Huygens Star 3.266",
-      "lockoutStart": 1748636878310,
+      "lockoutStart": 1749219137206,
+      "lockoutTime": 3600000000
+    },
+    {
+      "lockoutGalaxy": "DG Formica 0.39A",
+      "lockoutStart": 1749239414842,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Solar Winds 0.359A",
-      "lockoutStart": 1748637232022,
+      "lockoutGalaxy": "DG Formica 2.39A",
+      "lockoutStart": 1749239415519,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Solar Winds 3.359A",
-      "lockoutStart": 1748637236735,
+      "lockoutGalaxy": "DG Formica 0.39B",
+      "lockoutStart": 1749239499334,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Solar Winds 0.359B",
-      "lockoutStart": 1748637335455,
+      "lockoutGalaxy": "DG Formica 5.39B",
+      "lockoutStart": 1749239517315,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Solar Winds 3.359B",
-      "lockoutStart": 1748637358455,
+      "lockoutGalaxy": "DG Formica 9.39",
+      "lockoutStart": 1749239517321,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Solar Winds 8.359",
-      "lockoutStart": 1748637358490,
+      "lockoutGalaxy": "DG Formica 0.491A",
+      "lockoutStart": 1749239614336,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Bailey 0.451B",
-      "lockoutStart": 1748637789875,
+      "lockoutGalaxy": "DG Formica 4.491A",
+      "lockoutStart": 1749239620619,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Bailey 3.451B",
-      "lockoutStart": 1748637798829,
+      "lockoutGalaxy": "DG Formica 0.491B",
+      "lockoutStart": 1749239680854,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Bailey 0.451A",
-      "lockoutStart": 1748638018862,
+      "lockoutGalaxy": "DG Formica 2.491B",
+      "lockoutStart": 1749239706247,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Bailey 7.451A",
-      "lockoutStart": 1748638042855,
+      "lockoutGalaxy": "DG Formica 8.491",
+      "lockoutStart": 1749239706256,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Bailey 12.451",
-      "lockoutStart": 1748638042924,
+      "lockoutGalaxy": "DG Retina 0.494",
+      "lockoutStart": 1749239932457,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Salmagundi 0.475A",
-      "lockoutStart": 1748638503821,
+      "lockoutGalaxy": "DG Retina 8.494",
+      "lockoutStart": 1749239941552,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Salmagundi 2.475A",
-      "lockoutStart": 1748638508009,
+      "lockoutGalaxy": "DG Alrami 0.252A",
+      "lockoutStart": 1749240244862,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Salmagundi 11.475",
-      "lockoutStart": 1748638508057,
+      "lockoutGalaxy": "DG Alrami 5.252A",
+      "lockoutStart": 1749240255942,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Puppis 0.375",
-      "lockoutStart": 1748638651027,
+      "lockoutGalaxy": "DG Alrami 0.252B",
+      "lockoutStart": 1749240349323,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Puppis 3.375",
-      "lockoutStart": 1748638661339,
+      "lockoutGalaxy": "DG Alrami 3.252B",
+      "lockoutStart": 1749240360496,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Ginsberg 0.74",
-      "lockoutStart": 1748638891718,
+      "lockoutGalaxy": "DG Alrami 10.252",
+      "lockoutStart": 1749240360505,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Ginsberg 6.74",
-      "lockoutStart": 1748638932859,
+      "lockoutGalaxy": "DG Asmondae 5.18",
+      "lockoutStart": 1749240550093,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Karoth 0.151A",
-      "lockoutStart": 1748639056380,
+      "lockoutGalaxy": "DG Luukkonen 6.69",
+      "lockoutStart": 1749241179631,
+      "lockoutTime": 3600000000
+    },
+    {
+      "lockoutGalaxy": "DG Auva 0.215A",
+      "lockoutStart": 1749241408156,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Karoth 2.151A",
-      "lockoutStart": 1748639058427,
+      "lockoutGalaxy": "DG Auva 5.215B",
+      "lockoutStart": 1749241415830,
       "lockoutTime": 3600000
     },
     {
-      "lockoutGalaxy": "DG Karoth 0.151B",
-      "lockoutStart": 1748639128312,
-      "lockoutTime": 3600000
+      "lockoutGalaxy": "DG Auva 6.215A",
+      "lockoutStart": 1749241501173,
+      "lockoutTime": 3600000000
     },
     {
-      "lockoutGalaxy": "DG Karoth 2.151B",
-      "lockoutStart": 1748639145914,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Karoth 6.151",
-      "lockoutStart": 1748639145965,
+      "lockoutGalaxy": "DG Auva 13.215",
+      "lockoutStart": 1749241501826,
       "lockoutTime": 3600000
     }
   ]

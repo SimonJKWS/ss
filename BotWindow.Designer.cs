@@ -41,7 +41,7 @@ namespace ssbot_6_cs
         private Button QuickSetCombatAIButton;
         private Button QuickSetAssistButton;
         private Button AllowLootingButton;
-        private Button FireAtWillButton;
+        public Button FireAtWillButton;
         private Button AllowCombatMovementButton;
         private Button AutobrakeButton;
         private Button AutoPilotAllButton;
@@ -194,6 +194,7 @@ namespace ssbot_6_cs
             ProspectingTabPanel = new Panel();
             tabPageTasks = new TabPage();
             priorityTargetLabel = new Label();
+            UseWarpersButton = new Button();
             MainTabPanel.SuspendLayout();
             TasksTabPanel.SuspendLayout();
             tabControlUI.SuspendLayout();
@@ -1063,6 +1064,7 @@ namespace ssbot_6_cs
             // CommandsTabPanel
             // 
             CommandsTabPanel.BackColor = Color.FromArgb(50, 50, 50);
+            CommandsTabPanel.Controls.Add(UseWarpersButton);
             CommandsTabPanel.Controls.Add(btnCommandAPToLeader);
             CommandsTabPanel.Controls.Add(btnCommandAPToLeaderTarget);
             CommandsTabPanel.Controls.Add(btnCommandSetPriorityTarget);
@@ -1156,6 +1158,20 @@ namespace ssbot_6_cs
             priorityTargetLabel.TabIndex = 0;
             priorityTargetLabel.Text = "Priority Target: None";
             // 
+            // UseWarpersButton
+            // 
+            UseWarpersButton.BackColor = Color.FromArgb(70, 70, 70);
+            UseWarpersButton.FlatStyle = FlatStyle.Flat;
+            UseWarpersButton.ForeColor = Color.White;
+            UseWarpersButton.Location = new Point(195, 304);
+            UseWarpersButton.Name = "UseWarpersButton";
+            UseWarpersButton.Size = new Size(150, 25);
+            UseWarpersButton.TabIndex = 33;
+            UseWarpersButton.Text = "Use Warpers";
+            toolTip.SetToolTip(UseWarpersButton, "Activate superitem functionality");
+            UseWarpersButton.UseVisualStyleBackColor = false;
+            UseWarpersButton.Click += UseWarperButton_Click;
+            // 
             // BotWindow
             // 
             AutoScaleMode = AutoScaleMode.None;
@@ -1201,5 +1217,6 @@ namespace ssbot_6_cs
         private Button AddBotInstanceButton;
         private Button CloseAltsButton;
         private Button RemoveAllBotInstancesButton;
+        private Button UseWarpersButton;
     }
 }

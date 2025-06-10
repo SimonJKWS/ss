@@ -1,1496 +1,187 @@
-===== E3B9AE08 =====
-Name: Wormhole to Rand
-Team: 
-Type: FEB8
-Ship: 
-ID: 9DEC
-Position: (-996, 2010)
-Distance: 1856.4357
-Visible: True
-Tractored: False
-Irradiated: True
-===== E3B9A4F8 =====
-Name: Wormhole to Lu Bu
-Team: 
-Type: FEB8
-Ship: 
-ID: 9E91
-Position: (239, -1353)
-Distance: 4081.457
-Visible: True
-Tractored: False
-Irradiated: True
-===== CB781578 =====
-Name: Sun (White Dwarf)
+===== 3052A470 =====
+Name: Sun (K class)
 Team: 
 Type: F7D4
 Ship: 
-ID: 32846
-Position: (-261, 376)
-Distance: 2524.767
+ID: 1B3EE
+Position: (249.3493, -241.62276)
+Distance: 1910.2378
 Visible: True
 Tractored: False
 Irradiated: True
-===== CB784500 =====
-Name: Overpress
-Team: 
-Type: D69C
-Ship: 
-ID: 32847
-Position: (-776.37976, 266.43622)
-Distance: 2860.1304
-Visible: True
-Tractored: False
-Irradiated: True
-===== CB782A98 =====
-Name: Neon Frenzy
-Team: 
-Type: D69C
-Ship: 
-ID: 32848
-Position: (-999.4205, 48.66429)
-Distance: 3163.5474
-Visible: True
-Tractored: False
-Irradiated: True
-===== CB781AC0 =====
-Name: Swindle
-Team: 
-Type: D69C
-Ship: 
-ID: 32849
-Position: (-1481.2687, 15.738349)
-Distance: 3475.6807
-Visible: True
-Tractored: False
-Irradiated: True
-===== CB783528 =====
-Name: Pfarra
-Team: 
-Type: D0CC
-Ship: 
-ID: 3284A
-Position: (-1494.0546, 268.41248)
-Distance: 3293.149
-Visible: True
-Tractored: False
-Irradiated: True
-===== CB783FB8 =====
-Name: Spindricles
-Team: 
-Type: D69C
-Ship: 
-ID: 3284B
-Position: (-1139.8038, -1286.8418)
-Distance: 4401.768
-Visible: True
-Tractored: False
-Irradiated: True
-===== CB782FE0 =====
-Name: Khev
-Team: 
-Type: D69C
-Ship: 
-ID: 3284C
-Position: (2013.6317, -1421.2455)
-Distance: 4316.2974
-Visible: True
-Tractored: False
-Irradiated: True
-===== CB783A70 =====
-Name: Uang
-Team: 
-Type: D0CC
-Ship: 
-ID: 3284D
-Position: (1962.6833, -1867.3585)
-Distance: 4730.4624
-Visible: True
-Tractored: False
-Irradiated: True
-===== CB784A48 =====
-Name: Eskimo Trail
-Team: 
-Type: D69C
-Ship: 
-ID: 3284E
-Position: (-3594.3115, 1710.176)
-Distance: 4433.8096
-Visible: True
-Tractored: False
-Irradiated: True
-===== CB782008 =====
-Name: Black and White
-Team: 
-Type: D69C
-Ship: 
-ID: 3284F
-Position: (1486.7904, 5027.2065)
-Distance: 2448.7183
-Visible: True
-Tractored: False
-Irradiated: True
-===== CB782550 =====
-Name: Gildestern
-Team: 
-Type: D0CC
-Ship: 
-ID: 32850
-Position: (1634.7942, 4961.796)
-Distance: 2437.7244
-Visible: True
-Tractored: False
-Irradiated: True
-===== CB785F68 =====
-Name: Aegis VI
-Team: 
-Type: D0CC
-Ship: 
-ID: 32851
-Position: (1401.6934, 4799.899)
-Distance: 2206.254
-Visible: True
-Tractored: False
-Irradiated: True
-===== CB7879D0 =====
-Name: Taco
-Team: 
-Type: D0CC
-Ship: 
-ID: 32852
-Position: (1199.8978, 4865.1123)
-Distance: 2216.8806
-Visible: True
-Tractored: False
-Irradiated: True
-===== CB7864B0 =====
-Name: Cannibalon
-Team: 
-Type: D69C
-Ship: 
-ID: 32853
-Position: (2877.603, -4068.1548)
-Distance: 7100.499
-Visible: True
-Tractored: False
-Irradiated: True
-===== CB7869F8 =====
-Name: Chilled Breeze
-Team: 
-Type: D69C
-Ship: 
-ID: 32854
-Position: (5829.867, 418.73825)
-Distance: 5588.466
-Visible: True
-Tractored: False
-Irradiated: True
-===== CB786F40 =====
-Name: Epun
-Team: 
-Type: D0CC
-Ship: 
-ID: 32855
-Position: (5973.245, 547.0228)
-Distance: 5669.739
-Visible: True
-Tractored: False
-Irradiated: True
-===== CB787488 =====
-Name: Quibble
-Team: 
-Type: D0CC
-Ship: 
-ID: 32856
-Position: (6084.9863, 330.90674)
-Distance: 5857.2676
-Visible: True
-Tractored: False
-Irradiated: True
-===== CB7889A8 =====
-Name: Balfer
-Team: 
-Type: D0CC
-Ship: 
-ID: 32857
-Position: (5515.482, 332.808)
-Distance: 5340.5103
-Visible: True
-Tractored: False
-Irradiated: True
-===== CB788460 =====
-Name: Balfer
-Team: 
-Type: D0CC
-Ship: 
-ID: 32858
-Position: (6153.4136, 611.3131)
-Distance: 5813.428
-Visible: True
-Tractored: False
-Irradiated: True
-===== CB787F18 =====
-Name: Lamatro
-Team: 
-Type: D0CC
-Ship: 
-ID: 32859
-Position: (6170.2866, 169.22688)
-Distance: 6001.7256
-Visible: True
-Tractored: False
-Irradiated: True
-===== 3B2700C0 =====
-Name: Main Sequence Sun (G0V class)
+===== 2F320FA0 =====
+Name: Sun (K class)
 Team: 
 Type: F7D4
 Ship: 
-ID: 3285A
-Position: (3877, 3143)
-Distance: 3180.324
+ID: 1B3EF
+Position: (103, -756)
+Distance: 1647.218
 Visible: True
 Tractored: False
 Irradiated: True
-===== 3B26E110 =====
-Name: Easy Bake
+===== 2FA0E108 =====
+Name: Sun (K class)
 Team: 
-Type: D69C
+Type: F7D4
 Ship: 
-ID: 3285C
-Position: (4020.9824, 4073.8542)
-Distance: 3568.6113
+ID: 1B3F0
+Position: (169.52002, -291.90112)
+Distance: 1817.8389
 Visible: True
 Tractored: False
 Irradiated: True
-===== 3B271B28 =====
-Name: Volcania
-Team: 
-Type: D69C
-Ship: 
-ID: 3285D
-Position: (5358.925, 3125.6208)
-Distance: 4650.7163
-Visible: True
-Tractored: False
-Irradiated: True
-===== 3B271098 =====
-Name: Palin
-Team: 
-Type: D0CC
-Ship: 
-ID: 3285E
-Position: (5600.768, 3005.7148)
-Distance: 4882.596
-Visible: True
-Tractored: False
-Irradiated: True
-===== 3B272070 =====
-Name: Lund
-Team: 
-Type: D69C
-Ship: 
-ID: 3285F
-Position: (2074.6775, 1826.4395)
-Distance: 1604.8533
-Visible: True
-Tractored: False
-Irradiated: True
-===== 3B270608 =====
-Name: Dapat
-Team: 
-Type: D0CC
-Ship: 
-ID: 32860
-Position: (2028.9142, 1615.1644)
-Distance: 1693.442
-Visible: True
-Tractored: False
-Irradiated: True
-===== 3B270B50 =====
-Name: Lusar
-Team: 
-Type: D69C
-Ship: 
-ID: 32861
-Position: (1021.25104, 4213.5527)
-Distance: 1542.6384
-Visible: True
-Tractored: False
-Irradiated: True
-===== 3B2725B8 =====
-Name: Geode
-Team: 
-Type: D0CC
-Ship: 
-ID: 32862
-Position: (852.5861, 4223.561)
-Distance: 1529.5782
-Visible: True
-Tractored: False
-Irradiated: True
-===== 3B272B00 =====
-Name: Anundby
-Team: 
-Type: D0CC
-Ship: 
-ID: 32863
-Position: (1061.7856, 3995.8652)
-Distance: 1339.1005
-Visible: True
-Tractored: False
-Irradiated: True
-===== 3B26F630 =====
-Name: Porthar
-Team: 
-Type: D0CC
-Ship: 
-ID: 32864
-Position: (1093.1702, 4510.688)
-Distance: 1848.0826
-Visible: True
-Tractored: False
-Irradiated: True
-===== 3B26F0E8 =====
-Name: Ice Bowl
-Team: 
-Type: D69C
-Ship: 
-ID: 32865
-Position: (6217.9556, -19.079996)
-Distance: 6126.181
-Visible: True
-Tractored: False
-Irradiated: True
-===== 3B26FB78 =====
-Name: Amiga
-Team: 
-Type: D0CC
-Ship: 
-ID: 32866
-Position: (6066.7515, -71.65768)
-Distance: 6015.0884
-Visible: True
-Tractored: False
-Irradiated: True
-===== 3B273590 =====
-Name: Ice
-Team: 
-Type: D69C
-Ship: 
-ID: 32867
-Position: (4606.889, -1817.8804)
-Distance: 5954.0063
-Visible: True
-Tractored: False
-Irradiated: True
-===== 3B273048 =====
-Name: Harold
-Team: 
-Type: D0CC
-Ship: 
-ID: 32868
-Position: (4473.5376, -1804.709)
-Distance: 5857.866
-Visible: True
-Tractored: False
-Irradiated: True
-===== C7608890 =====
+===== 2D22B0E0 =====
 Name: 
 Team: 
 Type: C12C
 Ship: 
-ID: 32869
+ID: 1B3F1
+Position: (-227, -117)
+Distance: 1536.2355
+Visible: True
+Tractored: False
+Irradiated: True
+===== 2E7D0F78 =====
+Name: 
+Team: 
+Type: C12C
+Ship: 
+ID: 1B3F2
 Position: (0, 0)
-Distance: 2795.4863
+Distance: 1790.9972
 Visible: True
 Tractored: False
 Irradiated: True
-===== C76083C8 =====
+===== 2F384B00 =====
 Name: 
 Team: 
 Type: C12C
 Ship: 
-ID: 3286A
+ID: 1B3F3
 Position: (0, 0)
-Distance: 2795.4863
+Distance: 1790.9972
 Visible: True
 Tractored: False
 Irradiated: True
-===== C7608D58 =====
+===== 2F09B4A0 =====
 Name: 
 Team: 
 Type: C12C
 Ship: 
-ID: 3286B
+ID: 1B3F4
 Position: (0, 0)
-Distance: 2795.4863
+Distance: 1790.9972
 Visible: True
 Tractored: False
 Irradiated: True
-===== 17686418 =====
-Name: Fighter Reprisal
-Team: Kalthi Armada
+===== 305FC988 =====
+Name: Wormhole to Lagtown
+Team: 
+Type: FEB8
+Ship: 
+ID: 1B3F8
+Position: (-487, -789)
+Distance: 1057.2117
+Visible: True
+Tractored: False
+Irradiated: True
+===== 305DB168 =====
+Name: Wormhole to DG Lagtown 3.435
+Team: 
+Type: FEB8
+Ship: 
+ID: 1B402
+Position: (-1032, -654)
+Distance: 570.38
+Visible: True
+Tractored: False
+Irradiated: True
+===== 30801020 =====
+Name: Zen Ten Ten
+Team: DX434
 Type: F6F8
-Ship: Kalthi Armada Deployer
-ID: 911BDF
-Position: (3724.7869, 2541.8188)
-Distance: 3001.0999
+Ship: Mini Volcom
+ID: 4CE7A30
+Position: (-1193.5945, -70.58416)
+Distance: 916.93176
 Visible: True
 Tractored: False
 Irradiated: False
-===== C86C4D70 =====
-Name: Fighter Disrespect
-Team: Kalthi Armada
+===== 3080DA70 =====
+Name: Weirdplanet
+Team: DX434
 Type: F6F8
-Ship: Kalthi Armada Wrathful Deployer
-ID: 658BDAE
-Position: (1713.766, 1208.0494)
-Distance: 1787.5353
+Ship: Mini Volcom
+ID: 4CF5D45
+Position: (262.30743, -271.95215)
+Distance: 1911.8418
 Visible: True
 Tractored: False
 Irradiated: False
-===== 3D6FB4A0 =====
+===== 2FAF14B8 =====
 Name: 
 Team: 
 Type: BE44
 Ship: 
-ID: 6251100
-Position: (-2.4392393, 2639.7898)
-Distance: 732.6524
+ID: 4D059D7
+Position: (-1535.9109, -921.2212)
+Distance: 0
 Visible: True
 Tractored: False
 Irradiated: True
-===== C3626020 =====
-Name: TD396 (Morphine)
-Team: Eminence Front
-Type: D460
-Ship: 
-ID: 6204EBB
-Position: (287.90857, 2311.4626)
-Distance: 586.3114
-Visible: True
-Tractored: False
-Irradiated: False
-===== C8F292C8 =====
-Name: 
-Team: 
-Type: BE44
-Ship: 
-ID: 6188944
-Position: (140, 2471)
-Distance: 630.509
-Visible: True
-Tractored: False
-Irradiated: True
-===== 3D6F8008 =====
-Name: 
-Team: 
-Type: CDC0
-Ship: 
-ID: 65219BE
-Position: (108, 2470)
-Distance: 660.78937
-Visible: True
-Tractored: False
-Irradiated: True
-===== C2F9F8B0 =====
-Name: 
-Team: 
-Type: B6A4
-Ship: 
-ID: 65FE22A
-Position: (3254.0347, 3391.342)
-Distance: 2619.3582
-Visible: True
-Tractored: False
-Irradiated: True
-===== CB0D7C78 =====
-Name: 
-Team: 
-Type: B6A4
-Ship: 
-ID: 6208895
-Position: (4176.044, 2558.6965)
-Distance: 3451.0903
-Visible: True
-Tractored: False
-Irradiated: True
-===== CB0D5038 =====
-Name: 
-Team: 
-Type: B6A4
-Ship: 
-ID: 6176FC0
-Position: (4463.551, 2836.465)
-Distance: 3738.266
-Visible: True
-Tractored: False
-Irradiated: True
-===== C2FA1458 =====
-Name: 
-Team: 
-Type: B6A4
-Ship: 
-ID: 663969F
-Position: (4112.916, 3734.8643)
-Distance: 3540.0269
-Visible: True
-Tractored: False
-Irradiated: True
-===== CB0D8200 =====
-Name: 
-Team: 
-Type: B6A4
-Ship: 
-ID: 61DF9C0
-Position: (4541.98, 3305.7437)
-Distance: 3862.115
-Visible: True
-Tractored: False
-Irradiated: True
-===== D3278068 =====
-Name: 
-Team: 
-Type: B6A4
-Ship: 
-ID: 641B47F
-Position: (3982.8384, 3744.814)
-Distance: 3418.8838
-Visible: True
-Tractored: False
-Irradiated: True
-===== CB0D6BE0 =====
-Name: 
-Team: 
-Type: B6A4
-Ship: 
-ID: 61C75ED
-Position: (4386.6797, 3538.8928)
-Distance: 3754.0127
-Visible: True
-Tractored: False
-Irradiated: True
-===== 3D6F97F0 =====
-Name: 
-Team: 
-Type: BE44
-Ship: 
-ID: 92CBA6
-Position: (216.87303, 2668.3481)
-Distance: 511.86057
-Visible: True
-Tractored: False
-Irradiated: True
-===== C2F9A5B8 =====
-Name: 
-Team: 
-Type: B6A4
-Ship: 
-ID: 64CFD03
-Position: (3267.1045, 3481.952)
-Distance: 2657.236
-Visible: True
-Tractored: False
-Irradiated: True
-===== CB0D55C0 =====
-Name: 
-Team: 
-Type: B6A4
-Ship: 
-ID: 6134B12
-Position: (4137.676, 3750.161)
-Distance: 3568.1863
-Visible: True
-Tractored: False
-Irradiated: True
-===== 3D6F7678 =====
-Name: 
-Team: 
-Type: BE44
-Ship: 
-ID: 65A3752
-Position: (434, 2471)
-Distance: 371.9478
-Visible: True
-Tractored: False
-Irradiated: True
-===== D3274918 =====
-Name: 
-Team: 
-Type: B6A4
-Ship: 
-ID: 615BAD2
-Position: (4533.4907, 3236.1924)
-Distance: 3843.3962
-Visible: True
-Tractored: False
-Irradiated: True
-===== C86C4368 =====
-Name: Abuser Tumult
-Team: Kalthi Armada
+===== 3087E898 =====
+Name: Gentle Reader
+Team: DX434
 Type: F6F8
-Ship: Kalthi Armada Armored Deployer
-ID: 64CFFA5
-Position: (1802.3566, 699.1909)
-Distance: 2270.288
+Ship: Mini Volcom
+ID: 4DAE124
+Position: (124.28595, -164.3038)
+Distance: 1824.6033
 Visible: True
 Tractored: False
 Irradiated: False
-===== C2FA03C0 =====
-Name: 
-Team: 
-Type: B6A4
-Ship: 
-ID: 61D557D
-Position: (3589.157, 3710.973)
-Distance: 3035.001
-Visible: True
-Tractored: False
-Irradiated: True
-===== CB0DC460 =====
-Name: 
-Team: 
-Type: B6A4
-Ship: 
-ID: 6115321
-Position: (4257.0347, 3695.9775)
-Distance: 3667.319
-Visible: True
-Tractored: False
-Irradiated: True
-===== C2FA0948 =====
-Name: 
-Team: 
-Type: B6A4
-Ship: 
-ID: 929389
-Position: (4552.871, 3048.6892)
-Distance: 3841.005
-Visible: True
-Tractored: False
-Irradiated: True
-===== D3276FD0 =====
-Name: 
-Team: 
-Type: B6A4
-Ship: 
-ID: 643FDFD
-Position: (4534.794, 3059.788)
-Distance: 3824.034
-Visible: True
-Tractored: False
-Irradiated: True
-===== CB0D8D10 =====
-Name: 
-Team: 
-Type: B6A4
-Ship: 
-ID: 6523186
-Position: (4121.7915, 2515.9573)
-Distance: 3398.918
-Visible: True
-Tractored: False
-Irradiated: True
-===== C86C2F58 =====
-Name: Combatant Impatience
-Team: Kalthi Armada
+===== 30AB8FA8 =====
+Name: sunburnt
+Team: DX434
 Type: F6F8
-Ship: Kalthi Armada Armored Warrior
-ID: 6125624
-Position: (1867.7064, 5094.5674)
-Distance: 2652.87
+Ship: Mini Volcom
+ID: 4DC5845
+Position: (500.03265, -333.57156)
+Distance: 2119.0562
 Visible: True
 Tractored: False
 Irradiated: False
-===== CB0D60D0 =====
-Name: 
-Team: 
-Type: B6A4
-Ship: 
-ID: 93C024
-Position: (3805.587, 3791.2854)
-Distance: 3265.8262
-Visible: True
-Tractored: False
-Irradiated: True
-===== D32764C0 =====
-Name: 
-Team: 
-Type: B6A4
-Ship: 
-ID: 670136D
-Position: (3514.902, 2567.975)
-Distance: 2790.1736
-Visible: True
-Tractored: False
-Irradiated: True
-===== 3D6FB968 =====
-Name: 
-Team: 
-Type: BE44
-Ship: 
-ID: 610646B
-Position: (-73.68902, 2438.3787)
-Distance: 842.8324
-Visible: True
-Tractored: False
-Irradiated: True
-===== 3D6F8E60 =====
-Name: 
-Team: 
-Type: BE44
-Ship: 
-ID: 953A40
-Position: (287.90857, 2311.4626)
-Distance: 586.3114
-Visible: True
-Tractored: False
-Irradiated: True
-===== C2F9E818 =====
-Name: 
-Team: 
-Type: B6A4
-Ship: 
-ID: 641D90E
-Position: (4469.342, 2762.021)
-Distance: 3742.061
-Visible: True
-Tractored: False
-Irradiated: True
-===== D3277558 =====
-Name: 
-Team: 
-Type: B6A4
-Ship: 
-ID: 612140E
-Position: (4142.968, 2564.1318)
-Distance: 3417.8228
-Visible: True
-Tractored: False
-Irradiated: True
-===== CB0D9820 =====
-Name: 
-Team: 
-Type: B6A4
-Ship: 
-ID: 658816C
-Position: (3248.34, 3462.7676)
-Distance: 2633.6833
-Visible: True
-Tractored: False
-Irradiated: True
-===== 3D6F9328 =====
-Name: 
-Team: 
-Type: BE44
-Ship: 
-ID: 65A0621
-Position: (105.34727, 2192.0247)
-Distance: 802.8485
-Visible: True
-Tractored: False
-Irradiated: True
-===== D3278B78 =====
-Name: 
-Team: 
-Type: B6A4
-Ship: 
-ID: 663A2B0
-Position: (3167.555, 2987.911)
-Distance: 2456.7817
-Visible: True
-Tractored: False
-Irradiated: True
-===== D3274390 =====
-Name: 
-Team: 
-Type: B6A4
-Ship: 
-ID: 647FF1E
-Position: (3231.7727, 2819.4924)
-Distance: 2506.856
-Visible: True
-Tractored: False
-Irradiated: True
-===== 3D6F84D0 =====
-Name: 
-Team: 
-Type: C12C
-Ship: 
-ID: 624F734
-Position: (111, 2792)
-Distance: 623.76984
-Visible: True
-Tractored: False
-Irradiated: True
-===== D3279100 =====
-Name: 
-Team: 
-Type: B6A4
-Ship: 
-ID: 624F884
-Position: (4067.8076, 2504.1985)
-Distance: 3345.6782
-Visible: True
-Tractored: False
-Irradiated: True
-===== 3D6F7B40 =====
-Name: 
-Team: 
-Type: CDC0
-Ship: 
-ID: 624D39C
-Position: (108, 2470)
-Distance: 660.78937
-Visible: True
-Tractored: False
-Irradiated: True
-===== 3D6FA648 =====
-Name: 
-Team: 
-Type: C12C
-Ship: 
-ID: 61EE19D
-Position: (119, 3013)
-Distance: 684.9783
-Visible: True
-Tractored: False
-Irradiated: True
-===== 3D6FAB10 =====
-Name: 
-Team: 
-Type: CDC0
-Ship: 
-ID: 939F9A
-Position: (161, 2473)
-Distance: 610.23456
-Visible: True
-Tractored: False
-Irradiated: True
-===== D3279688 =====
-Name: 
-Team: 
-Type: B6A4
-Ship: 
-ID: 623D463
-Position: (4419.937, 2789.2754)
-Distance: 3693.2285
-Visible: True
-Tractored: False
-Irradiated: True
-===== 17690498 =====
-Name: Devastator Ire
-Team: Kalthi Armada
+===== 30AC33F8 =====
+Name: M*A*S*Hing U
+Team: DX434
 Type: F6F8
-Ship: Kalthi Armada Wrathful Warrior
-ID: 64987DB
-Position: (825.0058, 3846.4985)
-Distance: 1151.5272
+Ship: Mini Volcom
+ID: 4DE9D38
+Position: (1346.308, -710.64233)
+Distance: 2889.9011
 Visible: True
 Tractored: False
 Irradiated: False
-===== D3277AE0 =====
-Name: 
-Team: 
-Type: B6A4
-Ship: 
-ID: 6197A7B
-Position: (4558.935, 3140.8435)
-Distance: 3856.5105
-Visible: True
-Tractored: False
-Irradiated: True
-===== C2CB66A0 =====
-Name: 
-Team: 
-Type: C7BC
-Ship: 
-ID: 658876E
-Position: (109, 2471)
-Distance: 659.50494
-Visible: True
-Tractored: False
-Irradiated: True
-===== C2F9EDA0 =====
-Name: 
-Team: 
-Type: B6A4
-Ship: 
-ID: 6705C75
-Position: (3573.5024, 3752.2349)
-Distance: 3034.32
-Visible: True
-Tractored: False
-Irradiated: True
-===== D3275F38 =====
-Name: 
-Team: 
-Type: B6A4
-Ship: 
-ID: 6639082
-Position: (3160.5623, 3074.0225)
-Distance: 2461.4758
-Visible: True
-Tractored: False
-Irradiated: True
-===== C2FA19E0 =====
-Name: 
-Team: 
-Type: B6A4
-Ship: 
-ID: 61D0A81
-Position: (3681.607, 2494.0286)
-Distance: 2960.9055
-Visible: True
-Tractored: False
-Irradiated: True
-===== D3279C10 =====
-Name: 
-Team: 
-Type: B6A4
-Ship: 
-ID: 6254607
-Position: (4213.214, 3729.4163)
-Distance: 3634.5059
-Visible: True
-Tractored: False
-Irradiated: True
-===== C2F9C6E8 =====
-Name: 
-Team: 
-Type: B6A4
-Ship: 
-ID: 61EAA5F
-Position: (3233.042, 3352.0532)
-Distance: 2588.9304
-Visible: True
-Tractored: False
-Irradiated: True
-===== D327A198 =====
-Name: 
-Team: 
-Type: B6A4
-Ship: 
-ID: 61DDC5D
-Position: (3256.9763, 2795.3875)
-Distance: 2530.999
-Visible: True
-Tractored: False
-Irradiated: True
-===== 1768F088 =====
-Name: Ion Cannon
-Team: Eminence Front
+===== 30AD0440 =====
+Name: duhsuji
+Team: DX434
 Type: F6F8
-Ship: Bisarme
-ID: 6625F16
-Position: (98.522446, 2464.1965)
-Distance: 671.6945
-Visible: True
-Tractored: True
-Irradiated: False
-===== C7609220 =====
-Name: 
-Team: 
-Type: BE44
-Ship: 
-ID: 612C442
-Position: (98.522446, 2464.1965)
-Distance: 671.6945
+Ship: Mini Volcom
+ID: 4E54CC6
+Position: (212.17581, -336.4623)
+Distance: 1843.2987
 Visible: True
 Tractored: False
-Irradiated: True
-===== 1768FA90 =====
-Name: Morphine
-Team: Eminence Front
+Irradiated: False
+===== 309C5250 =====
+Name: waltzing ma~
+Team: DX434
 Type: F6F8
-Ship: Ruined Kuhani
-ID: 7FC7C
-Position: (619.0493, 2944.2917)
-Distance: 268.24887
-Visible: True
-Tractored: True
-Irradiated: False
-===== C7606718 =====
-Name: 
-Team: 
-Type: BE44
-Ship: 
-ID: 641988E
-Position: (619.0493, 2944.2917)
-Distance: 268.24887
-Visible: True
-Tractored: False
-Irradiated: True
-===== C86BDF18 =====
-Name: CB762 (Paracetamol)
-Team: Eminence Front
-Type: F6F8
-Ship: Riftjumper
-ID: 8FC3E66
-Position: (179.99834, 2423.5803)
-Distance: 613.1869
+Ship: Mini Volcom
+ID: 4E9619A
+Position: (1547.7489, -1903.3008)
+Distance: 3236.269
 Visible: True
 Tractored: False
 Irradiated: False
-===== 3CDE2850 =====
-Name: Sedative
-Team: Eminence Front
-Type: F6F8
-Ship: Empyreal Apex
-ID: 8F7B14B
-Position: (135.78395, 2459.8872)
-Distance: 638.52057
-Visible: True
-Tractored: False
-Irradiated: False
-===== C7609BB0 =====
-Name: 
-Team: 
-Type: BE44
-Ship: 
-ID: 61FCA88
-Position: (135.78395, 2459.8872)
-Distance: 638.52057
-Visible: True
-Tractored: False
-Irradiated: True
-===== C2F9B0C8 =====
-Name: 
-Team: 
-Type: B6A4
-Ship: 
-ID: 612F0F3
-Position: (4508.05, 2881.521)
-Distance: 3784.6396
-Visible: True
-Tractored: False
-Irradiated: True
-===== 3CDE1440 =====
-Name: Curse
-Team: Eminence Front
-Type: F6F8
-Ship: Resplendent Nullifier Shell
-ID: 904DE7C
-Position: (149.37738, 2496.3162)
-Distance: 612.942
-Visible: True
-Tractored: False
-Irradiated: False
-===== C760A540 =====
-Name: 
-Team: 
-Type: BE44
-Ship: 
-ID: 6237039
-Position: (149.37738, 2496.3162)
-Distance: 612.942
-Visible: True
-Tractored: False
-Irradiated: True
-===== E38EF5E0 =====
-Name: TD739 (Morphine)
-Team: Eminence Front
-Type: D460
-Ship: 
-ID: 6250880
-Position: (-2.4392393, 2639.7898)
-Distance: 732.6524
-Visible: True
-Tractored: False
-Irradiated: False
-===== 3CDE1E48 =====
-Name: Suicidal Sid
-Team: Eminence Front
-Type: F6F8
-Ship: Ruined Shujaa
-ID: 9045778
-Position: (53.091103, 2456.1892)
-Distance: 717.1067
-Visible: True
-Tractored: False
-Irradiated: False
-===== C86BCB08 =====
-Name: CB599 (Suicidal Sid)
-Team: Eminence Front
-Type: F6F8
-Ship: Trepidation Frigate
-ID: 8FB37E7
-Position: (-215.85027, 2640.1965)
-Distance: 945.49585
-Visible: True
-Tractored: False
-Irradiated: False
-===== 3CDE3258 =====
-Name: GeorgOhm
-Team: Eminence Front
-Type: F6F8
-Ship: Ruined Shujaa
-ID: 8FB5A9F
-Position: (47.838585, 2484.743)
-Distance: 712.95306
-Visible: True
-Tractored: False
-Irradiated: False
-===== C760B398 =====
-Name: 
-Team: 
-Type: BE44
-Ship: 
-ID: 75C1757
-Position: (47.838585, 2484.743)
-Distance: 712.95306
-Visible: True
-Tractored: False
-Irradiated: True
-===== 3CDE0030 =====
-Name: Paracetamol
-Team: Eminence Front
-Type: F6F8
-Ship: Empyreal Noctis
-ID: 90FCF93
-Position: (136.39804, 2462.7021)
-Distance: 636.9011
-Visible: True
-Tractored: False
-Irradiated: False
-===== C760E368 =====
-Name: 
-Team: 
-Type: BE44
-Ship: 
-ID: 623E2F8
-Position: (136.39804, 2462.7021)
-Distance: 636.9011
-Visible: True
-Tractored: False
-Irradiated: True
-===== 3CDE3C60 =====
-Name: Ice Lake
-Team: Eminence Front
-Type: F6F8
-Ship: Crystalline Chelonia
-ID: 904B0F4
-Position: (76.17596, 2477.3174)
-Distance: 688.3357
-Visible: True
-Tractored: False
-Irradiated: False
-===== C760AA08 =====
-Name: 
-Team: 
-Type: BE44
-Ship: 
-ID: 64CC157
-Position: (76.17596, 2477.3174)
-Distance: 688.3357
-Visible: True
-Tractored: False
-Irradiated: True
-===== D7E8A678 =====
-Name: TD447 (Morphine)
-Team: Eminence Front
-Type: D460
-Ship: 
-ID: 643E3EF
-Position: (216.87303, 2668.3481)
-Distance: 511.86057
-Visible: True
-Tractored: False
-Irradiated: False
-===== C86BF328 =====
-Name: CB38 (Suicidal Sid)
-Team: Eminence Front
-Type: F6F8
-Ship: Trepidation Frigate
-ID: 90300D6
-Position: (177.86296, 2653.8962)
-Distance: 551.8003
-Visible: True
-Tractored: False
-Irradiated: False
-===== 3CDE0A38 =====
-Name: CB603 (Sedative)
-Team: Eminence Front
-Type: F6F8
-Ship: Riftjumper
-ID: 8F7B3F0
-Position: (137.55939, 2351.3525)
-Distance: 685.0626
-Visible: True
-Tractored: False
-Irradiated: False
-===== 3CDE5A78 =====
-Name: CB287 (Curse)
-Team: Eminence Front
-Type: F6F8
-Ship: Riftjumper
-ID: 8FA75E5
-Position: (146.99791, 2693.2234)
-Distance: 580.8418
-Visible: True
-Tractored: False
-Irradiated: False
-===== 3CDE5070 =====
-Name: CB631 (Ice Lake)
-Team: Eminence Front
-Type: F6F8
-Ship: Riftjumper
-ID: 8FC2E2F
-Position: (-113.26727, 2790.2612)
-Distance: 846.0055
-Visible: True
-Tractored: False
-Irradiated: False
-===== 3CDE6E88 =====
-Name: CB481 (Ice Lake)
-Team: Eminence Front
-Type: F6F8
-Ship: Riftjumper
-ID: 8FC3464
-Position: (353.35004, 2646.0735)
-Distance: 378.19327
-Visible: True
-Tractored: False
-Irradiated: False
-===== EEDBF3E0 =====
-Name: TD611 (Morphine)
-Team: Eminence Front
-Type: D460
-Ship: 
-ID: 616DFFC
-Position: (434, 2471)
-Distance: 371.9478
-Visible: True
-Tractored: False
-Irradiated: False
-===== 3CDE6480 =====
-Name: TB212 (Ice Lake)
-Team: Eminence Front
-Type: F6F8
-Ship: Vicar
-ID: 8FC37C9
-Position: (152.27477, 2936.602)
-Distance: 622.62146
-Visible: True
-Tractored: False
-Irradiated: False
-===== C86BE920 =====
-Name: CB992 (Paracetamol)
-Team: Eminence Front
-Type: F6F8
-Ship: Riftjumper
-ID: 9042C76
-Position: (38.108868, 2722.8296)
-Distance: 690.11005
-Visible: True
-Tractored: False
-Irradiated: False
-===== C86BFD30 =====
-Name: CB995 (Curse)
-Team: Eminence Front
-Type: F6F8
-Ship: Riftjumper
-ID: 91035EA
-Position: (374.96072, 2500.3367)
-Distance: 404.97144
-Visible: True
-Tractored: False
-Irradiated: False
-===== C2F9E290 =====
-Name: 
-Team: 
-Type: B6A4
-Ship: 
-ID: 6210ED7
-Position: (3249.201, 2912.0017)
-Distance: 2530.3647
-Visible: True
-Tractored: False
-Irradiated: True
-===== C2F9CC70 =====
-Name: 
-Team: 
-Type: B6A4
-Ship: 
-ID: 946E34
-Position: (3912.2166, 3815.8083)
-Distance: 3374.5405
-Visible: True
-Tractored: False
-Irradiated: True
-===== CB7E1018 =====
-Name: TD429 (Morphine)
-Team: Eminence Front
-Type: D460
-Ship: 
-ID: 61C65E4
-Position: (140, 2471)
-Distance: 630.509
-Visible: True
-Tractored: False
-Irradiated: False
-===== 3B275540 =====
-Name: 
-Team: 
-Type: F96C
-Ship: 
-ID: 642A0B8
-Position: (377, 2723)
-Distance: 351.6247
-Visible: True
-Tractored: False
-Irradiated: True
-===== CB0D7168 =====
-Name: 
-Team: 
-Type: B6A4
-Ship: 
-ID: 612B5CA
-Position: (3234.017, 3410.9744)
-Distance: 2605.3535
-Visible: True
-Tractored: False
-Irradiated: True
-===== C86C3960 =====
-Name: TB678 (Ice Lake)
-Team: Eminence Front
-Type: F6F8
-Ship: Sergeant's Enforcer
-ID: 90821A0
-Position: (119.36509, 3013.0112)
-Distance: 684.65894
-Visible: True
-Tractored: False
-Irradiated: False
-===== E03E0830 =====
-Name: TD509 (Morphine)
-Team: Eminence Front
-Type: D460
-Ship: 
-ID: 6127879
-Position: (-73.68902, 2438.3787)
-Distance: 842.8324
-Visible: True
-Tractored: False
-Irradiated: False
-===== 939AB028 =====
-Name: TD465 (Morphine)
-Team: Eminence Front
-Type: D460
-Ship: 
-ID: 6694A08
-Position: (105.34727, 2192.0247)
-Distance: 802.8485
-Visible: True
-Tractored: False
-Irradiated: False
-===== D3274EA0 =====
-Name: 
-Team: 
-Type: B6A4
-Ship: 
-ID: 61E6D9C
-Position: (3173.0085, 3135.317)
-Distance: 2483.807
-Visible: True
-Tractored: False
-Irradiated: True
-===== C86BD510 =====
-Name: TB697 (Ice Lake)
-Team: Eminence Front
-Type: F6F8
-Ship: Subspace Enforcer
-ID: 8FC2F4B
-Position: (111.98156, 2792.8044)
-Distance: 622.91974
-Visible: True
-Tractored: False
-Irradiated: False
-===== C86C0738 =====
-Name: CB305 (Sedative)
-Team: Eminence Front
-Type: F6F8
-Ship: Riftjumper
-ID: 8FA2D97
-Position: (21.273556, 2483.9348)
-Distance: 738.5673
-Visible: True
-Tractored: False
-Irradiated: False
-===== D3273E08 =====
-Name: 
-Team: 
-Type: B6A4
-Ship: 
-ID: 67061F1
-Position: (4386.01, 3544.734)
-Distance: 3754.6711
-Visible: True
-Tractored: False
-Irradiated: True
-===== C86C1140 =====
-Name: CB544 (GeorgOhm)
-Team: Eminence Front
-Type: F6F8
-Ship: Trepidation Frigate
-ID: 910D56C
-Position: (-122.67766, 2757.274)
-Distance: 852.4764
-Visible: True
-Tractored: False
-Irradiated: False
-===== C8971A38 =====
-Name: 
-Team: 
-Type: BB44
-Ship: 
-ID: 61D187E
-Position: (791.1941, 2082.5093)
-Distance: 619.8207
-Visible: True
-Tractored: False
-Irradiated: True
-===== C2F9A030 =====
-Name: 
-Team: 
-Type: B6A4
-Ship: 
-ID: 619BF0B
-Position: (3537.0405, 2500.541)
-Distance: 2816.2375
-Visible: True
-Tractored: False
-Irradiated: True
-===== C86C6180 =====
-Name: CB660 (GeorgOhm)
-Team: Eminence Front
-Type: F6F8
-Ship: Trepidation Frigate
-ID: 8FB6103
-Position: (-225.29398, 2253.2908)
-Distance: 1052.2053
-Visible: True
-Tractored: False
-Irradiated: False
-===== C2F9F328 =====
-Name: 
-Team: 
-Type: B6A4
-Ship: 
-ID: 611D7C1
-Position: (4364.592, 2649.6074)
-Distance: 3637.1182
-Visible: True
-Tractored: False
-Irradiated: True
-===== C2F9AB40 =====
-Name: 
-Team: 
-Type: B6A4
-Ship: 
-ID: 65A4693
-Position: (3338.534, 3532.6125)
-Distance: 2740.5571
-Visible: True
-Tractored: False
-Irradiated: True
