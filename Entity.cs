@@ -222,7 +222,7 @@ namespace ssbot_6_cs {
             Vector2 posToEntity = position - this.position;
             float distToLine = (float)Math.Abs(Vector2.Cross(posToEntity, dir));
 
-            return distToLine - size * 2;
+            return distToLine - size;
         }
 
         public bool IsBetweenPoints(Vector2 position, Vector2 pos2) {
@@ -238,7 +238,7 @@ namespace ssbot_6_cs {
             float projection = (float)Vector2.Dot(posToEntity, dir);
             float perpProjection = (float)Vector2.Dot(posToEntity, normal);
             if(projection < -size * 2 || projection > len + size * 2 ||
-                Math.Abs(perpProjection) > size * 2) {
+                Math.Abs(perpProjection) > size) {
                 return false;
             }
 
@@ -458,7 +458,7 @@ namespace ssbot_6_cs {
             foreach(var ship in allShips) {
                 if(ship!.shipname!.Contains("Developer") || ship.shipname.Contains("Admin") || ship.shipname.Contains("developer")
                     || ship.shipname.Contains("admin") || ship.shipname.Contains("Admins")
-                    || ship.name == "JeffL" || ship.name == "Blue Dwarf" || ship.name == "The SI" || ship.name == "Kilando" || ship.name == "The Voomy One"
+                    || ship.name == "JeffL"  || ship.name == "Jey" || ship.name == "Blue Dwarf" || ship.name == "The SI" || ship.name == "Kilando" || ship.name == "The Voomy One"
                     || ship.name == "yclept" || ship.name == "AdminPip" || ship.name == "Anaconda" || ship.name == "MissBageese" || ship.name == "Enkelin"
                     || ship.name == "MicroCapacitor" || ship.name == "MrDNA" || ship.name == "s m w" || ship.name == "tcPoet" || ship.name == "urza") {
                     ret.Add(ship);

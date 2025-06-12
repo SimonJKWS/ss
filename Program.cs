@@ -90,9 +90,13 @@ namespace ssbot_6_cs {
         public static readonly string[] SDTracker = new string[] { "Speed Demon Target Tracker" };
         public static readonly string[] SDTweak = new string[] { "Fallen Shelling Focus" };
         public static readonly string[] SDDevice = new string[] { "Speed Demon Overdrive Device" };
+        public static readonly string[] SDWeapon = new string[] { "Slice and Dice" };
+
+        // Anatolia Related
+        public static readonly string[] Crests = new string[] { "Cache of Anatolian Crests" };
 
         // JY TWEAKS
-        public static readonly string[] JYTweaks = new string[] { "Junkyard Defensive Aggression Pill", "Junkyard Quickened Abilities Pill", "Junkyard Regenerative Powershot Pill", "Junkyard Marksman's Aim Pill", "Nightfury's Burst" };
+        public static readonly string[] JYTweaks = new string[] { "Junkyard Defensive Aggression Pill", "Junkyard Quickened Abilities Pill", "Junkyard Regenerative Powershot Pill", "Junkyard Marksman's Aim Pill" };
 
         public static readonly string[] BlockerDevices = new string[] { "Advanced Blockade" };
 

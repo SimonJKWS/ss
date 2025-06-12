@@ -378,7 +378,6 @@ namespace ssbot_6_cs {
                 if (bot.playerEntity.speed < 2)
                 {
                     bot.Unstop();
-                    bot.SendKey((char)Keys.S);
                 }
                 
             }
@@ -463,6 +462,7 @@ namespace ssbot_6_cs {
             targetWormhole = null;
             // Check if target split is not null, if not then this gate will be priority
             if(targetSplit != "" && !isInTargetSplit) {
+                bot.Unstop();
                 if(!bot.isInDungeon) {
                     SetPathTo(targetSplit);
                     TraversePath();
@@ -533,8 +533,10 @@ namespace ssbot_6_cs {
                 return;
             }
             // If gate not reached yet then move to it
-            if(!hasReachedNextGate) {
+            if(!hasReachedNextGate)
+            {
                 LogAction("Reaching next gate");
+                bot.Unstop();
                 var a = ScoopLoot(1500, out var moved, true);
                 bot.combatai.Update(false, false, out var _);
                 //bot.TryUseSpeedUp(targetWormhole);

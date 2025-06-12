@@ -63,6 +63,7 @@ namespace ssbot_6_cs
             }
         }
 
+
         public void SetPriorityTarget(uint targetId)
         {
             priorityTargetId = targetId;
@@ -86,6 +87,73 @@ namespace ssbot_6_cs
                 bot!.MarkAsEnemy();
             }
         }
+        private List<Entity> ExcludeHeavyFighters(List<Entity> src)
+        {
+            var filtered = new List<Entity>();
+            foreach (var e in src)
+            {
+                // note: OrdinalIgnoreCase just in case
+                if (!e.shiptype.Equals("Heavy Fighter", StringComparison.OrdinalIgnoreCase))
+                    filtered.Add(e);
+            }
+            return filtered;
+        }
+        public Entity? GetSpeedDemonTarget(Entity? priorityTarget, float maxRange)
+        {
+            // 1) if they explicitly set a priorityTarget and it's not a Heavy, use it
+            if (priorityTarget != null
+             && !priorityTarget.shiptype.Equals("Heavy Fighter", StringComparison.OrdinalIgnoreCase))
+            {
+                return priorityTarget;
+            }
+
+            // 2) Re-use your existing targetId if still valid & not a Heavy
+            if (targetId != 0)
+            {
+                var old = bot!.entityList.GetEntityByID(targetId);
+                if (old != null
+                 && old.Distance(bot.playerEntity) <= maxRange
+                 && !old.shiptype.Equals("Heavy Fighter", StringComparison.OrdinalIgnoreCase))
+                {
+                    return old;
+                }
+                targetId = 0;
+            }
+
+            // 3) Build filtered pools
+            var vis = ExcludeHeavyFighters(bot.entityList.viableAndVisibleTargets);
+            var all = ExcludeHeavyFighters(bot.entityList.viableTargets);
+            var rad = ExcludeHeavyFighters(bot.entityList.irradiatedShips);
+
+            // 4) Pick new by your mode
+            Entity? pick = null;
+            switch (targetMode)
+            {
+                case TargetMode.Weakest:
+                    pick = bot.entityList.GetWeakest(vis, maxRange)
+                         ?? bot.entityList.GetWeakest(all, maxRange);
+                    break;
+
+                case TargetMode.Nearest:
+                    pick = bot.entityList.GetNearest(vis, bot.playerEntity.position, maxRange)
+                         ?? bot.entityList.GetNearest(all, bot.playerEntity.position, maxRange);
+                    break;
+
+                default:
+                    break;
+            }
+
+            // 5) Fallback on irradiated ships
+            if (pick == null)
+                pick = bot.entityList.GetNearest(rad, bot.playerEntity.position, maxRange);
+
+            // 6) Remember it
+            if (pick != null)
+                targetId = pick.id;
+
+            return pick;
+        }
+
     }
 
     internal class CombatAI_Gunner : CombatAI
@@ -402,7 +470,7 @@ namespace ssbot_6_cs
             // Fighters
             float targetDistance = bot.playerEntity.Distance(target);
             Inventory.Item fighterItem = bot.inventory.GetItem(fighters.Select(e => e.Key).ToArray());
-            if (fighterItem != null && targetDistance <= 3000 && Program.time > fighterCooldown)
+            if (fighterItem != null && !targetIsIrradiated && targetDistance <= 3000 && Program.time > fighterCooldown)
             {
                 bot.SelectTarget(ref target);
                 bot.inventory.UseItem(fighterItem);
@@ -414,20 +482,22 @@ namespace ssbot_6_cs
                 moved = true;
             }
 
-            var weaponItem = bot.inventory.GetItem(Program.MainWeapons);
-            // Firing on irradiated ships
-            if (weaponItem != null)
-            {
-                if (targetIsIrradiated && !bot.weaponUsedThisFrame)
+
+            if (targetIsIrradiated && !bot.weaponUsedThisFrame)
                 {
-                    if (weaponItem == null)
+                    var dist = bot.playerEntity.Distance(target);
+                    var w = GetOptimalWeapon(dist) ?? GetHighestDpsWeapon();
+                var weaponItem = bot.inventory.GetItem(w.name);
+                if (weaponItem == null)
                     {
                         lastTargetId = targetId;
                         return false;
                     }
-                    else
+
+                    var FCWeapon = bot.GetSelectedWeaponName();
+                    if (FCWeapon != weaponItem.name)
                     {
-                        bot.inventory.UseItem(weaponItem);
+                        bot.inventory.UseWeapon(weaponItem);
                     }
                     var mask = new List<int>() { Entity.EntityTypes.star, Entity.EntityTypes.planet, Entity.EntityTypes.wormhole };
                     if (allowMovement && bot.Raycast(bot.playerEntity.position, target.position, mask, 0) != null)
@@ -466,7 +536,7 @@ namespace ssbot_6_cs
                     }
                     else bot.StopShip();
                 }
-            }
+            
             lastTargetId = targetId;
             return true;
         }
@@ -634,8 +704,8 @@ namespace ssbot_6_cs
             target = priorityTarget;
 
             // Acquire target
-            if (target == null) GetPriorityTarget();
-            if (target == null) GetTarget(maxTargetRange);
+                if (target == null) GetPriorityTarget();
+                if (target == null) GetTarget(maxTargetRange);
 
             if (target == null)
             {
@@ -718,7 +788,6 @@ namespace ssbot_6_cs
         private long radiusFlipTime = 0;
         private float currentRadius = 0f;
         private long lastAutopilotTime = 0;
-        private long lastRotatetTime = 0;
         private long lastRotateTime = 0;
         private long rotateInterval = 0;
         private static readonly Random rnd = new Random();
@@ -732,18 +801,14 @@ namespace ssbot_6_cs
             dirFlipTime = Program.time + RandomInterval(3000, 2000);
             radiusFlipTime = Program.time + RandomInterval(1000, 2000);
             lastAutopilotTime = 0;
-            lastRotatetTime = 0;
+            lastRotateTime = 0;
         }
 
         private long RandomInterval(int baseMs, int jitterMs)
             => baseMs + (long)(rnd.NextDouble() * jitterMs);
 
         private float RandomRadius(float range)
-        {
-            float minR = range * 0.82f;
-            float maxR = range * 0.95f;
-            return minR + (float)rnd.NextDouble() * (maxR - minR);
-        }
+            => range * (0.4f + (float)rnd.NextDouble() * 0.4f);
 
         public override bool Update(
             bool allowMovement,
@@ -754,171 +819,146 @@ namespace ssbot_6_cs
         {
             moved = false;
 
-            // Acquire target
             target = priorityTarget;
-            if (target == null) GetPriorityTarget();
-            if (target == null) GetTarget(maxTargetRange);
+            if (bot.ai is not AI_FarmAnatolia)
+            {
+                if (target == null) GetPriorityTarget();
+                if (target == null) GetTarget(maxTargetRange);
+            }
+            else
+            {
+                target = GetSpeedDemonTarget(priorityTarget, maxTargetRange);
+            }
             if (target == null)
             {
-                bot!.Shoot(false);
+                bot.Shoot(false);
                 lastTargetId = 0;
                 return false;
             }
 
-            if (bot.playerEntity.shieldMax < 930_000)
-            {
-                foreach (var tweak in Program.JYTweaks)
-                {
-                    var item = bot.inventory.GetItem(tweak);
-                    if (item != null)
-                    {
-                        bot.inventory.UseItem(item);
-                        break; // Stop after using the first available item
-                    }
-                }
-            }
-
-            // Compute distances and weapon
             float dist = Vector2.Distance(bot.playerEntity.position, target.position);
             var weapon = GetOptimalWeapon(dist) ?? GetHighestDpsWeapon();
             float wRange = weapon.range;
             float maxW = bot.weapons.Max(w => w.range);
 
-            // Initialize radius once
             if (currentRadius <= 0f)
                 currentRadius = RandomRadius(maxW);
 
-            // Flip direction timer
             if (Program.time > dirFlipTime)
             {
                 clockwise = !clockwise;
-                dirFlipTime = Program.time + RandomInterval(7000, 5000);
-                LogCombatState($"Direction flipped: {(clockwise ? "CW" : "CCW")}");
+                dirFlipTime = Program.time + RandomInterval(10000, 5000);
             }
 
-            // Randomize radius timer
             if (Program.time > radiusFlipTime)
             {
                 currentRadius = RandomRadius(maxW);
-                radiusFlipTime = Program.time + RandomInterval(1000, 2000);
-                LogCombatState($"New radius: {currentRadius:F0}");
+                radiusFlipTime = Program.time + RandomInterval(2000, 1200);
             }
 
-            float radius = currentRadius;
-            int candidateCount = 12;
-            Vector2 bestPoint = target.position;
-            float bestScore = float.MinValue;
+            var bestPoint = ComputeBestOrbitPoint(target, wRange);
 
-            // List of nearby enemy ships (excluding target)
-            var nearbyEnemies = bot.entityList.allShips
-                .Where(e => e.teamname == "Anatolians" && e.id != target.id)
-                .Where(e => Vector2.Distance(e.position, bot.playerEntity.position) < 5000f)
-                .ToList();
+            var obstacle = bot.Raycast(bot.playerEntity.position, target.position,
+                                       new List<int> {
+                                       Entity.EntityTypes.star,
+                                       Entity.EntityTypes.planet,
+                                       Entity.EntityTypes.wormhole,
+                                       Entity.EntityTypes.moon },
+                                       bot.playerEntity.id);
 
-            for (int i = 0; i < candidateCount; i++)
+            bool clearLOS = obstacle == null ||
+                            Vector2.Distance(target.position, obstacle.position) <
+                            Vector2.Distance(bot.playerEntity.position, obstacle.position);
+
+            if (allowMovement && Program.time > lastAutopilotTime + 300)
             {
-                float angle = (MathF.PI * 2 / candidateCount) * i;
-                Vector2 offset = new Vector2(MathF.Cos(angle), MathF.Sin(angle)) * radius;
-                Vector2 point = target.position + offset;
-
-                // Higher score for orbit points that are far from enemies, relative to this bot
-                float score = nearbyEnemies.Sum(e => Vector2.Distance(point, e.position));
-
-                if (score > bestScore)
-                {
-                    bestScore = score;
-                    bestPoint = point;
-                }
+                bot.Autopilot(bestPoint);
+                lastAutopilotTime = Program.time;
+                moved = true;
             }
 
-            var orbitPoint = bestPoint;
-
-            // Limit autopilot calls to at most once every 500ms
-            if (allowMovement)
+            if (allowRotation && Program.time > lastRotateTime + rotateInterval)
             {
-                if (bot.playerEntity.speed < 500)
-                {
-                    bot.Autopilot(orbitPoint);
-                    moved = true;
-                }
-                if (Program.time > lastAutopilotTime + 1000)
-                {
-                    bot.Autopilot(orbitPoint);
-                    lastAutopilotTime = Program.time;
-                    lastRotateTime = Program.time;
-                    moved = true;
-                }
-                if (dist > wRange)
-                {
-                    bot.Autopilot(orbitPoint);
-                    moved = true;
-
-                }
-                if (dist < wRange * 0.7 && Program.time > lastAutopilotTime + 200)
-                {
-                    dirFlipTime = Program.time;
-                    bot.Autopilot(orbitPoint);
-                    lastRotateTime = Program.time;
-                    lastAutopilotTime = Program.time;
-                    moved = true;
-
-                }
-                
-            }
-
-            // Rotation toward target
-            if (allowRotation)
-            {
-                if (Program.time > lastRotateTime + rotateInterval)
-                {
-                    bot.RotateTowards(ref target);
-                    lastRotateTime = Program.time;
-                    lastAutopilotTime = Program.time;
-                    rotateInterval = RandomInterval(200, 400);
-                    moved = true;
-                }
-            }
-
-            // Weapon firing
-            if (!bot.weaponUsedThisFrame)
-            {
-                var item = bot.inventory.GetItem(weapon.name);
-                if (item != null && bot.GetSelectedWeaponName() != item.name)
-                    bot.inventory.UseWeapon(item);
+                bot.RotateTowards(ref target);
+                lastRotateTime = Program.time;
+                rotateInterval = RandomInterval(200, 300);
+                moved = true;
             }
             bot.SelectTarget(target.id);
-
-            
-
-            var SDTrack = bot.inventory.GetItem(Program.SDTracker);
-            var SDTweak = bot.inventory.GetItem(Program.SDTweak);
-            var SDDevice = bot.inventory.GetItem(Program.SDDevice);
-            if (dist < wRange)
+            if (dist <= wRange && clearLOS)
             {
-                bot.Shoot(dist < wRange);
-                bot.inventory.UseItem(SDTweak);
-                bot.inventory.UseItem(SDTrack);
-                if (bot.playerEntity.energyPercent < 0.5f && SDDevice.charge > 0.3)
-                {
-                    bot.inventory.UseItem(SDDevice);
-                    bot.SendKey('6');
-                }
-                if (bot.playerEntity.energyPercent < 0.15f && SDDevice.charge > 0.1)
-                {
-                    bot.inventory.UseItem(SDDevice);
-                    bot.SendKey('6');
-                }
+                bot.SelectTarget(target.id);
+                UseCombatItems();
+                bot.Shoot(true);
+            }
+            else
+            {
+                bot.Shoot(false);
             }
 
-
-
-
-            // Finalize target
             if (targetId != lastTargetId)
                 bot.SelectTarget(ref target);
             lastTargetId = targetId;
 
             return true;
+
+            Vector2 ComputeBestOrbitPoint(Entity target, float range)
+            {
+                int candidateCount = 12;
+                float radius = currentRadius;
+                Vector2 bestPoint = target.position;
+                float bestScore = float.MinValue;
+
+                var nearbyEnemies = bot.entityList.allShips
+                    .Where(e => e.teamname == "Anatolians" && e.id != target.id)
+                    .Where(e => Vector2.Distance(e.position, target.position) < 5000f)
+                    .ToList();
+
+                for (int i = 0; i < candidateCount; i++)
+                {
+                    float angle = (MathF.PI * 2 / candidateCount) * i;
+                    Vector2 offset = new Vector2(MathF.Cos(angle), MathF.Sin(angle)) * radius;
+                    Vector2 point = target.position + offset;
+
+                    float enemyScore = nearbyEnemies.Sum(e => Vector2.Distance(point, e.position));
+                    var blocker = bot.Raycast(point, target.position, new List<int> {
+                    Entity.EntityTypes.star,
+                    Entity.EntityTypes.planet,
+                    Entity.EntityTypes.wormhole,
+                    Entity.EntityTypes.moon }, bot.playerEntity.id);
+
+                    bool goodLOS = blocker == null || Vector2.Distance(target.position, blocker.position) < Vector2.Distance(point, blocker.position);
+
+                    float score = enemyScore + (goodLOS ? 10000f : -5000f);
+                    if (score > bestScore)
+                    {
+                        bestScore = score;
+                        bestPoint = point;
+                    }
+                }
+                return bestPoint;
+            }
+
+            void UseCombatItems()
+            {
+                var sdTrack = bot.inventory.GetItem(Program.SDTracker);
+                var sdTweak = bot.inventory.GetItem(Program.SDTweak);
+                var sdDevice = bot.inventory.GetItem(Program.SDDevice);
+
+                bot.inventory.UseItem(sdTweak);
+                bot.inventory.UseItem(sdTrack);
+
+                if (bot.playerEntity.energyPercent < 0.15f && sdDevice.charge > 0.1f)
+                    FireSDDevice();
+                else if (bot.playerEntity.energyPercent < 0.5f && sdDevice.charge > 0.3f)
+                    FireSDDevice();
+
+                void FireSDDevice()
+                {
+                    bot.inventory.UseItem(sdDevice);
+                    bot.SendKey('6');
+                }
+            }
         }
     }
 }

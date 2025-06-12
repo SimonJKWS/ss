@@ -36,8 +36,133 @@
       "lockoutTime": 3600000000
     },
     {
-      "lockoutGalaxy": "DG Galileo 0.38",
-      "lockoutStart": 1749578672564,
+      "lockoutGalaxy": "DG Electra 12.348",
+      "lockoutStart": 1749582570537,
+      "lockoutTime": 3600000000
+    },
+    {
+      "lockoutGalaxy": "DG Trara 2.254B",
+      "lockoutStart": 1749584572936,
+      "lockoutTime": 3370000000
+    },
+    {
+      "lockoutGalaxy": "DG Piano 7.299",
+      "lockoutStart": 1749584708498,
+      "lockoutTime": 3600000000
+    },
+    {
+      "lockoutGalaxy": "DG Nullo Modo 2.133B",
+      "lockoutStart": 1749585701309,
+      "lockoutTime": 3418000000
+    },
+    {
+      "lockoutGalaxy": "DG Trara 0.103A",
+      "lockoutStart": 1749592034663,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Trara 2.103A",
+      "lockoutStart": 1749592060717,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Trara 11.103",
+      "lockoutStart": 1749592060721,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Trara 0.254A",
+      "lockoutStart": 1749592397766,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Trara 4.254A",
+      "lockoutStart": 1749592425490,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Trara 14.254",
+      "lockoutStart": 1749592425494,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Echo 0.316",
+      "lockoutStart": 1749592755325,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Echo 5.316",
+      "lockoutStart": 1749592766135,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Chort 0.430",
+      "lockoutStart": 1749592994837,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Chort 3.430",
+      "lockoutStart": 1749593021702,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Chort 0.468A",
+      "lockoutStart": 1749593212739,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Chort 3.468A",
+      "lockoutStart": 1749593217514,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Chort 0.468B",
+      "lockoutStart": 1749593296719,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Chort 4.468B",
+      "lockoutStart": 1749593303114,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Chort 10.468",
+      "lockoutStart": 1749593303118,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Robida 0.79C",
+      "lockoutStart": 1749593375764,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Robida 2.79C",
+      "lockoutStart": 1749593386968,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Robida 12.79",
+      "lockoutStart": 1749593386972,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Electra 0.472A",
+      "lockoutStart": 1749593499367,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Electra 3.472A",
+      "lockoutStart": 1749593537486,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Electra 0.472B",
+      "lockoutStart": 1749593626637,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Electra 2.472B",
+      "lockoutStart": 1749593634964,
       "lockoutTime": 3600000
     }
   ]

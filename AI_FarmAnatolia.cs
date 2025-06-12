@@ -16,6 +16,8 @@ internal class AI_FarmAnatolia : AI
     private const float HullFleeMargin = 1f;
     private const float CombatRange = 30_000f;
 
+    private BotInstance BotInstance;
+
     private static readonly HashSet<uint> ClaimedDebris = new();
 
     private enum FleeReason { None, Shield, Energy }
@@ -87,13 +89,64 @@ internal class AI_FarmAnatolia : AI
             Math.Abs(p.x - safe.x) <= 500f &&
             Math.Abs(p.y - safe.y) <= 500f);
     }
+    private void CrestDock()
+    {
+        var p = bot.currentLocation;
+        string AIBaseGal = "Pisidia";
+        if (p != AIBaseGal)
+        {
+            bot.SetPathTo(AIBaseGal);
+            bot.TraversePath();
+            LogAction("Moving to Dock");
+            return;
+        }
+        if (p == AIBaseGal)
+        {
+            var aibase = bot!.entityList.FindByName("Byzantion", ref bot.entityList.aibases);
+
+            if (aibase != null)
+            {
+                if (bot.IsDocked())
+                {
+                    LogAction("Docked");
+                }
+                bot.Autopilot(aibase.position);
+                float dist = Vector2.Distance(bot.playerEntity.position, aibase.position);
+                if (bot.playerEntity.speed < 100)
+                {
+                    bot.DockAt(aibase);
+                    LogAction("Docking");
+                    return;
+                }
+            } 
+
+        }
+    }
 
     public override void Update()
     {
         base.Update();
+        bot.statusLabel.ForeColor = Color.LightGreen;
         if (bot!.combatai == null) return;
-
+        if (bot.IsDead)
+        {
+            bot.statusLabel.ForeColor = Color.Red;
+            Program.Log("DEAD");
+            Program.Log("DEAD");
+            Program.Log("DEAD");
+            Program.Log("DEAD");
+            Program.Log("DEAD");
+            Program.Log("DEAD");
+            Program.Log("DEAD");
+            Program.Log("DEAD");
+            Program.Log("DEAD");
+            Program.Log("DEAD");
+            Program.Log("DEAD");
+            Program.Log("DEAD");
+            bot.Pause();
+        }
         var here = bot.currentLocation?.name ?? "";
+        var Warper = bot.inventory.GetItem(Program.WarperDevices);
 
         // 0️⃣ Entry: ensure in layer
         if (!galaxies.Contains(here))
@@ -128,15 +181,22 @@ internal class AI_FarmAnatolia : AI
                 e.teamname != "Anatolians"
              && e.teamname != "Eminence Front"))
         {
-            LogAction("Unrecognized faction detected—retreating");
+            bot.Shoot(false);
+            LogAction("Hostile Player In Gal");
+            bot.statusLabel.ForeColor = Color.Purple;
             if (!IsAtSafePoint())
                 FlyOut(GetNearestSafePoint());
+            if (!IsAtSafePoint() && bot.playerEntity.energyPercent > 0.1f)
+            {
+                bot.inventory.UseItem(Warper);
+            }
             return;
         }
 
         // 2️⃣ BOSS-SKIP: Strategos spotted?
         if (bot.entityList.allShips.Any(e => e.shipname == "Strategos"))
         {
+            bot.Shoot(false);
             LogAction("Boss ‘Strategos’ spotted—skipping system");
 
             // pick the next one only once
@@ -174,7 +234,6 @@ internal class AI_FarmAnatolia : AI
                 LogAction("Shield low—retreating to safe coordinates");
                 currentFlee = FleeReason.Shield;
                 fleePoint = GetSafeRetreatPoint();
-                LogAction($"Flee triggered: {currentFlee} (shield = {sp:P0})");
             }
             else if (ep < EnergyFleeLow)
             {
@@ -182,7 +241,6 @@ internal class AI_FarmAnatolia : AI
                 LogAction("Energy low—retreating to safe sun");
                 currentFlee = FleeReason.Energy;
                 fleePoint = GetSafeRetreatPoint();
-                LogAction($"Flee triggered: {currentFlee} (energy = {ep:P0})");
             }
         }
         // Handle active flee
@@ -193,12 +251,10 @@ internal class AI_FarmAnatolia : AI
 
             if (currentFlee == FleeReason.Shield && sp >= ShieldFleeHigh)
             {
-                LogAction("Shields restored—resuming");
                 done = true;
             }
             else if (currentFlee == FleeReason.Energy && ep >= EnergyFleeHigh)
             {
-                LogAction("Energy restored—resuming");
                 done = true;
             }
 
@@ -219,17 +275,47 @@ internal class AI_FarmAnatolia : AI
                 return; // stay in flee mode
             }
         }
-
+        //=============================
+        // Weapon Check
+        var wep = bot.inventory.GetItem(Program.SDWeapon);
+        if (wep.currentDurability < 3500)
+        {
+            LogAction("WEPDUR");
+            if (!IsAtSafePoint())
+                FlyOut(GetNearestSafePoint());
+            if (!IsAtSafePoint() && bot.playerEntity.energyPercent > 0.1f)
+            {
+                bot.inventory.UseItem(Warper);
+            }
+            return;
+        }
+        //=============================
+        // Trove Check
+        string Crests = "Cache of Anatolian Crests";
+        var CurCrests = bot.inventory.GetItem(Crests);
+        if (CurCrests != null && CurCrests.quantity > 7000)
+        {
+            CrestDock();
+            if (bot.IsDocked())
+            {
+                LogAction("Docked");
+                paused = true;
+            }
+            return;
+        }
         //=============================
         // 5️⃣  Combat
         var foes = bot.entityList.allShips
-                     .Where(e => e.teamname == "Anatolians")
-                     .ToList();
+             .Where(e => e.teamname == "Anatolians"
+                      && !string.Equals(e.shiptype, "Heavy Fighter", StringComparison.OrdinalIgnoreCase))
+             .ToList();
         if (foes.Any())
         {
             targetNextGalaxy = null;
             bool moved = false;
             bot.combatai.Update(true, true, out moved, CombatRange, null);
+            LogAction("Farming");
+            bot.statusLabel.ForeColor = Color.LightGreen;
             return;
         }
 
@@ -245,7 +331,6 @@ internal class AI_FarmAnatolia : AI
                 if (d.debrisType != Entity.DebrisTypes.cubeDebris)
                 {
                     ignoredDebris.Add(d.id);
-                    LogAction($"Debris {d.id} (waste, type=0x{d.debrisType:X4}) — ignoring.");
                     return false;
                 }
 
@@ -253,7 +338,6 @@ internal class AI_FarmAnatolia : AI
                  || d.position.y < minY || d.position.y > maxY)
                 {
                     ignoredDebris.Add(d.id);
-                    LogAction($"Debris {d.id} is out of bounds, ignoring.");
                     return false;
                 }
 
@@ -271,6 +355,10 @@ internal class AI_FarmAnatolia : AI
             {
                 bot.Shoot(false);
                 bot.Autopilot(debris.position);
+                if (bot.playerEntity.energyPercent > 0.6f)
+                {
+                    bot.TryUseSpeedUp(debris.position);
+                }
                 return; // fly first, then scoop
             }
 
@@ -286,7 +374,6 @@ internal class AI_FarmAnatolia : AI
             var stillThere = bot.entityList.GetEntityByID(debris.id);
             if (stillThere != null && Vector2.Distance(bot.playerEntity.position, stillThere.position) <= 50f)
             {
-                LogAction($"Scoop likely failed — removing debris {debris.id} from list");
                 ignoredDebris.Add(stillThere.id);
             }
 
@@ -299,7 +386,6 @@ internal class AI_FarmAnatolia : AI
         if (cleared.Count >= galaxies.Count)
         {
             cleared.Clear();
-            LogAction("All systems cleared—loop resets");
         }
         if (targetNextGalaxy == null)
         {
@@ -313,11 +399,14 @@ internal class AI_FarmAnatolia : AI
         {
             bot.SetPathTo(targetNextGalaxy);
             bot.TraversePath();
+            if (bot.playerEntity.energyPercent > 0.7f)
+            {
+                bot.inventory.UseItem(Warper);
+            }
             return;
         }
 
         // 9️⃣ Arrived
-        LogAction($"Arrived at {here}");
         targetNextGalaxy = null;
     }
 

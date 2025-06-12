@@ -1,3 +1,14 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "Fallen Stronghold",
+      "lockoutStart": 1749747055365,
+      "lockoutTime": 43745000
+    },
+    {
+      "lockoutGalaxy": "Fallen Flames",
+      "lockoutStart": 1749747504360,
+      "lockoutTime": 43296000
+    }
+  ]
 }

@@ -519,7 +519,7 @@ namespace ssbot_6_cs {
             return memory.ReadWString(memory.dockedAt);
         }
         // ===== Geometric
-        public Entity Raycast(Vector2 position, Vector2 pos2, List<int> typeMask, int ignore) {
+        public Entity Raycast(Vector2 position, Vector2 pos2, List<int> typeMask, uint ignore) {
             Entity closestEntity = null;
             float closestDist = float.PositiveInfinity;
 
@@ -787,9 +787,7 @@ namespace ssbot_6_cs {
             if (dist > 1500)
             {
                 if (forwardDot > 0.9f
-                    && velocityDot > 0.99f
-                    && ai is AI_Assist
-                    && AI_Assist.useWarpers)
+                    && velocityDot > 0.99f)
                 {
                     var item = inventory.GetItem(Program.WarperDevices);
                     var item2 = inventory.GetItem(Program.WarperDevices2);
@@ -909,7 +907,9 @@ namespace ssbot_6_cs {
         }
         private HashSet<char> mtxKeys = new();
         private bool mtxSendKey;
-        public async Task SendKey(char key) {
+        public async Task SendKey(char key) 
+        
+        {
             if(mtxSendKey) return;
             mtxSendKey = true;
             lock(mtxKeys) {
@@ -1003,7 +1003,7 @@ namespace ssbot_6_cs {
                 PostMessage(hWindow, WM_KEYUP, 0x53, 0);
                 PostMessage(hWindow, WM_KEYDOWN, 0x53, 0);
                 PostMessage(hWindow, WM_KEYUP, 0x53, 0);
-                await SendKey((char)Keys.S);
+                //await SendKey((char)Keys.S);
                 //SendKey((char)Keys.S); SendKey((char)Keys.S);
             }
             isShipStopped = false;
@@ -1084,6 +1084,7 @@ namespace ssbot_6_cs {
                 if (playerEntity.speed > playerEntity.speedMax + 10)
                 {
                 if (dot <= 0)
+                    
                     StopShip();
                 else
                     Unstop();
@@ -1208,7 +1209,7 @@ namespace ssbot_6_cs {
             SelectTarget(target.id);
             if(!target.isTractored || !playerEntity.isTractored) {
                 SendKey((char)0x47); // G
-                await Task.Delay(500);
+                await Task.Delay(1500);
             }
             mtxTractor = false;
         }
@@ -1432,6 +1433,34 @@ namespace ssbot_6_cs {
                     }
                 }
             }
+        }
+
+
+        public DateTime lastTweakUseTime = DateTime.MinValue; // Initial value
+        public readonly TimeSpan tweakCooldown = TimeSpan.FromMinutes(55);
+        private bool isUsingTweaks = false;
+        private async Task UseJYTweaks()
+        {
+            isUsingTweaks = true;
+
+            foreach (var tweak in Program.JYTweaks)
+            {
+                var item = inventory.GetItem(tweak);
+                if (item != null)
+                {
+                    inventory.UseItem(item);
+                    await Task.Delay(1000); // 1 second delay between each item use
+                }
+            }
+
+            lastTweakUseTime = DateTime.Now;
+            isUsingTweaks = false;
+        }
+
+        public bool ShouldUseJYTweaks()
+        {
+            // Check cooldown and condition
+            return (DateTime.Now - lastTweakUseTime >= tweakCooldown);
         }
 
         public void WarpThrough(Entity wormhole, bool slowDown = false) {
@@ -1816,6 +1845,7 @@ namespace ssbot_6_cs {
                     break;
             }
         }
+
         #endregion
         #region ===== Data dumps
         public delegate bool DumpEntitiesCallback(Entity entity);
@@ -2086,10 +2116,15 @@ namespace ssbot_6_cs {
                         CheckEnergyBankFuel();
                     }
 
-                    if (!playerEntity.isCloaked && !IsDead)
+                    if (!playerEntity.isCloaked && !IsDead && !docked)
                     {
                         SendKey((char)Keys.K);
 
+                    }
+
+                    if (!isUsingTweaks && combatai is CombatAI_SpeedDemon && (DateTime.Now - lastTweakUseTime >= TimeSpan.FromMinutes(55)))
+                    {
+                        _ = UseJYTweaks(); // Fire-and-forget async task
                     }
 
                     // Handle updating prices

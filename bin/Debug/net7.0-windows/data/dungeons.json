@@ -10818,16 +10818,16 @@
         "galaxy": "DG Karoth 2.458",
         "mobs": [
           {
-            "name": "santaclaustraphobia",
+            "name": "0100100012?",
             "ship": "Diamond Transport",
-            "level": 312,
+            "level": 296,
             "amount": 6
           },
           {
             "name": "AI Small Kinetic Missile",
             "ship": "Small Kinetic Missile Hull",
             "level": 312,
-            "amount": 1
+            "amount": 2
           }
         ]
       },
@@ -16114,16 +16114,16 @@
         "galaxy": "DG Hellingtons 3.81A",
         "mobs": [
           {
-            "name": "Nutty Kind of Magic Oooh!",
+            "name": "Selective angry Walnut",
             "ship": "Inequanimity",
-            "level": 494,
+            "level": 461,
             "amount": 6
           },
           {
             "name": "Inequalization Missile",
             "ship": "Tiny Nut Missile Hull",
-            "level": 477,
-            "amount": 4
+            "level": 461,
+            "amount": 8
           }
         ]
       },
@@ -20513,28 +20513,22 @@
         "galaxy": "DG Alnitak 0.7A",
         "mobs": [
           {
-            "name": "Lampshade",
+            "name": "CleansUpRealGood",
             "ship": "Sapphire Carrier",
             "level": 219,
             "amount": 5
           },
           {
-            "name": "S.B. Cornflower Eyes",
+            "name": "S.B. Bleu Lagun",
             "ship": "Space Blue Gamma",
-            "level": 530,
+            "level": 515,
             "amount": 1
           },
           {
             "name": "AI Medium Surgical Strike Missile",
             "ship": "Medium Surgical Strike Missile Hull",
             "level": 219,
-            "amount": 2
-          },
-          {
-            "name": "Space Blue Alpha Prototype Fighter",
-            "ship": "Space Blue Alpha Fighter Hull",
-            "level": 530,
-            "amount": 1
+            "amount": 4
           }
         ]
       },
@@ -27316,16 +27310,16 @@
         "galaxy": "DG Kitharz 2.542",
         "mobs": [
           {
-            "name": "Mah hart, mah sole",
+            "name": "Last Vegan",
             "ship": "Emerald Carrier",
-            "level": 318,
+            "level": 285,
             "amount": 8
           },
           {
             "name": "AI Medium Armor Piercing Missile",
             "ship": "Medium Armor Piercing Missile Hull",
             "level": 285,
-            "amount": 2
+            "amount": 4
           }
         ]
       },
@@ -27363,36 +27357,453 @@
     "name": "DG Freya 3.112",
     "rootGalaxy": "Freya",
     "depth": 3,
-    "isFullyExplored": false,
-    "levels": []
+    "isFullyExplored": true,
+    "levels": [
+      {
+        "galaxy": "DG Freya 3.112",
+        "mobs": [
+          {
+            "name": "Loathsome Catseye the Socialist",
+            "ship": "Bigger Green",
+            "level": 1721,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Freya 2.112",
+        "mobs": [
+          {
+            "name": "find yerself",
+            "ship": "Vulture",
+            "level": 1710,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Freya 1.112",
+        "mobs": [
+          {
+            "name": "Evader Pikkon the Terrible",
+            "ship": "Green Battleship",
+            "level": 2029,
+            "amount": 5
+          },
+          {
+            "name": "Agamemnon Fighter",
+            "ship": "Agamemnon Fighter Hull",
+            "level": 2005,
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Freya 0.112",
+        "mobs": [
+          {
+            "name": "Cheap Gas",
+            "ship": "Omega Platform",
+            "level": 1933,
+            "amount": 1
+          },
+          {
+            "name": "Tentacle Mulching",
+            "ship": "Roused Slumberchrome",
+            "level": 1013,
+            "amount": 6
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Freya 15.174",
     "rootGalaxy": "Freya",
     "depth": 15,
-    "isFullyExplored": false,
-    "levels": []
+    "isFullyExplored": true,
+    "levels": [
+      {
+        "galaxy": "DG Freya 15.174",
+        "mobs": [
+          {
+            "name": "Gibroldoben the Lost",
+            "ship": "Angry Icepick",
+            "level": 1826,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Freya 2.174A",
+        "mobs": [
+          {
+            "name": "Hedunkaplink the Snake",
+            "ship": "Angry Icepick",
+            "level": 1805,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Freya 1.174A",
+        "mobs": [
+          {
+            "name": "Execrable Vulcan Blood the Terrible",
+            "ship": "Bigger Green",
+            "level": 1718,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Freya 0.174A",
+        "mobs": [
+          {
+            "name": "Calamitous cOlaPsEd lUnG",
+            "ship": "Drop",
+            "level": 1640,
+            "amount": 1
+          },
+          {
+            "name": "pink plastic",
+            "ship": "Roused Slumberchrome",
+            "level": 1005,
+            "amount": 5
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Freya 5.191",
     "rootGalaxy": "Freya",
     "depth": 5,
-    "isFullyExplored": false,
-    "levels": []
+    "isFullyExplored": true,
+    "levels": [
+      {
+        "galaxy": "DG Freya 5.191",
+        "mobs": [
+          {
+            "name": "Loathsome Escalon the Corrupt",
+            "ship": "Green Battleship",
+            "level": 2035,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Freya 4.191",
+        "mobs": [
+          {
+            "name": "Baleful Forgotten the Corrupt",
+            "ship": "Enriched Forgone",
+            "level": 2028,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Freya 3.191",
+        "mobs": [
+          {
+            "name": "Evader Victor Lincoln the Corrupt",
+            "ship": "Bigger Green",
+            "level": 1725,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Freya 2.191",
+        "mobs": [
+          {
+            "name": "Marlinspike",
+            "ship": "Omega Platform",
+            "level": 1910,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Freya 1.191",
+        "mobs": [
+          {
+            "name": "Baneful Lets not turn out on the wrong foot the Twisted",
+            "ship": "Reaver",
+            "level": 1810,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Freya 0.191",
+        "mobs": [
+          {
+            "name": "Destroying Eat In Chicken",
+            "ship": "Drop",
+            "level": 1626,
+            "amount": 1
+          },
+          {
+            "name": "4getwhutUno",
+            "ship": "Cleft Claw",
+            "level": 1232,
+            "amount": 3
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Freya 9.200",
     "rootGalaxy": "Freya",
     "depth": 9,
-    "isFullyExplored": false,
-    "levels": []
+    "isFullyExplored": true,
+    "levels": [
+      {
+        "galaxy": "DG Freya 9.200",
+        "mobs": [
+          {
+            "name": "Beastly Forgotten the Snake",
+            "ship": "Enriched Forgone",
+            "level": 2031,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Freya 8.200",
+        "mobs": [
+          {
+            "name": "HawaiianShirtDay",
+            "ship": "Vulture",
+            "level": 1721,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Freya 7.200",
+        "mobs": [
+          {
+            "name": "NoobsGoneWild",
+            "ship": "Vulture",
+            "level": 1739,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Freya 6.200",
+        "mobs": [
+          {
+            "name": "Beastly Shawl the Corrupt",
+            "ship": "Green Battleship",
+            "level": 2010,
+            "amount": 5
+          },
+          {
+            "name": "Agamemnon Fighter",
+            "ship": "Agamemnon Fighter Hull",
+            "level": 2029,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Freya 5.200",
+        "mobs": [
+          {
+            "name": "Baneful Stupour Glue the Lost",
+            "ship": "Reaver",
+            "level": 1805,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Freya 4.200",
+        "mobs": [
+          {
+            "name": "Homicidal Viridian Green the Twisted",
+            "ship": "Bigger Green",
+            "level": 1710,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Freya 3.200",
+        "mobs": [
+          {
+            "name": "Fatal Forgotten the Twisted",
+            "ship": "Enriched Forgone",
+            "level": 2023,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Freya 2.200",
+        "mobs": [
+          {
+            "name": "StopRightThere",
+            "ship": "Omega Platform",
+            "level": 1920,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Freya 1.200",
+        "mobs": [
+          {
+            "name": "Damnable Stupour Glue the Lost",
+            "ship": "Reaver",
+            "level": 1824,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Freya 0.200",
+        "mobs": [
+          {
+            "name": "Hide yo kids, hide yo wife",
+            "ship": "Super Omega Platform",
+            "level": 3329,
+            "amount": 1
+          },
+          {
+            "name": "Execrable The Loony Kiwi",
+            "ship": "Bigger Green",
+            "level": 1526,
+            "amount": 5
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Freya 14.239",
     "rootGalaxy": "Freya",
     "depth": 14,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Freya 14.239",
+        "mobs": [
+          {
+            "name": "Daninkaforde the Vengeful",
+            "ship": "Angry Icepick",
+            "level": 1815,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Freya 9.239A",
+        "mobs": [
+          {
+            "name": "Loathsome Forgotten the Snake",
+            "ship": "Enriched Forgone",
+            "level": 2010,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Freya 8.239A",
+        "mobs": [
+          {
+            "name": "Initiator of Force Geraldine the Vegetarian",
+            "ship": "Green Battleship",
+            "level": 2023,
+            "amount": 5
+          },
+          {
+            "name": "Agamemnon Fighter",
+            "ship": "Agamemnon Fighter Hull",
+            "level": 2023,
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Freya 7.239A",
+        "mobs": [
+          {
+            "name": "Baleful Razvernation the Vegetarian",
+            "ship": "Green Battleship",
+            "level": 2026,
+            "amount": 6
+          },
+          {
+            "name": "Agamemnon Fighter",
+            "ship": "Agamemnon Fighter Hull",
+            "level": 2010,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Freya 3.239B",
+        "mobs": [
+          {
+            "name": "Homicidal Thrusting Velocity the Vengeful",
+            "ship": "Reaver",
+            "level": 1815,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Freya 2.239B",
+        "mobs": [
+          {
+            "name": "Loathsome Forgotten the Corrupt",
+            "ship": "Enriched Forgone",
+            "level": 2031,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Freya 1.239B",
+        "mobs": [
+          {
+            "name": "Ruthless Speed Wizard the Vegetarian",
+            "ship": "Reaver",
+            "level": 1823,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Freya 0.239B",
+        "mobs": [
+          {
+            "name": "Big Green Dreadnought",
+            "ship": "Big Green Dreadnought",
+            "level": 3319,
+            "amount": 1
+          },
+          {
+            "name": "Big Green Interceptor",
+            "ship": "Big Green Interceptor",
+            "level": 453,
+            "amount": 9
+          },
+          {
+            "name": "Death-Dealing Orca",
+            "ship": "Bigger Green",
+            "level": 1505,
+            "amount": 1
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Crux 10.761",
@@ -28193,8 +28604,104 @@
     "name": "DG Alwaid 13.489",
     "rootGalaxy": "Alwaid",
     "depth": 13,
-    "isFullyExplored": false,
-    "levels": []
+    "isFullyExplored": true,
+    "levels": [
+      {
+        "galaxy": "DG Alwaid 13.489",
+        "mobs": [
+          {
+            "name": "Flash Frontal",
+            "ship": "Reaver",
+            "level": 1218,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Alwaid 5.489A",
+        "mobs": [
+          {
+            "name": "Fatal Orc the Twisted",
+            "ship": "Green Battleship",
+            "level": 2015,
+            "amount": 3
+          },
+          {
+            "name": "Agamemnon Fighter",
+            "ship": "Agamemnon Fighter Hull",
+            "level": 2005,
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Alwaid 4.489A",
+        "mobs": [
+          {
+            "name": "Murderous Greenwich Mondrake the Vengeful",
+            "ship": "Bigger Green",
+            "level": 1715,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Alwaid 3.489A",
+        "mobs": [
+          {
+            "name": "Baleful Linivere the Corrupt",
+            "ship": "Bigger Green",
+            "level": 1736,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Alwaid 2.489A",
+        "mobs": [
+          {
+            "name": "Murderous Loogie Hocker the Corrupt",
+            "ship": "Bigger Green",
+            "level": 1710,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Alwaid 1.489A",
+        "mobs": [
+          {
+            "name": "Execrable Garlic the Vegetarian",
+            "ship": "Green Battleship",
+            "level": 2010,
+            "amount": 7
+          },
+          {
+            "name": "Agamemnon Fighter",
+            "ship": "Agamemnon Fighter Hull",
+            "level": 2000,
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Alwaid 0.489A",
+        "mobs": [
+          {
+            "name": "Presley Nielsen",
+            "ship": "Frail Glaucopennia",
+            "level": 3843,
+            "amount": 1
+          },
+          {
+            "name": "splitridicule",
+            "ship": "Cleft Claw",
+            "level": 1230,
+            "amount": 4
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Fenton 10.665",
@@ -28221,22 +28728,342 @@
     "name": "DG Letham 14.1",
     "rootGalaxy": "Letham",
     "depth": 14,
-    "isFullyExplored": false,
-    "levels": []
+    "isFullyExplored": true,
+    "levels": [
+      {
+        "galaxy": "DG Letham 14.1",
+        "mobs": [
+          {
+            "name": "Flipper",
+            "ship": "Big Green",
+            "level": 729,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Letham 4.1A",
+        "mobs": [
+          {
+            "name": "Sleep",
+            "ship": "Scruple",
+            "level": 1000,
+            "amount": 7
+          },
+          {
+            "name": "AI Medium Armor Piercing Missile",
+            "ship": "Medium Armor Piercing Missile Hull",
+            "level": 1000,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Letham 3.1A",
+        "mobs": [
+          {
+            "name": "CrustBurnedUnder",
+            "ship": "Roused Slumberchrome",
+            "level": 1029,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Letham 2.1A",
+        "mobs": [
+          {
+            "name": "I'm the pilot now",
+            "ship": "Roused Slumberchrome",
+            "level": 1005,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Letham 1.1A",
+        "mobs": [
+          {
+            "name": "Didjaknow",
+            "ship": "Roused Slumberchrome",
+            "level": 1018,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Letham 0.1A",
+        "mobs": [
+          {
+            "name": "Cake Feast",
+            "ship": "Vulture",
+            "level": 1715,
+            "amount": 1
+          },
+          {
+            "name": "keepin' it rizeal",
+            "ship": "Awakened Slumberchrome",
+            "level": 618,
+            "amount": 8
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Caffeine 8.141",
     "rootGalaxy": "Caffeine",
     "depth": 8,
-    "isFullyExplored": false,
-    "levels": []
+    "isFullyExplored": true,
+    "levels": [
+      {
+        "galaxy": "DG Caffeine 8.141",
+        "mobs": [
+          {
+            "name": "Beastly Big Green the Terrible",
+            "ship": "Bigger Green",
+            "level": 1726,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Caffeine 7.141",
+        "mobs": [
+          {
+            "name": "Homicidal Forgone the Snake",
+            "ship": "Enriched Forgone",
+            "level": 2040,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Caffeine 6.141",
+        "mobs": [
+          {
+            "name": "Heinous Big Green the Snake",
+            "ship": "Bigger Green",
+            "level": 1721,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Caffeine 5.141",
+        "mobs": [
+          {
+            "name": "Initiator of Force Streeter the Socialist",
+            "ship": "Bigger Green",
+            "level": 1705,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Caffeine 4.141",
+        "mobs": [
+          {
+            "name": "Whim Worshipping Glimmerslice the Corrupt",
+            "ship": "Green Battleship",
+            "level": 2019,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Caffeine 3.141",
+        "mobs": [
+          {
+            "name": "Beastly Hopeless Carooming the Terrible",
+            "ship": "Reaver",
+            "level": 1823,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Caffeine 2.141",
+        "mobs": [
+          {
+            "name": "Baneful One Way the Vegetarian",
+            "ship": "Reaver",
+            "level": 1820,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Caffeine 1.141",
+        "mobs": [
+          {
+            "name": "Deadly Stunning Mike the Lost",
+            "ship": "Reaver",
+            "level": 1824,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Caffeine 0.141",
+        "mobs": [
+          {
+            "name": "McFlirtypants",
+            "ship": "Frail Glaucopennia",
+            "level": 3823,
+            "amount": 1
+          },
+          {
+            "name": "Obscene Forgone the Socialist",
+            "ship": "UnForgone",
+            "level": 1634,
+            "amount": 3
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Caffeine 14.338",
     "rootGalaxy": "Caffeine",
     "depth": 14,
-    "isFullyExplored": false,
-    "levels": []
+    "isFullyExplored": true,
+    "levels": [
+      {
+        "galaxy": "DG Caffeine 14.338",
+        "mobs": [
+          {
+            "name": "Nanengamend the Vegetarian",
+            "ship": "Angry Icepick",
+            "level": 1823,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Caffeine 8.338A",
+        "mobs": [
+          {
+            "name": "Evader Forgotten the Snake",
+            "ship": "Enriched Forgone",
+            "level": 2029,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Caffeine 7.338A",
+        "mobs": [
+          {
+            "name": "raging pheromones",
+            "ship": "Vulture",
+            "level": 1734,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Caffeine 6.338A",
+        "mobs": [
+          {
+            "name": "Death-Dealing Chlorophyll the Lost",
+            "ship": "Green Battleship",
+            "level": 2015,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Caffeine 2.338A",
+        "mobs": [
+          {
+            "name": "Death-Dealing Harsh Vert the Lost",
+            "ship": "Bigger Green",
+            "level": 1726,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Caffeine 1.338A",
+        "mobs": [
+          {
+            "name": "Baneful Chlorophyll the Snake",
+            "ship": "Green Battleship",
+            "level": 2018,
+            "amount": 8
+          },
+          {
+            "name": "Agamemnon Fighter",
+            "ship": "Agamemnon Fighter Hull",
+            "level": 2005,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Caffeine 0.338A",
+        "mobs": [
+          {
+            "name": "surfer's kiss",
+            "ship": "Condor",
+            "level": 2136,
+            "amount": 1
+          },
+          {
+            "name": "schlimazel",
+            "ship": "Roused Slumberchrome",
+            "level": 1015,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Caffeine 2.338B",
+        "mobs": [
+          {
+            "name": "Fatal Linivere the Socialist",
+            "ship": "Green Battleship",
+            "level": 2005,
+            "amount": 7
+          },
+          {
+            "name": "Agamemnon Fighter",
+            "ship": "Agamemnon Fighter Hull",
+            "level": 2010,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Caffeine 1.338B",
+        "mobs": [
+          {
+            "name": "Damnable Overwhelming Momentum the Corrupt",
+            "ship": "Reaver",
+            "level": 1829,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Caffeine 0.338B",
+        "mobs": [
+          {
+            "name": "Heaven Faller",
+            "ship": "Red Wattage",
+            "level": 2833,
+            "amount": 1
+          },
+          {
+            "name": "bae day",
+            "ship": "Roused Slumberchrome",
+            "level": 1023,
+            "amount": 8
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Boron 9.800",
@@ -28430,15 +29257,257 @@
     "name": "DG Kitalpha 13.136",
     "rootGalaxy": "Kitalpha",
     "depth": 13,
-    "isFullyExplored": false,
-    "levels": []
+    "isFullyExplored": true,
+    "levels": [
+      {
+        "galaxy": "DG Kitalpha 13.136",
+        "mobs": [
+          {
+            "name": "Abastaphard the Twisted",
+            "ship": "Angry Icepick",
+            "level": 1810,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Kitalpha 8.136A",
+        "mobs": [
+          {
+            "name": "Ezmeldaflair the Corrupt",
+            "ship": "Angry Icepick",
+            "level": 1836,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Kitalpha 4.136B",
+        "mobs": [
+          {
+            "name": "carbonite frieze",
+            "ship": "Vulture",
+            "level": 1755,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Kitalpha 3.136B",
+        "mobs": [
+          {
+            "name": "Lethal Forgone the Lost",
+            "ship": "Enriched Forgone",
+            "level": 2023,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Kitalpha 2.136B",
+        "mobs": [
+          {
+            "name": "Homicidal Forgotten the Snake",
+            "ship": "Enriched Forgone",
+            "level": 2031,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Kitalpha 1.136B",
+        "mobs": [
+          {
+            "name": "Ruthless Emerald Icon the Terrible",
+            "ship": "Bigger Green",
+            "level": 1721,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Kitalpha 0.136B",
+        "mobs": [
+          {
+            "name": "Prince Valium",
+            "ship": "Omega Platform",
+            "level": 1926,
+            "amount": 1
+          },
+          {
+            "name": "mr outdoorsman",
+            "ship": "Roused Slumberchrome",
+            "level": 1018,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Kitalpha 2.136A",
+        "mobs": [
+          {
+            "name": "Liparfanet the Corrupt",
+            "ship": "Angry Icepick",
+            "level": 1819,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Kitalpha 1.136A",
+        "mobs": [
+          {
+            "name": "Baleful Forgone the Snake",
+            "ship": "Enriched Forgone",
+            "level": 2021,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Kitalpha 0.136A",
+        "mobs": [
+          {
+            "name": "one4priceof2",
+            "ship": "Omega BattleStation",
+            "level": 2515,
+            "amount": 1
+          },
+          {
+            "name": "Power",
+            "ship": "Scruple",
+            "level": 1010,
+            "amount": 8
+          },
+          {
+            "name": "AI Medium Armor Piercing Missile",
+            "ship": "Medium Armor Piercing Missile Hull",
+            "level": 1010,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Kitalpha 3.136C",
+        "mobs": [
+          {
+            "name": "Elandroment the Socialist",
+            "ship": "Angry Icepick",
+            "level": 1805,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Kitalpha 2.136C",
+        "mobs": [
+          {
+            "name": "Kanderopleque the Snake",
+            "ship": "Angry Icepick",
+            "level": 1816,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Kitalpha 1.136C",
+        "mobs": [
+          {
+            "name": "Homicidal Verdie the Socialist",
+            "ship": "Bigger Green",
+            "level": 1700,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Kitalpha 0.136C",
+        "mobs": [
+          {
+            "name": "Malignant Pengorban",
+            "ship": "Drop",
+            "level": 1615,
+            "amount": 1
+          },
+          {
+            "name": "Maleficent Flipper",
+            "ship": "Big Green",
+            "level": 987,
+            "amount": 8
+          },
+          {
+            "name": "Drop Missile",
+            "ship": "Drop Missile Hull",
+            "level": 1615,
+            "amount": 1
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Parmenides 13.91",
     "rootGalaxy": "Parmenides",
     "depth": 13,
-    "isFullyExplored": false,
-    "levels": []
+    "isFullyExplored": true,
+    "levels": [
+      {
+        "galaxy": "DG Parmenides 13.91",
+        "mobs": [
+          {
+            "name": "Kalonfaron the Socialist",
+            "ship": "Angry Icepick",
+            "level": 1805,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Parmenides 2.91A",
+        "mobs": [
+          {
+            "name": "Captain Obvious",
+            "ship": "Vulture",
+            "level": 1720,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Parmenides 1.91A",
+        "mobs": [
+          {
+            "name": "Deadly Flipper the Twisted",
+            "ship": "Green Battleship",
+            "level": 2005,
+            "amount": 3
+          },
+          {
+            "name": "Agamemnon Fighter",
+            "ship": "Agamemnon Fighter Hull",
+            "level": 2015,
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Parmenides 0.91A",
+        "mobs": [
+          {
+            "name": "Baleful Parralel Linus the Twisted",
+            "ship": "Reaver",
+            "level": 1832,
+            "amount": 1
+          },
+          {
+            "name": "Time",
+            "ship": "Scruple",
+            "level": 999,
+            "amount": 8
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Carroll 9.919",
@@ -28451,22 +29520,258 @@
     "name": "DG Piano 7.299",
     "rootGalaxy": "Piano",
     "depth": 7,
-    "isFullyExplored": false,
-    "levels": []
+    "isFullyExplored": true,
+    "levels": [
+      {
+        "galaxy": "DG Piano 7.299",
+        "mobs": [
+          {
+            "name": "Kilindricule",
+            "ship": "Icepick",
+            "level": 1318,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Piano 2.299A",
+        "mobs": [
+          {
+            "name": "tupperware",
+            "ship": "Prog Rosemaries",
+            "level": 1415,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Piano 1.299A",
+        "mobs": [
+          {
+            "name": "intimitedating",
+            "ship": "Roused Slumberchrome",
+            "level": 1020,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Piano 0.299A",
+        "mobs": [
+          {
+            "name": "phesis",
+            "ship": "Cleft Claw",
+            "level": 1229,
+            "amount": 1
+          },
+          {
+            "name": "CCTVGuide",
+            "ship": "Diamond Carrier",
+            "level": 343,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Piano 3.299B",
+        "mobs": [
+          {
+            "name": "pole 'n ta",
+            "ship": "Roused Slumberchrome",
+            "level": 1010,
+            "amount": 5
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Dominion 6.260",
     "rootGalaxy": "Dominion",
     "depth": 6,
-    "isFullyExplored": false,
-    "levels": []
+    "isFullyExplored": true,
+    "levels": [
+      {
+        "galaxy": "DG Dominion 6.260",
+        "mobs": [
+          {
+            "name": "Urqa'jiji Qua",
+            "ship": "Qokuji'qi",
+            "level": 1452,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Dominion 5.260",
+        "mobs": [
+          {
+            "name": "Enastaplast the Snake",
+            "ship": "Angry Icepick",
+            "level": 1821,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Dominion 4.260",
+        "mobs": [
+          {
+            "name": "Zap Brannigan",
+            "ship": "Vulture",
+            "level": 1710,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Dominion 3.260",
+        "mobs": [
+          {
+            "name": "Loathsome Alparde the Snake",
+            "ship": "Green Battleship",
+            "level": 2000,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Dominion 2.260",
+        "mobs": [
+          {
+            "name": "Deadly Fizbin of Misfortune the Terrible",
+            "ship": "Green Battleship",
+            "level": 2015,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Dominion 1.260",
+        "mobs": [
+          {
+            "name": "Lethal Vert the Corrupt",
+            "ship": "Green Battleship",
+            "level": 2018,
+            "amount": 4
+          },
+          {
+            "name": "Agamemnon Fighter",
+            "ship": "Agamemnon Fighter Hull",
+            "level": 2018,
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Dominion 0.260",
+        "mobs": [
+          {
+            "name": "The Server Hamster",
+            "ship": "Red Wattage",
+            "level": 2852,
+            "amount": 1
+          },
+          {
+            "name": "Cat Has Wares",
+            "ship": "Roused Slumberchrome",
+            "level": 1031,
+            "amount": 5
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Dominion 6.366",
     "rootGalaxy": "Dominion",
     "depth": 6,
-    "isFullyExplored": false,
-    "levels": []
+    "isFullyExplored": true,
+    "levels": [
+      {
+        "galaxy": "DG Dominion 6.366",
+        "mobs": [
+          {
+            "name": "Thrust Lunge",
+            "ship": "Reaver",
+            "level": 1210,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Dominion 5.366",
+        "mobs": [
+          {
+            "name": "nimrod",
+            "ship": "Vulture",
+            "level": 1749,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Dominion 4.366",
+        "mobs": [
+          {
+            "name": "Lambadrograd the Lost",
+            "ship": "Angry Icepick",
+            "level": 1825,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Dominion 3.366",
+        "mobs": [
+          {
+            "name": "Eliptogram the Snake",
+            "ship": "Angry Icepick",
+            "level": 1823,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Dominion 2.366",
+        "mobs": [
+          {
+            "name": "Death-Dealing Teal the Twisted",
+            "ship": "Bigger Green",
+            "level": 1726,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Dominion 1.366",
+        "mobs": [
+          {
+            "name": "Lethal Emerald Guard the Socialist",
+            "ship": "Bigger Green",
+            "level": 1726,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Dominion 0.366",
+        "mobs": [
+          {
+            "name": "make sum toys",
+            "ship": "Condor",
+            "level": 2139,
+            "amount": 1
+          },
+          {
+            "name": "Peddle Past",
+            "ship": "Nephil",
+            "level": 884,
+            "amount": 8
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Asterion 15.770",
@@ -28837,6 +30142,106 @@
             "amount": 6
           }
         ]
+      },
+      {
+        "galaxy": "DG Trara 7.103B",
+        "mobs": [
+          {
+            "name": "Noxious Dende on Steroids",
+            "ship": "Big Green",
+            "level": 960,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Trara 3.103B",
+        "mobs": [
+          {
+            "name": "Harambe Cultist",
+            "ship": "Roused Slumberchrome",
+            "level": 1018,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Trara 2.103B",
+        "mobs": [
+          {
+            "name": "Ejalfanorg",
+            "ship": "Icepick",
+            "level": 1326,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Trara 1.103B",
+        "mobs": [
+          {
+            "name": "Kiss the Cup",
+            "ship": "Prog Rosemaries",
+            "level": 1415,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Trara 0.103B",
+        "mobs": [
+          {
+            "name": "Bloody Forgone the Corrupt",
+            "ship": "UnForgone",
+            "level": 1610,
+            "amount": 1
+          },
+          {
+            "name": "tony aronica",
+            "ship": "Rosemaries",
+            "level": 926,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Trara 2.103C",
+        "mobs": [
+          {
+            "name": "Lokanthoreld",
+            "ship": "Icepick",
+            "level": 1321,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Trara 1.103C",
+        "mobs": [
+          {
+            "name": "The-Black-Turnip",
+            "ship": "Prog Rosemaries",
+            "level": 1410,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Trara 0.103C",
+        "mobs": [
+          {
+            "name": "Ur Qok UrQa?",
+            "ship": "Qokuji'qi",
+            "level": 1465,
+            "amount": 1
+          },
+          {
+            "name": "armordillo",
+            "ship": "Rosemaries",
+            "level": 913,
+            "amount": 2
+          }
+        ]
       }
     ]
   },
@@ -28927,6 +30332,117 @@
             "ship": "Awakened Slumberchrome",
             "level": 615,
             "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Trara 8.254B",
+        "mobs": [
+          {
+            "name": "All Man's Sky",
+            "ship": "Prog Rosemaries",
+            "level": 1421,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Trara 7.254B",
+        "mobs": [
+          {
+            "name": "Rancorous Forgotten",
+            "ship": "Forgone",
+            "level": 1142,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Trara 2.254B",
+        "mobs": [
+          {
+            "name": "Kanastophoil",
+            "ship": "Icepick",
+            "level": 1305,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Trara 1.254B",
+        "mobs": [
+          {
+            "name": "Unrelenting Orc",
+            "ship": "Big Green",
+            "level": 968,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Trara 0.254B",
+        "mobs": [
+          {
+            "name": "Yoda knows Nothing",
+            "ship": "Vulture",
+            "level": 1752,
+            "amount": 1
+          },
+          {
+            "name": "micheal with a b",
+            "ship": "Diamond Carrier",
+            "level": 343,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Trara 3.254C",
+        "mobs": [
+          {
+            "name": "Noxious Forgotten",
+            "ship": "Forgone",
+            "level": 1129,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Trara 2.254C",
+        "mobs": [
+          {
+            "name": "ICanPlay2",
+            "ship": "Prog Rosemaries",
+            "level": 1420,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Trara 1.254C",
+        "mobs": [
+          {
+            "name": "gacheINMYgash",
+            "ship": "Roused Slumberchrome",
+            "level": 1015,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Trara 0.254C",
+        "mobs": [
+          {
+            "name": "Fatal Carrion Emmission",
+            "ship": "Bigger Green",
+            "level": 1505,
+            "amount": 1
+          },
+          {
+            "name": "5318008",
+            "ship": "Awakened Slumberchrome",
+            "level": 623,
+            "amount": 8
           }
         ]
       }
@@ -29441,8 +30957,153 @@
     "name": "DG Alma Mater 11.523",
     "rootGalaxy": "Alma Mater",
     "depth": 11,
-    "isFullyExplored": false,
-    "levels": []
+    "isFullyExplored": true,
+    "levels": [
+      {
+        "galaxy": "DG Alma Mater 11.523",
+        "mobs": [
+          {
+            "name": "FIXtheSTOVE",
+            "ship": "Roused Slumberchrome",
+            "level": 1015,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Alma Mater 10.523",
+        "mobs": [
+          {
+            "name": "Brentmeister G.",
+            "ship": "Prog Rosemaries",
+            "level": 1415,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Alma Mater 2.523A",
+        "mobs": [
+          {
+            "name": "Murderous Slimeball",
+            "ship": "Bigger Green",
+            "level": 1545,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Alma Mater 1.523A",
+        "mobs": [
+          {
+            "name": "chewable vit-C",
+            "ship": "Cleft Claw",
+            "level": 1227,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Alma Mater 6.523B",
+        "mobs": [
+          {
+            "name": "sword gun",
+            "ship": "Cleft Claw",
+            "level": 1214,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Alma Mater 5.523B",
+        "mobs": [
+          {
+            "name": "Execrable Shawl",
+            "ship": "Bigger Green",
+            "level": 1523,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Alma Mater 4.523B",
+        "mobs": [
+          {
+            "name": "Savage Forgotten the Terrible",
+            "ship": "UnForgone",
+            "level": 1623,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Alma Mater 3.523B",
+        "mobs": [
+          {
+            "name": "Jack woz Ere",
+            "ship": "Cleft Claw",
+            "level": 1219,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Alma Mater 2.523B",
+        "mobs": [
+          {
+            "name": "Execrable Verdie",
+            "ship": "Bigger Green",
+            "level": 1520,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Alma Mater 1.523B",
+        "mobs": [
+          {
+            "name": "Cruel Forgone the Terrible",
+            "ship": "UnForgone",
+            "level": 1634,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Alma Mater 0.523B",
+        "mobs": [
+          {
+            "name": "Belinqamort the Corrupt",
+            "ship": "Angry Icepick",
+            "level": 1805,
+            "amount": 1
+          },
+          {
+            "name": "Nirvana",
+            "ship": "Scruple",
+            "level": 1022,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Alma Mater 0.523A",
+        "mobs": [
+          {
+            "name": "Brentmeister G.",
+            "ship": "Vulture",
+            "level": 1718,
+            "amount": 1
+          },
+          {
+            "name": "Qua jij'Uu",
+            "ship": "Jujuso'qi",
+            "level": 770,
+            "amount": 3
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Sarag 10.920",
@@ -29530,15 +31191,239 @@
     "name": "DG Japros 12.113",
     "rootGalaxy": "Japros",
     "depth": 12,
-    "isFullyExplored": false,
-    "levels": []
+    "isFullyExplored": true,
+    "levels": [
+      {
+        "galaxy": "DG Japros 12.113",
+        "mobs": [
+          {
+            "name": "Sleep",
+            "ship": "Scruple",
+            "level": 1012,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Japros 5.113A",
+        "mobs": [
+          {
+            "name": "CCTVGuide",
+            "ship": "Roused Slumberchrome",
+            "level": 1015,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Japros 4.113A",
+        "mobs": [
+          {
+            "name": "Wrathful Glimmer",
+            "ship": "Big Green",
+            "level": 973,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Japros 3.113A",
+        "mobs": [
+          {
+            "name": "Skroob",
+            "ship": "Prog Rosemaries",
+            "level": 1423,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Japros 2.113A",
+        "mobs": [
+          {
+            "name": "perchance2sigh",
+            "ship": "Roused Slumberchrome",
+            "level": 1020,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Japros 1.113A",
+        "mobs": [
+          {
+            "name": "Deadly Emerald Icon",
+            "ship": "Bigger Green",
+            "level": 1510,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Japros 0.113A",
+        "mobs": [
+          {
+            "name": "gulp ticket",
+            "ship": "Cleft Claw",
+            "level": 1243,
+            "amount": 1
+          },
+          {
+            "name": "Ur Kii UrQa",
+            "ship": "Jujuso'qi",
+            "level": 760,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Japros 5.113B",
+        "mobs": [
+          {
+            "name": "gen alpha",
+            "ship": "Roused Slumberchrome",
+            "level": 1023,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Japros 4.113B",
+        "mobs": [
+          {
+            "name": "Poisonous Forgotten",
+            "ship": "Forgone",
+            "level": 1110,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Japros 3.113B",
+        "mobs": [
+          {
+            "name": "Monsieur Blobby",
+            "ship": "Roused Slumberchrome",
+            "level": 1031,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Japros 2.113B",
+        "mobs": [
+          {
+            "name": "eager--igor",
+            "ship": "Roused Slumberchrome",
+            "level": 1005,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Japros 1.113B",
+        "mobs": [
+          {
+            "name": "Baubles and Bits",
+            "ship": "Cleft Claw",
+            "level": 1224,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Japros 0.113B",
+        "mobs": [
+          {
+            "name": "Ezmeldaflair the Twisted",
+            "ship": "Angry Icepick",
+            "level": 1810,
+            "amount": 1
+          },
+          {
+            "name": "Kii Kii Kii",
+            "ship": "Jujuso'qi",
+            "level": 768,
+            "amount": 3
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Japros 4.157",
     "rootGalaxy": "Japros",
     "depth": 4,
-    "isFullyExplored": false,
-    "levels": []
+    "isFullyExplored": true,
+    "levels": [
+      {
+        "galaxy": "DG Japros 4.157",
+        "mobs": [
+          {
+            "name": "Time",
+            "ship": "Scruple",
+            "level": 994,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Japros 3.157",
+        "mobs": [
+          {
+            "name": "MelonFelon",
+            "ship": "Roused Slumberchrome",
+            "level": 1015,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Japros 2.157",
+        "mobs": [
+          {
+            "name": "Hung boots",
+            "ship": "Roused Slumberchrome",
+            "level": 1020,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Japros 1.157",
+        "mobs": [
+          {
+            "name": "eatYerGreenz",
+            "ship": "Roused Slumberchrome",
+            "level": 1005,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Japros 0.157",
+        "mobs": [
+          {
+            "name": "Grim Forgotten the Corrupt",
+            "ship": "UnForgone",
+            "level": 1618,
+            "amount": 1
+          },
+          {
+            "name": "existence is pain",
+            "ship": "Diamond Carrier",
+            "level": 343,
+            "amount": 8
+          },
+          {
+            "name": "AI Medium Kinetic Missile",
+            "ship": "Medium Kinetic Missile Hull",
+            "level": 326,
+            "amount": 2
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG DDO 53 8.869",
@@ -29635,8 +31520,160 @@
     "name": "DG Midgard 10.182",
     "rootGalaxy": "Midgard",
     "depth": 10,
-    "isFullyExplored": false,
-    "levels": []
+    "isFullyExplored": true,
+    "levels": [
+      {
+        "galaxy": "DG Midgard 10.182",
+        "mobs": [
+          {
+            "name": "TeaseMe",
+            "ship": "Prog Rosemaries",
+            "level": 1418,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Midgard 9.182",
+        "mobs": [
+          {
+            "name": "Sincerity",
+            "ship": "Scruple",
+            "level": 1002,
+            "amount": 5
+          },
+          {
+            "name": "AI Medium Armor Piercing Missile",
+            "ship": "Medium Armor Piercing Missile Hull",
+            "level": 1013,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Midgard 8.182",
+        "mobs": [
+          {
+            "name": "Repugnant Forgotten",
+            "ship": "Forgone",
+            "level": 1120,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Midgard 7.182",
+        "mobs": [
+          {
+            "name": "life alert",
+            "ship": "Roused Slumberchrome",
+            "level": 1005,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Midgard 2.182B",
+        "mobs": [
+          {
+            "name": "Scrupulous",
+            "ship": "Scruple",
+            "level": 1008,
+            "amount": 8
+          },
+          {
+            "name": "AI Medium Armor Piercing Missile",
+            "ship": "Medium Armor Piercing Missile Hull",
+            "level": 1008,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Midgard 1.182B",
+        "mobs": [
+          {
+            "name": "Improv Tragedy",
+            "ship": "Nephil",
+            "level": 868,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Midgard 0.182B",
+        "mobs": [
+          {
+            "name": "Uzu Qokujii",
+            "ship": "Qokuji'qi",
+            "level": 1462,
+            "amount": 1
+          },
+          {
+            "name": "Qua jij'Uu",
+            "ship": "Jujuso'qi",
+            "level": 336,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Midgard 3.182A",
+        "mobs": [
+          {
+            "name": "Immunity",
+            "ship": "Scruple",
+            "level": 989,
+            "amount": 8
+          },
+          {
+            "name": "AI Medium Armor Piercing Missile",
+            "ship": "Medium Armor Piercing Missile Hull",
+            "level": 1004,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Midgard 2.182A",
+        "mobs": [
+          {
+            "name": "Government Worker Venomspade",
+            "ship": "Big Green",
+            "level": 960,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Midgard 1.182A",
+        "mobs": [
+          {
+            "name": "Spitoon-Goon",
+            "ship": "Roused Slumberchrome",
+            "level": 1026,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Midgard 0.182A",
+        "mobs": [
+          {
+            "name": "Cake Feast",
+            "ship": "Vulture",
+            "level": 1723,
+            "amount": 1
+          },
+          {
+            "name": "Ulderico",
+            "ship": "Shadow Turtle",
+            "level": 462,
+            "amount": 8
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Keys Moran 13.879",
@@ -29714,15 +31751,250 @@
     "name": "DG Hollis 5.130",
     "rootGalaxy": "Hollis",
     "depth": 5,
-    "isFullyExplored": false,
-    "levels": []
+    "isFullyExplored": true,
+    "levels": [
+      {
+        "galaxy": "DG Hollis 5.130",
+        "mobs": [
+          {
+            "name": "Jamuldareque",
+            "ship": "Icepick",
+            "level": 1316,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Hollis 4.130",
+        "mobs": [
+          {
+            "name": "Liber-Tea",
+            "ship": "Prog Rosemaries",
+            "level": 1410,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Hollis 3.130",
+        "mobs": [
+          {
+            "name": "playa-hata'",
+            "ship": "Roused Slumberchrome",
+            "level": 1005,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Hollis 2.130",
+        "mobs": [
+          {
+            "name": "lying liar",
+            "ship": "Prog Rosemaries",
+            "level": 1410,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Hollis 1.130",
+        "mobs": [
+          {
+            "name": "starving hippo",
+            "ship": "Roused Slumberchrome",
+            "level": 1005,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Hollis 0.130",
+        "mobs": [
+          {
+            "name": "niq? Kak!",
+            "ship": "Qokuji'qi",
+            "level": 1463,
+            "amount": 1
+          },
+          {
+            "name": "tugu pancoran",
+            "ship": "Rosemaries",
+            "level": 915,
+            "amount": 5
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Hollis 12.431",
     "rootGalaxy": "Hollis",
     "depth": 12,
-    "isFullyExplored": false,
-    "levels": []
+    "isFullyExplored": true,
+    "levels": [
+      {
+        "galaxy": "DG Hollis 12.431",
+        "mobs": [
+          {
+            "name": "Repugnant Teal",
+            "ship": "Big Green",
+            "level": 960,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Hollis 6.431A",
+        "mobs": [
+          {
+            "name": "Poisonous Fizbin of Misfortune",
+            "ship": "Big Green",
+            "level": 963,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Hollis 5.431A",
+        "mobs": [
+          {
+            "name": "Cruel Forgotten",
+            "ship": "Forgone",
+            "level": 1136,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Hollis 4.431A",
+        "mobs": [
+          {
+            "name": "AlwaysUseTrust",
+            "ship": "Prog Rosemaries",
+            "level": 1405,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Hollis 3.431A",
+        "mobs": [
+          {
+            "name": "Whydah",
+            "ship": "Roused Slumberchrome",
+            "level": 1010,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Hollis 2.431A",
+        "mobs": [
+          {
+            "name": "Bottom Feeder",
+            "ship": "Prog Rosemaries",
+            "level": 1420,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Hollis 1.431A",
+        "mobs": [
+          {
+            "name": "Cho Chicken",
+            "ship": "Roused Slumberchrome",
+            "level": 1010,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Hollis 0.431A",
+        "mobs": [
+          {
+            "name": "Qua jij'Uu",
+            "ship": "Qokuji'qi",
+            "level": 1452,
+            "amount": 1
+          },
+          {
+            "name": "Speakin' Irigu",
+            "ship": "Rosemaries",
+            "level": 915,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Hollis 4.431B",
+        "mobs": [
+          {
+            "name": "Ashuludance",
+            "ship": "Icepick",
+            "level": 1326,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Hollis 3.431B",
+        "mobs": [
+          {
+            "name": "Lowdown Amazonite Eyes",
+            "ship": "Big Green",
+            "level": 955,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Hollis 2.431B",
+        "mobs": [
+          {
+            "name": "Nirvana",
+            "ship": "Scruple",
+            "level": 1004,
+            "amount": 8
+          },
+          {
+            "name": "AI Medium Armor Piercing Missile",
+            "ship": "Medium Armor Piercing Missile Hull",
+            "level": 994,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Hollis 1.431B",
+        "mobs": [
+          {
+            "name": "Waste~Want~",
+            "ship": "Roused Slumberchrome",
+            "level": 1010,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Hollis 0.431B",
+        "mobs": [
+          {
+            "name": "tuna melt",
+            "ship": "Vulture",
+            "level": 1733,
+            "amount": 1
+          },
+          {
+            "name": "Kik Qua",
+            "ship": "Jujuso'qi",
+            "level": 770,
+            "amount": 2
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Vinge 10.678",
@@ -30301,8 +32573,131 @@
     "name": "DG Contrakk 9.77",
     "rootGalaxy": "Contrakk",
     "depth": 9,
-    "isFullyExplored": false,
-    "levels": []
+    "isFullyExplored": true,
+    "levels": [
+      {
+        "galaxy": "DG Contrakk 9.77",
+        "mobs": [
+          {
+            "name": "affable archangel",
+            "ship": "Nephil",
+            "level": 873,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Contrakk 8.77",
+        "mobs": [
+          {
+            "name": "Shirokodama",
+            "ship": "Roused Slumberchrome",
+            "level": 1010,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Contrakk 2.77A",
+        "mobs": [
+          {
+            "name": "Mindflayer's Emperor",
+            "ship": "Prog Rosemaries",
+            "level": 1400,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Contrakk 1.77A",
+        "mobs": [
+          {
+            "name": "FruitsDeMerde",
+            "ship": "Roused Slumberchrome",
+            "level": 1010,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Contrakk 0.77A",
+        "mobs": [
+          {
+            "name": "Xilthanthronood the Vengeful",
+            "ship": "Angry Icepick",
+            "level": 1800,
+            "amount": 1
+          },
+          {
+            "name": "shimmy center",
+            "ship": "Nephil",
+            "level": 902,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Contrakk 4.77B",
+        "mobs": [
+          {
+            "name": "spaces vs. tabs",
+            "ship": "Roused Slumberchrome",
+            "level": 1010,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Contrakk 3.77B",
+        "mobs": [
+          {
+            "name": "sunlightskin",
+            "ship": "Prog Rosemaries",
+            "level": 1423,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Contrakk 2.77B",
+        "mobs": [
+          {
+            "name": "Base Jazz",
+            "ship": "Cleft Claw",
+            "level": 1214,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Contrakk 1.77B",
+        "mobs": [
+          {
+            "name": "IsThisJazz",
+            "ship": "Roused Slumberchrome",
+            "level": 1018,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Contrakk 0.77B",
+        "mobs": [
+          {
+            "name": "Sir Humphrey",
+            "ship": "Vulture",
+            "level": 1721,
+            "amount": 1
+          },
+          {
+            "name": "May Knee Yak",
+            "ship": "Rosemaries",
+            "level": 916,
+            "amount": 6
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Talitha Borealis 3.752",
@@ -30971,15 +33366,333 @@
     "name": "DG Whitmore 14.504",
     "rootGalaxy": "Whitmore",
     "depth": 14,
-    "isFullyExplored": false,
-    "levels": []
+    "isFullyExplored": true,
+    "levels": [
+      {
+        "galaxy": "DG Whitmore 14.504",
+        "mobs": [
+          {
+            "name": "Amplifier",
+            "ship": "Scruple",
+            "level": 1010,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Whitmore 7.504A",
+        "mobs": [
+          {
+            "name": "konjoh lich",
+            "ship": "Roused Slumberchrome",
+            "level": 1010,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Whitmore 2.504B",
+        "mobs": [
+          {
+            "name": "trick baby",
+            "ship": "Roused Slumberchrome",
+            "level": 1000,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Whitmore 1.504B",
+        "mobs": [
+          {
+            "name": "nerf this item",
+            "ship": "Roused Slumberchrome",
+            "level": 1026,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Whitmore 0.504B",
+        "mobs": [
+          {
+            "name": "Iiquok KoQuii",
+            "ship": "Qokuji'qi",
+            "level": 1462,
+            "amount": 1
+          },
+          {
+            "name": "Ur Qok UrQa?",
+            "ship": "Jujuso'qi",
+            "level": 760,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Whitmore 3.504A",
+        "mobs": [
+          {
+            "name": "it's just yoga",
+            "ship": "Cleft Claw",
+            "level": 1214,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Whitmore 2.504A",
+        "mobs": [
+          {
+            "name": "pole 'n ta",
+            "ship": "Cleft Claw",
+            "level": 1219,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Whitmore 1.504A",
+        "mobs": [
+          {
+            "name": "Fatal Cyanide",
+            "ship": "Bigger Green",
+            "level": 1518,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Whitmore 0.504A",
+        "mobs": [
+          {
+            "name": "Boisterous Forgotten the Vegetarian",
+            "ship": "UnForgone",
+            "level": 1626,
+            "amount": 1
+          },
+          {
+            "name": "from the",
+            "ship": "Rosemaries",
+            "level": 915,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Whitmore 5.504C",
+        "mobs": [
+          {
+            "name": "Inkarri",
+            "ship": "Roused Slumberchrome",
+            "level": 1020,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Whitmore 4.504C",
+        "mobs": [
+          {
+            "name": "Evil Teal",
+            "ship": "Bigger Green",
+            "level": 1542,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Whitmore 3.504C",
+        "mobs": [
+          {
+            "name": "WillNotTurnPink",
+            "ship": "Cleft Claw",
+            "level": 1232,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Whitmore 2.504C",
+        "mobs": [
+          {
+            "name": "Choo Nana",
+            "ship": "Cleft Claw",
+            "level": 1232,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Whitmore 1.504C",
+        "mobs": [
+          {
+            "name": "Homicidal Seagreen",
+            "ship": "Bigger Green",
+            "level": 1519,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Whitmore 0.504C",
+        "mobs": [
+          {
+            "name": "Kik Qua",
+            "ship": "Qokuji'qi",
+            "level": 1478,
+            "amount": 1
+          },
+          {
+            "name": "GoldbergVermination",
+            "ship": "Rosemaries",
+            "level": 913,
+            "amount": 6
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Whitmore 10.527",
     "rootGalaxy": "Whitmore",
     "depth": 10,
-    "isFullyExplored": false,
-    "levels": []
+    "isFullyExplored": true,
+    "levels": [
+      {
+        "galaxy": "DG Whitmore 10.527",
+        "mobs": [
+          {
+            "name": "Keeping Up with the Cardassians",
+            "ship": "Nephil",
+            "level": 860,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Whitmore 2.527A",
+        "mobs": [
+          {
+            "name": "Pana de Que",
+            "ship": "Prog Rosemaries",
+            "level": 1415,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Whitmore 1.527A",
+        "mobs": [
+          {
+            "name": "Beastly Marta's Bridle",
+            "ship": "Bigger Green",
+            "level": 1519,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Whitmore 0.527A",
+        "mobs": [
+          {
+            "name": "Satuvanekh the Socialist",
+            "ship": "Angry Icepick",
+            "level": 1815,
+            "amount": 1
+          },
+          {
+            "name": "KoQuii niq",
+            "ship": "Jujuso'qi",
+            "level": 755,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Whitmore 6.527B",
+        "mobs": [
+          {
+            "name": "one4priceof2",
+            "ship": "Prog Rosemaries",
+            "level": 1429,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Whitmore 5.527B",
+        "mobs": [
+          {
+            "name": "Homicidal Poison",
+            "ship": "Bigger Green",
+            "level": 1515,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Whitmore 4.527B",
+        "mobs": [
+          {
+            "name": "triceraplops",
+            "ship": "Cleft Claw",
+            "level": 1224,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Whitmore 3.527B",
+        "mobs": [
+          {
+            "name": "Fatal Victor Lincoln",
+            "ship": "Bigger Green",
+            "level": 1523,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Whitmore 2.527B",
+        "mobs": [
+          {
+            "name": "Loathsome Snail",
+            "ship": "Bigger Green",
+            "level": 1505,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Whitmore 1.527B",
+        "mobs": [
+          {
+            "name": "Uj'qi Qokuji",
+            "ship": "Qokuji'qi",
+            "level": 1470,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Whitmore 0.527B",
+        "mobs": [
+          {
+            "name": "Evil Boogun the Socialist",
+            "ship": "Bigger Green",
+            "level": 1710,
+            "amount": 1
+          },
+          {
+            "name": "Your Friend",
+            "ship": "Rosemaries",
+            "level": 905,
+            "amount": 7
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Menkalinan 14.945",
@@ -31034,15 +33747,189 @@
     "name": "DG Electra 12.348",
     "rootGalaxy": "Electra",
     "depth": 12,
-    "isFullyExplored": false,
-    "levels": []
+    "isFullyExplored": true,
+    "levels": [
+      {
+        "galaxy": "DG Electra 12.348",
+        "mobs": [
+          {
+            "name": "AngerGreenBlaze",
+            "ship": "Big Green",
+            "level": 718,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Electra 2.348A",
+        "mobs": [
+          {
+            "name": "Peddle Past",
+            "ship": "Nephil",
+            "level": 878,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Electra 1.348A",
+        "mobs": [
+          {
+            "name": "Deleterious Large G",
+            "ship": "Big Green",
+            "level": 975,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Electra 0.348A",
+        "mobs": [
+          {
+            "name": "Evil Orc",
+            "ship": "Bigger Green",
+            "level": 1515,
+            "amount": 1
+          },
+          {
+            "name": "cOlaPsEd lUnG",
+            "ship": "Rosemaries",
+            "level": 923,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Electra 8.348B",
+        "mobs": [
+          {
+            "name": "Lowdown Forgotten",
+            "ship": "Forgone",
+            "level": 1129,
+            "amount": 7
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Electra 8.472",
     "rootGalaxy": "Electra",
     "depth": 8,
-    "isFullyExplored": false,
-    "levels": []
+    "isFullyExplored": true,
+    "levels": [
+      {
+        "galaxy": "DG Electra 8.472",
+        "mobs": [
+          {
+            "name": "Veni-VD-Vici",
+            "ship": "Nephil",
+            "level": 865,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Electra 7.472",
+        "mobs": [
+          {
+            "name": "Kalonfaron",
+            "ship": "Icepick",
+            "level": 1310,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Electra 2.472B",
+        "mobs": [
+          {
+            "name": "Samara",
+            "ship": "Nephil",
+            "level": 855,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Electra 1.472B",
+        "mobs": [
+          {
+            "name": "rosy ring",
+            "ship": "Roused Slumberchrome",
+            "level": 1000,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Electra 0.472B",
+        "mobs": [
+          {
+            "name": "Beastly Bazbar",
+            "ship": "Bigger Green",
+            "level": 1528,
+            "amount": 1
+          },
+          {
+            "name": "Alberto",
+            "ship": "Shadow Turtle",
+            "level": 462,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Electra 3.472A",
+        "mobs": [
+          {
+            "name": "otnemem",
+            "ship": "Roused Slumberchrome",
+            "level": 1010,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Electra 2.472A",
+        "mobs": [
+          {
+            "name": "skilmatic",
+            "ship": "Prog Rosemaries",
+            "level": 1413,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Electra 1.472A",
+        "mobs": [
+          {
+            "name": "Heinous Orca",
+            "ship": "Bigger Green",
+            "level": 1516,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Electra 0.472A",
+        "mobs": [
+          {
+            "name": "Ruthless Teal",
+            "ship": "Bigger Green",
+            "level": 1515,
+            "amount": 1
+          },
+          {
+            "name": "DBAweenie",
+            "ship": "Diamond Carrier",
+            "level": 310,
+            "amount": 8
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Brachium 7.232",
@@ -31782,8 +34669,182 @@
     "name": "DG Robida 12.79",
     "rootGalaxy": "Robida",
     "depth": 12,
-    "isFullyExplored": false,
-    "levels": []
+    "isFullyExplored": true,
+    "levels": [
+      {
+        "galaxy": "DG Robida 12.79",
+        "mobs": [
+          {
+            "name": "Olymphogreque",
+            "ship": "Icepick",
+            "level": 1315,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Robida 8.79A",
+        "mobs": [
+          {
+            "name": "Qinangamix",
+            "ship": "Icepick",
+            "level": 1320,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Robida 7.79A",
+        "mobs": [
+          {
+            "name": "Chakra",
+            "ship": "Scruple",
+            "level": 1026,
+            "amount": 6
+          },
+          {
+            "name": "AI Medium Armor Piercing Missile",
+            "ship": "Medium Armor Piercing Missile Hull",
+            "level": 994,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Robida 6.79A",
+        "mobs": [
+          {
+            "name": "Malvolimind",
+            "ship": "Icepick",
+            "level": 1318,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Robida 2.79A",
+        "mobs": [
+          {
+            "name": "Diot Coke",
+            "ship": "Prog Rosemaries",
+            "level": 1405,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Robida 1.79A",
+        "mobs": [
+          {
+            "name": "Malicious Lemmy Le Grun",
+            "ship": "Big Green",
+            "level": 965,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Robida 0.79A",
+        "mobs": [
+          {
+            "name": "Bob the Spaceman",
+            "ship": "Cleft Claw",
+            "level": 1232,
+            "amount": 1
+          },
+          {
+            "name": "homesick hero",
+            "ship": "Diamond Carrier",
+            "level": 326,
+            "amount": 7
+          },
+          {
+            "name": "AI Medium Kinetic Missile",
+            "ship": "Medium Kinetic Missile Hull",
+            "level": 326,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Robida 2.79B",
+        "mobs": [
+          {
+            "name": "Megadodo",
+            "ship": "Roused Slumberchrome",
+            "level": 1010,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Robida 1.79B",
+        "mobs": [
+          {
+            "name": "Cycle of Violets",
+            "ship": "Roused Slumberchrome",
+            "level": 1021,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Robida 0.79B",
+        "mobs": [
+          {
+            "name": "Homicidal Amazonite Eyes",
+            "ship": "Bigger Green",
+            "level": 1523,
+            "amount": 1
+          },
+          {
+            "name": "Blasteroidz",
+            "ship": "Awakened Slumberchrome",
+            "level": 610,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Robida 2.79C",
+        "mobs": [
+          {
+            "name": "Idiom Ve Paz",
+            "ship": "Nephil",
+            "level": 889,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Robida 1.79C",
+        "mobs": [
+          {
+            "name": "dredi-Knight",
+            "ship": "Nephil",
+            "level": 873,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Robida 0.79C",
+        "mobs": [
+          {
+            "name": "Homicidal Pikkon",
+            "ship": "Bigger Green",
+            "level": 1513,
+            "amount": 1
+          },
+          {
+            "name": "Pain and Poetry",
+            "ship": "SawtoothX",
+            "level": 355,
+            "amount": 7
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Kabdhilinan 7.296",
@@ -32608,36 +35669,656 @@
     "name": "DG Neo 10.186",
     "rootGalaxy": "Neo",
     "depth": 10,
-    "isFullyExplored": false,
-    "levels": []
+    "isFullyExplored": true,
+    "levels": [
+      {
+        "galaxy": "DG Neo 10.186",
+        "mobs": [
+          {
+            "name": "Eliptogram",
+            "ship": "Icepick",
+            "level": 1305,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Neo 6.186A",
+        "mobs": [
+          {
+            "name": "Calamitous Pale Yellow-Blue",
+            "ship": "Big Green",
+            "level": 989,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Neo 2.186A",
+        "mobs": [
+          {
+            "name": "Pestilent Forgone",
+            "ship": "Forgone",
+            "level": 1118,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Neo 1.186A",
+        "mobs": [
+          {
+            "name": "La Poderosa",
+            "ship": "Prog Rosemaries",
+            "level": 1413,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Neo 0.186A",
+        "mobs": [
+          {
+            "name": "Can't You Steer?",
+            "ship": "Reaver",
+            "level": 1220,
+            "amount": 1
+          },
+          {
+            "name": "Stranger Stuff",
+            "ship": "Rosemaries",
+            "level": 918,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Neo 2.186B",
+        "mobs": [
+          {
+            "name": "stringCheezeTheory",
+            "ship": "Nephil",
+            "level": 873,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Neo 1.186B",
+        "mobs": [
+          {
+            "name": "Red Shirt",
+            "ship": "Prog Rosemaries",
+            "level": 1434,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Neo 0.186B",
+        "mobs": [
+          {
+            "name": "ravalomanana",
+            "ship": "Cleft Claw",
+            "level": 1214,
+            "amount": 1
+          },
+          {
+            "name": "spkrfone",
+            "ship": "Diamond Carrier",
+            "level": 310,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Neo 2.186C",
+        "mobs": [
+          {
+            "name": "Tranquility",
+            "ship": "Scruple",
+            "level": 999,
+            "amount": 6
+          },
+          {
+            "name": "AI Medium Armor Piercing Missile",
+            "ship": "Medium Armor Piercing Missile Hull",
+            "level": 989,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Neo 1.186C",
+        "mobs": [
+          {
+            "name": "Relaxation",
+            "ship": "Scruple",
+            "level": 1005,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Neo 0.186C",
+        "mobs": [
+          {
+            "name": "Ruthless Greenster",
+            "ship": "Bigger Green",
+            "level": 1505,
+            "amount": 1
+          },
+          {
+            "name": "Maul Rat",
+            "ship": "SawtoothX",
+            "level": 370,
+            "amount": 8
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Neo 5.465",
     "rootGalaxy": "Neo",
     "depth": 5,
-    "isFullyExplored": false,
-    "levels": []
+    "isFullyExplored": true,
+    "levels": [
+      {
+        "galaxy": "DG Neo 5.465",
+        "mobs": [
+          {
+            "name": "Bucket Method",
+            "ship": "Nephil",
+            "level": 868,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Neo 4.465",
+        "mobs": [
+          {
+            "name": "Homepwner",
+            "ship": "Prog Rosemaries",
+            "level": 1416,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Neo 3.465",
+        "mobs": [
+          {
+            "name": "Philangrinet",
+            "ship": "Icepick",
+            "level": 1329,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Neo 2.465",
+        "mobs": [
+          {
+            "name": "Resonance",
+            "ship": "Scruple",
+            "level": 1008,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Neo 1.465",
+        "mobs": [
+          {
+            "name": "mr choo choo",
+            "ship": "Prog Rosemaries",
+            "level": 1413,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Neo 0.465",
+        "mobs": [
+          {
+            "name": "Fatal Vulcan Blood",
+            "ship": "Bigger Green",
+            "level": 1510,
+            "amount": 1
+          },
+          {
+            "name": "In Flew Enza",
+            "ship": "Diamond Carrier",
+            "level": 326,
+            "amount": 6
+          },
+          {
+            "name": "AI Medium Kinetic Missile",
+            "ship": "Medium Kinetic Missile Hull",
+            "level": 326,
+            "amount": 2
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Grattan 12.329",
     "rootGalaxy": "Grattan",
     "depth": 12,
-    "isFullyExplored": false,
-    "levels": []
+    "isFullyExplored": true,
+    "levels": [
+      {
+        "galaxy": "DG Grattan 12.329",
+        "mobs": [
+          {
+            "name": "Bloody Forgotten the Snake",
+            "ship": "UnForgone",
+            "level": 1629,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Grattan 3.329A",
+        "mobs": [
+          {
+            "name": "Death-Dealing Catseye",
+            "ship": "Bigger Green",
+            "level": 1510,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Grattan 2.329A",
+        "mobs": [
+          {
+            "name": "Disasterous Forgone the Terrible",
+            "ship": "UnForgone",
+            "level": 1605,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Grattan 1.329A",
+        "mobs": [
+          {
+            "name": "Can't go right can you?",
+            "ship": "Reaver",
+            "level": 1218,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Grattan 0.329A",
+        "mobs": [
+          {
+            "name": "Gulendomend the Snake",
+            "ship": "Angry Icepick",
+            "level": 1831,
+            "amount": 1
+          },
+          {
+            "name": "Suqqa KoQuii",
+            "ship": "Jujuso'qi",
+            "level": 765,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Grattan 7.329B",
+        "mobs": [
+          {
+            "name": "Bleeding Eyes",
+            "ship": "Cleft Claw",
+            "level": 1214,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Grattan 6.329B",
+        "mobs": [
+          {
+            "name": "Deadly Emerald Shield",
+            "ship": "Bigger Green",
+            "level": 1523,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Grattan 5.329B",
+        "mobs": [
+          {
+            "name": "Uzu Qokujii",
+            "ship": "Qokuji'qi",
+            "level": 1447,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Grattan 4.329B",
+        "mobs": [
+          {
+            "name": "Ukuk'ik Qi",
+            "ship": "Qokuji'qi",
+            "level": 1452,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Grattan 3.329B",
+        "mobs": [
+          {
+            "name": "Can't Turn? Blame the Cops",
+            "ship": "Reaver",
+            "level": 1229,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Grattan 2.329B",
+        "mobs": [
+          {
+            "name": "Momental Trust",
+            "ship": "Reaver",
+            "level": 1205,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Grattan 1.329B",
+        "mobs": [
+          {
+            "name": "Dilphandomerde the Vengeful",
+            "ship": "Angry Icepick",
+            "level": 1820,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Grattan 0.329B",
+        "mobs": [
+          {
+            "name": "Ju-In-Ju-Lie",
+            "ship": "Omega Platform",
+            "level": 1900,
+            "amount": 1
+          },
+          {
+            "name": "Resonation",
+            "ship": "Scruple",
+            "level": 1010,
+            "amount": 6
+          },
+          {
+            "name": "AI Medium Armor Piercing Missile",
+            "ship": "Medium Armor Piercing Missile Hull",
+            "level": 1017,
+            "amount": 2
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Redwheelz 7.16",
     "rootGalaxy": "Redwheelz",
     "depth": 7,
-    "isFullyExplored": false,
-    "levels": []
+    "isFullyExplored": true,
+    "levels": [
+      {
+        "galaxy": "DG Redwheelz 7.16",
+        "mobs": [
+          {
+            "name": "Nut Flush",
+            "ship": "Roused Slumberchrome",
+            "level": 1010,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Redwheelz 6.16",
+        "mobs": [
+          {
+            "name": "Baneful Catseye",
+            "ship": "Bigger Green",
+            "level": 1521,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Redwheelz 5.16",
+        "mobs": [
+          {
+            "name": "Initiator of Force Greenskin",
+            "ship": "Bigger Green",
+            "level": 1513,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Redwheelz 4.16",
+        "mobs": [
+          {
+            "name": "Boisterous Forgotten the Twisted",
+            "ship": "UnForgone",
+            "level": 1605,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Redwheelz 3.16",
+        "mobs": [
+          {
+            "name": "Deleterious Forgone the Vegetarian",
+            "ship": "UnForgone",
+            "level": 1615,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Redwheelz 2.16",
+        "mobs": [
+          {
+            "name": "Warp Forwards",
+            "ship": "Reaver",
+            "level": 1229,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Redwheelz 1.16",
+        "mobs": [
+          {
+            "name": "Ur Qok UrQa?",
+            "ship": "Qokuji'qi",
+            "level": 1467,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Redwheelz 0.16",
+        "mobs": [
+          {
+            "name": "Crybaby Clown",
+            "ship": "Omega BattleStation",
+            "level": 2532,
+            "amount": 1
+          },
+          {
+            "name": "Base Forgone",
+            "ship": "Forgone",
+            "level": 1132,
+            "amount": 3
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Redwheelz 11.438",
     "rootGalaxy": "Redwheelz",
     "depth": 11,
-    "isFullyExplored": false,
-    "levels": []
+    "isFullyExplored": true,
+    "levels": [
+      {
+        "galaxy": "DG Redwheelz 11.438",
+        "mobs": [
+          {
+            "name": "Fatal Verdie",
+            "ship": "Bigger Green",
+            "level": 1535,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Redwheelz 10.438",
+        "mobs": [
+          {
+            "name": "Spaceman Spiff",
+            "ship": "Roused Slumberchrome",
+            "level": 1010,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Redwheelz 2.438A",
+        "mobs": [
+          {
+            "name": "Baby Ben",
+            "ship": "Cleft Claw",
+            "level": 1214,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Redwheelz 1.438A",
+        "mobs": [
+          {
+            "name": "loyle2capo",
+            "ship": "Roused Slumberchrome",
+            "level": 1010,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Redwheelz 0.438A",
+        "mobs": [
+          {
+            "name": "Chewing Gum",
+            "ship": "Reaver",
+            "level": 1221,
+            "amount": 1
+          },
+          {
+            "name": "Juju'jiji",
+            "ship": "Jujuso'qi",
+            "level": 778,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Redwheelz 6.438B",
+        "mobs": [
+          {
+            "name": "PinchYouMayurasana",
+            "ship": "Cleft Claw",
+            "level": 1224,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Redwheelz 2.438B",
+        "mobs": [
+          {
+            "name": "The Senior Notebooks",
+            "ship": "Cleft Claw",
+            "level": 1219,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Redwheelz 1.438B",
+        "mobs": [
+          {
+            "name": "Fiction",
+            "ship": "Cleft Claw",
+            "level": 1224,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Redwheelz 0.438B",
+        "mobs": []
+      },
+      {
+        "galaxy": "DG Redwheelz 2.438C",
+        "mobs": [
+          {
+            "name": "Cruel Forgone the Terrible",
+            "ship": "UnForgone",
+            "level": 1628,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Redwheelz 1.438C",
+        "mobs": [
+          {
+            "name": "Uuu'Akka",
+            "ship": "Qokuji'qi",
+            "level": 1462,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Redwheelz 0.438C",
+        "mobs": [
+          {
+            "name": "Evil Forgotten the Vegetarian",
+            "ship": "Enriched Forgone",
+            "level": 2020,
+            "amount": 1
+          },
+          {
+            "name": "Juju'jiji",
+            "ship": "Jujuso'qi",
+            "level": 770,
+            "amount": 5
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Saran 7.836",
@@ -32869,8 +36550,70 @@
     "name": "DG Versailles 4.377",
     "rootGalaxy": "Versailles",
     "depth": 4,
-    "isFullyExplored": false,
-    "levels": []
+    "isFullyExplored": true,
+    "levels": [
+      {
+        "galaxy": "DG Versailles 4.377",
+        "mobs": [
+          {
+            "name": "The Loony Kiwi",
+            "ship": "Big Green",
+            "level": 724,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Versailles 3.377",
+        "mobs": [
+          {
+            "name": "Power",
+            "ship": "Scruple",
+            "level": 1004,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Versailles 2.377",
+        "mobs": [
+          {
+            "name": "Angry Bazbar",
+            "ship": "Big Green",
+            "level": 978,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Versailles 1.377",
+        "mobs": [
+          {
+            "name": "Mathesar",
+            "ship": "Prog Rosemaries",
+            "level": 1410,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Versailles 0.377",
+        "mobs": [
+          {
+            "name": "doctor hoop",
+            "ship": "Cleft Claw",
+            "level": 1219,
+            "amount": 1
+          },
+          {
+            "name": "Kik Qua",
+            "ship": "Jujuso'qi",
+            "level": 352,
+            "amount": 7
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Yokota 8.791",
@@ -33923,15 +37666,272 @@
     "name": "DG Nullo Modo 14.133",
     "rootGalaxy": "Nullo Modo",
     "depth": 14,
-    "isFullyExplored": false,
-    "levels": []
+    "isFullyExplored": true,
+    "levels": [
+      {
+        "galaxy": "DG Nullo Modo 14.133",
+        "mobs": [
+          {
+            "name": "Fatal Crab Grass",
+            "ship": "Bigger Green",
+            "level": 1515,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Nullo Modo 4.133A",
+        "mobs": [
+          {
+            "name": "Damnable Garlic",
+            "ship": "Bigger Green",
+            "level": 1510,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Nullo Modo 3.133A",
+        "mobs": [
+          {
+            "name": "Jumpturner",
+            "ship": "Reaver",
+            "level": 1205,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Nullo Modo 2.133A",
+        "mobs": [
+          {
+            "name": "Ur Qok UrQa?",
+            "ship": "Qokuji'qi",
+            "level": 1452,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Nullo Modo 1.133A",
+        "mobs": [
+          {
+            "name": "Vile Forgotten the Lost",
+            "ship": "UnForgone",
+            "level": 1610,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Nullo Modo 0.133A",
+        "mobs": [
+          {
+            "name": "Lethal Bazbar the Lost",
+            "ship": "Green Battleship",
+            "level": 2010,
+            "amount": 1
+          },
+          {
+            "name": "Pestilential AngerGreenBlaze",
+            "ship": "Big Green",
+            "level": 968,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Nullo Modo 8.133B",
+        "mobs": [
+          {
+            "name": "oopsie woopsie",
+            "ship": "Cleft Claw",
+            "level": 1243,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Nullo Modo 7.133B",
+        "mobs": [
+          {
+            "name": "Uu'Qok Ur",
+            "ship": "Qokuji'qi",
+            "level": 1452,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Nullo Modo 6.133B",
+        "mobs": [
+          {
+            "name": "Juju'jiji",
+            "ship": "Qokuji'qi",
+            "level": 1463,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Nullo Modo 2.133B",
+        "mobs": [
+          {
+            "name": "Qua jij'Uu",
+            "ship": "Qokuji'qi",
+            "level": 1447,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Nullo Modo 1.133B",
+        "mobs": [
+          {
+            "name": "Penendogrande the Terrible",
+            "ship": "Angry Icepick",
+            "level": 1810,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Nullo Modo 0.133B",
+        "mobs": [
+          {
+            "name": "Ruthless Forgone the Socialist",
+            "ship": "Enriched Forgone",
+            "level": 2016,
+            "amount": 1
+          },
+          {
+            "name": "Malvolimind",
+            "ship": "Icepick",
+            "level": 1315,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Nullo Modo 2.133C",
+        "mobs": [
+          {
+            "name": "Can't You Steer?",
+            "ship": "Reaver",
+            "level": 1215,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Nullo Modo 1.133C",
+        "mobs": [
+          {
+            "name": "Qua jij'Uu",
+            "ship": "Qokuji'qi",
+            "level": 1473,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Nullo Modo 0.133C",
+        "mobs": [
+          {
+            "name": "Hulk pet",
+            "ship": "Omega Platform",
+            "level": 1929,
+            "amount": 1
+          },
+          {
+            "name": "Xilthanthronood",
+            "ship": "Icepick",
+            "level": 1326,
+            "amount": 5
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Nullo Modo 5.506",
     "rootGalaxy": "Nullo Modo",
     "depth": 5,
-    "isFullyExplored": false,
-    "levels": []
+    "isFullyExplored": true,
+    "levels": [
+      {
+        "galaxy": "DG Nullo Modo 5.506",
+        "mobs": [
+          {
+            "name": "Ur Kii UrQa",
+            "ship": "Qokuji'qi",
+            "level": 1462,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Nullo Modo 4.506",
+        "mobs": [
+          {
+            "name": "Uj'qi Qokuji",
+            "ship": "Qokuji'qi",
+            "level": 1470,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Nullo Modo 3.506",
+        "mobs": [
+          {
+            "name": "Unrelenting Forgone the Twisted",
+            "ship": "UnForgone",
+            "level": 1600,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Nullo Modo 2.506",
+        "mobs": [
+          {
+            "name": "Ur Kii UrQa",
+            "ship": "Qokuji'qi",
+            "level": 1463,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Nullo Modo 1.506",
+        "mobs": [
+          {
+            "name": "Venemous Forgotten the Corrupt",
+            "ship": "UnForgone",
+            "level": 1610,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Nullo Modo 0.506",
+        "mobs": [
+          {
+            "name": "Whim Worshipping Garlic the Twisted",
+            "ship": "Green Battleship",
+            "level": 2005,
+            "amount": 1
+          },
+          {
+            "name": "UrQa Kasa'uu",
+            "ship": "Jujuso'qi",
+            "level": 760,
+            "amount": 8
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Erroneous 7.721",
@@ -35397,8 +39397,153 @@
     "name": "DG Solemn 11.40",
     "rootGalaxy": "Solemn",
     "depth": 11,
-    "isFullyExplored": false,
-    "levels": []
+    "isFullyExplored": true,
+    "levels": [
+      {
+        "galaxy": "DG Solemn 11.40",
+        "mobs": [
+          {
+            "name": "Stormin' Norman",
+            "ship": "Nephil",
+            "level": 873,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Solemn 10.40",
+        "mobs": [
+          {
+            "name": "Viridian Green",
+            "ship": "Big Green",
+            "level": 728,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Solemn 9.40",
+        "mobs": [
+          {
+            "name": "dil hai",
+            "ship": "Prog Rosemaries",
+            "level": 1428,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Solemn 8.40",
+        "mobs": [
+          {
+            "name": "frozen.tuna.bomb",
+            "ship": "Roused Slumberchrome",
+            "level": 1010,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Solemn 7.40",
+        "mobs": [
+          {
+            "name": "Pengorban",
+            "ship": "Roused Slumberchrome",
+            "level": 1020,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Solemn 2.40B",
+        "mobs": [
+          {
+            "name": "little.earl.meaning",
+            "ship": "Prog Rosemaries",
+            "level": 1405,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Solemn 1.40B",
+        "mobs": [
+          {
+            "name": "Ruthless Marta's Bridle",
+            "ship": "Bigger Green",
+            "level": 1529,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Solemn 0.40B",
+        "mobs": [
+          {
+            "name": "Unrelenting Forgotten the Twisted",
+            "ship": "UnForgone",
+            "level": 1615,
+            "amount": 1
+          },
+          {
+            "name": "metal cap'n",
+            "ship": "Rosemaries",
+            "level": 913,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Solemn 3.40A",
+        "mobs": [
+          {
+            "name": "1pointGOTE",
+            "ship": "Prog Rosemaries",
+            "level": 1429,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Solemn 2.40A",
+        "mobs": [
+          {
+            "name": "JustBringDonuts",
+            "ship": "Prog Rosemaries",
+            "level": 1423,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Solemn 1.40A",
+        "mobs": [
+          {
+            "name": "Friendy-Wendy",
+            "ship": "Roused Slumberchrome",
+            "level": 1010,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Solemn 0.40A",
+        "mobs": [
+          {
+            "name": "Harsth Forwards",
+            "ship": "Reaver",
+            "level": 1234,
+            "amount": 1
+          },
+          {
+            "name": "Kii Kii Kii",
+            "ship": "Jujuso'qi",
+            "level": 775,
+            "amount": 3
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Sadatoni 11.137",
@@ -36110,15 +40255,206 @@
     "name": "DG Chort 3.430",
     "rootGalaxy": "Chort",
     "depth": 3,
-    "isFullyExplored": false,
-    "levels": []
+    "isFullyExplored": true,
+    "levels": [
+      {
+        "galaxy": "DG Chort 3.430",
+        "mobs": [
+          {
+            "name": "Betsy Brittlestar",
+            "ship": "Big Green",
+            "level": 725,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Chort 2.430",
+        "mobs": [
+          {
+            "name": "Guld",
+            "ship": "Prog Rosemaries",
+            "level": 1405,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Chort 1.430",
+        "mobs": [
+          {
+            "name": "Amplifier",
+            "ship": "Scruple",
+            "level": 1004,
+            "amount": 8
+          },
+          {
+            "name": "AI Medium Armor Piercing Missile",
+            "ship": "Medium Armor Piercing Missile Hull",
+            "level": 1008,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Chort 0.430",
+        "mobs": [
+          {
+            "name": "Teneldamir the Terrible",
+            "ship": "Angry Icepick",
+            "level": 1829,
+            "amount": 1
+          },
+          {
+            "name": "Salt Miner",
+            "ship": "Nephil",
+            "level": 870,
+            "amount": 3
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Chort 10.468",
     "rootGalaxy": "Chort",
     "depth": 10,
-    "isFullyExplored": false,
-    "levels": []
+    "isFullyExplored": true,
+    "levels": [
+      {
+        "galaxy": "DG Chort 10.468",
+        "mobs": [
+          {
+            "name": "Time",
+            "ship": "Scruple",
+            "level": 1015,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Chort 9.468",
+        "mobs": [
+          {
+            "name": "reanimatrix",
+            "ship": "Roused Slumberchrome",
+            "level": 1025,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Chort 4.468B",
+        "mobs": [
+          {
+            "name": "MC Hawking",
+            "ship": "Roused Slumberchrome",
+            "level": 1026,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Chort 3.468B",
+        "mobs": [
+          {
+            "name": "as in itsy",
+            "ship": "Roused Slumberchrome",
+            "level": 1005,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Chort 2.468B",
+        "mobs": [
+          {
+            "name": "Baneful Nail",
+            "ship": "Bigger Green",
+            "level": 1520,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Chort 1.468B",
+        "mobs": [
+          {
+            "name": "yerAlwaysSorry",
+            "ship": "Cleft Claw",
+            "level": 1224,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Chort 0.468B",
+        "mobs": [
+          {
+            "name": "Ejalfanorg the Vengeful",
+            "ship": "Angry Icepick",
+            "level": 1823,
+            "amount": 1
+          },
+          {
+            "name": "Urqa'jiji Qua",
+            "ship": "Jujuso'qi",
+            "level": 750,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Chort 3.468A",
+        "mobs": [
+          {
+            "name": "Gentle Reader",
+            "ship": "Roused Slumberchrome",
+            "level": 1005,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Chort 2.468A",
+        "mobs": [
+          {
+            "name": "Chad Lord 9000",
+            "ship": "Roused Slumberchrome",
+            "level": 1005,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Chort 1.468A",
+        "mobs": [
+          {
+            "name": "pick pixels",
+            "ship": "Prog Rosemaries",
+            "level": 1410,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Chort 0.468A",
+        "mobs": [
+          {
+            "name": "Baleful Boogun",
+            "ship": "Bigger Green",
+            "level": 1510,
+            "amount": 1
+          },
+          {
+            "name": "Elongated Musky",
+            "ship": "Nephil",
+            "level": 875,
+            "amount": 4
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Aisi 5.695",
@@ -36512,14 +40848,149 @@
     "rootGalaxy": "Grasping Hands",
     "depth": 7,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Grasping Hands 7.177",
+        "mobs": [
+          {
+            "name": "Silus Cucumber",
+            "ship": "Big Green",
+            "level": 736,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Grasping Hands 6.177",
+        "mobs": [
+          {
+            "name": "Grim Forgotten",
+            "ship": "Forgone",
+            "level": 1128,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Grasping Hands 2.177A",
+        "mobs": [
+          {
+            "name": "Sleep",
+            "ship": "Scruple",
+            "level": 984,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Grasping Hands 1.177A",
+        "mobs": [
+          {
+            "name": "onetwopickupshoe",
+            "ship": "Roused Slumberchrome",
+            "level": 1020,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Grasping Hands 0.177A",
+        "mobs": [
+          {
+            "name": "Baleful Cyanide",
+            "ship": "Bigger Green",
+            "level": 1532,
+            "amount": 1
+          },
+          {
+            "name": "Hooley Hooper",
+            "ship": "Nephil",
+            "level": 870,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Grasping Hands 2.177B",
+        "mobs": [
+          {
+            "name": "CocoCabanaBoy",
+            "ship": "Nephil",
+            "level": 865,
+            "amount": 7
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Grasping Hands 4.208",
     "rootGalaxy": "Grasping Hands",
     "depth": 4,
-    "isFullyExplored": false,
-    "levels": []
+    "isFullyExplored": true,
+    "levels": [
+      {
+        "galaxy": "DG Grasping Hands 4.208",
+        "mobs": [
+          {
+            "name": "Farundenquet",
+            "ship": "Icepick",
+            "level": 1324,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Grasping Hands 3.208",
+        "mobs": [
+          {
+            "name": "ChAiNp0DdEd",
+            "ship": "Roused Slumberchrome",
+            "level": 1023,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Grasping Hands 2.208",
+        "mobs": [
+          {
+            "name": "0xdeadbeef",
+            "ship": "Prog Rosemaries",
+            "level": 1400,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Grasping Hands 1.208",
+        "mobs": [
+          {
+            "name": "sixandsixisnine",
+            "ship": "Roused Slumberchrome",
+            "level": 1005,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Grasping Hands 0.208",
+        "mobs": [
+          {
+            "name": "UrQa Kasa'uu",
+            "ship": "Qokuji'qi",
+            "level": 1452,
+            "amount": 1
+          },
+          {
+            "name": "Juju'jiji",
+            "ship": "Jujuso'qi",
+            "level": 369,
+            "amount": 7
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Clute 5.735",
@@ -36696,14 +41167,221 @@
     "rootGalaxy": "Fast Fortune",
     "depth": 13,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Fast Fortune 13.15",
+        "mobs": [
+          {
+            "name": "Harmful Glimmerslice",
+            "ship": "Big Green",
+            "level": 963,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Fast Fortune 8.15A",
+        "mobs": [
+          {
+            "name": "McFlirtypants",
+            "ship": "Prog Rosemaries",
+            "level": 1423,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Fast Fortune 3.15A",
+        "mobs": [
+          {
+            "name": "I'm doing my part!",
+            "ship": "Roused Slumberchrome",
+            "level": 1010,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Fast Fortune 2.15A",
+        "mobs": [
+          {
+            "name": "Diedb4Ilived.",
+            "ship": "Roused Slumberchrome",
+            "level": 1015,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Fast Fortune 1.15A",
+        "mobs": [
+          {
+            "name": "dvorakdar",
+            "ship": "Cleft Claw",
+            "level": 1214,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Fast Fortune 0.15A",
+        "mobs": [
+          {
+            "name": "Pain and Poetry",
+            "ship": "Vulture",
+            "level": 1723,
+            "amount": 1
+          },
+          {
+            "name": "Speckled Jim",
+            "ship": "Nephil",
+            "level": 863,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Fast Fortune 3.15B",
+        "mobs": [
+          {
+            "name": "Foul Forgone",
+            "ship": "Forgone",
+            "level": 1105,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Fast Fortune 2.15B",
+        "mobs": [
+          {
+            "name": "708708",
+            "ship": "Roused Slumberchrome",
+            "level": 1010,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Fast Fortune 1.15B",
+        "mobs": [
+          {
+            "name": "Evil Pikkon",
+            "ship": "Bigger Green",
+            "level": 1528,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Fast Fortune 0.15B",
+        "mobs": [
+          {
+            "name": "Suqqa KoQuii",
+            "ship": "Qokuji'qi",
+            "level": 1457,
+            "amount": 1
+          },
+          {
+            "name": "Fascist Bugs",
+            "ship": "Rosemaries",
+            "level": 905,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Fast Fortune 3.15C",
+        "mobs": [
+          {
+            "name": "Mortal Gruniclaus",
+            "ship": "Big Green",
+            "level": 955,
+            "amount": 8
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Fast Fortune 14.501",
     "rootGalaxy": "Fast Fortune",
     "depth": 14,
-    "isFullyExplored": false,
-    "levels": []
+    "isFullyExplored": true,
+    "levels": [
+      {
+        "galaxy": "DG Fast Fortune 14.501",
+        "mobs": [
+          {
+            "name": "beast with horns",
+            "ship": "Prog Rosemaries",
+            "level": 1418,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Fast Fortune 4.501A",
+        "mobs": [
+          {
+            "name": "Jiqastonaqt",
+            "ship": "Icepick",
+            "level": 1323,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Fast Fortune 3.501A",
+        "mobs": [
+          {
+            "name": "Pestilential Toad",
+            "ship": "Big Green",
+            "level": 984,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Fast Fortune 2.501A",
+        "mobs": [
+          {
+            "name": "Maleficent Forgotten",
+            "ship": "Forgone",
+            "level": 1142,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Fast Fortune 1.501A",
+        "mobs": [
+          {
+            "name": "Z-Orderz",
+            "ship": "Prog Rosemaries",
+            "level": 1410,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Fast Fortune 0.501A",
+        "mobs": [
+          {
+            "name": "Hister",
+            "ship": "Cleft Claw",
+            "level": 1229,
+            "amount": 1
+          },
+          {
+            "name": "0xc0d3 0xb10a 0xt",
+            "ship": "Awakened Slumberchrome",
+            "level": 615,
+            "amount": 8
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Galdwick 10.482",
@@ -36869,8 +41547,59 @@
     "name": "DG Moore 9.71",
     "rootGalaxy": "Moore",
     "depth": 9,
-    "isFullyExplored": false,
-    "levels": []
+    "isFullyExplored": true,
+    "levels": [
+      {
+        "galaxy": "DG Moore 9.71",
+        "mobs": [
+          {
+            "name": "Hawser's Bight",
+            "ship": "Nephil",
+            "level": 876,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Moore 2.71A",
+        "mobs": [
+          {
+            "name": "Grim Forgotten",
+            "ship": "Forgone",
+            "level": 1137,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Moore 1.71A",
+        "mobs": [
+          {
+            "name": "Baubles and Bits",
+            "ship": "Prog Rosemaries",
+            "level": 1410,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Moore 0.71A",
+        "mobs": [
+          {
+            "name": "Deadly Fremen Yellow Addition",
+            "ship": "Bigger Green",
+            "level": 1526,
+            "amount": 1
+          },
+          {
+            "name": "hippie monkshroom",
+            "ship": "SawtoothX",
+            "level": 360,
+            "amount": 8
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Biancotti 4.453",
@@ -37537,15 +42266,161 @@
     "name": "DG Garp 8.52",
     "rootGalaxy": "Garp",
     "depth": 8,
-    "isFullyExplored": false,
-    "levels": []
+    "isFullyExplored": true,
+    "levels": [
+      {
+        "galaxy": "DG Garp 8.52",
+        "mobs": [
+          {
+            "name": "kaya doorjam",
+            "ship": "Cleft Claw",
+            "level": 1214,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Garp 2.52A",
+        "mobs": [
+          {
+            "name": "soggy skies",
+            "ship": "Roused Slumberchrome",
+            "level": 1015,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Garp 1.52A",
+        "mobs": [
+          {
+            "name": "liquid carnage",
+            "ship": "Roused Slumberchrome",
+            "level": 1023,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Garp 0.52A",
+        "mobs": [
+          {
+            "name": "Deadly Vulcan Blood the Socialist",
+            "ship": "Green Battleship",
+            "level": 2019,
+            "amount": 1
+          },
+          {
+            "name": "Urqa'jiji Qua",
+            "ship": "Jujuso'qi",
+            "level": 778,
+            "amount": 4
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Garp 10.443",
     "rootGalaxy": "Garp",
     "depth": 10,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Garp 10.443",
+        "mobs": [
+          {
+            "name": "in--sane",
+            "ship": "Cleft Claw",
+            "level": 1224,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Garp 9.443",
+        "mobs": [
+          {
+            "name": "Initiator of Force Emerald Guard",
+            "ship": "Bigger Green",
+            "level": 1537,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Garp 8.443",
+        "mobs": [
+          {
+            "name": "Deleterious Forgotten the Terrible",
+            "ship": "UnForgone",
+            "level": 1610,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Garp 4.443B",
+        "mobs": [
+          {
+            "name": "inclement-wetter",
+            "ship": "Cleft Claw",
+            "level": 1219,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Garp 3.443B",
+        "mobs": [
+          {
+            "name": "Whim Worshipping Snail",
+            "ship": "Bigger Green",
+            "level": 1505,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Garp 2.443B",
+        "mobs": [
+          {
+            "name": "gen z",
+            "ship": "Cleft Claw",
+            "level": 1224,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Garp 1.443B",
+        "mobs": [
+          {
+            "name": "Uu'Qok Ur",
+            "ship": "Qokuji'qi",
+            "level": 1447,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Garp 0.443B",
+        "mobs": [
+          {
+            "name": "Ruthless Forgotten the Socialist",
+            "ship": "Enriched Forgone",
+            "level": 2020,
+            "amount": 1
+          },
+          {
+            "name": "Suicidal Laviscous",
+            "ship": "Big Green",
+            "level": 955,
+            "amount": 3
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Kress 12.893",
@@ -37715,7 +42590,7 @@
     "name": "DG Dublin 4.500",
     "rootGalaxy": "Dublin",
     "depth": 4,
-    "isFullyExplored": false,
+    "isFullyExplored": true,
     "levels": [
       {
         "galaxy": "DG Dublin 4.500",
@@ -37746,6 +42621,34 @@
             "name": "Atrocious Vert",
             "ship": "Big Green",
             "level": 955,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Dublin 1.500",
+        "mobs": [
+          {
+            "name": "scarfITdown",
+            "ship": "Roused Slumberchrome",
+            "level": 1020,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Dublin 0.500",
+        "mobs": [
+          {
+            "name": "Noxious Forgotten the Terrible",
+            "ship": "UnForgone",
+            "level": 1635,
+            "amount": 1
+          },
+          {
+            "name": "Roberto",
+            "ship": "Shadow Turtle",
+            "level": 484,
             "amount": 8
           }
         ]
@@ -37917,8 +42820,147 @@
     "name": "DG Vis 11.271",
     "rootGalaxy": "Vis",
     "depth": 11,
-    "isFullyExplored": false,
-    "levels": []
+    "isFullyExplored": true,
+    "levels": [
+      {
+        "galaxy": "DG Vis 11.271",
+        "mobs": [
+          {
+            "name": "Wrathful Forgotten the Lost",
+            "ship": "UnForgone",
+            "level": 1620,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Vis 10.271",
+        "mobs": [
+          {
+            "name": "Poisonous Forgone the Vegetarian",
+            "ship": "UnForgone",
+            "level": 1619,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Vis 9.271",
+        "mobs": [
+          {
+            "name": "No Rights.",
+            "ship": "Reaver",
+            "level": 1210,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Vis 8.271",
+        "mobs": [
+          {
+            "name": "Turnoff",
+            "ship": "Reaver",
+            "level": 1223,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Vis 7.271",
+        "mobs": [
+          {
+            "name": "niq? Kak!",
+            "ship": "Qokuji'qi",
+            "level": 1462,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Vis 6.271",
+        "mobs": [
+          {
+            "name": "Can't go left can you?",
+            "ship": "Reaver",
+            "level": 1226,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Vis 5.271",
+        "mobs": [
+          {
+            "name": "Ishi'qii",
+            "ship": "Qokuji'qi",
+            "level": 1457,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Vis 4.271",
+        "mobs": [
+          {
+            "name": "OperaHatingThetan",
+            "ship": "Vulture",
+            "level": 1738,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Vis 3.271",
+        "mobs": [
+          {
+            "name": "Fatal Giant Green the Vegetarian",
+            "ship": "Green Battleship",
+            "level": 2005,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Vis 2.271",
+        "mobs": [
+          {
+            "name": "Evil Forgotten the Twisted",
+            "ship": "Enriched Forgone",
+            "level": 2021,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Vis 1.271",
+        "mobs": [
+          {
+            "name": "Kanastophoil the Vegetarian",
+            "ship": "Angry Icepick",
+            "level": 1800,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Vis 0.271",
+        "mobs": [
+          {
+            "name": "Heinous Overwhelming Momentum the Vegetarian",
+            "ship": "Reaver",
+            "level": 1831,
+            "amount": 1
+          },
+          {
+            "name": "The Senior Notebooks",
+            "ship": "Prog Rosemaries",
+            "level": 1415,
+            "amount": 7
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Aquila 5.240",
@@ -38204,8 +43246,142 @@
     "name": "DG Verne 10.282",
     "rootGalaxy": "Verne",
     "depth": 10,
-    "isFullyExplored": false,
-    "levels": []
+    "isFullyExplored": true,
+    "levels": [
+      {
+        "galaxy": "DG Verne 10.282",
+        "mobs": [
+          {
+            "name": "Bread Bowling",
+            "ship": "Prog Rosemaries",
+            "level": 1410,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Verne 9.282",
+        "mobs": [
+          {
+            "name": "Mah Map Colors",
+            "ship": "Prog Rosemaries",
+            "level": 1418,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Verne 8.282",
+        "mobs": [
+          {
+            "name": "Shoe Event Horizon",
+            "ship": "Roused Slumberchrome",
+            "level": 1021,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Verne 7.282",
+        "mobs": [
+          {
+            "name": "Docking Genius",
+            "ship": "Roused Slumberchrome",
+            "level": 1010,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Verne 2.282B",
+        "mobs": [
+          {
+            "name": "liquid carnage",
+            "ship": "Roused Slumberchrome",
+            "level": 1005,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Verne 1.282B",
+        "mobs": [
+          {
+            "name": "Baleful Poison",
+            "ship": "Bigger Green",
+            "level": 1518,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Verne 0.282B",
+        "mobs": [
+          {
+            "name": "Ur Kii UrQa",
+            "ship": "Qokuji'qi",
+            "level": 1447,
+            "amount": 1
+          },
+          {
+            "name": "Cole",
+            "ship": "Big Green",
+            "level": 732,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Verne 3.282A",
+        "mobs": [
+          {
+            "name": "Damnable Orca",
+            "ship": "Bigger Green",
+            "level": 1505,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Verne 2.282A",
+        "mobs": [
+          {
+            "name": "Boisterous Forgone the Snake",
+            "ship": "UnForgone",
+            "level": 1629,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Verne 1.282A",
+        "mobs": [
+          {
+            "name": "Suicidal Forgotten the Twisted",
+            "ship": "UnForgone",
+            "level": 1615,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Verne 0.282A",
+        "mobs": [
+          {
+            "name": "Tesla Model S3XY",
+            "ship": "Vulture",
+            "level": 1728,
+            "amount": 1
+          },
+          {
+            "name": "Ishi'qii",
+            "ship": "Jujuso'qi",
+            "level": 770,
+            "amount": 5
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Zako 7.379",
