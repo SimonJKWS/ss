@@ -42,7 +42,7 @@ namespace ssbot_6_cs {
         private const int WM_SYSKEYDOWN = 0x0104;
         private const int WM_SYSKEYUP = 0x0105;
         private const int VK_MENU = 0x12;
-
+        private const int VK_CONTROL = 0x11;
         private const int WM_LBUTTONDOWN = 0x0201;
         private const int WM_LBUTTONUP = 0x0202;
         private const int WM_RBUTTONDOWN = 0x0204;
@@ -933,7 +933,8 @@ namespace ssbot_6_cs {
                 mtxKeys.Remove(key);
             }
         }
-        public void SendKeyWithAlt(char key) {
+        public void SendKeyWithAlt(char key)
+        {
             PostMessage(hWindow, WM_SYSKEYDOWN, VK_MENU, 0x20380001);
             Thread.Sleep(100);
             PostMessage(hWindow, WM_SYSKEYDOWN, key, 0x200B0001);
@@ -941,6 +942,22 @@ namespace ssbot_6_cs {
             PostMessage(hWindow, WM_SYSKEYUP, key, 0xE00B0001);
             Thread.Sleep(100);
             PostMessage(hWindow, WM_KEYUP, VK_MENU, 0xC0380001);
+        }
+
+        public void SendKeyWithCtrl(char key)
+        {
+            const int WM_KEYDOWN = 0x0100;
+            const int WM_KEYUP = 0x0101;
+            const int VK_CONTROL = 0x11;
+
+            PostMessage(hWindow, WM_KEYDOWN, (IntPtr)VK_CONTROL, (uint)0x001D0001); // Ctrl down
+            Thread.Sleep(50);
+            PostMessage(hWindow, WM_KEYDOWN, (IntPtr)key, (uint)0x001E0001);        // A down
+            Thread.Sleep(50);
+            PostMessage(hWindow, WM_KEYUP, (IntPtr)key, (uint)0xC01E0001);          // A up
+            Thread.Sleep(50);
+            PostMessage(hWindow, WM_KEYUP, (IntPtr)VK_CONTROL, (uint)0xC01D0001);   // Ctrl up
+            Thread.Sleep(50);
         }
 
         private bool mtxLeftClick;

@@ -5,7 +5,7 @@ using ssbot_6_cs;
 
 internal class AI_FarmAnatolia : AI
 {
-    public override string? name => "Farming Anatolians";
+    public override string? name => "Anatolia Farm";
     private readonly HashSet<uint> ignoredDebris = new();
     // thresholds
     private bool isShieldFlee = false;
@@ -17,6 +17,7 @@ internal class AI_FarmAnatolia : AI
     private const float CombatRange = 30_000f;
 
     private BotInstance BotInstance;
+    private Task? crestTransferTask = null;
 
     private static readonly HashSet<uint> ClaimedDebris = new();
 
@@ -89,38 +90,61 @@ internal class AI_FarmAnatolia : AI
             Math.Abs(p.x - safe.x) <= 500f &&
             Math.Abs(p.y - safe.y) <= 500f);
     }
-    private void CrestDock()
+    private async Task CrestTransfer()
     {
-        var p = bot.currentLocation;
-        string AIBaseGal = "Pisidia";
-        if (p != AIBaseGal)
+        // 1. Ensure inventory is open
+        if (!bot.memory.Read<bool>(bot.memory.inventoryToggle))
         {
-            bot.SetPathTo(AIBaseGal);
-            bot.TraversePath();
-            LogAction("Moving to Dock");
+            bot.memory.Write(true, bot.memory.inventoryToggle);
+            await Task.Delay(500);
+        }
+
+        await Task.Delay(1000); // Allow GUI to fully populate
+
+        // 2. Focus inventory list
+        Vector2 listBase = bot.memory.ReadVector2Int(bot.memory.inventoryItemListPosition);
+        Vector2 focusPos = (listBase + new Vector2(100, 95)) * Program.GetDPIScaling();
+        bot.MouseMove(focusPos);
+        await Task.Delay(200);
+        bot.LeftClick(focusPos);
+        await Task.Delay(500); // ⬅ Wait before keypress
+
+        // 4. Right-click to bring up context menu
+        bot.MouseMove(focusPos);
+        await Task.Delay(200);
+        bot.RightClick(focusPos);
+        await Task.Delay(600);
+
+        // 5. Wait for context menu to become available
+        long waitUntil = Program.time + 2000;
+        bool v = bot.memory.Read<bool>(bot.memory.itemOptionsToggle);
+        while (!bot.memory.Read<bool>(bot.memory.itemOptionsToggle) && Program.time < waitUntil)
+            await Task.Delay(500);
+
+        if (!bot.memory.Read<bool>(bot.memory.itemOptionsToggle))
+        {
+            Program.Log("[CrestTransfer] Failed to open item context menu.");
             return;
         }
-        if (p == AIBaseGal)
+
+        // 6. Locate and click "Toss Overboard"
+        var options = bot.memory.ReadWString(bot.memory.itemOptionsList).Split('|');
+        int index = Array.FindIndex(options, opt => opt.Contains("Toss Overboard", StringComparison.OrdinalIgnoreCase));
+        if (index == -1)
         {
-            var aibase = bot!.entityList.FindByName("Byzantion", ref bot.entityList.aibases);
-
-            if (aibase != null)
-            {
-                if (bot.IsDocked())
-                {
-                    LogAction("Docked");
-                }
-                bot.Autopilot(aibase.position);
-                float dist = Vector2.Distance(bot.playerEntity.position, aibase.position);
-                if (bot.playerEntity.speed < 100)
-                {
-                    bot.DockAt(aibase);
-                    LogAction("Docking");
-                    return;
-                }
-            } 
-
+            Program.Log("[CrestTransfer] 'Toss Overboard' option not found.");
+            return;
         }
+
+        int barHeight = 13;
+        Vector2 menuBase = bot.memory.ReadVector2Int(bot.memory.itemOptionsPosition);
+        Vector2 tossPos = (menuBase + new Vector2(10, index * barHeight + barHeight / 2)) * Program.GetDPIScaling();
+
+        bot.MouseMove(tossPos);
+        await Task.Delay(200);
+        bot.LeftClick(tossPos);
+
+        Program.Log("[CrestTransfer] Successfully tossed items overboard.");
     }
 
     public override void Update()
@@ -271,14 +295,14 @@ internal class AI_FarmAnatolia : AI
                     bot.Shoot(false);
                     FlyOut(fleePoint.Value);
                 }
-
+                bot.Shoot(false);
                 return; // stay in flee mode
             }
         }
         //=============================
         // Weapon Check
         var wep = bot.inventory.GetItem(Program.SDWeapon);
-        if (wep.currentDurability < 3500)
+        if (wep != null && wep.currentDurability < 3500)
         {
             LogAction("WEPDUR");
             if (!IsAtSafePoint())
@@ -289,20 +313,7 @@ internal class AI_FarmAnatolia : AI
             }
             return;
         }
-        //=============================
-        // Trove Check
-        string Crests = "Cache of Anatolian Crests";
-        var CurCrests = bot.inventory.GetItem(Crests);
-        if (CurCrests != null && CurCrests.quantity > 7000)
-        {
-            CrestDock();
-            if (bot.IsDocked())
-            {
-                LogAction("Docked");
-                paused = true;
-            }
-            return;
-        }
+        
         //=============================
         // 5️⃣  Combat
         var foes = bot.entityList.allShips
@@ -379,7 +390,57 @@ internal class AI_FarmAnatolia : AI
 
             return;
         }
+        //=============================
+        // Trove Check
+        // If crest transfer task is in progress, wait for it to finish
+        if (crestTransferTask != null && !crestTransferTask.IsCompleted)
+            return;
 
+        string Crests = "Cache of Anatolian Crests";
+        var CurCrests = bot.inventory.GetItem(Crests);
+
+        if (CurCrests != null && CurCrests.quantity > 500)
+        {
+            var p = bot.currentLocation;
+            string AIBaseGal = "Pisidia";
+
+            if (p != AIBaseGal)
+            {
+                bot.SetPathTo(AIBaseGal);
+                bot.TraversePath();
+                LogAction("Moving to Dump");
+                return;
+            }
+
+            var aibase = bot!.entityList.FindByName("Paracetamol", ref bot.entityList.allShips);
+            if (aibase == null)
+            {
+                LogAction("Alt not found.");
+                return;
+            }
+
+            float dist = Vector2.Distance(bot.playerEntity.position, aibase.position);
+            if (dist > 50f)
+            {
+                bot.Autopilot(aibase.position);
+                LogAction("[CrestTransfer] Approaching AI base...");
+                return;
+            }
+
+            if (dist < 30f)
+                bot.Unstop();
+
+            var scooper = bot!.entityList.FindByName("Paracetamol", ref bot.entityList.allShips);
+            if (scooper == null || Vector2.Distance(bot.playerEntity.position, scooper.position) > 50f)
+            {
+                LogAction("[CrestTransfer] Scooper not nearby. Holding...");
+                return;
+            }
+
+            // ✅ Start the async task properly
+            crestTransferTask = CrestTransfer();
+            return;
+        }
 
         // 7️⃣  Mark cleared & pick next
         cleared.Add(here);

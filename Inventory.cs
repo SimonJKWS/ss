@@ -1,4 +1,6 @@
-﻿using System.Xml.Linq;
+﻿using System;
+using System.Net;
+using System.Xml.Linq;
 using Microsoft.VisualBasic.Logging;
 using Newtonsoft.Json;
 
@@ -173,21 +175,206 @@ namespace ssbot_6_cs
             return ret;
         }
 
-        public List<Item> GetAddedItems(List<Item> snapshot) {
+        public List<Item> GetAddedItems(List<Item> snapshot)
+        {
             var ret = new List<Item>();
             // Get items by id that exist in snapshot but not in inventory
-            foreach(var item in snapshot) {
-                if(items.FirstOrDefault(x => x.id1 == item.id1) == null) {
+            foreach (var item in snapshot)
+            {
+                if (items.FirstOrDefault(x => x.id1 == item.id1) == null)
+                {
                     ret.Add(item);
                 }
             }
             return ret;
         }
 
+
+        // ===================== NEW HELPERS ============================
+        public void UseItemFromContext(string itemName, string option = "Use Some...")
+        {
+
+            var item = GetItem(itemName);
+            if (item == null)
+            {
+                Program.Log($"[Inventory] Item '{itemName}' not found in inventory.");
+                return;
+            }
+
+            RightClickItem(itemName); 
+            Thread.Sleep(100);
+
+            SelectItemOption(option);
+            Thread.Sleep(100);
+
+            ConfirmItemUse();
+            Thread.Sleep(200);
+        }
+        public void TradeBuyMax(string itemName)
+        {
+            OpenTrade();
+            Thread.Sleep(100);
+            SelectTradeItem(itemName);
+            Thread.Sleep(100);
+            ClickTradeButton("Buy Max");
+        }
+
+        public void TradeSellMax(string itemName)
+        {
+            OpenTrade();
+            Thread.Sleep(100);
+            SelectTradeItem(itemName);
+            Thread.Sleep(100);
+            ClickTradeButton("Sell Max");
+        }
+
+        public void RightClickItem(string itemName)
+        {
+            var item = GetItem(itemName);
+            if (item == null)
+            {
+                Program.Log($"[Inventory] Item '{itemName}' not found in inventory.");
+                return;
+            }
+
+            Vector2 inventoryBase = bot.memory.ReadVector2Int(bot.memory.inventoryItemListPosition);
+            bot.inventory.Update();
+            int itemIndex = items.IndexOf(item);
+            if (itemIndex < 0) return;
+
+            // Visual list is reversed: last item appears at the top  
+            int visualIndex = items.Count - itemIndex;
+            int itemHeight = 20;
+ 
+            Vector2 offset = inventoryBase + new Vector2(100, visualIndex * itemHeight + itemHeight / 2);
+
+            Vector2 screenPos = offset * Program.GetDPIScaling();
+
+            bot.MouseMove(screenPos);
+            Thread.Sleep(100);
+            bot.RightClick(screenPos);
+        }
+
+        public void SelectItemOption(string optionName)
+        {
+            var options = bot.memory.ReadWString(bot.memory.itemOptionsList).Split('|');
+            int index = Array.FindIndex(options, x => x.Contains(optionName));
+            if (index == -1)
+            {
+                Program.Log($"[Inventory] Option '{optionName}' not found.");
+                return;
+            }
+
+            int barHeight = 13; // Adjust if needed
+            Vector2 pos = bot.memory.ReadVector2Int(bot.memory.itemOptionsPosition);
+            pos += new Vector2(10, index * barHeight + barHeight / 2);
+            pos *= Program.GetDPIScaling();
+
+            bot.MouseMove(pos);
+            Thread.Sleep(200);
+            bot.LeftClick(pos);
+        }
+
+        public void ConfirmItemUse()
+        {
+            Vector2 clickPos = new Vector2(1411, 745); // Adjust based on actual layout
+
+            bot.MouseMove(clickPos);
+            Thread.Sleep(100);
+            bot.LeftClick(clickPos);
+        }
+
+        public void OpenTrade()
+        {
+            if (bot.memory.Read<bool>(bot.memory.stationTradeToggle))
+            {
+                return;
+            }
+            // Base position of station window (read from memory)
+            Vector2 stationWindow = bot.memory.ReadVector2Int(bot.memory.stationWindowPosition); // e.g., (918, 416)
+
+            // Offset from station window to Trade button 
+            Vector2 tradeButtonOffset = new Vector2(98, 81);
+
+            // Final click position
+            Vector2 clickPos = (stationWindow + tradeButtonOffset) * Program.GetDPIScaling();
+
+            bot.MouseMove(clickPos);
+            Thread.Sleep(100);
+            bot.LeftClick(clickPos);
+        }
+
+        private Vector2 GetTradeListBase()
+        {
+            Vector2 stationBase = bot.memory.ReadVector2Int(bot.memory.stationWindowPosition);
+            Vector2 tradeListOffset = new Vector2(24, 182);
+            return stationBase + tradeListOffset;
+        }
+
+        public void SelectTradeItem(string itemName)
+        {
+            try
+            {
+                var tradeTable = bot.memory.Read<int>(bot.memory.tradeTableTradeItems);
+                var start = bot.memory.Read<int>(tradeTable + 0x894);
+                var itemPtrs = bot.memory.ReadList(start);
+
+                int index = -1;
+                for (int i = 0; i < itemPtrs.Count; i++)
+                {
+                    string name = bot.memory.ReadWString(itemPtrs[i] + 0x80).Trim();
+                    if (name.Equals(itemName, StringComparison.OrdinalIgnoreCase))
+                    {
+                        index = i;
+                        break;
+                    }
+                }
+
+                if (index == -1)
+                {
+                    Program.Log($"[Inventory] Trade item '{itemName}' not found in memory.");
+                    return;
+                }
+
+                int lineHeight = 20;
+                Vector2 listBase = GetTradeListBase();
+                Vector2 offset = new Vector2(10, index * lineHeight + lineHeight / 2);
+                Vector2 clickPos = (listBase + offset) * Program.GetDPIScaling();
+
+                bot.MouseMove(clickPos);
+                Thread.Sleep(100);
+                bot.LeftClick(clickPos);
+            }
+            catch (Exception ex)
+            {
+                Program.LogException(ex);
+            }
+        }
+        public void ClickTradeButton(string label)
+        {
+            Vector2 stationWindow = bot.memory.ReadVector2Int(bot.memory.stationWindowPosition);
+
+            Dictionary<string, Vector2> buttonOffsets = new()
+    {
+        { "Buy Max", new Vector2(458, 496) },
+        { "Sell Max", new Vector2(458, 524) }
+    };
+
+            if (!buttonOffsets.TryGetValue(label, out Vector2 offset))
+            {
+                Program.Log($"[Inventory] Unknown trade button: '{label}'");
+                return;
+            }
+
+            Vector2 clickPos = (stationWindow + offset) * Program.GetDPIScaling();
+            bot.MouseMove(clickPos);
+            Thread.Sleep(100);
+            bot.LeftClick(clickPos);
+        }
+
+        // ===================== NEW HELPERS ============================
         private static readonly Dictionary<string, long> itemCooldownsConfig = new() {
-            { "Super Shield Service", 2 },
-            { "Healing Potion", 10 },
-            { "Mana Potion", 5 }
+            { "Super Shield Service", 2 }
         };
 
         public class Item

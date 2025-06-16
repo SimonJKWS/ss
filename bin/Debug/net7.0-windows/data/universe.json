@@ -3,7 +3,7 @@
     "id": 32784,
     "name": "Tsuful",
     "layer": "EarthForce Space",
-    "ownedBy": "Stronghold Brigands",
+    "ownedBy": "",
     "dangerFactor": 0.2,
     "isInstance": false,
     "isDungeon": false,
@@ -83,7 +83,7 @@
     "id": 32796,
     "name": "Hasse",
     "layer": "EarthForce Space",
-    "ownedBy": "",
+    "ownedBy": "Earthforce",
     "dangerFactor": 0.1,
     "isInstance": false,
     "isDungeon": false,
@@ -333,7 +333,7 @@
     "id": 33220,
     "name": "Archimedes",
     "layer": "EarthForce Space",
-    "ownedBy": "Earthforce",
+    "ownedBy": "",
     "dangerFactor": 0.0,
     "isInstance": false,
     "isDungeon": false,
@@ -438,7 +438,7 @@
     "id": 33437,
     "name": "Earthforce Sanctuary Charlie",
     "layer": "Wild Space",
-    "ownedBy": "Earthforce",
+    "ownedBy": null,
     "dangerFactor": 1.586,
     "isInstance": false,
     "isDungeon": false,
@@ -518,7 +518,7 @@
     "id": 40847,
     "name": "Brigand's Stronghold",
     "layer": "EarthForce Space",
-    "ownedBy": "",
+    "ownedBy": "Stronghold Brigands",
     "dangerFactor": 0.1,
     "isInstance": false,
     "isDungeon": false,
@@ -653,7 +653,7 @@
     "id": 32788,
     "name": "Irwin",
     "layer": "EarthForce Space",
-    "ownedBy": "",
+    "ownedBy": "Stronghold Brigands",
     "dangerFactor": 0.2,
     "isInstance": false,
     "isDungeon": false,
@@ -918,7 +918,7 @@
     "id": 32791,
     "name": "Wulcan",
     "layer": "EarthForce Space",
-    "ownedBy": "",
+    "ownedBy": "Earthforce",
     "dangerFactor": 0.0,
     "isInstance": false,
     "isDungeon": false,
@@ -978,7 +978,7 @@
     "id": 52179,
     "name": "Lyceum",
     "layer": "Serengeti",
-    "ownedBy": null,
+    "ownedBy": "Lyceum",
     "dangerFactor": 0.1,
     "isInstance": false,
     "isDungeon": false,
@@ -1411,7 +1411,7 @@
     "id": 36620,
     "name": "Earthforce Perilous Outpost",
     "layer": "Perilous Space",
-    "ownedBy": "Paxian Operatives",
+    "ownedBy": "",
     "dangerFactor": 2.0,
     "isInstance": false,
     "isDungeon": false,
@@ -2459,7 +2459,7 @@
     "id": 40934,
     "name": "Shadow",
     "layer": "EarthForce Space",
-    "ownedBy": "The Lush Shadows",
+    "ownedBy": "Earthforce",
     "dangerFactor": 0.1,
     "isInstance": false,
     "isDungeon": false,
@@ -2504,7 +2504,7 @@
     "id": 40877,
     "name": "Paxius",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "Earthforce",
     "dangerFactor": 0.1,
     "isInstance": false,
     "isDungeon": false,
@@ -3824,7 +3824,7 @@
     "id": 33958,
     "name": "Neuss",
     "layer": "Wild Space",
-    "ownedBy": "Eminence Front",
+    "ownedBy": "",
     "dangerFactor": 1.2,
     "isInstance": false,
     "isDungeon": false,
@@ -4274,7 +4274,7 @@
     "id": 34270,
     "name": "Earthforce Sanctuary Delta",
     "layer": "Wild Space",
-    "ownedBy": "Earthforce",
+    "ownedBy": "Eminence Front",
     "dangerFactor": 1.2,
     "isInstance": false,
     "isDungeon": false,
@@ -5601,7 +5601,7 @@
     "id": 52901,
     "name": "The Junkyard",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "Paxius",
     "dangerFactor": 0.2,
     "isInstance": false,
     "isDungeon": false,
@@ -6779,7 +6779,7 @@
     ]
   },
   {
-    "id": 90686981,
+    "id": 78055602,
     "name": "Olduvai Gorge",
     "layer": "Serengeti",
     "ownedBy": "",
@@ -6814,7 +6814,7 @@
     ]
   },
   {
-    "id": 89260397,
+    "id": 78493496,
     "name": "Serengeti Nebula",
     "layer": "Serengeti",
     "ownedBy": "",
@@ -8265,30 +8265,42 @@
     ]
   },
   {
-    "id": 0,
+    "id": 79759822,
     "name": "Lake Manyara",
     "layer": "Serengeti",
     "ownedBy": "",
-    "dangerFactor": 0.0,
+    "dangerFactor": 3.0,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
+    "wormholes": [
+      {
+        "name": "Wormhole to Manyara Dam",
+        "leadsTo": "Manyara Dam"
+      },
+      {
+        "name": "Wormhole to Ngorongoro Crater",
+        "leadsTo": "Ngorongoro Crater"
+      }
+    ],
     "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
-    "moons": 0,
-    "asteroids": 0,
+    "stars": 8,
+    "planets": 4,
+    "moons": 4,
+    "asteroids": 5,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "This wormhole will remain locked until nearby enemies are defeated. 2 enemies remain.",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Manyara Dam",
+      "Wormhole to Ngorongoro Crater"
+    ]
   },
   {
-    "id": 90238488,
+    "id": 78879228,
     "name": "Mara River",
     "layer": "Serengeti",
     "ownedBy": "",
@@ -8297,12 +8309,12 @@
     "isDungeon": false,
     "wormholes": [
       {
-        "name": "Wormhole to Ngorongoro Crater",
-        "leadsTo": "Ngorongoro Crater"
-      },
-      {
         "name": "Wormhole to Great Rift Valley",
         "leadsTo": "Great Rift Valley"
+      },
+      {
+        "name": "Wormhole to Ngorongoro Crater",
+        "leadsTo": "Ngorongoro Crater"
       }
     ],
     "dungeons": 0,
@@ -8318,12 +8330,12 @@
     "scheduledForRemap": false,
     "isProto": false,
     "wormholeNames": [
-      "Wormhole to Ngorongoro Crater",
-      "Wormhole to Great Rift Valley"
+      "Wormhole to Great Rift Valley",
+      "Wormhole to Ngorongoro Crater"
     ]
   },
   {
-    "id": 92458065,
+    "id": 79241474,
     "name": "Crater Highland",
     "layer": "Serengeti",
     "ownedBy": "",
@@ -8332,12 +8344,12 @@
     "isDungeon": false,
     "wormholes": [
       {
-        "name": "Wormhole to The Emperor's Peak",
-        "leadsTo": "The Emperor's Peak"
-      },
-      {
         "name": "Wormhole to Ngorongoro Crater",
         "leadsTo": "Ngorongoro Crater"
+      },
+      {
+        "name": "Wormhole to The Emperor's Peak",
+        "leadsTo": "The Emperor's Peak"
       }
     ],
     "dungeons": 0,
@@ -8353,8 +8365,8 @@
     "scheduledForRemap": false,
     "isProto": false,
     "wormholeNames": [
-      "Wormhole to The Emperor's Peak",
-      "Wormhole to Ngorongoro Crater"
+      "Wormhole to Ngorongoro Crater",
+      "Wormhole to The Emperor's Peak"
     ]
   },
   {
@@ -9390,7 +9402,7 @@
     "id": 33091,
     "name": "Disch",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 0.6,
     "isInstance": false,
     "isDungeon": false,
@@ -10030,7 +10042,7 @@
     "id": 36397,
     "name": "Bilis",
     "layer": "Perilous Space",
-    "ownedBy": "Earthforce",
+    "ownedBy": "",
     "dangerFactor": 2.2,
     "isInstance": false,
     "isDungeon": false,
@@ -10180,7 +10192,7 @@
     "id": 37367,
     "name": "Paxian Stronghold",
     "layer": "Kalthi Depths",
-    "ownedBy": "",
+    "ownedBy": "Earthforce",
     "dangerFactor": 4.0,
     "isInstance": false,
     "isDungeon": false,
@@ -10330,7 +10342,7 @@
     "id": 32899,
     "name": "Rain",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 0.7,
     "isInstance": false,
     "isDungeon": false,
@@ -25990,7 +26002,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 1749441056236,
-    "requirements": "",
+    "requirements": "This wormhole requires a key of type Basil Bouquet.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
@@ -32517,7 +32529,7 @@
     "id": 36421,
     "name": "Suyoto",
     "layer": "Perilous Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 2.8,
     "isInstance": false,
     "isDungeon": false,
@@ -36370,7 +36382,7 @@
     "id": 36477,
     "name": "Nekkar",
     "layer": "Perilous Space",
-    "ownedBy": "",
+    "ownedBy": null,
     "dangerFactor": 3.8,
     "isInstance": false,
     "isDungeon": false,
@@ -36605,7 +36617,7 @@
     "id": 36573,
     "name": "Ryman",
     "layer": "Perilous Space",
-    "ownedBy": "",
+    "ownedBy": null,
     "dangerFactor": 3.8,
     "isInstance": false,
     "isDungeon": false,
@@ -40481,7 +40493,7 @@
     "id": 156295,
     "name": "Temple Grounds",
     "layer": "Perilous Space",
-    "ownedBy": "adumites",
+    "ownedBy": "",
     "dangerFactor": 3.9,
     "isInstance": false,
     "isDungeon": false,
@@ -45436,7 +45448,7 @@
     "id": 37171,
     "name": "Kaus Australis",
     "layer": "Kalthi Depths",
-    "ownedBy": "",
+    "ownedBy": "Paxian Operatives",
     "dangerFactor": 4.1,
     "isInstance": false,
     "isDungeon": false,
@@ -48797,7 +48809,7 @@
     "id": 156279,
     "name": "Dragon's Lair",
     "layer": "Ancalagon",
-    "ownedBy": "Ancalagon",
+    "ownedBy": "",
     "dangerFactor": 3.9,
     "isInstance": false,
     "isDungeon": false,
@@ -48877,7 +48889,7 @@
     "id": 37177,
     "name": "Bourlaug Wheat",
     "layer": "Kalthi Depths",
-    "ownedBy": "Celestial Hand",
+    "ownedBy": "",
     "dangerFactor": 4.4,
     "isInstance": false,
     "isDungeon": false,
@@ -49097,7 +49109,7 @@
     "id": 157356,
     "name": "Galatia",
     "layer": "Anatolian Expanse",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 2.2,
     "isInstance": false,
     "isDungeon": false,
@@ -49184,16 +49196,25 @@
     ]
   },
   {
-    "id": 0,
+    "id": 79384599,
     "name": "Black Depths",
     "layer": "Ancalagon",
     "ownedBy": "",
-    "dangerFactor": 0.0,
+    "dangerFactor": 4.0,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
+    "wormholes": [
+      {
+        "name": "Wormhole to Ancalagon's Lair",
+        "leadsTo": "Ancalagon's Lair"
+      },
+      {
+        "name": "Wormhole to Dragon's Lair",
+        "leadsTo": "Dragon's Lair"
+      }
+    ],
     "dungeons": 0,
-    "stars": 0,
+    "stars": 2,
     "planets": 0,
     "moons": 0,
     "asteroids": 0,
@@ -49201,10 +49222,13 @@
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "This wormhole will remain locked until nearby enemies are defeated. 3 enemies remain.",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Ancalagon's Lair",
+      "Wormhole to Dragon's Lair"
+    ]
   },
   {
     "id": 157115,
@@ -49690,7 +49714,7 @@
     "id": 157153,
     "name": "Mysia",
     "layer": "Anatolian Expanse",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 2.4,
     "isInstance": false,
     "isDungeon": false,
@@ -49735,7 +49759,7 @@
     "id": 157306,
     "name": "Pisidia",
     "layer": "Anatolian Expanse",
-    "ownedBy": "",
+    "ownedBy": null,
     "dangerFactor": 2.3,
     "isInstance": false,
     "isDungeon": false,
@@ -49770,7 +49794,7 @@
     "id": 157572,
     "name": "Pamphylia",
     "layer": "Anatolian Expanse",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 2.3,
     "isInstance": false,
     "isDungeon": false,
@@ -50055,7 +50079,7 @@
     "id": 157519,
     "name": "Lycia",
     "layer": "Anatolian Expanse",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 2.5,
     "isInstance": false,
     "isDungeon": false,
@@ -50760,7 +50784,7 @@
     "id": 157442,
     "name": "Lydia",
     "layer": "Anatolian Expanse",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 2.4,
     "isInstance": false,
     "isDungeon": false,
@@ -50875,7 +50899,7 @@
     "id": 157408,
     "name": "Caria",
     "layer": "Anatolian Expanse",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 2.3,
     "isInstance": false,
     "isDungeon": false,
@@ -50965,7 +50989,7 @@
     "id": 157027,
     "name": "Phyrgia",
     "layer": "Anatolian Expanse",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 2.3,
     "isInstance": false,
     "isDungeon": false,
@@ -51000,7 +51024,7 @@
     "id": 156831,
     "name": "Ionia",
     "layer": "Anatolian Expanse",
-    "ownedBy": "",
+    "ownedBy": null,
     "dangerFactor": 2.3,
     "isInstance": false,
     "isDungeon": false,
@@ -51910,7 +51934,7 @@
     "id": 210454,
     "name": "Celestial Encampment",
     "layer": "Empyrean",
-    "ownedBy": "Celestial Hand",
+    "ownedBy": "",
     "dangerFactor": 4.5,
     "isInstance": false,
     "isDungeon": false,
@@ -57776,7 +57800,7 @@
     "id": 210475,
     "name": "Empyrean Entrance",
     "layer": "Empyrean",
-    "ownedBy": "Celestial Hand",
+    "ownedBy": "",
     "dangerFactor": 4.6,
     "isInstance": false,
     "isDungeon": false,
@@ -57992,7 +58016,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 2 enemies remain.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
@@ -58026,7 +58050,7 @@
     "wormholeNames": []
   },
   {
-    "id": 80673422,
+    "id": 93485204,
     "name": "Frozen Harth",
     "layer": "Empyrean",
     "ownedBy": "",
@@ -58056,10 +58080,10 @@
     ]
   },
   {
-    "id": 81135958,
+    "id": 79540040,
     "name": "Pathway to Ice",
     "layer": "Empyrean",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 5.6,
     "isInstance": false,
     "isDungeon": false,
@@ -58194,7 +58218,7 @@
     "wormholeNames": []
   },
   {
-    "id": 80644962,
+    "id": 79603330,
     "name": "Flaming Starlight",
     "layer": "Empyrean",
     "ownedBy": "",
@@ -58224,7 +58248,7 @@
     ]
   },
   {
-    "id": 92496450,
+    "id": 12866881,
     "name": "Pathway to Fire",
     "layer": "Empyrean",
     "ownedBy": "",
@@ -58233,12 +58257,12 @@
     "isDungeon": false,
     "wormholes": [
       {
-        "name": "Wormhole to Abyss",
-        "leadsTo": "Abyss"
-      },
-      {
         "name": "Wormhole to Flaming Starlight",
         "leadsTo": "Flaming Starlight"
+      },
+      {
+        "name": "Wormhole to Abyss",
+        "leadsTo": "Abyss"
       }
     ],
     "dungeons": 0,
@@ -58254,8 +58278,8 @@
     "scheduledForRemap": false,
     "isProto": false,
     "wormholeNames": [
-      "Wormhole to Abyss",
-      "Wormhole to Flaming Starlight"
+      "Wormhole to Flaming Starlight",
+      "Wormhole to Abyss"
     ]
   },
   {
@@ -58317,10 +58341,10 @@
     "wormholeNames": []
   },
   {
-    "id": 81949608,
+    "id": 77635527,
     "name": "Pillars of Heaven",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 6.0,
     "isInstance": false,
     "isDungeon": false,
@@ -58338,7 +58362,7 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 3 enemies remain.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
@@ -58347,7 +58371,7 @@
     ]
   },
   {
-    "id": 82228407,
+    "id": 79134933,
     "name": "Atlas Pillar",
     "layer": "Empyrean",
     "ownedBy": "",
@@ -58356,12 +58380,12 @@
     "isDungeon": false,
     "wormholes": [
       {
-        "name": "Wormhole to Pillars of Heaven",
-        "leadsTo": "Pillars of Heaven"
-      },
-      {
         "name": "Wormhole to Tehom",
         "leadsTo": "Tehom"
+      },
+      {
+        "name": "Wormhole to Pillars of Heaven",
+        "leadsTo": "Pillars of Heaven"
       }
     ],
     "dungeons": 0,
@@ -58377,8 +58401,8 @@
     "scheduledForRemap": false,
     "isProto": false,
     "wormholeNames": [
-      "Wormhole to Pillars of Heaven",
-      "Wormhole to Tehom"
+      "Wormhole to Tehom",
+      "Wormhole to Pillars of Heaven"
     ]
   },
   {
@@ -58490,7 +58514,7 @@
     "id": 210436,
     "name": "Ruined Sanctuary",
     "layer": "Kalthi Depths",
-    "ownedBy": "",
+    "ownedBy": "Delquads",
     "dangerFactor": 4.8,
     "isInstance": false,
     "isDungeon": false,
@@ -58532,7 +58556,7 @@
     ]
   },
   {
-    "id": 79147177,
+    "id": 80167677,
     "name": "Fallen Embers",
     "layer": "Galaxy Info",
     "ownedBy": "",
@@ -58567,7 +58591,7 @@
     ]
   },
   {
-    "id": 79323479,
+    "id": 77854413,
     "name": "Fallen Garrison",
     "layer": "Galaxy Info",
     "ownedBy": "",
@@ -58576,12 +58600,12 @@
     "isDungeon": false,
     "wormholes": [
       {
-        "name": "Wormhole to Ruined Sanctuary",
-        "leadsTo": "Ruined Sanctuary"
-      },
-      {
         "name": "Wormhole to Fallen Stronghold",
         "leadsTo": "Fallen Stronghold"
+      },
+      {
+        "name": "Wormhole to Ruined Sanctuary",
+        "leadsTo": "Ruined Sanctuary"
       }
     ],
     "dungeons": 0,
@@ -58597,26 +58621,26 @@
     "scheduledForRemap": false,
     "isProto": false,
     "wormholeNames": [
-      "Wormhole to Ruined Sanctuary",
-      "Wormhole to Fallen Stronghold"
+      "Wormhole to Fallen Stronghold",
+      "Wormhole to Ruined Sanctuary"
     ]
   },
   {
-    "id": 79050095,
+    "id": 78937451,
     "name": "Fallen Nebula",
     "layer": "Galaxy Info",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 3.0,
     "isInstance": false,
     "isDungeon": false,
     "wormholes": [
       {
-        "name": "Wormhole to Fallen Minefields",
-        "leadsTo": "Fallen Minefields"
-      },
-      {
         "name": "Wormhole to Ruined Sanctuary",
         "leadsTo": "Ruined Sanctuary"
+      },
+      {
+        "name": "Wormhole to Fallen Minefields",
+        "leadsTo": "Fallen Minefields"
       }
     ],
     "dungeons": 0,
@@ -58632,12 +58656,12 @@
     "scheduledForRemap": false,
     "isProto": false,
     "wormholeNames": [
-      "Wormhole to Fallen Minefields",
-      "Wormhole to Ruined Sanctuary"
+      "Wormhole to Ruined Sanctuary",
+      "Wormhole to Fallen Minefields"
     ]
   },
   {
-    "id": 79343684,
+    "id": 79960837,
     "name": "Fallen Stronghold",
     "layer": "Galaxy Info",
     "ownedBy": "",
@@ -58667,10 +58691,10 @@
     ]
   },
   {
-    "id": 77741663,
+    "id": 79032540,
     "name": "Fallen Minefields",
     "layer": "Galaxy Info",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 3.0,
     "isInstance": false,
     "isDungeon": false,
@@ -58697,7 +58721,7 @@
     ]
   },
   {
-    "id": 79982260,
+    "id": 95262527,
     "name": "Fallen Flames",
     "layer": "Galaxy Info",
     "ownedBy": "",
@@ -59897,7 +59921,7 @@
     ]
   },
   {
-    "id": 82381279,
+    "id": 80282099,
     "name": "Amphitheatre of Lumination",
     "layer": "Lumination",
     "ownedBy": "",
@@ -60911,7 +60935,7 @@
     "wormholeNames": []
   },
   {
-    "id": 82386065,
+    "id": 78072769,
     "name": "Columns of Mountain",
     "layer": "EarthForce Space",
     "ownedBy": "",
@@ -60941,7 +60965,7 @@
     ]
   },
   {
-    "id": 81186509,
+    "id": 80011015,
     "name": "Columns of Earth",
     "layer": "Empyrean",
     "ownedBy": "",
@@ -60950,12 +60974,12 @@
     "isDungeon": false,
     "wormholes": [
       {
-        "name": "Wormhole to Columns of Mountain",
-        "leadsTo": "Columns of Mountain"
-      },
-      {
         "name": "Wormhole to Tir na mBeo",
         "leadsTo": "Tir na mBeo"
+      },
+      {
+        "name": "Wormhole to Columns of Mountain",
+        "leadsTo": "Columns of Mountain"
       }
     ],
     "dungeons": 0,
@@ -60971,12 +60995,12 @@
     "scheduledForRemap": false,
     "isProto": false,
     "wormholeNames": [
-      "Wormhole to Columns of Mountain",
-      "Wormhole to Tir na mBeo"
+      "Wormhole to Tir na mBeo",
+      "Wormhole to Columns of Mountain"
     ]
   },
   {
-    "id": 81054600,
+    "id": 12752534,
     "name": "Star Dust Valley",
     "layer": "Empyrean",
     "ownedBy": "",
@@ -61006,7 +61030,7 @@
     ]
   },
   {
-    "id": 106318201,
+    "id": 77799744,
     "name": "Pathway to Creation",
     "layer": "Empyrean",
     "ownedBy": "",
@@ -61064,7 +61088,7 @@
     "wormholeNames": []
   },
   {
-    "id": 81590649,
+    "id": 79873874,
     "name": "Firmament of the Sky",
     "layer": "EarthForce Space",
     "ownedBy": "",
@@ -61094,7 +61118,7 @@
     ]
   },
   {
-    "id": 80717622,
+    "id": 77702146,
     "name": "Cosmo Dome",
     "layer": "Empyrean",
     "ownedBy": "",
@@ -61467,10 +61491,10 @@
     "wormholeNames": []
   },
   {
-    "id": 79656547,
+    "id": 79546811,
     "name": "High Priest's Chamber",
     "layer": "EarthForce Space",
-    "ownedBy": "",
+    "ownedBy": null,
     "dangerFactor": 0.1,
     "isInstance": false,
     "isDungeon": false,
@@ -61497,7 +61521,7 @@
     ]
   },
   {
-    "id": 103559510,
+    "id": 77907948,
     "name": "Kindling of Lumination",
     "layer": "Lumination",
     "ownedBy": "",
@@ -61532,7 +61556,7 @@
     ]
   },
   {
-    "id": 81839151,
+    "id": 79192348,
     "name": "Forerunner of Lumination",
     "layer": "Lumination",
     "ownedBy": "",
@@ -63111,7 +63135,7 @@
     ]
   },
   {
-    "id": 89346922,
+    "id": 80007572,
     "name": "Serengeti's Eye",
     "layer": "Serengeti",
     "ownedBy": "",
@@ -63169,7 +63193,7 @@
     "wormholeNames": []
   },
   {
-    "id": 89370316,
+    "id": 78729696,
     "name": "Olduvai Depth",
     "layer": "Serengeti",
     "ownedBy": "",
@@ -63178,12 +63202,12 @@
     "isDungeon": false,
     "wormholes": [
       {
-        "name": "Wormhole to Olduvai Gorge",
-        "leadsTo": "Olduvai Gorge"
-      },
-      {
         "name": "Return to Ngorongoro",
         "leadsTo": "Return to Ngorongoro"
+      },
+      {
+        "name": "Wormhole to Olduvai Gorge",
+        "leadsTo": "Olduvai Gorge"
       }
     ],
     "dungeons": 0,
@@ -63194,17 +63218,17 @@
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
     "wormholeNames": [
-      "Wormhole to Olduvai Gorge",
-      "Return to Ngorongoro"
+      "Return to Ngorongoro",
+      "Wormhole to Olduvai Gorge"
     ]
   },
   {
-    "id": 90879375,
+    "id": 78219052,
     "name": "Great Rift Valley",
     "layer": "Serengeti",
     "ownedBy": "",
@@ -63239,30 +63263,42 @@
     ]
   },
   {
-    "id": 0,
+    "id": 79210270,
     "name": "The Searing Rift",
     "layer": "Serengeti",
     "ownedBy": "",
-    "dangerFactor": 0.0,
+    "dangerFactor": 3.0,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
+    "wormholes": [
+      {
+        "name": "Wormhole to Great Rift Valley",
+        "leadsTo": "Great Rift Valley"
+      },
+      {
+        "name": "Return to Ngorongoro Crater",
+        "leadsTo": "Return to Ngorongoro Crater"
+      }
+    ],
     "dungeons": 0,
-    "stars": 0,
+    "stars": 2,
     "planets": 0,
-    "moons": 0,
+    "moons": 3,
     "asteroids": 0,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Great Rift Valley",
+      "Return to Ngorongoro Crater"
+    ]
   },
   {
-    "id": 82734280,
+    "id": 79151768,
     "name": "The Emperor's Peak",
     "layer": "Serengeti",
     "ownedBy": "",
@@ -70521,8 +70557,376 @@
     ]
   },
   {
-    "id": 0,
+    "id": 55392,
     "name": "Coronet",
+    "layer": "EarthForce Space",
+    "ownedBy": "",
+    "dangerFactor": 1.4,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Rift to McCoy",
+        "leadsTo": "McCoy"
+      },
+      {
+        "name": "Rift to Stede Bonnet",
+        "leadsTo": "Stede Bonnet"
+      },
+      {
+        "name": "Rift to Rackham",
+        "leadsTo": "Rackham"
+      },
+      {
+        "name": "Wormhole to Chappeau",
+        "leadsTo": "Chappeau"
+      },
+      {
+        "name": "Wormhole to Bonnet",
+        "leadsTo": "Bonnet"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 2,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 230,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "This wormhole requires a key of type Basil Bouquet.",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Rift to McCoy",
+      "Rift to Stede Bonnet",
+      "Rift to Rackham",
+      "Wormhole to Chappeau",
+      "Wormhole to Bonnet"
+    ]
+  },
+  {
+    "id": 80668245,
+    "name": "Manyara Dam",
+    "layer": "Serengeti",
+    "ownedBy": "",
+    "dangerFactor": 3.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Lake Manyara",
+        "leadsTo": "Lake Manyara"
+      },
+      {
+        "name": "Wormhole to Manyara Mire",
+        "leadsTo": "Manyara Mire"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 14,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 46,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to Lake Manyara",
+      "Wormhole to Manyara Mire"
+    ]
+  },
+  {
+    "id": 79075032,
+    "name": "Manyara Mire",
+    "layer": "Serengeti",
+    "ownedBy": "",
+    "dangerFactor": 3.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Return to Ngorongoro Crater",
+        "leadsTo": "Return to Ngorongoro Crater"
+      },
+      {
+        "name": "Wormhole to Manyara Dam",
+        "leadsTo": "Manyara Dam"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 10,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 10,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Return to Ngorongoro Crater",
+      "Wormhole to Manyara Dam"
+    ]
+  },
+  {
+    "id": 79418391,
+    "name": "Ancalagon's Lair",
+    "layer": "Ancalagon",
+    "ownedBy": "",
+    "dangerFactor": 0.1,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Black Depths",
+        "leadsTo": "Black Depths"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to Black Depths"
+    ]
+  },
+  {
+    "id": 79185326,
+    "name": "McCoy",
+    "layer": "EarthForce Space",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Coronet",
+        "leadsTo": "Coronet"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to Coronet"
+    ]
+  },
+  {
+    "id": 0,
+    "name": "Stede Bonnet",
+    "layer": "EarthForce Space",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 79160191,
+    "name": "Rackham",
+    "layer": "EarthForce Space",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Coronet",
+        "leadsTo": "Coronet"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to Coronet"
+    ]
+  },
+  {
+    "id": 55424,
+    "name": "Chappeau",
+    "layer": "EarthForce Space",
+    "ownedBy": "",
+    "dangerFactor": 1.5,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Rift to Levasseur",
+        "leadsTo": "Levasseur"
+      },
+      {
+        "name": "Rift to Morgan",
+        "leadsTo": "Morgan"
+      },
+      {
+        "name": "Wormhole to Crown",
+        "leadsTo": "Crown"
+      },
+      {
+        "name": "Wormhole to Coronet",
+        "leadsTo": "Coronet"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 2,
+    "planets": 2,
+    "moons": 0,
+    "asteroids": 230,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Rift to Levasseur",
+      "Rift to Morgan",
+      "Wormhole to Crown",
+      "Wormhole to Coronet"
+    ]
+  },
+  {
+    "id": 79634609,
+    "name": "Bonnet Hideout",
+    "layer": "EarthForce Space",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Coronet",
+        "leadsTo": "Coronet"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to Coronet"
+    ]
+  },
+  {
+    "id": 78067122,
+    "name": "Levasseur",
+    "layer": "EarthForce Space",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Chappeau",
+        "leadsTo": "Chappeau"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to Chappeau"
+    ]
+  },
+  {
+    "id": 80194568,
+    "name": "Morgan",
+    "layer": "EarthForce Space",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Chappeau",
+        "leadsTo": "Chappeau"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to Chappeau"
+    ]
+  },
+  {
+    "id": 0,
+    "name": "Crown",
     "layer": "EarthForce Space",
     "ownedBy": "",
     "dangerFactor": 0.0,

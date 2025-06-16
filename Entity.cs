@@ -11,18 +11,18 @@ namespace ssbot_6_cs {
     {
         public static class EntityTypes
         {
-            public const ushort ship = 0xF6F8;
-            public const ushort planet = 0xD69C;
-            public const ushort star = 0xF7D4;
-            public const ushort moon = 0xD0CC;
-            public const ushort asteroid = 0xB6A4;
-            public const ushort wormhole = 0xFEB8;
-            public const ushort credits = 0xBB4C;
-            public const ushort drone = 0xD460;
-            public const ushort debris = 0xBB44;
-            public const ushort augmenter = 0xBB45;
-            public const ushort playerbase = 0xFB54;
-            public const ushort aibase = 0xE558;
+            public const ushort ship = 0x071C;
+            public const ushort planet = 0xE6C4;
+            public const ushort star = 0x07F8;
+            public const ushort moon = 0xDF54;
+            public const ushort asteroid = 0xC6C8;
+            public const ushort wormhole = 0x0EDC;
+            public const ushort credits = 0xCB70;
+            public const ushort drone = 0xE488;
+            public const ushort debris = 0xCB68;
+            public const ushort augmenter = 0xCB67;
+            public const ushort playerbase = 0x0D20;
+            public const ushort aibase = 0xF580;
         }
         public static class DebrisTypes
         {

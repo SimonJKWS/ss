@@ -31,57 +31,58 @@ namespace ssbot_6_cs {
         }
 
         #region POINTERS and OFFSETS
-        public const int GUI_BASE = 0x008832A8;
-        public const int INVENTORY_WINDOW_BASE = 0x008D8894;
+        public const int GUI_BASE = 0x00884304;
+        public const int INVENTORY_WINDOW_BASE = 0x008D98D4;
         // == Main ==
-        public MemoryAddress playerData = new(0x883360, 0x0);
-        public MemoryAddress credits = new(0x8833F0, 0x0);
-        public MemoryAddress renderState = new(0x8831DC, 0x0); //Render State in CE
-        public MemoryAddress clientFocused = new(0x856DFC, 0x0); // This is the address that gets NOP'd -> Purpose is to NOP code that amends and then set this to 1 to trick game into thinking it's focused
+        public MemoryAddress playerData = new(0x8843B0, 0x0);
+        public MemoryAddress credits = new(0x884400, 0x0);
+        public MemoryAddress renderState = new(0x884258, 0x0); //Render State in CE
+        public MemoryAddress clientFocused = new(0x857DEC, 0x0); // This is the address that gets NOP'd -> Purpose is to NOP code that amends and then set this to 1 to trick game into thinking it's focused
         public MemoryAddress clientFocused2 = new(0x91D4D8, 0x0);
-        public MemoryAddress isDocked = new(0x8D6580, 0x0);
-        public MemoryAddress dockedAt = new(0x00858714, new List<int> { 0x0, 0x8, 0x4, 0x9C }, 0x0);
+        public MemoryAddress isDocked = new(0x8D75DC, 0x0);
+        public MemoryAddress dockedAt = new(0x00859704, new List<int> { 0x0, 0x8, 0x4, 0x9C }, 0x0);
         public MemoryAddress guiStart = new(GUI_BASE, new List<int> { 0x38, 0x20 }, 0x0);
         public MemoryAddress gui2Start = new(GUI_BASE, new List<int> { 0x40, 0x8, 0x14 }, 0x0);
         public MemoryAddress gui3Start = new(GUI_BASE, new List<int> { 0x38, 0x4 }, 0x0);
-        public MemoryAddress isLoggedOn = new(0x858E7C, 0x0);
-        public MemoryAddress isCharacterSelected = new(0x8D8960, 0x0);
-        public MemoryAddress selectedCharacter = new(0x857778, 0x0);
-        public MemoryAddress isp2p = new(0x853700, 0x0);
+        public MemoryAddress isLoggedOn = new(0x859E6C, 0x0);
+        public MemoryAddress isCharacterSelected = new(0x8D99A0, 0x0);
+        public MemoryAddress selectedCharacter = new(0x858768, 0x0);
+        public MemoryAddress isp2p = new(0x854700, 0x0);
         // == Objects ==
-        public MemoryAddress object_list_first = new(0x8D8860, 0x0);
-        public MemoryAddress object_list_last = new(0x8D8860 + 0x4, 0x0);
+        public MemoryAddress object_list_first = new(0x8D98A0, 0x0);
+        public MemoryAddress object_list_last = new(0x8D98A0 + 0x4, 0x0);
         // == Target ==
-        public MemoryAddress selectedTarget1 = new(0x8833E4, 0x0);
-        public MemoryAddress selectedTarget2 = new(0x8833E4, 0x0);
+        public MemoryAddress selectedTarget1 = new(0x884444, 0x0);
+        public MemoryAddress selectedTarget2 = new(0x884444, 0x0);
         // == Weapon ==
         public MemoryAddress selectedWeaponRange = new(GUI_BASE, new List<int> { 0x38, 0x4, 0x0, 0x4, 0x20, 0xC, 0xC, 0x640 }, 0x0);
-        public MemoryAddress selectedWeaponID = new(0x8833D8, 0x0);
-        public MemoryAddress selectedWeaponName = new(0x00858174, new List<int> { 0x4, 0x8, 0x4, 0x24, 0xC, 0x18, 0x0 }, 0x9C);
+        public MemoryAddress selectedWeaponID = new(0x884414, 0x0);
+        public MemoryAddress selectedWeaponName = new(0x00859224, new List<int> { 0x4, 0x8, 0x4, 0x24, 0xC, 0x18, 0x0 }, 0x9C);
         // == Autopilot ==
-        public MemoryAddress autopilotOn = new(0x883380, 0x0);
-        public MemoryAddress autopilotPosX = new(0x883380 + 0x8, 0x0);
-        public MemoryAddress autopilotPosY = new(0x883380 + 0xC, 0x0);
-        public MemoryAddress autopilotTargetEntityID = new(0x883380 + 0x2C, 0x0);
+        public MemoryAddress autopilotOn = new(0x8843C8, 0x0);
+        public MemoryAddress autopilotPosX = new(0x8843C8 + 0x18, 0x0);
+        public MemoryAddress autopilotPosY = new(0x8843C8 + 0x1C, 0x0);
+        public MemoryAddress autopilotTargetEntityID = new(0x883380 + 0x8, 0x0);
         // == Input ==
-        public MemoryAddress hotkey0itemID1 = new(0x008D893C, new List<int> { 0x4, 0x0, 0x8, 0x0, 0x1C }, 0x0);
-        public MemoryAddress hotkey0itemID2 = new(0x008D893C, new List<int> { 0x4, 0x0, 0x8, 0x0, 0x18 }, 0x0);
-        public MemoryAddress input_spacebar = new(0x883440, 0x0);
-        public MemoryAddress input_shipStopped = new(0x883458, 0x0);
-        public MemoryAddress loginInput = new(0x00883234, new List<int> { 0x40, 0x0, 0x0, 0x4, 0x1C, 0x1CC }, 0x0);
+        public MemoryAddress hotkey0itemID1 = new(0x008D997C, new List<int> { 0x4, 0x0, 0x8, 0x0, 0x1C }, 0x0);
+        public MemoryAddress hotkey0itemID2 = new(0x008D997C, new List<int> { 0x4, 0x0, 0x8, 0x0, 0x18 }, 0x0);
+        public MemoryAddress input_spacebar = new(0x8844A0, 0x0);
+        public MemoryAddress input_shipStopped = new(0x88448E, 0x0);
+        public MemoryAddress loginInput = new(0x0088431C, new List<int> { 0x40, 0x0, 0x0, 0x4, 0x1C, 0x1CC }, 0x0);
         // == Chat ==
         public MemoryAddress chatMessageListBegin = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x8, 0xC, 0, 0x570, 0x10 }, 0);
         public MemoryAddress chatMessageListEnd = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x8, 0xC, 0, 0x570, 0x14 }, 0);
         public MemoryAddress chatInput = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x8, 0xC, 0, 0x57C, 0 }, 0);
-        public MemoryAddress chatTabs = new(0x88324C, new List<int> { 0x0 }, 0x0); // also named "chat base"
+        public MemoryAddress chatTabs = new(0x884318, new List<int> { 0x0 }, 0x0); // also named "chat base"
         // == Location ==
-        public MemoryAddress currentSystemID = new(0x858818, 0x0);
-        public MemoryAddress currentSystemName = new(0x858818 + 0x4, 0x0);
-        public MemoryAddress currentSystemDF = new(0x858848, 0x0);
+        public MemoryAddress currentSystemID = new(0x859808, 0x0);
+        public MemoryAddress currentSystemName = new(0x859808 + 0x4, 0x0);
+        public MemoryAddress currentSystemDF = new(0x859838, 0x0);
         public MemoryAddress currentSystemLayer = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x4, 0xC, 0x8, 0xC, 0x28, 0xC, 0x4, 0x0 }, 0x9C);
         //public MemoryAddress currentSystemLayer = new(GUI_BASE, new List<int> { 0x38, 0x0, 0x20, 0x24, 0xC, 0x8, 0xC, 0x28, 0x608, 0x0 }, 0x9C); // OLD
         // == GUI ==
         public MemoryAddress inventoryWindowPosition = new(INVENTORY_WINDOW_BASE, new List<int> { 0x48, 0x0, 0x8, 0xC, 0x38 }, 0x0);
+        public MemoryAddress stationWindowPosition = new(GUI_BASE, new List<int> { 0x38, 0x4, 0x4, 0x4, 0x20, 0x24, 0xC, 0x30, 0x24, 0x38}, 0x0);
         public MemoryAddress itemOptionsPosition = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x20, 0xC, 0x10, 0x38 }, 0x0);
         public MemoryAddress itemOptionsList = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x20, 0xC, 0x10, 0x9C }, 0x0);
         public MemoryAddress itemTransferOptionsList = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x20, 0xC, 0x10, 0xC, 0xC, 0x9C }, 0x0);
@@ -89,9 +90,14 @@ namespace ssbot_6_cs {
         public MemoryAddress undockButtonPos = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x4, 0xC, 0x8, 0xC, 0x2C, 0x38 }, 0x0);
         public MemoryAddress characterSelection = new(GUI_BASE, new List<int> { 0x40, 0x8, 0x59C, 0xC, 0x18, 0xC }, 0x0);
 
+
         public MemoryAddress inventoryToggle = new(INVENTORY_WINDOW_BASE, new List<int> { 0x48, 0x0, 0x8, 0xC, 0x98 }, 0x0);
+        public MemoryAddress stationTradeToggle = new(GUI_BASE, new List<int> { 0x38, 0x4, 0x4, 0x4, 0x20, 0x98 }, 0x0);
         public MemoryAddress itemOptionsToggle = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x20, 0xC, 0x10, 0x98 }, 0x0);
         public MemoryAddress itemTransferAllOptionsToggle = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x20, 0xC, 0x10, 0xC, 0xC, 0x98 }, 0x0);
+        public MemoryAddress inventorySelectedItem = new(0x00859E00, new List<int> { 0x30, 0x1B0, 0x1A0, 0x74, 0xC, 0x0, 0x0 }, 0x9C);
+        public MemoryAddress inventoryItemListPosition = new(INVENTORY_WINDOW_BASE, new List<int> { 0x48, 0x0, 0x8, 0xC, 0xC, 0x28, 0x38 }, 0x0);
+
 
         public MemoryAddress tradeTableTradeItems = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0xC, 0xC, 0x40, 0xC, 0x4C, 0xC, 0x18 }, 0x0);
         public MemoryAddress weaponStatList = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0xC, 0xC, 0x40, 0xC, 0xB4, }, 0x0);
@@ -223,6 +229,7 @@ namespace ssbot_6_cs {
             currentSystemLayer.ResolveAddress(this);
 
             inventoryWindowPosition.ResolveAddress(this);
+            stationWindowPosition.ResolveAddress(this);
             itemOptionsPosition.ResolveAddress(this);
             itemOptionsList.ResolveAddress(this);
             itemTransferOptionsList.ResolveAddress(this);
@@ -231,8 +238,10 @@ namespace ssbot_6_cs {
             characterSelection.ResolveAddress(this);
 
             inventoryToggle.ResolveAddress(this);
+            stationTradeToggle.ResolveAddress(this);
             itemOptionsToggle.ResolveAddress(this);
             itemTransferAllOptionsToggle.ResolveAddress(this);
+            inventoryItemListPosition.ResolveAddress(this);
 
             tradeTableTradeItems.ResolveAddress(this);
             weaponStatList.ResolveAddress(this);
