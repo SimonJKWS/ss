@@ -1014,11 +1014,11 @@ namespace ssbot_6_cs {
         public async void Unstop() {
             
             memory.Write<bool>(false, memory.input_shipStopped.finalAddress);
-            if (playerEntity.speed <= 0.002)
+            if (playerEntity.speed <= 0.04)
             {
                 //SendKeyWithAlt('S');
                 PostMessage(hWindow, WM_KEYUP, 0x53, 0);
-                PostMessage(hWindow, WM_KEYDOWN, 0x53, 0);
+                //PostMessage(hWindow, WM_KEYDOWN, 0x53, 0);
                 PostMessage(hWindow, WM_KEYUP, 0x53, 0);
                 //await SendKey((char)Keys.S);
                 //SendKey((char)Keys.S); SendKey((char)Keys.S);
@@ -1081,9 +1081,12 @@ namespace ssbot_6_cs {
         }
         public void Autopilot(bool state)
         {
-            memory.Write<bool>(state, memory.autopilotOn.finalAddress);
+            
+            memory.Write<bool>(state, memory.autopilotOn.finalOffset);
+            memory.Write<byte>(1, memory.autopilotOn);
             Unstop();
             ReleaseRotation();
+
         }
         public void Autopilot(Vector2 position)
         {
@@ -1949,7 +1952,7 @@ namespace ssbot_6_cs {
             }
             if (!tractorUsedThisFrame)
             {
-                if (playerEntity.speed > 350 && combatai is not CombatAI_SpeedDemon) StopShip();
+                if (playerEntity.speed > 350 && combatai is CombatAI_FC) StopShip();
                 else Unstop();
                 if (targetDebris != null)
                 {

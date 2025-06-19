@@ -67,7 +67,7 @@ namespace ssbot_6_cs {
         public MemoryAddress hotkey0itemID1 = new(0x008D997C, new List<int> { 0x4, 0x0, 0x8, 0x0, 0x1C }, 0x0);
         public MemoryAddress hotkey0itemID2 = new(0x008D997C, new List<int> { 0x4, 0x0, 0x8, 0x0, 0x18 }, 0x0);
         public MemoryAddress input_spacebar = new(0x8844A0, 0x0);
-        public MemoryAddress input_shipStopped = new(0x88448E, 0x0);
+        public MemoryAddress input_shipStopped = new(0x8844B8, 0x0);
         public MemoryAddress loginInput = new(0x0088431C, new List<int> { 0x40, 0x0, 0x0, 0x4, 0x1C, 0x1CC }, 0x0);
         // == Chat ==
         public MemoryAddress chatMessageListBegin = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x8, 0xC, 0, 0x570, 0x10 }, 0);

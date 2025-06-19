@@ -60,8 +60,8 @@ namespace ssbot_6_cs
 
         private void btnToggleFCAmplifier_Click(object sender, EventArgs e)
         {
-            CommandRegistry.ToggleFCFieldAmplifierLoop();
-            btnToggleFCAmplifier.Text = CommandRegistry.FCAmplifierLoopEnabled ? "FC Amplifier: ON" : "FC Amplifier: OFF";
+            CombatAI_SquadFC.FieldAmplifierEnabled = !CombatAI_SquadFC.FieldAmplifierEnabled;
+            btnToggleFCAmplifier.Text = CombatAI_SquadFC.FieldAmplifierEnabled ? "FC Amplifier: ON" : "FC Amplifier: OFF";
         }
 
         private void btnLayDrones_Click(object sender, EventArgs e)
@@ -76,12 +76,23 @@ namespace ssbot_6_cs
 
         private void btnEnableTravelAura_Click(object sender, EventArgs e)
         {
-            CommandRegistry.CommandEnableTravelAuraForGunnersAndFCs();
+            // flip the travel-aura flag for both roles
+            var newState = !CombatAI_Gunner.TravelAuraEnabled;
+            CombatAI_Gunner.TravelAuraEnabled = newState;
+            CombatAI_SquadFC.TravelAuraEnabled = newState;
+
+            btnEnableTravelAura.Text = newState ? "Travel Aura: ON" : "Travel Aura: OFF";
+            btnEnableTravelAura.BackColor = newState ? Color.DarkGreen : Color.FromArgb(80, 80, 80);
         }
 
         private void btnCombatAuras_Click(object sender, EventArgs e)
         {
-            CommandRegistry.CommandCombatAuras();
+            var newState = !CombatAI_Gunner.CombatAurasEnabled;
+            CombatAI_Gunner.CombatAurasEnabled = newState;
+            CombatAI_SquadFC.CombatAurasEnabled = newState;
+
+            btnCombatAuras.Text = newState ? "Combat Auras: ON" : "Combat Auras: OFF";
+            btnCombatAuras.BackColor = newState ? Color.DarkGreen : Color.FromArgb(80, 80, 80);
         }
     }
 }

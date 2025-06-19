@@ -134,12 +134,17 @@ internal class Weapon
                 Program.LogException(e);
             }
         }
-        
+
         private string ProcessName(string rawName)
         {
-            var processedName = namePattern.Replace(rawName, "");
-            processedName = trimPattern.Replace(processedName, "").Trim();
-            return processedName;
+            // 1) Remove any trailing " x<digit+>" (e.g. " Sword x2")
+            string noCount = Regex.Replace(rawName, @"\s*x\d+$", "");
+
+            // 2) Your existing cleansers
+            var processed = namePattern.Replace(noCount, "");
+            processed = trimPattern.Replace(processed, "").Trim();
+
+            return processed;
         }
 
         private float ProcessDps(string rawDps)

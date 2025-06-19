@@ -1,9 +1,24 @@
 {
   "list": [
     {
-      "lockoutGalaxy": "Amphitheatre of Lumination",
-      "lockoutStart": 1750044782254,
-      "lockoutTime": 350819000
+      "lockoutGalaxy": "Dark Maelstrom",
+      "lockoutStart": 1750205183240,
+      "lockoutTime": 190417000
+    },
+    {
+      "lockoutGalaxy": "Dark Diablo's Inferno",
+      "lockoutStart": 1750205221883,
+      "lockoutTime": 190379000
+    },
+    {
+      "lockoutGalaxy": "Dark Scorch",
+      "lockoutStart": 1750205294930,
+      "lockoutTime": 190306000
+    },
+    {
+      "lockoutGalaxy": "Dark Kobaldstein's Lair",
+      "lockoutStart": 1750205397520,
+      "lockoutTime": 190203000
     }
   ]
 }

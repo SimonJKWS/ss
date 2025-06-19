@@ -1,59 +1,24 @@
 {
   "list": [
     {
-      "lockoutGalaxy": "Fallen Flames",
-      "lockoutStart": 1749854072735,
-      "lockoutTime": 541527000
+      "lockoutGalaxy": "Dark Maelstrom",
+      "lockoutStart": 1750205694578,
+      "lockoutTime": 189906000
     },
     {
-      "lockoutGalaxy": "Fallen Stronghold",
-      "lockoutStart": 1749854536274,
-      "lockoutTime": 541063000
+      "lockoutGalaxy": "Dark Diablo's Inferno",
+      "lockoutStart": 1750205839062,
+      "lockoutTime": 189762000
     },
     {
-      "lockoutGalaxy": "Fallen Minefields",
-      "lockoutStart": 1749855463403,
-      "lockoutTime": 540136000
+      "lockoutGalaxy": "Dark Kobaldstein's Lair",
+      "lockoutStart": 1750206006688,
+      "lockoutTime": 189594000
     },
     {
-      "lockoutGalaxy": "Brawler Fleet",
-      "lockoutStart": 1749856577267,
-      "lockoutTime": 539022000
-    },
-    {
-      "lockoutGalaxy": "Zenith Fleet",
-      "lockoutStart": 1749857714167,
-      "lockoutTime": 537885000
-    },
-    {
-      "lockoutGalaxy": "Artillery Fleet",
-      "lockoutStart": 1749858102810,
-      "lockoutTime": 537497000
-    },
-    {
-      "lockoutGalaxy": "Protection Fleet",
-      "lockoutStart": 1749858458079,
-      "lockoutTime": 537141000
-    },
-    {
-      "lockoutGalaxy": "Apex Fleet",
-      "lockoutStart": 1749858675779,
-      "lockoutTime": 536924000
-    },
-    {
-      "lockoutGalaxy": "Rear Brawler Fleet",
-      "lockoutStart": 1749858934711,
-      "lockoutTime": 536665000
-    },
-    {
-      "lockoutGalaxy": "High Priest's Chambers",
-      "lockoutStart": 1749859957881,
-      "lockoutTime": 535642000
-    },
-    {
-      "lockoutGalaxy": "Emperor Sharahn Rhak'kai IV",
-      "lockoutStart": 1749862215126,
-      "lockoutTime": 533384000
+      "lockoutGalaxy": "Dark Scorch",
+      "lockoutStart": 1750206162629,
+      "lockoutTime": 189438000
     }
   ]
 }

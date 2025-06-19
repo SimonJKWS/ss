@@ -69,6 +69,7 @@ namespace ssbot_6_cs
         private static void CommandAPToLeader()
         {
             var leader = AI_Assist.GetLeaderBot();
+
             if (leader == null)
             {
                 Program.LogSpecial("F1: Leader not found");
@@ -78,8 +79,10 @@ namespace ssbot_6_cs
             {
                 foreach (var bot in Program.bots)
                 {
+                    if (!(bot.ai is AI_Assist assistAI)) continue;
                     if (bot == leader || bot.IsDead) continue;
                     if (bot.currentLocation != leader.currentLocation) continue;
+                    if (bot.paused) continue;
                     if (bot.ai is AI_Assist)
                     {
                         
@@ -112,14 +115,21 @@ namespace ssbot_6_cs
             {
                 foreach (var bot in Program.bots)
                 {
+                    if (!(bot.ai is AI_Assist assistAI)) continue;
                     if (bot == leader || bot.IsDead) continue;
                     if (bot.currentLocation != leader.currentLocation) continue;
+                    if (bot.paused) continue;
                     if (bot.ai is AI_Assist)
                     {
 
                         bot.Unstop();
-                        float initialDistance = bot.playerEntity.Distance(leadersTarget.position);
                         bot.Autopilot(leadersTarget.position);
+                        if (bot.playerEntity.speed < 1) { 
+                            bot.Unstop();
+                            bot.Autopilot(leadersTarget.position);
+                        }
+
+
 
                     }
 
@@ -211,6 +221,7 @@ namespace ssbot_6_cs
             {
                 foreach (var bot in Program.bots)
                 {
+                    if (!(bot.ai is AI_Assist assistAI)) continue;
                     if (bot == leader || bot.IsDead) continue;
                     if (bot.currentLocation != leader.currentLocation) continue;
                     if (bot.ai is AI_Assist)
@@ -250,6 +261,7 @@ namespace ssbot_6_cs
             {
                 foreach (var bot in Program.bots)
                 {
+                    if (!(bot.ai is AI_Assist assistAI)) continue;
                     if (bot == leaderBot || bot.IsDead) continue;
                     bot.SendKey((char)Keys.F);
                 }
@@ -263,6 +275,7 @@ namespace ssbot_6_cs
             {
                 foreach (var bot in Program.bots)
                 {
+
                     if (!(bot.ai is AI_Assist assistAI)) continue;
                     assistAI.priorityTargetId = 0;
                     bot.Shoot(false);
@@ -379,7 +392,29 @@ namespace ssbot_6_cs
                 bots[i].Autopilot(targetPos);
             }
         }
-        public static async void CommandF9() => Program.LogSpecial("F9: Command executed (stub).");
+        public static async void CommandF9(){
+            var bot = Program.GetForegroundWindowBot();
+            if (bot == null) return;
+
+            var Target = bot.entityList.GetEntityByID(bot.GetSelectedTargetID());
+            if (Target == null)
+            {
+                Program.LogSpecial("No Target");
+                return;
+            }
+            var dest = Target.position;
+
+            var add1 = bot.playerEntity.baseAddress;
+
+            var MaxSpeed = bot.playerEntity.speedMax;
+
+            bot.memory.Write<double>(1000, add1 + Memory.Offsets.entity_speedMax);
+            bot.memory.Write<double>(dest.x, add1 + Memory.Offsets.entity_posx);
+            bot.memory.Write<double>(dest.y, add1 + Memory.Offsets.entity_posy);
+
+            Task.Delay(200);
+
+        }
 
         private static void CommandStopShipsInSameGalAsLeader()
         {
@@ -393,6 +428,7 @@ namespace ssbot_6_cs
             {
                 foreach (var bot in Program.bots)
                 {
+                    if (!(bot.ai is AI_Assist assistAI)) continue;
                     if (bot == leader) continue;
                     if (bot.currentLocation != leader.currentLocation) continue;
                     bot.StopShip();
@@ -656,106 +692,6 @@ namespace ssbot_6_cs
                 }
             }
             //Program.LogSpecial("Combat Auras command executed: Gunner travel auras disabled; FC DPE auras enabled.");
-        }
-
-        public static bool FCAmplifierLoopEnabled = false;
-        private static CancellationTokenSource? fcAmplifierCTS = null;
-        public static async Task RunFCAmplifierLoop(CancellationToken ct)
-        {
-            while (!ct.IsCancellationRequested)
-            {
-                lock (Program.bots)
-                {
-                    foreach (var bot in Program.bots)
-                    {
-                        if (bot.IsDead) continue;
-                        if (!(bot.ai is AI_Assist)) continue;
-                        if (bot.botSettings.squadRole != Role.FC) continue;
-                        if (bot.IsDocked()) continue;
-                        if (bot.playerEntity.energyPercent < 0.2) continue;
-                        var amplifier = bot.inventory.GetItem(Program.FieldAmplifierNames);
-                        if (amplifier != null)
-                        {
-                            amplifier.Read(amplifier.address, bot);
-                            if (amplifier.charge >= 1)
-                                bot.inventory.UseItem(amplifier);
-                        }
-                    }
-                }
-                await Task.Delay(1000, ct);
-            }
-        }
-
-        public static void ToggleFCFieldAmplifierLoop()
-        {
-            if (!FCAmplifierLoopEnabled)
-            {
-                FCAmplifierLoopEnabled = true;
-                fcAmplifierCTS = new CancellationTokenSource();
-                _ = RunFCAmplifierLoop(fcAmplifierCTS.Token);
-                Program.LogSpecial("FC Field Amplifier loop ENABLED.");
-            }
-            else
-            {
-                FCAmplifierLoopEnabled = false;
-                fcAmplifierCTS?.Cancel();
-                Program.LogSpecial("FC Field Amplifier loop DISABLED.");
-            }
-        }
-
-        private static void CommandHopForward()
-        {
-            var bot = Program.GetForegroundWindowBot();
-            if (bot == null) return;
-
-            var Target = bot.entityList.GetEntityByID(bot.GetSelectedTargetID());
-            if (Target == null)
-            {
-                Program.LogSpecial("No Target");
-                return;
-            }
-            var dest = Target.position;
-
-            var add1 = bot.playerEntity.baseAddress;
-
-            var MaxSpeed = bot.playerEntity.speedMax;
-
-            bot.memory.Write<double>(1000, add1 + Memory.Offsets.entity_speedMax);
-            bot.memory.Write<double>(dest.x, add1 + Memory.Offsets.entity_posx);
-            bot.memory.Write<double>(dest.y, add1 + Memory.Offsets.entity_posy);
-
-            Task.Delay(200);
-            //bot.memory.Write<double>(MaxSpeed/1000, add1 + Memory.Offsets.entity_speedMax);
-
-        }
-
-        public static void ChangeToProspectorShip()
-        {
-            lock (Program.bots)
-            {
-                foreach (var bot in Program.bots)
-                {
-                    if (bot.IsDead) continue;
-                    if (bot.playerEntity.shipAlias == "bPROSPECTOR") continue;
-                        bot.currentTask = BotTask.SwitchToProspector;
-                }
-            }
-            Program.LogSpecial("Command: Change to Prospector Ship queued.");
-        }
-
-
-        public static void ChangeToMainShip()
-        {
-            lock (Program.bots)
-            {
-                foreach (var bot in Program.bots)
-                {
-                    if (bot.IsDead) continue;
-                    if (bot.playerEntity.shipAlias == "aMAINSHIP") continue;
-                        bot.currentTask = BotTask.SwitchToMainShip;
-                }
-            }
-            Program.LogSpecial("Command: Change to Main Ship queued.");
         }
     }
 }

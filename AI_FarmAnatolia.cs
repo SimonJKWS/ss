@@ -103,7 +103,7 @@ internal class AI_FarmAnatolia : AI
 
         // 2. Focus inventory list
         Vector2 listBase = bot.memory.ReadVector2Int(bot.memory.inventoryItemListPosition);
-        Vector2 focusPos = (listBase + new Vector2(100, 95)) * Program.GetDPIScaling();
+        Vector2 focusPos = (listBase + new Vector2(100, 110)) * Program.GetDPIScaling();
         bot.MouseMove(focusPos);
         await Task.Delay(200);
         bot.LeftClick(focusPos);
@@ -399,7 +399,7 @@ internal class AI_FarmAnatolia : AI
         string Crests = "Cache of Anatolian Crests";
         var CurCrests = bot.inventory.GetItem(Crests);
 
-        if (CurCrests != null && CurCrests.quantity > 1500)
+        if (CurCrests != null && CurCrests.quantity > 500)
         {
             var p = bot.currentLocation;
             string AIBaseGal = "Pisidia";

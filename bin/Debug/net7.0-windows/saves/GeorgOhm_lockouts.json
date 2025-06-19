@@ -1,34 +1,3 @@
 {
-  "list": [
-    {
-      "lockoutGalaxy": "Rear Brawler Fleet",
-      "lockoutStart": 1749252604482,
-      "lockoutTime": 538197000
-    },
-    {
-      "lockoutGalaxy": "Apex Fleet",
-      "lockoutStart": 1749252728175,
-      "lockoutTime": 538073000
-    },
-    {
-      "lockoutGalaxy": "Protection Fleet",
-      "lockoutStart": 1749253057448,
-      "lockoutTime": 537744000
-    },
-    {
-      "lockoutGalaxy": "Artillery Fleet",
-      "lockoutStart": 1749253376932,
-      "lockoutTime": 537424000
-    },
-    {
-      "lockoutGalaxy": "Zenith Fleet",
-      "lockoutStart": 1749253634830,
-      "lockoutTime": 537166000
-    },
-    {
-      "lockoutGalaxy": "Brawler Fleet",
-      "lockoutStart": 1749253957219,
-      "lockoutTime": 536844000
-    }
-  ]
+  "list": []
 }

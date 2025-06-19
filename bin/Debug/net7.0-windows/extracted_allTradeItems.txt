@@ -1,4 +1,3 @@
-Workers
 Microchips
 Peasants
 Nuclear Waste
@@ -71,7 +70,6 @@ Pax Astralogica Specialized Trade Goods
 Eridium
 Bauxite
 Umbra
-Combonite
 Warpwnium
 Bindomite
 Unstabilized Plasma Fusion Core
@@ -93,7 +91,6 @@ Basic Class Augmenter Token
 Class Augmenter Token
 Adv. Class Augmenter Token
 Sup. Class Augmenter Token
-Drone Augmenter Token
 Adv. Drone Augmenter Token
 Sup. Drone Augmenter Token
 Jungle Armada Crest
@@ -213,7 +210,6 @@ Emperor's Launch Tubes
 Empyreal Fragment
 Celestial Shard
 Shattered Celestial Core
-Shard of Empowerment
 Salvaged Equipment
 Salvaged Equipment Hoard
 Temporal Quirk
@@ -420,6 +416,8 @@ Molten White Chocolate Bubbles
 Easter Bunny Projector
 Player Indicator Holoprojector
 Trailblazer Holoprojector
+Kalthi Coordinator Nebula
+Anatolian Crown
 Witch's Hat Costume
 Witch's Decoction Costume
 Witch's Drink Costume
@@ -1595,6 +1593,7 @@ Foresail
 Mainsail
 Mizzensail
 Achilles Shield Capacitor
+Achilles Energy Capacitor
 Ono Energy Capacitor V
 Sacrificial Salvation
 Power Punch GT
@@ -1656,6 +1655,7 @@ Secret Agent Drone
 Alpha Drone
 Metis Augmenter
 Zeus- Augmenter
+Ship Mastery Augmenter 18
 Arson Augmenter
 Rose Augmenter
 Neutron Bomb
@@ -1842,9 +1842,9 @@ Rhino Restructuranter
 Primal Rhino Restructuranter
 Armada Wand
 The Emperor's Wand
+Armada Chain Gatling Transfer
 Brackish Poseidon Shield Transference
 Bunny Resurrection
-Armada Chain Gatling Transfer
 Annihilator Beam X
 Radish Torch
 Anaconda Protoarmor
@@ -2259,7 +2259,6 @@ Speedy Sup. Shield Augmenter
 Spacy Sup. Electric Augmenter
 Speedy Sup. Electric Augmenter
 Ship Mastery Augmenter 20
-Adamanturized Patrol Augmenter
 Seer Mastery Augmenter
 Speed Demon Mastery Augmenter
 Ranger Mastery Augmenter
@@ -2908,6 +2907,7 @@ Kalthi Missile Bay Blueprint
 Kalthi Cuirass Blueprint
 Kalthi Armored Cuirass Blueprint
 Kalthi Coordinator Solar Array Blueprint
+Kalthi Visionary Stealth Infuser Blueprint
 Kalthi Capital Solar Matrix Blueprint
 Lunarian Beam Blueprint
 Lunarian Ray Blueprint
@@ -3022,6 +3022,7 @@ Empyreal Heavy Driver
 Empyreal Breaker Cannon
 Celestial Particle Cannon
 Empyreal Wave Manipulator
+Wondrous Engrossed Boring Distributor
 Wondrous Weakened Ruptured Rigidifier
 Crystalline Cannon
 Slice and Dice
@@ -3035,12 +3036,14 @@ Empyreal Divide
 Celestial Wither
 Fleeting Strikes
 Fallen Firestarter
+Wondrous Swelled Refractive Emission
 Red Beam Alpha
 Celestial Surge Transference
 Empyreal Transference
 Empyreal Bastion
 Celestial Heavy Firestream
 Empyreal Bulwark
+Haraka Aegis
 Empyreal Buckler
 Empyreal Heater
 Empyreal Pavise
@@ -3056,7 +3059,6 @@ Refuge in Defiance
 M51 Benefactor
 Resplendent Nullifier Edge Upgrade
 Ruined Haraka
-Cybernetic Nullifier Edge
 Empyreal Glider
 Empyreal Churn
 Wondrous Propulsive Retroactive Dimunizer
@@ -3114,6 +3116,7 @@ CXY-4000 Scoop
 LKZ-800 Scoop
 Lasso Scoop
 Gladiator Scoop
+Angre's Ramscoop
 GP Pro Pinpointer
 Bippity Boppity
 Extendo Beam
@@ -3145,6 +3148,7 @@ Aberrant Vigor
 Celestial Stellar Battery
 Empyreal Collider
 Celestial Nova Core
+Wondrous Shifting Scintillating Dynamo
 QWV-3000 Energy
 ZYR-200 Energy
 HBT-900 Energy
@@ -3195,6 +3199,7 @@ Empyreal Rift Augmenter
 Empyreal Schism Augmenter
 Luminous Intersticial Desistance Augmenter
 Wondrous Postulant Approbation Augmenter
+Lustrous Unalloyed Promontory Augmenter
 Gilded Necropolis Augmenter
 Phased Fortification Augmenter
 Two Tongued Augmenter

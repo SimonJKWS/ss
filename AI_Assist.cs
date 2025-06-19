@@ -12,7 +12,6 @@ namespace ssbot_6_cs
         public static bool allowCombatMovement = false;
         public static bool fireAtWill;
         public static bool allowLootScooping = false;
-        public static bool useSuperitems = false;
         public static bool useWarpers = false;
 
         private const float idleDistance = 99999999f;
@@ -356,7 +355,7 @@ namespace ssbot_6_cs
                         }
 
                     }
-                    if (allowLootScooping)
+                    if (allowLootScooping && bot.playerEntity.name != "Morphine")
                     {
                         if (!bot.tractorUsedThisFrame && hasLoot)
                         {
@@ -389,12 +388,12 @@ namespace ssbot_6_cs
                     moved = true;
                 }
             }
-
-            if (!bot.lockToPositionToggle && !moved && autoBrake && !bot.IsAutopilotOn() && player.speed > 0.09)
+            bot.UpdateAutopilot();
+            if (!bot.lockToPositionToggle && !moved && autoBrake && !bot.IsAutopilotOn() && player.speed > 2)
             {
                 bot.StopShip();
             }
-            bot.UpdateAutopilot();
+            
         }
 
         public Weapon? GetBestHealingWeapon()

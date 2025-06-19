@@ -161,7 +161,8 @@ namespace ssbot_6_cs
         public override string name => "Gunner";
 
         private long launchMissileCooldown, openAmmoCooldown;
-
+        public static bool TravelAuraEnabled { get; set; } = false;
+        public static bool CombatAurasEnabled { get; set; } = false;
         public override void Start(BotInstance bot)
         {
             base.Start(bot);
@@ -181,7 +182,12 @@ namespace ssbot_6_cs
             moved = false;
 
             // Step 1: Identify the Engineer bot
-            BotInstance? engineerBot = Program.bots.FirstOrDefault(b => b.botSettings.squadRole == AI_Assist.Role.Engi);
+            BotInstance? engineerBot = Program.bots.FirstOrDefault(b => b.name == "Morphine");
+
+            if (engineerBot == null)
+            {
+                engineerBot = Program.bots.FirstOrDefault(b => b.botSettings.squadRole == AI_Assist.Role.FC);
+            }
             // Step 2: Compute distances
             float engineerDistance = Vector2.Distance(bot.playerEntity.position, engineerBot.playerEntity.position);
 
@@ -207,8 +213,8 @@ namespace ssbot_6_cs
             string shipName = target != null && !string.IsNullOrEmpty(target.shipname) ? target.shipname : "Unknown";
 
             // 🔹 Fix implicit conversion from double to float
-            float shieldPercentage = target != null ? (float)(target.shield / target.shieldMax * 100) : 0f;
-            float energyPercentage = target != null ? (float)(target.energy / target.energyMax * 100) : 0f;
+            float shieldPercentage = target != null ? (float)(target.shieldPercent) : 0f;
+            float energyPercentage = target != null ? (float)(target.energyPercent) : 0f;
 
             // 🔹 Rename 'distance' to 'targetDistance' to avoid CS0128 error
             float targetDistance = target != null ? bot.playerEntity.Distance(target) : 0f;
@@ -345,6 +351,24 @@ namespace ssbot_6_cs
                 }
             }
 
+            // Auras
+            // — Travel Aura — 
+            if (TravelAuraEnabled)
+            {
+                var aura = bot.inventory.GetItem(Program.TravelAuraNames);
+                if (aura != null && !aura.isEquipped)
+                    bot.inventory.UseItem(aura);
+            }
+
+            // — Combat Auras — 
+            if (CombatAurasEnabled)
+            {
+                // disable travel aura
+                var travelAura = bot.inventory.GetItem(Program.TravelAuraNames);
+                if (travelAura != null && travelAura.isEquipped)
+                    bot.inventory.UseItem(travelAura);
+            }
+
             lastTargetId = targetId;
             LogCombatState("Fighting");
             return true;
@@ -359,6 +383,7 @@ namespace ssbot_6_cs
         private bool hasFighters;
         private Dictionary<string, int> fighters = new();
         private long checkFightersCooldown;
+
 
         public override void Start(BotInstance bot)
         {
@@ -485,14 +510,14 @@ namespace ssbot_6_cs
 
             if (targetIsIrradiated && !bot.weaponUsedThisFrame)
                 {
-                    var dist = bot.playerEntity.Distance(target);
-                    var w = GetOptimalWeapon(dist) ?? GetHighestDpsWeapon();
+                 var dist = bot.playerEntity.Distance(target);
+                var w = GetOptimalWeapon(dist) ?? GetHighestDpsWeapon();
                 var weaponItem = bot.inventory.GetItem(w.name);
                 if (weaponItem == null)
-                    {
+                {
                         lastTargetId = targetId;
                         return false;
-                    }
+                }
 
                     var FCWeapon = bot.GetSelectedWeaponName();
                     if (FCWeapon != weaponItem.name)
@@ -526,16 +551,16 @@ namespace ssbot_6_cs
                             }
                         }
                     }
-                }
-                else if (allowMovement)
-                {
+            }
+            else if (allowMovement)
+            {
                     if (target != null && Vector2.Distance(bot.playerEntity.position, target.position) > 2000)
                     {
                         bot.Autopilot(ref target);
                         moved = true;
                     }
                     else bot.StopShip();
-                }
+            }
             
             lastTargetId = targetId;
             return true;
@@ -549,6 +574,9 @@ namespace ssbot_6_cs
         private bool hasFighters;
         private Dictionary<string, int> fighters = new();
         private long checkFightersCooldown;
+        public static bool FieldAmplifierEnabled { get; set; } = false;
+        public static bool TravelAuraEnabled { get; set; } = false;
+        public static bool CombatAurasEnabled { get; set; } = false;
 
         public override void Start(BotInstance bot)
         {
@@ -641,8 +669,8 @@ namespace ssbot_6_cs
             string shipName = target != null && !string.IsNullOrEmpty(target.shipname) ? target.shipname : "Unknown";
 
             // 🔹 Fix implicit conversion from double to float
-            float shieldPercentage = target != null ? (float)(target.shield / target.shieldMax * 100) : 0f;
-            float energyPercentage = target != null ? (float)(target.energy / target.energyMax * 100) : 0f;
+            float shieldPercentage = target != null ? (float)(target.shieldPercent) : 0f;
+            float energyPercentage = target != null ? (float)(target.energyPercent) : 0f;
 
             // 🔹 Rename 'distance' to 'targetDistance' to avoid CS0128 error
 
@@ -671,6 +699,18 @@ namespace ssbot_6_cs
                 lastTargetId = targetId;
                 return false;
             }
+
+            // ——— FIELD AMPLIFIER USAGE ———
+            if (FieldAmplifierEnabled && target != null && bot.playerEntity.energyPercent > 0.5f)
+            {
+                var amp = bot.inventory.GetItem(Program.FieldAmplifierNames);
+                if (amp != null)
+                {
+                    amp.Read(amp.address, bot);
+                    if (amp.charge >= 1)
+                        bot.inventory.UseItem(amp);
+                }
+            }
             // Tractor
 
             //if (!bot.tractorUsedThisFrame)
@@ -686,7 +726,21 @@ namespace ssbot_6_cs
                 bot.SelectTarget(ref target);
                 bot.inventory.UseItem(fighterItem);
             }
+            // — Travel Aura — 
+            if (TravelAuraEnabled)
+            {
+                var aura = bot.inventory.GetItem(Program.TravelAuraNames);
+                if (aura != null && !aura.isEquipped)
+                    bot.inventory.UseItem(aura);
+            }
 
+            // — Combat Auras — 
+            if (CombatAurasEnabled)
+            {
+                var dpeAura = bot.inventory.GetItem(Program.DPEAuraNames);
+                if (dpeAura != null && !dpeAura.isEquipped)
+                    bot.inventory.UseItem(dpeAura);
+            }
             var weaponItem = bot.inventory.GetItem(Program.MainWeapons);
 
             lastTargetId = targetId;
@@ -938,6 +992,158 @@ namespace ssbot_6_cs
                 }
                 return bestPoint;
             }
+
+            void UseCombatItems()
+            {
+                var sdTrack = bot.inventory.GetItem(Program.SDTracker);
+                var sdTweak = bot.inventory.GetItem(Program.SDTweak);
+                var sdDevice = bot.inventory.GetItem(Program.SDDevice);
+
+                bot.inventory.UseItem(sdTweak);
+                bot.inventory.UseItem(sdTrack);
+
+                if (bot.playerEntity.energyPercent < 0.15f && sdDevice.charge > 0.1f)
+                    FireSDDevice();
+                else if (bot.playerEntity.energyPercent < 0.5f && sdDevice.charge > 0.3f)
+                    FireSDDevice();
+
+                void FireSDDevice()
+                {
+                    bot.inventory.UseItem(sdDevice);
+                    bot.SendKey('6');
+                }
+            }
+        }
+    }
+
+    internal class CombatAI_SquadSpeedDemon : CombatAI
+    {
+        public override string name => "Squad Demon";
+
+        private static readonly Random rnd = new Random();
+
+        public override void Start(BotInstance bot)
+        {
+            base.Start(bot);
+            // …
+            // Instead of nextDirFlip = Program.time;
+            nextDirFlip = Program.time + RandomInterval(0, 2000);
+            lastOrbitTime = Program.time;
+        }
+
+        // — Helper fields & methods at class scope — 
+        private bool clockwise = true;
+        private long nextDirFlip = 0;
+        private float orbitRadius = 0f;
+        private long lastOrbitTime = 0;
+        private float orbitAngle = 0f;
+        // Radians per millisecond—we’ll sweep a full circle in ~10 seconds:
+        private const float OrbitSpeed = (MathF.PI * 2) / 10000f;
+
+        private long RandomInterval(int baseMs, int jitterMs)
+            => baseMs + (long)(rnd.NextDouble() * jitterMs);
+
+        private float RandomRadius(float min, float max)
+            => min + (float)rnd.NextDouble() * (max - min);
+
+        public override bool Update(
+            bool allowMovement,
+            bool allowRotation,
+            out bool moved,
+            float maxTargetRange = 3000,
+            Entity? priorityTarget = null)
+        {
+            moved = false;
+
+            // —— EXISTING TARGETING LOGIC ——
+            target = priorityTarget;
+            if (bot.ai is not AI_FarmAnatolia)
+            {
+                if (target == null) GetPriorityTarget();
+                if (target == null) GetTarget(maxTargetRange);
+            }
+            else
+            {
+                target = GetSpeedDemonTarget(priorityTarget, maxTargetRange);
+            }
+            if (target == null)
+            {
+                bot.Shoot(false);
+                lastTargetId = 0;
+                return false;
+            }
+            // ——————————————————————————
+
+            // get distance & weapons
+            float dist = Vector2.Distance(bot.playerEntity.position, target.position);
+            var weapon = GetOptimalWeapon(dist) ?? GetHighestDpsWeapon();
+            float wRange = weapon.range;
+            float maxW = bot.weapons.Max(w => w.range);
+
+            // — Orbit parameters — 
+            // On first call or when it's time, flip direction & pick new orbit radius
+            if (Program.time >= nextDirFlip)
+            {
+                clockwise = !clockwise;
+                orbitRadius = RandomRadius(0.6f * maxW, 1.0f * maxW);
+                nextDirFlip = Program.time + RandomInterval(300, 5000);
+            }
+
+            // 2) Compute how much time’s passed since last frame
+            long now = Program.time;
+            float dtMillis = (now - lastOrbitTime);
+
+            // 3) Advance angle by speed × time
+            orbitAngle += (clockwise ? 1 : -1) * OrbitSpeed * dtMillis;
+
+            // 4) Wrap angle to [0, 2π) to avoid overflow
+            orbitAngle %= (MathF.PI * 2);
+
+            // 5) Remember this timestamp for the next tick
+            lastOrbitTime = now;
+
+            // 6) Compute the orbit point
+            Vector2 offset = new Vector2(MathF.Cos(orbitAngle), MathF.Sin(orbitAngle)) * orbitRadius;
+            Vector2 movePoint = target.position + offset;
+
+            // — Movement & Rotation — 
+            if (allowMovement)
+            {
+                bot.Autopilot(movePoint);
+                moved = true;
+            }
+            if (allowRotation)
+            {
+                bot.RotateTowards(ref target);
+                moved = true;
+            }
+
+            // — Target & Shoot — 
+            bot.SelectTarget(target.id);
+            bool inRange = dist <= wRange;
+            var blocker = bot.Raycast(bot.playerEntity.position, target.position,
+                                      new List<int> {
+                                  Entity.EntityTypes.star,
+                                  Entity.EntityTypes.planet,
+                                  Entity.EntityTypes.wormhole,
+                                  Entity.EntityTypes.moon },
+                                      bot.playerEntity.id);
+            bool clearLOS = blocker == null ||
+                            Vector2.Distance(target.position, blocker.position) <
+                            Vector2.Distance(bot.playerEntity.position, blocker.position);
+
+            if (inRange && clearLOS)
+            {
+                UseCombatItems();
+                bot.Shoot(true);
+            }
+            else
+            {
+                bot.Shoot(false);
+            }
+
+            lastTargetId = target.id;
+            return true;
 
             void UseCombatItems()
             {

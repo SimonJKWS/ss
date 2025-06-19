@@ -102,5 +102,45 @@
   {
     "name": "Wormhole to Red Jaipur",
     "leadsTo": "DG IC 2574 4.528"
+  },
+  {
+    "name": "Wormhole to Varcalf",
+    "leadsTo": "DG Varcalf 8.1142A"
+  },
+  {
+    "name": "Wormhole to Varcalf",
+    "leadsTo": "DG Varcalf 8.1142A"
+  },
+  {
+    "name": "Wormhole to Crock",
+    "leadsTo": "DG Crock 9.1093A"
+  },
+  {
+    "name": "Wormhole to Crock",
+    "leadsTo": "DG Crock 9.1093A"
+  },
+  {
+    "name": "Wormhole to Crock",
+    "leadsTo": "DG Crock 5.963C"
+  },
+  {
+    "name": "Wormhole to Crock",
+    "leadsTo": "DG Crock 5.963C"
+  },
+  {
+    "name": "Wormhole to Crock",
+    "leadsTo": "DG Crock 6.985A"
+  },
+  {
+    "name": "Wormhole to Xanarkand",
+    "leadsTo": "DG Lacerta 10.1068"
+  },
+  {
+    "name": "Wormhole to Xanarkand",
+    "leadsTo": "DG Lacerta 10.1068"
+  },
+  {
+    "name": "Wormhole to Arm",
+    "leadsTo": "DG Arm 3.1137"
   }
 ]

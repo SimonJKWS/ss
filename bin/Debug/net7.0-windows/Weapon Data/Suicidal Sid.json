@@ -1,26 +1,26 @@
-﻿[
+[
   {
     "id": 0,
     "name": "Radish Torch",
-    "range": 158,
-    "dps": 85136
+    "range": 190,
+    "dps": 9560
   },
   {
     "id": 0,
     "name": "Grand Eclipse Extracting Bombard",
-    "range": 4760,
-    "dps": 809487
+    "range": 3768,
+    "dps": 218299
   },
   {
     "id": 0,
     "name": "Grand Eclipse Extracting Drill",
-    "range": 3024,
-    "dps": 189776
+    "range": 2387,
+    "dps": 82811
   },
   {
     "id": 0,
-    "name": "Neutronia",
-    "range": 1220,
-    "dps": 96061
+    "name": "Neutron Clench",
+    "range": 1882,
+    "dps": 115455
   }
 ]

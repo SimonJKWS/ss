@@ -44604,7 +44604,25 @@
     "rootGalaxy": "Burios",
     "depth": 7,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Burios 7.1115",
+        "mobs": [
+          {
+            "name": "perchance2sigh",
+            "ship": "Phunka.zip",
+            "level": 3538,
+            "amount": 6
+          },
+          {
+            "name": "Phunka.zipped",
+            "ship": "Phunka.zipped Fighter Hull",
+            "level": 3529,
+            "amount": 3
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Tinder 8.730",
@@ -46004,14 +46022,177 @@
     "rootGalaxy": "Lacerta",
     "depth": 4,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Lacerta 4.1006",
+        "mobs": [
+          {
+            "name": "123easy",
+            "ship": "Target Genius",
+            "level": 3773,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Lacerta 3.1006",
+        "mobs": [
+          {
+            "name": "Docter What",
+            "ship": "Basteroid",
+            "level": 3765,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Lacerta 2.1006",
+        "mobs": [
+          {
+            "name": "Pana de Que",
+            "ship": "Hellquad",
+            "level": 3776,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Lacerta 1.1006",
+        "mobs": [
+          {
+            "name": "Shell in the Ghost",
+            "ship": "Undomesticated Sahvitra",
+            "level": 3779,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Lacerta 0.1006",
+        "mobs": [
+          {
+            "name": "Black Sam",
+            "ship": "Bors",
+            "level": 5016,
+            "amount": 1
+          },
+          {
+            "name": "I'm doing my part!",
+            "ship": "Target Genius",
+            "level": 3783,
+            "amount": 7
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Lacerta 10.1068",
     "rootGalaxy": "Lacerta",
     "depth": 10,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Lacerta 10.1068",
+        "mobs": [
+          {
+            "name": "Orwell Revolution",
+            "ship": "Branding Claw",
+            "level": 3802,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Lacerta 2.1068A",
+        "mobs": [
+          {
+            "name": "Porphyria's Lover",
+            "ship": "Rat Rod",
+            "level": 3815,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Lacerta 1.1068A",
+        "mobs": [
+          {
+            "name": "UnoMaster",
+            "ship": "Undomesticated Sahvitra",
+            "level": 3784,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Lacerta 0.1068A",
+        "mobs": [
+          {
+            "name": "LowShutupspeed",
+            "ship": "Lucerne",
+            "level": 4519,
+            "amount": 1
+          },
+          {
+            "name": "Slim Carrey",
+            "ship": "Hellquad",
+            "level": 3771,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Lacerta 6.1068B",
+        "mobs": [
+          {
+            "name": "cOlaPsEd lUnG",
+            "ship": "Weregoblin",
+            "level": 3785,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Lacerta 2.1068C",
+        "mobs": [
+          {
+            "name": "I_Kill_You",
+            "ship": "Weregoblin",
+            "level": 3779,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Lacerta 1.1068C",
+        "mobs": [
+          {
+            "name": "0.5535",
+            "ship": "Branding Claw",
+            "level": 3760,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Lacerta 0.1068C",
+        "mobs": [
+          {
+            "name": "Dibble Dabble",
+            "ship": "Crystal Carcinizer",
+            "level": 5057,
+            "amount": 1
+          },
+          {
+            "name": "Mindflayer's Emperor",
+            "ship": "Green Wattage",
+            "level": 3760,
+            "amount": 7
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Xanarkand 7.967",
@@ -46220,14 +46401,326 @@
     "rootGalaxy": "Varcalf",
     "depth": 14,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Varcalf 14.1142",
+        "mobs": [
+          {
+            "name": "biased moderator",
+            "ship": "Basteroid",
+            "level": 3765,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Varcalf 4.1142C",
+        "mobs": [
+          {
+            "name": "segfault segue",
+            "ship": "Green Wattage",
+            "level": 3794,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Varcalf 3.1142C",
+        "mobs": [
+          {
+            "name": "tugu pancoran",
+            "ship": "Branding Claw",
+            "level": 3774,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Varcalf 2.1142C",
+        "mobs": [
+          {
+            "name": "GBH-Insured",
+            "ship": "Flyswatter Locust",
+            "level": 3786,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Varcalf 1.1142C",
+        "mobs": [
+          {
+            "name": "origami dream",
+            "ship": "Holyquad",
+            "level": 3778,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Varcalf 0.1142C",
+        "mobs": [
+          {
+            "name": "it's just yoga",
+            "ship": "Cybernetic Destroyer",
+            "level": 5029,
+            "amount": 1
+          },
+          {
+            "name": "flour power",
+            "ship": "Diminutif",
+            "level": 3768,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Varcalf 8.1142A",
+        "mobs": [
+          {
+            "name": "pull.MY.finger",
+            "ship": "Target Genius",
+            "level": 3811,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Varcalf 7.1142A",
+        "mobs": [
+          {
+            "name": "pickled peppers",
+            "ship": "Holyquad",
+            "level": 3768,
+            "amount": 8
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Ono's Wrath 17.1032",
     "rootGalaxy": "Ono's Wrath",
     "depth": 17,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Ono's Wrath 17.1032",
+        "mobs": [
+          {
+            "name": "Shell in the Ghost",
+            "ship": "Branding Claw",
+            "level": 3808,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ono's Wrath 6.1032C",
+        "mobs": [
+          {
+            "name": "trying2getLUckY",
+            "ship": "Weregoblin",
+            "level": 3781,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ono's Wrath 5.1032C",
+        "mobs": [
+          {
+            "name": "offbook",
+            "ship": "Diminutif",
+            "level": 3766,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ono's Wrath 4.1032C",
+        "mobs": [
+          {
+            "name": "playa-hata'",
+            "ship": "Hellquad",
+            "level": 3781,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ono's Wrath 3.1032C",
+        "mobs": [
+          {
+            "name": "Still an Ensign",
+            "ship": "Undomesticated Sahvitra",
+            "level": 3787,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ono's Wrath 2.1032C",
+        "mobs": [
+          {
+            "name": "Bottom Feeder",
+            "ship": "Holyquad",
+            "level": 3817,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ono's Wrath 1.1032C",
+        "mobs": [
+          {
+            "name": "bois-guilbert",
+            "ship": "Rat Rod",
+            "level": 3775,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ono's Wrath 0.1032C",
+        "mobs": [
+          {
+            "name": "cromagnum manhole",
+            "ship": "Cybernetic Destroyer",
+            "level": 5016,
+            "amount": 1
+          },
+          {
+            "name": "Bruise Cruise",
+            "ship": "Zebu King",
+            "level": 3787,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ono's Wrath 9.1032A",
+        "mobs": [
+          {
+            "name": "deathBYcliche",
+            "ship": "Weregoblin",
+            "level": 3760,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ono's Wrath 4.1032A",
+        "mobs": [
+          {
+            "name": "green trash",
+            "ship": "Diminutif",
+            "level": 3765,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ono's Wrath 3.1032A",
+        "mobs": [
+          {
+            "name": "Daguerrotype",
+            "ship": "Green Wattage",
+            "level": 3776,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ono's Wrath 2.1032A",
+        "mobs": [
+          {
+            "name": "Emu in Flight",
+            "ship": "Undomesticated Sahvitra",
+            "level": 3771,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ono's Wrath 1.1032A",
+        "mobs": [
+          {
+            "name": "overt ocelot",
+            "ship": "Rat Rod",
+            "level": 3776,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ono's Wrath 0.1032A",
+        "mobs": [
+          {
+            "name": "John Sweet",
+            "ship": "Crystal Carcinizer",
+            "level": 5023,
+            "amount": 1
+          },
+          {
+            "name": "jester's pablo",
+            "ship": "Green Wattage",
+            "level": 3787,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ono's Wrath 3.1032B",
+        "mobs": [
+          {
+            "name": "2fuses45mins",
+            "ship": "Target Genius",
+            "level": 3783,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ono's Wrath 2.1032B",
+        "mobs": [
+          {
+            "name": "sword gun",
+            "ship": "Undomesticated Sahvitra",
+            "level": 3773,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ono's Wrath 1.1032B",
+        "mobs": [
+          {
+            "name": "NO ONE ON",
+            "ship": "Rat Rod",
+            "level": 3778,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ono's Wrath 0.1032B",
+        "mobs": [
+          {
+            "name": "La Poderosa",
+            "ship": "Cybernetic Destroyer",
+            "level": 5023,
+            "amount": 1
+          },
+          {
+            "name": "Cool Hand Loo",
+            "ship": "Hellquad",
+            "level": 3766,
+            "amount": 7
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Xajuka 14.912",
@@ -46507,7 +47000,19 @@
     "rootGalaxy": "Derailed",
     "depth": 4,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Derailed 4.1143",
+        "mobs": [
+          {
+            "name": "WillNotTurnPink",
+            "ship": "Weregoblin",
+            "level": 3755,
+            "amount": 2
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Derailed 15.1155",
@@ -46666,7 +47171,69 @@
     "rootGalaxy": "Arm",
     "depth": 4,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Arm 4.1137",
+        "mobs": [
+          {
+            "name": "Spore Breath",
+            "ship": "Weregoblin",
+            "level": 3769,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Arm 3.1137",
+        "mobs": [
+          {
+            "name": "6deadRATS",
+            "ship": "Branding Claw",
+            "level": 3797,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Arm 2.1137",
+        "mobs": [
+          {
+            "name": "manGO moCHI",
+            "ship": "Branding Claw",
+            "level": 3760,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Arm 1.1137",
+        "mobs": [
+          {
+            "name": "v.v.sneakie",
+            "ship": "Weregoblin",
+            "level": 3774,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Arm 0.1137",
+        "mobs": [
+          {
+            "name": "Snap back stones",
+            "ship": "Holyquad",
+            "level": 3776,
+            "amount": 7
+          },
+          {
+            "name": "Jingleheimer Schmidt",
+            "ship": "Bors",
+            "level": 5013,
+            "amount": 1
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Flora 15.1046",
@@ -46900,15 +47467,21 @@
         "galaxy": "DG Isot 0.1128",
         "mobs": [
           {
-            "name": "TPS Report",
+            "name": "Cybernetic Swarm Missile",
+            "ship": "Cybernetic Swarm Missile Hull",
+            "level": 5018,
+            "amount": 4
+          },
+          {
+            "name": "headless chicken",
             "ship": "Cybernetic Destroyer",
-            "level": 5010,
+            "level": 5018,
             "amount": 1
           },
           {
-            "name": "AlwaysUseTrust",
+            "name": "fries with that",
             "ship": "Undomesticated Sahvitra",
-            "level": 3778,
+            "level": 3784,
             "amount": 8
           }
         ]
@@ -47165,14 +47738,228 @@
     "rootGalaxy": "Marfark",
     "depth": 6,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Marfark 6.1075",
+        "mobs": [
+          {
+            "name": "Hide yo kids, hide yo wife",
+            "ship": "Basteroid",
+            "level": 3782,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Marfark 2.1075B",
+        "mobs": [
+          {
+            "name": "Poor Ranger",
+            "ship": "Branding Claw",
+            "level": 3797,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Marfark 1.1075B",
+        "mobs": [
+          {
+            "name": "Stranger Stuff",
+            "ship": "Target Genius",
+            "level": 3760,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Marfark 0.1075B",
+        "mobs": [
+          {
+            "name": "messy breakup",
+            "ship": "Cybernetic Dropship",
+            "level": 5010,
+            "amount": 1
+          },
+          {
+            "name": "Microcraft",
+            "ship": "Target Genius",
+            "level": 3797,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Marfark 2.1075A",
+        "mobs": [
+          {
+            "name": "gen alpha",
+            "ship": "Target Genius",
+            "level": 3789,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Marfark 1.1075A",
+        "mobs": [
+          {
+            "name": "CaughtInside",
+            "ship": "Rat Rod",
+            "level": 3801,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Marfark 0.1075A",
+        "mobs": [
+          {
+            "name": "Anime is life",
+            "ship": "Cybernetic Destroyer",
+            "level": 5015,
+            "amount": 1
+          },
+          {
+            "name": "OperaHatingThetan",
+            "ship": "Basteroid",
+            "level": 3768,
+            "amount": 5
+          },
+          {
+            "name": "Cybernetic Swarm Missile",
+            "ship": "Cybernetic Swarm Missile Hull",
+            "level": 5015,
+            "amount": 8
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Lonesome Man 17.965",
     "rootGalaxy": "Lonesome Man",
     "depth": 17,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Lonesome Man 17.965",
+        "mobs": [
+          {
+            "name": "banned from TV",
+            "ship": "Rat Rod",
+            "level": 3773,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Lonesome Man 9.965A",
+        "mobs": [
+          {
+            "name": "Four More Wars",
+            "ship": "Green Wattage",
+            "level": 3781,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Lonesome Man 6.965C",
+        "mobs": [
+          {
+            "name": "yearOFhipster",
+            "ship": "Branding Claw",
+            "level": 3791,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Lonesome Man 2.965C",
+        "mobs": [
+          {
+            "name": "Living in fear",
+            "ship": "Green Wattage",
+            "level": 3771,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Lonesome Man 1.965C",
+        "mobs": [
+          {
+            "name": "sanfranfreakshow",
+            "ship": "Zebu King",
+            "level": 3781,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Lonesome Man 0.965C",
+        "mobs": [
+          {
+            "name": "4TurtleDuves",
+            "ship": "Cybernetic Destroyer",
+            "level": 5019,
+            "amount": 1
+          },
+          {
+            "name": "tuna melt",
+            "ship": "Hellquad",
+            "level": 3760,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Lonesome Man 2.965D",
+        "mobs": [
+          {
+            "name": "BeeBop77",
+            "ship": "Basteroid",
+            "level": 3776,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Lonesome Man 1.965D",
+        "mobs": [
+          {
+            "name": "paythem2leave",
+            "ship": "Flyswatter Locust",
+            "level": 3765,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Lonesome Man 0.965D",
+        "mobs": [
+          {
+            "name": "Porphyria's Lover",
+            "ship": "Cybernetic Destroyer",
+            "level": 5021,
+            "amount": 1
+          },
+          {
+            "name": "Baltika 9",
+            "ship": "Weregoblin",
+            "level": 3760,
+            "amount": 7
+          },
+          {
+            "name": "Cybernetic Swarm Missile",
+            "ship": "Cybernetic Swarm Missile Hull",
+            "level": 5021,
+            "amount": 4
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Mild Force 10.657",
@@ -47438,42 +48225,818 @@
     "rootGalaxy": "Matar",
     "depth": 18,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Matar 18.1070",
+        "mobs": [
+          {
+            "name": "playa-hata'",
+            "ship": "Rat Rod",
+            "level": 3778,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Matar 3.1070A",
+        "mobs": [
+          {
+            "name": "monster braai",
+            "ship": "Undomesticated Sahvitra",
+            "level": 3785,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Matar 2.1070A",
+        "mobs": [
+          {
+            "name": "Tofurkey.Jerky",
+            "ship": "Basteroid",
+            "level": 3791,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Matar 1.1070A",
+        "mobs": [
+          {
+            "name": "Hooley Hooper",
+            "ship": "Weregoblin",
+            "level": 3760,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Matar 0.1070A",
+        "mobs": [
+          {
+            "name": "sanfranfreakshow",
+            "ship": "Crystal Carcinizer",
+            "level": 5018,
+            "amount": 1
+          },
+          {
+            "name": "Tanpa Aturan",
+            "ship": "Zebu King",
+            "level": 3797,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Matar 13.1070B",
+        "mobs": [
+          {
+            "name": "freeYourMind",
+            "ship": "Diminutif",
+            "level": 3798,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Matar 9.1070C",
+        "mobs": [
+          {
+            "name": "tommyrot",
+            "ship": "Weregoblin",
+            "level": 3770,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Matar 8.1070C",
+        "mobs": [
+          {
+            "name": "15PcsFlair",
+            "ship": "Diminutif",
+            "level": 3783,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Matar 3.1070C",
+        "mobs": [
+          {
+            "name": "kerchoo",
+            "ship": "Flyswatter Locust",
+            "level": 3794,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Matar 2.1070C",
+        "mobs": [
+          {
+            "name": "MiddleSkoolDance",
+            "ship": "Rat Rod",
+            "level": 3770,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Matar 1.1070C",
+        "mobs": [
+          {
+            "name": "Zen Warrior",
+            "ship": "Basteroid",
+            "level": 3781,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Matar 0.1070C",
+        "mobs": [
+          {
+            "name": "StopRightThere",
+            "ship": "Cybernetic Destroyer",
+            "level": 5013,
+            "amount": 1
+          },
+          {
+            "name": "spit Metal",
+            "ship": "Green Wattage",
+            "level": 3765,
+            "amount": 8
+          },
+          {
+            "name": "Cybernetic Swarm Missile",
+            "ship": "Cybernetic Swarm Missile Hull",
+            "level": 5013,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Matar 3.1070D",
+        "mobs": [
+          {
+            "name": "buaya darat",
+            "ship": "Hellquad",
+            "level": 3772,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Matar 2.1070D",
+        "mobs": [
+          {
+            "name": "Omission Mission",
+            "ship": "Weregoblin",
+            "level": 3777,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Matar 1.1070D",
+        "mobs": [
+          {
+            "name": "Tapioca Tee-Pee",
+            "ship": "Hellquad",
+            "level": 3765,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Matar 0.1070D",
+        "mobs": [
+          {
+            "name": "iaminwincible",
+            "ship": "Bors",
+            "level": 5020,
+            "amount": 1
+          },
+          {
+            "name": "Beach Episode",
+            "ship": "Basteroid",
+            "level": 3776,
+            "amount": 8
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Canis Major 12.1121",
     "rootGalaxy": "Canis Major",
     "depth": 12,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Canis Major 12.1121",
+        "mobs": [
+          {
+            "name": "LowShutupspeed",
+            "ship": "Zebu King",
+            "level": 3779,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Canis Major 5.1121A",
+        "mobs": [
+          {
+            "name": "little.earl.meaning",
+            "ship": "Holyquad",
+            "level": 3781,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Canis Major 4.1121A",
+        "mobs": [
+          {
+            "name": "Without Gorm",
+            "ship": "Green Wattage",
+            "level": 3803,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Canis Major 3.1121A",
+        "mobs": [
+          {
+            "name": "avocado toast",
+            "ship": "Basteroid",
+            "level": 3784,
+            "amount": 8
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Crock 14.963",
     "rootGalaxy": "Crock",
     "depth": 14,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Crock 14.963",
+        "mobs": [
+          {
+            "name": "technology",
+            "ship": "Green Wattage",
+            "level": 3787,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Crock 7.963A",
+        "mobs": [
+          {
+            "name": "HawaiianShirtDay",
+            "ship": "Rat Rod",
+            "level": 3775,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Crock 3.963A",
+        "mobs": [
+          {
+            "name": "RuleThePlain",
+            "ship": "Green Wattage",
+            "level": 3776,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Crock 2.963A",
+        "mobs": [
+          {
+            "name": "ricepaddywagon",
+            "ship": "Green Wattage",
+            "level": 3795,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Crock 1.963A",
+        "mobs": [
+          {
+            "name": "Extant Sextant",
+            "ship": "Flyswatter Locust",
+            "level": 3789,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Crock 0.963A",
+        "mobs": [
+          {
+            "name": "mano sato",
+            "ship": "Cybernetic Dropship",
+            "level": 5000,
+            "amount": 1
+          },
+          {
+            "name": "manGO moCHI",
+            "ship": "Green Wattage",
+            "level": 3784,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Crock 5.963C",
+        "mobs": [
+          {
+            "name": "Idiom Ve Paz",
+            "ship": "Branding Claw",
+            "level": 3809,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Crock 4.963C",
+        "mobs": [
+          {
+            "name": "S'n'M",
+            "ship": "Hellquad",
+            "level": 3760,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Crock 3.963C",
+        "mobs": [
+          {
+            "name": "Harambe Cultist",
+            "ship": "Branding Claw",
+            "level": 3780,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Crock 2.963C",
+        "mobs": [
+          {
+            "name": "OperaHatingThetan",
+            "ship": "Branding Claw",
+            "level": 3790,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Crock 1.963C",
+        "mobs": [
+          {
+            "name": "starving hippo",
+            "ship": "Weregoblin",
+            "level": 3773,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Crock 0.963C",
+        "mobs": [
+          {
+            "name": "Chad Lord 9000",
+            "ship": "Prettiest Thang",
+            "level": 5031,
+            "amount": 1
+          },
+          {
+            "name": "PeasPorigeHot",
+            "ship": "Flyswatter Locust",
+            "level": 3814,
+            "amount": 7
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Crock 17.985",
     "rootGalaxy": "Crock",
     "depth": 17,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Crock 17.985",
+        "mobs": [
+          {
+            "name": "No mistakes",
+            "ship": "Diminutif",
+            "level": 3778,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Crock 6.985A",
+        "mobs": [
+          {
+            "name": "NumLock",
+            "ship": "Basteroid",
+            "level": 3779,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Crock 2.985A",
+        "mobs": [
+          {
+            "name": "98 Debris",
+            "ship": "Hellquad",
+            "level": 3768,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Crock 1.985A",
+        "mobs": [
+          {
+            "name": "Bread Bowling",
+            "ship": "Green Wattage",
+            "level": 3811,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Crock 0.985A",
+        "mobs": [
+          {
+            "name": "Roof Piece",
+            "ship": "Prettiest Thang",
+            "level": 5063,
+            "amount": 1
+          },
+          {
+            "name": "Captain Obvious",
+            "ship": "Weregoblin",
+            "level": 3779,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Crock 2.985B",
+        "mobs": [
+          {
+            "name": "OKbye",
+            "ship": "Holyquad",
+            "level": 3781,
+            "amount": 8
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Crock 16.1020",
     "rootGalaxy": "Crock",
     "depth": 16,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Crock 16.1020",
+        "mobs": [
+          {
+            "name": "Pink Envalope+",
+            "ship": "Zebu King",
+            "level": 3785,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Crock 5.1020A",
+        "mobs": [
+          {
+            "name": "dil hai",
+            "ship": "Basteroid",
+            "level": 3785,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Crock 4.1020A",
+        "mobs": [
+          {
+            "name": "Elvis",
+            "ship": "Diminutif",
+            "level": 3760,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Crock 3.1020A",
+        "mobs": [
+          {
+            "name": "kidney trader",
+            "ship": "Rat Rod",
+            "level": 3771,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Crock 2.1020A",
+        "mobs": [
+          {
+            "name": "All Man's Sky",
+            "ship": "Target Genius",
+            "level": 3778,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Crock 1.1020A",
+        "mobs": [
+          {
+            "name": "Cycle of Violets",
+            "ship": "Flyswatter Locust",
+            "level": 3809,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Crock 0.1020A",
+        "mobs": [
+          {
+            "name": "Mak'tar",
+            "ship": "Prettiest Thang",
+            "level": 5028,
+            "amount": 1
+          },
+          {
+            "name": "Romance Me, Tav",
+            "ship": "Target Genius",
+            "level": 3773,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Crock 9.1020B",
+        "mobs": [
+          {
+            "name": "YoungLadislaw",
+            "ship": "Weregoblin",
+            "level": 3760,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Crock 8.1020B",
+        "mobs": [
+          {
+            "name": "WalkNChewGum",
+            "ship": "Green Wattage",
+            "level": 3778,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Crock 2.1020C",
+        "mobs": [
+          {
+            "name": "Presuming Ed",
+            "ship": "Rat Rod",
+            "level": 3794,
+            "amount": 8
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Crock 18.1093",
     "rootGalaxy": "Crock",
     "depth": 18,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Crock 18.1093",
+        "mobs": [
+          {
+            "name": "Kamehameha",
+            "ship": "Zebu King",
+            "level": 3809,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Crock 7.1093C",
+        "mobs": [
+          {
+            "name": "bois-guilbert",
+            "ship": "Zebu King",
+            "level": 3800,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Crock 6.1093C",
+        "mobs": [
+          {
+            "name": "Prop Joe",
+            "ship": "Flyswatter Locust",
+            "level": 3773,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Crock 2.1093D",
+        "mobs": [
+          {
+            "name": "Waterfight",
+            "ship": "Rat Rod",
+            "level": 3775,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Crock 1.1093D",
+        "mobs": [
+          {
+            "name": "M*A*S*Hing U",
+            "ship": "Branding Claw",
+            "level": 3778,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Crock 0.1093D",
+        "mobs": [
+          {
+            "name": "Shelley da Ghost",
+            "ship": "Hellquad",
+            "level": 3779,
+            "amount": 8
+          },
+          {
+            "name": "Liber-Tea",
+            "ship": "Cybernetic Destroyer",
+            "level": 5013,
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Crock 2.1093C",
+        "mobs": [
+          {
+            "name": "steenk ee",
+            "ship": "Basteroid",
+            "level": 3778,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Crock 1.1093C",
+        "mobs": [
+          {
+            "name": "waltzing ma~",
+            "ship": "Rat Rod",
+            "level": 3780,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Crock 0.1093C",
+        "mobs": [
+          {
+            "name": "pullin yer leg",
+            "ship": "Prettiest Thang",
+            "level": 5039,
+            "amount": 1
+          },
+          {
+            "name": "SixpackShakur",
+            "ship": "Flyswatter Locust",
+            "level": 3812,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Crock 9.1093A",
+        "mobs": [
+          {
+            "name": "konjoh lich",
+            "ship": "Target Genius",
+            "level": 3786,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Crock 8.1093A",
+        "mobs": [
+          {
+            "name": "Magic Loogie",
+            "ship": "Flyswatter Locust",
+            "level": 3814,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Crock 7.1093A",
+        "mobs": [
+          {
+            "name": "xoxoxox",
+            "ship": "Rat Rod",
+            "level": 3771,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Crock 3.1093B",
+        "mobs": [
+          {
+            "name": "FastDaveRhodes",
+            "ship": "Holyquad",
+            "level": 3777,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Crock 2.1093B",
+        "mobs": [
+          {
+            "name": "TPS Report",
+            "ship": "Green Wattage",
+            "level": 3787,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Crock 1.1093B",
+        "mobs": [
+          {
+            "name": "Samara",
+            "ship": "Rat Rod",
+            "level": 3760,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Crock 0.1093B",
+        "mobs": [
+          {
+            "name": "Tubel",
+            "ship": "Cybernetic Dropship",
+            "level": 5039,
+            "amount": 1
+          },
+          {
+            "name": "Reentrant Boy",
+            "ship": "Rat Rod",
+            "level": 3805,
+            "amount": 8
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Tix 15.1005",
@@ -47542,6 +49105,97 @@
     "name": "DG Linaweaver 17.1104",
     "rootGalaxy": "Linaweaver",
     "depth": 17,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Qingshui 9.659",
+    "rootGalaxy": "Qingshui",
+    "depth": 9,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Tarshish 5.623",
+    "rootGalaxy": "Tarshish",
+    "depth": 5,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Trotsky Exile 6.593",
+    "rootGalaxy": "Trotsky Exile",
+    "depth": 6,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Trotsky Exile 9.639",
+    "rootGalaxy": "Trotsky Exile",
+    "depth": 9,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Rendezvous 4.599",
+    "rootGalaxy": "Rendezvous",
+    "depth": 4,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Rendezvous 8.635",
+    "rootGalaxy": "Rendezvous",
+    "depth": 8,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Toyotomi 3.619",
+    "rootGalaxy": "Toyotomi",
+    "depth": 3,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Prawn Star 3.565",
+    "rootGalaxy": "Prawn Star",
+    "depth": 3,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Lu Bu 5.1060",
+    "rootGalaxy": "Lu Bu",
+    "depth": 5,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Martian Point 11.650",
+    "rootGalaxy": "Martian Point",
+    "depth": 11,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Catastrophe 5.568",
+    "rootGalaxy": "Catastrophe",
+    "depth": 5,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Catastrophe 9.607",
+    "rootGalaxy": "Catastrophe",
+    "depth": 9,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Dandy Lions 8.616",
+    "rootGalaxy": "Dandy Lions",
+    "depth": 8,
     "isFullyExplored": false,
     "levels": []
   }

@@ -56,7 +56,7 @@ namespace ssbot_6_cs {
         public static readonly string[] P2PLayers = new string[] {
             "Perilous Space", "Kalthi Depths", "Subspace Dimension"
         };
-        public static readonly string[] DoNotAttackTeams = new string[] { "Kalthi Armada" };
+        public static readonly string[] DoNotAttackTeams = new string[] { "Kalthi Armada", "Kalthi Admiralty", "Star Revolution X" };
 
         public static readonly string[] MainWeapons = new string[] {
             "Advanced Red Photon Asteroid Drill", "Capital Armageddon Laser Core", "Capital Armageddon Laser Prototype", "Hermes Fire Starter"
@@ -76,7 +76,7 @@ namespace ssbot_6_cs {
         public static readonly string[] AfterburnerTweakGenNames = new string[] { "Oilheart's Best Supersonic Afterburner" };
         public static readonly string[] ElecTractors = new string[] { "Twisted Energizing Beam", "Zeus' Energizing Beam" };
         public static readonly string[] Scoops = new string[] { "Twisted Vortex Scoop" };
-        public static readonly string[] PullTractors = new string[] { "Flaming Snow Reign" };
+        public static readonly string[] PullTractors = new string[] { "Flaming Snow Reign", "Blasphemous Fervor" };
         public static readonly string[] MissileNames = new string[] { "Visphotakapad Ksaravis'ayu", "Ksaravis'ayu", "Large MIRV Rocket", "Large Paxian Missile", "Medium Paxian Missile", "Large Disintergrator Missile" };
         public static readonly string[] MissileCrateNames = new string[] { "Visphotakapad Ksaravis'ayu Pod", "Ksaravis'ayu Pod", "Ammo Crate - Large MIRV Rocket", "Ammo Crate - Large Paxian Missile", "Ammo Crate - Medium Paxian Missile", "Ammo Crate - Large Disintergrator Missile" };
         public static readonly string[] HPSDrones = new string[] { "Red Medic", "Twisted Extensive Charge Drone", "Samgrahaka Bhisajvar", "Heavy Kidd Drone", "Celestial Siege Drone" };
@@ -208,7 +208,27 @@ namespace ssbot_6_cs {
         }
         public static void LogRed(string str)
         {
-            ThreadHelperClass.AppendText(BotWindow.instance, BotWindow.instance?.consoleText, str + "\r\n", Color.OrangeRed);
+            ThreadHelperClass.AppendText(BotWindow.instance, BotWindow.instance?.consoleText, str + "\r\n", Color.IndianRed);
+            ThreadHelperClass.ScrollToCaret(BotWindow.instance, BotWindow.instance?.consoleText);
+        }
+        public static void LogGreen(string str)
+        {
+            ThreadHelperClass.AppendText(BotWindow.instance, BotWindow.instance?.consoleText, str + "\r\n", Color.DarkGreen);
+            ThreadHelperClass.ScrollToCaret(BotWindow.instance, BotWindow.instance?.consoleText);
+        }
+        public static void LogOrange(string str)
+        {
+            ThreadHelperClass.AppendText(BotWindow.instance, BotWindow.instance?.consoleText, str + "\r\n", Color.Orange);
+            ThreadHelperClass.ScrollToCaret(BotWindow.instance, BotWindow.instance?.consoleText);
+        }
+        public static void LogBrown(string str)
+        {
+            ThreadHelperClass.AppendText(BotWindow.instance, BotWindow.instance?.consoleText, str + "\r\n", Color.Brown);
+            ThreadHelperClass.ScrollToCaret(BotWindow.instance, BotWindow.instance?.consoleText);
+        }
+        public static void LogWhite(string str)
+        {
+            ThreadHelperClass.AppendText(BotWindow.instance, BotWindow.instance?.consoleText, str + "\r\n", Color.White);
             ThreadHelperClass.ScrollToCaret(BotWindow.instance, BotWindow.instance?.consoleText);
         }
         public static void LogPurple(string str)

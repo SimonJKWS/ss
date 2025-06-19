@@ -134,8 +134,6 @@ namespace ssbot_6_cs
             ReturnAndPauseButton = new Button();
             QuickSetFCBotButton = new Button();
             ClearConsoleButton = new Button();
-            ChangeToProspectorShipButton = new Button();
-            ChangeToMainShipButton = new Button();
             ResumeAllButton = new Button();
             OpenFolderButton = new Button();
             debugLabel = new Label();
@@ -145,7 +143,6 @@ namespace ssbot_6_cs
             CreateBotInstance = new Button();
             OpenAltsButton = new Button();
             SetAIAllButton = new Button();
-            UseSuperitemButton = new Button();
             QuickSetCombatAIButton = new Button();
             QuickSetAssistButton = new Button();
             UnexploredGalsButton = new Button();
@@ -177,6 +174,10 @@ namespace ssbot_6_cs
             btnCommandSetLeader = new Button();
             OpenCommandsButton = new Button();
             ThemeSwitchButton = new Button();
+            UseWarpersButton = new Button();
+            ChangeToProspectorShipButton = new Button();
+            ChangeToMainShipButton = new Button();
+            UseSuperitemButton = new Button();
             DumpGuiTreeButton = new Button();
             ConsoleLabel = new Label();
             botStatusPanel = new Panel();
@@ -194,7 +195,6 @@ namespace ssbot_6_cs
             ProspectingTabPanel = new Panel();
             tabPageTasks = new TabPage();
             priorityTargetLabel = new Label();
-            UseWarpersButton = new Button();
             MainTabPanel.SuspendLayout();
             TasksTabPanel.SuspendLayout();
             tabControlUI.SuspendLayout();
@@ -343,34 +343,6 @@ namespace ssbot_6_cs
             ClearConsoleButton.UseVisualStyleBackColor = false;
             ClearConsoleButton.Click += button4_clearConsole_Click;
             // 
-            // ChangeToProspectorShipButton
-            // 
-            ChangeToProspectorShipButton.BackColor = Color.FromArgb(70, 70, 70);
-            ChangeToProspectorShipButton.FlatStyle = FlatStyle.Flat;
-            ChangeToProspectorShipButton.ForeColor = Color.White;
-            ChangeToProspectorShipButton.Location = new Point(73, 464);
-            ChangeToProspectorShipButton.Name = "ChangeToProspectorShipButton";
-            ChangeToProspectorShipButton.Size = new Size(153, 25);
-            ChangeToProspectorShipButton.TabIndex = 6;
-            ChangeToProspectorShipButton.Text = "ChangeToProspectorShip";
-            toolTip.SetToolTip(ChangeToProspectorShipButton, "ChangeToProspectorShipButton");
-            ChangeToProspectorShipButton.UseVisualStyleBackColor = false;
-            ChangeToProspectorShipButton.Click += ChangeToProspectorShip_Click;
-            // 
-            // ChangeToMainShipButton
-            // 
-            ChangeToMainShipButton.BackColor = Color.FromArgb(70, 70, 70);
-            ChangeToMainShipButton.FlatStyle = FlatStyle.Flat;
-            ChangeToMainShipButton.ForeColor = Color.White;
-            ChangeToMainShipButton.Location = new Point(232, 464);
-            ChangeToMainShipButton.Name = "ChangeToMainShipButton";
-            ChangeToMainShipButton.Size = new Size(122, 25);
-            ChangeToMainShipButton.TabIndex = 6;
-            ChangeToMainShipButton.Text = "ChangeToMainShip";
-            toolTip.SetToolTip(ChangeToMainShipButton, "ChangeToMainShipButton");
-            ChangeToMainShipButton.UseVisualStyleBackColor = false;
-            ChangeToMainShipButton.Click += ChangeToMainShip_Click;
-            // 
             // ResumeAllButton
             // 
             ResumeAllButton.BackColor = Color.FromArgb(70, 70, 70);
@@ -493,20 +465,6 @@ namespace ssbot_6_cs
             SetAIAllButton.UseVisualStyleBackColor = false;
             SetAIAllButton.Click += button12_Click;
             // 
-            // UseSuperitemButton
-            // 
-            UseSuperitemButton.BackColor = Color.FromArgb(70, 70, 70);
-            UseSuperitemButton.FlatStyle = FlatStyle.Flat;
-            UseSuperitemButton.ForeColor = Color.White;
-            UseSuperitemButton.Location = new Point(195, 335);
-            UseSuperitemButton.Name = "UseSuperitemButton";
-            UseSuperitemButton.Size = new Size(150, 25);
-            UseSuperitemButton.TabIndex = 32;
-            UseSuperitemButton.Text = "Use Superitems";
-            toolTip.SetToolTip(UseSuperitemButton, "Activate superitem functionality");
-            UseSuperitemButton.UseVisualStyleBackColor = false;
-            UseSuperitemButton.Click += UseSuperitem_Click;
-            // 
             // QuickSetCombatAIButton
             // 
             QuickSetCombatAIButton.BackColor = Color.FromArgb(70, 70, 70);
@@ -554,7 +512,7 @@ namespace ssbot_6_cs
             AllowLootingButton.BackColor = Color.FromArgb(70, 70, 70);
             AllowLootingButton.FlatStyle = FlatStyle.Flat;
             AllowLootingButton.ForeColor = Color.White;
-            AllowLootingButton.Location = new Point(195, 410);
+            AllowLootingButton.Location = new Point(195, 361);
             AllowLootingButton.Name = "AllowLootingButton";
             AllowLootingButton.Size = new Size(150, 25);
             AllowLootingButton.TabIndex = 26;
@@ -582,7 +540,7 @@ namespace ssbot_6_cs
             FireAtWillButton.BackColor = Color.FromArgb(70, 70, 70);
             FireAtWillButton.FlatStyle = FlatStyle.Flat;
             FireAtWillButton.ForeColor = Color.White;
-            FireAtWillButton.Location = new Point(195, 235);
+            FireAtWillButton.Location = new Point(195, 193);
             FireAtWillButton.Name = "FireAtWillButton";
             FireAtWillButton.Size = new Size(150, 25);
             FireAtWillButton.TabIndex = 25;
@@ -610,7 +568,7 @@ namespace ssbot_6_cs
             AllowCombatMovementButton.BackColor = Color.FromArgb(70, 70, 70);
             AllowCombatMovementButton.FlatStyle = FlatStyle.Flat;
             AllowCombatMovementButton.ForeColor = Color.White;
-            AllowCombatMovementButton.Location = new Point(195, 385);
+            AllowCombatMovementButton.Location = new Point(195, 330);
             AllowCombatMovementButton.Name = "AllowCombatMovementButton";
             AllowCombatMovementButton.Size = new Size(150, 25);
             AllowCombatMovementButton.TabIndex = 24;
@@ -624,7 +582,7 @@ namespace ssbot_6_cs
             AutobrakeButton.BackColor = Color.FromArgb(70, 70, 70);
             AutobrakeButton.FlatStyle = FlatStyle.Flat;
             AutobrakeButton.ForeColor = Color.White;
-            AutobrakeButton.Location = new Point(195, 260);
+            AutobrakeButton.Location = new Point(195, 224);
             AutobrakeButton.Name = "AutobrakeButton";
             AutobrakeButton.Size = new Size(150, 25);
             AutobrakeButton.TabIndex = 20;
@@ -652,7 +610,7 @@ namespace ssbot_6_cs
             UndockButton.BackColor = Color.FromArgb(70, 70, 70);
             UndockButton.FlatStyle = FlatStyle.Flat;
             UndockButton.ForeColor = Color.White;
-            UndockButton.Location = new Point(270, 360);
+            UndockButton.Location = new Point(270, 428);
             UndockButton.Name = "UndockButton";
             UndockButton.Size = new Size(75, 25);
             UndockButton.TabIndex = 18;
@@ -666,7 +624,7 @@ namespace ssbot_6_cs
             DockButton.BackColor = Color.FromArgb(70, 70, 70);
             DockButton.FlatStyle = FlatStyle.Flat;
             DockButton.ForeColor = Color.White;
-            DockButton.Location = new Point(195, 360);
+            DockButton.Location = new Point(195, 428);
             DockButton.Name = "DockButton";
             DockButton.Size = new Size(75, 25);
             DockButton.TabIndex = 17;
@@ -680,9 +638,9 @@ namespace ssbot_6_cs
             btnToggleFCAmplifier.BackColor = Color.FromArgb(70, 70, 70);
             btnToggleFCAmplifier.FlatStyle = FlatStyle.Flat;
             btnToggleFCAmplifier.ForeColor = Color.White;
-            btnToggleFCAmplifier.Location = new Point(195, 175);
+            btnToggleFCAmplifier.Location = new Point(195, 299);
             btnToggleFCAmplifier.Name = "btnToggleFCAmplifier";
-            btnToggleFCAmplifier.Size = new Size(150, 30);
+            btnToggleFCAmplifier.Size = new Size(150, 25);
             btnToggleFCAmplifier.TabIndex = 1;
             btnToggleFCAmplifier.Text = "FC Amplifier: OFF";
             toolTip.SetToolTip(btnToggleFCAmplifier, "Toggle FC Amplifier");
@@ -941,6 +899,34 @@ namespace ssbot_6_cs
             ThemeSwitchButton.UseVisualStyleBackColor = false;
             ThemeSwitchButton.Click += ThemeSwitchButton_Click;
             // 
+            // UseWarpersButton
+            // 
+            UseWarpersButton.BackColor = Color.FromArgb(70, 70, 70);
+            UseWarpersButton.FlatStyle = FlatStyle.Flat;
+            UseWarpersButton.ForeColor = Color.White;
+            UseWarpersButton.Location = new Point(195, 268);
+            UseWarpersButton.Name = "UseWarpersButton";
+            UseWarpersButton.Size = new Size(150, 25);
+            UseWarpersButton.TabIndex = 33;
+            UseWarpersButton.Text = "Use Warpers";
+            toolTip.SetToolTip(UseWarpersButton, "Activate superitem functionality");
+            UseWarpersButton.UseVisualStyleBackColor = false;
+            UseWarpersButton.Click += UseWarperButton_Click;
+            // 
+            // ChangeToProspectorShipButton
+            // 
+            ChangeToProspectorShipButton.Location = new Point(0, 0);
+            ChangeToProspectorShipButton.Name = "ChangeToProspectorShipButton";
+            ChangeToProspectorShipButton.Size = new Size(75, 23);
+            ChangeToProspectorShipButton.TabIndex = 0;
+            // 
+            // ChangeToMainShipButton
+            // 
+            ChangeToMainShipButton.Location = new Point(0, 0);
+            ChangeToMainShipButton.Name = "ChangeToMainShipButton";
+            ChangeToMainShipButton.Size = new Size(75, 23);
+            ChangeToMainShipButton.TabIndex = 1;
+            // 
             // DumpGuiTreeButton
             // 
             DumpGuiTreeButton.Location = new Point(0, 0);
@@ -1157,20 +1143,6 @@ namespace ssbot_6_cs
             priorityTargetLabel.Size = new Size(400, 20);
             priorityTargetLabel.TabIndex = 0;
             priorityTargetLabel.Text = "Priority Target: None";
-            // 
-            // UseWarpersButton
-            // 
-            UseWarpersButton.BackColor = Color.FromArgb(70, 70, 70);
-            UseWarpersButton.FlatStyle = FlatStyle.Flat;
-            UseWarpersButton.ForeColor = Color.White;
-            UseWarpersButton.Location = new Point(195, 304);
-            UseWarpersButton.Name = "UseWarpersButton";
-            UseWarpersButton.Size = new Size(150, 25);
-            UseWarpersButton.TabIndex = 33;
-            UseWarpersButton.Text = "Use Warpers";
-            toolTip.SetToolTip(UseWarpersButton, "Activate superitem functionality");
-            UseWarpersButton.UseVisualStyleBackColor = false;
-            UseWarpersButton.Click += UseWarperButton_Click;
             // 
             // BotWindow
             // 
