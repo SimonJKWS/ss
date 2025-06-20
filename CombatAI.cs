@@ -1070,6 +1070,13 @@ namespace ssbot_6_cs
             {
                 bot.Shoot(false);
                 lastTargetId = 0;
+                BotInstance? engineerBot = Program.bots.FirstOrDefault(b => b.name == "Morphine");
+
+                if (engineerBot == null)
+                {
+                    engineerBot = Program.bots.FirstOrDefault(b => b.botSettings.squadRole == AI_Assist.Role.FC);
+                }
+                bot.Autopilot(engineerBot.playerEntity.position);
                 return false;
             }
             // ——————————————————————————

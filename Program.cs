@@ -58,6 +58,8 @@ namespace ssbot_6_cs {
         };
         public static readonly string[] DoNotAttackTeams = new string[] { "Kalthi Armada", "Kalthi Admiralty", "Star Revolution X" };
 
+        public static readonly string[] DoNotAttackPlayerTeams = new string[] { "Star Revolution X", "Eminence Front" };
+
         public static readonly string[] MainWeapons = new string[] {
             "Advanced Red Photon Asteroid Drill", "Capital Armageddon Laser Core", "Capital Armageddon Laser Prototype", "Hermes Fire Starter"
         };
@@ -65,7 +67,7 @@ namespace ssbot_6_cs {
             "Delquad Spawn", "Ayudhin Fighter",  "Nightfury Hatchling", "Pax Cosmologica Fighter",  "Kidd's Henchman",  "Hawk Hatchling", "Harrier Hatchling", "Zeus Chair", "Qokuji'qii", "Panther Kitten Fighter", "Cerberus Fighter", "Honey Striker", "Twisted Striker"
         };
         public static readonly string[] TorchNames = new string[] { "Radish Torch", "Twisted Torch", "Nectar Torch" };
-        public static readonly string[] DPEAuraNames = new string[] { "Celestial Offensive Order", "Commander's Elevation", "Celestial Devastation Order", "Commander's Enlightenment" };
+        public static readonly string[] DPEAuraNames = new string[] { "Celestial Offensive Order", "Celestial Devastation Order","Commander's Elevation", "Commander's Enlightenment" };
         public static readonly string[] HealingWeapons = new string[] { "Anti-Transmographic Decombulator" };
         public static readonly string[] TravelAuraNames = new string[] { "Capital Ship Traveling Field 6", "Capital Ship Traveling Field 7", "Capital Ship Traveling Field 8" };
         public static readonly string[] FieldAmplifierNames = new string[] { "Amplified Field Amplification Device" };
@@ -79,7 +81,7 @@ namespace ssbot_6_cs {
         public static readonly string[] PullTractors = new string[] { "Flaming Snow Reign", "Blasphemous Fervor" };
         public static readonly string[] MissileNames = new string[] { "Visphotakapad Ksaravis'ayu", "Ksaravis'ayu", "Large MIRV Rocket", "Large Paxian Missile", "Medium Paxian Missile", "Large Disintergrator Missile" };
         public static readonly string[] MissileCrateNames = new string[] { "Visphotakapad Ksaravis'ayu Pod", "Ksaravis'ayu Pod", "Ammo Crate - Large MIRV Rocket", "Ammo Crate - Large Paxian Missile", "Ammo Crate - Medium Paxian Missile", "Ammo Crate - Large Disintergrator Missile" };
-        public static readonly string[] HPSDrones = new string[] { "Red Medic", "Twisted Extensive Charge Drone", "Samgrahaka Bhisajvar", "Heavy Kidd Drone", "Celestial Siege Drone" };
+        public static readonly string[] HPSDrones = new string[] { "Red Medic", "Twisted Extensive Charge Drone", "Samgrahaka Bhisajvar", "Celestial Siege Drone" };
         public static readonly string[] RangerDevice = new string[] { "Ranger Quick Scope" };
 
         // GUNNER

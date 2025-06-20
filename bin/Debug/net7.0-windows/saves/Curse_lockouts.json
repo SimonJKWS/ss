@@ -1,3 +1,49 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "Hephaestus",
+      "lockoutStart": 1750455323437,
+      "lockoutTime": 545078000
+    },
+    {
+      "lockoutGalaxy": "Forge of Hephaestus",
+      "lockoutStart": 1750455483471,
+      "lockoutTime": 544918000
+    },
+    {
+      "lockoutGalaxy": "Hermes' Track End",
+      "lockoutStart": 1750455753067,
+      "lockoutTime": 544649000
+    },
+    {
+      "lockoutGalaxy": "Poseidon",
+      "lockoutStart": 1750456067319,
+      "lockoutTime": 544334000
+    },
+    {
+      "lockoutGalaxy": "Poseidon's Pool",
+      "lockoutStart": 1750456183699,
+      "lockoutTime": 544218000
+    },
+    {
+      "lockoutGalaxy": "Zeus",
+      "lockoutStart": 1750456428867,
+      "lockoutTime": 543973000
+    },
+    {
+      "lockoutGalaxy": "Jupiter Orbit",
+      "lockoutStart": 1750456535598,
+      "lockoutTime": 543866000
+    },
+    {
+      "lockoutGalaxy": "Ares",
+      "lockoutStart": 1750456574763,
+      "lockoutTime": 543827000
+    },
+    {
+      "lockoutGalaxy": "Ares Arena",
+      "lockoutStart": 1750456654982,
+      "lockoutTime": 543747000
+    }
+  ]
 }

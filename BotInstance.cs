@@ -243,7 +243,7 @@ namespace ssbot_6_cs {
                 byte clientFocusedValue = memory.Read<byte>(memory.clientFocused); // Verify the clientFocused value
                 if (clientFocusedValue == 1)
                 {
-                    Program.Log("clientFocused set successfully.");
+                    //Program.Log("clientFocused set successfully.");
                 }
                 else
                 {
@@ -1485,7 +1485,7 @@ namespace ssbot_6_cs {
 
         public void WarpThrough(Entity wormhole, bool slowDown = false) {
             var dist = playerEntity.Distance(wormhole);
-            if(dist > playerEntity.size * 0.6f + wormhole.size * 0.7f) {
+            if(dist > playerEntity.size * 0.9f + wormhole.size * 0.8f) {
                 if(!slowDown) {
                     var direction = (wormhole.position - playerEntity.position).normalized;
                     var dot = Vector2.Dot(direction, playerEntity.velocity.normalized);
@@ -2043,7 +2043,7 @@ namespace ssbot_6_cs {
                             botSettings.Load();
                         }
                         InitializeWeaponsData();
-                        Log("Logged in");
+                        //Log("Logged in");
                     }
                     lastLoginState = loginState;
 

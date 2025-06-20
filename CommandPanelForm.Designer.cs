@@ -58,28 +58,6 @@
             this.btnToggleFCAmplifier.UseVisualStyleBackColor = true;
             this.btnToggleFCAmplifier.Click += new System.EventHandler(this.btnToggleFCAmplifier_Click);
             // 
-            // btnLayDrones
-            // 
-            this.btnLayDrones.ForeColor = System.Drawing.Color.DarkBlue;
-            this.btnLayDrones.Location = new System.Drawing.Point(300, 50); // Adjust Y as needed
-            this.btnLayDrones.Name = "btnLayDrones";
-            this.btnLayDrones.Size = new System.Drawing.Size(150, 30);
-            this.btnLayDrones.TabIndex = 2;
-            this.btnLayDrones.Text = "Lay Drones";
-            this.btnLayDrones.UseVisualStyleBackColor = true;
-            this.btnLayDrones.Click += new System.EventHandler(this.btnLayDrones_Click);
-            // 
-            // btnScoopOwnedDrones
-            // 
-            this.btnScoopOwnedDrones.ForeColor = System.Drawing.Color.DarkBlue;
-            this.btnScoopOwnedDrones.Location = new System.Drawing.Point(300, 90); // Adjust Y as needed
-            this.btnScoopOwnedDrones.Name = "btnScoopOwnedDrones";
-            this.btnScoopOwnedDrones.Size = new System.Drawing.Size(150, 30);
-            this.btnScoopOwnedDrones.TabIndex = 3;
-            this.btnScoopOwnedDrones.Text = "Scoop Owned Drones";
-            this.btnScoopOwnedDrones.UseVisualStyleBackColor = true;
-            this.btnScoopOwnedDrones.Click += new System.EventHandler(this.btnScoopOwnedDrones_Click);
-            // 
             // btnEnableTravelAura
             // 
             this.btnEnableTravelAura.ForeColor = System.Drawing.Color.DarkBlue;

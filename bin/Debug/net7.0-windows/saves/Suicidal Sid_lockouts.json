@@ -1,24 +1,49 @@
 {
   "list": [
     {
-      "lockoutGalaxy": "Dark Maelstrom",
-      "lockoutStart": 1750208263555,
-      "lockoutTime": 187337000
+      "lockoutGalaxy": "Hephaestus",
+      "lockoutStart": 1750455331420,
+      "lockoutTime": 545070000
     },
     {
-      "lockoutGalaxy": "Dark Diablo's Inferno",
-      "lockoutStart": 1750208441467,
-      "lockoutTime": 187159000
+      "lockoutGalaxy": "Forge of Hephaestus",
+      "lockoutStart": 1750455483471,
+      "lockoutTime": 544918000
     },
     {
-      "lockoutGalaxy": "Dark Scorch",
-      "lockoutStart": 1750208841637,
-      "lockoutTime": 186759000
+      "lockoutGalaxy": "Hermes",
+      "lockoutStart": 1750455652329,
+      "lockoutTime": 544749000
     },
     {
-      "lockoutGalaxy": "Dark Kobaldstein's Lair",
-      "lockoutStart": 1750208986387,
-      "lockoutTime": 186614000
+      "lockoutGalaxy": "Hermes' Track End",
+      "lockoutStart": 1750455753067,
+      "lockoutTime": 544649000
+    },
+    {
+      "lockoutGalaxy": "Poseidon",
+      "lockoutStart": 1750456067287,
+      "lockoutTime": 544334000
+    },
+    {
+      "lockoutGalaxy": "Poseidon's Pool",
+      "lockoutStart": 1750456183699,
+      "lockoutTime": 544218000
+    },
+    {
+      "lockoutGalaxy": "Zeus",
+      "lockoutStart": 1750456395845,
+      "lockoutTime": 544006000
+    },
+    {
+      "lockoutGalaxy": "Jupiter Orbit",
+      "lockoutStart": 1750456535598,
+      "lockoutTime": 543866000
+    },
+    {
+      "lockoutGalaxy": "Ares Arena",
+      "lockoutStart": 1750456654982,
+      "lockoutTime": 543747000
     }
   ]
 }

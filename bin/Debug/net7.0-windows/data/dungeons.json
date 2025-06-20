@@ -44671,7 +44671,19 @@
     "rootGalaxy": "Pharos",
     "depth": 9,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Pharos 9.831",
+        "mobs": [
+          {
+            "name": "ArticlesOfInc",
+            "ship": "Omega Platform",
+            "level": 1905,
+            "amount": 4
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Cantrel 4.966",
@@ -46832,7 +46844,19 @@
     "rootGalaxy": "Sadalbari",
     "depth": 13,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Sadalbari 13.839",
+        "mobs": [
+          {
+            "name": "Maleficent my muse",
+            "ship": "Drop",
+            "level": 1619,
+            "amount": 3
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Sadalbari 5.960",

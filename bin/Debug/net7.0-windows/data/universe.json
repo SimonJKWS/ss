@@ -83,7 +83,7 @@
     "id": 32796,
     "name": "Hasse",
     "layer": "EarthForce Space",
-    "ownedBy": "",
+    "ownedBy": "Earthforce",
     "dangerFactor": 0.1,
     "isInstance": false,
     "isDungeon": false,
@@ -138,7 +138,7 @@
     "id": 32792,
     "name": "New Hanoi",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "Earthforce",
     "dangerFactor": 0.0,
     "isInstance": false,
     "isDungeon": false,
@@ -228,7 +228,7 @@
     "id": 32870,
     "name": "Lagtown",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "Earthforce",
     "dangerFactor": 0.1,
     "isInstance": false,
     "isDungeon": false,
@@ -288,7 +288,7 @@
     "id": 33319,
     "name": "Sol",
     "layer": "EarthForce Space",
-    "ownedBy": "Earthforce",
+    "ownedBy": null,
     "dangerFactor": 0.0,
     "isInstance": false,
     "isDungeon": false,
@@ -608,7 +608,7 @@
     "id": 40835,
     "name": "Free Market",
     "layer": "EarthForce Space",
-    "ownedBy": "Earthforce",
+    "ownedBy": "",
     "dangerFactor": 0.1,
     "isInstance": false,
     "isDungeon": false,
@@ -1340,27 +1340,44 @@
     ]
   },
   {
-    "id": 0,
+    "id": 33776,
     "name": "Marrakesh",
     "layer": "Wild Space",
-    "ownedBy": null,
-    "dangerFactor": 0.0,
+    "ownedBy": "Earthforce",
+    "dangerFactor": 1.2,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
+    "wormholes": [
+      {
+        "name": "Wormhole to Earthforce Sanctuary Alpha",
+        "leadsTo": "Earthforce Sanctuary Alpha"
+      },
+      {
+        "name": "Wormhole to Lemurs Aplenty",
+        "leadsTo": "Lemurs Aplenty"
+      },
+      {
+        "name": "Wormhole to Sailboat",
+        "leadsTo": "Sailboat"
+      }
+    ],
     "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
-    "moons": 0,
-    "asteroids": 0,
+    "stars": 3,
+    "planets": 13,
+    "moons": 16,
+    "asteroids": 61,
     "aistations": 0,
-    "playerstations": 0,
+    "playerstations": 4,
     "prospectingCooldown": 0,
     "requirements": "This wormhole is not yet fully formed.",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": true,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Earthforce Sanctuary Alpha",
+      "Wormhole to Lemurs Aplenty",
+      "Wormhole to Sailboat"
+    ]
   },
   {
     "id": 34027,
@@ -1411,7 +1428,7 @@
     "id": 36620,
     "name": "Earthforce Perilous Outpost",
     "layer": "Perilous Space",
-    "ownedBy": "Paxian Operatives",
+    "ownedBy": "Earthforce",
     "dangerFactor": 2.0,
     "isInstance": false,
     "isDungeon": false,
@@ -1486,7 +1503,7 @@
     "id": 33499,
     "name": "Sunglow Expanse",
     "layer": "Wild Space",
-    "ownedBy": null,
+    "ownedBy": "Star Revolution X",
     "dangerFactor": 1.579,
     "isInstance": false,
     "isDungeon": false,
@@ -1631,7 +1648,7 @@
     "id": 33401,
     "name": "Unity",
     "layer": "Wild Space",
-    "ownedBy": "Star Revolution X",
+    "ownedBy": "Earthforce",
     "dangerFactor": 1.554,
     "isInstance": false,
     "isDungeon": false,
@@ -1761,7 +1778,7 @@
     "id": 33397,
     "name": "Amberlach",
     "layer": "Wild Space",
-    "ownedBy": "Earthforce",
+    "ownedBy": "Star Revolution X",
     "dangerFactor": 1.531,
     "isInstance": false,
     "isDungeon": false,
@@ -4653,7 +4670,7 @@
     "id": 34252,
     "name": "Aswan",
     "layer": "Wild Space",
-    "ownedBy": "Star Revolution X",
+    "ownedBy": "Viking",
     "dangerFactor": 1.419,
     "isInstance": false,
     "isDungeon": false,
@@ -4778,7 +4795,7 @@
     "id": 32821,
     "name": "Asellus Primus",
     "layer": "EarthForce Space",
-    "ownedBy": "",
+    "ownedBy": "Garganites",
     "dangerFactor": 0.5,
     "isInstance": false,
     "isDungeon": false,
@@ -4933,7 +4950,7 @@
     "id": 53286,
     "name": "Arena Lobby",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "The Lobbyists",
     "dangerFactor": 0.1,
     "isInstance": false,
     "isDungeon": false,
@@ -10156,7 +10173,7 @@
     "id": 36405,
     "name": "Tadpole",
     "layer": "Perilous Space",
-    "ownedBy": "Earthforce",
+    "ownedBy": "",
     "dangerFactor": 2.2,
     "isInstance": false,
     "isDungeon": false,
@@ -11164,7 +11181,7 @@
     "id": 36406,
     "name": "Woolf",
     "layer": "Perilous Space",
-    "ownedBy": "",
+    "ownedBy": "Blue Photon",
     "dangerFactor": 2.4,
     "isInstance": false,
     "isDungeon": false,
@@ -23027,7 +23044,7 @@
     "id": 32892,
     "name": "Lewis",
     "layer": "EarthForce Space",
-    "ownedBy": "",
+    "ownedBy": null,
     "dangerFactor": 0.7,
     "isInstance": false,
     "isDungeon": false,
@@ -25482,7 +25499,7 @@
     "id": 32942,
     "name": "Judicious",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 1.2,
     "isInstance": false,
     "isDungeon": false,
@@ -25790,7 +25807,7 @@
     "id": 32894,
     "name": "Tuvkhun",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 1.1,
     "isInstance": false,
     "isDungeon": false,
@@ -36978,27 +36995,49 @@
     ]
   },
   {
-    "id": 0,
+    "id": 33690,
     "name": "Hindenburg DMZ",
     "layer": "Wild Space",
     "ownedBy": "",
-    "dangerFactor": 0.0,
+    "dangerFactor": 1.2,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
+    "wormholes": [
+      {
+        "name": "Wormhole to Emperor's Graveyard",
+        "leadsTo": "Emperor's Graveyard"
+      },
+      {
+        "name": "Wormhole to Yesterday",
+        "leadsTo": "Yesterday"
+      },
+      {
+        "name": "Wormhole to Zachary Zoo",
+        "leadsTo": "Zachary Zoo"
+      },
+      {
+        "name": "Wormhole to Sven's Throne",
+        "leadsTo": "Sven's Throne"
+      }
+    ],
     "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
-    "moons": 0,
+    "stars": 3,
+    "planets": 6,
+    "moons": 3,
     "asteroids": 0,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "This wormhole is not yet fully formed.",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": true,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Emperor's Graveyard",
+      "Wormhole to Yesterday",
+      "Wormhole to Zachary Zoo",
+      "Wormhole to Sven's Throne"
+    ]
   },
   {
     "id": 34266,
@@ -40416,7 +40455,7 @@
     "id": 36503,
     "name": "Dolce",
     "layer": "Perilous Space",
-    "ownedBy": "adumites",
+    "ownedBy": "",
     "dangerFactor": 3.8,
     "isInstance": false,
     "isDungeon": false,
@@ -40699,7 +40738,7 @@
     "id": 156295,
     "name": "Temple Grounds",
     "layer": "Perilous Space",
-    "ownedBy": "",
+    "ownedBy": "adumites",
     "dangerFactor": 3.9,
     "isInstance": false,
     "isDungeon": false,
@@ -41314,7 +41353,7 @@
     "id": 33909,
     "name": "Lucien's Forge",
     "layer": "Wild Space",
-    "ownedBy": "Star Revolution X",
+    "ownedBy": "The Forgotten Colonies",
     "dangerFactor": 1.32,
     "isInstance": false,
     "isDungeon": false,
@@ -41902,7 +41941,7 @@
     "id": 33786,
     "name": "Vabera",
     "layer": "Wild Space",
-    "ownedBy": "Viking",
+    "ownedBy": "The Forgotten Colonies",
     "dangerFactor": 1.266,
     "isInstance": false,
     "isDungeon": false,
@@ -42712,7 +42751,7 @@
     "id": 34195,
     "name": "2D",
     "layer": "Wild Space",
-    "ownedBy": "The Forgotten Colonies",
+    "ownedBy": "Traders",
     "dangerFactor": 1.212,
     "isInstance": false,
     "isDungeon": false,
@@ -43682,7 +43721,7 @@
     ]
   },
   {
-    "id": 78030349,
+    "id": 72146343,
     "name": "Breath of adum",
     "layer": "EarthForce Space",
     "ownedBy": "adumites",
@@ -43691,12 +43730,12 @@
     "isDungeon": false,
     "wormholes": [
       {
-        "name": "Wormhole to Name of adum",
-        "leadsTo": "Name of adum"
-      },
-      {
         "name": "Wormhole to Lobby of adum",
         "leadsTo": "Lobby of adum"
+      },
+      {
+        "name": "Wormhole to Name of adum",
+        "leadsTo": "Name of adum"
       }
     ],
     "dungeons": 0,
@@ -43712,8 +43751,8 @@
     "scheduledForRemap": false,
     "isProto": false,
     "wormholeNames": [
-      "Wormhole to Name of adum",
-      "Wormhole to Lobby of adum"
+      "Wormhole to Lobby of adum",
+      "Wormhole to Name of adum"
     ]
   },
   {
@@ -43752,7 +43791,7 @@
     ]
   },
   {
-    "id": 93480827,
+    "id": 72878112,
     "name": "Lobby of adum",
     "layer": "EarthForce Space",
     "ownedBy": "adumites",
@@ -43761,16 +43800,16 @@
     "isDungeon": false,
     "wormholes": [
       {
+        "name": "Wormhole to Breath of adum",
+        "leadsTo": "Breath of adum"
+      },
+      {
         "name": "Wormhole to Temple Grounds",
         "leadsTo": "Temple Grounds"
       },
       {
         "name": "Wormhole to Key Chamber",
         "leadsTo": "Key Chamber"
-      },
-      {
-        "name": "Wormhole to Breath of adum",
-        "leadsTo": "Breath of adum"
       }
     ],
     "dungeons": 0,
@@ -43786,9 +43825,9 @@
     "scheduledForRemap": false,
     "isProto": false,
     "wormholeNames": [
+      "Wormhole to Breath of adum",
       "Wormhole to Temple Grounds",
-      "Wormhole to Key Chamber",
-      "Wormhole to Breath of adum"
+      "Wormhole to Key Chamber"
     ]
   },
   {
@@ -43892,7 +43931,7 @@
     ]
   },
   {
-    "id": 79119922,
+    "id": 71818945,
     "name": "Name of adum",
     "layer": "EarthForce Space",
     "ownedBy": "adumites",
@@ -43901,12 +43940,12 @@
     "isDungeon": false,
     "wormholes": [
       {
-        "name": "Wormhole to Path of adum",
-        "leadsTo": "Path of adum"
-      },
-      {
         "name": "Wormhole to Breath of adum",
         "leadsTo": "Breath of adum"
+      },
+      {
+        "name": "Wormhole to Path of adum",
+        "leadsTo": "Path of adum"
       }
     ],
     "dungeons": 0,
@@ -43922,8 +43961,8 @@
     "scheduledForRemap": false,
     "isProto": false,
     "wormholeNames": [
-      "Wormhole to Path of adum",
-      "Wormhole to Breath of adum"
+      "Wormhole to Breath of adum",
+      "Wormhole to Path of adum"
     ]
   },
   {
@@ -45663,7 +45702,7 @@
     "id": 37169,
     "name": "Karvel",
     "layer": "Kalthi Depths",
-    "ownedBy": "Paxian Operatives",
+    "ownedBy": "",
     "dangerFactor": 4.1,
     "isInstance": false,
     "isDungeon": false,
@@ -48291,7 +48330,7 @@
     "id": 156741,
     "name": "Staff Quarters",
     "layer": "Olympus",
-    "ownedBy": "",
+    "ownedBy": "Olympians",
     "dangerFactor": 0.0,
     "isInstance": false,
     "isDungeon": false,
@@ -48529,7 +48568,7 @@
     "id": 156375,
     "name": "Lemnian Foothills",
     "layer": "Olympus",
-    "ownedBy": "",
+    "ownedBy": null,
     "dangerFactor": 0.0,
     "isInstance": false,
     "isDungeon": false,
@@ -48564,7 +48603,7 @@
     "id": 156340,
     "name": "Fiery Lemnian Plains",
     "layer": "Olympus",
-    "ownedBy": "Olympians",
+    "ownedBy": "",
     "dangerFactor": 0.0,
     "isInstance": false,
     "isDungeon": false,
@@ -48836,7 +48875,7 @@
     ]
   },
   {
-    "id": 91050680,
+    "id": 71605346,
     "name": "Mount Lemnos",
     "layer": "Olympus",
     "ownedBy": "",
@@ -48845,15 +48884,19 @@
     "isDungeon": false,
     "wormholes": [
       {
+        "name": "Forge of Hephaestus",
+        "leadsTo": "Forge of Hephaestus"
+      },
+      {
         "name": "Lemnian Foothills",
         "leadsTo": "Lemnian Foothills"
       }
     ],
     "dungeons": 0,
-    "stars": 9,
-    "planets": 2,
+    "stars": 10,
+    "planets": 3,
     "moons": 0,
-    "asteroids": 165,
+    "asteroids": 250,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
@@ -48862,6 +48905,7 @@
     "scheduledForRemap": false,
     "isProto": false,
     "wormholeNames": [
+      "Forge of Hephaestus",
       "Lemnian Foothills"
     ]
   },
@@ -49031,10 +49075,10 @@
     ]
   },
   {
-    "id": 90263378,
+    "id": 72464925,
     "name": "Forge of Hephaestus",
     "layer": "Olympus",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 0.0,
     "isInstance": false,
     "isDungeon": false,
@@ -49048,7 +49092,7 @@
     "stars": 1,
     "planets": 0,
     "moons": 0,
-    "asteroids": 153,
+    "asteroids": 154,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
@@ -49144,7 +49188,7 @@
     "id": 37177,
     "name": "Bourlaug Wheat",
     "layer": "Kalthi Depths",
-    "ownedBy": "",
+    "ownedBy": "Celestial Hand",
     "dangerFactor": 4.4,
     "isInstance": false,
     "isDungeon": false,
@@ -49319,7 +49363,7 @@
     "id": 157070,
     "name": "Thrace",
     "layer": "Anatolian Expanse",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 2.2,
     "isInstance": false,
     "isDungeon": false,
@@ -49489,7 +49533,7 @@
     "id": 157115,
     "name": "Troad",
     "layer": "Anatolian Expanse",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 2.3,
     "isInstance": false,
     "isDungeon": false,
@@ -53720,7 +53764,7 @@
     "id": 37247,
     "name": "Al Niyat",
     "layer": "Kalthi Depths",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 4.5,
     "isInstance": false,
     "isDungeon": false,
@@ -54512,7 +54556,7 @@
     ]
   },
   {
-    "id": 102282003,
+    "id": 71552469,
     "name": "Hermes' Track End",
     "layer": "Olympus",
     "ownedBy": "",
@@ -54542,7 +54586,7 @@
     ]
   },
   {
-    "id": 106066726,
+    "id": 72437206,
     "name": "Hermes' Track",
     "layer": "Olympus",
     "ownedBy": "",
@@ -54551,12 +54595,12 @@
     "isDungeon": false,
     "wormholes": [
       {
-        "name": "Wormhole to Hermes' Track End",
-        "leadsTo": "Hermes' Track End"
-      },
-      {
         "name": "Wormhole to Hermes' Track Start",
         "leadsTo": "Hermes' Track Start"
+      },
+      {
+        "name": "Wormhole to Hermes' Track End",
+        "leadsTo": "Hermes' Track End"
       }
     ],
     "dungeons": 0,
@@ -54572,8 +54616,8 @@
     "scheduledForRemap": false,
     "isProto": false,
     "wormholeNames": [
-      "Wormhole to Hermes' Track End",
-      "Wormhole to Hermes' Track Start"
+      "Wormhole to Hermes' Track Start",
+      "Wormhole to Hermes' Track End"
     ]
   },
   {
@@ -57080,16 +57124,21 @@
     ]
   },
   {
-    "id": 0,
+    "id": 71504545,
     "name": "Poseidon's Pool",
     "layer": "Olympus",
     "ownedBy": "",
     "dangerFactor": 0.0,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [],
+    "wormholes": [
+      {
+        "name": "Wormhole to Medium Whirlpool",
+        "leadsTo": "Medium Whirlpool"
+      }
+    ],
     "dungeons": 0,
-    "stars": 0,
+    "stars": 1,
     "planets": 0,
     "moons": 0,
     "asteroids": 0,
@@ -57097,27 +57146,29 @@
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Medium Whirlpool"
+    ]
   },
   {
-    "id": 152147260,
+    "id": 72546110,
     "name": "Medium Whirlpool",
     "layer": "Olympus",
     "ownedBy": "",
     "dangerFactor": 0.0,
-    "isInstance": true,
+    "isInstance": false,
     "isDungeon": false,
     "wormholes": [
       {
-        "name": "Wormhole to Small Whirlpool",
-        "leadsTo": "Small Whirlpool"
-      },
-      {
         "name": "Wormhole to Poseidon's Pool",
         "leadsTo": "Poseidon's Pool"
+      },
+      {
+        "name": "Wormhole to Small Whirlpool",
+        "leadsTo": "Small Whirlpool"
       }
     ],
     "dungeons": 0,
@@ -57133,8 +57184,8 @@
     "scheduledForRemap": false,
     "isProto": false,
     "wormholeNames": [
-      "Wormhole to Small Whirlpool",
-      "Wormhole to Poseidon's Pool"
+      "Wormhole to Poseidon's Pool",
+      "Wormhole to Small Whirlpool"
     ]
   },
   {
@@ -57451,7 +57502,7 @@
     ]
   },
   {
-    "id": 146108283,
+    "id": 71705056,
     "name": "Arena 3",
     "layer": "Olympus",
     "ownedBy": "",
@@ -57460,20 +57511,20 @@
     "isDungeon": false,
     "wormholes": [
       {
+        "name": "Arena Gate",
+        "leadsTo": "Arena Gate"
+      },
+      {
+        "name": "Arena Gate",
+        "leadsTo": "Arena Gate"
+      },
+      {
+        "name": "Arena Gate",
+        "leadsTo": "Arena Gate"
+      },
+      {
         "name": "Wormhole to Arena 2",
         "leadsTo": "Arena 2"
-      },
-      {
-        "name": "Arena Gate",
-        "leadsTo": "Arena Gate"
-      },
-      {
-        "name": "Arena Gate",
-        "leadsTo": "Arena Gate"
-      },
-      {
-        "name": "Arena Gate",
-        "leadsTo": "Arena Gate"
       }
     ],
     "dungeons": 0,
@@ -57489,10 +57540,10 @@
     "scheduledForRemap": false,
     "isProto": false,
     "wormholeNames": [
-      "Wormhole to Arena 2",
       "Arena Gate",
       "Arena Gate",
-      "Arena Gate"
+      "Arena Gate",
+      "Wormhole to Arena 2"
     ]
   },
   {
@@ -57565,7 +57616,7 @@
     "wormholeNames": []
   },
   {
-    "id": 145442499,
+    "id": 72324387,
     "name": "Ares Arena",
     "layer": "Olympus",
     "ownedBy": "",
@@ -57595,7 +57646,7 @@
     ]
   },
   {
-    "id": 146375823,
+    "id": 71393645,
     "name": "Arena 4",
     "layer": "Olympus",
     "ownedBy": "",
@@ -58067,7 +58118,7 @@
     "id": 210475,
     "name": "Empyrean Entrance",
     "layer": "Empyrean",
-    "ownedBy": "",
+    "ownedBy": "Celestial Hand",
     "dangerFactor": 4.6,
     "isInstance": false,
     "isDungeon": false,
@@ -58317,7 +58368,7 @@
     "wormholeNames": []
   },
   {
-    "id": 93485204,
+    "id": 72923007,
     "name": "Frozen Harth",
     "layer": "Empyrean",
     "ownedBy": "",
@@ -58347,7 +58398,7 @@
     ]
   },
   {
-    "id": 79540040,
+    "id": 72391712,
     "name": "Pathway to Ice",
     "layer": "Empyrean",
     "ownedBy": "",
@@ -58356,12 +58407,12 @@
     "isDungeon": false,
     "wormholes": [
       {
-        "name": "Wormhole to Frozen Harth",
-        "leadsTo": "Frozen Harth"
-      },
-      {
         "name": "Wormhole to Jormungandr",
         "leadsTo": "Jormungandr"
+      },
+      {
+        "name": "Wormhole to Frozen Harth",
+        "leadsTo": "Frozen Harth"
       }
     ],
     "dungeons": 0,
@@ -58377,8 +58428,8 @@
     "scheduledForRemap": false,
     "isProto": false,
     "wormholeNames": [
-      "Wormhole to Frozen Harth",
-      "Wormhole to Jormungandr"
+      "Wormhole to Jormungandr",
+      "Wormhole to Frozen Harth"
     ]
   },
   {
@@ -58485,7 +58536,7 @@
     "wormholeNames": []
   },
   {
-    "id": 79603330,
+    "id": 73160409,
     "name": "Flaming Starlight",
     "layer": "Empyrean",
     "ownedBy": "",
@@ -58515,7 +58566,7 @@
     ]
   },
   {
-    "id": 12866881,
+    "id": 72682863,
     "name": "Pathway to Fire",
     "layer": "Empyrean",
     "ownedBy": "",
@@ -58524,12 +58575,12 @@
     "isDungeon": false,
     "wormholes": [
       {
-        "name": "Wormhole to Flaming Starlight",
-        "leadsTo": "Flaming Starlight"
-      },
-      {
         "name": "Wormhole to Abyss",
         "leadsTo": "Abyss"
+      },
+      {
+        "name": "Wormhole to Flaming Starlight",
+        "leadsTo": "Flaming Starlight"
       }
     ],
     "dungeons": 0,
@@ -58545,8 +58596,8 @@
     "scheduledForRemap": false,
     "isProto": false,
     "wormholeNames": [
-      "Wormhole to Flaming Starlight",
-      "Wormhole to Abyss"
+      "Wormhole to Abyss",
+      "Wormhole to Flaming Starlight"
     ]
   },
   {
@@ -58608,7 +58659,7 @@
     "wormholeNames": []
   },
   {
-    "id": 77635527,
+    "id": 13761161,
     "name": "Pillars of Heaven",
     "layer": "EarthForce Space",
     "ownedBy": "",
@@ -58638,7 +58689,7 @@
     ]
   },
   {
-    "id": 79134933,
+    "id": 72429707,
     "name": "Atlas Pillar",
     "layer": "Empyrean",
     "ownedBy": "",
@@ -60227,24 +60278,19 @@
     ]
   },
   {
-    "id": 77373986,
+    "id": 73028787,
     "name": "Amphitheatre of Lumination",
     "layer": "Lumination",
     "ownedBy": "",
     "dangerFactor": 5.1,
     "isInstance": false,
     "isDungeon": false,
-    "wormholes": [
-      {
-        "name": "Wormhole to Kindling of Lumination",
-        "leadsTo": "Kindling of Lumination"
-      }
-    ],
+    "wormholes": [],
     "dungeons": 0,
     "stars": 1,
-    "planets": 1,
+    "planets": 0,
     "moons": 0,
-    "asteroids": 100,
+    "asteroids": 80,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
@@ -60252,9 +60298,7 @@
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": [
-      "Wormhole to Kindling of Lumination"
-    ]
+    "wormholeNames": []
   },
   {
     "id": 105359810,
@@ -61260,7 +61304,7 @@
     ]
   },
   {
-    "id": 78072769,
+    "id": 72322240,
     "name": "Columns of Mountain",
     "layer": "EarthForce Space",
     "ownedBy": "",
@@ -61275,9 +61319,9 @@
     ],
     "dungeons": 0,
     "stars": 0,
-    "planets": 2,
+    "planets": 1,
     "moons": 0,
-    "asteroids": 150,
+    "asteroids": 133,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
@@ -61290,7 +61334,7 @@
     ]
   },
   {
-    "id": 80011015,
+    "id": 72398590,
     "name": "Columns of Earth",
     "layer": "Empyrean",
     "ownedBy": "",
@@ -61299,12 +61343,12 @@
     "isDungeon": false,
     "wormholes": [
       {
-        "name": "Wormhole to Tir na mBeo",
-        "leadsTo": "Tir na mBeo"
-      },
-      {
         "name": "Wormhole to Columns of Mountain",
         "leadsTo": "Columns of Mountain"
+      },
+      {
+        "name": "Wormhole to Tir na mBeo",
+        "leadsTo": "Tir na mBeo"
       }
     ],
     "dungeons": 0,
@@ -61320,12 +61364,12 @@
     "scheduledForRemap": false,
     "isProto": false,
     "wormholeNames": [
-      "Wormhole to Tir na mBeo",
-      "Wormhole to Columns of Mountain"
+      "Wormhole to Columns of Mountain",
+      "Wormhole to Tir na mBeo"
     ]
   },
   {
-    "id": 12752534,
+    "id": 72927332,
     "name": "Star Dust Valley",
     "layer": "Empyrean",
     "ownedBy": "",
@@ -61342,7 +61386,7 @@
     "stars": 0,
     "planets": 2,
     "moons": 0,
-    "asteroids": 150,
+    "asteroids": 125,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
@@ -61355,7 +61399,7 @@
     ]
   },
   {
-    "id": 77799744,
+    "id": 73222239,
     "name": "Pathway to Creation",
     "layer": "Empyrean",
     "ownedBy": "",
@@ -61413,7 +61457,7 @@
     "wormholeNames": []
   },
   {
-    "id": 79873874,
+    "id": 13921840,
     "name": "Firmament of the Sky",
     "layer": "EarthForce Space",
     "ownedBy": "",
@@ -61443,7 +61487,7 @@
     ]
   },
   {
-    "id": 77702146,
+    "id": 73241093,
     "name": "Cosmo Dome",
     "layer": "Empyrean",
     "ownedBy": "",
@@ -61846,7 +61890,7 @@
     ]
   },
   {
-    "id": 77589960,
+    "id": 71961458,
     "name": "Kindling of Lumination",
     "layer": "Lumination",
     "ownedBy": "",
@@ -61855,19 +61899,15 @@
     "isDungeon": false,
     "wormholes": [
       {
-        "name": "Wormhole to Amphitheatre of Lumination",
-        "leadsTo": "Amphitheatre of Lumination"
-      },
-      {
         "name": "Wormhole to Forerunner of Lumination",
         "leadsTo": "Forerunner of Lumination"
       }
     ],
     "dungeons": 0,
-    "stars": 1,
+    "stars": 0,
     "planets": 0,
     "moons": 0,
-    "asteroids": 200,
+    "asteroids": 87,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
@@ -61876,12 +61916,11 @@
     "scheduledForRemap": false,
     "isProto": false,
     "wormholeNames": [
-      "Wormhole to Amphitheatre of Lumination",
       "Wormhole to Forerunner of Lumination"
     ]
   },
   {
-    "id": 77262652,
+    "id": 72379586,
     "name": "Forerunner of Lumination",
     "layer": "Lumination",
     "ownedBy": "",
@@ -61899,10 +61938,10 @@
       }
     ],
     "dungeons": 0,
-    "stars": 1,
+    "stars": 0,
     "planets": 0,
     "moons": 0,
-    "asteroids": 200,
+    "asteroids": 93,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
@@ -74558,6 +74597,256 @@
     "scheduledForRemap": false,
     "isProto": false,
     "wormholeNames": []
+  },
+  {
+    "id": 71736730,
+    "name": "Medium Jupiter Orbit",
+    "layer": "Olympus",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Far Jupiter Orbit",
+        "leadsTo": "Far Jupiter Orbit"
+      },
+      {
+        "name": "Wormhole to Near Jupiter Orbit",
+        "leadsTo": "Near Jupiter Orbit"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 8,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to Far Jupiter Orbit",
+      "Wormhole to Near Jupiter Orbit"
+    ]
+  },
+  {
+    "id": 75540912,
+    "name": "Far Jupiter Orbit",
+    "layer": "Olympus",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Arena 2",
+        "leadsTo": "Arena 2"
+      },
+      {
+        "name": "Wormhole to Medium Jupiter Orbit",
+        "leadsTo": "Medium Jupiter Orbit"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 5,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to Arena 2",
+      "Wormhole to Medium Jupiter Orbit"
+    ]
+  },
+  {
+    "id": 73126732,
+    "name": "Near Jupiter Orbit",
+    "layer": "Olympus",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Jupiter Orbit",
+        "leadsTo": "Jupiter Orbit"
+      },
+      {
+        "name": "Wormhole to Medium Jupiter Orbit",
+        "leadsTo": "Medium Jupiter Orbit"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 11,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to Jupiter Orbit",
+      "Wormhole to Medium Jupiter Orbit"
+    ]
+  },
+  {
+    "id": 71546205,
+    "name": "Jupiter Orbit",
+    "layer": "Olympus",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Near Jupiter Orbit",
+        "leadsTo": "Near Jupiter Orbit"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 16,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to Near Jupiter Orbit"
+    ]
+  },
+  {
+    "id": 33546,
+    "name": "Yesterday",
+    "layer": "Wild Space",
+    "ownedBy": "",
+    "dangerFactor": 1.2,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Hindenburg DMZ",
+        "leadsTo": "Hindenburg DMZ"
+      },
+      {
+        "name": "Wormhole to Xenodwarf",
+        "leadsTo": "Xenodwarf"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 3,
+    "planets": 9,
+    "moons": 10,
+    "asteroids": 40,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to Hindenburg DMZ",
+      "Wormhole to Xenodwarf"
+    ]
+  },
+  {
+    "id": 33774,
+    "name": "Xenodwarf",
+    "layer": "Wild Space",
+    "ownedBy": "",
+    "dangerFactor": 1.2,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Yesterday",
+        "leadsTo": "Yesterday"
+      },
+      {
+        "name": "Wormhole to Snigglebricks",
+        "leadsTo": "Snigglebricks"
+      },
+      {
+        "name": "Wormhole to Zachary Zoo",
+        "leadsTo": "Zachary Zoo"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 3,
+    "planets": 15,
+    "moons": 14,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 10,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to Yesterday",
+      "Wormhole to Snigglebricks",
+      "Wormhole to Zachary Zoo"
+    ]
+  },
+  {
+    "id": 33503,
+    "name": "Snigglebricks",
+    "layer": "Wild Space",
+    "ownedBy": "Eminence Front",
+    "dangerFactor": 1.2,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Xenodwarf",
+        "leadsTo": "Xenodwarf"
+      },
+      {
+        "name": "Wormhole to Diaphanous",
+        "leadsTo": "Diaphanous"
+      },
+      {
+        "name": "Wormhole to Gloryfield",
+        "leadsTo": "Gloryfield"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 4,
+    "planets": 6,
+    "moons": 4,
+    "asteroids": 0,
+    "aistations": 1,
+    "playerstations": 15,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to Xenodwarf",
+      "Wormhole to Diaphanous",
+      "Wormhole to Gloryfield"
+    ]
   },
   {
     "id": 73869,
@@ -99830,16 +100119,25 @@
     "wormholeNames": []
   },
   {
-    "id": 0,
+    "id": 180308,
     "name": "DG Pharos 9.831",
     "layer": "Perilous Space",
     "ownedBy": "",
-    "dangerFactor": 0.0,
+    "dangerFactor": 34.36521,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Pharos",
+        "leadsTo": "Pharos"
+      },
+      {
+        "name": "Wormhole to DG Pharos 8.831",
+        "leadsTo": "DG Pharos 8.831"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 4,
     "planets": 0,
     "moons": 0,
     "asteroids": 0,
@@ -99847,10 +100145,13 @@
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Pharos",
+      "Wormhole to DG Pharos 8.831"
+    ]
   },
   {
     "id": 0,
@@ -102287,27 +102588,44 @@
     "wormholeNames": []
   },
   {
-    "id": 0,
+    "id": 181266,
     "name": "DG Sadalbari 13.839",
     "layer": "Perilous Space",
     "ownedBy": "",
-    "dangerFactor": 0.0,
+    "dangerFactor": 38.697422,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Sadalbari",
+        "leadsTo": "Sadalbari"
+      },
+      {
+        "name": "Wormhole to DG Sadalbari 6.839A",
+        "leadsTo": "DG Sadalbari 6.839A"
+      },
+      {
+        "name": "Wormhole to DG Sadalbari 5.839B",
+        "leadsTo": "DG Sadalbari 5.839B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
     "moons": 0,
     "asteroids": 0,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Sadalbari",
+      "Wormhole to DG Sadalbari 6.839A",
+      "Wormhole to DG Sadalbari 5.839B"
+    ]
   },
   {
     "id": 0,
@@ -204146,6 +204464,75 @@
     "id": 0,
     "name": "DG Dandy Lions 8.616",
     "layer": "Wild Space",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "DG Pharos 8.831",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "DG Sadalbari 6.839A",
+    "layer": "Perilous Space",
+    "ownedBy": "",
+    "dangerFactor": 0.0,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": false,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 0,
+    "name": "DG Sadalbari 5.839B",
+    "layer": "Perilous Space",
     "ownedBy": "",
     "dangerFactor": 0.0,
     "isInstance": false,

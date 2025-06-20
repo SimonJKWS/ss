@@ -1,24 +1,3 @@
 {
-  "list": [
-    {
-      "lockoutGalaxy": "Dark Maelstrom",
-      "lockoutStart": 1750205694578,
-      "lockoutTime": 189906000
-    },
-    {
-      "lockoutGalaxy": "Dark Diablo's Inferno",
-      "lockoutStart": 1750205839062,
-      "lockoutTime": 189762000
-    },
-    {
-      "lockoutGalaxy": "Dark Kobaldstein's Lair",
-      "lockoutStart": 1750206006688,
-      "lockoutTime": 189594000
-    },
-    {
-      "lockoutGalaxy": "Dark Scorch",
-      "lockoutStart": 1750206162629,
-      "lockoutTime": 189438000
-    }
-  ]
+  "list": []
 }

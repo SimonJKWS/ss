@@ -36,20 +36,20 @@ namespace ssbot_6_cs
         private Button CreateBotInstance;
         private Button OpenAltsButton;
         private Button SetAIAllButton;
-        private Button UseSuperitemButton;
         private Button OpenShipPlannerButton;
         private Button QuickSetCombatAIButton;
         private Button QuickSetAssistButton;
         private Button AllowLootingButton;
         public Button FireAtWillButton;
         private Button AllowCombatMovementButton;
+        private Button AllowSDCombatMovementButton;
         private Button AutobrakeButton;
         private Button AutoPilotAllButton;
         private Button UndockButton;
         private Button DockButton;
         private Button btnToggleFCAmplifier;
-        private Button btnLayDrones;
-        private Button btnScoopOwnedDrones;
+        private Button btnDeployMode;
+        private Button btnRetrieveMode;
         private Button btnEnableTravelAura;
         private Button btnCombatAuras;
         private ComboBox renderModeComboBox;
@@ -58,11 +58,7 @@ namespace ssbot_6_cs
         private Button ReturnAndPauseButton;
         private Button OpenFolderButton;
         private Button QuickSetFCBotButton;
-        private Button DumpGuiTreeButton;
 
-        //Taks tab buttons
-        private Button ChangeToProspectorShipButton;
-        private Button ChangeToMainShipButton;
 
 
         // Commands Tab Buttons
@@ -156,8 +152,8 @@ namespace ssbot_6_cs
             UndockButton = new Button();
             DockButton = new Button();
             btnToggleFCAmplifier = new Button();
-            btnLayDrones = new Button();
-            btnScoopOwnedDrones = new Button();
+            btnDeployMode = new Button();
+            btnRetrieveMode = new Button();
             btnEnableTravelAura = new Button();
             btnCombatAuras = new Button();
             btnCommandAPToLeader = new Button();
@@ -175,10 +171,7 @@ namespace ssbot_6_cs
             OpenCommandsButton = new Button();
             ThemeSwitchButton = new Button();
             UseWarpersButton = new Button();
-            ChangeToProspectorShipButton = new Button();
-            ChangeToMainShipButton = new Button();
-            UseSuperitemButton = new Button();
-            DumpGuiTreeButton = new Button();
+            AllowSDCombatMovementButton = new Button();
             ConsoleLabel = new Label();
             botStatusPanel = new Panel();
             MainTabPanel = new Panel();
@@ -196,7 +189,6 @@ namespace ssbot_6_cs
             tabPageTasks = new TabPage();
             priorityTargetLabel = new Label();
             MainTabPanel.SuspendLayout();
-            TasksTabPanel.SuspendLayout();
             tabControlUI.SuspendLayout();
             tabPageMain.SuspendLayout();
             tabPageCommands.SuspendLayout();
@@ -512,7 +504,7 @@ namespace ssbot_6_cs
             AllowLootingButton.BackColor = Color.FromArgb(70, 70, 70);
             AllowLootingButton.FlatStyle = FlatStyle.Flat;
             AllowLootingButton.ForeColor = Color.White;
-            AllowLootingButton.Location = new Point(195, 361);
+            AllowLootingButton.Location = new Point(195, 399);
             AllowLootingButton.Name = "AllowLootingButton";
             AllowLootingButton.Size = new Size(150, 25);
             AllowLootingButton.TabIndex = 26;
@@ -565,14 +557,14 @@ namespace ssbot_6_cs
             // 
             // AllowCombatMovementButton
             // 
-            AllowCombatMovementButton.BackColor = Color.FromArgb(70, 70, 70);
+            AllowCombatMovementButton.BackColor = Color.FromArgb(80, 80, 80);
             AllowCombatMovementButton.FlatStyle = FlatStyle.Flat;
             AllowCombatMovementButton.ForeColor = Color.White;
-            AllowCombatMovementButton.Location = new Point(195, 330);
+            AllowCombatMovementButton.Location = new Point(195, 297);
             AllowCombatMovementButton.Name = "AllowCombatMovementButton";
-            AllowCombatMovementButton.Size = new Size(150, 25);
+            AllowCombatMovementButton.Size = new Size(150, 30);
             AllowCombatMovementButton.TabIndex = 24;
-            AllowCombatMovementButton.Text = "Allow Combat Movement";
+            AllowCombatMovementButton.Text = "Combat Movement";
             toolTip.SetToolTip(AllowCombatMovementButton, "Toggle combat movement");
             AllowCombatMovementButton.UseVisualStyleBackColor = false;
             AllowCombatMovementButton.Click += button20_Click;
@@ -596,7 +588,7 @@ namespace ssbot_6_cs
             AutoPilotAllButton.BackColor = Color.FromArgb(70, 70, 70);
             AutoPilotAllButton.FlatStyle = FlatStyle.Flat;
             AutoPilotAllButton.ForeColor = Color.White;
-            AutoPilotAllButton.Location = new Point(195, 455);
+            AutoPilotAllButton.Location = new Point(195, 461);
             AutoPilotAllButton.Name = "AutoPilotAllButton";
             AutoPilotAllButton.Size = new Size(150, 25);
             AutoPilotAllButton.TabIndex = 16;
@@ -610,7 +602,7 @@ namespace ssbot_6_cs
             UndockButton.BackColor = Color.FromArgb(70, 70, 70);
             UndockButton.FlatStyle = FlatStyle.Flat;
             UndockButton.ForeColor = Color.White;
-            UndockButton.Location = new Point(270, 428);
+            UndockButton.Location = new Point(270, 430);
             UndockButton.Name = "UndockButton";
             UndockButton.Size = new Size(75, 25);
             UndockButton.TabIndex = 18;
@@ -624,7 +616,7 @@ namespace ssbot_6_cs
             DockButton.BackColor = Color.FromArgb(70, 70, 70);
             DockButton.FlatStyle = FlatStyle.Flat;
             DockButton.ForeColor = Color.White;
-            DockButton.Location = new Point(195, 428);
+            DockButton.Location = new Point(195, 430);
             DockButton.Name = "DockButton";
             DockButton.Size = new Size(75, 25);
             DockButton.TabIndex = 17;
@@ -638,7 +630,7 @@ namespace ssbot_6_cs
             btnToggleFCAmplifier.BackColor = Color.FromArgb(70, 70, 70);
             btnToggleFCAmplifier.FlatStyle = FlatStyle.Flat;
             btnToggleFCAmplifier.ForeColor = Color.White;
-            btnToggleFCAmplifier.Location = new Point(195, 299);
+            btnToggleFCAmplifier.Location = new Point(195, 366);
             btnToggleFCAmplifier.Name = "btnToggleFCAmplifier";
             btnToggleFCAmplifier.Size = new Size(150, 25);
             btnToggleFCAmplifier.TabIndex = 1;
@@ -647,33 +639,34 @@ namespace ssbot_6_cs
             btnToggleFCAmplifier.UseVisualStyleBackColor = false;
             btnToggleFCAmplifier.Click += btnToggleFCAmplifier_Click;
             // 
-            // btnLayDrones
+            // btnDeployMode
             // 
-            btnLayDrones.BackColor = Color.FromArgb(70, 70, 70);
-            btnLayDrones.FlatStyle = FlatStyle.Flat;
-            btnLayDrones.ForeColor = Color.White;
-            btnLayDrones.Location = new Point(195, 15);
-            btnLayDrones.Name = "btnLayDrones";
-            btnLayDrones.Size = new Size(150, 30);
-            btnLayDrones.TabIndex = 2;
-            btnLayDrones.Text = "Lay Drones";
-            toolTip.SetToolTip(btnLayDrones, "Deploy drones");
-            btnLayDrones.UseVisualStyleBackColor = false;
-            btnLayDrones.Click += btnLayDrones_Click;
+            btnDeployMode.BackColor = Color.FromArgb(70, 70, 70);
+            btnDeployMode.FlatStyle = FlatStyle.Flat;
+            btnDeployMode.ForeColor = Color.White;
+            btnDeployMode.Location = new Point(195, 15);
+            btnDeployMode.Name = "btnDeployMode";
+            btnDeployMode.Size = new Size(150, 30);
+            btnDeployMode.TabIndex = 2;
+            btnDeployMode.Text = "▶ Deploy Drones";
+            toolTip.SetToolTip(btnDeployMode, "Toggle deploy mode");
+            btnDeployMode.UseVisualStyleBackColor = false;
+            btnDeployMode.Click += btnDeployMode_Click;
+
             // 
-            // btnScoopOwnedDrones
+            // btnRetrieveMode
             // 
-            btnScoopOwnedDrones.BackColor = Color.FromArgb(70, 70, 70);
-            btnScoopOwnedDrones.FlatStyle = FlatStyle.Flat;
-            btnScoopOwnedDrones.ForeColor = Color.White;
-            btnScoopOwnedDrones.Location = new Point(195, 55);
-            btnScoopOwnedDrones.Name = "btnScoopOwnedDrones";
-            btnScoopOwnedDrones.Size = new Size(150, 30);
-            btnScoopOwnedDrones.TabIndex = 3;
-            btnScoopOwnedDrones.Text = "Scoop Owned Drones";
-            toolTip.SetToolTip(btnScoopOwnedDrones, "Scoop up owned drones");
-            btnScoopOwnedDrones.UseVisualStyleBackColor = false;
-            btnScoopOwnedDrones.Click += btnScoopOwnedDrones_Click;
+            btnRetrieveMode.BackColor = Color.FromArgb(70, 70, 70);
+            btnRetrieveMode.FlatStyle = FlatStyle.Flat;
+            btnRetrieveMode.ForeColor = Color.White;
+            btnRetrieveMode.Location = new Point(195, 55);
+            btnRetrieveMode.Name = "btnRetrieveMode";
+            btnRetrieveMode.Size = new Size(150, 30);
+            btnRetrieveMode.TabIndex = 3;
+            btnRetrieveMode.Text = "▶ Retrieve Drones";
+            toolTip.SetToolTip(btnRetrieveMode, "Toggle retrieve mode");
+            btnRetrieveMode.UseVisualStyleBackColor = false;
+            btnRetrieveMode.Click += btnRetrieveMode_Click;
             // 
             // btnEnableTravelAura
             // 
@@ -890,7 +883,7 @@ namespace ssbot_6_cs
             ThemeSwitchButton.BackColor = Color.FromArgb(70, 70, 70);
             ThemeSwitchButton.FlatStyle = FlatStyle.Flat;
             ThemeSwitchButton.ForeColor = Color.White;
-            ThemeSwitchButton.Location = new Point(0, 31);
+            ThemeSwitchButton.Location = new Point(3, 6);
             ThemeSwitchButton.Name = "ThemeSwitchButton";
             ThemeSwitchButton.Size = new Size(150, 30);
             ThemeSwitchButton.TabIndex = 33;
@@ -904,7 +897,7 @@ namespace ssbot_6_cs
             UseWarpersButton.BackColor = Color.FromArgb(70, 70, 70);
             UseWarpersButton.FlatStyle = FlatStyle.Flat;
             UseWarpersButton.ForeColor = Color.White;
-            UseWarpersButton.Location = new Point(195, 268);
+            UseWarpersButton.Location = new Point(195, 333);
             UseWarpersButton.Name = "UseWarpersButton";
             UseWarpersButton.Size = new Size(150, 25);
             UseWarpersButton.TabIndex = 33;
@@ -913,26 +906,19 @@ namespace ssbot_6_cs
             UseWarpersButton.UseVisualStyleBackColor = false;
             UseWarpersButton.Click += UseWarperButton_Click;
             // 
-            // ChangeToProspectorShipButton
+            // AllowSDCombatMovementButton
             // 
-            ChangeToProspectorShipButton.Location = new Point(0, 0);
-            ChangeToProspectorShipButton.Name = "ChangeToProspectorShipButton";
-            ChangeToProspectorShipButton.Size = new Size(75, 23);
-            ChangeToProspectorShipButton.TabIndex = 0;
-            // 
-            // ChangeToMainShipButton
-            // 
-            ChangeToMainShipButton.Location = new Point(0, 0);
-            ChangeToMainShipButton.Name = "ChangeToMainShipButton";
-            ChangeToMainShipButton.Size = new Size(75, 23);
-            ChangeToMainShipButton.TabIndex = 1;
-            // 
-            // DumpGuiTreeButton
-            // 
-            DumpGuiTreeButton.Location = new Point(0, 0);
-            DumpGuiTreeButton.Name = "DumpGuiTreeButton";
-            DumpGuiTreeButton.Size = new Size(75, 23);
-            DumpGuiTreeButton.TabIndex = 0;
+            AllowSDCombatMovementButton.BackColor = Color.FromArgb(80, 80, 80);
+            AllowSDCombatMovementButton.FlatStyle = FlatStyle.Flat;
+            AllowSDCombatMovementButton.ForeColor = Color.White;
+            AllowSDCombatMovementButton.Location = new Point(195, 268);
+            AllowSDCombatMovementButton.Name = "AllowSDCombatMovementButton";
+            AllowSDCombatMovementButton.Size = new Size(150, 23);
+            AllowSDCombatMovementButton.TabIndex = 35;
+            AllowSDCombatMovementButton.Text = "SD Combat Movement";
+            toolTip.SetToolTip(AllowSDCombatMovementButton, "Toggle SD combat movement");
+            AllowSDCombatMovementButton.UseVisualStyleBackColor = false;
+            AllowSDCombatMovementButton.Click += button28_Click;
             // 
             // ConsoleLabel
             // 
@@ -1005,8 +991,6 @@ namespace ssbot_6_cs
             // TasksTabPanel
             // 
             TasksTabPanel.BackColor = Color.FromArgb(50, 50, 50);
-            TasksTabPanel.Controls.Add(ChangeToProspectorShipButton);
-            TasksTabPanel.Controls.Add(ChangeToMainShipButton);
             TasksTabPanel.Location = new Point(0, 0);
             TasksTabPanel.Name = "TasksTabPanel";
             TasksTabPanel.Size = new Size(370, 496);
@@ -1063,22 +1047,22 @@ namespace ssbot_6_cs
             CommandsTabPanel.Controls.Add(btnCommandStopShipsInSameGalAsLeader);
             CommandsTabPanel.Controls.Add(btnCommandGetToLeadersGal);
             CommandsTabPanel.Controls.Add(btnCommandSetLeader);
-            CommandsTabPanel.Controls.Add(UseSuperitemButton);
             CommandsTabPanel.Controls.Add(FireAtWillButton);
             CommandsTabPanel.Controls.Add(AutobrakeButton);
             CommandsTabPanel.Controls.Add(AutoPilotAllButton);
             CommandsTabPanel.Controls.Add(UndockButton);
             CommandsTabPanel.Controls.Add(DockButton);
             CommandsTabPanel.Controls.Add(AllowCombatMovementButton);
+            CommandsTabPanel.Controls.Add(AllowSDCombatMovementButton);
             CommandsTabPanel.Controls.Add(AllowLootingButton);
             CommandsTabPanel.Controls.Add(btnToggleFCAmplifier);
-            CommandsTabPanel.Controls.Add(btnLayDrones);
-            CommandsTabPanel.Controls.Add(btnScoopOwnedDrones);
+            CommandsTabPanel.Controls.Add(btnDeployMode);
+            CommandsTabPanel.Controls.Add(btnRetrieveMode);
             CommandsTabPanel.Controls.Add(btnEnableTravelAura);
             CommandsTabPanel.Controls.Add(btnCombatAuras);
             CommandsTabPanel.Location = new Point(0, 0);
             CommandsTabPanel.Name = "CommandsTabPanel";
-            CommandsTabPanel.Size = new Size(362, 502);
+            CommandsTabPanel.Size = new Size(362, 496);
             CommandsTabPanel.TabIndex = 0;
             // 
             // tabPageMisc
@@ -1095,7 +1079,6 @@ namespace ssbot_6_cs
             // MiscTabPanel
             // 
             MiscTabPanel.BackColor = Color.FromArgb(50, 50, 50);
-            MiscTabPanel.Controls.Add(DumpGuiTreeButton);
             MiscTabPanel.Controls.Add(ThemeSwitchButton);
             MiscTabPanel.Location = new Point(0, 0);
             MiscTabPanel.Name = "MiscTabPanel";
@@ -1170,7 +1153,6 @@ namespace ssbot_6_cs
             Load += Form1_Load;
             MainTabPanel.ResumeLayout(false);
             MainTabPanel.PerformLayout();
-            TasksTabPanel.ResumeLayout(false);
             tabControlUI.ResumeLayout(false);
             tabPageMain.ResumeLayout(false);
             tabPageCommands.ResumeLayout(false);

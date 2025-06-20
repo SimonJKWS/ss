@@ -28,14 +28,14 @@ namespace ssbot_6_cs
             { Keys.F4, CommandAPToLeaderTargetSpeedUp },
             { Keys.F5, CommandWarpAllExceptLeader },
             { Keys.F6, CommandUnsetPriorityTarget },
-            { Keys.F7, CommandUnsetForcedGalaxy },
+            //{ Keys.F7, CommandUnsetForcedGalaxy },
             { Keys.F8, CommandRoleBasedFormation },
-            { Keys.F9, CommandF9 },
+            { Keys.F13, CommandF9 },
             { Keys.F10, CommandStopShipsInSameGalAsLeader },
             { Keys.F11, CommandGetToLeadersGal },
             { Keys.F12, CommandSetLeader },
             // Toggle Fire‐At‐Will on 'B'
-            { Keys.B, () => {
+            { Keys.CapsLock, () => {
                 // 1) flip the flag…
                 AI_Assist.fireAtWill = !AI_Assist.fireAtWill;
                 // 2) update the button color on your BotWindow form:
@@ -59,11 +59,11 @@ namespace ssbot_6_cs
             new CommandEntry { Key = Keys.F6, Description = "Unset Priority Target" },
             new CommandEntry { Key = Keys.F7, Description = "Unset Forced Galaxy on Selected Bot" },
             new CommandEntry { Key = Keys.F8, Description = "Role-based Formation" },
-            new CommandEntry { Key = Keys.F9, Description = "F9 Command (stub)" },
+            new CommandEntry { Key = Keys.Z, Description = "TP" },
             new CommandEntry { Key = Keys.F10, Description = "Stop Ships in Leader's Galaxy" },
             new CommandEntry { Key = Keys.F11, Description = "Move to Leader's Galaxy" },
             new CommandEntry { Key = Keys.F12, Description = "Set Leader" }
-           
+
         };
 
         private static void CommandAPToLeader()
@@ -162,19 +162,31 @@ namespace ssbot_6_cs
                 return;
             }
 
+            // Get the selected entity and validate
+            var targetEntity = leader.entityList.GetEntityByID(targetId);
+            if (targetEntity == null
+                || targetEntity.type != Entity.EntityTypes.ship
+                || Program.DoNotAttackPlayerTeams.Contains(targetEntity.teamname))
+            {
+                Program.LogSpecial(
+                    $"F3: Cannot priority-target “{targetEntity?.name ?? "Unknown"}” " +
+                    $"(ID {targetId})—not a ship or on your blacklist."
+                );
+                return;
+            }
+
             lock (Program.bots)
             {
                 foreach (var bot in Program.bots)
                 {
-                    if (!(bot.ai is AI_Assist assistAI)) continue;
-                    assistAI.priorityTargetId = targetId;
+                    if (bot.ai is AI_Assist assistAI)
+                        assistAI.priorityTargetId = targetId;
                 }
             }
 
             // Get the entity's name
-            var targetEntity = leader.entityList.GetEntityByID(targetId);
-            string targetName = targetEntity != null ? targetEntity.name : "Unknown";
 
+            string targetName = targetEntity != null ? targetEntity.name : "Unknown";
             // Update the UI
             BotWindow.instance?.UpdatePriorityTarget(targetName);
 
@@ -336,7 +348,7 @@ namespace ssbot_6_cs
                     }
                 }
             }
-            float rowGunner = 350f, rowFC = 900f, rowDPS = 1000f, rowEngineer = 1300f, rowOthers = 2000f, rowHealer = 1300f;
+            float rowGunner = 350f, rowFC = 900f, rowDPS = 1000f, rowEngineer = 1800f, rowOthers = 2000f, rowHealer = 1300f;
             Vector2 baseGunner = GetFormationBase(leaderPos, rowGunner, leaderRotation);
             Vector2 baseFC = GetFormationBase(leaderPos, rowFC, leaderRotation);
             Vector2 baseDPS = GetFormationBase(leaderPos, rowDPS, leaderRotation);
@@ -349,7 +361,7 @@ namespace ssbot_6_cs
             ArrangeBotsHorizontallyDirection(healerBots, baseHealer, lateral, 800f);
             ArrangeBotsHorizontallyDirection(dpsBots, baseDPS, lateral, 700f);
             ArrangeBotsHorizontallyDirection(others, baseOthers, lateral, 800f);
-            ArrangeBotsHorizontallyDirection(engineerBots, baseEngineer, lateral, 800f);
+            ArrangeBotsHorizontallyDirection(engineerBots, baseEngineer, lateral, 400f);
             //Program.LogSpecial("F8: Role-based formation executed");
         }
 
@@ -488,164 +500,6 @@ namespace ssbot_6_cs
         {
             if (HotkeyCommands.ContainsKey(key))
                 HotkeyCommands[key].Invoke();
-        }
-
-        // To make multiple engineer bots deploy drones at the same time, run their DeployDroneForBot tasks in parallel, e.g.:
-        public static async void CommandLayHealerDrones()
-        {
-            const int dronesRequired = 7;
-            const float circleRadius = 300f;
-            const float deployThreshold = 100f;
-
-            // 1) Find all alive engineer bots
-            var engineerBots = new List<BotInstance>();
-            lock (Program.bots)
-            {
-                foreach (var bot in Program.bots)
-                    if (bot.botSettings.squadRole == Role.Engi && !bot.IsDead)
-                        engineerBots.Add(bot);
-            }
-
-            if (engineerBots.Count == 0)
-            {
-                Program.LogSpecial("No engineer bots available for drone deployment.");
-                return;
-            }
-
-            // 2) Launch one async task per bot
-            var deployTasks = engineerBots.Select(async bot =>
-            {
-                // Count available healer‐drone items
-                var available = Program.HPSDrones.ToDictionary(
-                    name => name,
-                    name => bot.inventory.items
-                                   .Where(i => i.name.Equals(name, StringComparison.OrdinalIgnoreCase))
-                                   .Sum(i => i.quantity)
-                );
-                int totalCount = available.Values.Sum();
-                if (totalCount < dronesRequired)
-                {
-                    bot.Log($"Not enough healer drones available. Required: {dronesRequired}, Available: {totalCount}");
-                    return;
-                }
-
-                // Pick the first N drones from inventory
-                var chosen = new List<string>();
-                foreach (var name in Program.HPSDrones)
-                {
-                    while (available[name] > 0 && chosen.Count < dronesRequired)
-                    {
-                        chosen.Add(name);
-                        available[name]--;
-                    }
-                    if (chosen.Count >= dronesRequired) break;
-                }
-
-                // Center + 6 around a circle
-                var center = bot.playerEntity.position;
-                for (int i = 0; i < dronesRequired; i++)
-                {
-                    Vector2 targetPos;
-                    if (i == 0)
-                    {
-                        targetPos = center;
-                    }
-                    else
-                    {
-                        float angle = (float)(2 * Math.PI * (i - 1) / (dronesRequired - 1));
-                        targetPos = center + new Vector2((float)Math.Cos(angle), (float)Math.Sin(angle)) * circleRadius;
-                    }
-
-                    // Move into position
-                    bot.Unstop();
-                    bot.Autopilot(targetPos);
-                    while (bot.playerEntity.Distance(targetPos) > deployThreshold)
-                        await Task.Delay(100);
-
-                    // Deploy
-                    var item = bot.inventory.GetItem(chosen[i]);
-                    if (item != null && item.charge > 0)
-                        bot.inventory.UseItem(item);
-                    else
-                        bot.Log($"Failed to deploy drone: {chosen[i]}");
-
-                    await Task.Delay(500);
-                }
-
-                // Return and log
-                bot.Autopilot(center);
-                bot.Log("Drone deployment complete; returning to base position.");
-            }).ToList();
-
-            await Task.WhenAll(deployTasks);
-            Program.LogSpecial("CommandLayHealerDrones executed.");
-        }
-
-        public static async void CommandScoopOwnedDrones()
-        {
-            const float scoopRange = 100f;
-
-            // 1) Find all alive engineer bots
-            var engineerBots = new List<BotInstance>();
-            lock (Program.bots)
-            {
-                foreach (var bot in Program.bots)
-                    if (bot.botSettings.squadRole == Role.Engi && !bot.IsDead)
-                        engineerBots.Add(bot);
-            }
-
-            if (engineerBots.Count == 0)
-            {
-                Program.LogSpecial("No engineer bots available for scooping owned drones.");
-                return;
-            }
-
-            // 2) Launch one async task per bot
-            var scoopTasks = engineerBots.Select(async bot =>
-            {
-                string engName = bot.playerEntity.name;
-                var owned = bot.entityList.allEntities
-                    .Where(e => !string.IsNullOrEmpty(e.name)
-                             && e.name.StartsWith("TD")
-                             && e.name.Contains($"({engName})"))
-                    .ToList();
-
-                if (owned.Count == 0)
-                {
-                    bot.Log("No owned drones found to scoop.");
-                    return;
-                }
-
-                bot.Log($"Found {owned.Count} owned drones. Initiating scoop sequence.");
-
-                while (owned.Count > 0)
-                {
-                    // Move to nearest
-                    var nearest = owned.OrderBy(e => bot.playerEntity.Distance(e.position)).First();
-                    if (!bot.IsAutopilotOn())
-                        bot.Unstop();
-                        bot.Autopilot(nearest.position);
-
-                    bot.SelectTarget(nearest.id);
-                    if (bot.playerEntity.Distance(nearest.position) > scoopRange)
-                    {
-                        await TrySpeedUpUntilMaxOrDestination(bot, nearest.position);
-                        bot.SelectTarget(nearest.id);
-                    }
-
-                    // Scoop when in range
-                    if (bot.playerEntity.Distance(nearest.position) <= scoopRange)
-                    {
-                        await Task.Delay(100);
-                        bot.Scoop();
-                        await Task.Delay(100);
-                        owned.Remove(nearest);
-                    }
-                }
-            }).ToList();
-
-            await Task.WhenAll(scoopTasks);
-            Program.LogSpecial("CommandScoopOwnedDrones executed.");
         }
 
         public static void CommandEnableTravelAuraForGunnersAndFCs()

@@ -64,15 +64,6 @@ namespace ssbot_6_cs
             btnToggleFCAmplifier.Text = CombatAI_SquadFC.FieldAmplifierEnabled ? "FC Amplifier: ON" : "FC Amplifier: OFF";
         }
 
-        private void btnLayDrones_Click(object sender, EventArgs e)
-        {
-            CommandRegistry.CommandLayHealerDrones();
-        }
-
-        private void btnScoopOwnedDrones_Click(object sender, EventArgs e)
-        {
-            CommandRegistry.CommandScoopOwnedDrones();
-        }
 
         private void btnEnableTravelAura_Click(object sender, EventArgs e)
         {

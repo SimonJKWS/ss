@@ -243,7 +243,7 @@ namespace ssbot_6_cs {
                 var pos = botStatusPanel.Location;
                 var newLabel = new Label();
                 newLabel.Text = "New bot label";
-                newLabel.Location = new Point(0, 10 + statusLabels.Count * 20);
+                newLabel.Location = new Point(0, 5 + statusLabels.Count * 25);
                 newLabel.Width = botStatusPanel.Width;
                 SetLabelBackColor(newLabel);
                 lock (statusLabels) statusLabels.Add(newLabel);
@@ -269,7 +269,7 @@ namespace ssbot_6_cs {
                     {
                         for (int i = 0; i < statusLabels.Count; i++)
                         {
-                            statusLabels[i].Location = new Point(0, 10 + i * 20);
+                            statusLabels[i].Location = new Point(0, 5 + i * 25);
                             SetLabelBackColor(statusLabels[i]);
                         }
                     }
@@ -1073,6 +1073,11 @@ namespace ssbot_6_cs {
             AI_Assist.allowCombatMovement = !AI_Assist.allowCombatMovement;
             AllowCombatMovementButton.BackColor = AI_Assist.allowCombatMovement ? Color.DarkGreen : Color.FromArgb(80, 80, 80);
         }
+        private void button28_Click(object sender, EventArgs e)
+        { // Toggle SD combat movement
+            AI_Assist.allowSDCombatMovement = !AI_Assist.allowSDCombatMovement;
+            AllowSDCombatMovementButton.BackColor = AI_Assist.allowSDCombatMovement ? Color.DarkGreen : Color.FromArgb(80, 80, 80);
+        }
 
         public void button21_Click(object sender, EventArgs e)
         { // Toggle fire at will
@@ -1156,14 +1161,63 @@ namespace ssbot_6_cs {
             btnToggleFCAmplifier.BackColor = CombatAI_SquadFC.FieldAmplifierEnabled ? Color.DarkGreen : Color.FromArgb(80, 80, 80);
         }
 
-        private void btnLayDrones_Click(object sender, EventArgs e)
+        private void btnDeployMode_Click(object sender, EventArgs e)
         {
-            CommandRegistry.CommandLayHealerDrones();
+            var engis = Program.bots
+                .Where(b => b.botSettings.squadRole == Role.Engi && !b.IsDead)
+                .ToList();
+
+            if (engis.Count == 0) return;
+
+            foreach (var bot in engis)
+            {
+                if (bot.ai is AI_Assist assist)
+                {
+                    assist.StartDeploying();
+                    // Optionally refresh each button, or just pick one representative:
+                }
+            }
+
+            // Refresh UI based on the first Engi’s state:
+            RefreshDroneButtons((engis[0].ai as AI_Assist)!);
         }
 
-        private void btnScoopOwnedDrones_Click(object sender, EventArgs e)
+        private void btnRetrieveMode_Click(object sender, EventArgs e)
         {
-            CommandRegistry.CommandScoopOwnedDrones();
+            var engis = Program.bots
+                .Where(b => b.botSettings.squadRole == Role.Engi && !b.IsDead)
+                .ToList();
+
+            if (engis.Count == 0) return;
+
+            foreach (var bot in engis)
+            {
+                if (bot.ai is AI_Assist assist)
+                    assist.StartRetrieving();
+            }
+
+            RefreshDroneButtons((engis[0].ai as AI_Assist)!);
+        }
+
+        internal void RefreshDroneButtons(AI_Assist assist)
+        {
+            // If we’re not on the UI thread, re-invoke ourselves there
+            if (InvokeRequired)
+            {
+                BeginInvoke((MethodInvoker)(() => RefreshDroneButtons(assist)));
+                return;
+            }
+
+            // Now we’re safely on the UI thread — update the controls
+            btnDeployMode.Text = assist.deployModeEnabled
+                ? "⏸ Stop Deploy" : "▶ Deploy ON";
+            btnDeployMode.BackColor = assist.deployModeEnabled
+                ? Color.DarkGreen : Color.DimGray;
+
+            btnRetrieveMode.Text = assist.retrieveModeEnabled
+                ? "⏸ Stop Retrieve" : "▶ Retrieve ON";
+            btnRetrieveMode.BackColor = assist.retrieveModeEnabled
+                ? Color.DarkOrange : Color.DimGray;
         }
 
         private void btnEnableTravelAura_Click(object sender, EventArgs e)
@@ -1293,6 +1347,8 @@ namespace ssbot_6_cs {
         {
 
         }
+
+
         //=================================================== TASKS =========================================================
 
     }

@@ -109,7 +109,50 @@ namespace ssbot_6_cs
             mtxUseItem = false;
             //bot.LogPurple($"Used Item: {item.name}");
         }
+        public async void UseDrone(Item? item)
+        {
+            if (mtxUseItem) return;
+            mtxUseItem = true;
 
+            if (item == null)
+            {
+                bot!.LogError("UseDrone: tried to use null item");
+                mtxUseItem = false;
+                return;
+            }
+
+            // Refresh its current state:
+            item.Read(item.address, bot);
+
+            // If there’s none in the stack, bail:
+            if (item.quantity <= 0)
+            {
+                mtxUseItem = false;
+                return;
+            }
+
+            // Only deploy when we have at least one full‐drone’s charge:
+            // charge is a 0–1 “progress” across the entire stack,
+            // so threshold = 1.0 / quantity.
+            float threshold = 1f / item.quantity;
+            if (item.charge < threshold)
+            {
+                // Not enough built‐up charge yet
+                mtxUseItem = false;
+                return;
+            }
+
+            // Fire the hotkey like UseItem does:
+            bot!.memory.Write(item.id2, bot.memory.hotkey0itemID2);
+            bot!.memory.Write(item.id1, bot.memory.hotkey0itemID1);
+            await bot.SendKey('0');
+
+            // Re‐read so future calls see the updated charge/count
+            item.Read(item.address, bot);
+
+            mtxUseItem = false;
+            bot.Log($"Deployed drone: {item.name}");
+        }
         public async void UseFighterItem(Item? item)
         {
             if (mtxUseItem) return;
