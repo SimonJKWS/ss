@@ -181,31 +181,33 @@ namespace ssbot_6_cs
         {
             moved = false;
 
-            // Step 1: Identify the Engineer bot
-            BotInstance? engineerBot = Program.bots.FirstOrDefault(b => b.name == "Morphine");
 
-            if (engineerBot == null)
-            {
-                engineerBot = Program.bots.FirstOrDefault(b => b.botSettings.squadRole == AI_Assist.Role.FC);
-            }
-            // Step 2: Compute distances
-            float engineerDistance = Vector2.Distance(bot.playerEntity.position, engineerBot.playerEntity.position);
+                // Step 1: Identify the Engineer bot
+                BotInstance? engineerBot = Program.bots.FirstOrDefault(b => b.name == "Morphine");
 
-            // Step 3: Restrict movement if beyond allowed range
-            if (engineerDistance >= 2000f)
-            {
-                bot.LogAction("Too far from Engineer (>2000 units), moving closer.");
-                if (allowMovement)
+                if (engineerBot == null)
                 {
-                    bot.Autopilot(engineerBot.playerEntity.position);
-                    moved = true;
+                    engineerBot = Program.bots.FirstOrDefault(b => b.botSettings.squadRole == AI_Assist.Role.FC);
                 }
-                bot.Shoot(false);
-                return false; // Do not execute normal combat logic if too far
-            }
+                // Step 2: Compute distances
+                float engineerDistance = Vector2.Distance(bot.playerEntity.position, engineerBot.playerEntity.position);
 
-            // Step 4: Target selection logic
-            target = priorityTarget;
+                // Step 3: Restrict movement if beyond allowed range
+                if (engineerDistance >= 2000f & bot.ai is AI_Assist)
+                {
+                    bot.LogAction("Too far from Engineer (>2000 units), moving closer.");
+                    if (allowMovement)
+                    {
+                        bot.Autopilot(engineerBot.playerEntity.position);
+                        moved = true;
+                    }
+                    bot.Shoot(false);
+                    return false; // Do not execute normal combat logic if too far
+                }
+
+
+                // Step 4: Target selection logic
+                target = priorityTarget;
             if (target == null) GetPriorityTarget();
             if (target == null) GetTarget(maxTargetRange);
 
@@ -240,10 +242,10 @@ namespace ssbot_6_cs
             float engineerToTargetDist = Vector2.Distance(engineerBot.playerEntity.position, target.position);
 
             Weapon selectedWeapon = GetOptimalWeapon(gunnerToTargetDist) ?? GetHighestDpsWeapon();
-            float maxAllowedDistance = 2000f + selectedWeapon.range; // Allowable range to engage target
+            float maxAllowedDistance = 10000f + selectedWeapon.range; // Allowable range to engage target
 
             // Step 6: Check if the target is too far away
-            if (engineerToTargetDist > maxAllowedDistance)
+            if (engineerToTargetDist > maxAllowedDistance && bot.ai is AI_Assist)
             {
                 bot.LogAction($"Target too far from bot ({gunnerToTargetDist - selectedWeapon.range} units), repositioning.");
 
@@ -312,7 +314,23 @@ namespace ssbot_6_cs
                     else
                     {
                         if (allowMovement) bot.StopShip();
-                        if (allowRotation) bot.RotateTowards(ref target);
+                        if (allowRotation)
+                        {
+                            // compute to-target direction
+                            Vector2 toTarget = target.position - bot.playerEntity.position;
+                            toTarget.Normalize();            // instance Normalize() mutates toTarget :contentReference[oaicite:0]{index=0}
+
+                            // your ship’s forward vector
+                            Vector2 forward = bot.playerEntity.Forward();
+
+                            // dot < 0 means target is behind you
+                            float dot = Vector2.Dot(forward, toTarget);
+                            if (dot < 0f)
+                            {
+                                bot.RotateTowards(ref target);
+                                moved = true;
+                            }
+                        }
                     }
 
                     if (dist < w.range * 1.1f) bot.Shoot(true);
@@ -329,7 +347,7 @@ namespace ssbot_6_cs
             }
 
             // Step 8: Missile Logic
-            if (Program.time > launchMissileCooldown && target.shield > 100000)
+            if (Program.time > launchMissileCooldown && target.shield > 300000)
             {
                 launchMissileCooldown = Program.time + 1000;
                 if (!selectedTarget)

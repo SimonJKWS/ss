@@ -994,6 +994,13 @@ namespace ssbot_6_cs {
             SingleInputForm.Prompt(SingleInputForm.Mode.SetAssistApTarget);
         }
 
+        private void button30_Click(object sender, EventArgs e)
+        { // Disable Tractor
+            bool state = AI_Assist.disableTractor;
+            AI_Assist.disableTractor = !state;
+            disableTractorButton.BackColor = AI_Assist.disableTractor ? Color.DarkGreen : Color.FromArgb(80, 80, 80);
+        }
+
         private void button14_Click(object sender, EventArgs e)
         { // Dock
             lock (Program.bots)
@@ -1027,6 +1034,26 @@ namespace ssbot_6_cs {
         private void button16_Click(object sender, EventArgs e)
         { // Open alts
             SingleInputForm.Prompt(SingleInputForm.Mode.OpenAlts);
+        }
+
+        private void btnCheckSquadInvite_Click(object sender, EventArgs e)
+        {
+            lock (Program.bots)
+            {
+                foreach (var bot in Program.bots)
+                {
+                    // read the toggle
+                    bool invited = bot.memory.Read<byte>(bot.memory.squadInviteToggle.finalAddress) == 1;
+                    if (!invited)
+                    {
+                        bot.Log("Not invited");
+                        continue;
+                    }
+
+                    // if invited, hand off to a new BotInstance helper
+                    bot.HandleSquadInviteAsync();
+                }
+            }
         }
 
         private void button17_Click(object sender, EventArgs e)

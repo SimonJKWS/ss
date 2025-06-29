@@ -787,7 +787,9 @@ namespace ssbot_6_cs {
             if (dist > 1500)
             {
                 if (forwardDot > 0.9f
-                    && velocityDot > 0.99f)
+                    && velocityDot > 0.99f
+                    && ai is AI_Assist
+                    && AI_Assist.useWarpers)
                 {
                     var item = inventory.GetItem(Program.WarperDevices);
                     var item2 = inventory.GetItem(Program.WarperDevices2);
@@ -1363,7 +1365,7 @@ namespace ssbot_6_cs {
             var turningAddr = playerEntity.baseAddress + Memory.Offsets.entity_turning;
 
             baseAcceleration = memory.Read<double>(accelAddr);
-            baseTurning = memory.Read<double>(turningAddr);
+            baseTurning = memory.Read<double>(turningAddr);      
             hacksInitialized = true;
         }
 
@@ -1481,6 +1483,44 @@ namespace ssbot_6_cs {
         {
             // Check cooldown and condition
             return (DateTime.Now - lastTweakUseTime >= tweakCooldown);
+        }
+
+        public async Task HandleSquadInviteAsync()
+        {
+            // 1) Check for an invite
+            bool invited = memory.Read<byte>(memory.squadInviteToggle.finalAddress) == 1;
+            if (!invited)
+            {
+                Log("Not invited");
+                return;
+            }
+
+            // 2) read & parse out the inviter name
+            string inviteText = memory.ReadWString(memory.squadInviteHost.finalAddress);
+            string inviter = inviteText.Contains(" invites")
+                ? inviteText.Substring(0, inviteText.IndexOf(" invites", StringComparison.Ordinal))
+                : inviteText;
+
+            // 3) whitelist check
+            if (!new[] { "Torment", "starbot" }
+                    .Any(n => inviter.Equals(n, StringComparison.OrdinalIgnoreCase)))
+            {
+                Log($"Invite from '{inviter}' ignored.");
+                return;
+            }
+
+            // 4) give the UI a moment to draw
+            await Task.Delay(100);
+
+            var squadPos = memory.ReadGUIPos(memory.squadInvitePos);
+            if (squadPos == Vector2.zero)
+            {
+                return;
+            }
+            // 5) click the “Join” button at your measured offset (+35, +150)
+            await LeftClick(squadPos + new Vector2(35, 150));
+
+            Log($"Joined squad invite from {inviter}");
         }
 
         public void WarpThrough(Entity wormhole, bool slowDown = false) {

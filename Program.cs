@@ -2,6 +2,7 @@
 using System.Diagnostics;
 using System.Runtime.InteropServices;
 using System.Windows.Forms.VisualStyles;
+using System.Linq;
 
 namespace ssbot_6_cs {
     internal static class Program {
@@ -63,31 +64,40 @@ namespace ssbot_6_cs {
         public static readonly string[] MainWeapons = new string[] {
             "Advanced Red Photon Asteroid Drill", "Capital Armageddon Laser Core", "Capital Armageddon Laser Prototype", "Hermes Fire Starter"
         };
-        public static readonly string[] FighterNames = new string[] {
-            "Delquad Spawn", "Ayudhin Fighter",  "Nightfury Hatchling", "Pax Cosmologica Fighter",  "Kidd's Henchman",  "Hawk Hatchling", "Harrier Hatchling", "Zeus Chair", "Qokuji'qii", "Panther Kitten Fighter", "Cerberus Fighter", "Honey Striker", "Twisted Striker"
-        };
+        
         public static readonly string[] TorchNames = new string[] { "Radish Torch", "Twisted Torch", "Nectar Torch" };
         public static readonly string[] DPEAuraNames = new string[] { "Celestial Offensive Order", "Celestial Devastation Order","Commander's Elevation", "Commander's Enlightenment" };
         public static readonly string[] HealingWeapons = new string[] { "Anti-Transmographic Decombulator" };
-        public static readonly string[] TravelAuraNames = new string[] { "Capital Ship Traveling Field 6", "Capital Ship Traveling Field 7", "Capital Ship Traveling Field 8" };
-        public static readonly string[] FieldAmplifierNames = new string[] { "Amplified Field Amplification Device" };
+       
         public static readonly string[] ShellSpeedBoost = new string[] { "Matriarchal Blessing" };
-        public static readonly string[] GroupTranswarpNames = new string[] { "Blue Photon Armada Transwarp" };
-        public static readonly string[] SelfTranswarpNames = new string[] { "?" };
+        
         public static readonly string[] ShieldRegenTweakGenNames = new string[] { "Super Shield Service", "Shield Salvation Device", "Large Shield Battery" };
         public static readonly string[] AfterburnerTweakGenNames = new string[] { "Oilheart's Best Supersonic Afterburner" };
-        public static readonly string[] ElecTractors = new string[] { "Twisted Energizing Beam", "Zeus' Energizing Beam" };
+        
         public static readonly string[] Scoops = new string[] { "Twisted Vortex Scoop" };
         public static readonly string[] PullTractors = new string[] { "Flaming Snow Reign", "Blasphemous Fervor" };
-        public static readonly string[] MissileNames = new string[] { "Visphotakapad Ksaravis'ayu", "Ksaravis'ayu", "Large MIRV Rocket", "Large Paxian Missile", "Medium Paxian Missile", "Large Disintergrator Missile" };
-        public static readonly string[] MissileCrateNames = new string[] { "Visphotakapad Ksaravis'ayu Pod", "Ksaravis'ayu Pod", "Ammo Crate - Large MIRV Rocket", "Ammo Crate - Large Paxian Missile", "Ammo Crate - Medium Paxian Missile", "Ammo Crate - Large Disintergrator Missile" };
-        public static readonly string[] HPSDrones = new string[] { "Red Medic", "Twisted Extensive Charge Drone", "Samgrahaka Bhisajvar", "Celestial Siege Drone" };
+
+        // Engi
+        public static readonly string[] HPSDrones = new string[] { "Red Medic", "Twisted Extensive Charge Drone", "Samgrahaka Bhisajvar", "Celestial Siege Drone" };       
+        public static readonly string[] ElecTractors = new string[] { "Twisted Energizing Beam", "Zeus' Energizing Beam" };
+
+        // Ranger
         public static readonly string[] RangerDevice = new string[] { "Ranger Quick Scope" };
 
         // GUNNER
         public static readonly string[] GunnerDB = new string[] { "Gunner Targeting Computer" };
         public static readonly string[] GunnerTweaks = new string[] { "Fallen Shelling Focus", "Ruined Shujaa Cannon" };
 
+        // FC
+        public static readonly string[] TravelAuraNames = new string[] { "Capital Ship Traveling Field 6", "Capital Ship Traveling Field 7", "Capital Ship Traveling Field 8" };
+        public static readonly string[] FieldAmplifierNames = new string[] { "Amplified Field Amplification Device" };
+        public static readonly string[] GroupTranswarpNames = new string[] { "Blue Photon Armada Transwarp" };
+        public static readonly string[] SelfTranswarpNames = new string[] { "?" };
+        public static readonly string[] MissileNames = new string[] { "Red Piercing Missile", "Visphotakapad Ksaravis'ayu", "Ksaravis'ayu", "Large MIRV Rocket", "Large Paxian Missile", "Medium Paxian Missile", "Large Disintergrator Missile" };
+        public static readonly string[] MissileCrateNames = new string[] { "Ammo Crate - Red Piercing Missile", "Visphotakapad Ksaravis'ayu Pod", "Ksaravis'ayu Pod", "Ammo Crate - Large MIRV Rocket", "Ammo Crate - Large Paxian Missile", "Ammo Crate - Medium Paxian Missile", "Ammo Crate - Large Disintergrator Missile" };
+        public static readonly string[] FighterNames = new string[] {
+            "Korbolko the Barbarous", "Delquad Spawn", "Ayudhin Fighter",  "Nightfury Hatchling", "Pax Cosmologica Fighter",  "Kidd's Henchman",  "Hawk Hatchling", "Harrier Hatchling", "Zeus Chair", "Qokuji'qii", "Panther Kitten Fighter", "Cerberus Fighter", "Honey Striker", "Twisted Striker"
+        };
         //SD
         public static readonly string[] SDTracker = new string[] { "Speed Demon Target Tracker" };
         public static readonly string[] SDTweak = new string[] { "Fallen Shelling Focus" };
@@ -160,6 +170,27 @@ namespace ssbot_6_cs {
             "Lycia"
         };
 
+        public class Account
+        {
+            public string Username { get; set; }
+            public string Character { get; set; }
+            public int Index { get; set; }   // 1–5
+        }
+        public static List<Account> Accounts = new List<Account>
+{
+    new Account { Username = "panzer50",  Character = "Curse", Index = 3 },
+    new Account { Username = "DeformedStar12",  Character = "Torment", Index = 1 },
+    new Account { Username = "DeformedStar11",  Character = "Sedative", Index = 1 },
+    new Account { Username = "itootall",  Character = "Methadone", Index = 1 },
+    new Account { Username = "The White Wizard11",  Character = "Ion Cannon", Index = 1 },
+    new Account { Username = "manunited",  Character = "Paracetamol", Index = 1 },
+    new Account { Username = "third account",  Character = "Ice Lake", Index = 1 },
+    new Account { Username = "AC1504",  Character = "Anaesthetic", Index = 1 },
+    new Account { Username = "thyra",  Character = "Morphine", Index = 3 },
+    new Account { Username = "ramuthra",  Character = "Suicidal Sid", Index = 1 },
+    new Account { Username = "ohm",  Character = "GeorgOhm", Index = 1 },
+    // …add one entry per alt
+};
         public static List<string> forbiddenSystems = new();
         public static List<string> bossSystems = new();
         #endregion

@@ -27,6 +27,7 @@ namespace ssbot_6_cs
         private Button LoadSettingsButton;
         private Button PauseAllButton;
         private Button ClearConsoleButton;
+        private System.Windows.Forms.Button btnCheckSquadInvite;
         private Button UnexploredGalsButton;
         private Button ResetProspectCooldownsButton;
         private Button ProsectableGalsButton;
@@ -58,6 +59,7 @@ namespace ssbot_6_cs
         private Button ReturnAndPauseButton;
         private Button OpenFolderButton;
         private Button QuickSetFCBotButton;
+        private Button disableTractorButton;
 
 
 
@@ -70,8 +72,6 @@ namespace ssbot_6_cs
         private Button btnCommandUnsetPriorityTarget;
         private Button btnCommandUnsetForcedGalaxy;
         private Button btnCommandRoleBasedFormation;
-        private Button btnCommandF9;
-        private Button btnCommandStopShipsInSameGalAsLeader;
         private Button btnCommandGetToLeadersGal;
         private Button btnCommandSetLeader;
 
@@ -144,6 +144,7 @@ namespace ssbot_6_cs
             UnexploredGalsButton = new Button();
             AllowLootingButton = new Button();
             ResetProspectCooldownsButton = new Button();
+            btnCheckSquadInvite = new Button();
             FireAtWillButton = new Button();
             ProsectableGalsButton = new Button();
             AllowCombatMovementButton = new Button();
@@ -164,13 +165,12 @@ namespace ssbot_6_cs
             btnCommandUnsetPriorityTarget = new Button();
             btnCommandUnsetForcedGalaxy = new Button();
             btnCommandRoleBasedFormation = new Button();
-            btnCommandF9 = new Button();
-            btnCommandStopShipsInSameGalAsLeader = new Button();
             btnCommandGetToLeadersGal = new Button();
             btnCommandSetLeader = new Button();
             OpenCommandsButton = new Button();
             ThemeSwitchButton = new Button();
             UseWarpersButton = new Button();
+            disableTractorButton = new Button();
             AllowSDCombatMovementButton = new Button();
             ConsoleLabel = new Label();
             botStatusPanel = new Panel();
@@ -312,7 +312,7 @@ namespace ssbot_6_cs
             QuickSetFCBotButton.BackColor = Color.FromArgb(70, 70, 70);
             QuickSetFCBotButton.FlatStyle = FlatStyle.Flat;
             QuickSetFCBotButton.ForeColor = Color.White;
-            QuickSetFCBotButton.Location = new Point(821, 541);
+            QuickSetFCBotButton.Location = new Point(1068, 577);
             QuickSetFCBotButton.Name = "QuickSetFCBotButton";
             QuickSetFCBotButton.Size = new Size(99, 30);
             QuickSetFCBotButton.TabIndex = 8;
@@ -462,7 +462,7 @@ namespace ssbot_6_cs
             QuickSetCombatAIButton.BackColor = Color.FromArgb(70, 70, 70);
             QuickSetCombatAIButton.FlatStyle = FlatStyle.Flat;
             QuickSetCombatAIButton.ForeColor = Color.White;
-            QuickSetCombatAIButton.Location = new Point(1035, 541);
+            QuickSetCombatAIButton.Location = new Point(1062, 541);
             QuickSetCombatAIButton.Name = "QuickSetCombatAIButton";
             QuickSetCombatAIButton.Size = new Size(136, 30);
             QuickSetCombatAIButton.TabIndex = 7;
@@ -476,7 +476,7 @@ namespace ssbot_6_cs
             QuickSetAssistButton.BackColor = Color.FromArgb(70, 70, 70);
             QuickSetAssistButton.FlatStyle = FlatStyle.Flat;
             QuickSetAssistButton.ForeColor = Color.White;
-            QuickSetAssistButton.Location = new Point(930, 541);
+            QuickSetAssistButton.Location = new Point(957, 541);
             QuickSetAssistButton.Name = "QuickSetAssistButton";
             QuickSetAssistButton.Size = new Size(99, 30);
             QuickSetAssistButton.TabIndex = 6;
@@ -504,7 +504,7 @@ namespace ssbot_6_cs
             AllowLootingButton.BackColor = Color.FromArgb(70, 70, 70);
             AllowLootingButton.FlatStyle = FlatStyle.Flat;
             AllowLootingButton.ForeColor = Color.White;
-            AllowLootingButton.Location = new Point(195, 399);
+            AllowLootingButton.Location = new Point(10, 399);
             AllowLootingButton.Name = "AllowLootingButton";
             AllowLootingButton.Size = new Size(150, 25);
             AllowLootingButton.TabIndex = 26;
@@ -527,12 +527,26 @@ namespace ssbot_6_cs
             ResetProspectCooldownsButton.UseVisualStyleBackColor = false;
             ResetProspectCooldownsButton.Click += button6_resetProspectingCooldowns_Click;
             // 
+            // btnCheckSquadInvite
+            // 
+            btnCheckSquadInvite.BackColor = Color.FromArgb(70, 70, 70);
+            btnCheckSquadInvite.FlatStyle = FlatStyle.Flat;
+            btnCheckSquadInvite.ForeColor = Color.White;
+            btnCheckSquadInvite.Location = new Point(256, 398);
+            btnCheckSquadInvite.Name = "btnCheckSquadInvite";
+            btnCheckSquadInvite.Size = new Size(100, 25);
+            btnCheckSquadInvite.TabIndex = 18;
+            btnCheckSquadInvite.Text = "Join Squad";
+            toolTip.SetToolTip(btnCheckSquadInvite, "Check squad invite status");
+            btnCheckSquadInvite.UseVisualStyleBackColor = false;
+            btnCheckSquadInvite.Click += btnCheckSquadInvite_Click;
+            // 
             // FireAtWillButton
             // 
             FireAtWillButton.BackColor = Color.FromArgb(70, 70, 70);
             FireAtWillButton.FlatStyle = FlatStyle.Flat;
             FireAtWillButton.ForeColor = Color.White;
-            FireAtWillButton.Location = new Point(195, 193);
+            FireAtWillButton.Location = new Point(204, 399);
             FireAtWillButton.Name = "FireAtWillButton";
             FireAtWillButton.Size = new Size(150, 25);
             FireAtWillButton.TabIndex = 25;
@@ -560,9 +574,9 @@ namespace ssbot_6_cs
             AllowCombatMovementButton.BackColor = Color.FromArgb(80, 80, 80);
             AllowCombatMovementButton.FlatStyle = FlatStyle.Flat;
             AllowCombatMovementButton.ForeColor = Color.White;
-            AllowCombatMovementButton.Location = new Point(195, 297);
+            AllowCombatMovementButton.Location = new Point(204, 322);
             AllowCombatMovementButton.Name = "AllowCombatMovementButton";
-            AllowCombatMovementButton.Size = new Size(150, 30);
+            AllowCombatMovementButton.Size = new Size(150, 23);
             AllowCombatMovementButton.TabIndex = 24;
             AllowCombatMovementButton.Text = "Combat Movement";
             toolTip.SetToolTip(AllowCombatMovementButton, "Toggle combat movement");
@@ -574,7 +588,7 @@ namespace ssbot_6_cs
             AutobrakeButton.BackColor = Color.FromArgb(70, 70, 70);
             AutobrakeButton.FlatStyle = FlatStyle.Flat;
             AutobrakeButton.ForeColor = Color.White;
-            AutobrakeButton.Location = new Point(195, 224);
+            AutobrakeButton.Location = new Point(204, 461);
             AutobrakeButton.Name = "AutobrakeButton";
             AutobrakeButton.Size = new Size(150, 25);
             AutobrakeButton.TabIndex = 20;
@@ -588,7 +602,7 @@ namespace ssbot_6_cs
             AutoPilotAllButton.BackColor = Color.FromArgb(70, 70, 70);
             AutoPilotAllButton.FlatStyle = FlatStyle.Flat;
             AutoPilotAllButton.ForeColor = Color.White;
-            AutoPilotAllButton.Location = new Point(195, 461);
+            AutoPilotAllButton.Location = new Point(10, 461);
             AutoPilotAllButton.Name = "AutoPilotAllButton";
             AutoPilotAllButton.Size = new Size(150, 25);
             AutoPilotAllButton.TabIndex = 16;
@@ -602,9 +616,9 @@ namespace ssbot_6_cs
             UndockButton.BackColor = Color.FromArgb(70, 70, 70);
             UndockButton.FlatStyle = FlatStyle.Flat;
             UndockButton.ForeColor = Color.White;
-            UndockButton.Location = new Point(270, 430);
+            UndockButton.Location = new Point(91, 430);
             UndockButton.Name = "UndockButton";
-            UndockButton.Size = new Size(75, 25);
+            UndockButton.Size = new Size(69, 25);
             UndockButton.TabIndex = 18;
             UndockButton.Text = "Undock";
             toolTip.SetToolTip(UndockButton, "Undock the ship");
@@ -616,7 +630,7 @@ namespace ssbot_6_cs
             DockButton.BackColor = Color.FromArgb(70, 70, 70);
             DockButton.FlatStyle = FlatStyle.Flat;
             DockButton.ForeColor = Color.White;
-            DockButton.Location = new Point(195, 430);
+            DockButton.Location = new Point(10, 430);
             DockButton.Name = "DockButton";
             DockButton.Size = new Size(75, 25);
             DockButton.TabIndex = 17;
@@ -630,7 +644,7 @@ namespace ssbot_6_cs
             btnToggleFCAmplifier.BackColor = Color.FromArgb(70, 70, 70);
             btnToggleFCAmplifier.FlatStyle = FlatStyle.Flat;
             btnToggleFCAmplifier.ForeColor = Color.White;
-            btnToggleFCAmplifier.Location = new Point(195, 366);
+            btnToggleFCAmplifier.Location = new Point(204, 351);
             btnToggleFCAmplifier.Name = "btnToggleFCAmplifier";
             btnToggleFCAmplifier.Size = new Size(150, 25);
             btnToggleFCAmplifier.TabIndex = 1;
@@ -644,7 +658,7 @@ namespace ssbot_6_cs
             btnDeployMode.BackColor = Color.FromArgb(70, 70, 70);
             btnDeployMode.FlatStyle = FlatStyle.Flat;
             btnDeployMode.ForeColor = Color.White;
-            btnDeployMode.Location = new Point(195, 15);
+            btnDeployMode.Location = new Point(204, 10);
             btnDeployMode.Name = "btnDeployMode";
             btnDeployMode.Size = new Size(150, 30);
             btnDeployMode.TabIndex = 2;
@@ -652,14 +666,13 @@ namespace ssbot_6_cs
             toolTip.SetToolTip(btnDeployMode, "Toggle deploy mode");
             btnDeployMode.UseVisualStyleBackColor = false;
             btnDeployMode.Click += btnDeployMode_Click;
-
             // 
             // btnRetrieveMode
             // 
             btnRetrieveMode.BackColor = Color.FromArgb(70, 70, 70);
             btnRetrieveMode.FlatStyle = FlatStyle.Flat;
             btnRetrieveMode.ForeColor = Color.White;
-            btnRetrieveMode.Location = new Point(195, 55);
+            btnRetrieveMode.Location = new Point(204, 50);
             btnRetrieveMode.Name = "btnRetrieveMode";
             btnRetrieveMode.Size = new Size(150, 30);
             btnRetrieveMode.TabIndex = 3;
@@ -673,7 +686,7 @@ namespace ssbot_6_cs
             btnEnableTravelAura.BackColor = Color.FromArgb(70, 70, 70);
             btnEnableTravelAura.FlatStyle = FlatStyle.Flat;
             btnEnableTravelAura.ForeColor = Color.White;
-            btnEnableTravelAura.Location = new Point(195, 135);
+            btnEnableTravelAura.Location = new Point(204, 270);
             btnEnableTravelAura.Name = "btnEnableTravelAura";
             btnEnableTravelAura.Size = new Size(150, 30);
             btnEnableTravelAura.TabIndex = 4;
@@ -687,9 +700,9 @@ namespace ssbot_6_cs
             btnCombatAuras.BackColor = Color.FromArgb(70, 70, 70);
             btnCombatAuras.FlatStyle = FlatStyle.Flat;
             btnCombatAuras.ForeColor = Color.White;
-            btnCombatAuras.Location = new Point(195, 95);
+            btnCombatAuras.Location = new Point(204, 239);
             btnCombatAuras.Name = "btnCombatAuras";
-            btnCombatAuras.Size = new Size(150, 30);
+            btnCombatAuras.Size = new Size(150, 25);
             btnCombatAuras.TabIndex = 5;
             btnCombatAuras.Text = "Combat Auras";
             toolTip.SetToolTip(btnCombatAuras, "Activate combat auras");
@@ -799,7 +812,7 @@ namespace ssbot_6_cs
             btnCommandRoleBasedFormation.BackColor = Color.FromArgb(70, 70, 70);
             btnCommandRoleBasedFormation.FlatStyle = FlatStyle.Flat;
             btnCommandRoleBasedFormation.ForeColor = Color.White;
-            btnCommandRoleBasedFormation.Location = new Point(10, 290);
+            btnCommandRoleBasedFormation.Location = new Point(10, 286);
             btnCommandRoleBasedFormation.Name = "btnCommandRoleBasedFormation";
             btnCommandRoleBasedFormation.Size = new Size(150, 30);
             btnCommandRoleBasedFormation.TabIndex = 7;
@@ -808,40 +821,12 @@ namespace ssbot_6_cs
             btnCommandRoleBasedFormation.UseVisualStyleBackColor = false;
             btnCommandRoleBasedFormation.Click += btnCommandRoleBasedFormation_Click;
             // 
-            // btnCommandF9
-            // 
-            btnCommandF9.BackColor = Color.FromArgb(70, 70, 70);
-            btnCommandF9.FlatStyle = FlatStyle.Flat;
-            btnCommandF9.ForeColor = Color.White;
-            btnCommandF9.Location = new Point(10, 330);
-            btnCommandF9.Name = "btnCommandF9";
-            btnCommandF9.Size = new Size(150, 30);
-            btnCommandF9.TabIndex = 8;
-            btnCommandF9.Text = "F9 Command";
-            toolTip.SetToolTip(btnCommandF9, "Execute F9 command");
-            btnCommandF9.UseVisualStyleBackColor = false;
-            btnCommandF9.Click += btnCommandF9_Click;
-            // 
-            // btnCommandStopShipsInSameGalAsLeader
-            // 
-            btnCommandStopShipsInSameGalAsLeader.BackColor = Color.FromArgb(70, 70, 70);
-            btnCommandStopShipsInSameGalAsLeader.FlatStyle = FlatStyle.Flat;
-            btnCommandStopShipsInSameGalAsLeader.ForeColor = Color.White;
-            btnCommandStopShipsInSameGalAsLeader.Location = new Point(10, 370);
-            btnCommandStopShipsInSameGalAsLeader.Name = "btnCommandStopShipsInSameGalAsLeader";
-            btnCommandStopShipsInSameGalAsLeader.Size = new Size(150, 30);
-            btnCommandStopShipsInSameGalAsLeader.TabIndex = 9;
-            btnCommandStopShipsInSameGalAsLeader.Text = "Stop Ships in Leader's Gal";
-            toolTip.SetToolTip(btnCommandStopShipsInSameGalAsLeader, "Stop ships in the leader's galaxy");
-            btnCommandStopShipsInSameGalAsLeader.UseVisualStyleBackColor = false;
-            btnCommandStopShipsInSameGalAsLeader.Click += btnCommandStopShipsInSameGalAsLeader_Click;
-            // 
             // btnCommandGetToLeadersGal
             // 
             btnCommandGetToLeadersGal.BackColor = Color.FromArgb(70, 70, 70);
             btnCommandGetToLeadersGal.FlatStyle = FlatStyle.Flat;
             btnCommandGetToLeadersGal.ForeColor = Color.White;
-            btnCommandGetToLeadersGal.Location = new Point(10, 410);
+            btnCommandGetToLeadersGal.Location = new Point(10, 322);
             btnCommandGetToLeadersGal.Name = "btnCommandGetToLeadersGal";
             btnCommandGetToLeadersGal.Size = new Size(150, 30);
             btnCommandGetToLeadersGal.TabIndex = 10;
@@ -855,9 +840,9 @@ namespace ssbot_6_cs
             btnCommandSetLeader.BackColor = Color.FromArgb(70, 70, 70);
             btnCommandSetLeader.FlatStyle = FlatStyle.Flat;
             btnCommandSetLeader.ForeColor = Color.White;
-            btnCommandSetLeader.Location = new Point(10, 450);
+            btnCommandSetLeader.Location = new Point(1204, 541);
             btnCommandSetLeader.Name = "btnCommandSetLeader";
-            btnCommandSetLeader.Size = new Size(150, 30);
+            btnCommandSetLeader.Size = new Size(92, 30);
             btnCommandSetLeader.TabIndex = 11;
             btnCommandSetLeader.Text = "Set Leader";
             toolTip.SetToolTip(btnCommandSetLeader, "Assign a leader bot");
@@ -869,7 +854,7 @@ namespace ssbot_6_cs
             OpenCommandsButton.BackColor = Color.FromArgb(70, 70, 70);
             OpenCommandsButton.FlatStyle = FlatStyle.Flat;
             OpenCommandsButton.ForeColor = Color.White;
-            OpenCommandsButton.Location = new Point(1177, 541);
+            OpenCommandsButton.Location = new Point(1173, 577);
             OpenCommandsButton.Name = "OpenCommandsButton";
             OpenCommandsButton.Size = new Size(123, 30);
             OpenCommandsButton.TabIndex = 5;
@@ -897,7 +882,7 @@ namespace ssbot_6_cs
             UseWarpersButton.BackColor = Color.FromArgb(70, 70, 70);
             UseWarpersButton.FlatStyle = FlatStyle.Flat;
             UseWarpersButton.ForeColor = Color.White;
-            UseWarpersButton.Location = new Point(195, 333);
+            UseWarpersButton.Location = new Point(10, 368);
             UseWarpersButton.Name = "UseWarpersButton";
             UseWarpersButton.Size = new Size(150, 25);
             UseWarpersButton.TabIndex = 33;
@@ -906,12 +891,26 @@ namespace ssbot_6_cs
             UseWarpersButton.UseVisualStyleBackColor = false;
             UseWarpersButton.Click += UseWarperButton_Click;
             // 
+            // disableTractorButton
+            // 
+            disableTractorButton.BackColor = Color.FromArgb(70, 70, 70);
+            disableTractorButton.FlatStyle = FlatStyle.Flat;
+            disableTractorButton.ForeColor = Color.White;
+            disableTractorButton.Location = new Point(204, 86);
+            disableTractorButton.Name = "disableTractorButton";
+            disableTractorButton.Size = new Size(150, 25);
+            disableTractorButton.TabIndex = 36;
+            disableTractorButton.Text = "Disable Tractors";
+            toolTip.SetToolTip(disableTractorButton, "Disable Tractor Beams");
+            disableTractorButton.UseVisualStyleBackColor = false;
+            disableTractorButton.Click += button30_Click;
+            // 
             // AllowSDCombatMovementButton
             // 
             AllowSDCombatMovementButton.BackColor = Color.FromArgb(80, 80, 80);
             AllowSDCombatMovementButton.FlatStyle = FlatStyle.Flat;
             AllowSDCombatMovementButton.ForeColor = Color.White;
-            AllowSDCombatMovementButton.Location = new Point(195, 268);
+            AllowSDCombatMovementButton.Location = new Point(204, 430);
             AllowSDCombatMovementButton.Name = "AllowSDCombatMovementButton";
             AllowSDCombatMovementButton.Size = new Size(150, 23);
             AllowSDCombatMovementButton.TabIndex = 35;
@@ -958,6 +957,7 @@ namespace ssbot_6_cs
             MainTabPanel.Controls.Add(StopShipsButton);
             MainTabPanel.Controls.Add(CloseAltsButton);
             MainTabPanel.Controls.Add(CreateBotInstance);
+            MainTabPanel.Controls.Add(btnCheckSquadInvite);
             MainTabPanel.Controls.Add(OpenAltsButton);
             MainTabPanel.Controls.Add(RemoveAllBotInstancesButton);
             MainTabPanel.Controls.Add(SetAIAllButton);
@@ -1043,16 +1043,14 @@ namespace ssbot_6_cs
             CommandsTabPanel.Controls.Add(btnCommandUnsetPriorityTarget);
             CommandsTabPanel.Controls.Add(btnCommandUnsetForcedGalaxy);
             CommandsTabPanel.Controls.Add(btnCommandRoleBasedFormation);
-            CommandsTabPanel.Controls.Add(btnCommandF9);
-            CommandsTabPanel.Controls.Add(btnCommandStopShipsInSameGalAsLeader);
             CommandsTabPanel.Controls.Add(btnCommandGetToLeadersGal);
-            CommandsTabPanel.Controls.Add(btnCommandSetLeader);
             CommandsTabPanel.Controls.Add(FireAtWillButton);
             CommandsTabPanel.Controls.Add(AutobrakeButton);
             CommandsTabPanel.Controls.Add(AutoPilotAllButton);
             CommandsTabPanel.Controls.Add(UndockButton);
             CommandsTabPanel.Controls.Add(DockButton);
             CommandsTabPanel.Controls.Add(AllowCombatMovementButton);
+            CommandsTabPanel.Controls.Add(disableTractorButton);
             CommandsTabPanel.Controls.Add(AllowSDCombatMovementButton);
             CommandsTabPanel.Controls.Add(AllowLootingButton);
             CommandsTabPanel.Controls.Add(btnToggleFCAmplifier);
@@ -1144,6 +1142,7 @@ namespace ssbot_6_cs
             Controls.Add(tabControlUI);
             Controls.Add(botStatusPanel);
             Controls.Add(QuickSetCombatAIButton);
+            Controls.Add(btnCommandSetLeader);
             Font = new Font("Segoe UI", 9F, FontStyle.Regular, GraphicsUnit.Point);
             ForeColor = Color.White;
             MaximumSize = new Size(87500, 75000);

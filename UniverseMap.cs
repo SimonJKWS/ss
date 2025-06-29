@@ -271,11 +271,39 @@ namespace ssbot_6_cs {
                     ret = gal;
                     return false;
                 }
-                foreach(var wh in gal.wormholeNames) {
-                    if(wh.StartsWith("Proto Wormhole")) {
-                        var galName = GetGalaxyByNameInternal(wh.Substring(15));
-                        if(galName != null) {
-                            if(IsViableForExploration(galName, forBot, exclude)) {
+                foreach(var wh in gal.wormholeNames)
+                {
+                    if (wh.StartsWith("Hot Proto Wormhole"))
+                    {
+                        var galName = GetGalaxyByNameInternal(wh.Substring(19));
+                        if (galName != null)
+                        {
+                            if (IsViableForExploration(galName, forBot, exclude))
+                            {
+                                ret = galName;
+                                return false;
+                            }
+                        }
+                    }
+                    if (wh.StartsWith("Cold Proto Wormhole"))
+                    {
+                        var galName = GetGalaxyByNameInternal(wh.Substring(20));
+                        if (galName != null)
+                        {
+                            if (IsViableForExploration(galName, forBot, exclude))
+                            {
+                                ret = galName;
+                                return false;
+                            }
+                        }
+                    }
+                    if (wh.StartsWith("Warm Proto Wormhole"))
+                    {
+                        var galName = GetGalaxyByNameInternal(wh.Substring(20));
+                        if (galName != null)
+                        {
+                            if (IsViableForExploration(galName, forBot, exclude))
+                            {
                                 ret = galName;
                                 return false;
                             }
@@ -897,7 +925,7 @@ namespace ssbot_6_cs {
                         newGalaxy.name = galaxyName;
                         newGalaxy.isDungeon = IsDungeon(wormhole);
                         newGalaxy.layer = rootGalaxy.layer;
-                        newGalaxy.isProto = wormhole.StartsWith("Proto Wormhole");
+                        newGalaxy.isProto = (wormhole.StartsWith("Hot Proto Wormhole") || wormhole.StartsWith("Warm Proto Wormhole") || wormhole.StartsWith("Cold Proto Wormhole"));
                         //newGalaxy.wormholes.Add("Gate to " + system.name);
 
                         Program.Log("UniverseMap: New galaxy added from wormhole: " + newGalaxy.name);
@@ -927,11 +955,21 @@ namespace ssbot_6_cs {
             }
             return false;
         }
-        public static string GetGalaxyNameFromWormhole(string wormholeName) {
-            if(wormholeName.Contains("Proto Wormhole to")) {
-                return wormholeName.Substring(18);
+        public static string GetGalaxyNameFromWormhole(string wormholeName)
+        {
+            if (wormholeName.Contains("Cold Proto Wormhole to "))
+            {
+                return wormholeName.Substring(24);
             }
-            if(wormholeName.Contains("Gate to ")) {
+            if (wormholeName.Contains("Hot Proto Wormhole to "))
+            {
+                return wormholeName.Substring(23);
+            }
+            if (wormholeName.Contains("Warm Proto Wormhole to "))
+            {
+                return wormholeName.Substring(24);
+            }
+            if (wormholeName.Contains("Gate to ")) {
                 return wormholeName.Substring(8);
             }
             if(wormholeName.Contains("Wormhole to ")) {

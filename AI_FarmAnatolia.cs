@@ -399,7 +399,7 @@ internal class AI_FarmAnatolia : AI
         string Crests = "Cache of Anatolian Crests";
         var CurCrests = bot.inventory.GetItem(Crests);
 
-        if (CurCrests != null && CurCrests.quantity > 500)
+        if (CurCrests != null && CurCrests.quantity > 1000)
         {
             var p = bot.currentLocation;
             string AIBaseGal = "Pisidia";

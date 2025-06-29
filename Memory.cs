@@ -90,7 +90,9 @@ namespace ssbot_6_cs {
         public MemoryAddress undockButtonPos = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x4, 0xC, 0x8, 0xC, 0x2C, 0x38 }, 0x0);
         public MemoryAddress characterSelection = new(GUI_BASE, new List<int> { 0x40, 0x8, 0x59C, 0xC, 0x18, 0xC }, 0x0);
 
-
+        public MemoryAddress squadInviteHost = new(GUI_BASE, new List<int> { 0x40, 0x8, 0x5A0, 0xC, 0x10, 0x0 }, 0x9C);
+        public MemoryAddress squadInviteToggle = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x1C, 0xC, 0x4, 0x98 }, 0x0);
+        public MemoryAddress squadInvitePos = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x1C, 0xC, 0x4, 0x38 }, 0x0);
         public MemoryAddress inventoryToggle = new(INVENTORY_WINDOW_BASE, new List<int> { 0x48, 0x0, 0x8, 0xC, 0x98 }, 0x0);
         public MemoryAddress stationTradeToggle = new(GUI_BASE, new List<int> { 0x38, 0x4, 0x4, 0x4, 0x20, 0x98 }, 0x0);
         public MemoryAddress itemOptionsToggle = new(GUI_BASE, new List<int> { 0x38, 0x20, 0xC, 0x20, 0xC, 0x10, 0x98 }, 0x0);
@@ -111,6 +113,9 @@ namespace ssbot_6_cs {
         public MemoryAddress characterSelectionWindow = new(GUI_BASE, new List<int> { 0x40, 0x8, 0x14, 0x18 }, 0x0);
         public MemoryAddress blackBoxStaticText = new(GUI_BASE, new List<int> { 0xC, 0xC, 0xC, 0x30, 0xC, 0x14 }, 0x0);
         public MemoryAddress GUIMaxSpeed = new(GUI_BASE, new List<int> { 0x38, 0x4, 0x20, 0xC, 0x2C, 0x9C }, 0x0);
+
+        // Misc
+        public MemoryAddress CameraUnlock = new(0x7A3004, 0x0); // Camera Unlock in CE
 
 
         // REMEMBER ENTITY LIST
@@ -253,6 +258,10 @@ namespace ssbot_6_cs {
             stationShipWindowToggle.ResolveAddress(this);
             characterSelectionWindow.ResolveAddress(this);
             GUIMaxSpeed.ResolveAddress(this);
+            squadInviteHost.ResolveAddress(this);
+            squadInviteToggle.ResolveAddress(this);
+            squadInvitePos.ResolveAddress(this);
+            CameraUnlock.ResolveAddress(this);
 
         }
 

@@ -10,6 +10,7 @@ namespace ssbot_6_cs
         // ===== Settings
 
         public static bool autoBrake;
+        public static bool disableTractor;
         public static bool allowCombatMovement = false;
         public static bool allowSDCombatMovement = false;
         public static bool fireAtWill;
@@ -77,7 +78,7 @@ namespace ssbot_6_cs
             // 1) Low-energy guard
             if (me.energyPercent < 0.15f)
             {
-                bot.Log("Low energy—returning home");
+                //awbot.Log("Low energy—returning home");
                 var home = deployStartPos == default ? me.position : deployStartPos;
                 bot.Autopilot(home);
                 return;
@@ -514,7 +515,7 @@ namespace ssbot_6_cs
                         }
 
                         // Steal‐shield branch
-                        if (bot.shieldPercent < 0.40f)
+                        if (bot.shieldPercent < 0.70f)
                         {
                             // pick the nearest hostile in range
                             var stealTarget = bot.entityList.GetNearest(
@@ -565,8 +566,12 @@ namespace ssbot_6_cs
                             }
                             secondaryTarget = lowestShield;
                         }
-
                         if (primaryTarget != null
+                                 && player.shieldPercent < 0.2f)
+                        {
+                            bot.Shoot(false);
+                        }
+                        else if (primaryTarget != null
                             && primaryTarget.shieldPercent <= 0.7f
                             && primaryDistance < highestRangeWeapon.range)
                         {
@@ -633,7 +638,7 @@ namespace ssbot_6_cs
                     if (bot.playerEntity.isTractored)
                         LogAction("**ElecBeamOn**");
 
-                    if (elecTractor != null
+                    if (elecTractor != null && !disableTractor
                         && !string.IsNullOrEmpty(bot.botSettings.focusElec)
                         && (!elecTractor.isEquipped || !bot.playerEntity.isTractored))
                     {
@@ -663,6 +668,12 @@ namespace ssbot_6_cs
                             bot.Tractor(target);
                         else if (bot.playerEntity.isTractored)
                             bot.SendKey((char)Keys.G);  // cancel beam
+                    }
+
+                    if (disableTractor && bot.playerEntity.isTractored)
+                    {
+                        bot.SendKey((char)Keys.G);  // cancel beam
+                        LogAction("**ElecBeamOff**");
                     }
 
                     if (retrieveModeEnabled)

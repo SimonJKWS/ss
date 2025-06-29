@@ -142,5 +142,29 @@
   {
     "name": "Wormhole to Arm",
     "leadsTo": "DG Arm 3.1137"
+  },
+  {
+    "name": "Cold Proto Wormhole to Tarf B",
+    "leadsTo": "Sanchez"
+  },
+  {
+    "name": "Cold Proto Wormhole to Addled Mind",
+    "leadsTo": "Additional Pylons"
+  },
+  {
+    "name": "Warm Proto Wormhole to Dental Pain",
+    "leadsTo": "Freedom"
+  },
+  {
+    "name": "Rift to Twisted Minion Leader",
+    "leadsTo": "Determination of Prejudice"
+  },
+  {
+    "name": "Rift to Mechanical Hound",
+    "leadsTo": "The Platform of Prejudice"
+  },
+  {
+    "name": "Rift to Twisted Eyeballs",
+    "leadsTo": "Twisted Earth"
   }
 ]

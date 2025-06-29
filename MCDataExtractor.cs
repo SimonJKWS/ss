@@ -1,5 +1,6 @@
 ﻿using System.Globalization;
 using System.Text.RegularExpressions;
+using static ssbot_6_cs.MCDataExtractor.MCData;
 
 namespace ssbot_6_cs {
     internal static class MCDataExtractor {
@@ -11,6 +12,26 @@ namespace ssbot_6_cs {
             public string location { get; set; }
             public string shopName { get; set; }
             public long scrapValue { get; set; }
+
+            public enum TierEnum { Minor = 0, Basic, Std, Good, Exc, Sup }
+
+            public class TierPrice
+            {
+                public string BaseName { get; set; }
+                public TierEnum Tier { get; set; }
+                public long AvgBuy { get; set; }
+                public long AvgSell { get; set; }
+            }
+
+            public class UpgradeReport
+            {
+                public string BaseName { get; set; }
+                public TierEnum FromTier { get; set; }
+                public TierEnum ToTier { get; set; }
+                public long Cost { get; set; }
+                public long Revenue { get; set; }
+                public long Profit { get; set; }
+            }
 
             public override string ToString() {
                 return $"{jumps} | {priceStr} | price: {price} | amount: {amount} | {location} | {shopName}";
@@ -375,20 +396,139 @@ namespace ssbot_6_cs {
         }
 
         public static bool HasFinished => currentProgressIndex >= currentShopData.Count;
-        public static void GenerateOutputFiles() {
-            if(!Directory.Exists("MCDataExtractor")) {
+        public static void GenerateOutputFiles()
+        {
+            if (!Directory.Exists("MCDataExtractor"))
+            {
                 Directory.CreateDirectory("MCDataExtractor");
             }
             File.WriteAllText("MCDataExtractor\\_output_log.txt", outputLog);
 
             var exportString = "";
-            foreach(var item in currentShopData) {
-                if(item.itemName == null || item.itemName == "") continue;
+            foreach (var item in currentShopData)
+            {
+                if (item.itemName == null || item.itemName == "") continue;
                 exportString += item.GenerateExportString() + "\n";
             }
             File.WriteAllText("MCDataExtractor\\_output_changes.txt", updatedLog);
             File.WriteAllText("MCDataExtractor\\_output_export.txt", exportString);
             File.WriteAllText("MCDataExtractor\\_output_scrap_values.txt", scrapLog);
+            ComputeUpgradeProfits(currentShopData);
+        }
+        /// <summary>
+        /// For each base-item, compute profit = sell(SupTier) – 2×buy(prevTier),
+        /// and dump all adjacent-tier profits to upgrade_report.csv.
+        /// </summary>
+        /// <summary>
+        /// For each base-item whose name starts with Minor/Basic/Std/Good/Exc/Sup (with or without a trailing dot),
+        /// compute profit = sell(next tier) – 2×buy(current tier),
+        /// and dump all adjacent-tier profits to MCDataExtractor/upgrade_report.csv.
+        /// </summary>
+        /// <summary>
+        /// Compute adjacent‐tier profits, emit:
+        ///  • MCDataExtractor/upgrade_report.csv  ← all pairs
+        ///  • MCDataExtractor/sup_upgrade_report.csv ← only those where ToTier==Sup and Profit>0
+        /// </summary>
+        private static void ComputeUpgradeProfits(List<ShopData> shopDataItems)
+        {
+            // 1) Prep valid tier names
+            var validTiers = new HashSet<string>(
+                Enum.GetNames(typeof(TierEnum)),
+                StringComparer.OrdinalIgnoreCase
+            );
+
+            // 2) Build TierPrice list, sanitizing names and skipping invalid entries
+            var tierPrices = shopDataItems
+                .Select(item =>
+                {
+                    if (string.IsNullOrWhiteSpace(item.itemName))
+                        return null;
+
+                    // strip CR/LF, trim, split
+                    var cleanName = item.itemName
+                        .Replace("\r", "")
+                        .Replace("\n", "")
+                        .Trim();
+
+                    var parts = cleanName.Split(' ', StringSplitOptions.RemoveEmptyEntries);
+                    var rawTier = parts[0].TrimEnd('.', ' ');   // handle "Std.", "Sup.", "Exc."
+
+                    if (!validTiers.Contains(rawTier)) return null;
+                    if (!Enum.TryParse<TierEnum>(rawTier, true, out var tier)) return null;
+
+                    var baseName = string.Join(" ", parts.Skip(1)).Trim();
+
+                    return new TierPrice
+                    {
+                        BaseName = baseName,
+                        Tier = tier,
+                        AvgBuy = item.buyPrice,
+                        AvgSell = item.sellPrice
+                    };
+                })
+                .Where(tp => tp != null)
+                .ToList();
+
+            // 3) Compute all adjacent-tier profits
+            var reports = new List<UpgradeReport>();
+            foreach (var grp in tierPrices.GroupBy(tp => tp.BaseName))
+            {
+                var ordered = grp.OrderBy(tp => tp.Tier).ToList();
+                for (int i = 0; i < ordered.Count - 1; i++)
+                {
+                    var low = ordered[i];
+                    var high = ordered[i + 1];
+                    var cost = low.AvgBuy * 2;
+                    var revenue = high.AvgSell;
+                    var profit = revenue - cost;
+
+                    reports.Add(new UpgradeReport
+                    {
+                        BaseName = low.BaseName,
+                        FromTier = low.Tier,
+                        ToTier = high.Tier,
+                        Cost = cost,
+                        Revenue = revenue,
+                        Profit = profit
+                    });
+                }
+            }
+
+            // ensure output directory exists
+            var dir = "MCDataExtractor";
+            if (!Directory.Exists(dir))
+                Directory.CreateDirectory(dir);
+
+            //
+            // 4A) Write full adjacent-tier report
+            //
+            using (var full = new StreamWriter(Path.Combine(dir, "upgrade_report.csv")))
+            {
+                full.WriteLine("BaseName,FromTier,ToTier,Cost,Revenue,Profit");
+                foreach (var r in reports.OrderByDescending(r => r.Profit))
+                {
+                    var name = r.BaseName.Replace(",", " "); // avoid CSV issues
+                    full.WriteLine($"{name},{r.FromTier},{r.ToTier},{r.Cost},{r.Revenue},{r.Profit}");
+                }
+            }
+
+            //
+            // 4B) Write sup-only report (only profitable Sup upgrades)
+            //
+            var supOnly = reports
+                .Where(r => r.ToTier == TierEnum.Sup && r.Profit > 0)
+                .OrderByDescending(r => r.Profit)
+                .ToList();
+
+            using (var sup = new StreamWriter(Path.Combine(dir, "sup_upgrade_report.csv")))
+            {
+                sup.WriteLine("BaseName,FromTier,Cost,Revenue,Profit");
+                foreach (var r in supOnly)
+                {
+                    var name = r.BaseName.Replace(",", " ");
+                    sup.WriteLine($"{name},{r.FromTier},{r.Cost},{r.Revenue},{r.Profit}");
+                }
+            }
         }
     }
 }
