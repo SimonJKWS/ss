@@ -2510,7 +2510,80 @@
     "rootGalaxy": "Gunn's Star",
     "depth": 13,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Gunn's Star 13.1072",
+        "mobs": [
+          {
+            "name": "CedricTheSexin",
+            "ship": "Basteroid",
+            "level": 3760,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Gunn's Star 4.1072A",
+        "mobs": [
+          {
+            "name": "The Senior Notebooks",
+            "ship": "Diminutif",
+            "level": 3775,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Gunn's Star 3.1072A",
+        "mobs": [
+          {
+            "name": "Jump the Shark",
+            "ship": "Rat Rod",
+            "level": 3750,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Gunn's Star 2.1072A",
+        "mobs": [
+          {
+            "name": "FastDaveRhodes",
+            "ship": "Branding Claw",
+            "level": 3795,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Gunn's Star 1.1072A",
+        "mobs": [
+          {
+            "name": "Pengorban",
+            "ship": "Basteroid",
+            "level": 3760,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Gunn's Star 0.1072A",
+        "mobs": [
+          {
+            "name": "littleBitPanic",
+            "ship": "Flyswatter Locust",
+            "level": 3789,
+            "amount": 3
+          },
+          {
+            "name": "Bottom Feeder",
+            "ship": "Guisarme",
+            "level": 4520,
+            "amount": 1
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Cordwainer 6.1066",
@@ -2559,7 +2632,19 @@
     "rootGalaxy": "Earthforce Sanctuary Alpha",
     "depth": 3,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Earthforce Sanctuary Alpha 3.596",
+        "mobs": [
+          {
+            "name": "Battlesigh",
+            "ship": "Orc",
+            "level": 115,
+            "amount": 6
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Harlan 9.157",
@@ -3238,21 +3323,236 @@
     "rootGalaxy": "Ctesippus",
     "depth": 7,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Ctesippus 7.1083",
+        "mobs": [
+          {
+            "name": "one4priceof2",
+            "ship": "Blood Drop",
+            "level": 3520,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ctesippus 6.1083",
+        "mobs": [
+          {
+            "name": "Case_of_Mondays",
+            "ship": "Minute Force",
+            "level": 3531,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ctesippus 2.1083A",
+        "mobs": [
+          {
+            "name": "Phunka.zipped",
+            "ship": "Phunka.zipped Fighter Hull",
+            "level": 3564,
+            "amount": 14
+          },
+          {
+            "name": "unrequitedHATE",
+            "ship": "Phunka.zip",
+            "level": 3543,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ctesippus 1.1083A",
+        "mobs": [
+          {
+            "name": "Deep Fake Pirate",
+            "ship": "Redder Wattage",
+            "level": 3510,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ctesippus 0.1083A",
+        "mobs": [
+          {
+            "name": "Slartibartfast",
+            "ship": "Psionic Glare",
+            "level": 3526,
+            "amount": 5
+          },
+          {
+            "name": "Boomers Paradise",
+            "ship": "Bors",
+            "level": 5000,
+            "amount": 1
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Ctesippus 10.1120",
     "rootGalaxy": "Ctesippus",
     "depth": 10,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Ctesippus 10.1120",
+        "mobs": [
+          {
+            "name": "Roof Piece",
+            "ship": "Redder Wattage",
+            "level": 3537,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ctesippus 5.1120B",
+        "mobs": [
+          {
+            "name": "Chad Lord 9000",
+            "ship": "Psionic Glare",
+            "level": 3534,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ctesippus 4.1120B",
+        "mobs": [
+          {
+            "name": "bookie",
+            "ship": "Delquadrakimdan",
+            "level": 3520,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ctesippus 3.1120B",
+        "mobs": [
+          {
+            "name": "Mom said no",
+            "ship": "Obsidian Freighter",
+            "level": 3525,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ctesippus 2.1120B",
+        "mobs": [
+          {
+            "name": "Dracula's Dentist",
+            "ship": "Minute Force",
+            "level": 3543,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ctesippus 1.1120B",
+        "mobs": [
+          {
+            "name": "navy ciel",
+            "ship": "Psionic Glare",
+            "level": 3505,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ctesippus 0.1120B",
+        "mobs": [
+          {
+            "name": "Sunkist",
+            "ship": "Delquadrakimdan",
+            "level": 3534,
+            "amount": 6
+          },
+          {
+            "name": "USAIDboy",
+            "ship": "Jelly Mothership",
+            "level": 4000,
+            "amount": 1
+          },
+          {
+            "name": "Jelly Spawn",
+            "ship": "Jelly Spawn Fighter Hull",
+            "level": 4000,
+            "amount": 1
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Ctesippus 3.1141",
     "rootGalaxy": "Ctesippus",
     "depth": 3,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Ctesippus 3.1141",
+        "mobs": [
+          {
+            "name": "Your Friend",
+            "ship": "Acidrain",
+            "level": 3510,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ctesippus 2.1141",
+        "mobs": [
+          {
+            "name": "Yogeshzuara",
+            "ship": "Blood Drop",
+            "level": 3500,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ctesippus 1.1141",
+        "mobs": [
+          {
+            "name": "Phunka.zipped",
+            "ship": "Phunka.zipped Fighter Hull",
+            "level": 3550,
+            "amount": 12
+          },
+          {
+            "name": "sixandsixisnine",
+            "ship": "Phunka.zip",
+            "level": 3521,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ctesippus 0.1141",
+        "mobs": [
+          {
+            "name": "Kicker Problems",
+            "ship": "Hawk",
+            "level": 3510,
+            "amount": 3
+          },
+          {
+            "name": "GotMeABallerMan",
+            "ship": "Crystal Shard",
+            "level": 4554,
+            "amount": 1
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Rigil Kentaurus 11.180",
@@ -3371,7 +3671,19 @@
     "rootGalaxy": "Katun",
     "depth": 10,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Katun 10.1079",
+        "mobs": [
+          {
+            "name": "Naik Sepeda",
+            "ship": "Obsidian Freighter",
+            "level": 3519,
+            "amount": 4
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Algirdas 4.670",
@@ -3504,35 +3816,735 @@
     "rootGalaxy": "Bronte",
     "depth": 14,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Bronte 14.976",
+        "mobs": [
+          {
+            "name": "TangerineTangent",
+            "ship": "Psionic Glare",
+            "level": 3554,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Bronte 3.976C",
+        "mobs": [
+          {
+            "name": "journey is the end",
+            "ship": "Chromatic Equanimizer",
+            "level": 3510,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Bronte 2.976C",
+        "mobs": [
+          {
+            "name": "True Soul",
+            "ship": "Undomesticated Sahvitra",
+            "level": 3789,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Bronte 1.976C",
+        "mobs": [
+          {
+            "name": "Eat In Chicken",
+            "ship": "Flyswatter Locust",
+            "level": 3780,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Bronte 0.976C",
+        "mobs": [
+          {
+            "name": "CedricTheSexin",
+            "ship": "Psionic Glare",
+            "level": 3521,
+            "amount": 8
+          },
+          {
+            "name": "0xdeadbeef",
+            "ship": "Masala King",
+            "level": 4526,
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Bronte 9.976A",
+        "mobs": [
+          {
+            "name": "kopykaste",
+            "ship": "Psionic Glare",
+            "level": 3537,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Bronte 8.976A",
+        "mobs": [
+          {
+            "name": "bloviation",
+            "ship": "Weregoblin",
+            "level": 3788,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Bronte 4.976A",
+        "mobs": [
+          {
+            "name": "Rocky Bluffs",
+            "ship": "Branding Claw",
+            "level": 3760,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Bronte 3.976A",
+        "mobs": [
+          {
+            "name": "tries2cauterize",
+            "ship": "Hellquad",
+            "level": 3782,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Bronte 2.976A",
+        "mobs": [
+          {
+            "name": "sss.. ahhhh..",
+            "ship": "Weregoblin",
+            "level": 3778,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Bronte 1.976A",
+        "mobs": [
+          {
+            "name": "Can I please get a waffle",
+            "ship": "Zebu King",
+            "level": 3779,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Bronte 0.976A",
+        "mobs": [
+          {
+            "name": "shimmy center",
+            "ship": "Diminutif",
+            "level": 3775,
+            "amount": 3
+          },
+          {
+            "name": "Griddy Dance",
+            "ship": "Crystal Carcinizer",
+            "level": 5039,
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Bronte 2.976B",
+        "mobs": [
+          {
+            "name": "littleBitPanic",
+            "ship": "Target Genius",
+            "level": 3778,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Bronte 1.976B",
+        "mobs": [
+          {
+            "name": "starving hippo",
+            "ship": "Flyswatter Locust",
+            "level": 3771,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Bronte 0.976B",
+        "mobs": [
+          {
+            "name": "littleBitPanic",
+            "ship": "Hawk",
+            "level": 3518,
+            "amount": 8
+          },
+          {
+            "name": "Self Dephence",
+            "ship": "Lucerne",
+            "level": 4547,
+            "amount": 1
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Bronte 15.981",
     "rootGalaxy": "Bronte",
     "depth": 15,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Bronte 15.981",
+        "mobs": [
+          {
+            "name": "Bleeding Eyes",
+            "ship": "Decrepit Phoenix",
+            "level": 3515,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Bronte 11.981B",
+        "mobs": [
+          {
+            "name": "Dan Sandwich",
+            "ship": "Psionic Glare",
+            "level": 3526,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Bronte 2.981A",
+        "mobs": [
+          {
+            "name": "reborn again",
+            "ship": "Chromatic Equanimizer",
+            "level": 3515,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Bronte 2.981B",
+        "mobs": [
+          {
+            "name": "buaya darat",
+            "ship": "Branding Claw",
+            "level": 3783,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Bronte 1.981B",
+        "mobs": [
+          {
+            "name": "slimyslurpy",
+            "ship": "Rat Rod",
+            "level": 3790,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Bronte 0.981B",
+        "mobs": [
+          {
+            "name": "stix 'n stonez",
+            "ship": "Frail Glaucopennia",
+            "level": 3520,
+            "amount": 8
+          },
+          {
+            "name": "PequalsNP",
+            "ship": "Lucerne",
+            "level": 4515,
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Bronte 1.981A",
+        "mobs": [
+          {
+            "name": "Atari-Connect",
+            "ship": "Zebu King",
+            "level": 3800,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Bronte 0.981A",
+        "mobs": [
+          {
+            "name": "cOlaPsEd lUnG",
+            "ship": "Decrepit Phoenix",
+            "level": 3520,
+            "amount": 7
+          },
+          {
+            "name": "Beach Episode",
+            "ship": "Masala King",
+            "level": 4519,
+            "amount": 1
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Bronte 10.1012",
     "rootGalaxy": "Bronte",
     "depth": 10,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Bronte 10.1012",
+        "mobs": [
+          {
+            "name": "Snap back stones",
+            "ship": "Redder Wattage",
+            "level": 3526,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Bronte 3.1012A",
+        "mobs": [
+          {
+            "name": "K'n'R Indentation",
+            "ship": "Diminutif",
+            "level": 3771,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Bronte 2.1012A",
+        "mobs": [
+          {
+            "name": "Living in fear",
+            "ship": "Basteroid",
+            "level": 3789,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Bronte 1.1012A",
+        "mobs": [
+          {
+            "name": "OfferExpiresSoon",
+            "ship": "Rat Rod",
+            "level": 3786,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Bronte 0.1012A",
+        "mobs": [
+          {
+            "name": "AlwaysUseTrust",
+            "ship": "Psionic Glare",
+            "level": 3526,
+            "amount": 8
+          },
+          {
+            "name": "Wavey Ravey",
+            "ship": "Cybernetic Dropship",
+            "level": 5032,
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Bronte 5.1012B",
+        "mobs": [
+          {
+            "name": "deathBYcliche",
+            "ship": "Hellquad",
+            "level": 3760,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Bronte 4.1012B",
+        "mobs": [
+          {
+            "name": "Heartbreak",
+            "ship": "Rat Rod",
+            "level": 3755,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Bronte 3.1012B",
+        "mobs": [
+          {
+            "name": "Ermahgerd mate",
+            "ship": "Hellquad",
+            "level": 3773,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Bronte 2.1012B",
+        "mobs": [
+          {
+            "name": "armordillo",
+            "ship": "Basteroid",
+            "level": 3755,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Bronte 1.1012B",
+        "mobs": [
+          {
+            "name": "U-Pee-S",
+            "ship": "Diminutif",
+            "level": 3760,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Bronte 0.1012B",
+        "mobs": [
+          {
+            "name": "Lampshade",
+            "ship": "Diminutif",
+            "level": 3780,
+            "amount": 3
+          },
+          {
+            "name": "AI Disapproves",
+            "ship": "Cybernetic Dropship",
+            "level": 5010,
+            "amount": 1
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Bronte 15.1114",
     "rootGalaxy": "Bronte",
     "depth": 15,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Bronte 15.1114",
+        "mobs": [
+          {
+            "name": "zigactly",
+            "ship": "Minute Force",
+            "level": 3529,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Bronte 9.1114A",
+        "mobs": [
+          {
+            "name": "Level2Programmmer",
+            "ship": "Glaucopennia",
+            "level": 3535,
+            "amount": 1
+          },
+          {
+            "name": "Saint Tawdry",
+            "ship": "Frail Glaucopennia",
+            "level": 3521,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Bronte 8.1114A",
+        "mobs": [
+          {
+            "name": "Mass Instruction",
+            "ship": "Diminutif",
+            "level": 3778,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Bronte 7.1114A",
+        "mobs": [
+          {
+            "name": "ICyerHouseFromHere",
+            "ship": "Rat Rod",
+            "level": 3760,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Bronte 2.1114A",
+        "mobs": [
+          {
+            "name": "Tadpole Removal",
+            "ship": "Diminutif",
+            "level": 3765,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Bronte 1.1114A",
+        "mobs": [
+          {
+            "name": "Je Zappe",
+            "ship": "Flyswatter Locust",
+            "level": 3771,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Bronte 0.1114A",
+        "mobs": [
+          {
+            "name": "head over heels",
+            "ship": "Green Wattage",
+            "level": 3780,
+            "amount": 2
+          },
+          {
+            "name": "soap*game",
+            "ship": "Crystal Ceta",
+            "level": 4515,
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Bronte 3.1114B",
+        "mobs": [
+          {
+            "name": "mellow noma",
+            "ship": "Green Wattage",
+            "level": 3779,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Bronte 2.1114B",
+        "mobs": [
+          {
+            "name": "bloviation",
+            "ship": "Basteroid",
+            "level": 3784,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Bronte 1.1114B",
+        "mobs": [
+          {
+            "name": "kollingswood",
+            "ship": "Diminutif",
+            "level": 3793,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Bronte 0.1114B",
+        "mobs": [
+          {
+            "name": "Baubles and Bits",
+            "ship": "Cybernetic Destroyer",
+            "level": 5000,
+            "amount": 1
+          },
+          {
+            "name": "zackary craig",
+            "ship": "Flyswatter Locust",
+            "level": 3786,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Bronte 4.1114C",
+        "mobs": [
+          {
+            "name": "Phunka.zipped",
+            "ship": "Phunka.zipped Fighter Hull",
+            "level": 3525,
+            "amount": 16
+          },
+          {
+            "name": "Ewe F Owe",
+            "ship": "Phunka.zip",
+            "level": 3543,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Bronte 3.1114C",
+        "mobs": [
+          {
+            "name": "Mindflayer's Emperor",
+            "ship": "Target Genius",
+            "level": 3789,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Bronte 2.1114C",
+        "mobs": [
+          {
+            "name": "bean Pizza",
+            "ship": "Flyswatter Locust",
+            "level": 3803,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Bronte 1.1114C",
+        "mobs": [
+          {
+            "name": "affable archangel",
+            "ship": "Flyswatter Locust",
+            "level": 3781,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Bronte 0.1114C",
+        "mobs": [
+          {
+            "name": "WhatIAMDoing",
+            "ship": "Crystal Shard",
+            "level": 4510,
+            "amount": 1
+          },
+          {
+            "name": "Nanpa Cruiser",
+            "ship": "Redder Wattage",
+            "level": 3532,
+            "amount": 8
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Bronte 4.1163",
     "rootGalaxy": "Bronte",
     "depth": 4,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Bronte 4.1163",
+        "mobs": [
+          {
+            "name": "Toliet Stall Dissident",
+            "ship": "Phunka.zip",
+            "level": 3521,
+            "amount": 8
+          },
+          {
+            "name": "Phunka.zipped",
+            "ship": "Phunka.zipped Fighter Hull",
+            "level": 3537,
+            "amount": 12
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Bronte 3.1163",
+        "mobs": [
+          {
+            "name": "Super Saying XII",
+            "ship": "Blood Drop",
+            "level": 3505,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Bronte 2.1163",
+        "mobs": [
+          {
+            "name": "Boomer Doomer",
+            "ship": "Green Wattage",
+            "level": 3770,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Bronte 1.1163",
+        "mobs": [
+          {
+            "name": "Sponge Borg",
+            "ship": "Hellquad",
+            "level": 3763,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Bronte 0.1163",
+        "mobs": [
+          {
+            "name": "M*A*S*Hing U",
+            "ship": "Hawk",
+            "level": 3533,
+            "amount": 8
+          },
+          {
+            "name": "Cybernetic Swarm Missile",
+            "ship": "Cybernetic Swarm Missile Hull",
+            "level": 5010,
+            "amount": 8
+          },
+          {
+            "name": "Hister",
+            "ship": "Cybernetic Destroyer",
+            "level": 5010,
+            "amount": 1
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Derrin 13.695",
@@ -3770,14 +4782,183 @@
     "rootGalaxy": "Yokosuka",
     "depth": 4,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Yokosuka 4.994",
+        "mobs": [
+          {
+            "name": "woman scorned",
+            "ship": "Hostship",
+            "level": 3265,
+            "amount": 6
+          },
+          {
+            "name": "Ghostitudes",
+            "ship": "Ghost Fighter Hull",
+            "level": 3289,
+            "amount": 4
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Furiae 11.1181",
     "rootGalaxy": "Furiae",
     "depth": 11,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Furiae 11.1181",
+        "mobs": [
+          {
+            "name": "Mimelet",
+            "ship": "Mimelet Fighter Hull",
+            "level": 3301,
+            "amount": 4
+          },
+          {
+            "name": "HA GOTEM",
+            "ship": "Mimeberg",
+            "level": 3280,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Furiae 4.1181A",
+        "mobs": [
+          {
+            "name": "Didjaknow",
+            "ship": "Super Omega BattleStation",
+            "level": 3255,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Furiae 3.1181A",
+        "mobs": [
+          {
+            "name": "cleanerupper",
+            "ship": "Heartbreaker",
+            "level": 3295,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Furiae 2.1181A",
+        "mobs": [
+          {
+            "name": "Mastertrader",
+            "ship": "Didus Aptus",
+            "level": 3274,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Furiae 1.1181A",
+        "mobs": [
+          {
+            "name": "Level2Programmmer",
+            "ship": "Super Omega BattleStation",
+            "level": 3290,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Furiae 0.1181A",
+        "mobs": [
+          {
+            "name": "tugu pancoran",
+            "ship": "Heartbreaker",
+            "level": 3263,
+            "amount": 5
+          },
+          {
+            "name": "Tadpole Removal",
+            "ship": "Partisan",
+            "level": 4010,
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Furiae 5.1181B",
+        "mobs": [
+          {
+            "name": "T-biggity",
+            "ship": "Heartbreaker",
+            "level": 3250,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Furiae 4.1181B",
+        "mobs": [
+          {
+            "name": "M*A*S*Hing U",
+            "ship": "Conclusion",
+            "level": 3255,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Furiae 3.1181B",
+        "mobs": [
+          {
+            "name": "Rasco de Gamma",
+            "ship": "Didus Aptus",
+            "level": 3278,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Furiae 2.1181B",
+        "mobs": [
+          {
+            "name": "raging pheromones",
+            "ship": "Conclusion",
+            "level": 3266,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Furiae 1.1181B",
+        "mobs": [
+          {
+            "name": "insignif other",
+            "ship": "Conclusion",
+            "level": 3287,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Furiae 0.1181B",
+        "mobs": [
+          {
+            "name": "Delphinus",
+            "ship": "Stellation",
+            "level": 3516,
+            "amount": 6
+          },
+          {
+            "name": "big elf",
+            "ship": "Palatial Pax",
+            "level": 4024,
+            "amount": 1
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Culyn 8.892",
@@ -3952,7 +5133,143 @@
     "rootGalaxy": "Nudzaq",
     "depth": 8,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Nudzaq 8.1165",
+        "mobs": [
+          {
+            "name": "Cassiopeia",
+            "ship": "Stellation",
+            "level": 3521,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Nudzaq 7.1165",
+        "mobs": [
+          {
+            "name": "Murderous Hive Five the Socialist",
+            "ship": "Loyal Hive",
+            "level": 3260,
+            "amount": 5
+          },
+          {
+            "name": "Loyal Wasp",
+            "ship": "Killer Wasp Fighter",
+            "level": 3282,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Nudzaq 6.1165",
+        "mobs": [
+          {
+            "name": "CAFEBABE",
+            "ship": "Conclusion",
+            "level": 3266,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Nudzaq 2.1165A",
+        "mobs": [
+          {
+            "name": "USS Peabrain",
+            "ship": "Hostship",
+            "level": 3274,
+            "amount": 7
+          },
+          {
+            "name": "Ghostitudes",
+            "ship": "Ghost Fighter Hull",
+            "level": 3305,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Nudzaq 1.1165A",
+        "mobs": [
+          {
+            "name": "Mimelet",
+            "ship": "Mimelet Fighter Hull",
+            "level": 3250,
+            "amount": 8
+          },
+          {
+            "name": "GOOD NETTIQUETTE",
+            "ship": "Mimeberg",
+            "level": 3250,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Nudzaq 0.1165A",
+        "mobs": [
+          {
+            "name": "Loathsome Wasp in the Willows the Socialist",
+            "ship": "Loyal Hive",
+            "level": 3270,
+            "amount": 5
+          },
+          {
+            "name": "Loyal Wasp",
+            "ship": "Killer Wasp Fighter",
+            "level": 3281,
+            "amount": 1
+          },
+          {
+            "name": "iaminwincible",
+            "ship": "Crystal Abomination",
+            "level": 4023,
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Nudzaq 2.1165B",
+        "mobs": [
+          {
+            "name": "Case_of_Mondays",
+            "ship": "Conclusion",
+            "level": 3266,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Nudzaq 1.1165B",
+        "mobs": [
+          {
+            "name": "dem apples",
+            "ship": "Heartbreaker",
+            "level": 3271,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Nudzaq 0.1165B",
+        "mobs": [
+          {
+            "name": "Phoenix",
+            "ship": "Stellation",
+            "level": 3526,
+            "amount": 5
+          },
+          {
+            "name": "Stringer Belle",
+            "ship": "Palatial Pax",
+            "level": 4031,
+            "amount": 1
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Deianira 12.704",
@@ -4204,21 +5521,547 @@
     "rootGalaxy": "Mangosteen",
     "depth": 13,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Mangosteen 13.1017",
+        "mobs": [
+          {
+            "name": "Your DaYs ArE NuMbErEd",
+            "ship": "Obsidian Freighter",
+            "level": 3551,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Mangosteen 9.1017A",
+        "mobs": [
+          {
+            "name": "headless chicken",
+            "ship": "Delquadrakimdan",
+            "level": 3513,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Mangosteen 8.1017A",
+        "mobs": [
+          {
+            "name": "spit Metal",
+            "ship": "Delquadrakimdan",
+            "level": 3536,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Mangosteen 4.1017A",
+        "mobs": [
+          {
+            "name": "Hister",
+            "ship": "Minute Force",
+            "level": 3543,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Mangosteen 3.1017A",
+        "mobs": [
+          {
+            "name": "twoandtwoarefour",
+            "ship": "Blood Drop",
+            "level": 3515,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Mangosteen 2.1017A",
+        "mobs": [
+          {
+            "name": "S.S. Constantin",
+            "ship": "Delquadrakimdan",
+            "level": 3526,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Mangosteen 1.1017A",
+        "mobs": [
+          {
+            "name": "I LIKE FAST",
+            "ship": "Acidrain",
+            "level": 3505,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Mangosteen 0.1017A",
+        "mobs": [
+          {
+            "name": "whirrled peas",
+            "ship": "Phunka.zip",
+            "level": 3537,
+            "amount": 5
+          },
+          {
+            "name": "JEsuisJaneEyre",
+            "ship": "Partisan",
+            "level": 4029,
+            "amount": 1
+          },
+          {
+            "name": "Phunka.zipped",
+            "ship": "Phunka.zipped Fighter Hull",
+            "level": 3533,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Mangosteen 2.1017B",
+        "mobs": [
+          {
+            "name": "RTSclickfest",
+            "ship": "Chromatic Equanimizer",
+            "level": 3528,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Mangosteen 1.1017B",
+        "mobs": [
+          {
+            "name": "turtle racer",
+            "ship": "Minute Force",
+            "level": 3529,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Mangosteen 0.1017B",
+        "mobs": [
+          {
+            "name": "barnaclesOFlust",
+            "ship": "Hawk",
+            "level": 3523,
+            "amount": 3
+          },
+          {
+            "name": "Moon Tzu",
+            "ship": "Crystal Carcinizer",
+            "level": 5043,
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Mangosteen 2.1017C",
+        "mobs": [
+          {
+            "name": "Guruji",
+            "ship": "Chromatic Equanimizer",
+            "level": 3532,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Mangosteen 1.1017C",
+        "mobs": [
+          {
+            "name": "Phunka.zipped",
+            "ship": "Phunka.zipped Fighter Hull",
+            "level": 3530,
+            "amount": 2
+          },
+          {
+            "name": "Docking Genius",
+            "ship": "Phunka.zip",
+            "level": 3549,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Mangosteen 0.1017C",
+        "mobs": [
+          {
+            "name": "Dibble Dabble",
+            "ship": "Obsidian Freighter",
+            "level": 3539,
+            "amount": 2
+          },
+          {
+            "name": "Isekai Edgelord",
+            "ship": "Cybernetic Destroyer",
+            "level": 5026,
+            "amount": 1
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Mangosteen 16.1100",
     "rootGalaxy": "Mangosteen",
     "depth": 16,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Mangosteen 16.1100",
+        "mobs": [
+          {
+            "name": "SETI",
+            "ship": "Hawk",
+            "level": 3548,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Mangosteen 8.1100A",
+        "mobs": [
+          {
+            "name": "life alert",
+            "ship": "Minute Force",
+            "level": 3558,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Mangosteen 7.1100A",
+        "mobs": [
+          {
+            "name": "Colonel Sandurz",
+            "ship": "Blood Drop",
+            "level": 3510,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Mangosteen 2.1100A",
+        "mobs": [
+          {
+            "name": "Gentle Reader",
+            "ship": "Phunka.zip",
+            "level": 3505,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Mangosteen 1.1100A",
+        "mobs": [
+          {
+            "name": "Czar Trek",
+            "ship": "Obsidian Freighter",
+            "level": 3533,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Mangosteen 0.1100A",
+        "mobs": [
+          {
+            "name": "mhamnett",
+            "ship": "Blood Drop",
+            "level": 3515,
+            "amount": 3
+          },
+          {
+            "name": "Your DaYs ArE NuMbErEd",
+            "ship": "Crystal Carcinizer",
+            "level": 5019,
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Mangosteen 3.1100B",
+        "mobs": [
+          {
+            "name": "Horse Powah",
+            "ship": "Redder Wattage",
+            "level": 3534,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Mangosteen 2.1100B",
+        "mobs": [
+          {
+            "name": "1gun1hart",
+            "ship": "Phunka.zip",
+            "level": 3518,
+            "amount": 6
+          },
+          {
+            "name": "Phunka.zipped",
+            "ship": "Phunka.zipped Fighter Hull",
+            "level": 3523,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Mangosteen 1.1100B",
+        "mobs": [
+          {
+            "name": "Cell",
+            "ship": "Hawk",
+            "level": 3542,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Mangosteen 0.1100B",
+        "mobs": [
+          {
+            "name": "sardoodledum",
+            "ship": "Obsidian Freighter",
+            "level": 3510,
+            "amount": 4
+          },
+          {
+            "name": "Repeat the past",
+            "ship": "Partisan",
+            "level": 4016,
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Mangosteen 6.1100C",
+        "mobs": [
+          {
+            "name": "Repeat the past",
+            "ship": "Delquadrakimdan",
+            "level": 3548,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Mangosteen 2.1100C",
+        "mobs": [
+          {
+            "name": "freeYourMind",
+            "ship": "Blood Drop",
+            "level": 3510,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Mangosteen 1.1100C",
+        "mobs": [
+          {
+            "name": "dem apples",
+            "ship": "Hawk",
+            "level": 3531,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Mangosteen 0.1100C",
+        "mobs": [
+          {
+            "name": "Holy Matrimoney",
+            "ship": "Crystal Carcinizer",
+            "level": 5016,
+            "amount": 1
+          },
+          {
+            "name": "Stress Cadet",
+            "ship": "Psionic Glare",
+            "level": 3510,
+            "amount": 2
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Mangosteen 11.1161",
     "rootGalaxy": "Mangosteen",
     "depth": 11,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Mangosteen 11.1161",
+        "mobs": [
+          {
+            "name": "disTheFruta",
+            "ship": "Frail Glaucopennia",
+            "level": 3537,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Mangosteen 11.1161",
+        "mobs": [
+          {
+            "name": "disTheFruta",
+            "ship": "Frail Glaucopennia",
+            "level": 3537,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Mangosteen 2.1161A",
+        "mobs": [
+          {
+            "name": "Beach Episode",
+            "ship": "Psionic Glare",
+            "level": 3544,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Mangosteen 1.1161A",
+        "mobs": [
+          {
+            "name": "Limited Blade Works",
+            "ship": "Redder Wattage",
+            "level": 3519,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Mangosteen 0.1161A",
+        "mobs": [
+          {
+            "name": "NoHayBanda",
+            "ship": "Bors",
+            "level": 5015,
+            "amount": 1
+          },
+          {
+            "name": "five-seven",
+            "ship": "Blood Drop",
+            "level": 3513,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Mangosteen 7.1161B",
+        "mobs": [
+          {
+            "name": "Angst Gene",
+            "ship": "Blood Drop",
+            "level": 3516,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Mangosteen 3.1161C",
+        "mobs": [
+          {
+            "name": "All Man's Sky",
+            "ship": "Acidrain",
+            "level": 3510,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Mangosteen 2.1161C",
+        "mobs": [
+          {
+            "name": "navy ciel",
+            "ship": "Delquadrakimdan",
+            "level": 3510,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Mangosteen 1.1161C",
+        "mobs": [
+          {
+            "name": "LowShutupspeed",
+            "ship": "Hawk",
+            "level": 3510,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Mangosteen 0.1161C",
+        "mobs": [
+          {
+            "name": "naval baste",
+            "ship": "Masala King",
+            "level": 4526,
+            "amount": 1
+          },
+          {
+            "name": "cremeBrewLay",
+            "ship": "Hawk",
+            "level": 3520,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Mangosteen 2.1161B",
+        "mobs": [
+          {
+            "name": "Sinzibukwod",
+            "ship": "Delquadrakimdan",
+            "level": 3515,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Mangosteen 1.1161B",
+        "mobs": [
+          {
+            "name": "xoxoxox",
+            "ship": "Blood Drop",
+            "level": 3535,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Mangosteen 0.1161B",
+        "mobs": [
+          {
+            "name": "Free.99",
+            "ship": "Lucerne",
+            "level": 4536,
+            "amount": 1
+          },
+          {
+            "name": "Westpaw",
+            "ship": "Blood Drop",
+            "level": 3526,
+            "amount": 3
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Dolous 7.18",
@@ -4498,7 +6341,141 @@
     "rootGalaxy": "Rio Grande",
     "depth": 10,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Rio Grande 10.1115",
+        "mobs": [
+          {
+            "name": "2youIdo2",
+            "ship": "Rat Rod",
+            "level": 3770,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Rio Grande 9.1115",
+        "mobs": [
+          {
+            "name": "shaolinMicrowave",
+            "ship": "Flyswatter Locust",
+            "level": 3789,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Rio Grande 5.1115B",
+        "mobs": [
+          {
+            "name": "overt ocelot",
+            "ship": "Green Wattage",
+            "level": 3777,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Rio Grande 4.1115B",
+        "mobs": [
+          {
+            "name": "sp00nerz",
+            "ship": "Basteroid",
+            "level": 3765,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Rio Grande 3.1115B",
+        "mobs": [
+          {
+            "name": "boy.gets.fired",
+            "ship": "Green Wattage",
+            "level": 3776,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Rio Grande 2.1115B",
+        "mobs": [
+          {
+            "name": "sixandsixisnine",
+            "ship": "Rat Rod",
+            "level": 3750,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Rio Grande 1.1115B",
+        "mobs": [
+          {
+            "name": "baby boomer",
+            "ship": "Flyswatter Locust",
+            "level": 3778,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Rio Grande 0.1115B",
+        "mobs": [
+          {
+            "name": "Markintosch",
+            "ship": "Cybernetic Dropship",
+            "level": 5032,
+            "amount": 1
+          },
+          {
+            "name": "orang GilA",
+            "ship": "Diminutif",
+            "level": 3795,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Rio Grande 2.1115A",
+        "mobs": [
+          {
+            "name": "armordillo",
+            "ship": "Flyswatter Locust",
+            "level": 3763,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Rio Grande 1.1115A",
+        "mobs": [
+          {
+            "name": "Bomb Primed",
+            "ship": "Target Genius",
+            "level": 3798,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Rio Grande 0.1115A",
+        "mobs": [
+          {
+            "name": "pick pixels",
+            "ship": "Cybernetic Destroyer",
+            "level": 5010,
+            "amount": 1
+          },
+          {
+            "name": "pRUdenTE",
+            "ship": "Basteroid",
+            "level": 3781,
+            "amount": 7
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Troy 10.972",
@@ -4596,21 +6573,408 @@
     "rootGalaxy": "Domand",
     "depth": 4,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Domand 4.979",
+        "mobs": [
+          {
+            "name": "gently constrict",
+            "ship": "Delquadrakimdan",
+            "level": 3531,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Domand 3.979",
+        "mobs": [
+          {
+            "name": "PoorLil'RichGirl",
+            "ship": "Minute Force",
+            "level": 3521,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Domand 2.979",
+        "mobs": [
+          {
+            "name": "DeathStonedUnder",
+            "ship": "Chromatic Equanimizer",
+            "level": 3531,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Domand 1.979",
+        "mobs": [
+          {
+            "name": "kakarotto",
+            "ship": "Minute Force",
+            "level": 3531,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Domand 0.979",
+        "mobs": [
+          {
+            "name": "Stan Aykroyd",
+            "ship": "Cybernetic Destroyer",
+            "level": 5000,
+            "amount": 1
+          },
+          {
+            "name": "whirrled peas",
+            "ship": "Blood Drop",
+            "level": 3523,
+            "amount": 2
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Domand 4.1085",
     "rootGalaxy": "Domand",
     "depth": 4,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Domand 4.1085",
+        "mobs": [
+          {
+            "name": "StankStunk",
+            "ship": "Delquadrakimdan",
+            "level": 3529,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Domand 3.1085",
+        "mobs": [
+          {
+            "name": "Elongated Hacking Squence",
+            "ship": "Psionic Glare",
+            "level": 3544,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Domand 2.1085",
+        "mobs": [
+          {
+            "name": "RasanyaBung",
+            "ship": "Phunka.zip",
+            "level": 3534,
+            "amount": 4
+          },
+          {
+            "name": "Phunka.zipped",
+            "ship": "Phunka.zipped Fighter Hull",
+            "level": 3536,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Domand 1.1085",
+        "mobs": [
+          {
+            "name": "reborn again",
+            "ship": "Frail Glaucopennia",
+            "level": 3510,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Domand 0.1085",
+        "mobs": [
+          {
+            "name": "1moreDeadNoob",
+            "ship": "Delquadrakimdan",
+            "level": 3516,
+            "amount": 3
+          },
+          {
+            "name": "journey is the end",
+            "ship": "Masala King",
+            "level": 4525,
+            "amount": 1
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Domand 16.1135",
     "rootGalaxy": "Domand",
     "depth": 16,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Domand 16.1135",
+        "mobs": [
+          {
+            "name": "UrgentNotice",
+            "ship": "Minute Force",
+            "level": 3510,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Domand 2.1135D",
+        "mobs": [
+          {
+            "name": "Reentrant Boy",
+            "ship": "Blood Drop",
+            "level": 3523,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Domand 1.1135D",
+        "mobs": [
+          {
+            "name": "The Sniffles",
+            "ship": "Obsidian Freighter",
+            "level": 3529,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Domand 0.1135D",
+        "mobs": [
+          {
+            "name": "v.v.sneakie",
+            "ship": "Obsidian Freighter",
+            "level": 3542,
+            "amount": 2
+          },
+          {
+            "name": "Stress Cadet",
+            "ship": "Prettiest Thang",
+            "level": 5040,
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Domand 12.1135A",
+        "mobs": [
+          {
+            "name": "origami dream",
+            "ship": "Acidrain",
+            "level": 3516,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Domand 4.1135A",
+        "mobs": [
+          {
+            "name": "ForeheadKiss",
+            "ship": "Frail Glaucopennia",
+            "level": 3500,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Domand 3.1135A",
+        "mobs": [
+          {
+            "name": "Sweet Chariot",
+            "ship": "Hawk",
+            "level": 3529,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Domand 2.1135A",
+        "mobs": [
+          {
+            "name": "Saint Tawdry",
+            "ship": "Frail Glaucopennia",
+            "level": 3551,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Domand 1.1135A",
+        "mobs": [
+          {
+            "name": "target-me",
+            "ship": "Minute Force",
+            "level": 3510,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Domand 0.1135A",
+        "mobs": [
+          {
+            "name": "great-magic-trick",
+            "ship": "Phunka.zip",
+            "level": 3520,
+            "amount": 4
+          },
+          {
+            "name": "Phunka.zipped",
+            "ship": "Phunka.zipped Fighter Hull",
+            "level": 3546,
+            "amount": 1
+          },
+          {
+            "name": "Peddle Past",
+            "ship": "Jelly Mothership",
+            "level": 4000,
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Domand 6.1135B",
+        "mobs": [
+          {
+            "name": "GigaChad",
+            "ship": "Acidrain",
+            "level": 3500,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Domand 6.1135B",
+        "mobs": [
+          {
+            "name": "GigaChad",
+            "ship": "Acidrain",
+            "level": 3500,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Domand 6.1135B",
+        "mobs": [
+          {
+            "name": "GigaChad",
+            "ship": "Acidrain",
+            "level": 3500,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Domand 6.1135B",
+        "mobs": [
+          {
+            "name": "GigaChad",
+            "ship": "Acidrain",
+            "level": 3500,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Domand 6.1135B",
+        "mobs": [
+          {
+            "name": "GigaChad",
+            "ship": "Acidrain",
+            "level": 3500,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Domand 2.1135B",
+        "mobs": [
+          {
+            "name": "squashthebeef",
+            "ship": "Obsidian Freighter",
+            "level": 3529,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Domand 2.1135B",
+        "mobs": [
+          {
+            "name": "squashthebeef",
+            "ship": "Obsidian Freighter",
+            "level": 3529,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Domand 1.1135B",
+        "mobs": [
+          {
+            "name": "Run Boy Run",
+            "ship": "Phunka.zip",
+            "level": 3548,
+            "amount": 6
+          },
+          {
+            "name": "Phunka.zipped",
+            "ship": "Phunka.zipped Fighter Hull",
+            "level": 3524,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Domand 0.1135B",
+        "mobs": [
+          {
+            "name": "sixandsixisnine",
+            "ship": "Redder Wattage",
+            "level": 3510,
+            "amount": 4
+          },
+          {
+            "name": "deathBYcliche",
+            "ship": "Crystal Ceta",
+            "level": 4513,
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Domand 0.1135B",
+        "mobs": [
+          {
+            "name": "sixandsixisnine",
+            "ship": "Redder Wattage",
+            "level": 3510,
+            "amount": 4
+          },
+          {
+            "name": "deathBYcliche",
+            "ship": "Crystal Ceta",
+            "level": 4513,
+            "amount": 1
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Izar 15.1029",
@@ -4638,7 +7002,81 @@
     "rootGalaxy": "Ka Lae",
     "depth": 4,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Ka Lae 4.983",
+        "mobs": [
+          {
+            "name": "love AND garlic",
+            "ship": "Redder Wattage",
+            "level": 3515,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ka Lae 3.983",
+        "mobs": [
+          {
+            "name": "The uneventful Gatsby",
+            "ship": "Acidrain",
+            "level": 3539,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ka Lae 2.983",
+        "mobs": [
+          {
+            "name": "stringCheezeTheory",
+            "ship": "Hawk",
+            "level": 3526,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ka Lae 1.983",
+        "mobs": [
+          {
+            "name": "Phunka.zipped",
+            "ship": "Phunka.zipped Fighter Hull",
+            "level": 3526,
+            "amount": 12
+          },
+          {
+            "name": "Gentle Reader",
+            "ship": "Phunka.zip",
+            "level": 3521,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ka Lae 0.983",
+        "mobs": [
+          {
+            "name": "grande latte",
+            "ship": "Acidrain",
+            "level": 3518,
+            "amount": 3
+          },
+          {
+            "name": "Kill Will",
+            "ship": "Crystal Abomination",
+            "level": 4010,
+            "amount": 1
+          },
+          {
+            "name": "Crystal Shard Fighter",
+            "ship": "Crystal Shard Fighter Hull",
+            "level": 4010,
+            "amount": 1
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Ka Lae 12.1093",
@@ -4652,7 +7090,19 @@
     "rootGalaxy": "Ka Lae",
     "depth": 5,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Ka Lae 5.1146",
+        "mobs": [
+          {
+            "name": "WhereAmI?",
+            "ship": "Decrepit Phoenix",
+            "level": 3520,
+            "amount": 2
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Agena 10.1092",
@@ -4736,28 +7186,454 @@
     "rootGalaxy": "Sine",
     "depth": 15,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Sine 15.997",
+        "mobs": [
+          {
+            "name": "messy breakup",
+            "ship": "Frail Glaucopennia",
+            "level": 3515,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Sine 4.997B",
+        "mobs": [
+          {
+            "name": "oopsie woopsie",
+            "ship": "Target Genius",
+            "level": 3794,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Sine 9.997A",
+        "mobs": [
+          {
+            "name": "Peace Korn",
+            "ship": "Rat Rod",
+            "level": 3805,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Sine 3.997B",
+        "mobs": [
+          {
+            "name": "KickTheGongAround",
+            "ship": "Rat Rod",
+            "level": 3808,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Sine 2.997B",
+        "mobs": [
+          {
+            "name": "mayhapsONcraps",
+            "ship": "Zebu King",
+            "level": 3812,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Sine 1.997B",
+        "mobs": [
+          {
+            "name": "Freud's Tapeworm",
+            "ship": "Zebu King",
+            "level": 3781,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Sine 0.997B",
+        "mobs": [
+          {
+            "name": "May Knee Yak",
+            "ship": "Basteroid",
+            "level": 3750,
+            "amount": 2
+          },
+          {
+            "name": "Spore Breath",
+            "ship": "Crystal Carcinizer",
+            "level": 5021,
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Sine 8.997A",
+        "mobs": [
+          {
+            "name": "habari gani",
+            "ship": "Basteroid",
+            "level": 3773,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Sine 7.997A",
+        "mobs": [
+          {
+            "name": "The-Black-Turnip",
+            "ship": "Holyquad",
+            "level": 3781,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Sine 6.997A",
+        "mobs": [
+          {
+            "name": "caveat temptor",
+            "ship": "Branding Claw",
+            "level": 3787,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Sine 5.997A",
+        "mobs": [
+          {
+            "name": "Kabhi Gham",
+            "ship": "Undomesticated Sahvitra",
+            "level": 3794,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Sine 4.997A",
+        "mobs": [
+          {
+            "name": "pokingpatience",
+            "ship": "Hellquad",
+            "level": 3770,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Sine 3.997A",
+        "mobs": [
+          {
+            "name": "twoandtwoarefour",
+            "ship": "Branding Claw",
+            "level": 3789,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Sine 2.997A",
+        "mobs": [
+          {
+            "name": "squashthebeef",
+            "ship": "Basteroid",
+            "level": 3792,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Sine 1.997A",
+        "mobs": [
+          {
+            "name": "Yamacheater",
+            "ship": "Rat Rod",
+            "level": 3760,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Sine 0.997A",
+        "mobs": [
+          {
+            "name": "Poor Ranger",
+            "ship": "Flyswatter Locust",
+            "level": 3778,
+            "amount": 7
+          },
+          {
+            "name": "bean Pizza",
+            "ship": "Cybernetic Destroyer",
+            "level": 5010,
+            "amount": 1
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Sine 4.1000",
     "rootGalaxy": "Sine",
     "depth": 4,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Sine 4.1000",
+        "mobs": [
+          {
+            "name": "Elvis",
+            "ship": "Delquadrakimdan",
+            "level": 3526,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Sine 3.1000",
+        "mobs": [
+          {
+            "name": "Dan Sandwich",
+            "ship": "Redder Wattage",
+            "level": 3526,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Sine 2.1000",
+        "mobs": [
+          {
+            "name": "Red Shirt",
+            "ship": "Hellquad",
+            "level": 3786,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Sine 1.1000",
+        "mobs": [
+          {
+            "name": "I_Kill_You",
+            "ship": "Green Wattage",
+            "level": 3776,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Sine 0.1000",
+        "mobs": [
+          {
+            "name": "Phunka.zipped",
+            "ship": "Phunka.zipped Fighter Hull",
+            "level": 3520,
+            "amount": 12
+          },
+          {
+            "name": "Dot Matrix",
+            "ship": "Phunka.zip",
+            "level": 3520,
+            "amount": 8
+          },
+          {
+            "name": "Spill Oil",
+            "ship": "Crystal Ceta",
+            "level": 4510,
+            "amount": 1
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Sine 4.1134",
     "rootGalaxy": "Sine",
     "depth": 4,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Sine 4.1134",
+        "mobs": [
+          {
+            "name": "7everal",
+            "ship": "Delquadrakimdan",
+            "level": 3528,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Sine 3.1134",
+        "mobs": [
+          {
+            "name": "Toliet Stall Dissident",
+            "ship": "Delquadrakimdan",
+            "level": 3500,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Sine 2.1134",
+        "mobs": [
+          {
+            "name": "aladdin",
+            "ship": "Green Wattage",
+            "level": 3779,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Sine 1.1134",
+        "mobs": [
+          {
+            "name": "CAFEBABE",
+            "ship": "Green Wattage",
+            "level": 3809,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Sine 0.1134",
+        "mobs": [
+          {
+            "name": "splitridicule",
+            "ship": "Chromatic Equanimizer",
+            "level": 3548,
+            "amount": 8
+          },
+          {
+            "name": "sorority brother",
+            "ship": "Guisarme",
+            "level": 4543,
+            "amount": 1
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Sine 7.1171",
     "rootGalaxy": "Sine",
     "depth": 7,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Sine 7.1171",
+        "mobs": [
+          {
+            "name": "Daguerrotype",
+            "ship": "Hawk",
+            "level": 3532,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Sine 2.1171B",
+        "mobs": [
+          {
+            "name": "EvilLinuxPenguin",
+            "ship": "Undomesticated Sahvitra",
+            "level": 3800,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Sine 1.1171B",
+        "mobs": [
+          {
+            "name": "pickled peppers",
+            "ship": "Zebu King",
+            "level": 3781,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Sine 0.1171B",
+        "mobs": [
+          {
+            "name": "nimrod",
+            "ship": "Palatial Pax",
+            "level": 4024,
+            "amount": 1
+          },
+          {
+            "name": "Modern Solutions",
+            "ship": "Acidrain",
+            "level": 3516,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Sine 3.1171A",
+        "mobs": [
+          {
+            "name": "bean Pizza",
+            "ship": "Basteroid",
+            "level": 3765,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Sine 2.1171A",
+        "mobs": [
+          {
+            "name": "katinklebell",
+            "ship": "Target Genius",
+            "level": 3775,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Sine 1.1171A",
+        "mobs": [
+          {
+            "name": "spiritualNOTchemical",
+            "ship": "Basteroid",
+            "level": 3786,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Sine 0.1171A",
+        "mobs": [
+          {
+            "name": "Dodorkahedron",
+            "ship": "Chromatic Equanimizer",
+            "level": 3526,
+            "amount": 8
+          },
+          {
+            "name": "Cybernetic Swarm Missile",
+            "ship": "Cybernetic Swarm Missile Hull",
+            "level": 5023,
+            "amount": 4
+          },
+          {
+            "name": "The Shakes",
+            "ship": "Cybernetic Destroyer",
+            "level": 5023,
+            "amount": 1
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Cottrell 6.1071",
@@ -5149,14 +8025,329 @@
     "rootGalaxy": "Conundrum",
     "depth": 4,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Conundrum 4.1021",
+        "mobs": [
+          {
+            "name": "strewthAndHonor",
+            "ship": "Heartbreaker",
+            "level": 3265,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Conundrum 3.1021",
+        "mobs": [
+          {
+            "name": "Jean Coutu",
+            "ship": "Hostship",
+            "level": 3295,
+            "amount": 5
+          },
+          {
+            "name": "Ghostitudes",
+            "ship": "Ghost Fighter Hull",
+            "level": 3314,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Conundrum 2.1021",
+        "mobs": [
+          {
+            "name": "Augtastic",
+            "ship": "Mimeberg",
+            "level": 3273,
+            "amount": 7
+          },
+          {
+            "name": "Mimelet",
+            "ship": "Mimelet Fighter Hull",
+            "level": 3284,
+            "amount": 11
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Conundrum 1.1021",
+        "mobs": [
+          {
+            "name": "Moopheus",
+            "ship": "Heartbreaker",
+            "level": 3281,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Conundrum 0.1021",
+        "mobs": [
+          {
+            "name": "Smooth BRAIN",
+            "ship": "Mimeberg",
+            "level": 3268,
+            "amount": 4
+          },
+          {
+            "name": "Mimelet",
+            "ship": "Mimelet Fighter Hull",
+            "level": 3255,
+            "amount": 5
+          },
+          {
+            "name": "seasicle",
+            "ship": "Badger Queen",
+            "level": 3969,
+            "amount": 1
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Conundrum 12.1042",
     "rootGalaxy": "Conundrum",
     "depth": 12,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Conundrum 12.1042",
+        "mobs": [
+          {
+            "name": "2youIdo2",
+            "ship": "Didus Aptus",
+            "level": 3290,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Conundrum 12.1042",
+        "mobs": [
+          {
+            "name": "2youIdo2",
+            "ship": "Didus Aptus",
+            "level": 3290,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Conundrum 12.1042",
+        "mobs": [
+          {
+            "name": "2youIdo2",
+            "ship": "Didus Aptus",
+            "level": 3290,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Conundrum 12.1042",
+        "mobs": [
+          {
+            "name": "2youIdo2",
+            "ship": "Didus Aptus",
+            "level": 3290,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Conundrum 12.1042",
+        "mobs": [
+          {
+            "name": "2youIdo2",
+            "ship": "Didus Aptus",
+            "level": 3290,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Conundrum 6.1042A",
+        "mobs": [
+          {
+            "name": "Lethal Buzzing in the Socialist",
+            "ship": "Loyal Hive",
+            "level": 3283,
+            "amount": 5
+          },
+          {
+            "name": "Loyal Wasp",
+            "ship": "Killer Wasp Fighter",
+            "level": 3276,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Conundrum 5.1042A",
+        "mobs": [
+          {
+            "name": "Ice Hunter Missile",
+            "ship": "Ice Hunter Shard",
+            "level": 3303,
+            "amount": 5
+          },
+          {
+            "name": "Dilphandomerde the Vengeful",
+            "ship": "Icepick Assassin",
+            "level": 3303,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Conundrum 4.1042A",
+        "mobs": [
+          {
+            "name": "Mah Map Colors",
+            "ship": "Didus Aptus",
+            "level": 3270,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Conundrum 4.1042A",
+        "mobs": [
+          {
+            "name": "Mah Map Colors",
+            "ship": "Didus Aptus",
+            "level": 3270,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Conundrum 3.1042A",
+        "mobs": [
+          {
+            "name": "Vincent Volaju",
+            "ship": "Henry",
+            "level": 3301,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Conundrum 2.1042A",
+        "mobs": [
+          {
+            "name": "offbook",
+            "ship": "Henry",
+            "level": 3266,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Conundrum 1.1042A",
+        "mobs": [
+          {
+            "name": "End Runner",
+            "ship": "Phunka.zip",
+            "level": 3523,
+            "amount": 2
+          },
+          {
+            "name": "Phunka.zipped",
+            "ship": "Phunka.zipped Fighter Hull",
+            "level": 3528,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Conundrum 0.1042A",
+        "mobs": [
+          {
+            "name": "Betelgeuse",
+            "ship": "Stellation",
+            "level": 3536,
+            "amount": 7
+          },
+          {
+            "name": "Mah Map Colors",
+            "ship": "Crystal Shard",
+            "level": 4550,
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Conundrum 4.1042B",
+        "mobs": [
+          {
+            "name": "MLK Dreams",
+            "ship": "Conclusion",
+            "level": 3263,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Conundrum 3.1042B",
+        "mobs": [
+          {
+            "name": "Kamehameha",
+            "ship": "Super Omega BattleStation",
+            "level": 3276,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Conundrum 2.1042B",
+        "mobs": [
+          {
+            "name": "GigaChad",
+            "ship": "Henry",
+            "level": 3260,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Conundrum 1.1042B",
+        "mobs": [
+          {
+            "name": "Loyal Wasp",
+            "ship": "Killer Wasp Fighter",
+            "level": 3276,
+            "amount": 13
+          },
+          {
+            "name": "Execrable The Hive L0rd the Twisted",
+            "ship": "Loyal Hive",
+            "level": 3276,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Conundrum 0.1042B",
+        "mobs": [
+          {
+            "name": "Managed Republicism",
+            "ship": "Heartbreaker",
+            "level": 3272,
+            "amount": 5
+          },
+          {
+            "name": "Trust In Krogh's",
+            "ship": "Badger Queen",
+            "level": 3979,
+            "amount": 1
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Mothallah 11.966",
@@ -5444,5 +8635,2852 @@
     "depth": 7,
     "isFullyExplored": false,
     "levels": []
+  },
+  {
+    "name": "DG Schwarzschild Radius 12.555",
+    "rootGalaxy": "Schwarzschild Radius",
+    "depth": 12,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Westerwald 8.643",
+    "rootGalaxy": "Westerwald",
+    "depth": 8,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Zader 7.600",
+    "rootGalaxy": "Zader",
+    "depth": 7,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Bread of Life 10.586",
+    "rootGalaxy": "Bread of Life",
+    "depth": 10,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Lemon 10.639",
+    "rootGalaxy": "Lemon",
+    "depth": 10,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Tepid Waters 13.654",
+    "rootGalaxy": "Tepid Waters",
+    "depth": 13,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Tepid Waters 13.658",
+    "rootGalaxy": "Tepid Waters",
+    "depth": 13,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Fedora Tips 3.634",
+    "rootGalaxy": "Fedora Tips",
+    "depth": 3,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Titanic Titan 8.613",
+    "rootGalaxy": "Titanic Titan",
+    "depth": 8,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG The Jeesh 6.649",
+    "rootGalaxy": "The Jeesh",
+    "depth": 6,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Aarhus 9.606",
+    "rootGalaxy": "Aarhus",
+    "depth": 9,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Lagoon 4.745",
+    "rootGalaxy": "Lagoon",
+    "depth": 4,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Lagoon 10.874",
+    "rootGalaxy": "Lagoon",
+    "depth": 10,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Cebelrai 13.920",
+    "rootGalaxy": "Cebelrai",
+    "depth": 13,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Cebelrai 12.959",
+    "rootGalaxy": "Cebelrai",
+    "depth": 12,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Arp's Galaxy 5.805",
+    "rootGalaxy": "Arp's Galaxy",
+    "depth": 5,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Kidam 4.851",
+    "rootGalaxy": "Kidam",
+    "depth": 4,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Kidam 13.923",
+    "rootGalaxy": "Kidam",
+    "depth": 13,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Patallacta 9.576",
+    "rootGalaxy": "Patallacta",
+    "depth": 9,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Patallacta 5.595",
+    "rootGalaxy": "Patallacta",
+    "depth": 5,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Underpants 5.585",
+    "rootGalaxy": "Underpants",
+    "depth": 5,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG W_M_S 3.628",
+    "rootGalaxy": "W_M_S",
+    "depth": 3,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Biggles 8.589",
+    "rootGalaxy": "Biggles",
+    "depth": 8,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Heaven 7.619",
+    "rootGalaxy": "Heaven",
+    "depth": 7,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Boonty's Secret 13.657",
+    "rootGalaxy": "Boonty's Secret",
+    "depth": 13,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Pentheus 7.75",
+    "rootGalaxy": "Pentheus",
+    "depth": 7,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Pentheus 5.228",
+    "rootGalaxy": "Pentheus",
+    "depth": 5,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Angetenar 8.321",
+    "rootGalaxy": "Angetenar",
+    "depth": 8,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Angetenar 10.464",
+    "rootGalaxy": "Angetenar",
+    "depth": 10,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Menchib 3.432",
+    "rootGalaxy": "Menchib",
+    "depth": 3,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Muzuna 10.593",
+    "rootGalaxy": "Muzuna",
+    "depth": 10,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Adoobie 5 5.574",
+    "rootGalaxy": "Adoobie 5",
+    "depth": 5,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Raqote 7.188",
+    "rootGalaxy": "Raqote",
+    "depth": 7,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Lieto 11.438",
+    "rootGalaxy": "Lieto",
+    "depth": 11,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Intricate 10.199",
+    "rootGalaxy": "Intricate",
+    "depth": 10,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Alaz 4.79",
+    "rootGalaxy": "Alaz",
+    "depth": 4,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Armer 8.236",
+    "rootGalaxy": "Armer",
+    "depth": 8,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Armer 5.503",
+    "rootGalaxy": "Armer",
+    "depth": 5,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Garos 6.51",
+    "rootGalaxy": "Garos",
+    "depth": 6,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Garos 11.391",
+    "rootGalaxy": "Garos",
+    "depth": 11,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Lost Compass 7.252",
+    "rootGalaxy": "Lost Compass",
+    "depth": 7,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Pegasi 9.607",
+    "rootGalaxy": "Pegasi",
+    "depth": 9,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Sigma Octanis 12.463",
+    "rootGalaxy": "Sigma Octanis",
+    "depth": 12,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Praesepe 11.34",
+    "rootGalaxy": "Praesepe",
+    "depth": 11,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Praesepe 6.507",
+    "rootGalaxy": "Praesepe",
+    "depth": 6,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Duhr 3.47",
+    "rootGalaxy": "Duhr",
+    "depth": 3,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Duhr 12.107",
+    "rootGalaxy": "Duhr",
+    "depth": 12,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Pane 3.640",
+    "rootGalaxy": "Pane",
+    "depth": 3,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Xenodwarf 3.633",
+    "rootGalaxy": "Xenodwarf",
+    "depth": 3,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Rollin 11.161",
+    "rootGalaxy": "Rollin",
+    "depth": 11,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Novgorod Raft 11.155",
+    "rootGalaxy": "Novgorod Raft",
+    "depth": 11,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Cheleb 8.724",
+    "rootGalaxy": "Cheleb",
+    "depth": 8,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Cheleb 12.732",
+    "rootGalaxy": "Cheleb",
+    "depth": 12,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Cheleb 14.845",
+    "rootGalaxy": "Cheleb",
+    "depth": 14,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Forgotten Man 5.841",
+    "rootGalaxy": "Forgotten Man",
+    "depth": 5,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Tiarra 4.282",
+    "rootGalaxy": "Tiarra",
+    "depth": 4,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Chung-hee 7.587",
+    "rootGalaxy": "Chung-hee",
+    "depth": 7,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Qingshui 11.560",
+    "rootGalaxy": "Qingshui",
+    "depth": 11,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Kisel 10.702",
+    "rootGalaxy": "Kisel",
+    "depth": 10,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Kisel 8.713",
+    "rootGalaxy": "Kisel",
+    "depth": 8,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Kisel 10.909",
+    "rootGalaxy": "Kisel",
+    "depth": 10,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Kisel 9.924",
+    "rootGalaxy": "Kisel",
+    "depth": 9,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Kisel 3.940",
+    "rootGalaxy": "Kisel",
+    "depth": 3,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Preich Ffoord 16.950",
+    "rootGalaxy": "Preich Ffoord",
+    "depth": 16,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Nikela 9.728",
+    "rootGalaxy": "Nikela",
+    "depth": 9,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Nikela 15.735",
+    "rootGalaxy": "Nikela",
+    "depth": 15,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Nikela 13.941",
+    "rootGalaxy": "Nikela",
+    "depth": 13,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Ternary 3.35",
+    "rootGalaxy": "Ternary",
+    "depth": 3,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Ternary 5.57",
+    "rootGalaxy": "Ternary",
+    "depth": 5,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Willis 9.755",
+    "rootGalaxy": "Willis",
+    "depth": 9,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Willis 11.842",
+    "rootGalaxy": "Willis",
+    "depth": 11,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Sol Novus 16.708",
+    "rootGalaxy": "Sol Novus",
+    "depth": 16,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Sol Novus 14.752",
+    "rootGalaxy": "Sol Novus",
+    "depth": 14,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Sol Novus 6.957",
+    "rootGalaxy": "Sol Novus",
+    "depth": 6,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Xenu's Fall 10.698",
+    "rootGalaxy": "Xenu's Fall",
+    "depth": 10,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Nembus 13.822",
+    "rootGalaxy": "Nembus",
+    "depth": 13,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Nembus 5.843",
+    "rootGalaxy": "Nembus",
+    "depth": 5,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Nembus 9.871",
+    "rootGalaxy": "Nembus",
+    "depth": 9,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Brin 4.810",
+    "rootGalaxy": "Brin",
+    "depth": 4,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Allegro 6.332",
+    "rootGalaxy": "Allegro",
+    "depth": 6,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Allegro 6.340",
+    "rootGalaxy": "Allegro",
+    "depth": 6,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Aetolia 6.951",
+    "rootGalaxy": "Aetolia",
+    "depth": 6,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Trinity 12.887",
+    "rootGalaxy": "Trinity",
+    "depth": 12,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Trinity 3.925",
+    "rootGalaxy": "Trinity",
+    "depth": 3,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Acrux 3.393",
+    "rootGalaxy": "Acrux",
+    "depth": 3,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Kuatand 8.801",
+    "rootGalaxy": "Kuatand",
+    "depth": 8,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Kuatand 15.883",
+    "rootGalaxy": "Kuatand",
+    "depth": 15,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Kallos 10.182",
+    "rootGalaxy": "Kallos",
+    "depth": 10,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Kallos 4.379",
+    "rootGalaxy": "Kallos",
+    "depth": 4,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Alfirk 10.722",
+    "rootGalaxy": "Alfirk",
+    "depth": 10,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Reynold's Last Hurrah 16.721",
+    "rootGalaxy": "Reynold's Last Hurrah",
+    "depth": 16,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Reynold's Last Hurrah 10.766",
+    "rootGalaxy": "Reynold's Last Hurrah",
+    "depth": 10,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Lonely Woman 3.759",
+    "rootGalaxy": "Lonely Woman",
+    "depth": 3,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Alnilam 5.751",
+    "rootGalaxy": "Alnilam",
+    "depth": 5,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Alnilam 8.912",
+    "rootGalaxy": "Alnilam",
+    "depth": 8,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Divine Wind 6.181",
+    "rootGalaxy": "Divine Wind",
+    "depth": 6,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Menomonee 7.758",
+    "rootGalaxy": "Menomonee",
+    "depth": 7,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Menomonee 12.894",
+    "rootGalaxy": "Menomonee",
+    "depth": 12,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Symphony 11.572",
+    "rootGalaxy": "Symphony",
+    "depth": 11,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Brachium 11.147",
+    "rootGalaxy": "Brachium",
+    "depth": 11,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Kurhah 8.399",
+    "rootGalaxy": "Kurhah",
+    "depth": 8,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Morrell 7.816",
+    "rootGalaxy": "Morrell",
+    "depth": 7,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Arrakis 9.130",
+    "rootGalaxy": "Arrakis",
+    "depth": 9,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Arrakis 12.212",
+    "rootGalaxy": "Arrakis",
+    "depth": 12,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Arrakis 3.338",
+    "rootGalaxy": "Arrakis",
+    "depth": 3,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Arrakis 4.418",
+    "rootGalaxy": "Arrakis",
+    "depth": 4,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Comanche 4.855",
+    "rootGalaxy": "Comanche",
+    "depth": 4,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Thanatos 3.100",
+    "rootGalaxy": "Thanatos",
+    "depth": 3,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Thanatos 4.132",
+    "rootGalaxy": "Thanatos",
+    "depth": 4,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Kemet 10.686",
+    "rootGalaxy": "Kemet",
+    "depth": 10,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Kemet 10.716",
+    "rootGalaxy": "Kemet",
+    "depth": 10,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Kemet 11.869",
+    "rootGalaxy": "Kemet",
+    "depth": 11,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Persephone 5.794",
+    "rootGalaxy": "Persephone",
+    "depth": 5,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Persephone 9.936",
+    "rootGalaxy": "Persephone",
+    "depth": 9,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Crete 10.901",
+    "rootGalaxy": "Crete",
+    "depth": 10,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Crete 11.907",
+    "rootGalaxy": "Crete",
+    "depth": 11,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Thelma 10.712",
+    "rootGalaxy": "Thelma",
+    "depth": 10,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Thelma 6.880",
+    "rootGalaxy": "Thelma",
+    "depth": 6,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Happisbrugh 10.113",
+    "rootGalaxy": "Happisbrugh",
+    "depth": 10,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Happisbrugh 7.145",
+    "rootGalaxy": "Happisbrugh",
+    "depth": 7,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Zaphod's Star 6.785",
+    "rootGalaxy": "Zaphod's Star",
+    "depth": 6,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Attard 7.233",
+    "rootGalaxy": "Attard",
+    "depth": 7,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Attard 7.424",
+    "rootGalaxy": "Attard",
+    "depth": 7,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Nando 7.914",
+    "rootGalaxy": "Nando",
+    "depth": 7,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Lyra 5.371",
+    "rootGalaxy": "Lyra",
+    "depth": 5,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Orwell 5.858",
+    "rootGalaxy": "Orwell",
+    "depth": 5,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Koontz 6.789",
+    "rootGalaxy": "Koontz",
+    "depth": 6,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Koontz 3.790",
+    "rootGalaxy": "Koontz",
+    "depth": 3,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Al Niyat 5.666",
+    "rootGalaxy": "Al Niyat",
+    "depth": 5,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Hanuman 11.881",
+    "rootGalaxy": "Hanuman",
+    "depth": 11,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Eldorado 6.927",
+    "rootGalaxy": "Eldorado",
+    "depth": 6,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Antares 8.143",
+    "rootGalaxy": "Antares",
+    "depth": 8,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Antares 5.386",
+    "rootGalaxy": "Antares",
+    "depth": 5,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Kuatean 3.817",
+    "rootGalaxy": "Kuatean",
+    "depth": 3,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Outrush 6.678",
+    "rootGalaxy": "Outrush",
+    "depth": 6,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Outrush 9.860",
+    "rootGalaxy": "Outrush",
+    "depth": 9,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Callin 10.701",
+    "rootGalaxy": "Callin",
+    "depth": 10,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Callin 8.777",
+    "rootGalaxy": "Callin",
+    "depth": 8,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Newton 8.694",
+    "rootGalaxy": "Newton",
+    "depth": 8,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Newton 8.832",
+    "rootGalaxy": "Newton",
+    "depth": 8,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Newton 3.847",
+    "rootGalaxy": "Newton",
+    "depth": 3,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Newton 6.953",
+    "rootGalaxy": "Newton",
+    "depth": 6,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Merak 8.911",
+    "rootGalaxy": "Merak",
+    "depth": 8,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Albaniero 12.269",
+    "rootGalaxy": "Albaniero",
+    "depth": 12,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Leman 11.804",
+    "rootGalaxy": "Leman",
+    "depth": 11,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Leman 6.939",
+    "rootGalaxy": "Leman",
+    "depth": 6,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Leman 14.956",
+    "rootGalaxy": "Leman",
+    "depth": 14,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Bravo 4.778",
+    "rootGalaxy": "Bravo",
+    "depth": 4,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Bravo 3.850",
+    "rootGalaxy": "Bravo",
+    "depth": 3,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Zanzibar 11.27",
+    "rootGalaxy": "Zanzibar",
+    "depth": 11,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Zanzibar 9.179",
+    "rootGalaxy": "Zanzibar",
+    "depth": 9,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Zanzibar 12.465",
+    "rootGalaxy": "Zanzibar",
+    "depth": 12,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Zanzibar 11.540",
+    "rootGalaxy": "Zanzibar",
+    "depth": 11,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Virus 12.731",
+    "rootGalaxy": "Virus",
+    "depth": 12,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Virus 9.827",
+    "rootGalaxy": "Virus",
+    "depth": 9,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Virus 4.889",
+    "rootGalaxy": "Virus",
+    "depth": 4,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Dante 8.824",
+    "rootGalaxy": "Dante",
+    "depth": 8,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Kobel 9.663",
+    "rootGalaxy": "Kobel",
+    "depth": 9,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Hercules 13.836",
+    "rootGalaxy": "Hercules",
+    "depth": 13,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Egan 8.668",
+    "rootGalaxy": "Egan",
+    "depth": 8,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Egan 14.864",
+    "rootGalaxy": "Egan",
+    "depth": 14,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Meissa 12.764",
+    "rootGalaxy": "Meissa",
+    "depth": 12,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Alfheim 15.672",
+    "rootGalaxy": "Alfheim",
+    "depth": 15,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Alfheim 15.811",
+    "rootGalaxy": "Alfheim",
+    "depth": 15,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Alfheim 16.826",
+    "rootGalaxy": "Alfheim",
+    "depth": 16,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Alfheim 12.935",
+    "rootGalaxy": "Alfheim",
+    "depth": 12,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Wellen 13.2",
+    "rootGalaxy": "Wellen",
+    "depth": 13,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Sextans 3.797",
+    "rootGalaxy": "Sextans",
+    "depth": 3,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Kiernan 9.354",
+    "rootGalaxy": "Kiernan",
+    "depth": 9,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Kiernan 14.384",
+    "rootGalaxy": "Kiernan",
+    "depth": 14,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Kiernan 9.477",
+    "rootGalaxy": "Kiernan",
+    "depth": 9,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Kiernan 14.533",
+    "rootGalaxy": "Kiernan",
+    "depth": 14,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Misery 13.242",
+    "rootGalaxy": "Misery",
+    "depth": 13,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Misery 5.357",
+    "rootGalaxy": "Misery",
+    "depth": 5,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Solar Beach 9.904",
+    "rootGalaxy": "Solar Beach",
+    "depth": 9,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Solar Beach 16.955",
+    "rootGalaxy": "Solar Beach",
+    "depth": 16,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Cologne 12.718",
+    "rootGalaxy": "Cologne",
+    "depth": 12,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Cologne 8.819",
+    "rootGalaxy": "Cologne",
+    "depth": 8,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Johnson Blue 7.538",
+    "rootGalaxy": "Johnson Blue",
+    "depth": 7,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Deianira 12.704",
+    "rootGalaxy": "Deianira",
+    "depth": 12,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Deianira 16.863",
+    "rootGalaxy": "Deianira",
+    "depth": 16,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Deianira 9.891",
+    "rootGalaxy": "Deianira",
+    "depth": 9,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Deianira 13.910",
+    "rootGalaxy": "Deianira",
+    "depth": 13,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Deianira 5.934",
+    "rootGalaxy": "Deianira",
+    "depth": 5,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Tinar 6.62",
+    "rootGalaxy": "Tinar",
+    "depth": 6,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Tinar 5.92",
+    "rootGalaxy": "Tinar",
+    "depth": 5,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Tinar 6.524",
+    "rootGalaxy": "Tinar",
+    "depth": 6,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Lonesome Man 10.873",
+    "rootGalaxy": "Lonesome Man",
+    "depth": 10,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Lonesome Man 3.918",
+    "rootGalaxy": "Lonesome Man",
+    "depth": 3,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Neato 12.866",
+    "rootGalaxy": "Neato",
+    "depth": 12,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Neato 9.878",
+    "rootGalaxy": "Neato",
+    "depth": 9,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Xanadu 5.788",
+    "rootGalaxy": "Xanadu",
+    "depth": 5,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Juliet 13.687",
+    "rootGalaxy": "Juliet",
+    "depth": 13,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Juliet 11.896",
+    "rootGalaxy": "Juliet",
+    "depth": 11,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Ursae Minor 5.714",
+    "rootGalaxy": "Ursae Minor",
+    "depth": 5,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Ursae Minor 8.772",
+    "rootGalaxy": "Ursae Minor",
+    "depth": 8,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Nosqus 12.905",
+    "rootGalaxy": "Nosqus",
+    "depth": 12,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Nosqus 4.922",
+    "rootGalaxy": "Nosqus",
+    "depth": 4,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Entry School 3.838",
+    "rootGalaxy": "Entry School",
+    "depth": 3,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Entry School 16.916",
+    "rootGalaxy": "Entry School",
+    "depth": 16,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Zeitreich 11.706",
+    "rootGalaxy": "Zeitreich",
+    "depth": 11,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Formica 12.267",
+    "rootGalaxy": "Formica",
+    "depth": 12,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Holm II 3.295",
+    "rootGalaxy": "Holm II",
+    "depth": 3,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Orbil Prime 3.821",
+    "rootGalaxy": "Orbil Prime",
+    "depth": 3,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Orbil Prime 10.853",
+    "rootGalaxy": "Orbil Prime",
+    "depth": 10,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Insentia 6.526",
+    "rootGalaxy": "Insentia",
+    "depth": 6,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Moooster 10.908",
+    "rootGalaxy": "Moooster",
+    "depth": 10,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Logan 16.815",
+    "rootGalaxy": "Logan",
+    "depth": 16,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Logan 12.932",
+    "rootGalaxy": "Logan",
+    "depth": 12,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Sierra 3.271",
+    "rootGalaxy": "Sierra",
+    "depth": 3,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Sierra 3.353",
+    "rootGalaxy": "Sierra",
+    "depth": 3,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Sierra 9.397",
+    "rootGalaxy": "Sierra",
+    "depth": 9,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Sierra 12.487",
+    "rootGalaxy": "Sierra",
+    "depth": 12,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Sierra 10.499",
+    "rootGalaxy": "Sierra",
+    "depth": 10,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Incarcerus 7.761",
+    "rootGalaxy": "Incarcerus",
+    "depth": 7,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Levine 8.109",
+    "rootGalaxy": "Levine",
+    "depth": 8,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Anvil 12.263",
+    "rootGalaxy": "Anvil",
+    "depth": 12,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Drunkula 13.700",
+    "rootGalaxy": "Drunkula",
+    "depth": 13,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Drunkula 13.877",
+    "rootGalaxy": "Drunkula",
+    "depth": 13,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Drunkula 5.919",
+    "rootGalaxy": "Drunkula",
+    "depth": 5,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Raphael 6.435",
+    "rootGalaxy": "Raphael",
+    "depth": 6,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Dorsey 16.946",
+    "rootGalaxy": "Dorsey",
+    "depth": 16,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Ulva Minor 4.846",
+    "rootGalaxy": "Ulva Minor",
+    "depth": 4,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Ulva Minor 6.884",
+    "rootGalaxy": "Ulva Minor",
+    "depth": 6,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Needle 10.739",
+    "rootGalaxy": "Needle",
+    "depth": 10,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Needle 14.852",
+    "rootGalaxy": "Needle",
+    "depth": 14,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Arkin 5.253",
+    "rootGalaxy": "Arkin",
+    "depth": 5,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Arkin 12.474",
+    "rootGalaxy": "Arkin",
+    "depth": 12,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Roald 7.727",
+    "rootGalaxy": "Roald",
+    "depth": 7,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Roald 13.903",
+    "rootGalaxy": "Roald",
+    "depth": 13,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Perfidy 8.447",
+    "rootGalaxy": "Perfidy",
+    "depth": 8,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Alamak 13.68",
+    "rootGalaxy": "Alamak",
+    "depth": 13,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Alamak 6.394",
+    "rootGalaxy": "Alamak",
+    "depth": 6,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Tjetsastralia 9.259",
+    "rootGalaxy": "Tjetsastralia",
+    "depth": 9,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Tjetsastralia 9.264",
+    "rootGalaxy": "Tjetsastralia",
+    "depth": 9,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Al Kalb al Rai 5.763",
+    "rootGalaxy": "Al Kalb al Rai",
+    "depth": 5,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Al Kalb al Rai 12.906",
+    "rootGalaxy": "Al Kalb al Rai",
+    "depth": 12,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Oxabbus 7.24",
+    "rootGalaxy": "Oxabbus",
+    "depth": 7,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Harm's Way 9.281",
+    "rootGalaxy": "Harm's Way",
+    "depth": 9,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Harm's Way 8.350",
+    "rootGalaxy": "Harm's Way",
+    "depth": 8,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Harm's Way 4.429",
+    "rootGalaxy": "Harm's Way",
+    "depth": 4,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Usti 10.743",
+    "rootGalaxy": "Usti",
+    "depth": 10,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Usti 9.774",
+    "rootGalaxy": "Usti",
+    "depth": 9,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Usti 10.828",
+    "rootGalaxy": "Usti",
+    "depth": 10,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Usti 5.833",
+    "rootGalaxy": "Usti",
+    "depth": 5,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Usti 4.834",
+    "rootGalaxy": "Usti",
+    "depth": 4,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG New Zion 13.352",
+    "rootGalaxy": "New Zion",
+    "depth": 13,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG New Zion 12.378",
+    "rootGalaxy": "New Zion",
+    "depth": 12,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Massie 12.191",
+    "rootGalaxy": "Massie",
+    "depth": 12,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Massie 9.299",
+    "rootGalaxy": "Massie",
+    "depth": 9,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Massie 6.475",
+    "rootGalaxy": "Massie",
+    "depth": 6,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Helheim 7.760",
+    "rootGalaxy": "Helheim",
+    "depth": 7,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Grumble 8.814",
+    "rootGalaxy": "Grumble",
+    "depth": 8,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Ankaa 4.885",
+    "rootGalaxy": "Ankaa",
+    "depth": 4,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Fornax 9.665",
+    "rootGalaxy": "Fornax",
+    "depth": 9,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Deshret 11.930",
+    "rootGalaxy": "Deshret",
+    "depth": 11,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Waldrop 4.840",
+    "rootGalaxy": "Waldrop",
+    "depth": 4,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Waldrop 3.876",
+    "rootGalaxy": "Waldrop",
+    "depth": 3,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Minir 7.671",
+    "rootGalaxy": "Minir",
+    "depth": 7,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Minir 4.740",
+    "rootGalaxy": "Minir",
+    "depth": 4,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Minir 4.844",
+    "rootGalaxy": "Minir",
+    "depth": 4,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Faunus 3.692",
+    "rootGalaxy": "Faunus",
+    "depth": 3,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Faunus 10.753",
+    "rootGalaxy": "Faunus",
+    "depth": 10,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Faunus 12.762",
+    "rootGalaxy": "Faunus",
+    "depth": 12,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Faunus 15.796",
+    "rootGalaxy": "Faunus",
+    "depth": 15,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Verne 10.726",
+    "rootGalaxy": "Verne",
+    "depth": 10,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Rerender 13.787",
+    "rootGalaxy": "Rerender",
+    "depth": 13,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Rerender 5.947",
+    "rootGalaxy": "Rerender",
+    "depth": 5,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Wolverton 15.201",
+    "rootGalaxy": "Wolverton",
+    "depth": 15,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Wolverton 3.260",
+    "rootGalaxy": "Wolverton",
+    "depth": 3,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Orchard 6.771",
+    "rootGalaxy": "Orchard",
+    "depth": 6,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Orchard 7.954",
+    "rootGalaxy": "Orchard",
+    "depth": 7,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Belfaire 8.720",
+    "rootGalaxy": "Belfaire",
+    "depth": 8,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Belfaire 11.807",
+    "rootGalaxy": "Belfaire",
+    "depth": 11,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Belfaire 13.949",
+    "rootGalaxy": "Belfaire",
+    "depth": 13,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Cayless 5.937",
+    "rootGalaxy": "Cayless",
+    "depth": 5,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Malin 5.683",
+    "rootGalaxy": "Malin",
+    "depth": 5,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Losage 10.848",
+    "rootGalaxy": "Losage",
+    "depth": 10,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Clute 15.1006",
+    "rootGalaxy": "Clute",
+    "depth": 15,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Clute 14.1144",
+    "rootGalaxy": "Clute",
+    "depth": 14,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Embers 8.597",
+    "rootGalaxy": "Embers",
+    "depth": 8,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG New Cartagena 8.756",
+    "rootGalaxy": "New Cartagena",
+    "depth": 8,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG New Cartagena 6.757",
+    "rootGalaxy": "New Cartagena",
+    "depth": 6,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Freud 7.333",
+    "rootGalaxy": "Freud",
+    "depth": 7,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Bormestr 5.406",
+    "rootGalaxy": "Bormestr",
+    "depth": 5,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Gruel 14.330",
+    "rootGalaxy": "Gruel",
+    "depth": 14,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Gruel 12.514",
+    "rootGalaxy": "Gruel",
+    "depth": 12,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Shayne 8.15",
+    "rootGalaxy": "Shayne",
+    "depth": 8,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Shayne 11.290",
+    "rootGalaxy": "Shayne",
+    "depth": 11,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Yeller 3.453",
+    "rootGalaxy": "Yeller",
+    "depth": 3,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Mannequin 6.140",
+    "rootGalaxy": "Mannequin",
+    "depth": 6,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Mannequin 9.536",
+    "rootGalaxy": "Mannequin",
+    "depth": 9,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Goneid 14.505",
+    "rootGalaxy": "Goneid",
+    "depth": 14,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Lonely Hill 3.715",
+    "rootGalaxy": "Lonely Hill",
+    "depth": 3,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Lonely Hill 16.800",
+    "rootGalaxy": "Lonely Hill",
+    "depth": 16,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Macedon 3.667",
+    "rootGalaxy": "Macedon",
+    "depth": 3,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Macedon 6.675",
+    "rootGalaxy": "Macedon",
+    "depth": 6,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Macedon 4.750",
+    "rootGalaxy": "Macedon",
+    "depth": 4,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Macedon 6.773",
+    "rootGalaxy": "Macedon",
+    "depth": 6,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Macedon 5.854",
+    "rootGalaxy": "Macedon",
+    "depth": 5,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Macedon 4.870",
+    "rootGalaxy": "Macedon",
+    "depth": 4,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Sound 15.1052",
+    "rootGalaxy": "Sound",
+    "depth": 15,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Sound 14.1127",
+    "rootGalaxy": "Sound",
+    "depth": 14,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Morosk 16.679",
+    "rootGalaxy": "Morosk",
+    "depth": 16,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Morosk 5.779",
+    "rootGalaxy": "Morosk",
+    "depth": 5,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Morosk 15.812",
+    "rootGalaxy": "Morosk",
+    "depth": 15,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Morosk 3.961",
+    "rootGalaxy": "Morosk",
+    "depth": 3,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Brujitos 14.29",
+    "rootGalaxy": "Brujitos",
+    "depth": 14,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Brujitos 12.306",
+    "rootGalaxy": "Brujitos",
+    "depth": 12,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Mizraim 15.960",
+    "rootGalaxy": "Mizraim",
+    "depth": 15,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Bellatrix 14.952",
+    "rootGalaxy": "Bellatrix",
+    "depth": 14,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Rharon 7.723",
+    "rootGalaxy": "Rharon",
+    "depth": 7,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Rharon 13.942",
+    "rootGalaxy": "Rharon",
+    "depth": 13,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Virgo 15.780",
+    "rootGalaxy": "Virgo",
+    "depth": 15,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Likian 5.690",
+    "rootGalaxy": "Likian",
+    "depth": 5,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Stoic 7.782",
+    "rootGalaxy": "Stoic",
+    "depth": 7,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Antediluvia 9.803",
+    "rootGalaxy": "Antediluvia",
+    "depth": 9,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Antediluvia 5.888",
+    "rootGalaxy": "Antediluvia",
+    "depth": 5,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Xaigreen 15.673",
+    "rootGalaxy": "Xaigreen",
+    "depth": 15,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Xaigreen 12.765",
+    "rootGalaxy": "Xaigreen",
+    "depth": 12,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Marfik 9.395",
+    "rootGalaxy": "Marfik",
+    "depth": 9,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Haedus 12.250",
+    "rootGalaxy": "Haedus",
+    "depth": 12,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Naenara 8.734",
+    "rootGalaxy": "Naenara",
+    "depth": 8,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Holy Zombie 11.204",
+    "rootGalaxy": "Holy Zombie",
+    "depth": 11,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Holy Zombie 5.334",
+    "rootGalaxy": "Holy Zombie",
+    "depth": 5,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Holy Zombie 13.433",
+    "rootGalaxy": "Holy Zombie",
+    "depth": 13,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Dublin 10.211",
+    "rootGalaxy": "Dublin",
+    "depth": 10,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Magog 13.13",
+    "rootGalaxy": "Magog",
+    "depth": 13,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Magog 8.313",
+    "rootGalaxy": "Magog",
+    "depth": 8,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Bootes 6.146",
+    "rootGalaxy": "Bootes",
+    "depth": 6,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Bootes 10.184",
+    "rootGalaxy": "Bootes",
+    "depth": 10,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Bootes 7.351",
+    "rootGalaxy": "Bootes",
+    "depth": 7,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Farrulus 10.151",
+    "rootGalaxy": "Farrulus",
+    "depth": 10,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Farrulus 4.307",
+    "rootGalaxy": "Farrulus",
+    "depth": 4,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Klein 7.162",
+    "rootGalaxy": "Klein",
+    "depth": 7,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Cliche 4.176",
+    "rootGalaxy": "Cliche",
+    "depth": 4,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Behest 12.375",
+    "rootGalaxy": "Behest",
+    "depth": 12,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Vidal 10.427",
+    "rootGalaxy": "Vidal",
+    "depth": 10,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Gauthier 8.164",
+    "rootGalaxy": "Gauthier",
+    "depth": 8,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Pella 4.245",
+    "rootGalaxy": "Pella",
+    "depth": 4,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Pella 3.537",
+    "rootGalaxy": "Pella",
+    "depth": 3,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Holmeland 6.578",
+    "rootGalaxy": "Holmeland",
+    "depth": 6,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Jerreag 14.468",
+    "rootGalaxy": "Jerreag",
+    "depth": 14,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Tightrope 6.241",
+    "rootGalaxy": "Tightrope",
+    "depth": 6,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Tightrope 9.388",
+    "rootGalaxy": "Tightrope",
+    "depth": 9,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Diaphanous 4.660",
+    "rootGalaxy": "Diaphanous",
+    "depth": 4,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Dozois 6.25",
+    "rootGalaxy": "Dozois",
+    "depth": 6,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Starfish 12.320",
+    "rootGalaxy": "Starfish",
+    "depth": 12,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Wendy Bird 14.471",
+    "rootGalaxy": "Wendy Bird",
+    "depth": 14,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Ink 7.115",
+    "rootGalaxy": "Ink",
+    "depth": 7,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Ink 10.152",
+    "rootGalaxy": "Ink",
+    "depth": 10,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Ink 14.217",
+    "rootGalaxy": "Ink",
+    "depth": 14,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Ink 8.292",
+    "rootGalaxy": "Ink",
+    "depth": 8,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Nesvadba 10.529",
+    "rootGalaxy": "Nesvadba",
+    "depth": 10,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Grandma's Slippers 11.659",
+    "rootGalaxy": "Grandma's Slippers",
+    "depth": 11,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Sui Generis 3.312",
+    "rootGalaxy": "Sui Generis",
+    "depth": 3,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Aegir 10.148",
+    "rootGalaxy": "Aegir",
+    "depth": 10,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Aegir 3.436",
+    "rootGalaxy": "Aegir",
+    "depth": 3,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Ham 11.315",
+    "rootGalaxy": "Ham",
+    "depth": 11,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Toses 6.434",
+    "rootGalaxy": "Toses",
+    "depth": 6,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Mexico Way 10.40",
+    "rootGalaxy": "Mexico Way",
+    "depth": 10,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Mexico Way 11.96",
+    "rootGalaxy": "Mexico Way",
+    "depth": 11,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Mexico Way 13.275",
+    "rootGalaxy": "Mexico Way",
+    "depth": 13,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Silva 11.44",
+    "rootGalaxy": "Silva",
+    "depth": 11,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Merga 8.169",
+    "rootGalaxy": "Merga",
+    "depth": 8,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Yuyu 13.513",
+    "rootGalaxy": "Yuyu",
+    "depth": 13,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Gahan 11.439",
+    "rootGalaxy": "Gahan",
+    "depth": 11,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Gahan 10.481",
+    "rootGalaxy": "Gahan",
+    "depth": 10,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Melur 11.8",
+    "rootGalaxy": "Melur",
+    "depth": 11,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Melur 11.158",
+    "rootGalaxy": "Melur",
+    "depth": 11,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Melur 13.419",
+    "rootGalaxy": "Melur",
+    "depth": 13,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Tegmine 3.348",
+    "rootGalaxy": "Tegmine",
+    "depth": 3,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Tegmine 5.458",
+    "rootGalaxy": "Tegmine",
+    "depth": 5,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Alcmaeon 15.283",
+    "rootGalaxy": "Alcmaeon",
+    "depth": 15,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Alcmaeon 15.318",
+    "rootGalaxy": "Alcmaeon",
+    "depth": 15,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Alcmaeon 11.484",
+    "rootGalaxy": "Alcmaeon",
+    "depth": 11,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Menkalinan 9.167",
+    "rootGalaxy": "Menkalinan",
+    "depth": 9,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Menkalinan 10.492",
+    "rootGalaxy": "Menkalinan",
+    "depth": 10,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Asqerout 13.118",
+    "rootGalaxy": "Asqerout",
+    "depth": 13,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Tiptree 3.65",
+    "rootGalaxy": "Tiptree",
+    "depth": 3,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Geekguard 9.95",
+    "rootGalaxy": "Geekguard",
+    "depth": 9,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Geekguard 9.189",
+    "rootGalaxy": "Geekguard",
+    "depth": 9,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Geekguard 8.546",
+    "rootGalaxy": "Geekguard",
+    "depth": 8,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Benford 5.224",
+    "rootGalaxy": "Benford",
+    "depth": 5,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Omalu 9.361",
+    "rootGalaxy": "Omalu",
+    "depth": 9,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Cardaar 14.490",
+    "rootGalaxy": "Cardaar",
+    "depth": 14,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Mundane 3.108",
+    "rootGalaxy": "Mundane",
+    "depth": 3,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Falsetto 11.405",
+    "rootGalaxy": "Falsetto",
+    "depth": 11,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Falsetto 8.531",
+    "rootGalaxy": "Falsetto",
+    "depth": 8,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG New Greenland 5.272",
+    "rootGalaxy": "New Greenland",
+    "depth": 5,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Garthog 10.84",
+    "rootGalaxy": "Garthog",
+    "depth": 10,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Garthog 6.326",
+    "rootGalaxy": "Garthog",
+    "depth": 6,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Gadar 13.123",
+    "rootGalaxy": "Gadar",
+    "depth": 13,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Gadar 10.377",
+    "rootGalaxy": "Gadar",
+    "depth": 10,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Gadar 14.530",
+    "rootGalaxy": "Gadar",
+    "depth": 14,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Giauzar 3.43",
+    "rootGalaxy": "Giauzar",
+    "depth": 3,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Giauzar 10.150",
+    "rootGalaxy": "Giauzar",
+    "depth": 10,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Hemesath 12.190",
+    "rootGalaxy": "Hemesath",
+    "depth": 12,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Hemesath 6.287",
+    "rootGalaxy": "Hemesath",
+    "depth": 6,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Sonata 5.97",
+    "rootGalaxy": "Sonata",
+    "depth": 5,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Free Thrall 4.553",
+    "rootGalaxy": "Free Thrall",
+    "depth": 4,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Laisez-Faire 3.591",
+    "rootGalaxy": "Laisez-Faire",
+    "depth": 3,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Drogo 8.614",
+    "rootGalaxy": "Drogo",
+    "depth": 8,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Shengesu 8.618",
+    "rootGalaxy": "Shengesu",
+    "depth": 8,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Coercion 6.579",
+    "rootGalaxy": "Coercion",
+    "depth": 6,
+    "isFullyExplored": false,
+    "levels": [
+      {
+        "galaxy": "DG Coercion 6.579",
+        "mobs": [
+          {
+            "name": "kitfu",
+            "ship": "SawtoothX",
+            "level": 350,
+            "amount": 6
+          }
+        ]
+      }
+    ]
   }
 ]

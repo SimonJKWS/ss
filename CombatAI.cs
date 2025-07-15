@@ -180,54 +180,12 @@ namespace ssbot_6_cs
         public override bool Update(bool allowMovement, bool allowRotation, out bool moved, float maxTargetRange = 2000, Entity? priorityTarget = null)
         {
             moved = false;
-
-
-                // Step 1: Identify the Engineer bot
-                BotInstance? engineerBot = Program.bots.FirstOrDefault(b => b.name == "Morphine");
-
-                if (engineerBot == null)
-                {
-                    engineerBot = Program.bots.FirstOrDefault(b => b.botSettings.squadRole == AI_Assist.Role.FC);
-                }
-                // Step 2: Compute distances
-                float engineerDistance = Vector2.Distance(bot.playerEntity.position, engineerBot.playerEntity.position);
-
-                // Step 3: Restrict movement if beyond allowed range
-                if (engineerDistance >= 2000f & bot.ai is AI_Assist)
-                {
-                    bot.LogAction("Too far from Engineer (>2000 units), moving closer.");
-                    if (allowMovement)
-                    {
-                        bot.Autopilot(engineerBot.playerEntity.position);
-                        moved = true;
-                    }
-                    bot.Shoot(false);
-                    return false; // Do not execute normal combat logic if too far
-                }
-
-
-                // Step 4: Target selection logic
-                target = priorityTarget;
+            target = priorityTarget;
+            // Priority target
             if (target == null) GetPriorityTarget();
+            // Normal target
             if (target == null) GetTarget(maxTargetRange);
-
-            string targetName = target != null ? target.name : "None";
-            string shipName = target != null && !string.IsNullOrEmpty(target.shipname) ? target.shipname : "Unknown";
-
-            // 🔹 Fix implicit conversion from double to float
-            float shieldPercentage = target != null ? (float)(target.shieldPercent) : 0f;
-            float energyPercentage = target != null ? (float)(target.energyPercent) : 0f;
-
-            // 🔹 Rename 'distance' to 'targetDistance' to avoid CS0128 error
-            float targetDistance = target != null ? bot.playerEntity.Distance(target) : 0f;
-
-            // 🔹 Corrected label format
-            string targetInfo = $"{targetName} ({shipName}) | Shields: {shieldPercentage:F1}% | Energy: {energyPercentage:F1}% | Distance: {targetDistance:F1}m";
-            if (BotWindow.instance != null)
-            {
-                BotWindow.instance?.UpdateBotTarget(bot.playerEntity.name, targetInfo);
-            }
-
+            // Unshoot
             if (target == null)
             {
                 bot.Shoot(false);
@@ -236,34 +194,6 @@ namespace ssbot_6_cs
                 LogCombatState("Idle");
                 return false;
             }
-
-            // Step 5: Compute additional distances
-            float gunnerToTargetDist = Vector2.Distance(bot.playerEntity.position, target.position);
-            float engineerToTargetDist = Vector2.Distance(engineerBot.playerEntity.position, target.position);
-
-            Weapon selectedWeapon = GetOptimalWeapon(gunnerToTargetDist) ?? GetHighestDpsWeapon();
-            float maxAllowedDistance = 10000f + selectedWeapon.range; // Allowable range to engage target
-
-            // Step 6: Check if the target is too far away
-            if (engineerToTargetDist > maxAllowedDistance && bot.ai is AI_Assist)
-            {
-                bot.LogAction($"Target too far from bot ({gunnerToTargetDist - selectedWeapon.range} units), repositioning.");
-
-                // Find a midpoint position between Engineer and Target
-                Vector2 directionToTarget = target.position - engineerBot.playerEntity.position;
-                if (directionToTarget.x != 0 || directionToTarget.y != 0) directionToTarget.Normalize();
-
-                Vector2 idealPosition = engineerBot.playerEntity.position + directionToTarget * 2000f;
-
-                if (allowMovement)
-                {
-                    bot.Autopilot(idealPosition);
-                    moved = true;
-                }
-                bot.Shoot(false);
-                return false; // Do not engage directly yet
-            }
-
             // Step 7: Normal combat logic below this point since we're within safe range of Engineer
             if (!target.isVisible && allowMovement)
             {

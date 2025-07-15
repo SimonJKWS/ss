@@ -127,6 +127,7 @@ namespace ssbot_6_cs {
         public Lockouts lockouts = new();
         public string insideDungeon = "";
         public bool tractorUsedThisFrame;
+
         public bool weaponUsedThisFrame;
         public GalaxyPath? currentPath;
         public bool hasWarp4 = true;
@@ -788,7 +789,7 @@ namespace ssbot_6_cs {
             {
                 if (forwardDot > 0.9f
                     && velocityDot > 0.99f
-                    && ai is AI_Assist
+                    && ai is AI_Assist 
                     && AI_Assist.useWarpers)
                 {
                     var item = inventory.GetItem(Program.WarperDevices);
@@ -1224,16 +1225,38 @@ namespace ssbot_6_cs {
         }
 
         private bool mtxTractor;
-        public async void Tractor(Entity target) {
-            if(mtxTractor) return;
+        public async void Tractor(Entity target)
+        {
+            if (mtxTractor) return;
             mtxTractor = true;
             tractorUsedThisFrame = true;
             SelectTarget(target.id);
-            if(!target.isTractored || !playerEntity.isTractored) {
+            if (!target.isTractored || !playerEntity.isTractored)
+            {
                 SendKey((char)0x47); // G
                 await Task.Delay(1500);
             }
             mtxTractor = false;
+        }
+        private bool mtxUntractor;
+
+        // Call this to “release” a tractored target
+        public async void Untractor(Entity target)
+        {
+            if (mtxUntractor) return;
+            mtxUntractor = true;
+
+            // Make sure the correct entity is selected
+            SelectTarget(target.id);
+
+            // Only send the key if the target or yourself is currently tractored
+            if (target.isTractored || playerEntity.isTractored)
+            {
+                SendKey((char)0x47); // G toggles tractor beam off
+                await Task.Delay(1500);
+            }
+
+            mtxUntractor = false;
         }
 
 
@@ -1377,8 +1400,8 @@ namespace ssbot_6_cs {
             var accelAddr = playerEntity.baseAddress + Memory.Offsets.entity_acceleration;
             double boosted = baseAcceleration * hackMultiplier;
             // clamp so we never go below 0.0033
-            if (boosted < 0.0001645)
-                boosted = 0.0001645;
+            if (boosted < 0.001045)
+                boosted = 0.001045;
             if (playerEntity.shipname == "Ruined Haraka")
                 boosted = 0.005;
             memory.Write(boosted, accelAddr);
@@ -1393,9 +1416,9 @@ namespace ssbot_6_cs {
             double boosted = baseTurning * hackMultiplier;
 
             // clamp so we never go below 0.0033
-            if (boosted < 0.0033)
+            if (boosted < 0.0053)
             {
-                boosted = 0.0033;
+                boosted = 0.0053;
             }
             if (boosted > 0.009)
             {
@@ -1491,8 +1514,8 @@ namespace ssbot_6_cs {
             bool invited = memory.Read<byte>(memory.squadInviteToggle.finalAddress) == 1;
             if (!invited)
             {
-                Log("Not invited");
-                return;
+                Log("Not invited, TO BE FIXED");
+                //return;
             }
 
             // 2) read & parse out the inviter name
@@ -1505,8 +1528,8 @@ namespace ssbot_6_cs {
             if (!new[] { "Torment", "starbot" }
                     .Any(n => inviter.Equals(n, StringComparison.OrdinalIgnoreCase)))
             {
-                Log($"Invite from '{inviter}' ignored.");
-                return;
+                Log($"Invite from '{inviter}' ignored. TO BE FIXED");
+                //return;
             }
 
             // 4) give the UI a moment to draw
@@ -1515,10 +1538,10 @@ namespace ssbot_6_cs {
             var squadPos = memory.ReadGUIPos(memory.squadInvitePos);
             if (squadPos == Vector2.zero)
             {
-                return;
+                //return;
             }
             // 5) click the “Join” button at your measured offset (+35, +150)
-            await LeftClick(squadPos + new Vector2(35, 150));
+            await LeftClick(new Vector2(126, 246));
 
             Log($"Joined squad invite from {inviter}");
         }
@@ -1548,7 +1571,7 @@ namespace ssbot_6_cs {
                 lastTargetWormhole = wormhole.name;
                 SelectTarget(ref wormhole, true);
                 Jump();
-                Thread.Sleep(500);
+                Thread.Sleep(100);
                 UpdatePlayerData();
                 entityList.Update(memory, this);
             }
@@ -2246,7 +2269,7 @@ namespace ssbot_6_cs {
                             SetPathTo(forceMoveToGalaxy);
                             TraversePath();
                             //combatai?.Update(false);
-                            Thread.Sleep(30);
+                            Thread.Sleep(10);
                             continue;
                         } else {
                             forceMoveToGalaxy = "";

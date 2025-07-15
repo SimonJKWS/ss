@@ -297,9 +297,9 @@ namespace ssbot_6_cs {
                     LogAction("Going home");
                     bot.SetPathTo(homeSystem.name);
                     bot.TraversePath();
-                } else {
-                    bot.StopShip();
-                }
+                } else {                   
+                        bot.StopShip();
+                    }               
                 return;
             }
             // Get new target

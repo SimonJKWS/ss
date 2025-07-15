@@ -1,3 +1,34 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "Brawler Fleet",
+      "lockoutStart": 1752586139165,
+      "lockoutTime": 228660000
+    },
+    {
+      "lockoutGalaxy": "Zenith Fleet",
+      "lockoutStart": 1752586588828,
+      "lockoutTime": 228210000
+    },
+    {
+      "lockoutGalaxy": "Artillery Fleet",
+      "lockoutStart": 1752586954462,
+      "lockoutTime": 227844000
+    },
+    {
+      "lockoutGalaxy": "Protection Fleet",
+      "lockoutStart": 1752587169013,
+      "lockoutTime": 227630000
+    },
+    {
+      "lockoutGalaxy": "Apex Fleet",
+      "lockoutStart": 1752588215917,
+      "lockoutTime": 226583000
+    },
+    {
+      "lockoutGalaxy": "DG Conundrum 0.1021",
+      "lockoutStart": 1752597401978,
+      "lockoutTime": 3600000
+    }
+  ]
 }

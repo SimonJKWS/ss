@@ -103,6 +103,9 @@ namespace ssbot_6_cs
                 else if (UberNames.Contains(ship.name))
                 {
                     LogAndSelectTarget(Program.LogWhite, $"{player.name} Uber spotted: {ship.name} in {currentLocation}", ship.id);
+                    LogAndSelectTarget(Program.LogWhite, $"{player.name} Uber spotted: {ship.name} in {currentLocation}", ship.id);
+                    LogAndSelectTarget(Program.LogWhite, $"{player.name} Uber spotted: {ship.name} in {currentLocation}", ship.id);
+                    LogAndSelectTarget(Program.LogWhite, $"{player.name} Uber spotted: {ship.name} in {currentLocation}", ship.id);
                 }
                 else if (WatchTeams.Contains(ship.teamname))
                 {

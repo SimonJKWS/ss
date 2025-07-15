@@ -64,7 +64,17 @@ namespace ssbot_6_cs {
         public static readonly string[] MainWeapons = new string[] {
             "Advanced Red Photon Asteroid Drill", "Capital Armageddon Laser Core", "Capital Armageddon Laser Prototype", "Hermes Fire Starter"
         };
-        
+
+
+        public static readonly string[] GreenTrackers = new string[]
+        {
+            "Temporal Tracker"
+        };
+
+        public static readonly string[] BlueTrackers = new string[]
+        {
+            "Tuned Temporal Tracker"
+        };
         public static readonly string[] TorchNames = new string[] { "Radish Torch", "Twisted Torch", "Nectar Torch" };
         public static readonly string[] DPEAuraNames = new string[] { "Celestial Offensive Order", "Celestial Devastation Order","Commander's Elevation", "Commander's Enlightenment" };
         public static readonly string[] HealingWeapons = new string[] { "Anti-Transmographic Decombulator" };
@@ -124,13 +134,18 @@ namespace ssbot_6_cs {
         public static readonly string[] PromEnergyBanks = new string[] { "HBT-900 Energy", "Celestial Stellar Battery" };
         // Prospecting (Temp: ,"Perilous Space", "Kalthi Depths", "Subspace Dimension"
         public static readonly string[] ProspectableLayers = new string[] { 
-            "EarthForce Space", "Wild Space", //"Kalthi Depths" //"Perilous Space"
+            "EarthForce Space", "Wild Space", 
+            //"Kalthi Depths" 
+            //"Perilous Space"
         };
 
         public static readonly string[] SystemScanners = new string[] { "EDVAC Intensive Prospecting Scanner", "Test Prospect Scanner" };
         public static readonly string[] SurfaceScanners = new string[] { "Assayer's Scanner", "Test Scanner" };
         public static readonly string[] ProspectorBeams = new string[] { "Drilling Beam", "Deeper Core Drilling Beam", "Precision Drilling Beam", "Sensitive Drilling Beam" };
-        public static readonly string[] IgnoredProspectableNodes = new string[] { "Silicon", "Metals", "Nuclear Waste", "Xeno Isotope", "Pyrite", "Tin", "Jelly Beans", "Copper", "Titanium", "Rubicite", "Laconia", "Diamond", "Gold", "Alien Bacteria", "Bacta", "Frozen Blob", "Promethium Crystals", "Platinum"
+        public static readonly string[] IgnoredProspectableNodes = new string[] 
+        { "Silicon", "Metals", "Nuclear Waste", "Xeno Isotope", "Pyrite", 
+          //"Tin", "Jelly Beans", "Copper", "Titanium", "Rubicite", "Laconia", "Diamond", "Gold", "Alien Bacteria", "Bacta", "Frozen Blob", "Promethium Crystals", "Platinum"
+
         };
 
         public const long ProspectingCooldown = 48 * 60 * 60 * 1000; // 48 hours
@@ -143,10 +158,10 @@ namespace ssbot_6_cs {
         public static string team = "Trawlers";     // "Eminence Front"  "Trawlers"
         public static string homeAIBase = "Zoimer";     //AI Base in HomeGalaxy (Where ships are docked)
 
-        public static string homeGalaxyEF = "Lagtown";
+        public static string homeGalaxyEF = "Silence";
         public static string dumpBaseEF = "Dump";
         public static string teamEF = "Eminence Front";
-        public static string homeAIBaseEF = "Lindres";
+        public static string homeAIBaseEF = "Malanje";
 
         public static readonly string[] AnatolianGalaxies = new[]
         {
@@ -200,14 +215,13 @@ namespace ssbot_6_cs {
         [STAThread]
         static void Main() {
             ApplicationConfiguration.Initialize();
-
+            
             startTime = time;
 
             using(Process.GetCurrentProcess())
             using(ProcessModule module = Process.GetCurrentProcess().MainModule) {
                 _hookId = SetWindowsHookEx(WH_KEYBOARD_LL, HookCallback, GetModuleHandle(module.ModuleName), 0);
             }
-
             ItemDatabase.FixMultiplierShittery();
             Application.Run(new BotWindow());
             UnhookWindowsHookEx(_hookId);

@@ -2,7 +2,13 @@
   {
     "id": 0,
     "name": "Empyreal Pulse Cannon",
-    "range": 1522,
-    "dps": 1312826
+    "range": 1068,
+    "dps": 544477
+  },
+  {
+    "id": 0,
+    "name": "Slice and Dice",
+    "range": 928,
+    "dps": 1049560
   }
 ]

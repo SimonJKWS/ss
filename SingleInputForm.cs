@@ -8,11 +8,18 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using System.IO;
+using System.Text;
 
 namespace ssbot_6_cs {
     public partial class SingleInputForm: Form {
         private static SingleInputForm singleInputForm;
-        public enum Mode { SetAssistApTarget, OpenAlts }
+        public enum Mode
+        {
+            SetAssistApTarget,
+            OpenAlts,
+            BlueprintRequirements    // ← new mode
+        }
         public Mode mode;
         public SingleInputForm() {
             InitializeComponent();
@@ -29,10 +36,13 @@ namespace ssbot_6_cs {
             singleInputForm.UpdateLabel();
         }
 
-        public void UpdateLabel() {
-            label1.Text = mode switch {
+        public void UpdateLabel()
+        {
+            label1.Text = mode switch
+            {
                 Mode.SetAssistApTarget => "Enter Assist AP Target",
                 Mode.OpenAlts => "Enter Character Names",
+                Mode.BlueprintRequirements => "Enter item to build",
                 _ => "Unknown mode"
             };
         }
@@ -96,6 +106,39 @@ namespace ssbot_6_cs {
                         }
                     }
                     break;
+                case Mode.BlueprintRequirements:
+                    // 1) Read the item name
+                    var itemName = textBox1.Text.Trim();
+                    if (string.IsNullOrEmpty(itemName))
+                    {
+                        MessageBox.Show(
+                            "Please enter an item name.",
+                            "Input Required",
+                            MessageBoxButtons.OK,
+                            MessageBoxIcon.Warning
+                        );
+                        return;
+                    }
+
+                    // 2) Build the requirements tree
+                    var reqTree = BlueprintRequirementHelper.GetFullBuildRequirements(itemName);
+
+                    // 3) Render both the tree and the shopping list
+                    var sb = new StringBuilder();
+                    using (var sw = new StringWriter(sb))
+                    {
+                        BlueprintRequirementHelper.PrintRequirementsTree(reqTree, sw);
+                        sw.WriteLine();
+                        sw.WriteLine("=== Shopping List ===");
+                        BlueprintRequirementHelper.PrintShoppingList(reqTree, sw);
+                    }
+
+                    // 4) Show it back in the big textbox
+                    textBox1.Text = sb.ToString();
+
+                    // Don’t Hide()—leave the form open so the user can scroll through results
+                    return;
+
                 default:
                     break;
             }

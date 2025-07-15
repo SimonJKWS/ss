@@ -1,0 +1,542 @@
+[
+  {
+    "galaxy": "Dark Altar",
+    "planetScans": [
+      {
+        "type": 1,
+        "typeName": "59076",
+        "name": "Thanatos",
+        "scanString": "Scan: [Thanatos (Main Sequence Star (A0 V class))] Heavy Gravity, Blistering, Noxious. Base Slots: 4. Detected resources: Loads of [Metals] (117), Loads of [Silicon] (128).",
+        "contains": [
+          {
+            "Name": "Metals",
+            "PerSlot": 117,
+            "TotalAmount": 468
+          },
+          {
+            "Name": "Silicon",
+            "PerSlot": 128,
+            "TotalAmount": 512
+          }
+        ],
+        "BaseSlots": 4
+      },
+      {
+        "type": 1,
+        "typeName": "59076",
+        "name": "Smilesun",
+        "scanString": "Scan: [Smilesun (Main Sequence Star (K5 V class))] Low Gravity, Temperate, Terran. Base Slots: 2. Detected resources: Loads of [Metals] (105), Loads of [Silicon] (107), Loads of [Space Oats] (115), Ruins of Faranji, Ruins of Mzungu.",
+        "contains": [
+          {
+            "Name": "Metals",
+            "PerSlot": 105,
+            "TotalAmount": 210
+          },
+          {
+            "Name": "Silicon",
+            "PerSlot": 107,
+            "TotalAmount": 214
+          },
+          {
+            "Name": "Space Oats",
+            "PerSlot": 115,
+            "TotalAmount": 230
+          }
+        ],
+        "BaseSlots": 2
+      },
+      {
+        "type": 1,
+        "typeName": "59076",
+        "name": "Hreb",
+        "scanString": "Scan: [Hreb (Main Sequence Star (A0 V class))] Normal Gravity, Temperate, Noxious. Base Slots: 3. Detected resources: none.",
+        "contains": [],
+        "BaseSlots": 3
+      },
+      {
+        "type": 0,
+        "typeName": "57172",
+        "name": "Zho???Rell",
+        "scanString": "Scan: [Zho￢ﾀﾙRell (Hreb)]  Base Slots: 1. Detected resources: none.",
+        "contains": [],
+        "BaseSlots": 1
+      },
+      {
+        "type": 1,
+        "typeName": "59076",
+        "name": "Unclean Stove",
+        "scanString": "Scan: [Unclean Stove (Main Sequence Star (A0 V class))] Heavy Gravity, Blistering, Noxious. Base Slots: 4. Detected resources: Loads of [Nuclear Waste] (77), Loads of [Metals] (91), Loads of [Silicon] (125), Ruins of Vazaha.",
+        "contains": [
+          {
+            "Name": "Nuclear Waste",
+            "PerSlot": 77,
+            "TotalAmount": 308
+          },
+          {
+            "Name": "Metals",
+            "PerSlot": 91,
+            "TotalAmount": 364
+          },
+          {
+            "Name": "Silicon",
+            "PerSlot": 125,
+            "TotalAmount": 500
+          }
+        ],
+        "BaseSlots": 4
+      },
+      {
+        "type": 0,
+        "typeName": "57172",
+        "name": "Sari",
+        "scanString": "Scan: [Sari (Unclean Stove)]  Base Slots: 1. Detected resources: Loads of [Metals] (114), Loads of [Silicon] (123).",
+        "contains": [
+          {
+            "Name": "Metals",
+            "PerSlot": 114,
+            "TotalAmount": 114
+          },
+          {
+            "Name": "Silicon",
+            "PerSlot": 123,
+            "TotalAmount": 123
+          }
+        ],
+        "BaseSlots": 1
+      },
+      {
+        "type": 0,
+        "typeName": "57172",
+        "name": "Pahrump",
+        "scanString": "Scan: [Pahrump (Sludgetide)]  Base Slots: 1. Detected resources: Loads of [Metals] (114), Loads of [Silicon] (93).",
+        "contains": [
+          {
+            "Name": "Metals",
+            "PerSlot": 114,
+            "TotalAmount": 114
+          },
+          {
+            "Name": "Silicon",
+            "PerSlot": 93,
+            "TotalAmount": 93
+          }
+        ],
+        "BaseSlots": 1
+      },
+      {
+        "type": 1,
+        "typeName": "59076",
+        "name": "Sludgetide",
+        "scanString": "Scan: [Sludgetide (Main Sequence Star (A0 V class))] Heavy Gravity, Temperate, Noxious. Base Slots: 4. Detected resources: Loads of [Metals] (71).",
+        "contains": [
+          {
+            "Name": "Metals",
+            "PerSlot": 71,
+            "TotalAmount": 284
+          }
+        ],
+        "BaseSlots": 4
+      },
+      {
+        "type": 0,
+        "typeName": "57172",
+        "name": "Pale Moonlight",
+        "scanString": "Scan: [Pale Moonlight (Sludgetide)]  Base Slots: 1. Detected resources: Loads of [Metals] (80), Loads of [Silicon] (111), A bit of [Quantumum] (5).",
+        "contains": [
+          {
+            "Name": "Metals",
+            "PerSlot": 80,
+            "TotalAmount": 80
+          },
+          {
+            "Name": "Silicon",
+            "PerSlot": 111,
+            "TotalAmount": 111
+          },
+          {
+            "Name": "Quantumum",
+            "PerSlot": 5,
+            "TotalAmount": 5
+          }
+        ],
+        "BaseSlots": 1
+      },
+      {
+        "type": 1,
+        "typeName": "59076",
+        "name": "Tarclonis",
+        "scanString": "Scan: [Tarclonis (Main Sequence Star (A0 V class))] Low Gravity, Frozen, Noxious. Base Slots: 2. Detected resources: Loads of [Metals] (87), Loads of [Silicon] (100), Ruins of Faranji.",
+        "contains": [
+          {
+            "Name": "Metals",
+            "PerSlot": 87,
+            "TotalAmount": 174
+          },
+          {
+            "Name": "Silicon",
+            "PerSlot": 100,
+            "TotalAmount": 200
+          }
+        ],
+        "BaseSlots": 2
+      },
+      {
+        "type": 1,
+        "typeName": "59076",
+        "name": "Carmac",
+        "scanString": "Scan: [Carmac (Main Sequence Star (K5 V class))] Heavy Gravity, Blistering, Gaseous. Base Slots: 6. Detected resources: none.",
+        "contains": [],
+        "BaseSlots": 6
+      },
+      {
+        "type": 0,
+        "typeName": "57172",
+        "name": "Dim",
+        "scanString": "Scan: [Dim (Carmac)]  Base Slots: 1. Detected resources: none.",
+        "contains": [],
+        "BaseSlots": 1
+      },
+      {
+        "type": 0,
+        "typeName": "57172",
+        "name": "Bule Hiding Spot",
+        "scanString": "Scan: [Bule Hiding Spot (Lifre)]  Base Slots: 1. Detected resources: Loads of [Metals] (115), A little [Laconia] (3).",
+        "contains": [
+          {
+            "Name": "Metals",
+            "PerSlot": 115,
+            "TotalAmount": 115
+          },
+          {
+            "Name": "Laconia",
+            "PerSlot": 3,
+            "TotalAmount": 3
+          }
+        ],
+        "BaseSlots": 1
+      },
+      {
+        "type": 0,
+        "typeName": "57172",
+        "name": "Nusa",
+        "scanString": "Scan: [Nusa (Lifre)]  Base Slots: 1. Detected resources: Loads of [Metals] (119), Plenty of [Silicon] (47).",
+        "contains": [
+          {
+            "Name": "Metals",
+            "PerSlot": 119,
+            "TotalAmount": 119
+          },
+          {
+            "Name": "Silicon",
+            "PerSlot": 47,
+            "TotalAmount": 47
+          }
+        ],
+        "BaseSlots": 1
+      },
+      {
+        "type": 0,
+        "typeName": "57172",
+        "name": "Lamatro",
+        "scanString": "Scan: [Lamatro (Lifre)]  Base Slots: 1. Detected resources: none.",
+        "contains": [],
+        "BaseSlots": 1
+      },
+      {
+        "type": 1,
+        "typeName": "59076",
+        "name": "Lifre",
+        "scanString": "Scan: [Lifre (Main Sequence Star (K5 V class))] Heavy Gravity, Blistering, Gaseous. Base Slots: 5. Detected resources: none.",
+        "contains": [],
+        "BaseSlots": 5
+      },
+      {
+        "type": 0,
+        "typeName": "57172",
+        "name": "Ikkaikkajiian",
+        "scanString": "Scan: [Ikkaikkajiian (Smog)]  Base Slots: 1. Detected resources: none.",
+        "contains": [],
+        "BaseSlots": 1
+      },
+      {
+        "type": 1,
+        "typeName": "59076",
+        "name": "Smog",
+        "scanString": "Scan: [Smog (Main Sequence Star (K5 V class))] Heavy Gravity, Blistering, Gaseous. Base Slots: 5. Detected resources: Loads of [Metals] (118).",
+        "contains": [
+          {
+            "Name": "Metals",
+            "PerSlot": 118,
+            "TotalAmount": 590
+          }
+        ],
+        "BaseSlots": 5
+      },
+      {
+        "type": 0,
+        "typeName": "57172",
+        "name": "Greyscar",
+        "scanString": "Scan: [Greyscar (Disgusting)]  Base Slots: 1. Detected resources: Loads of [Metals] (128).",
+        "contains": [
+          {
+            "Name": "Metals",
+            "PerSlot": 128,
+            "TotalAmount": 128
+          }
+        ],
+        "BaseSlots": 1
+      },
+      {
+        "type": 1,
+        "typeName": "59076",
+        "name": "Disgusting",
+        "scanString": "Scan: [Disgusting (Main Sequence Star (K5 V class))] Heavy Gravity, Temperate, Gaseous. Base Slots: 5. Detected resources: A bunch of [Psion Icicles] (10).",
+        "contains": [
+          {
+            "Name": "Psion Icicles",
+            "PerSlot": 10,
+            "TotalAmount": 50
+          }
+        ],
+        "BaseSlots": 5
+      },
+      {
+        "type": 0,
+        "typeName": "57172",
+        "name": "Nistram",
+        "scanString": "Scan: [Nistram (Disgusting)]  Base Slots: 1. Detected resources: Loads of [Metals] (126), Loads of [Silicon] (124).",
+        "contains": [
+          {
+            "Name": "Metals",
+            "PerSlot": 126,
+            "TotalAmount": 126
+          },
+          {
+            "Name": "Silicon",
+            "PerSlot": 124,
+            "TotalAmount": 124
+          }
+        ],
+        "BaseSlots": 1
+      },
+      {
+        "type": 1,
+        "typeName": "59076",
+        "name": "Skalding",
+        "scanString": "Scan: [Skalding (Main Sequence Star (B7 V class))] Low Gravity, Frozen, Noxious. Base Slots: 2. Detected resources: none.",
+        "contains": [],
+        "BaseSlots": 2
+      },
+      {
+        "type": 1,
+        "typeName": "59076",
+        "name": "Flavour",
+        "scanString": "Scan: [Flavour (Main Sequence Star (B7 V class))] Normal Gravity, Blistering, Gaseous. Base Slots: 3. Detected resources: none.",
+        "contains": [],
+        "BaseSlots": 3
+      },
+      {
+        "type": 1,
+        "typeName": "59076",
+        "name": "Cella Pharus",
+        "scanString": "Scan: [Cella Pharus (Main Sequence Star (B7 V class))] Normal Gravity, Temperate, Terran. Base Slots: 3. Detected resources: Loads of [Space Oats] (95), Loads of [Baobabs] (98).",
+        "contains": [
+          {
+            "Name": "Space Oats",
+            "PerSlot": 95,
+            "TotalAmount": 285
+          },
+          {
+            "Name": "Baobabs",
+            "PerSlot": 98,
+            "TotalAmount": 294
+          }
+        ],
+        "BaseSlots": 3
+      },
+      {
+        "type": 0,
+        "typeName": "57172",
+        "name": "Final Rest",
+        "scanString": "Scan: [Final Rest (Cella Pharus)]  Base Slots: 1. Detected resources: none.",
+        "contains": [],
+        "BaseSlots": 1
+      },
+      {
+        "type": 0,
+        "typeName": "57172",
+        "name": "Asante",
+        "scanString": "Scan: [Asante (Cella Pharus)]  Base Slots: 1. Detected resources: A bit of [Psion Icicles] (6).",
+        "contains": [
+          {
+            "Name": "Psion Icicles",
+            "PerSlot": 6,
+            "TotalAmount": 6
+          }
+        ],
+        "BaseSlots": 1
+      },
+      {
+        "type": 1,
+        "typeName": "59076",
+        "name": "Infected Blisters",
+        "scanString": "Scan: [Infected Blisters (Main Sequence Star (B7 V class))] Low Gravity, Blistering, Noxious. Base Slots: 2. Detected resources: Loads of [Nuclear Waste] (105), Loads of [Metals] (128), Loads of [Silicon] (122), Plenty of Dunes (34).",
+        "contains": [
+          {
+            "Name": "Nuclear Waste",
+            "PerSlot": 105,
+            "TotalAmount": 210
+          },
+          {
+            "Name": "Metals",
+            "PerSlot": 128,
+            "TotalAmount": 256
+          },
+          {
+            "Name": "Silicon",
+            "PerSlot": 122,
+            "TotalAmount": 244
+          }
+        ],
+        "BaseSlots": 2
+      },
+      {
+        "type": 1,
+        "typeName": "59076",
+        "name": "Zenon",
+        "scanString": "Scan: [Zenon (Main Sequence Star (B7 V class))] Low Gravity, Frozen, Gaseous. Base Slots: 2. Detected resources: none.",
+        "contains": [],
+        "BaseSlots": 2
+      },
+      {
+        "type": 0,
+        "typeName": "57172",
+        "name": "Explorer's Rest",
+        "scanString": "Scan: [Explorer's Rest (Zenon)]  Base Slots: 1. Detected resources: none.",
+        "contains": [],
+        "BaseSlots": 1
+      },
+      {
+        "type": 1,
+        "typeName": "59076",
+        "name": "Crevice",
+        "scanString": "Scan: [Crevice (Main Sequence Star (B7 V class))] Normal Gravity, Frozen, Gaseous. Base Slots: 3. Detected resources: Loads of [Metals] (124), Loads of [Silicon] (95), A bunch of [Jelly Beans] (16).",
+        "contains": [
+          {
+            "Name": "Metals",
+            "PerSlot": 124,
+            "TotalAmount": 372
+          },
+          {
+            "Name": "Silicon",
+            "PerSlot": 95,
+            "TotalAmount": 285
+          },
+          {
+            "Name": "Jelly Beans",
+            "PerSlot": 16,
+            "TotalAmount": 48
+          }
+        ],
+        "BaseSlots": 3
+      },
+      {
+        "type": 0,
+        "typeName": "57172",
+        "name": "Carlas",
+        "scanString": "Scan: [Carlas (Deepfreeze Vector)]  Base Slots: 1. Detected resources: Loads of [Nuclear Waste] (91), Loads of [Metals] (117), Loads of [Silicon] (128).",
+        "contains": [
+          {
+            "Name": "Nuclear Waste",
+            "PerSlot": 91,
+            "TotalAmount": 91
+          },
+          {
+            "Name": "Metals",
+            "PerSlot": 117,
+            "TotalAmount": 117
+          },
+          {
+            "Name": "Silicon",
+            "PerSlot": 128,
+            "TotalAmount": 128
+          }
+        ],
+        "BaseSlots": 1
+      },
+      {
+        "type": 1,
+        "typeName": "59076",
+        "name": "Deepfreeze Vector",
+        "scanString": "Scan: [Deepfreeze Vector (Main Sequence Star (K5 V class))] Low Gravity, Frozen, Gaseous. Base Slots: 2. Detected resources: none.",
+        "contains": [],
+        "BaseSlots": 2
+      },
+      {
+        "type": 1,
+        "typeName": "59076",
+        "name": "Menthemele",
+        "scanString": "Scan: [Menthemele (Main Sequence Star (A0 V class))] Normal Gravity, Frozen, Gaseous. Base Slots: 3. Detected resources: Loads of [Nuclear Waste] (100), Loads of [Metals] (100), Loads of [Silicon] (117).",
+        "contains": [
+          {
+            "Name": "Nuclear Waste",
+            "PerSlot": 100,
+            "TotalAmount": 300
+          },
+          {
+            "Name": "Metals",
+            "PerSlot": 100,
+            "TotalAmount": 300
+          },
+          {
+            "Name": "Silicon",
+            "PerSlot": 117,
+            "TotalAmount": 351
+          }
+        ],
+        "BaseSlots": 3
+      },
+      {
+        "type": 0,
+        "typeName": "57172",
+        "name": "Magramal",
+        "scanString": "Scan: [Magramal (Menthemele)]  Base Slots: 1. Detected resources: none.",
+        "contains": [],
+        "BaseSlots": 1
+      },
+      {
+        "type": 0,
+        "typeName": "57172",
+        "name": "Sorreneo",
+        "scanString": "Scan: [Sorreneo (Termal)]  Base Slots: 1. Detected resources: none.",
+        "contains": [],
+        "BaseSlots": 1
+      },
+      {
+        "type": 1,
+        "typeName": "59076",
+        "name": "Termal",
+        "scanString": "Scan: [Termal (Main Sequence Star (A0 V class))] Heavy Gravity, Temperate, Terran. Base Slots: 4. Detected resources: Loads of [Space Oats] (97).",
+        "contains": [
+          {
+            "Name": "Space Oats",
+            "PerSlot": 97,
+            "TotalAmount": 388
+          }
+        ],
+        "BaseSlots": 4
+      },
+      {
+        "type": 0,
+        "typeName": "57172",
+        "name": "Baffle",
+        "scanString": "Scan: [Baffle (Termal)]  Base Slots: 1. Detected resources: none.",
+        "contains": [],
+        "BaseSlots": 1
+      }
+    ],
+    "score": 0.0,
+    "neighbourScore": 0.0,
+    "totalScore": 0.0
+  }
+]

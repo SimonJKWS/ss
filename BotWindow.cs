@@ -2,8 +2,10 @@
 using System.Numerics;
 using static ssbot_6_cs.AI_Assist;
 using Timer = System.Windows.Forms.Timer;
+using BlueprintApp;
 
-namespace ssbot_6_cs {
+namespace ssbot_6_cs
+{
     public partial class BotWindow : Form
     {
         private Dictionary<string, Label> botTargetLabels = new Dictionary<string, Label>();
@@ -24,7 +26,7 @@ namespace ssbot_6_cs {
         {
             instance = this;
             InitializeComponent();
-
+            BlueprintRequirementHelper.LoadAllItemsFile(Path.Combine(Application.StartupPath, "AllItems.txt"));
 
             Timer tmr = new Timer();
             tmr.Interval = 50;   // milliseconds
@@ -1042,15 +1044,6 @@ namespace ssbot_6_cs {
             {
                 foreach (var bot in Program.bots)
                 {
-                    // read the toggle
-                    bool invited = bot.memory.Read<byte>(bot.memory.squadInviteToggle.finalAddress) == 1;
-                    if (!invited)
-                    {
-                        bot.Log("Not invited");
-                        continue;
-                    }
-
-                    // if invited, hand off to a new BotInstance helper
                     bot.HandleSquadInviteAsync();
                 }
             }
@@ -1373,6 +1366,35 @@ namespace ssbot_6_cs {
         private void consoleText_TextChanged(object sender, EventArgs e)
         {
 
+        }
+
+        private void testButton_Click(object sender, EventArgs e)
+        {
+            // instantiate the BlueprintForm, not the project name
+            var form = new BlueprintForm();
+            form.Show();        // or ShowDialog() if you want it modal
+        }
+
+
+        private void EquipTrackers_Click(object sender, EventArgs e)
+        {
+            // Lock the bots list while iterating.
+            lock (Program.bots)
+            {
+                foreach (var bot in Program.bots)
+                {
+                    // Only consider bots using AI_Assist.
+                    if (!(bot.ai is AI_Assist))
+                        continue;
+
+                    var Tracker = bot.inventory.GetItem(Program.BlueTrackers);
+
+                    if (Tracker != null)
+                    {
+                        bot.inventory.UseItem(Tracker);
+                    }
+                }
+            }
         }
 
 

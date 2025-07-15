@@ -1,0 +1,56 @@
+Galaxy: Dark Altar
+Metals: 3931
+Silicon: 2932
+Space Oats: 903
+Nuclear Waste: 909
+Quantumum: 5
+Laconia: 3
+Psion Icicles: 56
+Baobabs: 294
+Jelly Beans: 48
+
+Name,BaseSlots,Metals,NuclearWaste,SpaceOats,Blank,Silicon,Baobabs,Peasants
+Thanatos,4,117,0,0,0,128,0,0
+Smilesun,2,105,0,115,0,107,0,0
+Hreb,3,0,0,0,0,0,0,0
+Zho???Rell,1,0,0,0,0,0,0,0
+Unclean Stove,4,91,77,0,0,125,0,0
+Sari,1,114,0,0,0,123,0,0
+Pahrump,1,114,0,0,0,93,0,0
+Sludgetide,4,71,0,0,0,0,0,0
+Pale Moonlight,1,80,0,0,0,111,0,0
+Tarclonis,2,87,0,0,0,100,0,0
+Carmac,6,0,0,0,0,0,0,0
+Dim,1,0,0,0,0,0,0,0
+Bule Hiding Spot,1,115,0,0,0,0,0,0
+Nusa,1,119,0,0,0,47,0,0
+Lamatro,1,0,0,0,0,0,0,0
+Lifre,5,0,0,0,0,0,0,0
+Ikkaikkajiian,1,0,0,0,0,0,0,0
+Smog,5,118,0,0,0,0,0,0
+Greyscar,1,128,0,0,0,0,0,0
+Disgusting,5,0,0,0,0,0,0,0
+Nistram,1,126,0,0,0,124,0,0
+Skalding,2,0,0,0,0,0,0,0
+Flavour,3,0,0,0,0,0,0,0
+Cella Pharus,3,0,0,95,0,0,98,0
+Final Rest,1,0,0,0,0,0,0,0
+Asante,1,0,0,0,0,0,0,0
+Infected Blisters,2,128,105,0,0,122,0,0
+Zenon,2,0,0,0,0,0,0,0
+Explorer's Rest,1,0,0,0,0,0,0,0
+Crevice,3,124,0,0,0,95,0,0
+Carlas,1,117,91,0,0,128,0,0
+Deepfreeze Vector,2,0,0,0,0,0,0,0
+Menthemele,3,100,100,0,0,117,0,0
+Magramal,1,0,0,0,0,0,0,0
+Sorreneo,1,0,0,0,0,0,0,0
+Termal,4,0,0,97,0,0,0,0
+Baffle,1,0,0,0,0,0,0,0
+
+Additional Resources:
+"Pale Moonlight",1,Quantumum,5
+"Bule Hiding Spot",1,Laconia,3
+"Disgusting",5,Psion Icicles,10
+"Asante",1,Psion Icicles,6
+"Crevice",3,Jelly Beans,16

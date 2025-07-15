@@ -1,3 +1,49 @@
 {
-  "list": []
+  "list": [
+    {
+      "lockoutGalaxy": "Brawler Fleet",
+      "lockoutStart": 1752586139159,
+      "lockoutTime": 228660000
+    },
+    {
+      "lockoutGalaxy": "Zenith Fleet",
+      "lockoutStart": 1752586588812,
+      "lockoutTime": 228210000
+    },
+    {
+      "lockoutGalaxy": "Artillery Fleet",
+      "lockoutStart": 1752586954431,
+      "lockoutTime": 227844000
+    },
+    {
+      "lockoutGalaxy": "Protection Fleet",
+      "lockoutStart": 1752587169019,
+      "lockoutTime": 227630000
+    },
+    {
+      "lockoutGalaxy": "Apex Fleet",
+      "lockoutStart": 1752588215917,
+      "lockoutTime": 226583000
+    },
+    {
+      "lockoutGalaxy": "DG Bronte 0.1012A",
+      "lockoutStart": 1752591170742,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Bronte 0.1012B",
+      "lockoutStart": 1752591252566,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Sine 0.1134",
+      "lockoutStart": 1752592427337,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Sine 0.1000",
+      "lockoutStart": 1752592508459,
+      "lockoutTime": 3600000
+    }
+  ]
 }

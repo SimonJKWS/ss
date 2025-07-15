@@ -1,9 +1,59 @@
 {
   "list": [
     {
-      "lockoutGalaxy": "Amphitheatre of Lumination",
-      "lockoutStart": 1751232437208,
-      "lockoutTime": 372763000
+      "lockoutGalaxy": "Brawler Fleet",
+      "lockoutStart": 1752586139191,
+      "lockoutTime": 228660000
+    },
+    {
+      "lockoutGalaxy": "Zenith Fleet",
+      "lockoutStart": 1752586588796,
+      "lockoutTime": 228210000
+    },
+    {
+      "lockoutGalaxy": "Artillery Fleet",
+      "lockoutStart": 1752586954431,
+      "lockoutTime": 227844000
+    },
+    {
+      "lockoutGalaxy": "Protection Fleet",
+      "lockoutStart": 1752587169019,
+      "lockoutTime": 227630000
+    },
+    {
+      "lockoutGalaxy": "Rear Brawler Fleet",
+      "lockoutStart": 1752588107481,
+      "lockoutTime": 226691000
+    },
+    {
+      "lockoutGalaxy": "Apex Fleet",
+      "lockoutStart": 1752588215922,
+      "lockoutTime": 226583000
+    },
+    {
+      "lockoutGalaxy": "DG Ctesippus 0.1120B",
+      "lockoutStart": 1752595013891,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ctesippus 0.1083A",
+      "lockoutStart": 1752595091936,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Conundrum 0.1042B",
+      "lockoutStart": 1752597216099,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Conundrum 0.1021",
+      "lockoutStart": 1752597401978,
+      "lockoutTime": 3600000
+    },
+    {
+      "lockoutGalaxy": "DG Ka Lae 0.983",
+      "lockoutStart": 1752597646849,
+      "lockoutTime": 3600000
     }
   ]
 }

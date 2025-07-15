@@ -111,17 +111,30 @@ namespace ssbot_6_cs {
                 }
                 // Find a galaxy to explore
                 targetGalaxy = UniverseMap.GetNearestUnexploredGalaxy(bot!.currentLocation!, bot, inaccessibleGalaxies);
-                if(targetGalaxy != null) {
+                if (targetGalaxy != null)
+                {
                     targetGalaxyName = targetGalaxy.name;
-                    // Get path to galaxy
+
+                    // Check if the galaxy name starts with an uppercase letter
+                    if (!char.IsUpper(targetGalaxyName[0]))
+                    {
+                        LogSpecial($"Galaxy name '{targetGalaxyName}' invalid, reselecting...");
+                        UniverseMap.RemoveGalaxy(targetGalaxy);
+                        targetGalaxy = null;
+                        targetGalaxyName = "";
+                        return; // Will retry in the next update loop
+                    }
+
                     bot.currentPath = UniverseMap.GetPath(bot!.currentLocation!, targetGalaxy, inaccessibleGalaxies);
-                    if(!bot.currentPath.isValid) {
+                    if (!bot.currentPath.isValid)
+                    {
                         IgnoreDueToPath();
                         return;
                     }
 
                     claim = GalaxyClaim.FindClaim(targetGalaxy, ref GalaxyClaim.exploration);
-                    if(claim == null) {
+                    if (claim == null)
+                    {
                         claim = GalaxyClaim.Claim(targetGalaxy, bot, ref GalaxyClaim.exploration);
                     }
                 }

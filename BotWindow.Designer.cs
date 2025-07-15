@@ -172,6 +172,8 @@ namespace ssbot_6_cs
             UseWarpersButton = new Button();
             disableTractorButton = new Button();
             AllowSDCombatMovementButton = new Button();
+            button1 = new Button();
+            EquipTrackers = new Button();
             ConsoleLabel = new Label();
             botStatusPanel = new Panel();
             MainTabPanel = new Panel();
@@ -919,6 +921,34 @@ namespace ssbot_6_cs
             AllowSDCombatMovementButton.UseVisualStyleBackColor = false;
             AllowSDCombatMovementButton.Click += button28_Click;
             // 
+            // button1
+            // 
+            button1.BackColor = Color.FromArgb(70, 70, 70);
+            button1.FlatStyle = FlatStyle.Flat;
+            button1.ForeColor = Color.White;
+            button1.Location = new Point(254, 278);
+            button1.Name = "button1";
+            button1.Size = new Size(100, 25);
+            button1.TabIndex = 100;
+            button1.Text = "Test";
+            toolTip.SetToolTip(button1, "Button For Testing Code");
+            button1.UseVisualStyleBackColor = false;
+            button1.Click += testButton_Click;
+            // 
+            // EquipTrackers
+            // 
+            EquipTrackers.BackColor = Color.FromArgb(70, 70, 70);
+            EquipTrackers.FlatStyle = FlatStyle.Flat;
+            EquipTrackers.ForeColor = Color.White;
+            EquipTrackers.Location = new Point(204, 170);
+            EquipTrackers.Name = "EquipTrackers";
+            EquipTrackers.Size = new Size(150, 25);
+            EquipTrackers.TabIndex = 37;
+            EquipTrackers.Text = "Equip Trackers";
+            toolTip.SetToolTip(EquipTrackers, "Equip Trackers");
+            EquipTrackers.UseVisualStyleBackColor = false;
+            EquipTrackers.Click += EquipTrackers_Click;
+            // 
             // ConsoleLabel
             // 
             ConsoleLabel.AutoSize = true;
@@ -941,6 +971,7 @@ namespace ssbot_6_cs
             // MainTabPanel
             // 
             MainTabPanel.BackColor = Color.FromArgb(50, 50, 50);
+            MainTabPanel.Controls.Add(button1);
             MainTabPanel.Controls.Add(OpenShipPlannerButton);
             MainTabPanel.Controls.Add(RenderModeLabel);
             MainTabPanel.Controls.Add(AddBotInstanceButton);
@@ -1034,6 +1065,7 @@ namespace ssbot_6_cs
             // CommandsTabPanel
             // 
             CommandsTabPanel.BackColor = Color.FromArgb(50, 50, 50);
+            CommandsTabPanel.Controls.Add(EquipTrackers);
             CommandsTabPanel.Controls.Add(UseWarpersButton);
             CommandsTabPanel.Controls.Add(btnCommandAPToLeader);
             CommandsTabPanel.Controls.Add(btnCommandAPToLeaderTarget);
@@ -1171,5 +1203,7 @@ namespace ssbot_6_cs
         private Button CloseAltsButton;
         private Button RemoveAllBotInstancesButton;
         private Button UseWarpersButton;
+        private Button button1;
+        private Button EquipTrackers;
     }
 }

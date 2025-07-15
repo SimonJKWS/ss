@@ -30,7 +30,7 @@ namespace ssbot_6_cs
             { Keys.F6, CommandUnsetPriorityTarget },
             //{ Keys.F7, CommandUnsetForcedGalaxy },
             { Keys.F8, CommandRoleBasedFormation },
-            { Keys.F13, CommandF9 },
+            { Keys.Z, CommandF9 },
             { Keys.F10, CommandStopShipsInSameGalAsLeader },
             { Keys.F11, CommandGetToLeadersGal },
             { Keys.F12, CommandSetLeader },

@@ -1,5 +1,6 @@
 ﻿namespace ssbot_6_cs {
-    partial class SingleInputForm {
+    partial class SingleInputForm
+    {
         /// <summary>
         /// Required designer variable.
         /// </summary>
@@ -53,7 +54,7 @@
             button1.TabIndex = 2;
             button1.Text = "Ok";
             button1.UseVisualStyleBackColor = true;
-            button1.Click += button1_Click;
+            button1.Click += button1_Click;           
             // 
             // SingleInputForm
             // 

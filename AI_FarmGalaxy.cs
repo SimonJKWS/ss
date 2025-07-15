@@ -28,7 +28,7 @@ namespace ssbot_6_cs
 
             bot.ScoopLoot(10000, out var moved, true);
             // Find ships of type darkhole or darkerhole
-            var filteredShips = bot!.entityList.allShips.Where(e => e.shipname == "Undead Rat" || e.shipname == "Restless Soul" || e.shipname == "Psionic Flare" || e.shipname == "Restless Spirit" || e.shipname == "Banausos").ToList();
+            var filteredShips = bot!.entityList.allShips.ToList();
             var nearest = bot.entityList.GetNearest(filteredShips, player.position, 10000);
             if (nearest == null)
             {

@@ -73,7 +73,7 @@ namespace ssbot_6_cs
         private void HandleDeploying()
         {
             var me = bot!.playerEntity;
-            var ents = bot.entityList.allEntities;
+            var ents = bot.entityList.drones;
 
             // 1) Low-energy guard
             if (me.energyPercent < 0.15f)
@@ -123,10 +123,6 @@ namespace ssbot_6_cs
                 if (liveCount > lastLiveCount)
                 {
                     awaitingSpawn = false;     // spawn confirmed
-                }
-                else
-                {
-                    return;                    // still waiting
                 }
             }
             lastLiveCount = liveCount;
@@ -283,8 +279,14 @@ namespace ssbot_6_cs
             {
                 bot.Log("[Retrieve] all drones retrieved—returning to start");
                 retrieveModeEnabled = false;
-                bot.Autopilot(retrieveStartPos);
-                BotWindow.instance?.RefreshDroneButtons(this);
+                var Sedative = bot.entityList.FindByName("Sedative");
+                var Curse = bot.entityList.FindByName("Curse");
+                if (Sedative != null)
+                {
+                    bot.Autopilot(Sedative);
+                }
+                else bot.Autopilot(Curse);
+                    BotWindow.instance?.RefreshDroneButtons(this);
                 return;
             }
 
