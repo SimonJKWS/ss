@@ -1022,7 +1022,7 @@ namespace ssbot_6_cs
 
                 if (engineerBot == null)
                 {
-                    engineerBot = Program.bots.FirstOrDefault(b => b.botSettings.squadRole == AI_Assist.Role.FC);
+                    engineerBot = Program.bots.FirstOrDefault(b => b.botSettings.squadRole == AI_Assist.Role.Healer);
                 }
                 bot.Autopilot(engineerBot.playerEntity.position);
                 return false;

@@ -6995,7 +6995,181 @@
     "rootGalaxy": "Ka Lae",
     "depth": 12,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Ka Lae 12.978",
+        "mobs": [
+          {
+            "name": "DEADBEEF",
+            "ship": "Decrepit Phoenix",
+            "level": 3528,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ka Lae 4.978A",
+        "mobs": [
+          {
+            "name": "liverworst",
+            "ship": "Blood Drop",
+            "level": 3518,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ka Lae 3.978A",
+        "mobs": [
+          {
+            "name": "Peddle Past",
+            "ship": "Acidrain",
+            "level": 3526,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ka Lae 2.978A",
+        "mobs": [
+          {
+            "name": "Mah Map Colors",
+            "ship": "Minute Force",
+            "level": 3556,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ka Lae 1.978A",
+        "mobs": [
+          {
+            "name": "Death Yogi",
+            "ship": "Minute Force",
+            "level": 3523,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ka Lae 0.978A",
+        "mobs": [
+          {
+            "name": "thats my opinion",
+            "ship": "Crystal Shard",
+            "level": 4535,
+            "amount": 1
+          },
+          {
+            "name": "Pardesi Pardesi",
+            "ship": "Decrepit Phoenix",
+            "level": 3531,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ka Lae 6.978B",
+        "mobs": [
+          {
+            "name": "The Shakes",
+            "ship": "Redder Wattage",
+            "level": 3510,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ka Lae 2.978C",
+        "mobs": [
+          {
+            "name": "?",
+            "ship": "Redder Wattage",
+            "level": 3505,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ka Lae 1.978C",
+        "mobs": [
+          {
+            "name": "FeLlOffAKliff",
+            "ship": "Blood Drop",
+            "level": 3513,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ka Lae 0.978C",
+        "mobs": [
+          {
+            "name": "Phunka.zipped",
+            "ship": "Phunka.zipped Fighter Hull",
+            "level": 3535,
+            "amount": 4
+          },
+          {
+            "name": "The uneventful Gatsby",
+            "ship": "Phunka.zip",
+            "level": 3518,
+            "amount": 2
+          },
+          {
+            "name": "countemkup",
+            "ship": "Guisarme",
+            "level": 4510,
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ka Lae 2.978B",
+        "mobs": [
+          {
+            "name": "delilah-licious",
+            "ship": "Frail Glaucopennia",
+            "level": 3520,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ka Lae 1.978B",
+        "mobs": [
+          {
+            "name": "Smokey Joe",
+            "ship": "Delquadrakimdan",
+            "level": 3513,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ka Lae 0.978B",
+        "mobs": [
+          {
+            "name": "Z-Orderz",
+            "ship": "Minute Force",
+            "level": 3534,
+            "amount": 2
+          },
+          {
+            "name": "Jelly Spawn",
+            "ship": "Jelly Spawn Fighter Hull",
+            "level": 4010,
+            "amount": 1
+          },
+          {
+            "name": "--Outlaw-Star--",
+            "ship": "Jelly Mothership",
+            "level": 4010,
+            "amount": 1
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Ka Lae 4.983",
@@ -7083,7 +7257,208 @@
     "rootGalaxy": "Ka Lae",
     "depth": 12,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Ka Lae 12.1093",
+        "mobs": [
+          {
+            "name": "only for zebucarts",
+            "ship": "Obsidian Freighter",
+            "level": 3505,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ka Lae 12.1093",
+        "mobs": [
+          {
+            "name": "only for zebucarts",
+            "ship": "Obsidian Freighter",
+            "level": 3505,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ka Lae 12.1093",
+        "mobs": [
+          {
+            "name": "only for zebucarts",
+            "ship": "Obsidian Freighter",
+            "level": 3505,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ka Lae 12.1093",
+        "mobs": [
+          {
+            "name": "only for zebucarts",
+            "ship": "Obsidian Freighter",
+            "level": 3505,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ka Lae 2.1093C",
+        "mobs": [
+          {
+            "name": "raging pheromones",
+            "ship": "Hawk",
+            "level": 3532,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ka Lae 1.1093C",
+        "mobs": [
+          {
+            "name": "friend.price",
+            "ship": "Hawk",
+            "level": 3545,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ka Lae 0.1093C",
+        "mobs": [
+          {
+            "name": "littleBitPanic",
+            "ship": "Frail Glaucopennia",
+            "level": 3515,
+            "amount": 2
+          },
+          {
+            "name": "Rubber Baron",
+            "ship": "Crystal Shard",
+            "level": 4540,
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ka Lae 8.1093A",
+        "mobs": [
+          {
+            "name": "Waste~Want~",
+            "ship": "Blood Drop",
+            "level": 3505,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ka Lae 2.1093B",
+        "mobs": [
+          {
+            "name": "messy breakup",
+            "ship": "Minute Force",
+            "level": 3510,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ka Lae 1.1093B",
+        "mobs": [
+          {
+            "name": "whompRAT",
+            "ship": "Decrepit Phoenix",
+            "level": 3528,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ka Lae 0.1093B",
+        "mobs": [
+          {
+            "name": "Freud's Tapeworm",
+            "ship": "Partisan",
+            "level": 4021,
+            "amount": 1
+          },
+          {
+            "name": "PlsBQuietPls",
+            "ship": "Acidrain",
+            "level": 3510,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ka Lae 4.1093A",
+        "mobs": [
+          {
+            "name": "Trackballer",
+            "ship": "Phunka.zip",
+            "level": 3545,
+            "amount": 5
+          },
+          {
+            "name": "Phunka.zipped",
+            "ship": "Phunka.zipped Fighter Hull",
+            "level": 3535,
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ka Lae 3.1093A",
+        "mobs": [
+          {
+            "name": "HiMyNameIsVaseline",
+            "ship": "Decrepit Phoenix",
+            "level": 3531,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ka Lae 2.1093A",
+        "mobs": [
+          {
+            "name": "1pointGOTE",
+            "ship": "Blood Drop",
+            "level": 3529,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ka Lae 1.1093A",
+        "mobs": [
+          {
+            "name": "ForUsByThem",
+            "ship": "Obsidian Freighter",
+            "level": 3529,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Ka Lae 0.1093A",
+        "mobs": [
+          {
+            "name": "velocicrapper",
+            "ship": "Bors",
+            "level": 5010,
+            "amount": 1
+          },
+          {
+            "name": "ThisIsAStickup",
+            "ship": "Decrepit Phoenix",
+            "level": 3540,
+            "amount": 4
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Ka Lae 5.1146",
@@ -7109,7 +7484,153 @@
     "rootGalaxy": "Agena",
     "depth": 10,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Agena 10.1092",
+        "mobs": [
+          {
+            "name": "Octopus Games",
+            "ship": "Obsidian Freighter",
+            "level": 3531,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Agena 9.1092",
+        "mobs": [
+          {
+            "name": "Maul Rat",
+            "ship": "Obsidian Freighter",
+            "level": 3527,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Agena 8.1092",
+        "mobs": [
+          {
+            "name": "Kato the Cat",
+            "ship": "Obsidian Freighter",
+            "level": 3510,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Agena 2.1092B",
+        "mobs": [
+          {
+            "name": "Mah hart, mah sole",
+            "ship": "Delquadrakimdan",
+            "level": 3515,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Agena 1.1092B",
+        "mobs": [
+          {
+            "name": "protesthappy",
+            "ship": "Target Genius",
+            "level": 3792,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Agena 0.1092B",
+        "mobs": [
+          {
+            "name": "southern cookin'",
+            "ship": "Chromatic Equanimizer",
+            "level": 3545,
+            "amount": 7
+          },
+          {
+            "name": "Cybernetic Swarm Missile",
+            "ship": "Cybernetic Swarm Missile Hull",
+            "level": 5018,
+            "amount": 4
+          },
+          {
+            "name": "alkalyin'",
+            "ship": "Cybernetic Destroyer",
+            "level": 5018,
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Agena 4.1092A",
+        "mobs": [
+          {
+            "name": "Cruiscin Lan",
+            "ship": "Frail Glaucopennia",
+            "level": 3538,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Agena 3.1092A",
+        "mobs": [
+          {
+            "name": "InsanityInanity",
+            "ship": "Green Wattage",
+            "level": 3817,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Agena 2.1092A",
+        "mobs": [
+          {
+            "name": "dem apples",
+            "ship": "Green Wattage",
+            "level": 3782,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Agena 1.1092A",
+        "mobs": [
+          {
+            "name": "Snap back stones",
+            "ship": "Rat Rod",
+            "level": 3785,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Agena 0.1092A",
+        "mobs": [
+          {
+            "name": "otnemem",
+            "ship": "Minute Force",
+            "level": 3549,
+            "amount": 8
+          },
+          {
+            "name": "Cybernetic Swarm Missile",
+            "ship": "Cybernetic Swarm Missile Hull",
+            "level": 5026,
+            "amount": 4
+          },
+          {
+            "name": "Choo Nana",
+            "ship": "Cybernetic Destroyer",
+            "level": 5026,
+            "amount": 1
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Agena 6.1118",
@@ -8403,7 +8924,196 @@
     "rootGalaxy": "Stilts",
     "depth": 15,
     "isFullyExplored": false,
-    "levels": []
+    "levels": [
+      {
+        "galaxy": "DG Stilts 15.1023",
+        "mobs": [
+          {
+            "name": "inclement-wetter",
+            "ship": "Undomesticated Sahvitra",
+            "level": 3778,
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Stilts 2.1023A",
+        "mobs": [
+          {
+            "name": "Stress Cadet",
+            "ship": "Rat Rod",
+            "level": 3760,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Stilts 1.1023A",
+        "mobs": [
+          {
+            "name": "burns2candles",
+            "ship": "Diminutif",
+            "level": 3760,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Stilts 0.1023A",
+        "mobs": [
+          {
+            "name": "Yamacheater",
+            "ship": "Crystal Carcinizer",
+            "level": 5039,
+            "amount": 1
+          },
+          {
+            "name": "Shark Feet",
+            "ship": "Frail Glaucopennia",
+            "level": 3528,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Stilts 11.1023B",
+        "mobs": [
+          {
+            "name": "fatty gut",
+            "ship": "Weregoblin",
+            "level": 3777,
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Stilts 10.1023B",
+        "mobs": [
+          {
+            "name": "stix 'n stonez",
+            "ship": "Hellquad",
+            "level": 3772,
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Stilts 9.1023B",
+        "mobs": [
+          {
+            "name": "Tadpole Removal",
+            "ship": "Diminutif",
+            "level": 3792,
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Stilts 8.1023B",
+        "mobs": [
+          {
+            "name": "Black Sam",
+            "ship": "Zebu King",
+            "level": 3792,
+            "amount": 6
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Stilts 7.1023B",
+        "mobs": [
+          {
+            "name": "explanator",
+            "ship": "Holyquad",
+            "level": 3781,
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Stilts 6.1023B",
+        "mobs": [
+          {
+            "name": "Ma Riley",
+            "ship": "Diminutif",
+            "level": 3790,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Stilts 5.1023B",
+        "mobs": [
+          {
+            "name": "Star Goat",
+            "ship": "Zebu King",
+            "level": 3778,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Stilts 4.1023B",
+        "mobs": [
+          {
+            "name": "remote con",
+            "ship": "Flyswatter Locust",
+            "level": 3795,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Stilts 3.1023B",
+        "mobs": [
+          {
+            "name": "pokingpatience",
+            "ship": "Flyswatter Locust",
+            "level": 3779,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Stilts 2.1023B",
+        "mobs": [
+          {
+            "name": "Sharks Bit Me",
+            "ship": "Zebu King",
+            "level": 3765,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Stilts 1.1023B",
+        "mobs": [
+          {
+            "name": "Elongated Musky",
+            "ship": "Zebu King",
+            "level": 3776,
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "galaxy": "DG Stilts 0.1023B",
+        "mobs": [
+          {
+            "name": "splitridicule",
+            "ship": "Crystal Carcinizer",
+            "level": 5043,
+            "amount": 1
+          },
+          {
+            "name": "Nanpa Cruiser",
+            "ship": "Weregoblin",
+            "level": 3771,
+            "amount": 8
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "DG Charnas 12.1121",
@@ -11482,5 +12192,47 @@
         ]
       }
     ]
+  },
+  {
+    "name": "DG Silence 4.66",
+    "rootGalaxy": "Silence",
+    "depth": 4,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Silence 6.69",
+    "rootGalaxy": "Silence",
+    "depth": 6,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Silence 4.66",
+    "rootGalaxy": "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+    "depth": 4,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Silence 6.69",
+    "rootGalaxy": "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+    "depth": 6,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Silence 4.66",
+    "rootGalaxy": "Silence",
+    "depth": 4,
+    "isFullyExplored": false,
+    "levels": []
+  },
+  {
+    "name": "DG Silence 6.69",
+    "rootGalaxy": "Silence",
+    "depth": 6,
+    "isFullyExplored": false,
+    "levels": []
   }
 ]

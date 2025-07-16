@@ -10,10 +10,14 @@ using System.Threading.Tasks;
 using System.Windows.Forms;
 using System.IO;
 using System.Text;
+using System.Runtime.InteropServices;
 
 namespace ssbot_6_cs {
     public partial class SingleInputForm: Form {
         private static SingleInputForm singleInputForm;
+
+        [DllImport("user32.dll")]
+        private static extern bool SetForegroundWindow(IntPtr hWnd);
         public enum Mode
         {
             SetAssistApTarget,
@@ -47,16 +51,21 @@ namespace ssbot_6_cs {
             };
         }
 
-        private void button1_Click(object sender, EventArgs e) {
-            switch(mode) {
+        private async void button1_Click(object sender, EventArgs e)
+        {
+            switch (mode)
+            {
                 case Mode.SetAssistApTarget:
-                    lock(Program.bots) {
-                        foreach(var bot in Program.bots) {
-                            if(bot.ai is not AI_Assist assistAi) continue;
+                    lock (Program.bots)
+                    {
+                        foreach (var bot in Program.bots)
+                        {
+                            if (bot.ai is not AI_Assist assistAi) continue;
                             bot.forceMoveToGalaxy = textBox1.Text;
                         }
                     }
                     break;
+
                 case Mode.OpenAlts:
                     async void run(string characterName, int delay)
                     {
@@ -72,40 +81,43 @@ namespace ssbot_6_cs {
                         var p = Process.Start(Program.gameExecutablePath);
                         await Task.Delay(2000);
                         var bot = Program.CreateNewBotInstance((uint)p.Id);
-                        await Task.Delay(2000);
+                        await Task.Delay(1000);
                         bot.memory.UpdateAddresses();
 
-                        // 3) type the **login** username
+                        // 3) bring this client's window to foreground
+                        if (bot.hWindow != IntPtr.Zero)
+                        {
+                            SetForegroundWindow(bot.hWindow);
+                            await Task.Delay(300);
+                        }
+
+                        // 4) type the **login** username
                         bot.memory.WriteWString(account.Username, bot.memory.loginInput);
                         await Task.Delay(1000);
 
-                        // 4) click “Connect” instead of pressing Enter
-                        //    BotInstance has an async LeftClick(Vector2) – use its pos class
+                        // 5) click “Connect” instead of pressing Enter
                         await bot.LeftClick(new Vector2(1284, 700));
-
-                        // 5) wait for the “choose account” menu
                         await Task.Delay(1000);
 
                         // 6) press the index key (’1’–’5’)
                         var keyChar = account.Index.ToString()[0];
                         await bot.SendKey(keyChar);
-                        // 7) wait 1 second, then click at (67, 1515)
                         await Task.Delay(1000);
+
+                        // 7) click at (67, 1365)
                         await bot.LeftClick(new Vector2(67, 1365));
                     }
 
-                    // update your caller to pass *character* instead of raw username:
-                    lock (Program.bots)
+                    var lines = textBox1.Text
+                        .Split(new[] { '\r', '\n' }, StringSplitOptions.RemoveEmptyEntries);
+
+                    for (int i = 0; i < lines.Length; i++)
                     {
-                        var lines = textBox1.Text
-                                            .Split(new[] { '\r', '\n' }, StringSplitOptions.RemoveEmptyEntries);
-                        for (int i = 0; i < lines.Length; i++)
-                        {
-                            var character = lines[i].Trim();
-                            run(character, i * 3000);
-                        }
+                        var character = lines[i].Trim();
+                        run(character, i * 3000); // stagger launches by 3 seconds
                     }
                     break;
+
                 case Mode.BlueprintRequirements:
                     // 1) Read the item name
                     var itemName = textBox1.Text.Trim();

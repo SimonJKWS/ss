@@ -1,20 +1,14 @@
-﻿[
+[
   {
     "id": 0,
-    "name": "Radish Torch",
-    "range": 196,
-    "dps": 10182
-  },
-  {
-    "id": 0,
-    "name": "Anti-Transmographic Decombulator",
-    "range": 3197,
-    "dps": -152033
+    "name": "Luminous Transmographic Nullification Wave",
+    "range": 2108,
+    "dps": -304056
   },
   {
     "id": 0,
     "name": "Luminous Transmographic Nullification Wave",
-    "range": 1688,
-    "dps": -216029
+    "range": 2108,
+    "dps": 147133
   }
 ]

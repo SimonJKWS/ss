@@ -203,7 +203,7 @@
     "id": 0,
     "name": "Hub Tub",
     "layer": "Wild Space",
-    "ownedBy": "",
+    "ownedBy": null,
     "dangerFactor": 0.0,
     "isInstance": false,
     "isDungeon": false,
@@ -1277,7 +1277,7 @@
     "id": 33549,
     "name": "Koch",
     "layer": "Wild Space",
-    "ownedBy": "Adamantiumized Souls",
+    "ownedBy": "Eminence Front",
     "dangerFactor": 1.5,
     "isInstance": false,
     "isDungeon": false,
@@ -1377,7 +1377,7 @@
     "id": 146878,
     "name": "Juxtaposition K15H14-A",
     "layer": "Wild Space",
-    "ownedBy": "",
+    "ownedBy": "Eminence Front",
     "dangerFactor": 0.0,
     "isInstance": false,
     "isDungeon": false,
@@ -1552,7 +1552,7 @@
     "id": 40117,
     "name": "Free Market",
     "layer": "EarthForce Space",
-    "ownedBy": "",
+    "ownedBy": "Earthforce",
     "dangerFactor": 0.1,
     "isInstance": false,
     "isDungeon": false,
@@ -1602,7 +1602,7 @@
     "id": 32814,
     "name": "Berman",
     "layer": "EarthForce Space",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 0.3,
     "isInstance": false,
     "isDungeon": false,
@@ -1675,7 +1675,7 @@
     "moons": 24,
     "asteroids": 0,
     "aistations": 3,
-    "playerstations": 9,
+    "playerstations": 36,
     "prospectingCooldown": 1752354953359,
     "requirements": "",
     "explored": true,
@@ -4768,7 +4768,7 @@
     "id": 33742,
     "name": "Earthforce Sanctuary Alpha",
     "layer": "Wild Space",
-    "ownedBy": "Earthforce",
+    "ownedBy": "Eminence Front",
     "dangerFactor": 0.9,
     "isInstance": false,
     "isDungeon": false,
@@ -9617,7 +9617,7 @@
     "id": 40183,
     "name": "Wolf 359",
     "layer": "EarthForce Space",
-    "ownedBy": "Junkyard Dogs",
+    "ownedBy": "Wolf 359",
     "dangerFactor": 0.1,
     "isInstance": false,
     "isDungeon": false,
@@ -10847,7 +10847,7 @@
     "id": 40159,
     "name": "Paxius",
     "layer": "EarthForce Space",
-    "ownedBy": "Paxius",
+    "ownedBy": "Earthforce",
     "dangerFactor": 0.1,
     "isInstance": false,
     "isDungeon": false,
@@ -11342,7 +11342,7 @@
     "id": 33323,
     "name": "Sol",
     "layer": "EarthForce Space",
-    "ownedBy": "Paxian Operatives",
+    "ownedBy": "",
     "dangerFactor": 0.0,
     "isInstance": false,
     "isDungeon": false,
@@ -13090,7 +13090,7 @@
     "id": 40216,
     "name": "Shadow",
     "layer": "EarthForce Space",
-    "ownedBy": "The Lush Shadows",
+    "ownedBy": "",
     "dangerFactor": 0.1,
     "isInstance": false,
     "isDungeon": false,
@@ -14084,7 +14084,7 @@
     "id": 33246,
     "name": "Jim's Jams",
     "layer": "EarthForce Space",
-    "ownedBy": "Garganites",
+    "ownedBy": "",
     "dangerFactor": 0.3,
     "isInstance": false,
     "isDungeon": false,
@@ -17472,7 +17472,7 @@
     "id": 33016,
     "name": "Erganis",
     "layer": "EarthForce Space",
-    "ownedBy": "",
+    "ownedBy": "Alien Defense Alliance",
     "dangerFactor": 0.6,
     "isInstance": false,
     "isDungeon": false,
@@ -17722,7 +17722,7 @@
     "id": 40574,
     "name": "Lyceum Wormhole Research",
     "layer": "EarthForce Space",
-    "ownedBy": "",
+    "ownedBy": "Alien Defense Alliance",
     "dangerFactor": 0.7,
     "isInstance": false,
     "isDungeon": false,
@@ -22340,7 +22340,7 @@
     "id": 36424,
     "name": "Pansel",
     "layer": "Kalthi Depths",
-    "ownedBy": "",
+    "ownedBy": null,
     "dangerFactor": 4.7,
     "isInstance": false,
     "isDungeon": false,
@@ -25218,7 +25218,7 @@
     "id": 36438,
     "name": "Hundredfold",
     "layer": "Kalthi Depths",
-    "ownedBy": "",
+    "ownedBy": null,
     "dangerFactor": 4.5,
     "isInstance": false,
     "isDungeon": false,
@@ -25824,7 +25824,7 @@
     "id": 34169,
     "name": "Muzuna",
     "layer": "Wild Space",
-    "ownedBy": "",
+    "ownedBy": null,
     "dangerFactor": 1.1,
     "isInstance": false,
     "isDungeon": false,
@@ -25859,7 +25859,7 @@
     "id": 33489,
     "name": "Sandra",
     "layer": "Wild Space",
-    "ownedBy": "Eminence Front",
+    "ownedBy": "",
     "dangerFactor": 1.1,
     "isInstance": false,
     "isDungeon": false,
@@ -26473,7 +26473,7 @@
     "id": 210035,
     "name": "Celestial Encampment",
     "layer": "Empyrean",
-    "ownedBy": "Celestial Hand",
+    "ownedBy": "",
     "dangerFactor": 4.5,
     "isInstance": false,
     "isDungeon": false,
@@ -26840,7 +26840,7 @@
     "id": 146914,
     "name": "Juxtaposition O15S14-D",
     "layer": "Wild Space",
-    "ownedBy": "",
+    "ownedBy": "Eminence Front",
     "dangerFactor": 0.0,
     "isInstance": false,
     "isDungeon": false,
@@ -27503,7 +27503,7 @@
     "id": 33911,
     "name": "White Pigeon Down",
     "layer": "Wild Space",
-    "ownedBy": null,
+    "ownedBy": "Star Revolution X",
     "dangerFactor": 1.2,
     "isInstance": false,
     "isDungeon": false,
@@ -27651,7 +27651,7 @@
     "id": 33486,
     "name": "Wonderful Tulip",
     "layer": "Wild Space",
-    "ownedBy": null,
+    "ownedBy": "Star Revolution X",
     "dangerFactor": 1.3,
     "isInstance": false,
     "isDungeon": false,
@@ -28232,7 +28232,7 @@
     "id": 33506,
     "name": "Tourist Attraction",
     "layer": "Wild Space",
-    "ownedBy": "The Lonely Mountain",
+    "ownedBy": "Aidelon",
     "dangerFactor": 1.1,
     "isInstance": false,
     "isDungeon": false,
@@ -29666,7 +29666,7 @@
     "id": 36370,
     "name": "Tyl",
     "layer": "Kalthi Depths",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 4.3,
     "isInstance": false,
     "isDungeon": false,
@@ -29706,7 +29706,7 @@
     "id": 36310,
     "name": "Conundrum",
     "layer": "Kalthi Depths",
-    "ownedBy": "",
+    "ownedBy": "Paxian Operatives",
     "dangerFactor": 4.1,
     "isInstance": false,
     "isDungeon": false,
@@ -36820,7 +36820,7 @@
     "id": 36339,
     "name": "Asterian Quarter",
     "layer": "Kalthi Depths",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 4.3,
     "isInstance": false,
     "isDungeon": false,
@@ -38965,7 +38965,7 @@
     "id": 36556,
     "name": "Paxian Stronghold",
     "layer": "Kalthi Depths",
-    "ownedBy": "Paxian Operatives",
+    "ownedBy": null,
     "dangerFactor": 4.0,
     "isInstance": false,
     "isDungeon": false,
@@ -39820,7 +39820,7 @@
     "id": 36449,
     "name": "Kemble's Cascade",
     "layer": "Kalthi Depths",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 5.0,
     "isInstance": false,
     "isDungeon": false,
@@ -41873,7 +41873,7 @@
     "id": 209888,
     "name": "Prejudice",
     "layer": "Kalthi Depths",
-    "ownedBy": "Earthforce",
+    "ownedBy": "",
     "dangerFactor": 4.5,
     "isInstance": false,
     "isDungeon": false,
@@ -42472,7 +42472,7 @@
     "id": 209805,
     "name": "Temporal Interstice",
     "layer": "Kalthi Depths",
-    "ownedBy": "Red Rogues",
+    "ownedBy": null,
     "dangerFactor": 4.7,
     "isInstance": false,
     "isDungeon": false,
@@ -42507,7 +42507,7 @@
     "id": 209829,
     "name": "Temporal Causeway",
     "layer": "Nowhen",
-    "ownedBy": "Red Rogues",
+    "ownedBy": null,
     "dangerFactor": 4.8,
     "isInstance": false,
     "isDungeon": false,
@@ -43607,7 +43607,7 @@
     "id": 36464,
     "name": "Mothallah",
     "layer": "Kalthi Depths",
-    "ownedBy": "",
+    "ownedBy": null,
     "dangerFactor": 5.0,
     "isInstance": false,
     "isDungeon": false,
@@ -43822,7 +43822,7 @@
     "id": 36531,
     "name": "Glorious",
     "layer": "Kalthi Depths",
-    "ownedBy": null,
+    "ownedBy": "",
     "dangerFactor": 5.0,
     "isInstance": false,
     "isDungeon": false,
@@ -43947,7 +43947,7 @@
     "id": 36407,
     "name": "Forseti",
     "layer": "Kalthi Depths",
-    "ownedBy": "",
+    "ownedBy": null,
     "dangerFactor": 4.7,
     "isInstance": false,
     "isDungeon": false,
@@ -44222,7 +44222,7 @@
     "id": 36501,
     "name": "Azha",
     "layer": "Kalthi Depths",
-    "ownedBy": "Celestial Hand",
+    "ownedBy": "",
     "dangerFactor": 5.0,
     "isInstance": false,
     "isDungeon": false,
@@ -49351,7 +49351,7 @@
     "id": 36195,
     "name": "Blue Photon Subspace Facility",
     "layer": "Subspace Dimension",
-    "ownedBy": "Alien Defense Alliance",
+    "ownedBy": "",
     "dangerFactor": 0.0,
     "isInstance": false,
     "isDungeon": false,
@@ -49456,7 +49456,7 @@
     "id": 36242,
     "name": "Paxian Front",
     "layer": "Subspace Dimension",
-    "ownedBy": "",
+    "ownedBy": "Alien Defense Alliance",
     "dangerFactor": 0.0,
     "isInstance": false,
     "isDungeon": false,
@@ -49628,7 +49628,7 @@
     ]
   },
   {
-    "id": 199957,
+    "id": 199988,
     "name": "Subspace Tunnel",
     "layer": "Subspace Dimension",
     "ownedBy": "",
@@ -49637,12 +49637,12 @@
     "isDungeon": false,
     "wormholes": [
       {
-        "name": "Wormhole to LACS S4891",
-        "leadsTo": "LACS S4891"
+        "name": "Wormhole to Paxian Front",
+        "leadsTo": "Paxian Front"
       },
       {
-        "name": "Wormhole to Shravishta Tra",
-        "leadsTo": "Shravishta Tra"
+        "name": "Wormhole to Aaslesha Sas",
+        "leadsTo": "Aaslesha Sas"
       }
     ],
     "dungeons": 0,
@@ -49658,8 +49658,8 @@
     "scheduledForRemap": false,
     "isProto": false,
     "wormholeNames": [
-      "Wormhole to LACS S4891",
-      "Wormhole to Shravishta Tra"
+      "Wormhole to Paxian Front",
+      "Wormhole to Aaslesha Sas"
     ]
   },
   {
@@ -53550,7 +53550,7 @@
     "id": 33665,
     "name": "Pancake",
     "layer": "Wild Space",
-    "ownedBy": "",
+    "ownedBy": "Star Revolution X",
     "dangerFactor": 1.7,
     "isInstance": false,
     "isDungeon": false,
@@ -79240,7 +79240,7 @@
     "id": 33501,
     "name": "Corrupted Angel",
     "layer": "Wild Space",
-    "ownedBy": "",
+    "ownedBy": "Eminence Front",
     "dangerFactor": 1.6,
     "isInstance": false,
     "isDungeon": false,
@@ -79581,7 +79581,7 @@
     "id": 209855,
     "name": "Red Outpost",
     "layer": "Nowhen",
-    "ownedBy": "Red Rogues",
+    "ownedBy": "Fighting Pits",
     "dangerFactor": 4.9,
     "isInstance": false,
     "isDungeon": false,
@@ -79603,7 +79603,7 @@
     "aistations": 1,
     "playerstations": 0,
     "prospectingCooldown": 0,
-    "requirements": "",
+    "requirements": "This wormhole requires a key of type Temporal Keycard Alpha.",
     "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
@@ -79634,6 +79634,81 @@
     "scheduledForRemap": false,
     "isProto": false,
     "wormholeNames": []
+  },
+  {
+    "id": 858665261,
+    "name": "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+    "layer": "EarthForce Space",
+    "ownedBy": "",
+    "dangerFactor": 0.2,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Free Market",
+        "leadsTo": "Free Market"
+      },
+      {
+        "name": "Wormhole to Berman",
+        "leadsTo": "Berman"
+      },
+      {
+        "name": "Wormhole to DG Silence 4.66",
+        "leadsTo": "DG Silence 4.66"
+      },
+      {
+        "name": "Wormhole to DG Silence 6.69",
+        "leadsTo": "DG Silence 6.69"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 3,
+    "planets": 21,
+    "moons": 24,
+    "asteroids": 0,
+    "aistations": 3,
+    "playerstations": 36,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to Free Market",
+      "Wormhole to Berman",
+      "Wormhole to DG Silence 4.66",
+      "Wormhole to DG Silence 6.69"
+    ]
+  },
+  {
+    "id": 140119755,
+    "name": "The Fighting Pits",
+    "layer": "Galaxy Info",
+    "ownedBy": "Fighting Pits",
+    "dangerFactor": 5.0,
+    "isInstance": false,
+    "isDungeon": false,
+    "wormholes": [
+      {
+        "name": "Wormhole to Red Outpost",
+        "leadsTo": "Red Outpost"
+      }
+    ],
+    "dungeons": 0,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to Red Outpost"
+    ]
   },
   {
     "id": 0,
@@ -93876,16 +93951,29 @@
     "wormholeNames": []
   },
   {
-    "id": 0,
+    "id": 152419367,
     "name": "DG Ka Lae 12.978",
     "layer": "Kalthi Depths",
     "ownedBy": "",
-    "dangerFactor": 0.0,
+    "dangerFactor": 44.375435,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Ka Lae",
+        "leadsTo": "Ka Lae"
+      },
+      {
+        "name": "Wormhole to DG Ka Lae 4.978A",
+        "leadsTo": "DG Ka Lae 4.978A"
+      },
+      {
+        "name": "Wormhole to DG Ka Lae 6.978B",
+        "leadsTo": "DG Ka Lae 6.978B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 5,
     "planets": 0,
     "moons": 0,
     "asteroids": 0,
@@ -93893,10 +93981,14 @@
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Ka Lae",
+      "Wormhole to DG Ka Lae 4.978A",
+      "Wormhole to DG Ka Lae 6.978B"
+    ]
   },
   {
     "id": 152420105,
@@ -93934,27 +94026,44 @@
     ]
   },
   {
-    "id": 0,
+    "id": 152435507,
     "name": "DG Ka Lae 12.1093",
     "layer": "Kalthi Depths",
     "ownedBy": "",
-    "dangerFactor": 0.0,
+    "dangerFactor": 44.750465,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
-    "planets": 0,
-    "moons": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Ka Lae",
+        "leadsTo": "Ka Lae"
+      },
+      {
+        "name": "Wormhole to DG Ka Lae 8.1093A",
+        "leadsTo": "DG Ka Lae 8.1093A"
+      },
+      {
+        "name": "Wormhole to DG Ka Lae 2.1093C",
+        "leadsTo": "DG Ka Lae 2.1093C"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 3,
+    "moons": 1,
     "asteroids": 0,
     "aistations": 0,
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Ka Lae",
+      "Wormhole to DG Ka Lae 8.1093A",
+      "Wormhole to DG Ka Lae 2.1093C"
+    ]
   },
   {
     "id": 152443315,
@@ -93992,16 +94101,25 @@
     ]
   },
   {
-    "id": 0,
+    "id": 152435371,
     "name": "DG Agena 10.1092",
     "layer": "Kalthi Depths",
     "ownedBy": "",
-    "dangerFactor": 0.0,
+    "dangerFactor": 46.376507,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Agena",
+        "leadsTo": "Agena"
+      },
+      {
+        "name": "Wormhole to DG Agena 9.1092",
+        "leadsTo": "DG Agena 9.1092"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 2,
     "planets": 0,
     "moons": 0,
     "asteroids": 0,
@@ -94009,10 +94127,13 @@
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Agena",
+      "Wormhole to DG Agena 9.1092"
+    ]
   },
   {
     "id": 0,
@@ -95959,16 +96080,29 @@
     "wormholeNames": []
   },
   {
-    "id": 0,
+    "id": 152425691,
     "name": "DG Stilts 15.1023",
     "layer": "Kalthi Depths",
     "ownedBy": "",
-    "dangerFactor": 0.0,
+    "dangerFactor": 48.36024,
     "isInstance": false,
     "isDungeon": true,
-    "wormholes": [],
-    "dungeons": 0,
-    "stars": 0,
+    "wormholes": [
+      {
+        "name": "Wormhole to Stilts",
+        "leadsTo": "Stilts"
+      },
+      {
+        "name": "Wormhole to DG Stilts 2.1023A",
+        "leadsTo": "DG Stilts 2.1023A"
+      },
+      {
+        "name": "Wormhole to DG Stilts 11.1023B",
+        "leadsTo": "DG Stilts 11.1023B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
     "planets": 0,
     "moons": 0,
     "asteroids": 0,
@@ -95976,10 +96110,14 @@
     "playerstations": 0,
     "prospectingCooldown": 0,
     "requirements": "",
-    "explored": false,
+    "explored": true,
     "scheduledForRemap": false,
     "isProto": false,
-    "wormholeNames": []
+    "wormholeNames": [
+      "Wormhole to Stilts",
+      "Wormhole to DG Stilts 2.1023A",
+      "Wormhole to DG Stilts 11.1023B"
+    ]
   },
   {
     "id": 0,
@@ -113582,5 +113720,1723 @@
     "scheduledForRemap": false,
     "isProto": false,
     "wormholeNames": []
+  },
+  {
+    "id": 152435524,
+    "name": "DG Ka Lae 8.1093A",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 45.33861,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Ka Lae 12.1093",
+        "leadsTo": "DG Ka Lae 12.1093"
+      },
+      {
+        "name": "Wormhole to DG Ka Lae 4.1093A",
+        "leadsTo": "DG Ka Lae 4.1093A"
+      },
+      {
+        "name": "Wormhole to DG Ka Lae 2.1093B",
+        "leadsTo": "DG Ka Lae 2.1093B"
+      }
+    ],
+    "dungeons": 3,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Ka Lae 12.1093",
+      "Wormhole to DG Ka Lae 4.1093A",
+      "Wormhole to DG Ka Lae 2.1093B"
+    ]
+  },
+  {
+    "id": 152435627,
+    "name": "DG Ka Lae 2.1093C",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 45.27571,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Ka Lae 12.1093",
+        "leadsTo": "DG Ka Lae 12.1093"
+      },
+      {
+        "name": "Wormhole to DG Ka Lae 1.1093C",
+        "leadsTo": "DG Ka Lae 1.1093C"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Ka Lae 12.1093",
+      "Wormhole to DG Ka Lae 1.1093C"
+    ]
+  },
+  {
+    "id": 152435636,
+    "name": "DG Ka Lae 1.1093C",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 45.812008,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Ka Lae 2.1093C",
+        "leadsTo": "DG Ka Lae 2.1093C"
+      },
+      {
+        "name": "Wormhole to DG Ka Lae 0.1093C",
+        "leadsTo": "DG Ka Lae 0.1093C"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Ka Lae 2.1093C",
+      "Wormhole to DG Ka Lae 0.1093C"
+    ]
+  },
+  {
+    "id": 152435645,
+    "name": "DG Ka Lae 0.1093C",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 46.36587,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Ka Lae 1.1093C",
+        "leadsTo": "DG Ka Lae 1.1093C"
+      },
+      {
+        "name": "Wormhole to Ka Lae",
+        "leadsTo": "Ka Lae"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 3,
+    "moons": 1,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Ka Lae 1.1093C",
+      "Wormhole to Ka Lae"
+    ]
+  },
+  {
+    "id": 152435534,
+    "name": "DG Ka Lae 4.1093A",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 45.850563,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Ka Lae 8.1093A",
+        "leadsTo": "DG Ka Lae 8.1093A"
+      },
+      {
+        "name": "Wormhole to DG Ka Lae 3.1093A",
+        "leadsTo": "DG Ka Lae 3.1093A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 3,
+    "moons": 1,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Ka Lae 8.1093A",
+      "Wormhole to DG Ka Lae 3.1093A"
+    ]
+  },
+  {
+    "id": 152435595,
+    "name": "DG Ka Lae 2.1093B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 45.828697,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [],
+    "dungeons": 0,
+    "stars": 0,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": []
+  },
+  {
+    "id": 152435616,
+    "name": "DG Ka Lae 0.1093B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 46.698963,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Ka Lae 1.1093B",
+        "leadsTo": "DG Ka Lae 1.1093B"
+      },
+      {
+        "name": "Wormhole to Ka Lae",
+        "leadsTo": "Ka Lae"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Ka Lae 1.1093B",
+      "Wormhole to Ka Lae"
+    ]
+  },
+  {
+    "id": 152435604,
+    "name": "DG Ka Lae 1.1093B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 46.27624,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Ka Lae 2.1093B",
+        "leadsTo": "DG Ka Lae 2.1093B"
+      },
+      {
+        "name": "Wormhole to DG Ka Lae 0.1093B",
+        "leadsTo": "DG Ka Lae 0.1093B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Ka Lae 2.1093B",
+      "Wormhole to DG Ka Lae 0.1093B"
+    ]
+  },
+  {
+    "id": 152435548,
+    "name": "DG Ka Lae 3.1093A",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 46.252365,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Ka Lae 4.1093A",
+        "leadsTo": "DG Ka Lae 4.1093A"
+      },
+      {
+        "name": "Wormhole to DG Ka Lae 2.1093A",
+        "leadsTo": "DG Ka Lae 2.1093A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 3,
+    "moons": 1,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Ka Lae 4.1093A",
+      "Wormhole to DG Ka Lae 2.1093A"
+    ]
+  },
+  {
+    "id": 152435562,
+    "name": "DG Ka Lae 2.1093A",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 46.746624,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Ka Lae 3.1093A",
+        "leadsTo": "DG Ka Lae 3.1093A"
+      },
+      {
+        "name": "Wormhole to DG Ka Lae 1.1093A",
+        "leadsTo": "DG Ka Lae 1.1093A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Ka Lae 3.1093A",
+      "Wormhole to DG Ka Lae 1.1093A"
+    ]
+  },
+  {
+    "id": 152435571,
+    "name": "DG Ka Lae 1.1093A",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 47.257874,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Ka Lae 2.1093A",
+        "leadsTo": "DG Ka Lae 2.1093A"
+      },
+      {
+        "name": "Wormhole to DG Ka Lae 0.1093A",
+        "leadsTo": "DG Ka Lae 0.1093A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 2,
+    "moons": 1,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Ka Lae 2.1093A",
+      "Wormhole to DG Ka Lae 0.1093A"
+    ]
+  },
+  {
+    "id": 152435582,
+    "name": "DG Ka Lae 0.1093A",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 47.708363,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Ka Lae 1.1093A",
+        "leadsTo": "DG Ka Lae 1.1093A"
+      },
+      {
+        "name": "Wormhole to Ka Lae",
+        "leadsTo": "Ka Lae"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Ka Lae 1.1093A",
+      "Wormhole to Ka Lae"
+    ]
+  },
+  {
+    "id": 152419381,
+    "name": "DG Ka Lae 4.978A",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 44.796288,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Ka Lae 12.978",
+        "leadsTo": "DG Ka Lae 12.978"
+      },
+      {
+        "name": "Wormhole to DG Ka Lae 3.978A",
+        "leadsTo": "DG Ka Lae 3.978A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 7,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Ka Lae 12.978",
+      "Wormhole to DG Ka Lae 3.978A"
+    ]
+  },
+  {
+    "id": 152419435,
+    "name": "DG Ka Lae 6.978B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 44.837646,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Ka Lae 12.978",
+        "leadsTo": "DG Ka Lae 12.978"
+      },
+      {
+        "name": "Wormhole to DG Ka Lae 2.978B",
+        "leadsTo": "DG Ka Lae 2.978B"
+      },
+      {
+        "name": "Wormhole to DG Ka Lae 2.978C",
+        "leadsTo": "DG Ka Lae 2.978C"
+      }
+    ],
+    "dungeons": 3,
+    "stars": 1,
+    "planets": 1,
+    "moons": 1,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Ka Lae 12.978",
+      "Wormhole to DG Ka Lae 2.978B",
+      "Wormhole to DG Ka Lae 2.978C"
+    ]
+  },
+  {
+    "id": 152419390,
+    "name": "DG Ka Lae 3.978A",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 45.351192,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Ka Lae 4.978A",
+        "leadsTo": "DG Ka Lae 4.978A"
+      },
+      {
+        "name": "Wormhole to DG Ka Lae 2.978A",
+        "leadsTo": "DG Ka Lae 2.978A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 3,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Ka Lae 4.978A",
+      "Wormhole to DG Ka Lae 2.978A"
+    ]
+  },
+  {
+    "id": 152419403,
+    "name": "DG Ka Lae 2.978A",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 45.747032,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Ka Lae 3.978A",
+        "leadsTo": "DG Ka Lae 3.978A"
+      },
+      {
+        "name": "Wormhole to DG Ka Lae 1.978A",
+        "leadsTo": "DG Ka Lae 1.978A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Ka Lae 3.978A",
+      "Wormhole to DG Ka Lae 1.978A"
+    ]
+  },
+  {
+    "id": 152419411,
+    "name": "DG Ka Lae 1.978A",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 46.3081,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Ka Lae 2.978A",
+        "leadsTo": "DG Ka Lae 2.978A"
+      },
+      {
+        "name": "Wormhole to DG Ka Lae 0.978A",
+        "leadsTo": "DG Ka Lae 0.978A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Ka Lae 2.978A",
+      "Wormhole to DG Ka Lae 0.978A"
+    ]
+  },
+  {
+    "id": 152419421,
+    "name": "DG Ka Lae 0.978A",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 46.75377,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Ka Lae 1.978A",
+        "leadsTo": "DG Ka Lae 1.978A"
+      },
+      {
+        "name": "Wormhole to Ka Lae",
+        "leadsTo": "Ka Lae"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 3,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Ka Lae 1.978A",
+      "Wormhole to Ka Lae"
+    ]
+  },
+  {
+    "id": 152419447,
+    "name": "DG Ka Lae 2.978B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 45.431206,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Ka Lae 6.978B",
+        "leadsTo": "DG Ka Lae 6.978B"
+      },
+      {
+        "name": "Wormhole to DG Ka Lae 1.978B",
+        "leadsTo": "DG Ka Lae 1.978B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Ka Lae 6.978B",
+      "Wormhole to DG Ka Lae 1.978B"
+    ]
+  },
+  {
+    "id": 152419483,
+    "name": "DG Ka Lae 2.978C",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 45.27393,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Ka Lae 6.978B",
+        "leadsTo": "DG Ka Lae 6.978B"
+      },
+      {
+        "name": "Wormhole to DG Ka Lae 1.978C",
+        "leadsTo": "DG Ka Lae 1.978C"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Ka Lae 6.978B",
+      "Wormhole to DG Ka Lae 1.978C"
+    ]
+  },
+  {
+    "id": 152419492,
+    "name": "DG Ka Lae 1.978C",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 45.751377,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Ka Lae 2.978C",
+        "leadsTo": "DG Ka Lae 2.978C"
+      },
+      {
+        "name": "Wormhole to DG Ka Lae 0.978C",
+        "leadsTo": "DG Ka Lae 0.978C"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Ka Lae 2.978C",
+      "Wormhole to DG Ka Lae 0.978C"
+    ]
+  },
+  {
+    "id": 152419500,
+    "name": "DG Ka Lae 0.978C",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 46.36809,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Ka Lae 1.978C",
+        "leadsTo": "DG Ka Lae 1.978C"
+      },
+      {
+        "name": "Wormhole to Ka Lae",
+        "leadsTo": "Ka Lae"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Ka Lae 1.978C",
+      "Wormhole to Ka Lae"
+    ]
+  },
+  {
+    "id": 152419456,
+    "name": "DG Ka Lae 1.978B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 46.02684,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Ka Lae 2.978B",
+        "leadsTo": "DG Ka Lae 2.978B"
+      },
+      {
+        "name": "Wormhole to DG Ka Lae 0.978B",
+        "leadsTo": "DG Ka Lae 0.978B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Ka Lae 2.978B",
+      "Wormhole to DG Ka Lae 0.978B"
+    ]
+  },
+  {
+    "id": 152419470,
+    "name": "DG Ka Lae 0.978B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 46.64719,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Ka Lae 1.978B",
+        "leadsTo": "DG Ka Lae 1.978B"
+      },
+      {
+        "name": "Wormhole to Ka Lae",
+        "leadsTo": "Ka Lae"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Ka Lae 1.978B",
+      "Wormhole to Ka Lae"
+    ]
+  },
+  {
+    "id": 152435380,
+    "name": "DG Agena 9.1092",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 46.850246,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Agena 10.1092",
+        "leadsTo": "DG Agena 10.1092"
+      },
+      {
+        "name": "Wormhole to DG Agena 8.1092",
+        "leadsTo": "DG Agena 8.1092"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Agena 10.1092",
+      "Wormhole to DG Agena 8.1092"
+    ]
+  },
+  {
+    "id": 152435390,
+    "name": "DG Agena 8.1092",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 47.302475,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Agena 9.1092",
+        "leadsTo": "DG Agena 9.1092"
+      },
+      {
+        "name": "Wormhole to DG Agena 4.1092A",
+        "leadsTo": "DG Agena 4.1092A"
+      },
+      {
+        "name": "Wormhole to DG Agena 2.1092B",
+        "leadsTo": "DG Agena 2.1092B"
+      }
+    ],
+    "dungeons": 3,
+    "stars": 1,
+    "planets": 2,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Agena 9.1092",
+      "Wormhole to DG Agena 4.1092A",
+      "Wormhole to DG Agena 2.1092B"
+    ]
+  },
+  {
+    "id": 152435401,
+    "name": "DG Agena 4.1092A",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 47.884293,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Agena 8.1092",
+        "leadsTo": "DG Agena 8.1092"
+      },
+      {
+        "name": "Wormhole to DG Agena 3.1092A",
+        "leadsTo": "DG Agena 3.1092A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Agena 8.1092",
+      "Wormhole to DG Agena 3.1092A"
+    ]
+  },
+  {
+    "id": 152435465,
+    "name": "DG Agena 2.1092B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 47.77935,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Agena 8.1092",
+        "leadsTo": "DG Agena 8.1092"
+      },
+      {
+        "name": "Wormhole to DG Agena 1.1092B",
+        "leadsTo": "DG Agena 1.1092B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Agena 8.1092",
+      "Wormhole to DG Agena 1.1092B"
+    ]
+  },
+  {
+    "id": 152435475,
+    "name": "DG Agena 1.1092B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 48.37291,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Agena 2.1092B",
+        "leadsTo": "DG Agena 2.1092B"
+      },
+      {
+        "name": "Wormhole to DG Agena 0.1092B",
+        "leadsTo": "DG Agena 0.1092B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 2,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Agena 2.1092B",
+      "Wormhole to DG Agena 0.1092B"
+    ]
+  },
+  {
+    "id": 152435489,
+    "name": "DG Agena 0.1092B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 48.919422,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Agena 1.1092B",
+        "leadsTo": "DG Agena 1.1092B"
+      },
+      {
+        "name": "Wormhole to Agena",
+        "leadsTo": "Agena"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Agena 1.1092B",
+      "Wormhole to Agena"
+    ]
+  },
+  {
+    "id": 152435411,
+    "name": "DG Agena 3.1092A",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 48.38071,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Agena 4.1092A",
+        "leadsTo": "DG Agena 4.1092A"
+      },
+      {
+        "name": "Wormhole to DG Agena 2.1092A",
+        "leadsTo": "DG Agena 2.1092A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Agena 4.1092A",
+      "Wormhole to DG Agena 2.1092A"
+    ]
+  },
+  {
+    "id": 152435424,
+    "name": "DG Agena 2.1092A",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 48.99939,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Agena 3.1092A",
+        "leadsTo": "DG Agena 3.1092A"
+      },
+      {
+        "name": "Wormhole to DG Agena 1.1092A",
+        "leadsTo": "DG Agena 1.1092A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 3,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Agena 3.1092A",
+      "Wormhole to DG Agena 1.1092A"
+    ]
+  },
+  {
+    "id": 152435434,
+    "name": "DG Agena 1.1092A",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 49.513294,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Agena 2.1092A",
+        "leadsTo": "DG Agena 2.1092A"
+      },
+      {
+        "name": "Wormhole to DG Agena 0.1092A",
+        "leadsTo": "DG Agena 0.1092A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Agena 2.1092A",
+      "Wormhole to DG Agena 0.1092A"
+    ]
+  },
+  {
+    "id": 152435449,
+    "name": "DG Agena 0.1092A",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 49.991077,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Agena 1.1092A",
+        "leadsTo": "DG Agena 1.1092A"
+      },
+      {
+        "name": "Wormhole to Agena",
+        "leadsTo": "Agena"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Agena 1.1092A",
+      "Wormhole to Agena"
+    ]
+  },
+  {
+    "id": 152425703,
+    "name": "DG Stilts 2.1023A",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 48.85088,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Stilts 15.1023",
+        "leadsTo": "DG Stilts 15.1023"
+      },
+      {
+        "name": "Wormhole to DG Stilts 1.1023A",
+        "leadsTo": "DG Stilts 1.1023A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 2,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Stilts 15.1023",
+      "Wormhole to DG Stilts 1.1023A"
+    ]
+  },
+  {
+    "id": 152425740,
+    "name": "DG Stilts 11.1023B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 48.842678,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Stilts 15.1023",
+        "leadsTo": "DG Stilts 15.1023"
+      },
+      {
+        "name": "Wormhole to DG Stilts 10.1023B",
+        "leadsTo": "DG Stilts 10.1023B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 1,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Stilts 15.1023",
+      "Wormhole to DG Stilts 10.1023B"
+    ]
+  },
+  {
+    "id": 152425714,
+    "name": "DG Stilts 1.1023A",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 49.34526,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Stilts 2.1023A",
+        "leadsTo": "DG Stilts 2.1023A"
+      },
+      {
+        "name": "Wormhole to DG Stilts 0.1023A",
+        "leadsTo": "DG Stilts 0.1023A"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 7,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Stilts 2.1023A",
+      "Wormhole to DG Stilts 0.1023A"
+    ]
+  },
+  {
+    "id": 152425724,
+    "name": "DG Stilts 0.1023A",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 49.88536,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Stilts 1.1023A",
+        "leadsTo": "DG Stilts 1.1023A"
+      },
+      {
+        "name": "Wormhole to Stilts",
+        "leadsTo": "Stilts"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Stilts 1.1023A",
+      "Wormhole to Stilts"
+    ]
+  },
+  {
+    "id": 152425750,
+    "name": "DG Stilts 10.1023B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 49.39511,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Stilts 11.1023B",
+        "leadsTo": "DG Stilts 11.1023B"
+      },
+      {
+        "name": "Wormhole to DG Stilts 9.1023B",
+        "leadsTo": "DG Stilts 9.1023B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Stilts 11.1023B",
+      "Wormhole to DG Stilts 9.1023B"
+    ]
+  },
+  {
+    "id": 152425763,
+    "name": "DG Stilts 9.1023B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 50.01239,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Stilts 10.1023B",
+        "leadsTo": "DG Stilts 10.1023B"
+      },
+      {
+        "name": "Wormhole to DG Stilts 8.1023B",
+        "leadsTo": "DG Stilts 8.1023B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Stilts 10.1023B",
+      "Wormhole to DG Stilts 8.1023B"
+    ]
+  },
+  {
+    "id": 152425777,
+    "name": "DG Stilts 8.1023B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 50.396126,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Stilts 9.1023B",
+        "leadsTo": "DG Stilts 9.1023B"
+      },
+      {
+        "name": "Wormhole to DG Stilts 7.1023B",
+        "leadsTo": "DG Stilts 7.1023B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 3,
+    "moons": 2,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 2 enemies remain.",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Stilts 9.1023B",
+      "Wormhole to DG Stilts 7.1023B"
+    ]
+  },
+  {
+    "id": 152425791,
+    "name": "DG Stilts 7.1023B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 50.810223,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Stilts 8.1023B",
+        "leadsTo": "DG Stilts 8.1023B"
+      },
+      {
+        "name": "Wormhole to DG Stilts 6.1023B",
+        "leadsTo": "DG Stilts 6.1023B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Stilts 8.1023B",
+      "Wormhole to DG Stilts 6.1023B"
+    ]
+  },
+  {
+    "id": 152425801,
+    "name": "DG Stilts 6.1023B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 51.288097,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Stilts 7.1023B",
+        "leadsTo": "DG Stilts 7.1023B"
+      },
+      {
+        "name": "Wormhole to DG Stilts 5.1023B",
+        "leadsTo": "DG Stilts 5.1023B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 4,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Stilts 7.1023B",
+      "Wormhole to DG Stilts 5.1023B"
+    ]
+  },
+  {
+    "id": 152425812,
+    "name": "DG Stilts 5.1023B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 51.905506,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Stilts 6.1023B",
+        "leadsTo": "DG Stilts 6.1023B"
+      },
+      {
+        "name": "Wormhole to DG Stilts 4.1023B",
+        "leadsTo": "DG Stilts 4.1023B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Stilts 6.1023B",
+      "Wormhole to DG Stilts 4.1023B"
+    ]
+  },
+  {
+    "id": 152425821,
+    "name": "DG Stilts 4.1023B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 52.435684,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Stilts 5.1023B",
+        "leadsTo": "DG Stilts 5.1023B"
+      },
+      {
+        "name": "Wormhole to DG Stilts 3.1023B",
+        "leadsTo": "DG Stilts 3.1023B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 3,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Stilts 5.1023B",
+      "Wormhole to DG Stilts 3.1023B"
+    ]
+  },
+  {
+    "id": 152425833,
+    "name": "DG Stilts 3.1023B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 52.88927,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Stilts 4.1023B",
+        "leadsTo": "DG Stilts 4.1023B"
+      },
+      {
+        "name": "Wormhole to DG Stilts 2.1023B",
+        "leadsTo": "DG Stilts 2.1023B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 2,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Stilts 4.1023B",
+      "Wormhole to DG Stilts 2.1023B"
+    ]
+  },
+  {
+    "id": 152425845,
+    "name": "DG Stilts 2.1023B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 53.34841,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Stilts 3.1023B",
+        "leadsTo": "DG Stilts 3.1023B"
+      },
+      {
+        "name": "Wormhole to DG Stilts 1.1023B",
+        "leadsTo": "DG Stilts 1.1023B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 5,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 0,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Stilts 3.1023B",
+      "Wormhole to DG Stilts 1.1023B"
+    ]
+  },
+  {
+    "id": 152425858,
+    "name": "DG Stilts 1.1023B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 53.90527,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Stilts 2.1023B",
+        "leadsTo": "DG Stilts 2.1023B"
+      },
+      {
+        "name": "Wormhole to DG Stilts 0.1023B",
+        "leadsTo": "DG Stilts 0.1023B"
+      }
+    ],
+    "dungeons": 2,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 7,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Stilts 2.1023B",
+      "Wormhole to DG Stilts 0.1023B"
+    ]
+  },
+  {
+    "id": 152425867,
+    "name": "DG Stilts 0.1023B",
+    "layer": "Kalthi Depths",
+    "ownedBy": "",
+    "dangerFactor": 54.460636,
+    "isInstance": false,
+    "isDungeon": true,
+    "wormholes": [
+      {
+        "name": "Wormhole to DG Stilts 1.1023B",
+        "leadsTo": "DG Stilts 1.1023B"
+      },
+      {
+        "name": "Wormhole to Stilts",
+        "leadsTo": "Stilts"
+      }
+    ],
+    "dungeons": 1,
+    "stars": 1,
+    "planets": 0,
+    "moons": 0,
+    "asteroids": 7,
+    "aistations": 0,
+    "playerstations": 0,
+    "prospectingCooldown": 0,
+    "requirements": "This wormhole will remain locked until nearby enemies are defeated. 1 enemy remain.",
+    "explored": true,
+    "scheduledForRemap": false,
+    "isProto": false,
+    "wormholeNames": [
+      "Wormhole to DG Stilts 1.1023B",
+      "Wormhole to Stilts"
+    ]
   }
 ]

@@ -1,15 +1,32 @@
-﻿[
+[
   {
     "id": 0,
     "name": "Radish Torch",
-    "range": 172,
-    "dps": 2382.979
+    "range": 146,
+    "dps": 4026
   },
   {
     "id": 0,
     "name": "Anti-Transmographic Decombulator",
-    "range": 2547,
-    "dps": -73133.55
+    "range": 1805,
+    "dps": -158888
+  },
+  {
+    "id": 0,
+    "name": null,
+    "range": 0,
+    "dps": 0
+  },
+  {
+    "id": 0,
+    "name": "Celestial Astrarium Wand",
+    "range": 2542,
+    "dps": -71411
+  },
+  {
+    "id": 0,
+    "name": "Celestial Astrarium Wand",
+    "range": 2542,
+    "dps": 23585
   }
-  
 ]

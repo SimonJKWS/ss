@@ -12,7 +12,7 @@ namespace ssbot_6_cs {
     internal class BotInstance {
 
         public Inventory inventory; // Each bot now has its own inventory instance
-
+        
         public BotInstance()
         {
             inventory = new Inventory(this); // Create a new inventory instance for this bot
@@ -1104,7 +1104,7 @@ namespace ssbot_6_cs {
             var direction = (position - playerEntity.position).normalized;
             var dot = Vector2.Dot(direction, playerEntity.velocity.normalized);
             
-                if (playerEntity.speed > playerEntity.speedMax + 10)
+                if (playerEntity.speed > playerEntity.speedMax + 2)
                 {
                 if (dot <= 0)
                     

@@ -29,31 +29,6 @@
       "lockoutGalaxy": "Apex Fleet",
       "lockoutStart": 1752588215922,
       "lockoutTime": 226583000
-    },
-    {
-      "lockoutGalaxy": "DG Ctesippus 0.1120B",
-      "lockoutStart": 1752595013891,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Ctesippus 0.1083A",
-      "lockoutStart": 1752595091936,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Conundrum 0.1042B",
-      "lockoutStart": 1752597216099,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Conundrum 0.1021",
-      "lockoutStart": 1752597401978,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Ka Lae 0.983",
-      "lockoutStart": 1752597646849,
-      "lockoutTime": 3600000
     }
   ]
 }

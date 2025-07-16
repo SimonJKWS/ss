@@ -24,26 +24,6 @@
       "lockoutGalaxy": "Apex Fleet",
       "lockoutStart": 1752588215917,
       "lockoutTime": 226583000
-    },
-    {
-      "lockoutGalaxy": "DG Bronte 0.1012A",
-      "lockoutStart": 1752591170742,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Bronte 0.1012B",
-      "lockoutStart": 1752591252566,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Sine 0.1134",
-      "lockoutStart": 1752592427337,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Sine 0.1000",
-      "lockoutStart": 1752592508459,
-      "lockoutTime": 3600000
     }
   ]
 }

@@ -1,14 +1,3 @@
 {
-  "list": [
-    {
-      "lockoutGalaxy": "DG Conundrum 0.1042A",
-      "lockoutStart": 1752597296868,
-      "lockoutTime": 3600000
-    },
-    {
-      "lockoutGalaxy": "DG Ka Lae 0.983",
-      "lockoutStart": 1752597646854,
-      "lockoutTime": 3600000
-    }
-  ]
+  "list": []
 }

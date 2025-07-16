@@ -45,6 +45,11 @@ namespace ssbot_6_cs
         private Vector2 deployDirection;
         private Vector2 retrieveStartPos;
 
+        // ============= Add your new healer‑state fields here =============
+        private readonly Random _rng = new Random();
+        private Vector2? _standOffPos;
+        private uint? _currentHealTargetId;
+
         // How many times we've actually ordered a drone
         private int deployedCount = 0;
         private bool awaitingSpawn = false;
@@ -380,8 +385,34 @@ namespace ssbot_6_cs
             {
                 bot.combatai.Update(!moved && movementAllowed, true, out moved, combatDistance);
             }
+            if (!fireAtWill && priorityTarget == null && !bot.IsAutopilotOn() && bot.ai is AI_Assist && bot.combatai is CombatAI_SquadSpeedDemon)
+            {
+
+                bot.Shoot(false);
+                BotInstance? engineerBot = Program.bots.FirstOrDefault(b => b.botSettings.squadRole == AI_Assist.Role.Engi);
+                if (engineerBot == null)
+                {
+                    engineerBot = Program.bots.FirstOrDefault(b => b.botSettings.squadRole == AI_Assist.Role.FC);
+                }
+                if (engineerBot == null)
+                {
+                    engineerBot = Program.bots.FirstOrDefault(b => b.botSettings.squadRole == AI_Assist.Role.FC);
+                }
+                if (engineerBot != null)
+                {
+                    var me = bot.playerEntity;
+                    var engpos = engineerBot.playerEntity.position;
+                    float dist = Vector2.Distance(me.position, engpos);
+                    if (dist > 50f)
+                    {
+                        bot.Autopilot(engineerBot.playerEntity.position);
+
+
+                    }
+                }
+            }
         }
-        
+
         // ===== Update
         public override async void Update()
         {
@@ -435,197 +466,146 @@ namespace ssbot_6_cs
                     break;
                 case Role.Healer:
                     {
-                        // Healer Setup
-                        var primaryTarget = bot.entityList.FindByNameHealer(bot.botSettings.focusHeal, ref bot.entityList.allShips);
-
-                        float primaryDistance = float.MaxValue;
-                        if (primaryTarget != null)
-                        {
-                            primaryDistance = Vector2.Distance(bot.playerEntity.position, primaryTarget.position);
-                        }
-
-                        var highestRangeWeapon = GetHealingWeaponWithHighestRange();
-                        if (highestRangeWeapon == null)
+                        // --- Setup ---
+                        var me = bot.playerEntity;
+                        var primary = bot.entityList.FindByNameHealer(bot.botSettings.focusHeal, ref bot.entityList.allShips);
+                        var maxRngWep = GetHealingWeaponWithHighestRange();
+                        if (maxRngWep == null)
                         {
                             LogAction("No healing weapons");
                             break;
                         }
 
-                        void Heal(Entity entity)
+                        // --- Local helper to heal or steal‑shield one target ---
+                        void CastHeal(Entity target)
                         {
-                            var distance = Vector2.Distance(bot.playerEntity.position, entity.position);
-                            var bestWeapon = GetBestHealingWeapon()!;
-                            var bestWeaponInRange = GetBestHealingWeaponWithinRange(distance)!;
-                            if (bestWeaponInRange == null)
-                                bestWeaponInRange = highestRangeWeapon;
+                            float dist = Vector2.Distance(me.position, target.position);
+                            var w = GetBestHealingWeaponWithinRange(dist) ?? maxRngWep;
 
-                            bot.SelectTarget(ref entity);
-                            bot.UpdateAutopilot();
-
-                            if (bot.isUsingSpeedUp)
+                            // ── NEW: skip targets that will flee out of range within 1s ──
                             {
+                                Vector2 toTarget = target.position - me.position;
+                                toTarget.Normalize();
+                                Vector2 relVel = target.velocity - me.velocity;
+                                float radialVel = Vector2.Dot(relVel, toTarget);
+                                if (radialVel > 0f && dist + radialVel * 1f > w.range)
+                                {
+                                    LogAction($"Skipping {target.name}—fleeing target");
+                                    return;
+                                }
+                            }
+
+                            // 1) APPROACH: if we're outside 75% of our range, move in to that stand‑off point
+                            if (!bot.IsAutopilotOn() && dist > w.range * 1f)
+                            {
+                                Vector2 dir = target.position - me.position;
+                                dir.Normalize();
+                                Vector2 standOffPos = target.position - dir * (w.range * 0.75f);
+                                bot.Unstop();
+                                bot.Autopilot(standOffPos);
                                 return;
                             }
 
-
-
-                            if (!bot.IsAutopilotOn())
+                            // 2) EXIT AUTOPILOT: once we're inside 70% of range, stop moving
+                            if (bot.IsAutopilotOn() && dist < w.range * 0.70f)
                             {
-                                // if we’re super far away, engage autopilot
-                                if (distance > bestWeapon.range * 9999999f)
-                                {
-                                    bot.Autopilot(ref entity);
-                                    moved = true;
-                                }
-
-                                // if we’re moving, stop the ship
-                                if (bot.playerEntity.speed > 0)
-                                {
-                                    bot.StopShip();
-                                }
-
-                                // compute to-target direction
-                                Vector2 toTarget = entity.position - bot.playerEntity.position;
-                                toTarget.Normalize();            // instance Normalize() mutates toTarget :contentReference[oaicite:0]{index=0}
-
-                                // your ship’s forward vector
-                                Vector2 forward = bot.playerEntity.Forward();
-
-                                // dot < 0 means target is behind you
-                                float dot = Vector2.Dot(forward, toTarget);
-                                if (dot < 0f)
-                                {
-                                    bot.RotateTowards(ref entity);
-                                    moved = true;
-                                }
+                                bot.StopShip();
                             }
 
-
-                            var weaponItem = bot.inventory.GetItem(bestWeaponInRange.name);
-                            var SelectedWep = bot.GetSelectedWeaponName();
-
-                            if (weaponItem != null && SelectedWep != bestWeaponInRange.name)
+                            // 3) TARGET & ALIGN
+                            bot.SelectTarget(ref target);
+                            Vector2 toTarget2 = target.position - me.position;
+                            toTarget2.Normalize();
+                            if (Vector2.Dot(me.Forward(), toTarget2) < 0f)
                             {
-                                bot.inventory.UseWeapon(weaponItem);
-                                bot.Shoot(true);
+                                bot.RotateTowards(ref target);
+                                return;
                             }
-                            else if (weaponItem != null && SelectedWep == bestWeaponInRange.name)
-                            {
-                                bot.Shoot(true);
 
-                            }
+                            // 4) FIRE HEAL
+                            var item = bot.inventory.GetItem(w.name);
+                            if (item != null && bot.GetSelectedWeaponName() != w.name)
+                                bot.inventory.UseWeapon(item);
+                            bot.SelectTarget(ref target);
+                            bot.Shoot(true);
+                            LogAction($"Healing {target.name} @ {target.shieldPercent:P0}");
                         }
 
-                        // Steal‐shield branch
-                        if (bot.shieldPercent < 0.70f)
+                        // --- Thresholds ---
+                        const float stealEntry = 0.50f;
+                        const float primaryThreshold = 0.7f;
+                        const float secondaryThreshold = 0.9f;
+
+                        // --- 1) Shield‑bank / steal‑shield mode ---
+                        if (me.shieldPercent < stealEntry)
                         {
-                            // pick the nearest hostile in range
-                            var stealTarget = bot.entityList.GetNearest(
-                                bot.entityList.viableTargets,
-                                bot.playerEntity.position,
-                                highestRangeWeapon.range
+                            var thief = bot.entityList.GetNearest(
+                                bot.entityList.viableAndVisibleTargets,
+                                me.position,
+                                maxRngWep.range
                             );
-                            if (stealTarget != null)
+                            if (thief != null)
                             {
-                                Heal(stealTarget);
+                                CastHeal(thief);
                                 LogAction("**Stealing Shields**");
                                 break;
                             }
-                        }
-                        Entity? secondaryTarget = null;
-                        if (primaryTarget == null || primaryTarget.shieldPercent > 0.9f)
-                        {
-                            Entity? lowestShield = null;
-                            double lowestShieldPercent = 0.5f;
-
-                            // Get secondary target with < 35% shield
-                            if (lowestShield == null)
-                            {
-                                lowestShieldPercent = 0.35f;
-                                bot.entityList.Enumerate(entity =>
-                                {
-                                    if (entity.shieldMax > 0 && entity.shieldPercent < lowestShieldPercent && Vector2.Distance(bot.playerEntity.position, entity.position) < highestRangeWeapon.range)
-                                    {
-                                        lowestShieldPercent = entity.shieldPercent;
-                                        lowestShield = entity;
-                                    }
-                                    return true;
-                                }, bot.entityList.friendly);
-                            }
-                            // Get secondary target within healing range and <95% shield
-                            if (lowestShield == null)
-                            {
-                                lowestShieldPercent = 0.75f;
-                                bot.entityList.Enumerate(entity =>
-                                {
-                                    if (entity.shieldMax > 0 && entity.shieldPercent < lowestShieldPercent && Vector2.Distance(bot.playerEntity.position, entity.position) < highestRangeWeapon.range)
-                                    {
-                                        lowestShieldPercent = entity.shieldPercent;
-                                        lowestShield = entity;
-                                    }
-                                    return true;
-                                }, bot.entityList.friendly);
-                            }
-                            secondaryTarget = lowestShield;
-                        }
-                        if (primaryTarget != null
-                                 && player.shieldPercent < 0.2f)
-                        {
-                            bot.Shoot(false);
-                        }
-                        else if (primaryTarget != null
-                            && primaryTarget.shieldPercent <= 0.7f
-                            && primaryDistance < highestRangeWeapon.range)
-                        {
-                            Heal(primaryTarget);
-                            var MatriachHPS = bot.inventory.GetItem(Program.MatriachHPS);
-                            if (MatriachHPS != null && MatriachHPS.isEquipped)
-                                bot.inventory.UseItem(MatriachHPS);
-                            LogAction("**Healing**");
-                        }
-                        else if (primaryTarget != null
-                                 && primaryTarget.shieldPercent <= 0.9f
-                                 && primaryDistance < highestRangeWeapon.range)
-                        {
-                            Heal(primaryTarget);
-                            LogAction("**Healing**");
-                        }
-                        else if (secondaryTarget != null
-                                 && secondaryTarget.shieldPercent <= 0.7f)
-                        {
-                            Heal(secondaryTarget);
-                            var MatriachHPS = bot.inventory.GetItem(Program.MatriachHPS);
-                            if (MatriachHPS != null && MatriachHPS.isEquipped)
-                                bot.inventory.UseItem(MatriachHPS);
-                            LogAction("**Healing**");
-                        }
-                        else if (secondaryTarget != null
-                                 && secondaryTarget.shieldPercent <= 0.9f)
-                        {
-                            Heal(secondaryTarget);
-                            LogAction("**Healing**");
-                        }
-                        else if (primaryTarget != null
-                                 && primaryTarget.shieldPercent > 0.97f)
-                        {
-                            bot.Shoot(false);
-                        }
-                        else if (primaryTarget != null
-                                 && player.energyPercent > 0.1f)
-                        {
-                            Heal(primaryTarget);
-                            LogAction("**Healing**");
-                        }
-                        else if (primaryTarget != null
-                                 && player.shieldPercent < 0.2f)
-                        {
-                            bot.Shoot(false);
-                        }
-                        else
-                        {
-                            bot.Shoot(false);
+                            // otherwise fall through to healing
                         }
 
+                        // --- 2) Safety cutoff: don’t heal if our own shield <20% ---
+                        if (bot.playerEntity.shieldPercent < 0.20f)
+                        {
+                            LogAction("Low Health — Holding Fire");
+                            bot.Shoot(false);
+                            break;
+                        }
+
+                        // --- 3) Primary healing if below 70% shield ---
+                        if (primary != null && primary.shieldPercent < primaryThreshold)
+                        {
+                            CastHeal(primary);
+                            break;
+                        }
+
+                        // --- 4) Secondary healing without LINQ ---
+                        Entity sec = null;
+                        float lowestShield = secondaryThreshold;  // e.g. 0.70f
+
+                        foreach (var e in bot.entityList.friendly)
+                        {
+                            // 1) Exclude WB/CB/TB prefixes
+                            if (e.name != null &&
+                                (e.name.StartsWith("WB") ||
+                                 e.name.StartsWith("CB") ||
+                                 e.name.StartsWith("TB")))
+                                continue;
+
+                            // 2) Must be below threshold
+                            if (e.shieldPercent >= secondaryThreshold)
+                                continue;
+
+                            // 3) Must be in range of your max‑range heal
+                            float d = Vector2.Distance(me.position, e.position);
+                            if (d > maxRngWep.range)
+                                continue;
+
+                            // 4) Pick the lowest‑shield candidate
+                            if (e.shieldPercent < lowestShield)
+                            {
+                                lowestShield = e.shieldPercent;
+                                sec = e;
+                            }
+                        }
+
+                        if (sec != null)
+                        {
+                            CastHeal(sec);
+                            break;
+                        }
+
+                        // --- 5) Nothing to do: stop healing/shooting ---
+                        bot.Shoot(false);
                         break;
                     }
                 case Role.Engi:
