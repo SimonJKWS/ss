@@ -1,12 +1,23 @@
 BaseName,FromTier,Cost,Revenue,Profit
+Aggravation Augmenter Condenser,Exc,2,9223372036854775807,9223372036854775805
+Capacity Augmenter,Exc,2,1999999999,1999999997
 Firing Augmenter,Exc,2,1539999999,1539999997
-Recovery Augmenter,Exc,2,429999999,429999997
+Docking Augmenter,Exc,2,1499999999,1499999997
+Damage Augmenter,Exc,2,1331000063,1331000061
+Range Augmenter,Exc,2,1199999999,1199999997
+Targeting Augmenter,Exc,2,999999999,999999997
+Speed Augmenter,Exc,2,999999999,999999997
+Agility Augmenter,Exc,2,749999999,749999997
+Fading Augmenter,Exc,2,729999999,729999997
+Shield Augmenter,Exc,2,699999999,699999997
+Recovery Augmenter,Exc,2,349999999,349999997
 Resistance Augmenter,Exc,2,244999999,244999997
-Traction Augmenter,Exc,2,244999999,244999997
-Energy Augmenter,Exc,2,194999999,194999997
-Stealth Augmenter,Exc,2,149999999,149999997
-Speed Augmenter,Exc,2,139999999,139999997
-Agility Augmenter,Exc,2,79999999,79999997
-Electric Augmenter,Exc,2,73999999,73999997
+Traction Augmenter,Exc,2,219999999,219999997
+Nimbleness Augmenter,Exc,2,169999999,169999997
+Stealth Augmenter,Exc,2,139999999,139999997
+Energy Augmenter,Exc,2,139999999,139999997
+Thrust Augmenter,Exc,2,109999999,109999997
+Class Augmenter Token,Basic,2,89999999,89999997
 Aggravation Augmenter,Exc,2,69999999,69999997
-Fading Augmenter,Exc,2,49999999,49999997
+Electric Augmenter,Exc,2,56099999,56099997
+Radar Augmenter,Exc,2,46999999,46999997

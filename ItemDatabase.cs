@@ -113,6 +113,28 @@ namespace ssbot_6_cs
                 critDamage = new();
                 transferencePower = new();
                 transferenceEfficiency = new();
+
+                // **now initialize the rest too**:
+                projectileVelocity = new();
+                thrust = new();
+                critResist = new();
+                maxSpeed = new();
+                turning = new();
+                weight = new();
+                capacity = new();
+                tracking = new();
+                radar = new();
+                tractorPower = new();
+                visibility = new();
+                speed = new();
+                weaponHold = new();
+                dockingSpeed = new();
+                multifiring = new();
+                inertialDampening = new();
+                reflectivity = new();
+                weaponsSlots = new();
+                tractorRange = new();
+                tratorPower = new();
             }
             public readonly void Add(Multipliers other)
             {
@@ -29530,7 +29552,7 @@ namespace ssbot_6_cs
                 multipliers = new() {
                     damage = 0.01f,
                     firingCooldownDivider = 0.05f,
-                    //tracking = 0.15f,
+                    tracking = 0.15f,
                 }
             },
 
@@ -29696,7 +29718,7 @@ namespace ssbot_6_cs
                 multipliers = new() {
                     firingCooldownDivider = 0.08f,
                     range = 0.1f,
-                    //tracking = 0.1f,
+                    tracking = 0.1f,
                 }
             },
 
@@ -29878,7 +29900,7 @@ namespace ssbot_6_cs
                 multipliers = new() {
                     firingCooldownDivider = 0.15f,
                     range = 0.15f,
-                    //tracking = 0.15f,
+                    tracking = 0.15f,
                 }
             },
 
@@ -30077,7 +30099,7 @@ namespace ssbot_6_cs
                     damage = 0.01f,
                     firingCooldownDivider = 0.22f,
                     range = 0.2f,
-                    //tracking = 0.2f,
+                    tracking = 0.2f,
                 }
             },
 
@@ -30187,7 +30209,7 @@ namespace ssbot_6_cs
                     damage = 0.6f,
                     firingCooldownDivider = 0.6f,
                     range = -0.33f,
-                    //tracking = -0.33f,
+                    tracking = -0.33f,
                 }
             },
 
@@ -30260,7 +30282,7 @@ namespace ssbot_6_cs
                 multipliers = new() {
                     damage = 0.03f,
                     range = 0.3f,
-                    //tracking = -0.31f,
+                    tracking = -0.31f,
                     transferencePower = 0.8f,
                     transferenceEfficiency = 0.16f,
                 }
@@ -30286,7 +30308,7 @@ namespace ssbot_6_cs
                     damage = -0.05f,
                     firingCooldownDivider = 0.6f,
                     range = 0.3f,
-                    //tracking = 0.2f,
+                    tracking = 0.2f,
                     hostility = 0.3f,
                 }
             },
@@ -30322,7 +30344,7 @@ namespace ssbot_6_cs
                 multipliers = new() {
                     damage = 0.36f,
                     range = 0.08f,
-                    //tracking = 0.1f,
+                    tracking = 0.1f,
                 }
             },
 
@@ -30393,7 +30415,7 @@ namespace ssbot_6_cs
                 multipliers = new() {
                     damage = 0.28f,
                     firingCooldownDivider = 0.1f,
-                    //tracking = 0.3f,
+                    tracking = 0.3f,
                 }
             },
 
@@ -30406,7 +30428,7 @@ namespace ssbot_6_cs
                     damage = 0.62f,
                     firingCooldownDivider = -0.25f,
                     range = -0.25f,
-                    //tracking = 0.25f,
+                    tracking = 0.25f,
                 }
             },
 
@@ -30579,7 +30601,7 @@ namespace ssbot_6_cs
                     damage = 0.19f,
                     firingCooldownDivider = -0.15f,
                     range = 0.5f,
-                    //tracking = 0.15f,
+                    tracking = 0.15f,
                 }
             },
 
@@ -30592,7 +30614,7 @@ namespace ssbot_6_cs
                     damage = 0.31f,
                     firingCooldownDivider = 0.5f,
                     range = 0.5f,
-                    //tracking = -0.25f,
+                    tracking = -0.25f,
                 }
             },
 
@@ -30616,7 +30638,7 @@ namespace ssbot_6_cs
                     damage = 0.01f,
                     firingCooldownDivider = 0.6f,
                     range = 0.2f,
-                    //tracking = 0.3f,
+                    tracking = 0.3f,
                 }
             },
 
@@ -30650,7 +30672,7 @@ namespace ssbot_6_cs
                 multipliers = new() {
                     damage = 0.43f,
                     range = 0.7f,
-                    //tracking = -0.25f,
+                    tracking = -0.25f,
                 }
             },
 
@@ -30843,7 +30865,7 @@ namespace ssbot_6_cs
                     damage = 0.32f,
                     firingCooldownDivider = -0.2f,
                     range = 0.4f,
-                    //tracking = -0.25f,
+                    tracking = -0.25f,
                 }
             },
 
@@ -30856,7 +30878,7 @@ namespace ssbot_6_cs
                     damage = -0.01f,
                     firingCooldownDivider = 0.5f,
                     range = 0.2f,
-                    //tracking = 0.25f,
+                    tracking = 0.25f,
                 }
             },
 
@@ -30869,7 +30891,7 @@ namespace ssbot_6_cs
                     damage = -0.11f,
                     firingCooldownDivider = 0.42f,
                     range = 0.42f,
-                    //tracking = 0.42f,
+                    tracking = 0.42f,
                 }
             },
 
@@ -30956,7 +30978,7 @@ namespace ssbot_6_cs
                 multipliers = new() {
                     damage = 1.06f,
                     firingCooldownDivider = 0.5f,
-                    //tracking = -0.67f,
+                    tracking = -0.67f,
                     critChance = -0.35f,
                     critDamage = -0.35f,
                 }
@@ -30983,7 +31005,7 @@ namespace ssbot_6_cs
                 multipliers = new() {
                     damage = 0.08f,
                     range = 0.2f,
-                    //tracking = 0.35f,
+                    tracking = 0.35f,
                     transferencePower = 1.0f,
                 }
             },
@@ -30997,7 +31019,7 @@ namespace ssbot_6_cs
                     damage = 0.88f,
                     firingCooldownDivider = 0.7f,
                     range = -0.33f,
-                    //tracking = -0.33f,
+                    tracking = -0.33f,
                 }
             },
 
@@ -31009,7 +31031,7 @@ namespace ssbot_6_cs
                 multipliers = new() {
                     damage = 0.15f,
                     range = 0.45f,
-                    //tracking = 0.65f,
+                    tracking = 0.65f,
                 }
             },
 

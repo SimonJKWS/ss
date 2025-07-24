@@ -38,6 +38,7 @@ namespace ssbot_6_cs
         ComboBox cbShipSelect, cbWeaponSelect, cbShieldSelect, cbEnergySelect, cbEngineSelect;
         ComboBox cbCapacitorSelect, cbChargerSelect, cbRadarSelect, cbCloakSelect;
         ComboBox cbAug1Select, cbAug2Select, cbAug3Select, cbOverloaderSelect, cbAug4Select;
+        ComboBox cbClassSelect;
         Button btnBuildShip;
 
         private NumericUpDown nudPopulationSize;
@@ -588,6 +589,7 @@ namespace ssbot_6_cs
                 Energy = cbEnergySelect.SelectedItem?.ToString(),
                 Engine = cbEngineSelect.SelectedItem?.ToString(),
                 Capacitor = cbCapacitorSelect.SelectedItem?.ToString(),
+                Overloader = cbOverloaderSelect.SelectedItem?.ToString(),
                 Charger = cbChargerSelect.SelectedItem?.ToString(),
                 Radar = cbRadarSelect.SelectedItem?.ToString(),
                 Cloak = cbCloakSelect.SelectedItem?.ToString(),
@@ -641,6 +643,7 @@ namespace ssbot_6_cs
                     cbEnergySelect.SelectedItem = preset.Energy;
                     cbEngineSelect.SelectedItem = preset.Engine;
                     cbCapacitorSelect.SelectedItem = preset.Capacitor;
+                    cbOverloaderSelect.SelectedItem = preset.Overloader;
                     cbChargerSelect.SelectedItem = preset.Charger;
                     cbRadarSelect.SelectedItem = preset.Radar;
                     cbCloakSelect.SelectedItem = preset.Cloak;
@@ -689,6 +692,11 @@ namespace ssbot_6_cs
             var manualHeader = sectionHeader("Manual Item Selection");
             container.Controls.Add(manualHeader, 0, row);
             container.SetColumnSpan(manualHeader, 2); // span cols 0 & 1
+                                                   
+
+            CreateSearchableCombo(container, "Class:", out cbClassSelect,
+                Enum.GetNames(typeof(CharacterClass)), row, 0);
+            row++;
 
             row++;
             CreateSearchableCombo(container, "Ship:", out cbShipSelect, ItemDatabase.ships.Select(s => s.name).ToArray(), row, 0);
@@ -802,6 +810,12 @@ namespace ssbot_6_cs
 
         private void ManualBuildButton_Click(object sender, EventArgs e)
         {
+
+            var className = cbClassSelect.SelectedItem?.ToString();
+            CharacterClass? selectedClass = null;
+            if (Enum.TryParse(className, out CharacterClass parsed)) selectedClass = parsed;
+
+            string overloaderName = cbOverloaderSelect.SelectedItem?.ToString();
             string shipName = cbShipSelect.SelectedItem?.ToString();
             string weaponName = cbWeaponSelect.SelectedItem?.ToString();
             string shieldName = cbShieldSelect.SelectedItem?.ToString();
@@ -823,6 +837,7 @@ namespace ssbot_6_cs
             var energy = ItemDatabase.energies.FirstOrDefault(x => x.name == energyName);
             var engine = ItemDatabase.engines.FirstOrDefault(x => x.name == engineName);
             var capacitor = ItemDatabase.capacitors.FirstOrDefault(x => x.name == capacitorName);
+            var overloader = ItemDatabase.overloaders.FirstOrDefault(x => x.name == overloaderName);
             var charger = ItemDatabase.shieldchargers.FirstOrDefault(x => x.name == chargerName);
             var radar = ItemDatabase.radars.FirstOrDefault(x => x.name == radarName);
             var cloak = ItemDatabase.cloaks.FirstOrDefault(x => x.name == cloakName);
@@ -871,6 +886,7 @@ namespace ssbot_6_cs
                 energy = energy,
                 engine = engine,
                 capacitor = capacitor,
+                overloader = overloader,
                 charger = charger,
                 radar = radar,
                 cloak = cloak,
@@ -880,6 +896,13 @@ namespace ssbot_6_cs
                 augmenter4 = aug4Item
             };
 
+            build.AddWeapon(weapon);
+            if (selectedClass.HasValue)
+            {
+                build._class = selectedClass.Value;
+                // Only keep the next line if ShipPlanner has this property and it's NOT nullable:
+                runningPlanner.AllowedClass = selectedClass.Value;
+            }
             build.SumMultipliers(runningPlanner);
             build.CalculateStats(runningPlanner);
             build.score = build.GetBuildScore(runningPlanner);
@@ -895,7 +918,7 @@ namespace ssbot_6_cs
                 outputBox.SelectionColor = color ?? Color.Lime;
                 outputBox.AppendText($"{value}\r\n");
             }
-
+            Add("Class", className);
             Add("Ship", shipName);
             Add("Weapon", weaponName);
             Add("Shield", shieldName);
@@ -946,86 +969,195 @@ namespace ssbot_6_cs
 
         private void PrintMultiplierBreakdown(ShipPlanner.Build build)
         {
-            outputBox.AppendText("== Multipliers ==\r\n");
-
-            void AddMultiplier(string label, Multiplier mult, List<(string name, Multiplier)> sources)
+            // --- 1) Raw Multipliers (bsum) ---
+            outputBox.SelectionColor = Color.Cyan;
+            outputBox.AppendText("== Raw Multipliers from SumMultipliers ==\r\n");
+            outputBox.SelectionColor = Color.White;
+            foreach (var kv in build.RawMultipliers)
             {
-                float baseValue = 1.0f;
-                float totalAdd = mult.additive.Sum();
-                float totalMult = mult.multiplicative.Aggregate(1f, (acc, val) => acc * val);
-                float finalValue = (baseValue + totalAdd) * totalMult;
-
-                outputBox.SelectionColor = Color.White;
-                outputBox.AppendText($"{label}: ");
+                outputBox.AppendText($"  {kv.Key.PadRight(20)}: ");
                 outputBox.SelectionColor = Color.Lime;
-                outputBox.AppendText($"{finalValue:F2}\r\n");
-
-                foreach (var (itemName, itemMult) in sources)
-                {
-
-                    if (itemMult.additive.Any())
-                    {
-                        float add = itemMult.additive.Sum();
-                        outputBox.SelectionColor = Color.Gray;
-                        outputBox.AppendText($"  - {itemName}: ");
-                        outputBox.SelectionColor = Color.LightGray;
-                        outputBox.AppendText($"+{add:F2} additive\r\n");
-                    }
-
-                    if (itemMult.multiplicative.Any())
-                    {
-                        foreach (var mul in itemMult.multiplicative)
-                        {
-                            outputBox.SelectionColor = Color.Gray;
-                            outputBox.AppendText($"  - {itemName}: ");
-                            outputBox.SelectionColor = Color.LightGray;
-                            outputBox.AppendText($"×{mul:F2} multiplicative\r\n");
-                        }
-                    }
-                }
-
-                outputBox.SelectionColor = Color.DarkGray;
-                outputBox.AppendText($"  - Final: (1.00 + {totalAdd:F2}) × {totalMult:F2} = {finalValue:F2}\r\n\r\n");
+                outputBox.AppendText($"{kv.Value:F6}\r\n");
+                outputBox.SelectionColor = Color.White;
             }
+            outputBox.AppendText("\r\n");
 
-            List<(string name, ItemDatabase.Multipliers.Multiplier)> ExtractSources(
-    Func<ItemDatabase.Multipliers, ItemDatabase.Multipliers.Multiplier> selector)
-            {
-                var list = new List<(string, ItemDatabase.Multipliers.Multiplier)>();
-                var items = new ItemDatabase.ItemData[] {
-        build.ship, build.shield, build.energy, build.engine, build.capacitor, build.charger,
-        build.radar, build.cloak, build.augmenter1, build.augmenter2, build.augmenter3,
-        build.augmenter4, build.augmenter5, build.augmenter6
+            // --- 2) Breakdown by source + show planner's final multiplier ---
+            outputBox.SelectionColor = Color.Cyan;
+            outputBox.AppendText("== Breakdown by source ==\r\n");
+            outputBox.SelectionColor = Color.White;
+
+            // gear array
+            ItemDatabase.ItemData[] gear = {
+        build.ship, build.shield, build.shield2,
+        build.energy, build.energy2,
+        build.engine, build.engine2,
+        build.capacitor, build.capacitor2,
+        build.charger, build.charger2,
+        build.radar, build.cloak,
+        build.expander, build.expander2,
+        build.overloader, build.overloader2,
+        build.augmenter1, build.augmenter2,
+        build.augmenter3, build.augmenter4,
+        build.augmenter5, build.augmenter6
     };
 
-                foreach (var item in items)
+            // helper: get additive gear entries
+            List<(string src, float add)> GetGearAdds(
+                Func<ItemDatabase.Multipliers, ItemDatabase.Multipliers.Multiplier> sel)
+            {
+                var list = new List<(string, float)>();
+                foreach (var it in gear)
                 {
-                    if (item == null) continue;
-                    var mult = selector(item.multipliers);
-                    if (!mult.IsEmpty())
-                    {
-                        list.Add((item.name, mult));
-                    }
+                    if (it == null || !it.hasAnyMultipiers) continue;
+                    var m = sel(it.multipliers);
+                    foreach (var a in m.additive ?? Enumerable.Empty<float>())
+                        list.Add((it.name, a));
                 }
-
                 return list;
             }
 
-            // Output all multipliers
-            AddMultiplier("Shield Multiplier", build.totalMultipliers.shield, ExtractSources(m => m.shield));
-            AddMultiplier("Energy Multiplier", build.totalMultipliers.energy, ExtractSources(m => m.energy));
-            AddMultiplier("Shield Regen Multiplier", build.totalMultipliers.shieldRegen, ExtractSources(m => m.shieldRegen));
-            AddMultiplier("Energy Regen Multiplier", build.totalMultipliers.energyRegen, ExtractSources(m => m.energyRegen));
-            AddMultiplier("Energy Use Multiplier", build.totalMultipliers.energyUseMultiplier, ExtractSources(m => m.energyUseMultiplier));
-            AddMultiplier("Damage Multiplier", build.totalMultipliers.damage, ExtractSources(m => m.damage));
-            AddMultiplier("Range Multiplier", build.totalMultipliers.range, ExtractSources(m => m.range));
-            AddMultiplier("Firing Cooldown Divider", build.totalMultipliers.firingCooldownDivider, ExtractSources(m => m.firingCooldownDivider));
-            AddMultiplier("Hostility Multiplier", build.totalMultipliers.hostility, ExtractSources(m => m.hostility));
-            AddMultiplier("Resistance Multiplier", build.totalMultipliers.resistances, ExtractSources(m => m.resistances));
-            AddMultiplier("Crit Chance Multiplier", build.totalMultipliers.critChance, ExtractSources(m => m.critChance));
-            AddMultiplier("Crit Damage Multiplier", build.totalMultipliers.critDamage, ExtractSources(m => m.critDamage));
-            AddMultiplier("Transference Power Multiplier", build.totalMultipliers.transferencePower, ExtractSources(m => m.transferencePower));
-            AddMultiplier("Transference Efficiency Multiplier", build.totalMultipliers.transferenceEfficiency, ExtractSources(m => m.transferenceEfficiency));
+            // helper: get skill additives
+            List<(string src, float add)> GetSkillAdds(
+                Func<ItemDatabase.Multipliers, ItemDatabase.Multipliers.Multiplier> sel)
+            {
+                var list = new List<(string, float)>();
+                // general
+                foreach (var sk in GeneralSkills.All.Where(s => s.IsAdditive))
+                {
+                    var m = sel(sk.Multipliers);
+                    foreach (var a in m.additive ?? Enumerable.Empty<float>())
+                        list.Add((sk.Name, a));
+                }
+                // class
+                if (build._class.HasValue && build.ship != null
+                    && ClassData.All.TryGetValue(build._class.Value, out var cd))
+                {
+                    foreach (var sk in cd.classSkills.Where(s => s.IsAdditive))
+                    {
+                        var m = sel(sk.GetMultipliers(build.ship.shipType));
+                        foreach (var a in m.additive ?? Enumerable.Empty<float>())
+                            list.Add((sk.name, a));
+                    }
+                }
+                return list;
+            }
+
+            // helper: get skill multipliers
+            List<(string src, float mul)> GetSkillMuls(
+                Func<ItemDatabase.Multipliers, ItemDatabase.Multipliers.Multiplier> sel)
+            {
+                var list = new List<(string, float)>();
+                // general
+                foreach (var sk in GeneralSkills.All.Where(s => !s.IsAdditive))
+                {
+                    var m = sel(sk.Multipliers);
+                    foreach (var a in m.additive ?? Enumerable.Empty<float>())
+                        list.Add((sk.Name, 1f + a));
+                    foreach (var x in m.multiplicative ?? Enumerable.Empty<float>())
+                        list.Add((sk.Name, x));
+                }
+                // class
+                if (build._class.HasValue && build.ship != null
+                    && ClassData.All.TryGetValue(build._class.Value, out var cd2))
+                {
+                    foreach (var sk in cd2.classSkills.Where(s => !s.IsAdditive))
+                    {
+                        var m = sel(sk.GetMultipliers(build.ship.shipType));
+                        foreach (var a in m.additive ?? Enumerable.Empty<float>())
+                            list.Add((sk.name, 1f + a));
+                        foreach (var x in m.multiplicative ?? Enumerable.Empty<float>())
+                            list.Add((sk.name, x));
+                    }
+                }
+                return list;
+            }
+
+            void PrintStat(
+        string label,
+        string rawKey,
+        ItemDatabase.Multipliers.Multiplier finalMult,
+        Func<ItemDatabase.Multipliers, ItemDatabase.Multipliers.Multiplier> sel)
+            {
+                // 2a) show Raw (bsum) and PlannerFinal (totalMultipliers)
+                float raw = build.RawMultipliers.TryGetValue(rawKey, out var r) ? r : 0f;
+                float plan = finalMult.GetFinalValue();
+                outputBox.SelectionColor = Color.White;
+                outputBox.AppendText($"{label.PadRight(30)}: ");
+                outputBox.SelectionColor = Color.Lime;
+                outputBox.AppendText($"{raw:F6}  PlannerResult: {plan:F6}\r\n");
+                outputBox.SelectionColor = Color.White;
+
+                // 2b) additive gear
+                foreach (var (src, a) in GetGearAdds(sel))
+                {
+                    outputBox.SelectionColor = Color.Gray;
+                    outputBox.AppendText($"   + {src}: {a:+0.000000;-0.000000} additive\r\n");
+                }
+                // 2c) additive skills
+                foreach (var (src, a) in GetSkillAdds(sel))
+                {
+                    outputBox.SelectionColor = Color.Gray;
+                    outputBox.AppendText($"   + {src}: {a:+0.000000;-0.000000} additive\r\n");
+                }
+                // 2d) multiplicative skills
+                foreach (var (src, m) in GetSkillMuls(sel))
+                {
+                    outputBox.SelectionColor = Color.Gray;
+                    outputBox.AppendText($"   + {src}: ×{m:F6} multiplicative\r\n");
+                }
+
+                outputBox.AppendText("\r\n");
+                outputBox.SelectionColor = Color.White;
+            }
+
+            // finally, call with the matching RawMultipliers keys:
+            var tm = build.totalMultipliers;
+
+            // Core combat stats
+            PrintStat("Shield Multiplier", "shield", tm.shield, m => m.shield);
+            PrintStat("Energy Multiplier", "energy", tm.energy, m => m.energy);
+            PrintStat("Shield Regen Multiplier", "shieldRegen", tm.shieldRegen, m => m.shieldRegen);
+            PrintStat("Energy Regen Multiplier", "energyRegen", tm.energyRegen, m => m.energyRegen);
+            PrintStat("Energy Use Multiplier", "energyUseMultiplier", tm.energyUseMultiplier, m => m.energyUseMultiplier);
+            PrintStat("Damage Multiplier", "damage", tm.damage, m => m.damage);
+            PrintStat("Range Multiplier", "range", tm.range, m => m.range);
+            PrintStat("Fire Rate Divider", "firingCooldownDivider", tm.firingCooldownDivider, m => m.firingCooldownDivider);
+
+            // Raw defensive/offensive extras
+            PrintStat("Hostility Multiplier", "hostility", tm.hostility, m => m.hostility);
+            PrintStat("Resistance Multiplier", "resistances", tm.resistances, m => m.resistances);
+            PrintStat("Crit Chance Multiplier", "critChance", tm.critChance, m => m.critChance);
+            PrintStat("Crit Damage Multiplier", "critDamage", tm.critDamage, m => m.critDamage);
+
+            // Transference (if you’re using them)
+            PrintStat("Transf. Power Multiplier", "transferencePower", tm.transferencePower, m => m.transferencePower);
+            PrintStat("Transf. Eff. Multiplier", "transferenceEfficiency", tm.transferenceEfficiency, m => m.transferenceEfficiency);
+
+            // Mobility & handling
+            PrintStat("Projectile Velocity", "projectileVelocity", tm.projectileVelocity, m => m.projectileVelocity);
+            PrintStat("Max Speed Multiplier", "maxSpeed", tm.maxSpeed, m => m.maxSpeed);
+            PrintStat("Thrust Multiplier", "thrust", tm.thrust, m => m.thrust);
+            PrintStat("Turning Multiplier", "turning", tm.turning, m => m.turning);
+            PrintStat("Inertial Dampening", "inertialDampening", tm.inertialDampening, m => m.inertialDampening);
+
+            // Utility & support
+            PrintStat("Weight Multiplier", "weight", tm.weight, m => m.weight);
+            PrintStat("Capacity Multiplier", "capacity", tm.capacity, m => m.capacity);
+            PrintStat("Tracking Multiplier", "tracking", tm.tracking, m => m.tracking);
+            PrintStat("Radar Multiplier", "radar", tm.radar, m => m.radar);
+            PrintStat("Visibility Multiplier", "visibility", tm.visibility, m => m.visibility);
+
+            // Special slots / other
+            PrintStat("Weapon Hold Multiplier", "weaponHold", tm.weaponHold, m => m.weaponHold);
+            PrintStat("Docking Speed Multiplier", "dockingSpeed", tm.dockingSpeed, m => m.dockingSpeed);
+            PrintStat("Multifiring Multiplier", "multifiring", tm.multifiring, m => m.multifiring);
+            PrintStat("Reflectivity Multiplier", "reflectivity", tm.reflectivity, m => m.reflectivity);
+            PrintStat("Weapons Slots Multiplier", "weaponsSlots", tm.weaponsSlots, m => m.weaponsSlots);
+            PrintStat("Tractor Power Multiplier", "tractorPower", tm.tractorPower, m => m.tractorPower);
+            PrintStat("Tractor Range Multiplier", "tractorRange", tm.tractorRange, m => m.tractorRange);
+            // (If you have both ‘tratorPower’ and ‘tractorPower’ fields, include both as needed)
+            PrintStat("Trator Power Multiplier", "tratorPower", tm.tratorPower, m => m.tratorPower);
         }
 
         private async void GenerateButton_Click(object sender, EventArgs e)
@@ -1325,6 +1457,8 @@ namespace ssbot_6_cs
         public string Energy { get; set; }
         public string Engine { get; set; }
         public string Capacitor { get; set; }
+
+        public string Overloader { get; set; }
         public string Charger { get; set; }
         public string Radar { get; set; }
         public string Cloak { get; set; }

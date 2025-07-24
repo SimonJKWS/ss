@@ -217,8 +217,8 @@ namespace ssbot_6_cs {
             ApplicationConfiguration.Initialize();
             
             startTime = time;
-
-            using(Process.GetCurrentProcess())
+            ClassData.Setup();
+            using (Process.GetCurrentProcess())
             using(ProcessModule module = Process.GetCurrentProcess().MainModule) {
                 _hookId = SetWindowsHookEx(WH_KEYBOARD_LL, HookCallback, GetModuleHandle(module.ModuleName), 0);
             }

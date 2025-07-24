@@ -313,7 +313,64 @@ internal class AI_FarmAnatolia : AI
             }
             return;
         }
-        
+
+        // 4️⃣  Resource gathering: Safe loot scoop if no enemies within 2500 of the debris
+        var debrisList = bot.entityList.debris
+            .Where(d => d.isValid && !ignoredDebris.Contains(d.id))
+            .Where(d =>
+            {
+                // filter to just cubes & in-bounds
+                if (d.debrisType != Entity.DebrisTypes.cubeDebris) { ignoredDebris.Add(d.id); return false; }
+                const float minX = -10000f, maxX = 10000f, minY = -10000f, maxY = 10000f;
+                if (d.position.x < minX || d.position.x > maxX || d.position.y < minY || d.position.y > maxY)
+                {
+                    ignoredDebris.Add(d.id);
+                    return false;
+                }
+                return true;
+            })
+            .OrderBy(d => Vector2.Distance(bot.playerEntity.position, d.position))
+            .ToList();
+
+        foreach (var debris in debrisList)
+        {
+            // skip if any enemy is within 2500 units of this debris
+            bool enemyNearby = bot.entityList.allShips
+                .Any(e => e.teamname == "Anatolians"
+                       && !string.Equals(e.shiptype, "Heavy Fighter", StringComparison.OrdinalIgnoreCase)
+                       && Vector2.Distance(e.position, debris.position) <= 2500f);
+            if (enemyNearby)
+                continue;
+
+            // safe to scoop this debris
+            float dist = Vector2.Distance(bot.playerEntity.position, debris.position);
+
+            if (dist > 40f)
+            {
+                // fly towards debris
+                bot.Shoot(false);
+                bot.Autopilot(debris.position);
+                if (bot.playerEntity.energyPercent > 0.6f)
+                    bot.TryUseSpeedUp(debris.position);
+                return;
+            }
+
+            // scoop
+            lastTriedDebrisId = debris.id;
+            bot.SelectTarget(debris.id, ignoreCooldown: true);
+            bot.ScoopHold();
+            Thread.Sleep(100);
+            bot.ScoopUnhold();
+            Thread.Sleep(20);
+
+            // if still there and close, mark to ignore
+            var stillThere = bot.entityList.GetEntityByID(debris.id);
+            if (stillThere != null && Vector2.Distance(bot.playerEntity.position, stillThere.position) <= 50f)
+                ignoredDebris.Add(stillThere.id);
+
+            return;
+        }
+
         //=============================
         // 5️⃣  Combat
         var foes = bot.entityList.allShips
@@ -329,67 +386,7 @@ internal class AI_FarmAnatolia : AI
             bot.statusLabel.ForeColor = Color.LightGreen;
             return;
         }
-
-        // Define the operational boundary
-        const float minX = -10000f, maxX = 10000f;
-        const float minY = -10000f, maxY = 10000f;
-
-        // Retarded Debris Code
-        var debrisList = bot.entityList.debris
-            .Where(d => d.isValid && !ignoredDebris.Contains(d.id))
-            .Where(d =>
-            {
-                if (d.debrisType != Entity.DebrisTypes.cubeDebris)
-                {
-                    ignoredDebris.Add(d.id);
-                    return false;
-                }
-
-                if (d.position.x < minX || d.position.x > maxX
-                 || d.position.y < minY || d.position.y > maxY)
-                {
-                    ignoredDebris.Add(d.id);
-                    return false;
-                }
-
-                return true;
-            })
-            .OrderBy(d => Vector2.Distance(bot.playerEntity.position, d.position))
-            .ToList();
-
-        foreach (var debris in debrisList)
-        {
-            if (debris == null || !debris.isValid) continue;
-
-            float dist = Vector2.Distance(bot.playerEntity.position, debris.position);
-            if (dist > 40f)
-            {
-                bot.Shoot(false);
-                bot.Autopilot(debris.position);
-                if (bot.playerEntity.energyPercent > 0.6f)
-                {
-                    bot.TryUseSpeedUp(debris.position);
-                }
-                return; // fly first, then scoop
-            }
-
-            lastTriedDebrisId = debris.id;
-
-            bot.SelectTarget(debris.id, ignoreCooldown: true);
-            bot.ScoopHold();
-            Thread.Sleep(100);
-            bot.ScoopUnhold();
-            Thread.Sleep(20); // Let event system catch up
-
-            // If still there after scoop, assume failure
-            var stillThere = bot.entityList.GetEntityByID(debris.id);
-            if (stillThere != null && Vector2.Distance(bot.playerEntity.position, stillThere.position) <= 50f)
-            {
-                ignoredDebris.Add(stillThere.id);
-            }
-
-            return;
-        }
+      
         //=============================
         // Trove Check
         // If crest transfer task is in progress, wait for it to finish
@@ -399,7 +396,7 @@ internal class AI_FarmAnatolia : AI
         string Crests = "Cache of Anatolian Crests";
         var CurCrests = bot.inventory.GetItem(Crests);
 
-        if (CurCrests != null && CurCrests.quantity > 500)
+        if (CurCrests != null && CurCrests.quantity > 1000)
         {
             var p = bot.currentLocation;
             string AIBaseGal = "Pisidia";

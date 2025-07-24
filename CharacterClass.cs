@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Linq;
 using static ssbot_6_cs.ItemDatabase;
 
 namespace ssbot_6_cs
@@ -19,7 +20,6 @@ namespace ssbot_6_cs
 
     /// <summary>
     /// Holds per-class skills, multipliers, and slot overrides.
-    /// Renamed from CharacterClass to avoid enum/class conflict.
     /// </summary>
     internal class ClassData
     {
@@ -31,10 +31,11 @@ namespace ssbot_6_cs
             public ItemDatabase.Multipliers baseMultipliers;
             public Dictionary<ItemDatabase.ShipType, ItemDatabase.Multipliers> shipMultipliers;
             public Dictionary<ItemDatabase.ShipType, ShipPlanner.Build.ItemSlots> itemSlots;
+            public bool IsAdditive;
 
             public ItemDatabase.Multipliers GetMultipliers(ItemDatabase.ShipType shipType)
             {
-                if (shipMultipliers.TryGetValue(shipType, out var shipMultiplier))
+                if (shipMultipliers != null && shipMultipliers.TryGetValue(shipType, out var shipMultiplier))
                 {
                     var ret = new ItemDatabase.Multipliers();
                     ret.Add(baseMultipliers);
@@ -51,6 +52,7 @@ namespace ssbot_6_cs
         public List<ClassSkill> classSkills;
         public Dictionary<ItemDatabase.ShipType, ItemDatabase.Multipliers> multipliersPerShipType;
         public Dictionary<ItemDatabase.ShipType, ShipPlanner.Build.ItemSlots> itemSlotsPerShipType;
+        public static Dictionary<CharacterClass, ClassData> All = new();
 
         /// <summary>
         /// Aggregates class skills into per-ship-type multipliers and slot definitions.
@@ -70,7 +72,6 @@ namespace ssbot_6_cs
                 }
                 multipliersPerShipType[shipType] = combinedMult;
 
-                // Default itemSlots from first matching skill
                 itemSlotsPerShipType[shipType] = new ShipPlanner.Build.ItemSlots();
                 foreach (var skill in classSkills)
                 {
@@ -84,40 +85,202 @@ namespace ssbot_6_cs
         }
 
         /// <summary>
-        /// Creates and configures the static class data instances.
+        /// Initializes all class data.
         /// </summary>
         public static void Setup()
         {
             ClassSkill cs;
 
             // === Ranger ===
-            Ranger = new ClassData();
-            Ranger.name = nameof(Ranger);
-            Ranger.classSkills = new List<ClassSkill>();
-
-            cs = new ClassSkill();
-            cs.name = "Dmg";
-            cs.baseMultipliers = new ItemDatabase.Multipliers
+            Ranger = new ClassData
             {
-                shield = 0.04f,
-                damage = 0.2f
+                name = nameof(Ranger),
+                classSkills = new List<ClassSkill>()
             };
-            cs.shipMultipliers = new Dictionary<ItemDatabase.ShipType, ItemDatabase.Multipliers>
-            {
-                { ItemDatabase.ShipType.HeavyFighter, new ItemDatabase.Multipliers { damage = 0.2f } }
-            };
-            cs.itemSlots = null; // no special slots for Ranger beyond GA logic
 
+            // Ranger Damage Boost
+            cs = new ClassSkill
+            {
+                name = "Ranger: Damage Boost",
+                baseMultipliers = new ItemDatabase.Multipliers
+                {
+                    shield = 0.04f,
+                    damage = 0.20f
+                },
+                shipMultipliers = new Dictionary<ItemDatabase.ShipType, ItemDatabase.Multipliers>
+                {
+                    { ItemDatabase.ShipType.HeavyFighter, new ItemDatabase.Multipliers { damage = 0.20f } }
+                },
+                itemSlots = null,
+                IsAdditive = true
+            };
             Ranger.classSkills.Add(cs);
             Ranger.SetupClass();
 
-            // TODO: repeat for other classes
+            // === SpeedDemon ===
+            SpeedDemon = new ClassData
+            {
+                name = nameof(SpeedDemon),
+                classSkills = new List<ClassSkill>()
+            };
+
+            // Zen of Light Fighters (multiplicative)
+            cs = new ClassSkill
+            {
+                name = "Zen of Light Fighters",
+                baseMultipliers = new ItemDatabase.Multipliers
+                {
+                    turning = 1.0f,
+                    thrust = 1.0f,
+                    radar = 0.50f,
+                    capacity = 0.335f
+                },
+                shipMultipliers = new(),
+                itemSlots = null,
+                IsAdditive = false
+            };
+            SpeedDemon.classSkills.Add(cs);
+
+            // Zen of Speed Demon (multiplicative)
+            cs = new ClassSkill
+            {
+                name = "Zen of Speed Demon",
+                baseMultipliers = new ItemDatabase.Multipliers
+                {
+                    firingCooldownDivider = 0.50f,
+                    speed = 0.25f
+                },
+                shipMultipliers = new(),
+                itemSlots = null,
+                IsAdditive = false
+            };
+            SpeedDemon.classSkills.Add(cs);
+
+            // Recon Focus (additive)
+            cs = new ClassSkill
+            {
+                name = "Recon Focus",
+                baseMultipliers = new ItemDatabase.Multipliers { shieldRegen = 0.90f, thrust = 0.6f, turning = 0.6f, radar = 0.45f },
+                shipMultipliers = new(),
+                itemSlots = null,
+                IsAdditive = false
+            };
+            SpeedDemon.classSkills.Add(cs);
+
+            // Speed Demon Class Mastery (multiplicative)
+            cs = new ClassSkill
+            {
+                name = "Speed Demon Class",
+                baseMultipliers = new ItemDatabase.Multipliers
+                {
+                    energyUseMultiplier = -0.22f,
+                    damage = 0.78f,   // combined 0.78 + 0.25
+                    firingCooldownDivider = 0.12f,
+                    speed = 0.20f
+                },
+                shipMultipliers = new(),
+                itemSlots = null,
+                IsAdditive = false
+            };
+            SpeedDemon.classSkills.Add(cs);
+
+            // Acrobat (additive)
+            cs = new ClassSkill
+            {
+                name = "Acrobat",
+                baseMultipliers = new ItemDatabase.Multipliers
+                {
+                    shieldRegen = 0.20f,
+                    thrust = 0.25f
+                },
+                shipMultipliers = new(),
+                itemSlots = null,
+                IsAdditive = false
+            };
+            SpeedDemon.classSkills.Add(cs);
+
+            // Speedy Firing (additive)
+            cs = new ClassSkill
+            {
+                name = "Speedy Firing",
+                baseMultipliers = new ItemDatabase.Multipliers
+                {
+                    damage = 0.225f,
+                    firingCooldownDivider = 0.75f,
+                    critChance = 0.21f
+                },
+                shipMultipliers = new(),
+                itemSlots = null,
+                IsAdditive = false
+            };
+            SpeedDemon.classSkills.Add(cs);
+
+            // Dogfighting (additive)
+            cs = new ClassSkill
+            {
+                name = "Dogfighting",
+                baseMultipliers = new ItemDatabase.Multipliers
+                {
+                    damage = 0.72f,
+                    tracking = 0.45f,
+                    turning = 0.45f
+                },
+                shipMultipliers = new(),
+                itemSlots = null,
+                IsAdditive = false
+            };
+            SpeedDemon.classSkills.Add(cs);
+
+            // Fighter Ace (additive)
+            cs = new ClassSkill
+            {
+                name = "Fighter Ace",
+                baseMultipliers = new ItemDatabase.Multipliers
+                {
+                    firingCooldownDivider = 0.15f,
+                    range = -0.20f
+                },
+                shipMultipliers = new(),
+                itemSlots = null,
+                IsAdditive = false
+            };
+            SpeedDemon.classSkills.Add(cs);
+
+            // Speedy Movement (additive)
+            cs = new ClassSkill
+            {
+                name = "Speedy Movement",
+                baseMultipliers = new ItemDatabase.Multipliers
+                {
+                    speed = 0.36f,
+                    thrust = 0.60f
+                },
+                shipMultipliers = new(),
+                itemSlots = null,
+                IsAdditive = false
+            };
+            SpeedDemon.classSkills.Add(cs);
+
+            // Lucky Devil (additive)
+            cs = new ClassSkill
+            {
+                name = "Lucky Devil",
+                baseMultipliers = new ItemDatabase.Multipliers { critChance = 0.05f },
+                shipMultipliers = new(),
+                itemSlots = null,
+                IsAdditive = false
+            };
+            SpeedDemon.classSkills.Add(cs);
+
+            SpeedDemon.SetupClass();
+
+            // Register classes
+            All[CharacterClass.Ranger] = Ranger;
+            All[CharacterClass.SpeedDemon] = SpeedDemon;
         }
 
-        /// <summary>
-        /// Static entry for Ranger class data.
-        /// (Add more static fields for other classes if needed.)
-        /// </summary>
+        // Static entries
         public static ClassData Ranger;
+        public static ClassData SpeedDemon;
     }
 }

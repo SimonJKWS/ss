@@ -398,7 +398,7 @@ namespace ssbot_6_cs
                 {
                     engineerBot = Program.bots.FirstOrDefault(b => b.botSettings.squadRole == AI_Assist.Role.FC);
                 }
-                if (engineerBot != null)
+                if (engineerBot != null && bot.currentLocation == engineerBot.currentLocation)
                 {
                     var me = bot.playerEntity;
                     var engpos = engineerBot.playerEntity.position;

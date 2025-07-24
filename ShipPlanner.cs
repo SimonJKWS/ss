@@ -2,12 +2,18 @@
 using System.Diagnostics;
 using static System.Reflection.Metadata.BlobBuilder;
 using static ssbot_6_cs.ItemDatabase;
+using static ssbot_6_cs.ItemDatabase.Multipliers;
 using static ssbot_6_cs.ShipPlanner;
 using static ssbot_6_cs.ShipPlanner.Candidate;
+using System.Collections.Generic;
+using System.Linq;
 
-namespace ssbot_6_cs {
-    internal partial class ShipPlanner {
-        public struct Stats {
+namespace ssbot_6_cs
+{
+    internal partial class ShipPlanner
+    {
+        public struct Stats
+        {
             public float shield;
             public float energy;
             public float shieldRegen;
@@ -26,7 +32,7 @@ namespace ssbot_6_cs {
 
             public List<ItemDatabase.Weapon> finalWeaponStats;
 
-            
+
         }
 
         #region SETUP
@@ -43,7 +49,8 @@ namespace ssbot_6_cs {
         public float scoreValue_range = 0;
         public float scoreValue_critChance = 0;
         public float scoreValue_critDamage = 0;
-        public List<float> GetAllScores() {
+        public List<float> GetAllScores()
+        {
             return new List<float> {
                 scoreValue_shield,
                 scoreValue_shieldRegen,
@@ -69,7 +76,7 @@ namespace ssbot_6_cs {
         public float additionalDPSStat = 0;
         public float rangeFromZen = 700;
         public int augTweaking = 10; // +0.5% agu per level
-        public int impTweaking = 3; // +1% aug per level
+        public int impTweaking = 5; // +1% aug per level
 
         public int GeneticPopulationSize { get; set; } = 1000;
         public int GeneticGenerations { get; set; } = 1000;
@@ -98,7 +105,8 @@ namespace ssbot_6_cs {
         BuildGeneticAlgorithm ga;
 
 
-        public void UpdateViableItems() {
+        public void UpdateViableItems()
+        {
             ships = ItemDatabase.ships.Where(s => s.tech >= minShipTech && s.tech <= maxShipTech).ToList();
             shields = ItemDatabase.shields.Where(s => s.tech >= minItemTech).ToList();
             energies = ItemDatabase.energies.Where(s => s.tech >= minItemTech).ToList();
@@ -128,7 +136,8 @@ namespace ssbot_6_cs {
             );
             engines = ItemDatabase.FilterItems(
                 engines,
-                new() {
+                new()
+                {
 
                 },
                 2, false
@@ -150,24 +159,28 @@ namespace ssbot_6_cs {
             );
             radars = ItemDatabase.FilterItems(
                 radars,
-                new() {
+                new()
+                {
 
                 },
                 2, false
             );
             cloaks = ItemDatabase.FilterItems(
                 cloaks,
-                new() {
+                new()
+                {
                 },
                 2, false
             );
 
         }
 
-        public long GetPossibleCombinations() {
+        public long GetPossibleCombinations()
+        {
             long total = 0;
 
-            foreach (var ship in ships) {
+            foreach (var ship in ships)
+            {
                 int augSlots = ship.augSlots;
 
                 // Avoid Math.Pow with 0 augs — treat as 1 combo
@@ -193,10 +206,11 @@ namespace ssbot_6_cs {
             return total;
         }
 
-        public class Build {
+        public class Build
+        {
             public Stats stats;
             public ItemDatabase.Multipliers totalMultipliers = new();
-
+            public Dictionary<string, float> RawMultipliers { get; } = new Dictionary<string, float>();
             public CharacterClass? _class;
             private List<ItemDatabase.Weapon> weapons = new();
             public ItemDatabase.Ship? ship;
@@ -209,7 +223,11 @@ namespace ssbot_6_cs {
             public ItemDatabase.Capacitor? capacitor;
             public ItemDatabase.Capacitor? capacitor2;
             public ItemDatabase.Overloader? overloader;
+            public ItemDatabase.Overloader? overloader2;
+            public ItemDatabase.Expander? expander;
+            public ItemDatabase.Expander? expander2;
             public ItemDatabase.ShieldCharger? charger;
+            public ItemDatabase.ShieldCharger? charger2;
             public ItemDatabase.Radar? radar;
             public ItemDatabase.Cloak? cloak;
             public ItemDatabase.Augmenter? augmenter1;
@@ -219,13 +237,23 @@ namespace ssbot_6_cs {
             public ItemDatabase.Augmenter? augmenter5;
             public ItemDatabase.Augmenter? augmenter6;
 
+
+            public void AddWeapon(ItemDatabase.Weapon w)
+            {
+                if (w != null) weapons.Add(w);
+            }
+
+            public IReadOnlyList<ItemDatabase.Weapon> Weapons => weapons;
+
+
             public struct ItemSlots
             {
                 public int shieldSlots;
                 public int energySlots;
                 public int capacitorSlots;
                 public ItemSlots() { }
-                public static ItemSlots One => new ItemSlots() {
+                public static ItemSlots One => new ItemSlots()
+                {
                     shieldSlots = 1,
                     energySlots = 1,
                     capacitorSlots = 1,
@@ -236,52 +264,109 @@ namespace ssbot_6_cs {
             public double score;
             public void SumMultipliers(ShipPlanner plannerSettings)
             {
-                totalMultipliers = new Multipliers();
-                var items = new ItemData[] {
-        ship, shield, shield2, energy, energy2, engine, engine2,
-        capacitor, capacitor2, charger, radar, cloak,
-        augmenter1, augmenter2, augmenter3, augmenter4, augmenter5, augmenter6
-    };
+                // 1) Reset
+                totalMultipliers = new ItemDatabase.Multipliers();
+                RawMultipliers.Clear();
 
-                foreach (var item in items)
+                float augTweaking = plannerSettings.augTweaking * 0.005f
+                                 + plannerSettings.impTweaking * 0.01f;
+
+                // 2) All equipped gear (including augmenters)
+                var items = new ItemDatabase.ItemData[]
                 {
-                    if (item == null || item.hasAnyMultipiers == false)
-                        continue;
+        ship, shield, shield2,
+        energy, energy2,
+        engine, engine2,
+        capacitor, capacitor2,
+        charger, charger2,
+        radar, cloak,
+        expander, expander2,
+        overloader, overloader2,
+        augmenter1, augmenter2, augmenter3,
+        augmenter4, augmenter5, augmenter6
+                };
 
-                    // --- Overloader doubling for Ranger ---
-                    if (item is ItemDatabase.Overloader ov)
-                    {
-                        if (plannerSettings.AllowedClass == CharacterClass.Ranger)
+                // 3) Reflect over each stat (field) in your Multipliers struct
+                var fields = typeof(ItemDatabase.Multipliers).GetFields();
+                foreach (var field in fields)
+                {
+                    // 3a) Sum all gear/augmenter **additives** into fsum
+                    float fsum = 0f;
+
+                    //   – Augmenters (with “augTweaking”)
+                    foreach (var it in items)
+                        if (it is ItemDatabase.Augmenter aug && aug.hasAnyMultipiers)
                         {
-                            var doubled = new Multipliers();
-                            doubled.Add(ov.multipliers);
-                            doubled.Multiply(2f);
-                            totalMultipliers.Add(doubled);
+                            var augMult = (ItemDatabase.Multipliers.Multiplier)field.GetValue(aug.multipliers);
+                            foreach (var add in augMult.additive ?? Enumerable.Empty<float>())
+                            {
+                                float tweaked = add >= 0
+                                    ? add * (1 + augTweaking) + 1
+                                    : (1 - -add) / (1 + (-add * augTweaking));
+                                float factor = tweaked >= 1 ? tweaked - 1 : -1f / tweaked + 1;
+                                fsum += factor;
+                            }
                         }
-                        else
+
+                    //   – Regular items
+                    foreach (var it in items)
+                        if (it != null
+                         && !(it is ItemDatabase.Augmenter)
+                         && it.hasAnyMultipiers)
                         {
-                            totalMultipliers.Add(ov.multipliers);
+                            var itemMult = (ItemDatabase.Multipliers.Multiplier)field.GetValue(it.multipliers);
+                            foreach (var add in itemMult.additive ?? Enumerable.Empty<float>())
+                                fsum += add;
+                        }
+
+                    // 3b) Convert that additive sum → a base multiplier
+                    float bsum = fsum >= 0f
+                        ? fsum + 1f
+                        : -1f / (fsum - 1f);
+
+                    // 4) NOW fold in **all** skills as pure ×‑factors, **per field**:
+                    //    – General skills
+                    foreach (var sk in GeneralSkills.All)
+                    {
+                        var m = (ItemDatabase.Multipliers.Multiplier)
+                                    typeof(ItemDatabase.Multipliers)
+                                          .GetField(field.Name)
+                                          .GetValue(sk.Multipliers);
+                        // additive list → (1 + add)
+                        foreach (var add in m.additive ?? Enumerable.Empty<float>())
+                            bsum *= (1f + add);
+                        // any explicit multiplicative list
+                        foreach (var mul in m.multiplicative ?? Enumerable.Empty<float>())
+                            bsum *= mul;
+                    }
+
+                    //    – Class skills (if any)
+                    if (_class.HasValue
+                     && ship != null
+                     && ClassData.All.TryGetValue(_class.Value, out var cd))
+                    {
+                        foreach (var sk in cd.classSkills)
+                        {
+                            var m = (ItemDatabase.Multipliers.Multiplier)
+                                        typeof(ItemDatabase.Multipliers)
+                                              .GetField(field.Name)
+                                              .GetValue(sk.GetMultipliers(ship.shipType));
+                            foreach (var add in m.additive ?? Enumerable.Empty<float>())
+                                bsum *= (1f + add);
+                            foreach (var mul in m.multiplicative ?? Enumerable.Empty<float>())
+                                bsum *= mul;
                         }
                     }
-                    // --- Existing augmenter logic ---
-                    else if (item is ItemDatabase.Augmenter aug)
-                    {
-                        float totalAugPower = 1
-                            + (plannerSettings.augTweaking * 0.005f)
-                            + (plannerSettings.impTweaking * 0.01f);
-                        var newMultipliers = new Multipliers();
-                        newMultipliers.Add(aug.multipliers);
-                        newMultipliers.Multiply(totalAugPower);
-                        totalMultipliers.Add(newMultipliers);
-                    }
-                    // --- All other items ---
-                    else
-                    {
-                        totalMultipliers.Add(item.multipliers);
-                    }
+
+                    // 5) Record the **final** multiplier for this stat
+                    RawMultipliers[field.Name] = bsum;
+
+                    // 6) Store it into totalMultipliers so the rest of your code “just works”
+                    var baseMult = (ItemDatabase.Multipliers.Multiplier)field.GetValue(totalMultipliers);
+                    baseMult.Multiply(bsum);
+                    field.SetValueDirect(__makeref(totalMultipliers), baseMult);
                 }
             }
-
             public void CalculateStats(ShipPlanner plannerSettings)
             {
                 float shieldMult = totalMultipliers.shield.GetFinalValue();
@@ -292,7 +377,7 @@ namespace ssbot_6_cs {
                 float damageMult = totalMultipliers.damage.GetFinalValue();
                 float rangeMult = totalMultipliers.range.GetFinalValue();
                 float cooldownDiv = totalMultipliers.firingCooldownDivider.GetFinalValue();
-                float critDamageMult = 0.5f + totalMultipliers.critDamage.GetFinalValue();
+                float critDamageMult = totalMultipliers.critDamage.GetFinalValue();
                 float critChanceAdd = totalMultipliers.critChance.GetFinalValue();
                 float transferencePowerMult = totalMultipliers.transferencePower.GetFinalValue();
                 float transferenceEffMult = totalMultipliers.transferenceEfficiency.GetFinalValue();
@@ -352,7 +437,8 @@ namespace ssbot_6_cs {
 
 
 
-            public double GetBuildScore(ShipPlanner plannerSettings) {
+            public double GetBuildScore(ShipPlanner plannerSettings)
+            {
                 if (!IsAcceptableBuild(plannerSettings)) return 0;
                 double total = 0;
                 total += stats.shield * plannerSettings.scoreValue_shield;
@@ -367,10 +453,13 @@ namespace ssbot_6_cs {
                 total += stats.energy * plannerSettings.scoreValue_energy;
                 return total;
             }
-            public bool IsAcceptableBuild(ShipPlanner plannerSettings) {
+            public bool IsAcceptableBuild(ShipPlanner plannerSettings)
+            {
                 bool ok = weapons.Count == 0;
-                foreach (var weapon in weapons) {
-                    if (weapon.sustainableFor >= plannerSettings.minWeaponSustainability) {
+                foreach (var weapon in weapons)
+                {
+                    if (weapon.sustainableFor >= plannerSettings.minWeaponSustainability)
+                    {
                         ok = true;
                         break;
                     }
@@ -380,13 +469,16 @@ namespace ssbot_6_cs {
                 return true;
             }
 
-            public void SaveToFile(ShipPlanner plannerSettings, string buildName) {
+            public void SaveToFile(ShipPlanner plannerSettings, string buildName)
+            {
                 var path = "builds/" + buildName + ".txt";
 
-                if (!Directory.Exists("builds")) {
+                if (!Directory.Exists("builds"))
+                {
                     Directory.CreateDirectory("builds");
                 }
-                using (StreamWriter sw = File.CreateText(path)) {
+                using (StreamWriter sw = File.CreateText(path))
+                {
                     // Write down scores first
                     sw.WriteLine("=== Scores ");
                     sw.WriteLine("Shield score: " + stats.shield * plannerSettings.scoreValue_shield);
@@ -397,7 +489,8 @@ namespace ssbot_6_cs {
                     sw.WriteLine("Energy regen score: " + stats.energyRegen * plannerSettings.scoreValue_elec);
                     // Write down weapons
                     sw.WriteLine("=== Weapons ");
-                    foreach (var weapon in weapons) {
+                    foreach (var weapon in weapons)
+                    {
                         sw.WriteLine("Weapon: " + weapon.name);
                         sw.WriteLine("DPE: " + weapon.dpe);
                         sw.WriteLine("DPS: " + weapon.dps);
@@ -556,16 +649,20 @@ namespace ssbot_6_cs {
         {
             cancel = false;
             bool allZero = true;
-            foreach (var score in GetAllScores()) {
-                if(score < 0) {
+            foreach (var score in GetAllScores())
+            {
+                if (score < 0)
+                {
                     Program.Log("Score is negative, aborting");
                     return new List<Build>();
                 }
-                if(score != 0.0f) {
+                if (score != 0.0f)
+                {
                     allZero = false;
                 }
             }
-            if (allZero) {
+            if (allZero)
+            {
                 Program.Log("All scores are zero, aborting");
                 return new List<Build>();
             }
@@ -610,40 +707,52 @@ namespace ssbot_6_cs {
             return await ga.Run(limit, progress);
         }
 
-        public float GetIterationSpeed() {
+        public float GetIterationSpeed()
+        {
             long now = DateTimeOffset.Now.ToUnixTimeMilliseconds();
             long elapsed = now - startTimestamp;
-            if (runningMode == 0) {
+            if (runningMode == 0)
+            {
                 return thisIteration / (elapsed / 1000f);
-            } else if (runningMode == 1) {
+            }
+            else if (runningMode == 1)
+            {
                 return ga.currentGeneration / (elapsed / 1000f);
             }
             return 0;
         }
 
-        public float GetRemainingTimeSeconds() {
-            if (runningMode == 0) {
+        public float GetRemainingTimeSeconds()
+        {
+            if (runningMode == 0)
+            {
                 return (possibleCombinations - thisIteration) / GetIterationSpeed();
-            } else if (runningMode == 1) {
+            }
+            else if (runningMode == 1)
+            {
                 return (ga.Generations - ga.currentGeneration) / GetIterationSpeed();
             }
             return 0;
         }
 
-        public string GetProgressString() {
+        public string GetProgressString()
+        {
             double current = 0;
             double total = 1;
             float percent = 0;
             float speed = 0;
             float time = 0;
-            if (runningMode == 0) {
+            if (runningMode == 0)
+            {
                 //return $"{thisIteration}/{possibleCombinations} ({(thisIteration / (float)possibleCombinations) * 100}%), {GetIterationSpeed()} iterations/s, {GetRemainingTimeSeconds()}s remaining";
                 current = thisIteration;
                 total = possibleCombinations;
                 percent = (float)(current / total) * 100;
                 speed = GetIterationSpeed();
                 time = GetRemainingTimeSeconds();
-            } else if (runningMode == 1) {
+            }
+            else if (runningMode == 1)
+            {
                 //return $"{ga.currentGeneration}/{ga.Generations} ({(ga.currentGeneration / (float)ga.Generations) * 100}%), {GetIterationSpeed()} generations/s, {GetRemainingTimeSeconds()}s remaining";
                 current = ga.currentGeneration;
                 total = ga.Generations;
@@ -653,15 +762,18 @@ namespace ssbot_6_cs {
             }
             return $"{current}/{total} ({percent:F1}%), {speed:F1} iterations/s, {time:F0}s remaining";
         }
-        
-        public void Cancel() {
+
+        public void Cancel()
+        {
             cancel = true;
         }
     }
 
     #region GENETIC
-    internal partial class ShipPlanner {
-        public class Candidate {
+    internal partial class ShipPlanner
+    {
+        public class Candidate
+        {
             public int[] Genes;
             public double Fitness;
             public enum GeneType
@@ -686,7 +798,8 @@ namespace ssbot_6_cs {
 
             public static int allGeneTypesCount => Enum.GetValues(typeof(GeneType)).Length;
 
-            public Candidate(int geneCount) {
+            public Candidate(int geneCount)
+            {
                 Genes = new int[geneCount];
             }
 
@@ -727,7 +840,7 @@ namespace ssbot_6_cs {
             }
         }
 
-        
+
         public class GAProgressInfo
         {
             public int CurrentGeneration { get; set; }
@@ -738,7 +851,8 @@ namespace ssbot_6_cs {
             public int ImprovementsInWindow { get; set; }
         }
 
-        public class BuildGeneticAlgorithm {
+        public class BuildGeneticAlgorithm
+        {
             private readonly object[][] _arrays;
             private readonly ShipPlanner _planner;
             private readonly int _geneCount;
@@ -756,20 +870,24 @@ namespace ssbot_6_cs {
             private int windowSize = 50;
             public int ImprovementsInWindow { get; private set; } = 0;
 
-            public BuildGeneticAlgorithm(object[][] arrays, ShipPlanner planner) {
+            public BuildGeneticAlgorithm(object[][] arrays, ShipPlanner planner)
+            {
                 _arrays = arrays;
                 _planner = planner;
                 _geneCount = Candidate.allGeneTypesCount;
             }
-            private List<Candidate> InitializePopulation() {
+            private List<Candidate> InitializePopulation()
+            {
                 var population = new List<Candidate>();
                 const int maxAttempts = 5000;
 
-                for (int i = 0; i < PopulationSize; i++) {
+                for (int i = 0; i < PopulationSize; i++)
+                {
                     Candidate candidate = null;
                     double fitness = -1;
                     int attempts = 0;
-                    while (attempts < maxAttempts && fitness < 0) {
+                    while (attempts < maxAttempts && fitness < 0)
+                    {
                         candidate = new Candidate(_geneCount);
                         candidate.BuildRandom(_random, _arrays);
 
@@ -777,7 +895,8 @@ namespace ssbot_6_cs {
                         attempts++;
                     }
 
-                    if (candidate != null && fitness > 0) {
+                    if (candidate != null && fitness > 0)
+                    {
                         candidate.Fitness = fitness;
                         population.Add(candidate);
                     }
@@ -785,13 +904,18 @@ namespace ssbot_6_cs {
                 return population;
             }
 
-            private void Mutate(Candidate candidate) {
-                for (int i = 0; i < _geneCount; i++) {
-                    if (_random.NextDouble() < MutationRate) {
-                        if (i >= _arrays[i].Length - 4) {
+            private void Mutate(Candidate candidate)
+            {
+                for (int i = 0; i < _geneCount; i++)
+                {
+                    if (_random.NextDouble() < MutationRate)
+                    {
+                        if (i >= _arrays[i].Length - 4)
+                        {
                             var ship = (ItemDatabase.Ship)_arrays[(int)GeneType.Ship][candidate.Genes[(int)GeneType.Ship]];
                             List<int> validIndices = new List<int>();
-                            for (int j = 0; j < _arrays[i].Length; j++) {
+                            for (int j = 0; j < _arrays[i].Length; j++)
+                            {
                                 var augmenter = (ItemDatabase.Augmenter)_arrays[i][j];
                                 if (augmenter.tech <= ship.tech)
                                     validIndices.Add(j);
@@ -800,22 +924,29 @@ namespace ssbot_6_cs {
                                 candidate.Genes[i] = _random.Next(_arrays[i].Length);
                             else
                                 candidate.Genes[i] = validIndices[_random.Next(validIndices.Count)];
-                        } else {
+                        }
+                        else
+                        {
                             candidate.Genes[i] = _random.Next(_arrays[i].Length);
                         }
                     }
                 }
             }
 
-            private (Candidate, Candidate) Crossover(Candidate parent1, Candidate parent2) {
+            private (Candidate, Candidate) Crossover(Candidate parent1, Candidate parent2)
+            {
                 Candidate child1 = new Candidate(_geneCount);
                 Candidate child2 = new Candidate(_geneCount);
                 int crossoverPoint = _random.Next(1, _geneCount);
-                for (int i = 0; i < _geneCount; i++) {
-                    if (i < crossoverPoint) {
+                for (int i = 0; i < _geneCount; i++)
+                {
+                    if (i < crossoverPoint)
+                    {
                         child1.Genes[i] = parent1.Genes[i];
                         child2.Genes[i] = parent2.Genes[i];
-                    } else {
+                    }
+                    else
+                    {
                         child1.Genes[i] = parent2.Genes[i];
                         child2.Genes[i] = parent1.Genes[i];
                     }
@@ -878,9 +1009,11 @@ namespace ssbot_6_cs {
             }
 
 
-            private Candidate TournamentSelection(List<Candidate> population, int tournamentSize = 5) {
+            private Candidate TournamentSelection(List<Candidate> population, int tournamentSize = 5)
+            {
                 Candidate best = null;
-                for (int i = 0; i < tournamentSize; i++) {
+                for (int i = 0; i < tournamentSize; i++)
+                {
                     Candidate candidate = population[_random.Next(population.Count)];
                     if (best == null || candidate.Fitness > best.Fitness)
                         best = candidate;
@@ -904,8 +1037,6 @@ namespace ssbot_6_cs {
                     ? build.score
                     : -1;
             }
-
-
 
             public async Task<List<Build>> Run(int limit, IProgress<GAProgressInfo> progress)
             {
@@ -999,7 +1130,8 @@ namespace ssbot_6_cs {
 
                 List<Build> ret = new List<Build>();
                 AddCandidate(ref ret, bestCandidate);
-                foreach (var candidate in population) {
+                foreach (var candidate in population)
+                {
                     AddCandidate(ref ret, candidate);
                     if (ret.Count >= limit) break;
                 }
