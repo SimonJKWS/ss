@@ -31020,6 +31020,7 @@ namespace ssbot_6_cs
                     firingCooldownDivider = 0.7f,
                     range = -0.33f,
                     tracking = -0.33f,
+                    resistances = -0.15f
                 }
             },
 

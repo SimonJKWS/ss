@@ -969,7 +969,7 @@ namespace ssbot_6_cs
 
         private void PrintMultiplierBreakdown(ShipPlanner.Build build)
         {
-            // --- 1) Raw Multipliers (bsum) ---
+            // 1) Raw (bsum) multipliers
             outputBox.SelectionColor = Color.Cyan;
             outputBox.AppendText("== Raw Multipliers from SumMultipliers ==\r\n");
             outputBox.SelectionColor = Color.White;
@@ -982,13 +982,14 @@ namespace ssbot_6_cs
             }
             outputBox.AppendText("\r\n");
 
-            // --- 2) Breakdown by source + show planner's final multiplier ---
+            // 2) Breakdown
             outputBox.SelectionColor = Color.Cyan;
             outputBox.AppendText("== Breakdown by source ==\r\n");
             outputBox.SelectionColor = Color.White;
 
-            // gear array
-            ItemDatabase.ItemData[] gear = {
+            // Gather your gear
+            var gear = new ItemDatabase.ItemData[]
+            {
         build.ship, build.shield, build.shield2,
         build.energy, build.energy2,
         build.engine, build.engine2,
@@ -1000,9 +1001,9 @@ namespace ssbot_6_cs
         build.augmenter1, build.augmenter2,
         build.augmenter3, build.augmenter4,
         build.augmenter5, build.augmenter6
-    };
+            };
 
-            // helper: get additive gear entries
+            // Helper: extract gear additive entries
             List<(string src, float add)> GetGearAdds(
                 Func<ItemDatabase.Multipliers, ItemDatabase.Multipliers.Multiplier> sel)
             {
@@ -1017,94 +1018,73 @@ namespace ssbot_6_cs
                 return list;
             }
 
-            // helper: get skill additives
-            List<(string src, float add)> GetSkillAdds(
+            // Helper: extract ALL skill multipliers (no additive skills)
+            List<(string src, float factor)> GetAllSkillMults(
                 Func<ItemDatabase.Multipliers, ItemDatabase.Multipliers.Multiplier> sel)
             {
-                var list = new List<(string, float)>();
-                // general
-                foreach (var sk in GeneralSkills.All.Where(s => s.IsAdditive))
+                var result = new List<(string, float)>();
+
+                // general skills
+                foreach (var sk in GeneralSkills.All)
                 {
                     var m = sel(sk.Multipliers);
+                    // each additive entry becomes ×(1+add)
                     foreach (var a in m.additive ?? Enumerable.Empty<float>())
-                        list.Add((sk.Name, a));
+                        result.Add((sk.Name, 1f + a));
+                    // each explicit multiplicative entry
+                    foreach (var mu in m.multiplicative ?? Enumerable.Empty<float>())
+                        result.Add((sk.Name, mu));
                 }
-                // class
+
+                // class skills
                 if (build._class.HasValue && build.ship != null
                     && ClassData.All.TryGetValue(build._class.Value, out var cd))
                 {
-                    foreach (var sk in cd.classSkills.Where(s => s.IsAdditive))
+                    var shipType = build.ship.shipType;
+                    foreach (var sk in cd.classSkills)
                     {
-                        var m = sel(sk.GetMultipliers(build.ship.shipType));
+                        var m = sel(sk.GetMultipliers(shipType));
                         foreach (var a in m.additive ?? Enumerable.Empty<float>())
-                            list.Add((sk.name, a));
+                            result.Add((sk.name, 1f + a));
+                        foreach (var mu in m.multiplicative ?? Enumerable.Empty<float>())
+                            result.Add((sk.name, mu));
                     }
                 }
-                return list;
+
+                return result;
             }
 
-            // helper: get skill multipliers
-            List<(string src, float mul)> GetSkillMuls(
+            // Printer for one stat
+            void PrintStat(
+                string label,
+                string rawKey,
+                ItemDatabase.Multipliers.Multiplier finalMult,
                 Func<ItemDatabase.Multipliers, ItemDatabase.Multipliers.Multiplier> sel)
             {
-                var list = new List<(string, float)>();
-                // general
-                foreach (var sk in GeneralSkills.All.Where(s => !s.IsAdditive))
-                {
-                    var m = sel(sk.Multipliers);
-                    foreach (var a in m.additive ?? Enumerable.Empty<float>())
-                        list.Add((sk.Name, 1f + a));
-                    foreach (var x in m.multiplicative ?? Enumerable.Empty<float>())
-                        list.Add((sk.Name, x));
-                }
-                // class
-                if (build._class.HasValue && build.ship != null
-                    && ClassData.All.TryGetValue(build._class.Value, out var cd2))
-                {
-                    foreach (var sk in cd2.classSkills.Where(s => !s.IsAdditive))
-                    {
-                        var m = sel(sk.GetMultipliers(build.ship.shipType));
-                        foreach (var a in m.additive ?? Enumerable.Empty<float>())
-                            list.Add((sk.name, 1f + a));
-                        foreach (var x in m.multiplicative ?? Enumerable.Empty<float>())
-                            list.Add((sk.name, x));
-                    }
-                }
-                return list;
-            }
-
-            void PrintStat(
-        string label,
-        string rawKey,
-        ItemDatabase.Multipliers.Multiplier finalMult,
-        Func<ItemDatabase.Multipliers, ItemDatabase.Multipliers.Multiplier> sel)
-            {
-                // 2a) show Raw (bsum) and PlannerFinal (totalMultipliers)
                 float raw = build.RawMultipliers.TryGetValue(rawKey, out var r) ? r : 0f;
-                float plan = finalMult.GetFinalValue();
+                float final = finalMult.GetFinalValue();
+
+                // header with raw vs. final
                 outputBox.SelectionColor = Color.White;
                 outputBox.AppendText($"{label.PadRight(30)}: ");
                 outputBox.SelectionColor = Color.Lime;
-                outputBox.AppendText($"{raw:F6}  PlannerResult: {plan:F6}\r\n");
+                outputBox.AppendText($"{final:F6}");
+                outputBox.SelectionColor = Color.Gray;
+                outputBox.AppendText($"   (base {raw:F6})\r\n");
                 outputBox.SelectionColor = Color.White;
 
-                // 2b) additive gear
+                // + additive gear
                 foreach (var (src, a) in GetGearAdds(sel))
                 {
                     outputBox.SelectionColor = Color.Gray;
-                    outputBox.AppendText($"   + {src}: {a:+0.000000;-0.000000} additive\r\n");
+                    outputBox.AppendText($"   + {src}: +{a:F6} additive\r\n");
                 }
-                // 2c) additive skills
-                foreach (var (src, a) in GetSkillAdds(sel))
+
+                // × all skills
+                foreach (var (src, f) in GetAllSkillMults(sel))
                 {
                     outputBox.SelectionColor = Color.Gray;
-                    outputBox.AppendText($"   + {src}: {a:+0.000000;-0.000000} additive\r\n");
-                }
-                // 2d) multiplicative skills
-                foreach (var (src, m) in GetSkillMuls(sel))
-                {
-                    outputBox.SelectionColor = Color.Gray;
-                    outputBox.AppendText($"   + {src}: ×{m:F6} multiplicative\r\n");
+                    outputBox.AppendText($"   + {src}: ×{f:F6} multiplicative\r\n");
                 }
 
                 outputBox.AppendText("\r\n");
@@ -1129,6 +1109,7 @@ namespace ssbot_6_cs
             PrintStat("Resistance Multiplier", "resistances", tm.resistances, m => m.resistances);
             PrintStat("Crit Chance Multiplier", "critChance", tm.critChance, m => m.critChance);
             PrintStat("Crit Damage Multiplier", "critDamage", tm.critDamage, m => m.critDamage);
+            PrintStat("Speed Multiplier", "speed", tm.speed, m => m.speed);
 
             // Transference (if you’re using them)
             PrintStat("Transf. Power Multiplier", "transferencePower", tm.transferencePower, m => m.transferencePower);
@@ -1156,6 +1137,7 @@ namespace ssbot_6_cs
             PrintStat("Weapons Slots Multiplier", "weaponsSlots", tm.weaponsSlots, m => m.weaponsSlots);
             PrintStat("Tractor Power Multiplier", "tractorPower", tm.tractorPower, m => m.tractorPower);
             PrintStat("Tractor Range Multiplier", "tractorRange", tm.tractorRange, m => m.tractorRange);
+            PrintStat("Inertial Dampening Multiplier", "inertialDampening", tm.inertialDampening, m => m.inertialDampening);
             // (If you have both ‘tratorPower’ and ‘tractorPower’ fields, include both as needed)
             PrintStat("Trator Power Multiplier", "tratorPower", tm.tratorPower, m => m.tratorPower);
         }

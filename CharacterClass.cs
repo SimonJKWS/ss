@@ -191,7 +191,8 @@ namespace ssbot_6_cs
                 baseMultipliers = new ItemDatabase.Multipliers
                 {
                     shieldRegen = 0.20f,
-                    thrust = 0.25f
+                    thrust = 0.25f,
+                    inertialDampening = -0.33f
                 },
                 shipMultipliers = new(),
                 itemSlots = null,

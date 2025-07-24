@@ -308,15 +308,32 @@ namespace ssbot_6_cs
                             }
                         }
 
-                    //   – Regular items
+                    //   – Regular items (positive adds raw; negative goes through n→b transform)
                     foreach (var it in items)
                         if (it != null
                          && !(it is ItemDatabase.Augmenter)
                          && it.hasAnyMultipiers)
                         {
                             var itemMult = (ItemDatabase.Multipliers.Multiplier)field.GetValue(it.multipliers);
+
                             foreach (var add in itemMult.additive ?? Enumerable.Empty<float>())
-                                fsum += add;
+                            {
+                                if (add >= 0f)
+                                {
+                                    // positive bonuses still add directly
+                                    fsum += add;
+                                }
+                                else
+                                {
+                                    // negative bonuses get turned into a stronger penalty:
+                                    // same formula as for augmenters but no augTweaking
+                                    float tweaked = 1f - (-add);
+                                    float factor = tweaked >= 1f
+                                        ? tweaked - 1f
+                                        : -1f / tweaked + 1f;
+                                    fsum += factor;
+                                }
+                            }
                         }
 
                     // 3b) Convert that additive sum → a base multiplier

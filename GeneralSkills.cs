@@ -35,12 +35,12 @@ namespace ssbot_6_cs
             },
             new Skill {
                 Name = "Zen of the Acceleration",
-                Multipliers = new Multipliers { thrust = 1.0f },
+                Multipliers = new Multipliers { thrust = 0.52f },
                 IsAdditive = false
             },
             new Skill {
                 Name = "Zen of the Spin",
-                Multipliers = new Multipliers { turning = 1.0f },
+                Multipliers = new Multipliers { turning = 0.5f },
                 IsAdditive = false
             },
             // true additive boosts
@@ -61,7 +61,7 @@ namespace ssbot_6_cs
             },
             new Skill {
                 Name = "Space Time Cornering",
-                Multipliers = new Multipliers { turning = 0.50f },
+                Multipliers = new Multipliers { turning = 0.54f },
                 IsAdditive = false
             },
             new Skill {
@@ -75,12 +75,17 @@ namespace ssbot_6_cs
             },
             new Skill {
                 Name = "Pocket Universe",
-                Multipliers = new Multipliers { capacity = 0.20f },
+                Multipliers = new Multipliers { capacity = 0.21f },
                 IsAdditive = false
             },
             new Skill {
                 Name = "Might of Atlas",
                 Multipliers = new Multipliers { damage = 0.10f },
+                IsAdditive = false
+            },
+            new Skill {
+                Name = "Multiversal Leaking",
+                Multipliers = new Multipliers { weight = -0.2f },
                 IsAdditive = false
             },
             new Skill {
