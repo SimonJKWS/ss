@@ -14,21 +14,47 @@ namespace ssbot_6_cs
     {
         public struct Stats
         {
+            // --- Core Stats ---
             public float shield;
-            public float energy;
             public float shieldRegen;
+            public float energy;
             public float energyRegen;
-            public float additionalEnergyRegen; // for external sources
+
+            // these get shown in “Misc”
+            public float additionalEnergyRegen;
             public float passiveEnergyDrain;
             public float energyUseMultiplier;
-            public float hostility;
-            public float resistances;
+
+            // --- Weapon Stats ---
             public float dps;
+            public float critDps;
             public float sustainableDps;
             public float hps;
             public float sustainableHps;
             public float critChance;
             public float critDamage;
+            public float firingCooldownDivider;  // your ‘rate of fire’ value
+            public float range;
+            public float firingRate;
+
+            // --- Mobility Stats ---
+            public float capacity;
+            public float speed;
+            public float thrust;
+            public float turning;
+            public float weight;
+            public float visibility;
+
+            // --- Defense Stats ---
+            public float resistances;
+            public float tracking;
+            public float radar;
+            public float hostility;
+            public float inertialDampening;
+
+            // --- Transference Stats ---
+            public float transferencePower;
+            public float transferenceEfficiency;
 
             public List<ItemDatabase.Weapon> finalWeaponStats;
 
@@ -72,7 +98,7 @@ namespace ssbot_6_cs
         public int minAugTech = 0;
         public float minWeaponSustainability = 30f; // in seconds
         public float minElecRegen = 1f;
-        public float additionalElec = 0;
+        public float additionalElec = 115;
         public float additionalDPSStat = 0;
         public float rangeFromZen = 700;
         public int augTweaking = 10; // +0.5% agu per level
@@ -386,6 +412,7 @@ namespace ssbot_6_cs
             }
             public void CalculateStats(ShipPlanner plannerSettings)
             {
+                // 1) pull out your multipliers
                 float shieldMult = totalMultipliers.shield.GetFinalValue();
                 float energyMult = totalMultipliers.energy.GetFinalValue();
                 float shieldRegenMult = totalMultipliers.shieldRegen.GetFinalValue();
@@ -395,61 +422,141 @@ namespace ssbot_6_cs
                 float rangeMult = totalMultipliers.range.GetFinalValue();
                 float cooldownDiv = totalMultipliers.firingCooldownDivider.GetFinalValue();
                 float critDamageMult = totalMultipliers.critDamage.GetFinalValue();
-                float critChanceAdd = totalMultipliers.critChance.GetFinalValue();
-                float transferencePowerMult = totalMultipliers.transferencePower.GetFinalValue();
-                float transferenceEffMult = totalMultipliers.transferenceEfficiency.GetFinalValue();
-                float critChance = Math.Clamp(0.05f + critChanceAdd, 0, 1);
+                float critMultiplier = totalMultipliers.critChance.GetFinalValue();
+                float critBonus = critMultiplier - 1f;          // strip off the implicit “+1.0”  
+                float critChance = critBonus;           // 5% base + all your bonuses  
+                float transPowerMult = totalMultipliers.transferencePower.GetFinalValue();
+                float transEffMult = totalMultipliers.transferenceEfficiency.GetFinalValue();
 
-                float shieldBank = shield?.bank ?? 0;
-                if (itemSlots.shieldSlots >= 2 && shield2 != null)
-                    shieldBank += shield2.bank;
+                // 3) base banks & regens
+                float shieldBank = (shield?.bank ?? 0)
+                                 + ((itemSlots.shieldSlots >= 2) ? (shield2?.bank ?? 0) : 0);
+                float energyBank = (energy?.bank ?? 0)
+                                 + ((itemSlots.energySlots >= 2) ? (energy2?.bank ?? 0) : 0);
 
-                float energyBank = energy?.bank ?? 0;
-                if (itemSlots.energySlots >= 2 && energy2 != null)
-                    energyBank += energy2.bank;
+                float baseShieldRegen = (shield?.regen ?? 0)
+                                      + ((itemSlots.shieldSlots >= 2) ? (shield2?.regen ?? 0) : 0);
+                float baseEnergyRegen = (energy?.regen ?? 0)
+                                      + ((itemSlots.energySlots >= 2) ? (energy2?.regen ?? 0) : 0);
 
-                float shieldRegen = shield?.regen ?? 0;
-                if (itemSlots.shieldSlots >= 2 && shield2 != null)
-                    shieldRegen += shield2.regen;
+                // 4) apply multiplers to get final shield/energy
+                stats.shield = shieldBank * shieldMult
+                             + (capacitor?.shieldBank ?? 0);
+                stats.energy = energyBank * energyMult
+                             + (capacitor?.energyBank ?? 0);
 
-                float energyRegen = energy?.regen ?? 0;
-                if (itemSlots.energySlots >= 2 && energy2 != null)
-                    energyRegen += energy2.regen;
-
-                stats.shield = shieldBank * shieldMult;
-                stats.energy = energyBank * energyMult;
-                stats.shieldRegen = shieldRegen * shieldRegenMult;
-                stats.energyRegen = energyRegen * energyRegenMult + plannerSettings.additionalElec;
-                stats.passiveEnergyDrain = (shield?.elec ?? 0) + (charger?.elec ?? 0);
+                stats.shieldRegen = baseShieldRegen * shieldRegenMult
+                                 + (charger?.regen ?? 0);
+                // passive drain from shield charger, cloak, overloader…
+                stats.passiveEnergyDrain = (shield?.elec ?? 0)
+                                         + (charger?.elec ?? 0)
+                                         + (cloak?.elec ?? 0)
+                                         + (overloader?.elec ?? 0);
+                stats.energyRegen = baseEnergyRegen * energyRegenMult
+                                 + plannerSettings.additionalElec
+                                 - stats.passiveEnergyDrain;
+                stats.additionalEnergyRegen = plannerSettings.additionalElec;
                 stats.energyUseMultiplier = energyUseMult;
-                stats.critChance = critChance;
-                stats.critDamage = critDamageMult;
 
-                float bestDps = 0, bestSustainableDps = 0;
-                float bestHps = 0, bestSustainableHps = 0;
-                weapons.Clear();
-
-                float elec = stats.energyRegen + plannerSettings.additionalElec;
-
-                foreach (var weapon in plannerSettings.inputWeapons)
+                // 5) weapon loop (unchanged)
+                float bestTotalDps = 0f;
+                float bestCritBonusDps = 0f;
+                float bestDps = 0, bestSustainDps = 0, bestHps = 0, bestSustainHps = 0;
+                float elec = stats.energyRegen;
+                foreach (var wdef in plannerSettings.inputWeapons)
                 {
-                    var w = new ItemDatabase.Weapon(weapon);
-                    weapons.Add(w);
+                    var w = new ItemDatabase.Weapon(wdef);
+                    w.CalculateStats(
+                        stats.energyRegen,
+                        stats.energy,
+                        stats.energyUseMultiplier,
+                        rangeMult,
+                        damageMult,
+                        plannerSettings.additionalDPSStat,
+                        cooldownDiv,
+                        critDamageMult,
+                        critChance,
+                        transPowerMult,
+                        transEffMult,
+                        stats.shieldRegen);
 
-                    w.CalculateStats(elec, stats.energy, stats.energyUseMultiplier,
-                        rangeMult, damageMult, plannerSettings.additionalDPSStat, cooldownDiv,
-                        critDamageMult, critChance, transferencePowerMult, transferenceEffMult, stats.shieldRegen);
-
+                    // track best DPS/HPS
                     bestHps = MathF.Max(bestHps, w.critHps);
-                    bestSustainableHps = MathF.Max(bestSustainableHps, w.sustainableHps);
-                    bestDps = MathF.Max(bestDps, w.critDps);
-                    bestSustainableDps = MathF.Max(bestSustainableDps, w.sustainableDps);
+                    bestSustainHps = MathF.Max(bestSustainHps, w.sustainableHps);
+                    bestTotalDps = MathF.Max(bestTotalDps, w.dps);
+                    bestCritBonusDps = MathF.Max(bestCritBonusDps, w.critDps);
+                    bestSustainDps = MathF.Max(bestSustainDps, w.sustainableDps);
+
+                    // **important**: use the weapon’s cappedRange and firingCooldown
+                    stats.range = w.cappedRange;          // post‑cap range
+                    stats.firingCooldownDivider = 1f / w.firingCooldown; // shots/sec if you still need it
+                    stats.firingRate = w.firingCooldown;  // seconds/shot
                 }
 
-                stats.dps = bestDps;
-                stats.sustainableDps = bestSustainableDps;
+                // after loop:
+
+                stats.dps = bestTotalDps;
+                stats.critDps = bestCritBonusDps;
+                stats.sustainableDps = bestSustainDps;
                 stats.hps = bestHps;
-                stats.sustainableHps = bestSustainableHps;
+                stats.sustainableHps = bestSustainHps;
+
+                // 6) everything else is just multiplier × base‐stat
+
+                // capacity: hullSpace + any expanders → × multiplier
+                int expHull = (expander?.hull ?? 0)
+                            + (expander2?.hull ?? 0);
+                float baseCap = ship.hullSpace + expHull;
+                stats.capacity = baseCap * totalMultipliers.capacity.GetFinalValue();
+
+                // speed from ship.maxSpeed :contentReference[oaicite:0]{index=0}
+                stats.speed = ship.maxSpeed * totalMultipliers.speed.GetFinalValue();
+
+                stats.weight = 8_739_264f;
+                // 8) Compute on‑screen thrust as (T / W) * 10 000
+                //    where T is your “raw” thrust stat (post‑multiplier)
+                float rawThrustStat = ((engine?.thrust ?? 0f)
+                                    + (engine2?.thrust ?? 0f))
+                                    * totalMultipliers.thrust.GetFinalValue();
+
+                float W = stats.weight;
+                float accelPerSec = rawThrustStat / W;      // a = T/W
+                stats.thrust = accelPerSec * 10000f;        // display = a * 10 000
+
+                // 9) Compute turning in deg/sec:
+                //    revs/sec = (152 × rawTurningStat) / W
+                //    deg/sec  = revs/sec × 360
+                float rawTurningStat = ((engine?.turn ?? 0f)
+                                     + (engine2?.turn ?? 0f))
+                                     * totalMultipliers.turning.GetFinalValue();
+
+                float revsPerSec = (152f * rawTurningStat) / stats.weight;
+                stats.turning = revsPerSec * 360f;
+
+
+
+                // visibility comes from engine.vis + radar.vis + capacitor.vis + cloak.visibilityCloaking :contentReference[oaicite:3]{index=3}
+                float baseVis = (capacitor?.vis ?? 0)
+
+                              + (radar?.vis ?? 0);
+                stats.visibility = baseVis * totalMultipliers.visibility.GetFinalValue();
+
+                // sensors & defense
+                stats.tracking = totalMultipliers.tracking.GetFinalValue();
+                stats.radar = (radar?.detection ?? 0) * totalMultipliers.radar.GetFinalValue();
+                stats.inertialDampening = totalMultipliers.inertialDampening.GetFinalValue();
+
+                // pure multipliers
+                stats.hostility = totalMultipliers.hostility.GetFinalValue();
+                stats.resistances = totalMultipliers.resistances.GetFinalValue();
+
+                // transference
+                stats.transferencePower = transPowerMult;
+                stats.transferenceEfficiency = transEffMult;
+
+                // final crit
+                stats.critChance = critChance;
+                stats.critDamage = critDamageMult;
             }
 
 

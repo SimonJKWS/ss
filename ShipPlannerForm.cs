@@ -6,6 +6,7 @@ using System.Text.Json;
 using System.Windows.Forms;
 using static ssbot_6_cs.ItemDatabase;
 using static ssbot_6_cs.ItemDatabase.Multipliers;
+using static ssbot_6_cs.ShipPlanner;
 
 namespace ssbot_6_cs
 {
@@ -36,7 +37,7 @@ namespace ssbot_6_cs
         private NumericUpDown nudAdditionalDPSStat;
 
         ComboBox cbShipSelect, cbWeaponSelect, cbShieldSelect, cbEnergySelect, cbEngineSelect;
-        ComboBox cbCapacitorSelect, cbChargerSelect, cbRadarSelect, cbCloakSelect;
+        ComboBox cbCapacitorSelect, cbExpanderSelect, cbChargerSelect, cbRadarSelect, cbCloakSelect;
         ComboBox cbAug1Select, cbAug2Select, cbAug3Select, cbOverloaderSelect, cbAug4Select;
         ComboBox cbClassSelect;
         Button btnBuildShip;
@@ -589,6 +590,7 @@ namespace ssbot_6_cs
                 Energy = cbEnergySelect.SelectedItem?.ToString(),
                 Engine = cbEngineSelect.SelectedItem?.ToString(),
                 Capacitor = cbCapacitorSelect.SelectedItem?.ToString(),
+                Expander = cbExpanderSelect.SelectedItem?.ToString(),
                 Overloader = cbOverloaderSelect.SelectedItem?.ToString(),
                 Charger = cbChargerSelect.SelectedItem?.ToString(),
                 Radar = cbRadarSelect.SelectedItem?.ToString(),
@@ -641,6 +643,7 @@ namespace ssbot_6_cs
                     cbWeaponSelect.SelectedItem = preset.Weapon;
                     cbShieldSelect.SelectedItem = preset.Shield;
                     cbEnergySelect.SelectedItem = preset.Energy;
+                    cbExpanderSelect.SelectedItem = preset.Expander;
                     cbEngineSelect.SelectedItem = preset.Engine;
                     cbCapacitorSelect.SelectedItem = preset.Capacitor;
                     cbOverloaderSelect.SelectedItem = preset.Overloader;
@@ -713,6 +716,10 @@ namespace ssbot_6_cs
             CreateSearchableCombo(container, "Radar:", out cbRadarSelect, ItemDatabase.radars.Select(r => r.name).ToArray(), row, 1);
             CreateSearchableCombo(container, "Cloak:", out cbCloakSelect, ItemDatabase.cloaks.Select(c => c.name).ToArray(), row, 2);
 
+            row++;
+            CreateSearchableCombo(container, "Overloader:", out cbOverloaderSelect, ItemDatabase.overloaders.Select(a => a.name).ToArray(), row, 0);
+            CreateSearchableCombo(container, "Expander:", out cbExpanderSelect, ItemDatabase.expanders.Select(a => a.name).ToArray(), row, 1);
+
             //++;
             //container.Controls.Add(sectionHeader("Augmenters"), 0, row);
             //container.SetColumnSpan(container.Controls[container.Controls.Count - 1], 3); // Span header across 3 columns
@@ -724,7 +731,7 @@ namespace ssbot_6_cs
 
             row++;
             CreateSearchableCombo(container, "Augmenter 4:", out cbAug4Select, ItemDatabase.augmenters.Select(a => a.name).ToArray(), row, 0);
-            CreateSearchableCombo(container, "Overloader:", out cbOverloaderSelect, ItemDatabase.overloaders.Select(a => a.name).ToArray(), row, 1);
+            
 
             // Build button beside Augmenter 4 in column 1
             btnBuildShip = new Button
@@ -822,6 +829,7 @@ namespace ssbot_6_cs
             string energyName = cbEnergySelect.SelectedItem?.ToString();
             string engineName = cbEngineSelect.SelectedItem?.ToString();
             string capacitorName = cbCapacitorSelect.SelectedItem?.ToString();
+            string expanderName = cbExpanderSelect.SelectedItem?.ToString();
             string chargerName = cbChargerSelect.SelectedItem?.ToString();
             string radarName = cbRadarSelect.SelectedItem?.ToString();
             string cloakName = cbCloakSelect.SelectedItem?.ToString();
@@ -837,6 +845,7 @@ namespace ssbot_6_cs
             var energy = ItemDatabase.energies.FirstOrDefault(x => x.name == energyName);
             var engine = ItemDatabase.engines.FirstOrDefault(x => x.name == engineName);
             var capacitor = ItemDatabase.capacitors.FirstOrDefault(x => x.name == capacitorName);
+            var expander = ItemDatabase.expanders.FirstOrDefault(x => x.name == expanderName);
             var overloader = ItemDatabase.overloaders.FirstOrDefault(x => x.name == overloaderName);
             var charger = ItemDatabase.shieldchargers.FirstOrDefault(x => x.name == chargerName);
             var radar = ItemDatabase.radars.FirstOrDefault(x => x.name == radarName);
@@ -887,6 +896,7 @@ namespace ssbot_6_cs
                 engine = engine,
                 capacitor = capacitor,
                 overloader = overloader,
+                expander = expander,
                 charger = charger,
                 radar = radar,
                 cloak = cloak,
@@ -925,6 +935,7 @@ namespace ssbot_6_cs
             Add("Energy", energyName);
             Add("Engine", engineName);
             Add("Capacitor", capacitorName);
+            Add("Expander", expanderName);
             Add("Charger", chargerName);
             Add("Radar", radarName);
             Add("Cloak", cloakName);
@@ -944,27 +955,68 @@ namespace ssbot_6_cs
                 return Color.OrangeRed;
             }
 
+            // helper to print a group header
+            void PrintHeader(string title)
+            {
+                outputBox.SelectionColor = Color.Cyan;
+                outputBox.AppendText($"\r\n== {title} ==\r\n");
+                outputBox.SelectionColor = Color.White;
+            }
+
+            // 1) Core Stats
+            PrintHeader("Core Stats");
             Add("Shield", build.stats.shield.ToString("F2"), GetColor(build.stats.shield));
             Add("Shield Regen", build.stats.shieldRegen.ToString("F2"), GetColor(build.stats.shieldRegen));
             Add("Energy", build.stats.energy.ToString("F2"), GetColor(build.stats.energy));
             Add("Energy Regen", build.stats.energyRegen.ToString("F2"), GetColor(build.stats.energyRegen));
-            Add("Additional Energy Regen", build.stats.additionalEnergyRegen.ToString("F2"), GetColor(build.stats.additionalEnergyRegen));
-            Add("Passive Energy Drain", build.stats.passiveEnergyDrain.ToString("F2"), Color.LightGray);
-            Add("Energy Use Multiplier", build.stats.energyUseMultiplier.ToString("F2"), Color.LightGray);
-            Add("Hostility", build.stats.hostility.ToString("F2"), Color.LightGray);
-            Add("Resistances", build.stats.resistances.ToString("F2"), GetColor(build.stats.resistances, 30, 50));
+
+            // 2) Weapon Stats
+            PrintHeader("Weapon Stats");
+            float period = 1f / build.stats.firingRate;
+            Add("Rate of Fire (s)", build.stats.firingRate.ToString("F2"), GetColor(build.stats.firingRate, /*mid*/0.2, /*high*/0.1));
+            Add("Shots/sec", build.stats.firingCooldownDivider.ToString("F2"), Color.LightGray);
+            Add("Range", build.stats.range.ToString("F2"), GetColor(build.stats.range));
+            Add("Crit Chance", build.stats.critChance.ToString("P2"), GetColor(build.stats.critChance * 100, 10, 20));
+            Add("Crit Damage", build.stats.critDamage.ToString("F2"), GetColor(build.stats.critDamage, 1.5, 2.5));
             Add("DPS", build.stats.dps.ToString("F2"), GetColor(build.stats.dps, 500, 1000));
+            Add("Crit DPS", build.stats.critDps.ToString("F2"), GetColor(build.stats.critDps, 200, 400));
             Add("Sustainable DPS", build.stats.sustainableDps.ToString("F2"), GetColor(build.stats.sustainableDps, 400, 800));
             Add("HPS", build.stats.hps.ToString("F2"), GetColor(build.stats.hps, 50, 100));
             Add("Sustainable HPS", build.stats.sustainableHps.ToString("F2"), GetColor(build.stats.sustainableHps, 40, 80));
-            Add("Crit Chance", build.stats.critChance.ToString("P2"), GetColor(build.stats.critChance * 100, 10, 20));
-            Add("Crit Damage", build.stats.critDamage.ToString("F2"), GetColor(build.stats.critDamage, 1.5, 2.5));
+
+            // 3) Mobility Stats
+            PrintHeader("Mobility Stats");
+            Add("Capacity", build.stats.capacity.ToString("F2"), GetColor(build.stats.capacity));
+            Add("Speed", build.stats.speed.ToString("F2"), GetColor(build.stats.speed));
+            Add("Thrust", build.stats.thrust.ToString("F2"), GetColor(build.stats.thrust));
+            Add("Turning", build.stats.turning.ToString("F2"), GetColor(build.stats.turning));
+            Add("Weight", build.stats.weight.ToString("F2"), Color.LightGray);
+            Add("Visibility", build.stats.visibility.ToString("F2"), Color.LightGray);
+
+            // 4) Defense Stats
+            PrintHeader("Defense Stats");
+            Add("Resistances", build.stats.resistances.ToString("F2"), GetColor(build.stats.resistances, 30, 50));
+            Add("Tracking", build.stats.tracking.ToString("F2"), GetColor(build.stats.tracking));
+            Add("Radar", build.stats.radar.ToString("F2"), GetColor(build.stats.radar));
+            Add("Hostility", build.stats.hostility.ToString("F2"), Color.LightGray);
+            Add("Inertial Dampening", build.stats.inertialDampening.ToString("F2"), Color.LightGray);
+
+            // 5) Transference
+            PrintHeader("Transference");
+            Add("Transf. Power", build.stats.transferencePower.ToString("F2"), Color.LightGray);
+            Add("Transf. Efficiency", build.stats.transferenceEfficiency.ToString("F2"), Color.LightGray);
+
+            // 6) Misc
+            PrintHeader("Misc");
+            Add("Additional Energy Regen", build.stats.additionalEnergyRegen.ToString("F2"), GetColor(build.stats.additionalEnergyRegen));
+            Add("Passive Energy Drain", build.stats.passiveEnergyDrain.ToString("F2"), Color.LightGray);
+            Add("Energy Use Multiplier", build.stats.energyUseMultiplier.ToString("F2"), Color.LightGray);
             Add("Score", build.score.ToString("F2"), Color.Gold);
 
-            outputBox.AppendText("\r\n");
-            outputBox.SelectionColor = Color.Cyan;
-
-            PrintMultiplierBreakdown(build);
+            // Optionally:
+            // outputBox.AppendText("\r\n");
+            // outputBox.SelectionColor = Color.Cyan;
+            //PrintMultiplierBreakdown(build);
         }
 
         private void PrintMultiplierBreakdown(ShipPlanner.Build build)
@@ -1439,6 +1491,8 @@ namespace ssbot_6_cs
         public string Energy { get; set; }
         public string Engine { get; set; }
         public string Capacitor { get; set; }
+
+        public string Expander { get; set; }
 
         public string Overloader { get; set; }
         public string Charger { get; set; }
