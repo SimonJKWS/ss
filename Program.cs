@@ -110,7 +110,7 @@ namespace ssbot_6_cs {
         };
         //SD
         public static readonly string[] SDTracker = new string[] { "Speed Demon Target Tracker" };
-        public static readonly string[] SDTweak = new string[] { "Fallen Shelling Focus" };
+        public static readonly string[] SDTweak = new string[] { "Fallen Shelling Focus", "Ruined Shelling Focus" };
         public static readonly string[] SDDevice = new string[] { "Speed Demon Overdrive Device" };
         public static readonly string[] SDWeapon = new string[] { "Slice and Dice" };
 

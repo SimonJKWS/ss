@@ -25,7 +25,12 @@ namespace ssbot_6_cs
             "MisFits",
             "Zygort Traders",
             "The Lonely Mountain",
-            "Solo Leveling"
+            "Solo Leveling",
+            "Deep Space Federation",
+            "Languid Pace",
+            "Zygort Traders",
+            "Primitives",
+            "Commonwealth"
         };
 
         private static readonly string[] PartialNames = {

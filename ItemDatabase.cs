@@ -207,10 +207,12 @@ namespace ssbot_6_cs
                     && transferenceEfficiency.IsEmpty();
             }
 
-            public string AsString { // property for debugger
-                get {
+            public string AsString
+            { // property for debugger
+                get
+                {
                     var s = "";
-                    if(shield.GetFinalValue() != 0) s += $"shield: {shield.GetFinalValue()} ";
+                    if (shield.GetFinalValue() != 0) s += $"shield: {shield.GetFinalValue()} ";
                     if (shieldRegen.GetFinalValue() != 0) s += $"shieldRegen: {shieldRegen.GetFinalValue()} ";
                     if (energy.GetFinalValue() != 0) s += $"energy: {energy.GetFinalValue()} ";
                     if (energyRegen.GetFinalValue() != 0) s += $"energyRegen: {energyRegen.GetFinalValue()} ";
@@ -306,7 +308,7 @@ namespace ssbot_6_cs
             public int maxSpeed;
         }
 
-        public class Weapon: ItemData
+        public class Weapon : ItemData
         {
             public float damage;
             public float firingCooldown;
@@ -613,7 +615,7 @@ namespace ssbot_6_cs
                 }
             },
 
-            
+
 
             new Ship() {
                 name = "Bisarme",
@@ -782,7 +784,7 @@ namespace ssbot_6_cs
                 }
             },
 
-            
+
 
             new Ship() {
                 name = "Cybernetic Nullifier Shell",
@@ -905,7 +907,7 @@ namespace ssbot_6_cs
                 }
             },
 
-            
+
 
             new Ship() {
                 name = "Dark Cyborg Freighter",
@@ -972,7 +974,7 @@ namespace ssbot_6_cs
                 }
             },
 
-            
+
 
             new Ship() {
                 name = "Crystalline Chelonia",
@@ -1969,7 +1971,7 @@ namespace ssbot_6_cs
                 };
         public static List<Shield> shields = new() {
 
-            
+
 
             new Shield() {
                 name = "Antu Varman",
@@ -2914,7 +2916,7 @@ namespace ssbot_6_cs
         };
         public static List<Energy> energies = new() {
 
-            
+
 
             new Energy() {
                 name = "Antu Vrkka",
@@ -3539,7 +3541,7 @@ namespace ssbot_6_cs
                     };
         public static List<Engine> engines = new()
         {
-                
+
 
                 new Engine() {
                     name = "Antu Zrgga",
@@ -4195,7 +4197,7 @@ namespace ssbot_6_cs
                         };
         public static List<Capacitor> capacitors = new()
          {
-           
+
 
             new Capacitor() {
                 name = "Luxurious Oversized Liberty Shield Capacitor",
@@ -4344,7 +4346,7 @@ namespace ssbot_6_cs
                 }
             },
 
-            
+
 
             new Capacitor() {
                 name = "Strange Planck Gravity Transmuter",
@@ -4471,7 +4473,7 @@ namespace ssbot_6_cs
                 }
             },
 
-            
+
 
             new Capacitor() {
                 name = "Landauer Games",
@@ -4536,7 +4538,7 @@ namespace ssbot_6_cs
 
                     };
         public static List<ShieldCharger> shieldchargers = new() {
-            
+
 
             new ShieldCharger() {
                 name = "Alien Regenerative Aegis",
@@ -4671,7 +4673,7 @@ namespace ssbot_6_cs
         };
         public static List<Radar> radars = new()
         {
-            
+
 
             new Radar() {
                 name = "Fine Tuned Mercurian Pharos",
@@ -5531,7 +5533,7 @@ namespace ssbot_6_cs
                     resistances = 0.04f,
                 }
             },
-            
+
 
             new Radar() {
                 name = "Bloodstained Ares Radar",
@@ -5928,7 +5930,7 @@ namespace ssbot_6_cs
                     };
         public static List<Cloak> cloaks = new()
          {
-            
+
 
             new Cloak() {
                 name = "UrQa KoQuii Qa",
@@ -6323,7 +6325,7 @@ namespace ssbot_6_cs
 
                     };
         public static List<Overloader> overloaders = new() {
-            
+
 
             new Overloader() {
                 name = "Neutralizing Scanner",
@@ -9626,9 +9628,9 @@ namespace ssbot_6_cs
                 }
             },
 
-            
 
-            
+
+
             new() {
                 name = "Divine Wattage Augmenter",
                 tech = 21,
@@ -10102,7 +10104,7 @@ namespace ssbot_6_cs
                 }
             },
 
-            
+
 
             new() {
                 name = "Ultimate Art of Commanding Augmenter",
@@ -10220,7 +10222,7 @@ namespace ssbot_6_cs
                 }
             },
 
-            
+
 
             new() {
                 name = "Combined Aspect of the Lion",
@@ -10692,7 +10694,7 @@ namespace ssbot_6_cs
                 }
             },
 
-            
+
 
             new() {
                 name = "Bhisaj Bhava",
@@ -11375,7 +11377,7 @@ namespace ssbot_6_cs
                     damage = 0.2f,
                     range = 0.4f,
                     tracking = 0.6f,
-                    speed = 0.3f, 
+                    speed = 0.3f,
                     thrust = -0.325f,
                     turning = -0.325f,
                     critChance = 0.1f,
@@ -11797,7 +11799,7 @@ namespace ssbot_6_cs
 
                     };
         public static List<Expander> expanders = new() {
-            
+
             new Expander() {
                 name = "Dark Maelstrom's Closet",
                 tech = 21,

@@ -420,7 +420,7 @@ registersymbol(ap_SelectedWeaponID)
 
 //============= ADDRESSES ===============
 // _playerBase *HAS AOB*
-define(_playerBase, "Star Sonata.exe"+881308)
+define(_playerBase, "Star Sonata.exe"+88A554)
 registersymbol(_playerBase)
 // _objectList *HAS AOB*
 define(_objectList, Star Sonata.exe+8D67F0)
@@ -1165,11 +1165,51 @@ dealloc(newmem)
           <VariableType>Double</VariableType>
           <Address>_playerBase</Address>
           <Offsets>
-            <Offset>OFF_SPEEDMAX</Offset>
+            <Offset>OFF_SPEEDMAX+20</Offset>
           </Offsets>
         </CheatEntry>
         <CheatEntry>
           <ID>133</ID>
+          <Description>"Acceleration"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>Double</VariableType>
+          <Address>_playerBase</Address>
+          <Offsets>
+            <Offset>990</Offset>
+          </Offsets>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>8172</ID>
+          <Description>"Turning"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>Double</VariableType>
+          <Address>_playerBase</Address>
+          <Offsets>
+            <Offset>988</Offset>
+          </Offsets>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>8173</ID>
+          <Description>"Vision"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>Double</VariableType>
+          <Address>_playerBase</Address>
+          <Offsets>
+            <Offset>5B8</Offset>
+          </Offsets>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>8174</ID>
+          <Description>"Detection"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>Double</VariableType>
+          <Address>_playerBase</Address>
+          <Offsets>
+            <Offset>5C0</Offset>
+          </Offsets>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>8171</ID>
           <Description>"Is Visible"</Description>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>Byte</VariableType>
@@ -3205,6 +3245,14 @@ dealloc(newmem)
       <Description>"No description"</Description>
       <VariableType>Byte</VariableType>
       <Address>24D0F39A</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>8170</ID>
+      <Description>"No description"</Description>
+      <ShowAsHex>1</ShowAsHex>
+      <ShowAsSigned>0</ShowAsSigned>
+      <VariableType>4 Bytes</VariableType>
+      <Address>"Star Sonata.exe"+88A554</Address>
     </CheatEntry>
   </CheatEntries>
   <CheatCodes>
